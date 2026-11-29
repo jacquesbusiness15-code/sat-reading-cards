@@ -1,0 +1,690 @@
+{
+  "id": "q-argo-float-gaps",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Argo floats, robotic instruments that drift through the ocean and repeatedly sink to a depth of 2,000 meters before rising to transmit temperature and salinity readings, have transformed how oceanographers measure the heat stored in the sea. Oceanographer Ines Kallberg argues that the network of nearly 4,000 floats now gives a reliable global picture of warming in the upper ocean. ______ the floats cannot sample the deepest half of the ocean or the waters beneath sea ice, gaps Kallberg readily acknowledges. But she points out that those regions account for so small a share of recent heat gain that leaving them out barely changes the overall estimate."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Therefore,",
+    "B": "Granted,",
+    "C": "Still,",
+    "D": "Specifically,"
+  },
+  "answer": "B",
+  "explanation": "Kallberg claims the floats give a reliable picture. The blank sentence admits a weakness in that claim (\"gaps Kallberg readily acknowledges\"), and the next sentence, starting with \"But,\" returns to her position. Admitting a point against an argument before answering it is a concession, which \"Granted\" signals.",
+  "why": {
+    "A": "\"Therefore\" introduces a consequence. The floats' gaps do not follow from the claim that the network is reliable; they work against it.",
+    "C": "The strongest trap. \"Still\" signals that a point holds despite what came before, so it would present the gaps as Kallberg's answer to her own claim. But the gaps are a weakness she concedes, and the following \"But\" sentence is where her answer comes; \"Still\" leaves that \"But\" with nothing to turn against.",
+    "D": "\"Specifically\" introduces a more precise version of the previous point. The gaps are not a detail of the reliable global picture; they are limits on it."
+  },
+  "glossary": {
+    "instruments": {
+      "lemma": "instrument",
+      "pos": "noun",
+      "definition": "a tool used for careful scientific work or measuring",
+      "synonyms": [
+        "tool",
+        "device",
+        "apparatus"
+      ],
+      "de": "das Instrument, das Messgerät"
+    },
+    "drift": {
+      "lemma": "drift",
+      "pos": "verb",
+      "definition": "to be carried slowly along by water or wind",
+      "synonyms": [
+        "float",
+        "be carried",
+        "wander"
+      ],
+      "de": "treiben"
+    },
+    "ocean": {
+      "lemma": "ocean",
+      "pos": "noun",
+      "definition": "the large body of salt water covering most of the Earth",
+      "synonyms": [
+        "sea",
+        "deep"
+      ],
+      "de": "der Ozean, das Meer"
+    },
+    "repeatedly": {
+      "lemma": "repeatedly",
+      "pos": "adverb",
+      "definition": "many times",
+      "synonyms": [
+        "again and again",
+        "often",
+        "frequently"
+      ],
+      "de": "wiederholt, immer wieder"
+    },
+    "depth": {
+      "lemma": "depth",
+      "pos": "noun",
+      "definition": "the distance down from the surface",
+      "synonyms": [
+        "deepness",
+        "extent",
+        "reach"
+      ],
+      "de": "die Tiefe"
+    },
+    "meters": {
+      "lemma": "meter",
+      "pos": "noun",
+      "definition": "a unit of length equal to 100 centimeters",
+      "synonyms": [
+        "metre",
+        "m"
+      ],
+      "de": "der Meter"
+    },
+    "rising": {
+      "lemma": "rise",
+      "pos": "verb",
+      "definition": "to move upward",
+      "synonyms": [
+        "ascend",
+        "come up",
+        "climb"
+      ],
+      "de": "aufsteigen"
+    },
+    "temperature": {
+      "lemma": "temperature",
+      "pos": "noun",
+      "definition": "how hot or cold something is",
+      "synonyms": [
+        "heat",
+        "warmth",
+        "degree"
+      ],
+      "de": "die Temperatur"
+    },
+    "transformed": {
+      "lemma": "transform",
+      "pos": "verb",
+      "definition": "to change something completely",
+      "synonyms": [
+        "changed",
+        "reshaped",
+        "altered"
+      ],
+      "de": "verwandeln, umgestalten"
+    },
+    "measure": {
+      "lemma": "measure",
+      "pos": "verb",
+      "definition": "to find the size or amount of something",
+      "synonyms": [
+        "gauge",
+        "quantify",
+        "assess"
+      ],
+      "de": "messen"
+    },
+    "heat": {
+      "lemma": "heat",
+      "pos": "noun",
+      "definition": "high temperature ('heat wave' = a period of unusually hot weather or water)",
+      "synonyms": [
+        "warmth",
+        "hotness"
+      ],
+      "de": "die Hitze"
+    },
+    "stored": {
+      "lemma": "store",
+      "pos": "verb",
+      "definition": "to hold or keep something",
+      "synonyms": [
+        "held",
+        "kept",
+        "contained"
+      ],
+      "de": "speichern"
+    },
+    "sea": {
+      "lemma": "sea",
+      "pos": "noun",
+      "definition": "the salt water that covers most of the earth",
+      "synonyms": [
+        "ocean",
+        "the deep"
+      ],
+      "de": "das Meer, die See"
+    },
+    "ines": {
+      "lemma": "Ines",
+      "pos": "proper noun",
+      "definition": "first name of Ines Kallberg, the oceanographer in the text",
+      "synonyms": [],
+      "de": "Ines"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost; not quite",
+      "synonyms": [
+        "almost",
+        "practically",
+        "virtually"
+      ],
+      "de": "fast, beinahe"
+    },
+    "gives": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to provide or offer something",
+      "synonyms": [
+        "provide",
+        "supply",
+        "offer"
+      ],
+      "de": "geben, liefern"
+    },
+    "reliable": {
+      "lemma": "reliable",
+      "pos": "adjective",
+      "definition": "able to be trusted to be accurate",
+      "synonyms": [
+        "trustworthy",
+        "dependable",
+        "accurate"
+      ],
+      "de": "zuverlässig, verlässlich"
+    },
+    "picture": {
+      "lemma": "picture",
+      "pos": "noun",
+      "definition": "an idea or impression of a situation",
+      "synonyms": [
+        "impression",
+        "view",
+        "image"
+      ],
+      "de": "das Bild"
+    },
+    "warming": {
+      "lemma": "warming",
+      "pos": "noun",
+      "definition": "an increase in temperature",
+      "synonyms": [
+        "heating",
+        "temperature rise",
+        "heating up"
+      ],
+      "de": "die Erwärmung"
+    },
+    "upper": {
+      "lemma": "upper",
+      "pos": "adjective",
+      "definition": "higher in position",
+      "synonyms": [
+        "top",
+        "higher",
+        "uppermost"
+      ],
+      "de": "obere"
+    },
+    "sample": {
+      "lemma": "sample",
+      "pos": "verb",
+      "definition": "to take measurements from part of something in order to study it",
+      "synonyms": [
+        "measure",
+        "test",
+        "survey"
+      ],
+      "de": "beproben, Proben nehmen"
+    },
+    "half": {
+      "lemma": "half",
+      "pos": "noun",
+      "definition": "one of two equal parts",
+      "synonyms": [
+        "fifty percent",
+        "fraction"
+      ],
+      "de": "die Hälfte"
+    },
+    "waters": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the water of a particular sea or area",
+      "synonyms": [
+        "seas",
+        "depths",
+        "layers"
+      ],
+      "de": "das Gewässer, das Wasser"
+    },
+    "beneath": {
+      "lemma": "beneath",
+      "pos": "preposition",
+      "definition": "under; below",
+      "synonyms": [
+        "under",
+        "below",
+        "underneath"
+      ],
+      "de": "unter, unterhalb"
+    },
+    "ice": {
+      "lemma": "ice",
+      "pos": "noun",
+      "definition": "water frozen into a solid",
+      "synonyms": [
+        "frozen water",
+        "frost"
+      ],
+      "de": "das Eis"
+    },
+    "readily": {
+      "lemma": "readily",
+      "pos": "adverb",
+      "definition": "easily; without difficulty",
+      "synonyms": [
+        "easily",
+        "freely",
+        "quickly"
+      ],
+      "de": "bereitwillig, leicht"
+    },
+    "acknowledges": {
+      "lemma": "acknowledge",
+      "pos": "verb",
+      "definition": "to admit or accept that something is true",
+      "synonyms": [
+        "admit",
+        "grant",
+        "recognize"
+      ],
+      "de": "anerkennen, einräumen"
+    },
+    "points": {
+      "lemma": "point",
+      "pos": "verb",
+      "definition": "to direct attention to something (point out = mention)",
+      "synonyms": [
+        "notes",
+        "indicates",
+        "shows"
+      ],
+      "de": "hinweisen (point out)"
+    },
+    "regions": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "an area of the world",
+      "synonyms": [
+        "area",
+        "zone",
+        "territory"
+      ],
+      "de": "die Region, das Gebiet"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "verb",
+      "definition": "to explain or be the reason for something (account for)",
+      "synonyms": [
+        "explain",
+        "justify",
+        "clarify"
+      ],
+      "de": "erklären (account for)"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "modest"
+      ],
+      "de": "klein"
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "noun",
+      "definition": "a part of something that is divided among several people",
+      "synonyms": [
+        "portion",
+        "part",
+        "cut"
+      ],
+      "de": "der Anteil"
+    },
+    "recent": {
+      "lemma": "recent",
+      "pos": "adjective",
+      "definition": "happening a short time ago",
+      "synonyms": [
+        "new",
+        "latest",
+        "current"
+      ],
+      "de": "neu, jüngst"
+    },
+    "leaving": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to not include something (leave out = omit)",
+      "synonyms": [
+        "omitting",
+        "dropping",
+        "cutting"
+      ],
+      "de": "weglassen (leave out)"
+    },
+    "barely": {
+      "lemma": "barely",
+      "pos": "adverb",
+      "definition": "only just; almost not",
+      "synonyms": [
+        "hardly",
+        "scarcely",
+        "only just"
+      ],
+      "de": "kaum"
+    },
+    "changes": {
+      "lemma": "change",
+      "pos": "verb",
+      "definition": "to make something different",
+      "synonyms": [
+        "alter",
+        "affect",
+        "shift"
+      ],
+      "de": "verändern"
+    },
+    "overall": {
+      "lemma": "overall",
+      "pos": "adjective",
+      "definition": "taking everything into account",
+      "synonyms": [
+        "general",
+        "total",
+        "complete"
+      ],
+      "de": "gesamt, insgesamt"
+    },
+    "estimate": {
+      "lemma": "estimate",
+      "pos": "noun",
+      "definition": "a calculated judgment of the size or amount of something",
+      "synonyms": [
+        "calculation",
+        "approximation",
+        "assessment"
+      ],
+      "de": "die Schätzung"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "therefore": {
+      "lemma": "therefore",
+      "pos": "adverb",
+      "definition": "for that reason; as a result",
+      "synonyms": [
+        "thus",
+        "consequently",
+        "hence"
+      ],
+      "de": "deshalb, daher"
+    },
+    "granted": {
+      "lemma": "granted",
+      "pos": "adverb",
+      "definition": "used to admit that something is true before making a contrasting point",
+      "synonyms": [
+        "admittedly",
+        "true",
+        "certainly"
+      ],
+      "de": "zugegeben"
+    },
+    "specifically": {
+      "lemma": "specifically",
+      "pos": "adverb",
+      "definition": "used to give a more exact detail of what was just said",
+      "synonyms": [
+        "in particular",
+        "namely",
+        "to be precise"
+      ],
+      "de": "genauer gesagt, konkret"
+    },
+    "argo": {
+      "lemma": "Argo",
+      "pos": "proper noun",
+      "definition": "the name of an international program of ocean floats",
+      "synonyms": [],
+      "de": "Argo"
+    },
+    "floats": {
+      "lemma": "float",
+      "pos": "noun",
+      "definition": "a device that stays in or on the water and drifts with it",
+      "synonyms": [
+        "buoy",
+        "drifter",
+        "floating device"
+      ],
+      "de": "der Treiber, die Messboje"
+    },
+    "robotic": {
+      "lemma": "robotic",
+      "pos": "adjective",
+      "definition": "working automatically, like a robot",
+      "synonyms": [
+        "automated",
+        "automatic",
+        "mechanical"
+      ],
+      "de": "robotisch, automatisch"
+    },
+    "sink": {
+      "lemma": "sink",
+      "pos": "verb",
+      "definition": "to go down below the surface of water",
+      "synonyms": [
+        "descend",
+        "go down",
+        "submerge"
+      ],
+      "de": "sinken"
+    },
+    "transmit": {
+      "lemma": "transmit",
+      "pos": "verb",
+      "definition": "to send information by radio or satellite",
+      "synonyms": [
+        "send",
+        "broadcast",
+        "relay"
+      ],
+      "de": "übertragen, senden"
+    },
+    "salinity": {
+      "lemma": "salinity",
+      "pos": "noun",
+      "definition": "how salty water is",
+      "synonyms": [
+        "saltiness",
+        "salt content",
+        "brininess"
+      ],
+      "de": "der Salzgehalt"
+    },
+    "readings": {
+      "lemma": "reading",
+      "pos": "noun",
+      "definition": "a number shown by a measuring instrument",
+      "synonyms": [
+        "measurement",
+        "value",
+        "record"
+      ],
+      "de": "der Messwert"
+    },
+    "oceanographers": {
+      "lemma": "oceanographer",
+      "pos": "noun",
+      "definition": "a scientist who studies the oceans",
+      "synonyms": [
+        "ocean scientist",
+        "marine scientist",
+        "hydrographer"
+      ],
+      "de": "der Ozeanograf"
+    },
+    "oceanographer": {
+      "lemma": "oceanographer",
+      "pos": "noun",
+      "definition": "a scientist who studies the oceans",
+      "synonyms": [
+        "ocean scientist",
+        "marine scientist",
+        "hydrographer"
+      ],
+      "de": "der Ozeanograf"
+    },
+    "kallberg": {
+      "lemma": "Kallberg",
+      "pos": "proper noun",
+      "definition": "family name of Ines Kallberg, the oceanographer in the text",
+      "synonyms": [],
+      "de": "Kallberg"
+    },
+    "network": {
+      "lemma": "network",
+      "pos": "noun",
+      "definition": "a large system of connected parts working together",
+      "synonyms": [
+        "system",
+        "array",
+        "web"
+      ],
+      "de": "das Netz, das Netzwerk"
+    },
+    "global": {
+      "lemma": "global",
+      "pos": "adjective",
+      "definition": "covering the whole world",
+      "synonyms": [
+        "worldwide",
+        "planetary",
+        "universal"
+      ],
+      "de": "global, weltweit"
+    },
+    "deepest": {
+      "lemma": "deep",
+      "pos": "adjective",
+      "definition": "going far down from the surface",
+      "synonyms": [
+        "bottommost",
+        "lowest",
+        "profound"
+      ],
+      "de": "tief"
+    },
+    "gaps": {
+      "lemma": "gap",
+      "pos": "noun",
+      "definition": "a missing part; something not covered",
+      "synonyms": [
+        "hole",
+        "blind spot",
+        "omission"
+      ],
+      "de": "die Lücke"
+    },
+    "gain": {
+      "lemma": "gain",
+      "pos": "noun",
+      "definition": "an increase in amount",
+      "synonyms": [
+        "increase",
+        "rise",
+        "growth"
+      ],
+      "de": "die Zunahme"
+    }
+  }
+}

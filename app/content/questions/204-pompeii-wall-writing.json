@@ -1,0 +1,827 @@
+{
+  "id": "q-pompeii-wall-writing",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Because the walls of Pompeii bear thousands of scratched graffiti, some historians have concluded that most of the city's residents could write. Epigrapher Livia Castagnoli observes that roughly a third of the graffiti reproduce one of a handful of lines by Virgil or Ovid, and that these copies, which cluster along the main streets, often repeat the same misspellings from wall to wall. The graffiti found inside private houses, though far fewer, are mostly greetings, tallies of debts, and notes of purchases, each worded differently and sharing no errors with the others. Castagnoli's findings thus suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "the sheer number of graffiti likely overstates literacy in Pompeii, since a third of them were copied from other walls by people who could not write.",
+    "B": "the scarce graffiti inside houses may be better evidence of everyday writing ability than the far more numerous copies along the streets.",
+    "C": "copies of lines by Virgil and Ovid were concentrated along Pompeii's main streets rather than scattered through its private houses.",
+    "D": "residents who could write probably used that skill mainly for practical matters, such as keeping track of debts and purchases."
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "Two details have to be combined. The street copies repeat the same lines with the same misspellings from wall to wall, which points to people copying what they saw rather than writing their own words. The house graffiti, \"though far fewer,\" are each worded differently and share no errors, so they look like independent writing. Few as they are, they therefore say more about ordinary writing ability than the many copies, which is B. B is cautious (\"may be\") and makes no claim about how many people could write.",
+  "why": {
+    "A": "The strongest trap. Its first half is reasonable, but the reason it gives goes too far: copying a line, even with its misspellings, still means forming letters, so nothing shows the copiers \"could not write.\"",
+    "C": "True according to the text (the copies \"cluster along the main streets\"), but it only repeats a detail; it draws no conclusion about what the graffiti reveal about writing, which is where the passage is heading.",
+    "D": "Not established. The house graffiti include greetings as well as debts and purchases, and the text says nothing about what most writers used writing for."
+  },
+  "glossary": {
+    "walls": {
+      "de": "die Wand, die Mauer",
+      "definition": "a vertical structure that forms the side of a building",
+      "lemma": "wall",
+      "pos": "noun",
+      "synonyms": [
+        "partition",
+        "barrier"
+      ]
+    },
+    "bear": {
+      "de": "tragen, aufweisen",
+      "definition": "to carry or show a mark or inscription",
+      "lemma": "bear",
+      "pos": "verb",
+      "synonyms": [
+        "carry",
+        "display",
+        "have"
+      ]
+    },
+    "thousands": {
+      "de": "das Tausend; Tausende",
+      "definition": "the number 1,000; \"thousands\" means a very large number",
+      "lemma": "thousand",
+      "pos": "noun",
+      "synonyms": [
+        "many",
+        "scores",
+        "multitudes"
+      ]
+    },
+    "historians": {
+      "de": "der Historiker, die Historikerin",
+      "definition": "a person who studies and writes about the past",
+      "lemma": "historian",
+      "pos": "noun",
+      "synonyms": [
+        "scholar",
+        "chronicler",
+        "researcher"
+      ]
+    },
+    "concluded": {
+      "de": "folgern, zu dem Schluss kommen",
+      "definition": "to decide that something is true after considering evidence",
+      "lemma": "conclude",
+      "pos": "verb",
+      "synonyms": [
+        "inferred",
+        "determined",
+        "judged"
+      ]
+    },
+    "literacy": {
+      "de": "die Lese- und Schreibfähigkeit, die Alphabetisierung",
+      "definition": "the ability to read and write",
+      "lemma": "literacy",
+      "pos": "noun",
+      "synonyms": [
+        "reading ability",
+        "education",
+        "learning"
+      ]
+    },
+    "city": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large town",
+      "synonyms": [
+        "town",
+        "municipality",
+        "metropolis"
+      ],
+      "de": "die Stadt"
+    },
+    "residents": {
+      "de": "der Bewohner, die Einwohnerin",
+      "definition": "a person who lives in a particular place",
+      "lemma": "resident",
+      "pos": "noun",
+      "synonyms": [
+        "inhabitant",
+        "local",
+        "dweller"
+      ]
+    },
+    "epigrapher": {
+      "de": "der Epigraphiker, die Epigraphikerin",
+      "definition": "a scholar who studies ancient inscriptions",
+      "lemma": "epigrapher",
+      "pos": "noun",
+      "synonyms": [
+        "inscription expert",
+        "paleographer"
+      ]
+    },
+    "livia": {
+      "lemma": "Livia",
+      "pos": "proper noun",
+      "definition": "first name of Livia Castagnoli, an epigrapher mentioned in the text",
+      "synonyms": [],
+      "de": "Livia (Vorname)"
+    },
+    "observes": {
+      "de": "bemerken, feststellen",
+      "definition": "to make a remark or point out",
+      "lemma": "observe",
+      "pos": "verb",
+      "synonyms": [
+        "remark",
+        "note",
+        "point out"
+      ]
+    },
+    "found": {
+      "de": "herausfinden, feststellen",
+      "definition": "to discover something through research",
+      "lemma": "find",
+      "pos": "verb",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ]
+    },
+    "roughly": {
+      "de": "ungefähr, etwa",
+      "definition": "approximately",
+      "lemma": "roughly",
+      "pos": "adverb",
+      "synonyms": [
+        "about",
+        "approximately",
+        "around"
+      ]
+    },
+    "lines": {
+      "de": "die Zeile, der Vers",
+      "definition": "a row of words in a poem",
+      "lemma": "line",
+      "pos": "noun",
+      "synonyms": [
+        "verse",
+        "row",
+        "stanza line"
+      ]
+    },
+    "findings": {
+      "de": "der Befund, das Ergebnis",
+      "definition": "something discovered as the result of research",
+      "lemma": "finding",
+      "pos": "noun",
+      "synonyms": [
+        "result",
+        "discovery",
+        "conclusion"
+      ]
+    },
+    "suggest": {
+      "de": "nahelegen, darauf hindeuten",
+      "definition": "to show or point to something without proving it",
+      "lemma": "suggest",
+      "pos": "verb",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ]
+    },
+    "choice": {
+      "de": "die Auswahl, die Antwortmöglichkeit",
+      "definition": "one of the possible answers you can pick",
+      "lemma": "choice",
+      "pos": "noun",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ]
+    },
+    "logically": {
+      "de": "logisch, folgerichtig",
+      "definition": "in a way that follows reasonably from what came before",
+      "lemma": "logically",
+      "pos": "adverb",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ]
+    },
+    "completes": {
+      "de": "vervollständigen, ergänzen",
+      "definition": "to add the missing part so that something is whole",
+      "lemma": "complete",
+      "pos": "verb",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ]
+    },
+    "text": {
+      "de": "der Text",
+      "definition": "a piece of writing that you read",
+      "lemma": "text",
+      "pos": "noun",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ]
+    },
+    "probably": {
+      "de": "wahrscheinlich",
+      "definition": "very likely",
+      "lemma": "probably",
+      "pos": "adverb",
+      "synonyms": [
+        "likely",
+        "presumably",
+        "most likely"
+      ]
+    },
+    "copied": {
+      "de": "abschreiben, kopieren",
+      "definition": "to write out again exactly",
+      "lemma": "copy",
+      "pos": "verb",
+      "synonyms": [
+        "transcribe",
+        "reproduce",
+        "duplicate"
+      ]
+    },
+    "pompeii": {
+      "lemma": "Pompeii",
+      "pos": "proper noun",
+      "definition": "an ancient Roman town buried by the eruption of Mount Vesuvius in 79 CE",
+      "synonyms": [],
+      "de": "Pompeji"
+    },
+    "castagnoli": {
+      "lemma": "Castagnoli",
+      "pos": "proper noun",
+      "definition": "family name of Livia Castagnoli, an epigrapher mentioned in the text",
+      "synonyms": [],
+      "de": "Castagnoli (Familienname)"
+    },
+    "scratched": {
+      "lemma": "scratched",
+      "pos": "adjective",
+      "definition": "cut into a surface with something sharp",
+      "synonyms": [
+        "incised",
+        "etched",
+        "scored"
+      ],
+      "de": "eingeritzt"
+    },
+    "graffiti": {
+      "lemma": "graffiti",
+      "pos": "noun",
+      "definition": "words or drawings scratched or painted on a wall",
+      "synonyms": [
+        "wall writing",
+        "scrawls",
+        "inscriptions"
+      ],
+      "de": "die Graffiti, die Wandkritzeleien"
+    },
+    "reproduce": {
+      "lemma": "reproduce",
+      "pos": "verb",
+      "definition": "to copy something",
+      "synonyms": [
+        "copy",
+        "duplicate",
+        "repeat"
+      ],
+      "de": "wiedergeben, kopieren"
+    },
+    "handful": {
+      "lemma": "handful",
+      "pos": "noun",
+      "definition": "a small number",
+      "synonyms": [
+        "few",
+        "small number",
+        "scattering"
+      ],
+      "de": "die Handvoll"
+    },
+    "virgil": {
+      "lemma": "Virgil",
+      "pos": "proper noun",
+      "definition": "Roman poet (70–19 BCE), author of the Aeneid",
+      "synonyms": [],
+      "de": "Vergil (römischer Dichter)"
+    },
+    "ovid": {
+      "lemma": "Ovid",
+      "pos": "proper noun",
+      "definition": "Roman poet (43 BCE–17/18 CE), author of the Metamorphoses",
+      "synonyms": [],
+      "de": "Ovid (römischer Dichter)"
+    },
+    "misspellings": {
+      "lemma": "misspelling",
+      "pos": "noun",
+      "definition": "a word spelled wrongly",
+      "synonyms": [
+        "spelling error",
+        "typo",
+        "mistake"
+      ],
+      "de": "der Rechtschreibfehler"
+    },
+    "number": {
+      "de": "die Anzahl, die Zahl",
+      "definition": "an amount or total counted",
+      "lemma": "number",
+      "pos": "noun",
+      "synonyms": [
+        "count",
+        "quantity",
+        "total"
+      ]
+    },
+    "likely": {
+      "de": "wahrscheinlich",
+      "definition": "probably",
+      "lemma": "likely",
+      "pos": "adverb",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ]
+    },
+    "write": {
+      "de": "schreiben",
+      "definition": "to put words on a surface",
+      "lemma": "write",
+      "pos": "verb",
+      "synonyms": [
+        "pen",
+        "inscribe",
+        "compose"
+      ]
+    },
+    "overstates": {
+      "lemma": "overstate",
+      "pos": "verb",
+      "definition": "to make something seem larger than it is",
+      "synonyms": [
+        "exaggerate",
+        "inflate",
+        "overestimate"
+      ],
+      "de": "übertreiben, überschätzen"
+    },
+    "copies": {
+      "lemma": "copy",
+      "pos": "noun",
+      "definition": "something written out again to match an original",
+      "synonyms": [
+        "reproduction",
+        "duplicate",
+        "transcription"
+      ],
+      "de": "die Abschrift, die Kopie"
+    },
+    "main": {
+      "de": "Haupt-, wichtigste",
+      "definition": "most important",
+      "lemma": "main",
+      "pos": "adjective",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ]
+    },
+    "streets": {
+      "de": "die Straße",
+      "definition": "a public road in a town",
+      "lemma": "street",
+      "pos": "noun",
+      "synonyms": [
+        "road",
+        "avenue",
+        "lane"
+      ]
+    },
+    "repeat": {
+      "lemma": "repeat",
+      "pos": "verb",
+      "definition": "to do or say again",
+      "synonyms": [
+        "reproduce",
+        "duplicate",
+        "echo"
+      ],
+      "de": "wiederholen"
+    },
+    "wall": {
+      "de": "die Wand, die Mauer",
+      "definition": "a vertical structure that forms the side of a building",
+      "lemma": "wall",
+      "pos": "noun",
+      "synonyms": [
+        "façade",
+        "partition",
+        "side"
+      ]
+    },
+    "inside": {
+      "de": "in, innerhalb",
+      "definition": "in the interior of",
+      "lemma": "inside",
+      "pos": "preposition",
+      "synonyms": [
+        "within",
+        "in"
+      ]
+    },
+    "private": {
+      "de": "privat",
+      "definition": "between individual people, not involving the public",
+      "lemma": "private",
+      "pos": "adjective",
+      "synonyms": [
+        "personal",
+        "individual",
+        "nonpublic"
+      ]
+    },
+    "houses": {
+      "de": "das Haus",
+      "definition": "a building where people live",
+      "lemma": "house",
+      "pos": "noun",
+      "synonyms": [
+        "home",
+        "dwelling",
+        "residence"
+      ]
+    },
+    "far": {
+      "de": "weit, viel",
+      "definition": "by a large amount; much",
+      "lemma": "far",
+      "pos": "adverb",
+      "synonyms": [
+        "much",
+        "considerably",
+        "a great deal"
+      ]
+    },
+    "fewer": {
+      "de": "weniger",
+      "definition": "a smaller number of",
+      "lemma": "few",
+      "pos": "adjective",
+      "synonyms": [
+        "less",
+        "not as many"
+      ]
+    },
+    "mostly": {
+      "de": "hauptsächlich, meist",
+      "definition": "mainly; most of the time",
+      "lemma": "mostly",
+      "pos": "adverb",
+      "synonyms": [
+        "mainly",
+        "largely",
+        "chiefly"
+      ]
+    },
+    "debts": {
+      "de": "die Schuld",
+      "definition": "something owed to someone",
+      "lemma": "debt",
+      "pos": "noun",
+      "synonyms": [
+        "obligation",
+        "liability",
+        "dues"
+      ]
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short written record",
+      "synonyms": [
+        "memo",
+        "jotting",
+        "record"
+      ],
+      "de": "die Notiz"
+    },
+    "purchases": {
+      "de": "der Kauf",
+      "definition": "an act of buying something",
+      "lemma": "purchase",
+      "pos": "noun",
+      "synonyms": [
+        "buy",
+        "acquisition",
+        "sale"
+      ]
+    },
+    "differently": {
+      "de": "anders, unterschiedlich",
+      "definition": "in a way that is not the same",
+      "lemma": "differently",
+      "pos": "adverb",
+      "synonyms": [
+        "otherwise",
+        "in another way",
+        "variously"
+      ]
+    },
+    "sharing": {
+      "de": "teilen, gemeinsam haben",
+      "definition": "to have something in common with another",
+      "lemma": "share",
+      "pos": "verb",
+      "synonyms": [
+        "have in common",
+        "match",
+        "overlap"
+      ]
+    },
+    "errors": {
+      "de": "der Fehler, der Irrtum",
+      "definition": "a mistake",
+      "lemma": "error",
+      "pos": "noun",
+      "synonyms": [
+        "mistakes",
+        "inaccuracies",
+        "faults"
+      ]
+    },
+    "others": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "definition": "the other ones of a group",
+      "synonyms": [
+        "the rest",
+        "the remainder"
+      ],
+      "de": "die anderen"
+    },
+    "sheer": {
+      "de": "schier, bloß, rein",
+      "definition": "pure and complete, with nothing else added",
+      "lemma": "sheer",
+      "pos": "adjective",
+      "synonyms": [
+        "pure",
+        "mere",
+        "absolute"
+      ]
+    },
+    "people": {
+      "de": "die Menschen, die Leute",
+      "definition": "persons; human beings",
+      "lemma": "people",
+      "pos": "noun",
+      "synonyms": [
+        "persons",
+        "inhabitants",
+        "population"
+      ]
+    },
+    "scarce": {
+      "de": "selten, knapp",
+      "definition": "present only in small numbers or amounts",
+      "lemma": "scarce",
+      "pos": "adjective",
+      "synonyms": [
+        "rare",
+        "sparse",
+        "few",
+        "lacking"
+      ]
+    },
+    "better": {
+      "de": "besser",
+      "definition": "more successfully or suitably",
+      "lemma": "well",
+      "pos": "adverb",
+      "synonyms": [
+        "more fully",
+        "more suitably"
+      ]
+    },
+    "evidence": {
+      "de": "der Beweis, die Belege",
+      "definition": "facts or signs that show whether something is true",
+      "lemma": "evidence",
+      "pos": "noun",
+      "synonyms": [
+        "proof",
+        "support",
+        "data"
+      ]
+    },
+    "everyday": {
+      "de": "alltäglich, Alltags-",
+      "definition": "ordinary and daily",
+      "lemma": "everyday",
+      "pos": "adjective",
+      "synonyms": [
+        "daily",
+        "ordinary",
+        "routine"
+      ]
+    },
+    "writing": {
+      "lemma": "writing",
+      "pos": "noun",
+      "definition": "the activity or skill of writing",
+      "synonyms": [
+        "penmanship",
+        "composition",
+        "script"
+      ],
+      "de": "das Schreiben"
+    },
+    "ability": {
+      "de": "die Fähigkeit",
+      "definition": "the power or skill to do something",
+      "lemma": "ability",
+      "pos": "noun",
+      "synonyms": [
+        "capacity",
+        "capability",
+        "skill"
+      ]
+    },
+    "numerous": {
+      "de": "zahlreich",
+      "definition": "existing in large numbers; very many",
+      "lemma": "numerous",
+      "pos": "adjective",
+      "synonyms": [
+        "many",
+        "plentiful",
+        "countless"
+      ]
+    },
+    "concentrated": {
+      "de": "konzentriert",
+      "definition": "to gather in one place or group",
+      "lemma": "concentrate",
+      "pos": "verb",
+      "synonyms": [
+        "focused",
+        "centered",
+        "clustered"
+      ]
+    },
+    "scattered": {
+      "de": "verstreut",
+      "definition": "spread far apart",
+      "lemma": "scattered",
+      "pos": "adjective",
+      "synonyms": [
+        "dispersed",
+        "spread out",
+        "sparse"
+      ]
+    },
+    "used": {
+      "de": "benutzen, verwenden",
+      "definition": "to employ something for a purpose",
+      "lemma": "use",
+      "pos": "verb",
+      "synonyms": [
+        "employed",
+        "utilized",
+        "applied"
+      ]
+    },
+    "skill": {
+      "de": "das Können",
+      "definition": "the ability to do something well",
+      "lemma": "skill",
+      "pos": "noun",
+      "synonyms": [
+        "ability",
+        "talent",
+        "expertise"
+      ]
+    },
+    "mainly": {
+      "de": "hauptsächlich",
+      "definition": "mostly; more than anything else",
+      "lemma": "mainly",
+      "pos": "adverb",
+      "synonyms": [
+        "mostly",
+        "chiefly",
+        "primarily"
+      ]
+    },
+    "matters": {
+      "lemma": "matter",
+      "pos": "noun",
+      "definition": "a subject or affair to be dealt with",
+      "synonyms": [
+        "affair",
+        "business",
+        "concern"
+      ],
+      "de": "die Angelegenheit"
+    },
+    "keeping": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "\"keep track of\": to keep a record of",
+      "synonyms": [
+        "record",
+        "monitor",
+        "log"
+      ],
+      "de": "festhalten (\"keep track of\")"
+    },
+    "track": {
+      "lemma": "track",
+      "pos": "noun",
+      "definition": "\"keep track of\": to keep a record of something",
+      "synonyms": [
+        "record",
+        "account",
+        "tally"
+      ],
+      "de": "die Übersicht (\"keep track of\")"
+    },
+    "cluster": {
+      "lemma": "cluster",
+      "pos": "verb",
+      "definition": "to gather closely together in one area",
+      "synonyms": [
+        "bunch",
+        "gather",
+        "concentrate"
+      ],
+      "de": "sich häufen, sich ballen"
+    },
+    "greetings": {
+      "lemma": "greeting",
+      "pos": "noun",
+      "definition": "a friendly message to someone",
+      "synonyms": [
+        "salutation",
+        "hello",
+        "good wishes"
+      ],
+      "de": "der Gruß"
+    },
+    "tallies": {
+      "lemma": "tally",
+      "pos": "noun",
+      "definition": "a running record of amounts, such as money owed",
+      "synonyms": [
+        "count",
+        "reckoning",
+        "record"
+      ],
+      "de": "die Strichliste, die Aufstellung"
+    },
+    "worded": {
+      "lemma": "word",
+      "pos": "verb",
+      "definition": "to express in particular words",
+      "synonyms": [
+        "phrase",
+        "express",
+        "put"
+      ],
+      "de": "formulieren"
+    },
+    "practical": {
+      "lemma": "practical",
+      "pos": "adjective",
+      "definition": "concerned with everyday needs rather than ideas",
+      "synonyms": [
+        "everyday",
+        "useful",
+        "down-to-earth"
+      ],
+      "de": "praktisch"
+    }
+  }
+}

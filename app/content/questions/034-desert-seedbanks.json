@@ -1,0 +1,776 @@
+{
+  "id": "q-desert-seedbanks",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "blocks": [
+    {
+      "text": "In the Sonoran Desert, many annual plants leave a portion of each year's seeds dormant in the soil rather than germinating all of them after the first heavy rain. Over a decade of tracking, botanist Rafael Cuevas found that this restraint carried a price: species that germinated nearly all their seeds produced the most new seeds whenever rains continued through the season. When early rains gave way to drought, however, those same species lost almost an entire generation, while species that held seeds back saw their numbers dip only slightly. Across the full decade, populations of the more cautious species varied the least."
+    }
+  ],
+  "question": "Which choice best states the main idea of the text?",
+  "choices": {
+    "A": "Desert annuals that germinate all their seeds at once outproduce more cautious species in most years.",
+    "B": "Over a decade, species that held seeds back produced more new seeds in total than species that did not.",
+    "C": "Holding seeds in reserve gives up some gains in favorable years but steadies these plants' numbers against erratic rain.",
+    "D": "Drought is the main factor limiting how many seeds annual plants in the Sonoran Desert produce over a decade."
+  },
+  "answer": "C",
+  "explanation": "The text has three parts that must be combined: dormancy \"carried a price\" (all-out germinators did best in wet seasons), it protected the cautious species when drought followed early rain, and over the decade their populations \"varied the least.\" Choice C puts the cost and the benefit together in its own words.",
+  "why": {
+    "A": "Drops a condition. The all-out germinators did best \"whenever rains continued through the season,\" not in most years; the text never says how often that happened.",
+    "B": "Confuses stability with total output. Varying the least is not the same as producing more seeds overall, which the text never measures.",
+    "D": "True in the world, not the point of the text. Drought appears as one condition; the passage is about how two germination strategies cope with it, not about ranking limiting factors."
+  },
+  "glossary": {
+    "sonoran": {
+      "lemma": "Sonoran",
+      "pos": "proper noun",
+      "definition": "of the Sonoran Desert, a desert in the southwestern United States and northwestern Mexico",
+      "synonyms": [],
+      "de": "Sonora- (Sonora-Wüste)"
+    },
+    "desert": {
+      "lemma": "desert",
+      "pos": "noun",
+      "definition": "a dry area with very little rain",
+      "synonyms": [
+        "wasteland",
+        "arid land",
+        "wilderness"
+      ],
+      "de": "die Wüste"
+    },
+    "annual": {
+      "lemma": "annual",
+      "pos": "adjective",
+      "definition": "(of a plant) living for only one year or growing season",
+      "synonyms": [
+        "one-season",
+        "yearly"
+      ],
+      "de": "einjährig"
+    },
+    "plants": {
+      "lemma": "plant",
+      "pos": "noun",
+      "definition": "a living thing that grows in the ground, such as a flower or tree",
+      "synonyms": [
+        "flora",
+        "vegetation",
+        "herbs"
+      ],
+      "de": "die Pflanze"
+    },
+    "leave": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to let something stay where it is or as it is",
+      "synonyms": [
+        "abandon",
+        "let remain",
+        "drop"
+      ],
+      "de": "(übrig) lassen"
+    },
+    "portion": {
+      "lemma": "portion",
+      "pos": "noun",
+      "definition": "a part of a whole",
+      "synonyms": [
+        "part",
+        "share",
+        "fraction"
+      ],
+      "de": "der Teil, der Anteil"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelvemonth",
+        "season"
+      ],
+      "de": "das Jahr"
+    },
+    "seeds": {
+      "lemma": "seed",
+      "pos": "noun",
+      "definition": "the small hard part of a plant from which a new plant grows",
+      "synonyms": [
+        "grains",
+        "kernels",
+        "pips"
+      ],
+      "de": "der Samen"
+    },
+    "dormant": {
+      "lemma": "dormant",
+      "pos": "adjective",
+      "definition": "alive but not active or growing for a time",
+      "synonyms": [
+        "inactive",
+        "resting",
+        "latent"
+      ],
+      "de": "ruhend, schlafend"
+    },
+    "soil": {
+      "lemma": "soil",
+      "pos": "noun",
+      "definition": "the top layer of earth in which plants grow",
+      "synonyms": [
+        "earth",
+        "ground",
+        "dirt"
+      ],
+      "de": "der Boden, die Erde"
+    },
+    "germinating": {
+      "lemma": "germinate",
+      "pos": "verb",
+      "definition": "(of a seed) to begin to grow",
+      "synonyms": [
+        "sprouting",
+        "budding",
+        "shooting"
+      ],
+      "de": "keimen lassen"
+    },
+    "heavy": {
+      "lemma": "heavy",
+      "pos": "adjective",
+      "definition": "large in amount or force ('heavy rain')",
+      "synonyms": [
+        "intense",
+        "substantial",
+        "torrential"
+      ],
+      "de": "stark, heftig"
+    },
+    "rain": {
+      "lemma": "rain",
+      "pos": "noun",
+      "definition": "water that falls from clouds",
+      "synonyms": [
+        "rainfall",
+        "shower",
+        "downpour"
+      ],
+      "de": "der Regen"
+    },
+    "decade": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "decennium"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "tracking": {
+      "lemma": "tracking",
+      "pos": "noun",
+      "definition": "following and recording something over time",
+      "synonyms": [
+        "monitoring",
+        "following",
+        "observation"
+      ],
+      "de": "die Beobachtung, die Verfolgung"
+    },
+    "botanist": {
+      "lemma": "botanist",
+      "pos": "noun",
+      "definition": "a scientist who studies plants",
+      "synonyms": [
+        "plant scientist",
+        "plant biologist"
+      ],
+      "de": "der Botaniker, die Botanikerin"
+    },
+    "rafael": {
+      "lemma": "Rafael",
+      "pos": "proper noun",
+      "definition": "first name of Rafael Cuevas, a botanist mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Botanikers"
+    },
+    "cuevas": {
+      "lemma": "Cuevas",
+      "pos": "proper noun",
+      "definition": "surname of Rafael Cuevas, a botanist mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Botanikers"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "restraint": {
+      "lemma": "restraint",
+      "pos": "noun",
+      "definition": "holding back from doing something",
+      "synonyms": [
+        "self-control",
+        "moderation",
+        "holding back"
+      ],
+      "de": "die Zurückhaltung"
+    },
+    "carried": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to involve or bring with it ('carry a price')",
+      "synonyms": [
+        "involved",
+        "entailed",
+        "bore"
+      ],
+      "de": "mit sich bringen"
+    },
+    "price": {
+      "lemma": "price",
+      "pos": "noun",
+      "definition": "a cost or disadvantage that comes with something",
+      "synonyms": [
+        "cost",
+        "penalty",
+        "drawback"
+      ],
+      "de": "der Preis"
+    },
+    "species": {
+      "lemma": "species",
+      "pos": "noun",
+      "definition": "a group of living things of the same kind that can breed with each other",
+      "synonyms": [
+        "kind",
+        "type",
+        "variety"
+      ],
+      "de": "die Art, die Spezies"
+    },
+    "germinated": {
+      "lemma": "germinate",
+      "pos": "verb",
+      "definition": "(of a seed) to begin to grow",
+      "synonyms": [
+        "sprouted",
+        "budded",
+        "shot"
+      ],
+      "de": "keimen"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost",
+      "synonyms": [
+        "almost",
+        "virtually",
+        "practically"
+      ],
+      "de": "fast, beinahe"
+    },
+    "produced": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to cause or bring about",
+      "synonyms": [
+        "caused",
+        "created",
+        "generated"
+      ],
+      "de": "hervorrufen, erzeugen"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "recently made or appeared",
+      "synonyms": [
+        "novel",
+        "fresh",
+        "recent"
+      ],
+      "de": "neu"
+    },
+    "whenever": {
+      "lemma": "whenever",
+      "pos": "conjunction",
+      "definition": "at any time that",
+      "synonyms": [
+        "every time",
+        "each time",
+        "any time"
+      ],
+      "de": "immer wenn"
+    },
+    "rains": {
+      "lemma": "rain",
+      "pos": "noun",
+      "definition": "a period of rain ('the rains' = the rainy season)",
+      "synonyms": [
+        "showers",
+        "downpours",
+        "rainfall"
+      ],
+      "de": "der Regen, die Regenfälle"
+    },
+    "continued": {
+      "lemma": "continue",
+      "pos": "verb",
+      "definition": "to keep going without stopping",
+      "synonyms": [
+        "persisted",
+        "lasted",
+        "went on"
+      ],
+      "de": "andauern"
+    },
+    "season": {
+      "lemma": "season",
+      "pos": "noun",
+      "definition": "a part of the year, such as the growing or breeding season",
+      "synonyms": [
+        "period",
+        "time",
+        "spell"
+      ],
+      "de": "die Jahreszeit, die Saison"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "happening near the beginning of a period",
+      "synonyms": [
+        "first",
+        "initial",
+        "opening"
+      ],
+      "de": "früh"
+    },
+    "gave": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "'give way to' = to be replaced by",
+      "synonyms": [
+        "yielded",
+        "made way"
+      ],
+      "de": "weichen ('give way to')"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "a manner or method of doing something",
+      "synonyms": [
+        "manner",
+        "fashion",
+        "method"
+      ],
+      "de": "die Art, die Weise"
+    },
+    "drought": {
+      "lemma": "drought",
+      "pos": "noun",
+      "definition": "a long period with little or no rain",
+      "synonyms": [
+        "dry spell",
+        "aridity",
+        "dryness"
+      ],
+      "de": "die Dürre, die Trockenheit"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a contrasting statement",
+      "synonyms": [
+        "but",
+        "nevertheless",
+        "yet"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "lost": {
+      "lemma": "lose",
+      "pos": "verb",
+      "definition": "to stop having something",
+      "synonyms": [
+        "forfeited",
+        "were deprived of",
+        "sacrificed"
+      ],
+      "de": "verlieren"
+    },
+    "entire": {
+      "lemma": "entire",
+      "pos": "adjective",
+      "definition": "whole; complete",
+      "synonyms": [
+        "whole",
+        "complete",
+        "full"
+      ],
+      "de": "ganz"
+    },
+    "generation": {
+      "lemma": "generation",
+      "pos": "noun",
+      "definition": "all the offspring produced in one cycle of reproduction",
+      "synonyms": [
+        "cohort",
+        "brood",
+        "crop"
+      ],
+      "de": "die Generation"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "'hold back' = to keep in reserve",
+      "synonyms": [
+        "kept",
+        "retained",
+        "reserved"
+      ],
+      "de": "zurückhalten ('hold back')"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adverb",
+      "definition": "in reserve; not used ('hold back')",
+      "synonyms": [
+        "in reserve",
+        "aside"
+      ],
+      "de": "zurück"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "definition": "to experience something happen",
+      "synonyms": [
+        "experienced",
+        "underwent",
+        "witnessed"
+      ],
+      "de": "erleben, sehen"
+    },
+    "numbers": {
+      "lemma": "number",
+      "pos": "noun",
+      "definition": "an amount or total counted",
+      "synonyms": [
+        "counts",
+        "quantities",
+        "totals"
+      ],
+      "de": "die Anzahl, die Zahl"
+    },
+    "dip": {
+      "lemma": "dip",
+      "pos": "verb",
+      "definition": "to fall slightly and briefly",
+      "synonyms": [
+        "drop",
+        "decline",
+        "sink"
+      ],
+      "de": "leicht sinken"
+    },
+    "slightly": {
+      "lemma": "slightly",
+      "pos": "adverb",
+      "definition": "a little",
+      "synonyms": [
+        "a little",
+        "somewhat",
+        "marginally"
+      ],
+      "de": "leicht, etwas"
+    },
+    "full": {
+      "lemma": "full",
+      "pos": "adjective",
+      "definition": "complete; whole",
+      "synonyms": [
+        "complete",
+        "entire",
+        "whole"
+      ],
+      "de": "ganz, voll"
+    },
+    "populations": {
+      "lemma": "population",
+      "pos": "noun",
+      "definition": "a group of animals of one species living in a particular area",
+      "synonyms": [
+        "groups",
+        "communities",
+        "colonies"
+      ],
+      "de": "die Population, der Bestand"
+    },
+    "cautious": {
+      "lemma": "cautious",
+      "pos": "adjective",
+      "definition": "careful to avoid risk",
+      "synonyms": [
+        "careful",
+        "prudent",
+        "conservative"
+      ],
+      "de": "vorsichtig"
+    },
+    "varied": {
+      "lemma": "vary",
+      "pos": "verb",
+      "definition": "to change or be different",
+      "synonyms": [
+        "fluctuated",
+        "changed",
+        "shifted"
+      ],
+      "de": "schwanken"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "best": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "most successfully or accurately (best = in the most suitable way)",
+      "synonyms": [
+        "most accurately",
+        "most fully",
+        "most suitably"
+      ],
+      "de": "am besten"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to say or express something clearly",
+      "synonyms": [
+        "expresses",
+        "declares",
+        "puts"
+      ],
+      "de": "angeben, darlegen"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or point that a text expresses",
+      "synonyms": [
+        "point",
+        "thought",
+        "notion"
+      ],
+      "de": "die Idee, der Gedanke"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "annuals": {
+      "lemma": "annual",
+      "pos": "noun",
+      "definition": "a plant that lives for only one year or growing season",
+      "synonyms": [
+        "one-season plants",
+        "yearly plants"
+      ],
+      "de": "die einjährige Pflanze"
+    },
+    "germinate": {
+      "lemma": "germinate",
+      "pos": "verb",
+      "definition": "(of a seed) to begin to grow",
+      "synonyms": [
+        "sprout",
+        "bud",
+        "shoot"
+      ],
+      "de": "keimen"
+    },
+    "outproduce": {
+      "lemma": "outproduce",
+      "pos": "verb",
+      "definition": "to produce more than someone else",
+      "synonyms": [
+        "outyield",
+        "surpass",
+        "exceed"
+      ],
+      "de": "mehr produzieren als"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelvemonths",
+        "seasons"
+      ],
+      "de": "das Jahr"
+    },
+    "total": {
+      "lemma": "total",
+      "pos": "adjective",
+      "definition": "complete; counting everything",
+      "synonyms": [
+        "overall",
+        "entire",
+        "whole"
+      ],
+      "de": "gesamt, Gesamt-"
+    },
+    "holding": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to keep something ('hold in reserve' = keep for later)",
+      "synonyms": [
+        "keeping",
+        "retaining",
+        "storing"
+      ],
+      "de": "halten, zurückhalten"
+    },
+    "reserve": {
+      "lemma": "reserve",
+      "pos": "noun",
+      "definition": "a supply kept for later use ('in reserve' = kept back for later)",
+      "synonyms": [
+        "store",
+        "stock",
+        "backup"
+      ],
+      "de": "die Reserve, der Vorrat"
+    },
+    "gives": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "'give up' = to lose or sacrifice",
+      "synonyms": [
+        "sacrifices",
+        "surrenders",
+        "forgoes"
+      ],
+      "de": "aufgeben ('give up')"
+    },
+    "gains": {
+      "lemma": "gain",
+      "pos": "noun",
+      "definition": "an increase or benefit",
+      "synonyms": [
+        "benefits",
+        "profits",
+        "advantages"
+      ],
+      "de": "der Gewinn, der Zuwachs"
+    },
+    "favorable": {
+      "lemma": "favorable",
+      "pos": "adjective",
+      "definition": "good for success; helpful",
+      "synonyms": [
+        "good",
+        "beneficial",
+        "advantageous"
+      ],
+      "de": "günstig"
+    },
+    "steadies": {
+      "lemma": "steady",
+      "pos": "verb",
+      "definition": "to make more stable",
+      "synonyms": [
+        "stabilizes",
+        "evens out",
+        "balances"
+      ],
+      "de": "stabilisieren"
+    },
+    "erratic": {
+      "lemma": "erratic",
+      "pos": "adjective",
+      "definition": "not regular or predictable",
+      "synonyms": [
+        "irregular",
+        "unpredictable",
+        "inconsistent"
+      ],
+      "de": "unregelmäßig, sprunghaft"
+    },
+    "factor": {
+      "lemma": "factor",
+      "pos": "noun",
+      "definition": "one of the things that cause or influence a result",
+      "synonyms": [
+        "element",
+        "cause",
+        "influence"
+      ],
+      "de": "der Faktor"
+    },
+    "limiting": {
+      "lemma": "limit",
+      "pos": "verb",
+      "definition": "to keep something from increasing beyond a certain level",
+      "synonyms": [
+        "restricting",
+        "capping",
+        "constraining"
+      ],
+      "de": "begrenzen"
+    },
+    "produce": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to make or create something",
+      "synonyms": [
+        "make",
+        "create",
+        "generate"
+      ],
+      "de": "erzeugen, hervorbringen"
+    }
+  }
+}

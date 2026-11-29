@@ -1,0 +1,299 @@
+{
+  "id": "q-kallio-criteria",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "Mirja Kallio's requirement that a borrowed sound change appear first among a community's most mobile members, such as its traders and log drivers, is one of the few tests that ______ by dialectologists outside Finland since she first published it in 2011."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "has been adopted",
+    "B": "was adopted",
+    "C": "were adopted",
+    "D": "have been adopted"
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "The relative pronoun \"that\" refers to \"tests,\" not to \"one\": of the few tests that have been adopted, Kallio's requirement is one. So the verb in the \"that\" clause must be plural. \"Since she first published it in 2011\" describes a span running up to the present, which calls for the present perfect. Only \"have been adopted\" is both plural and present perfect.",
+  "why": {
+    "A": "Right tense for \"since ... 2011,\" but singular: it agrees with \"one\" (or with \"requirement\" and the singular \"it\"), while \"that\" refers to the plural \"tests.\"",
+    "B": "Singular, and the simple past cannot go with \"since she first published it,\" which needs the present perfect.",
+    "C": "Plural, so it agrees with \"tests,\" but the simple past clashes with \"since ... 2011,\" a span reaching to the present that needs \"have been adopted.\""
+  },
+  "glossary": {
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "mirja": {
+      "lemma": "Mirja",
+      "pos": "proper noun",
+      "definition": "a Finnish woman's first name",
+      "synonyms": [],
+      "de": "Mirja"
+    },
+    "kallio": {
+      "lemma": "Kallio",
+      "pos": "proper noun",
+      "definition": "a Finnish family name",
+      "synonyms": [],
+      "de": "Kallio"
+    },
+    "borrowed": {
+      "lemma": "borrowed",
+      "pos": "adjective",
+      "definition": "taken over from another language or dialect",
+      "synonyms": [
+        "adopted",
+        "imported",
+        "loaned"
+      ],
+      "de": "entlehnt"
+    },
+    "requirement": {
+      "lemma": "requirement",
+      "pos": "noun",
+      "definition": "a condition that must be met",
+      "synonyms": [
+        "condition",
+        "stipulation",
+        "prerequisite"
+      ],
+      "de": "die Bedingung, die Anforderung"
+    },
+    "appear": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to show up or begin to be seen",
+      "synonyms": [
+        "emerge",
+        "arise",
+        "surface"
+      ],
+      "de": "auftreten, erscheinen"
+    },
+    "community": {
+      "lemma": "community",
+      "pos": "noun",
+      "definition": "a group of people living in the same place",
+      "synonyms": [
+        "population",
+        "society",
+        "group"
+      ],
+      "de": "die Gemeinschaft"
+    },
+    "mobile": {
+      "lemma": "mobile",
+      "pos": "adjective",
+      "definition": "moving or traveling a lot from place to place",
+      "synonyms": [
+        "roving",
+        "traveling",
+        "itinerant"
+      ],
+      "de": "mobil"
+    },
+    "members": {
+      "lemma": "member",
+      "pos": "noun",
+      "definition": "a person who belongs to a group",
+      "synonyms": [
+        "participant",
+        "constituent",
+        "fellow"
+      ],
+      "de": "das Mitglied"
+    },
+    "log": {
+      "lemma": "log",
+      "pos": "noun",
+      "definition": "a cut tree trunk (\"log drivers\" = men who floated logs down rivers)",
+      "synonyms": [
+        "timber",
+        "trunk",
+        "lumber"
+      ],
+      "de": "der Baumstamm"
+    },
+    "drivers": {
+      "lemma": "driver",
+      "pos": "noun",
+      "definition": "a worker who moves something along, here logs down a river",
+      "synonyms": [
+        "handler",
+        "floater",
+        "herder"
+      ],
+      "de": "der Flößer (log driver)"
+    },
+    "traders": {
+      "lemma": "trader",
+      "pos": "noun",
+      "definition": "a person who buys and sells goods",
+      "synonyms": [
+        "merchant",
+        "dealer",
+        "peddler"
+      ],
+      "de": "der Händler"
+    },
+    "tests": {
+      "lemma": "test",
+      "pos": "noun",
+      "definition": "a way of checking or deciding something",
+      "synonyms": [
+        "criterion",
+        "check",
+        "measure"
+      ],
+      "de": "der Test, das Kriterium"
+    },
+    "dialectologists": {
+      "lemma": "dialectologist",
+      "pos": "noun",
+      "definition": "a scholar who studies dialects",
+      "synonyms": [
+        "linguist",
+        "sociolinguist",
+        "language researcher"
+      ],
+      "de": "der Dialektologe"
+    },
+    "published": {
+      "lemma": "publish",
+      "pos": "verb",
+      "definition": "to make research available to the public in print",
+      "synonyms": [
+        "issue",
+        "print",
+        "release"
+      ],
+      "de": "veröffentlichen"
+    },
+    "sound": {
+      "lemma": "sound",
+      "pos": "noun",
+      "definition": "a sound in speech (\"sound change\" = a change in how a sound is pronounced)",
+      "synonyms": [
+        "phone",
+        "speech sound",
+        "noise"
+      ],
+      "de": "der Laut"
+    },
+    "adopted": {
+      "lemma": "adopt",
+      "pos": "verb",
+      "definition": "to begin to use a method that someone else devised",
+      "synonyms": [
+        "take up",
+        "embrace",
+        "accept"
+      ],
+      "de": "übernehmen"
+    },
+    "finland": {
+      "lemma": "Finland",
+      "pos": "proper noun",
+      "definition": "a country in northern Europe",
+      "synonyms": [],
+      "de": "Finnland"
+    },
+    "change": {
+      "lemma": "change",
+      "pos": "noun",
+      "definition": "(\"sound change\") a shift in how a sound is pronounced",
+      "synonyms": [
+        "shift",
+        "alteration",
+        "development"
+      ],
+      "de": "die Veränderung, der Wandel"
+    },
+    "outside": {
+      "lemma": "outside",
+      "pos": "preposition",
+      "definition": "not in; beyond the borders of",
+      "synonyms": [
+        "beyond",
+        "outwith",
+        "away from"
+      ],
+      "de": "außerhalb"
+    }
+  }
+}

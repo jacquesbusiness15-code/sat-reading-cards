@@ -1,0 +1,984 @@
+{
+  "id": "q-hot-iron-ordeal",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "In early-thirteenth-century Hungary, a person accused of a crime could be sent to the ordeal of hot iron: if the hand that had carried the glowing iron was found to be healing cleanly three days later, the accused was declared innocent. The Várad Register, which records hundreds of such cases, shows that most of those who carried the iron were cleared. Some historians explain this by self-selection: guilty defendants, fearing that God would expose them, settled with their accusers beforehand, leaving mainly the innocent to face the iron. Legal historian Ferenc Hadady, however, separates cases in which defendants chose the ordeal from those in which judges imposed it without allowing a settlement (which, the Register indicates, they did by a fixed rotation of the court's calendar rather than case by case), and finds that the two groups were cleared at nearly the same rate. Hadady's analysis thus suggests that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "judges may have imposed the ordeal mostly on defendants whose guilt they doubted, keeping the clearance rate high.",
+    "B": "the share of defendants cleared would likely have been about as high even if none of them had been able to settle.",
+    "C": "guilty defendants who feared exposure may well have settled with their accusers before the ordeal, as some historians hold.",
+    "D": "the clerics who inspected the hand may have judged more leniently when a judge, not the defendant, had chosen the ordeal."
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "In the cases where judges imposed the ordeal, no defendant could settle, so no guilty person could withdraw; yet those defendants were cleared \"at nearly the same rate\" as those who chose the iron. And because judges imposed it \"by a fixed rotation of the court's calendar rather than case by case\", that group was not hand-picked. So the clearance rate did not depend on defendants' being able to avoid the iron, which is what B says.",
+  "why": {
+    "A": "The strongest trap: it offers a natural rival explanation for the imposed group's high clearance rate. But the parenthesis says judges imposed the ordeal by a fixed rotation of the calendar, not case by case, so they could not have chosen doubtful cases.",
+    "C": "This is the self-selection view that Hadady's analysis is set against. His finding does not show that guilty defendants settled; it shows that settling cannot account for the clearance rate.",
+    "D": "If clerics had been more lenient in imposed cases, those defendants would have been cleared more often than the rest, but the two groups were cleared at nearly the same rate."
+  },
+  "glossary": {
+    "early-thirteenth-century": {
+      "lemma": "early-thirteenth-century",
+      "pos": "adjective",
+      "definition": "from the first years of the 1200s",
+      "synonyms": [
+        "early 1200s",
+        "early medieval"
+      ],
+      "de": "aus dem frühen 13. Jahrhundert"
+    },
+    "hungary": {
+      "lemma": "Hungary",
+      "pos": "proper noun",
+      "definition": "a country in central Europe",
+      "synonyms": [],
+      "de": "Ungarn"
+    },
+    "person": {
+      "lemma": "person",
+      "pos": "noun",
+      "definition": "a human being",
+      "synonyms": [
+        "individual",
+        "human",
+        "someone"
+      ],
+      "de": "die Person"
+    },
+    "accused": {
+      "lemma": "accused",
+      "pos": "adjective",
+      "definition": "charged with doing something wrong",
+      "synonyms": [
+        "charged",
+        "indicted",
+        "suspected"
+      ],
+      "de": "angeklagt, beschuldigt"
+    },
+    "crime": {
+      "lemma": "crime",
+      "pos": "noun",
+      "definition": "an act that is against the law",
+      "synonyms": [
+        "offense",
+        "felony",
+        "wrongdoing"
+      ],
+      "de": "das Verbrechen"
+    },
+    "sent": {
+      "lemma": "send",
+      "pos": "verb",
+      "definition": "to order someone to go somewhere or undergo something",
+      "synonyms": [
+        "ordered",
+        "dispatched",
+        "committed"
+      ],
+      "de": "schicken"
+    },
+    "ordeal": {
+      "lemma": "ordeal",
+      "pos": "noun",
+      "definition": "a medieval test of guilt or innocence in which the accused faced a painful trial, such as carrying hot iron, and the outcome was taken as God's judgment",
+      "synonyms": [
+        "trial by ordeal",
+        "judicial test",
+        "divine judgment"
+      ],
+      "de": "das Gottesurteil, das Ordal"
+    },
+    "hot": {
+      "lemma": "hot",
+      "pos": "adjective",
+      "definition": "having a high temperature",
+      "synonyms": [
+        "heated",
+        "burning",
+        "scorching"
+      ],
+      "de": "heiß"
+    },
+    "iron": {
+      "lemma": "iron",
+      "pos": "noun",
+      "definition": "a piece of the hard metal iron",
+      "synonyms": [
+        "metal bar",
+        "ingot",
+        "rod"
+      ],
+      "de": "das Eisen"
+    },
+    "hand": {
+      "lemma": "hand",
+      "pos": "noun",
+      "definition": "the part of the arm below the wrist",
+      "synonyms": [
+        "palm",
+        "fist",
+        "paw"
+      ],
+      "de": "die Hand"
+    },
+    "carried": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to hold something while moving it",
+      "synonyms": [
+        "held",
+        "bore",
+        "transported"
+      ],
+      "de": "tragen"
+    },
+    "glowing": {
+      "lemma": "glowing",
+      "pos": "adjective",
+      "definition": "so hot that it gives off light",
+      "synonyms": [
+        "red-hot",
+        "incandescent",
+        "burning"
+      ],
+      "de": "glühend"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to learn something through study or research",
+      "synonyms": [
+        "discovered",
+        "determined",
+        "established"
+      ],
+      "de": "herausfinden"
+    },
+    "healing": {
+      "lemma": "heal",
+      "pos": "verb",
+      "definition": "(of a wound) to become healthy again",
+      "synonyms": [
+        "mending",
+        "recovering",
+        "closing"
+      ],
+      "de": "heilen"
+    },
+    "cleanly": {
+      "lemma": "cleanly",
+      "pos": "adverb",
+      "definition": "without infection or festering",
+      "synonyms": [
+        "properly",
+        "neatly",
+        "without infection"
+      ],
+      "de": "sauber, ohne Entzündung"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period of 24 hours",
+      "synonyms": [
+        "twenty-four hours",
+        "dates"
+      ],
+      "de": "der Tag"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "after some time",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "then"
+      ],
+      "de": "später"
+    },
+    "declared": {
+      "lemma": "declare",
+      "pos": "verb",
+      "definition": "to announce officially",
+      "synonyms": [
+        "pronounced",
+        "proclaimed",
+        "ruled"
+      ],
+      "de": "erklären, für ... erklären"
+    },
+    "innocent": {
+      "lemma": "innocent",
+      "pos": "adjective",
+      "definition": "not guilty of a crime",
+      "synonyms": [
+        "guiltless",
+        "blameless",
+        "not guilty"
+      ],
+      "de": "unschuldig"
+    },
+    "várad": {
+      "lemma": "Várad",
+      "pos": "proper noun",
+      "definition": "a town in medieval Hungary, now Oradea in Romania; the \"Várad Register\" records ordeals held there",
+      "synonyms": [],
+      "de": "Várad (Großwardein)"
+    },
+    "register": {
+      "lemma": "register",
+      "pos": "noun",
+      "definition": "an official written list or record",
+      "synonyms": [
+        "record",
+        "roll",
+        "ledger"
+      ],
+      "de": "das Register, das Verzeichnis"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "a written account kept as evidence of what happened",
+      "synonyms": [
+        "documents",
+        "registers",
+        "files"
+      ],
+      "de": "die Aufzeichnung, die Akte"
+    },
+    "hundreds": {
+      "lemma": "hundred",
+      "pos": "noun",
+      "definition": "\"hundreds\" = several hundred",
+      "synonyms": [
+        "scores",
+        "many",
+        "multitudes"
+      ],
+      "de": "Hunderte"
+    },
+    "cases": {
+      "lemma": "case",
+      "pos": "noun",
+      "definition": "a matter dealt with by a court",
+      "synonyms": [
+        "lawsuits",
+        "proceedings",
+        "trials"
+      ],
+      "de": "der Fall, der Rechtsfall"
+    },
+    "shows": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to make clear; to prove",
+      "synonyms": [
+        "demonstrates",
+        "reveals",
+        "indicates"
+      ],
+      "de": "zeigen"
+    },
+    "cleared": {
+      "lemma": "clear",
+      "pos": "verb",
+      "definition": "to declare someone not guilty",
+      "synonyms": [
+        "acquitted",
+        "exonerated",
+        "absolved"
+      ],
+      "de": "freisprechen, entlasten"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "chroniclers",
+        "scholars of the past",
+        "annalists"
+      ],
+      "de": "der Historiker"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give the reason for something",
+      "synonyms": [
+        "account for",
+        "clarify",
+        "interpret"
+      ],
+      "de": "erklären"
+    },
+    "self-selection": {
+      "lemma": "self-selection",
+      "pos": "noun",
+      "definition": "a process in which people sort themselves into a group by their own choices, so the group is not random",
+      "synonyms": [
+        "self-sorting",
+        "voluntary selection",
+        "selection bias"
+      ],
+      "de": "die Selbstselektion"
+    },
+    "guilty": {
+      "lemma": "guilty",
+      "pos": "adjective",
+      "definition": "having done a crime",
+      "synonyms": [
+        "culpable",
+        "to blame",
+        "at fault"
+      ],
+      "de": "schuldig"
+    },
+    "defendants": {
+      "lemma": "defendant",
+      "pos": "noun",
+      "definition": "a person accused of a crime in a court",
+      "synonyms": [
+        "accused",
+        "suspects",
+        "respondents"
+      ],
+      "de": "der Angeklagte"
+    },
+    "fearing": {
+      "lemma": "fear",
+      "pos": "verb",
+      "definition": "to be afraid of something",
+      "synonyms": [
+        "dreading",
+        "afraid",
+        "worried"
+      ],
+      "de": "fürchten"
+    },
+    "god": {
+      "lemma": "God",
+      "pos": "proper noun",
+      "definition": "the supreme being in Christianity and other religions",
+      "synonyms": [],
+      "de": "Gott"
+    },
+    "expose": {
+      "lemma": "expose",
+      "pos": "verb",
+      "definition": "to reveal someone's guilt or wrongdoing",
+      "synonyms": [
+        "unmask",
+        "reveal",
+        "uncover"
+      ],
+      "de": "entlarven, bloßstellen"
+    },
+    "settled": {
+      "lemma": "settle",
+      "pos": "verb",
+      "definition": "to end a dispute by agreement",
+      "synonyms": [
+        "reconciled",
+        "came to terms",
+        "compromised"
+      ],
+      "de": "sich einigen, beilegen"
+    },
+    "accusers": {
+      "lemma": "accuser",
+      "pos": "noun",
+      "definition": "a person who says that someone has done wrong",
+      "synonyms": [
+        "plaintiffs",
+        "complainants",
+        "prosecutors"
+      ],
+      "de": "der Ankläger"
+    },
+    "beforehand": {
+      "lemma": "beforehand",
+      "pos": "adverb",
+      "definition": "before something happens",
+      "synonyms": [
+        "in advance",
+        "earlier",
+        "ahead of time"
+      ],
+      "de": "vorher, im Voraus"
+    },
+    "leaving": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to cause something to remain",
+      "synonyms": [
+        "letting remain",
+        "keeping",
+        "sparing"
+      ],
+      "de": "übrig lassen"
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "adverb",
+      "definition": "mostly; more than anything else",
+      "synonyms": [
+        "mostly",
+        "chiefly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "face": {
+      "lemma": "face",
+      "pos": "verb",
+      "definition": "to have to deal with something difficult or dangerous",
+      "synonyms": [
+        "confront",
+        "meet",
+        "encounter"
+      ],
+      "de": "sich stellen, gegenüberstehen"
+    },
+    "legal": {
+      "lemma": "legal",
+      "pos": "adjective",
+      "definition": "having to do with the law",
+      "synonyms": [
+        "juridical",
+        "judicial",
+        "law-related"
+      ],
+      "de": "rechtlich, Rechts-"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "chronicler",
+        "scholar of the past",
+        "annalist"
+      ],
+      "de": "der Historiker"
+    },
+    "ferenc": {
+      "lemma": "Ferenc",
+      "pos": "proper noun",
+      "definition": "first name of the legal historian in the text",
+      "synonyms": [],
+      "de": "Ferenc (Vorname)"
+    },
+    "hadady": {
+      "lemma": "Hadady",
+      "pos": "proper noun",
+      "definition": "family name of the legal historian in the text",
+      "synonyms": [],
+      "de": "Hadady (Nachname)"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to bring in a point that contrasts with what came before",
+      "synonyms": [
+        "nevertheless",
+        "yet",
+        "still"
+      ],
+      "de": "jedoch"
+    },
+    "separates": {
+      "lemma": "separate",
+      "pos": "verb",
+      "definition": "to divide things into groups",
+      "synonyms": [
+        "divides",
+        "sorts",
+        "distinguishes"
+      ],
+      "de": "trennen, unterscheiden"
+    },
+    "chose": {
+      "lemma": "choose",
+      "pos": "verb",
+      "definition": "to pick one thing out of several",
+      "synonyms": [
+        "picked",
+        "selected",
+        "opted for"
+      ],
+      "de": "wählen"
+    },
+    "judges": {
+      "lemma": "judge",
+      "pos": "noun",
+      "definition": "a public official who decides cases in a court of law",
+      "synonyms": [
+        "justices",
+        "magistrates",
+        "adjudicators"
+      ],
+      "de": "der Richter"
+    },
+    "imposed": {
+      "lemma": "impose",
+      "pos": "verb",
+      "definition": "to force something on someone",
+      "synonyms": [
+        "enforced",
+        "ordered",
+        "inflicted"
+      ],
+      "de": "auferlegen, anordnen"
+    },
+    "allowing": {
+      "lemma": "allow",
+      "pos": "verb",
+      "definition": "to let something happen",
+      "synonyms": [
+        "permitting",
+        "letting",
+        "granting"
+      ],
+      "de": "erlauben, zulassen"
+    },
+    "settlement": {
+      "lemma": "settlement",
+      "pos": "noun",
+      "definition": "an agreement that ends a dispute",
+      "synonyms": [
+        "agreement",
+        "resolution",
+        "accord"
+      ],
+      "de": "der Vergleich, die Einigung"
+    },
+    "finds": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to learn something through study or research",
+      "synonyms": [
+        "discovers",
+        "determines",
+        "establishes"
+      ],
+      "de": "herausfinden"
+    },
+    "groups": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of things put together",
+      "synonyms": [
+        "sets",
+        "categories",
+        "classes"
+      ],
+      "de": "die Gruppe"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost",
+      "synonyms": [
+        "almost",
+        "close to",
+        "practically"
+      ],
+      "de": "fast, beinahe"
+    },
+    "rate": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "how often something happens, measured against a total",
+      "synonyms": [
+        "frequency",
+        "proportion",
+        "ratio"
+      ],
+      "de": "die Rate, die Quote"
+    },
+    "analysis": {
+      "lemma": "analysis",
+      "pos": "noun",
+      "definition": "a careful study of something by examining its parts",
+      "synonyms": [
+        "examination",
+        "study",
+        "evaluation"
+      ],
+      "de": "die Analyse"
+    },
+    "suggests": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to point to something without proving it",
+      "synonyms": [
+        "indicates",
+        "implies",
+        "hints"
+      ],
+      "de": "nahelegen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers to pick from",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahlmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows correct reasoning",
+      "synonyms": [
+        "rationally",
+        "reasonably",
+        "coherently"
+      ],
+      "de": "logisch"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "settle": {
+      "lemma": "settle",
+      "pos": "verb",
+      "definition": "to end a dispute by agreement",
+      "synonyms": [
+        "reconcile",
+        "come to terms",
+        "compromise"
+      ],
+      "de": "sich einigen, beilegen"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "clerics": {
+      "lemma": "cleric",
+      "pos": "noun",
+      "definition": "a priest or other member of the clergy",
+      "synonyms": [
+        "priests",
+        "clergymen",
+        "churchmen"
+      ],
+      "de": "der Geistliche"
+    },
+    "inspected": {
+      "lemma": "inspect",
+      "pos": "verb",
+      "definition": "to look at something closely to judge it",
+      "synonyms": [
+        "examined",
+        "checked",
+        "scrutinized"
+      ],
+      "de": "untersuchen, begutachten"
+    },
+    "indicates": {
+      "lemma": "indicate",
+      "pos": "verb",
+      "definition": "to show or point to something",
+      "synonyms": [
+        "shows",
+        "suggests",
+        "reveals"
+      ],
+      "de": "anzeigen, darauf hinweisen"
+    },
+    "fixed": {
+      "lemma": "fixed",
+      "pos": "adjective",
+      "definition": "set in advance and not changed",
+      "synonyms": [
+        "set",
+        "regular",
+        "predetermined"
+      ],
+      "de": "fest"
+    },
+    "rotation": {
+      "lemma": "rotation",
+      "pos": "noun",
+      "definition": "a system in which things are done in a regular turn or order",
+      "synonyms": [
+        "cycle",
+        "turn",
+        "schedule"
+      ],
+      "de": "der Turnus, der Wechsel"
+    },
+    "court": {
+      "lemma": "court",
+      "pos": "noun",
+      "definition": "the place or body where legal cases are judged",
+      "synonyms": [
+        "tribunal",
+        "bench",
+        "law court"
+      ],
+      "de": "das Gericht"
+    },
+    "calendar": {
+      "lemma": "calendar",
+      "pos": "noun",
+      "definition": "the schedule of cases that a court will hear",
+      "synonyms": [
+        "schedule",
+        "docket",
+        "timetable"
+      ],
+      "de": "der Terminkalender, die Sitzungsordnung"
+    },
+    "case": {
+      "lemma": "case",
+      "pos": "noun",
+      "definition": "a matter dealt with by a court; \"case by case\" = one at a time, each judged separately",
+      "synonyms": [
+        "matter",
+        "suit",
+        "instance"
+      ],
+      "de": "der Fall"
+    },
+    "mostly": {
+      "lemma": "mostly",
+      "pos": "adverb",
+      "definition": "mainly",
+      "synonyms": [
+        "mainly",
+        "chiefly",
+        "largely"
+      ],
+      "de": "meistens, hauptsächlich"
+    },
+    "guilt": {
+      "lemma": "guilt",
+      "pos": "noun",
+      "definition": "the fact of having done a crime",
+      "synonyms": [
+        "culpability",
+        "blame",
+        "wrongdoing"
+      ],
+      "de": "die Schuld"
+    },
+    "doubted": {
+      "lemma": "doubt",
+      "pos": "verb",
+      "definition": "to feel unsure that something is true",
+      "synonyms": [
+        "questioned",
+        "mistrusted",
+        "were unsure of"
+      ],
+      "de": "bezweifeln"
+    },
+    "keeping": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to cause something to stay in a certain state",
+      "synonyms": [
+        "holding",
+        "maintaining",
+        "leaving"
+      ],
+      "de": "halten"
+    },
+    "clearance": {
+      "lemma": "clearance",
+      "pos": "noun",
+      "definition": "the act of declaring someone not guilty",
+      "synonyms": [
+        "acquittal",
+        "exoneration",
+        "absolution"
+      ],
+      "de": "der Freispruch, die Entlastung"
+    },
+    "high": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "large in amount or level",
+      "synonyms": [
+        "great",
+        "elevated",
+        "considerable"
+      ],
+      "de": "hoch"
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "noun",
+      "definition": "a part of a whole; proportion",
+      "synonyms": [
+        "proportion",
+        "percentage",
+        "portion"
+      ],
+      "de": "der Anteil"
+    },
+    "none": {
+      "lemma": "none",
+      "pos": "pronoun",
+      "definition": "not one",
+      "synonyms": [
+        "not one",
+        "no one",
+        "nobody"
+      ],
+      "de": "keiner"
+    },
+    "able": {
+      "lemma": "able",
+      "pos": "adjective",
+      "definition": "having the chance or power to do something",
+      "synonyms": [
+        "free",
+        "permitted",
+        "in a position"
+      ],
+      "de": "fähig, in der Lage"
+    },
+    "feared": {
+      "lemma": "fear",
+      "pos": "verb",
+      "definition": "to be afraid of something",
+      "synonyms": [
+        "dreaded",
+        "were afraid of",
+        "worried about"
+      ],
+      "de": "fürchten"
+    },
+    "exposure": {
+      "lemma": "exposure",
+      "pos": "noun",
+      "definition": "the revealing of someone's guilt or wrongdoing",
+      "synonyms": [
+        "unmasking",
+        "discovery",
+        "detection"
+      ],
+      "de": "die Entlarvung, die Bloßstellung"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "in \"may well\": quite possibly",
+      "synonyms": [
+        "quite possibly",
+        "very likely",
+        "indeed"
+      ],
+      "de": "durchaus (may well)"
+    },
+    "hold": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to believe or claim",
+      "synonyms": [
+        "maintain",
+        "believe",
+        "argue"
+      ],
+      "de": "meinen, behaupten"
+    },
+    "judged": {
+      "lemma": "judge",
+      "pos": "verb",
+      "definition": "to form an official opinion about someone",
+      "synonyms": [
+        "assessed",
+        "ruled",
+        "evaluated"
+      ],
+      "de": "urteilen"
+    },
+    "leniently": {
+      "lemma": "leniently",
+      "pos": "adverb",
+      "definition": "in a mild, forgiving way",
+      "synonyms": [
+        "mildly",
+        "mercifully",
+        "indulgently"
+      ],
+      "de": "nachsichtig, milde"
+    },
+    "judge": {
+      "lemma": "judge",
+      "pos": "noun",
+      "definition": "a public official who decides cases in a court of law",
+      "synonyms": [
+        "justice",
+        "magistrate",
+        "adjudicator"
+      ],
+      "de": "der Richter"
+    },
+    "defendant": {
+      "lemma": "defendant",
+      "pos": "noun",
+      "definition": "a person accused of a crime in a court",
+      "synonyms": [
+        "accused",
+        "suspect",
+        "respondent"
+      ],
+      "de": "der Angeklagte"
+    },
+    "chosen": {
+      "lemma": "choose",
+      "pos": "verb",
+      "definition": "to pick one thing out of several",
+      "synonyms": [
+        "picked",
+        "selected",
+        "opted for"
+      ],
+      "de": "wählen"
+    }
+  }
+}

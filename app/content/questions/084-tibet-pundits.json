@@ -1,0 +1,975 @@
+{
+  "id": "q-tibet-pundits",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "blocks": [
+    {
+      "text": "Because British officers were barred from Tibet, the Survey of India began in the mid-nineteenth century to train men from Himalayan villages to map the region secretly. Disguised as traders or pilgrims, these surveyors, known as pundits, measured distances by counting their paces on rosaries of 100 beads rather than the customary 108 and hid their notes inside prayer wheels. Their observations reached the public through reports written by the British officers who supervised them, in which the pundits appeared only under code names. Historian Rohan Mehta argues that the resulting maps of Tibet, long admired as triumphs of imperial science, rested on field techniques that the pundits themselves refined, a debt the published reports seldom acknowledged."
+    }
+  ],
+  "question": "Which choice best states the main idea of the text?",
+  "choices": {
+    "A": "The celebrated maps of Tibet owed more to the pundits' own improvements to their field methods than the Survey's published accounts tended to admit.",
+    "B": "To escape detection in Tibet, the Survey of India adapted religious objects such as rosaries and prayer wheels for use as surveying instruments.",
+    "C": "Officers of the Survey of India used code names in their reports chiefly to protect the pundits from being identified in Tibet.",
+    "D": "The Survey's published reports misrepresented the maps of Tibet by attributing to British officers techniques that the pundits had invented."
+  },
+  "answer": "A",
+  "explanation": "The text builds to Mehta's argument: the admired maps \"rested on field techniques that the pundits themselves refined,\" a debt the reports \"seldom acknowledged.\" Choice A says the same thing cautiously: the maps owed more to the pundits than the accounts admitted.",
+  "why": {
+    "B": "A true detail, not the main idea. The rosaries and prayer wheels show how the pundits worked; the text's point is about whose work the maps rested on.",
+    "C": "True-in-the-world trap. The text mentions code names but never explains why they were used; its concern is credit, not safety.",
+    "D": "Close paraphrase that overstates. The pundits \"refined\" the techniques rather than inventing them, and the reports failed to acknowledge the debt; the text never says they credited the officers with the techniques."
+  },
+  "glossary": {
+    "british": {
+      "lemma": "British",
+      "pos": "proper noun",
+      "definition": "from Britain",
+      "synonyms": [
+        "of Britain",
+        "English"
+      ],
+      "de": "britisch"
+    },
+    "officers": {
+      "lemma": "officer",
+      "pos": "noun",
+      "definition": "people holding positions of authority, here in the colonial survey or army",
+      "synonyms": [
+        "officials",
+        "commanders",
+        "supervisors"
+      ],
+      "de": "der Offizier"
+    },
+    "barred": {
+      "lemma": "bar",
+      "pos": "verb",
+      "definition": "to forbid someone from entering",
+      "synonyms": [
+        "banned",
+        "excluded",
+        "prohibited"
+      ],
+      "de": "ausgeschlossen"
+    },
+    "tibet": {
+      "lemma": "Tibet",
+      "pos": "proper noun",
+      "definition": "a high region north of the Himalayas",
+      "synonyms": [],
+      "de": "Tibet"
+    },
+    "survey": {
+      "lemma": "survey",
+      "pos": "noun",
+      "definition": "an organization that measures and maps land; here, the Survey of India",
+      "synonyms": [
+        "mapping agency",
+        "surveying department"
+      ],
+      "de": "die Landesvermessung"
+    },
+    "india": {
+      "lemma": "India",
+      "pos": "proper noun",
+      "definition": "a country in South Asia, then under British rule",
+      "synonyms": [],
+      "de": "Indien"
+    },
+    "began": {
+      "lemma": "begin",
+      "pos": "verb",
+      "definition": "to start",
+      "synonyms": [
+        "started",
+        "commenced",
+        "initiated"
+      ],
+      "de": "begann"
+    },
+    "mid-nineteenth": {
+      "lemma": "mid-nineteenth",
+      "pos": "adjective",
+      "definition": "around the middle of the nineteenth (century)",
+      "synonyms": [
+        "mid-1800s"
+      ],
+      "de": "Mitte des neunzehnten"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "era"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "train": {
+      "lemma": "train",
+      "pos": "verb",
+      "definition": "to teach a skill through practice",
+      "synonyms": [
+        "instruct",
+        "teach",
+        "coach"
+      ],
+      "de": "ausbilden"
+    },
+    "men": {
+      "lemma": "man",
+      "pos": "noun",
+      "definition": "adult males",
+      "synonyms": [
+        "males",
+        "individuals"
+      ],
+      "de": "die Männer"
+    },
+    "himalayan": {
+      "lemma": "Himalayan",
+      "pos": "proper noun",
+      "definition": "belonging to the Himalayas, the mountain range between India and Tibet",
+      "synonyms": [],
+      "de": "Himalaya-"
+    },
+    "villages": {
+      "lemma": "village",
+      "pos": "noun",
+      "definition": "small rural settlements",
+      "synonyms": [
+        "hamlets",
+        "settlements"
+      ],
+      "de": "das Dorf"
+    },
+    "map": {
+      "lemma": "map",
+      "pos": "verb",
+      "definition": "to make a map of an area",
+      "synonyms": [
+        "chart",
+        "survey",
+        "plot"
+      ],
+      "de": "kartieren"
+    },
+    "region": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "an area of land",
+      "synonyms": [
+        "area",
+        "territory",
+        "zone"
+      ],
+      "de": "die Region"
+    },
+    "secretly": {
+      "lemma": "secretly",
+      "pos": "adverb",
+      "definition": "without others knowing",
+      "synonyms": [
+        "covertly",
+        "clandestinely",
+        "in secret"
+      ],
+      "de": "heimlich"
+    },
+    "disguised": {
+      "lemma": "disguise",
+      "pos": "verb",
+      "definition": "to change one's appearance to avoid being recognized",
+      "synonyms": [
+        "camouflaged",
+        "masked",
+        "dressed up"
+      ],
+      "de": "verkleidet"
+    },
+    "traders": {
+      "lemma": "trader",
+      "pos": "noun",
+      "definition": "people who buy and sell goods",
+      "synonyms": [
+        "merchants",
+        "dealers"
+      ],
+      "de": "der Händler"
+    },
+    "pilgrims": {
+      "lemma": "pilgrim",
+      "pos": "noun",
+      "definition": "people who travel to a holy place for religious reasons",
+      "synonyms": [
+        "devotees",
+        "worshippers",
+        "wayfarers"
+      ],
+      "de": "der Pilger"
+    },
+    "surveyors": {
+      "lemma": "surveyor",
+      "pos": "noun",
+      "definition": "people who measure land to make maps",
+      "synonyms": [
+        "mappers",
+        "cartographers",
+        "measurers"
+      ],
+      "de": "der Landvermesser"
+    },
+    "known": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "to be called by a name",
+      "synonyms": [
+        "called",
+        "named",
+        "referred to"
+      ],
+      "de": "bekannt"
+    },
+    "pundits": {
+      "lemma": "pundit",
+      "pos": "noun",
+      "definition": "here, Indian surveyors trained to map Tibet secretly; originally, learned men",
+      "synonyms": [
+        "native surveyors",
+        "explorers",
+        "learned men"
+      ],
+      "de": "der Pandit, indischer Geheimvermesser"
+    },
+    "measured": {
+      "lemma": "measure",
+      "pos": "verb",
+      "definition": "to find the size or length of something",
+      "synonyms": [
+        "gauged",
+        "calculated",
+        "determined"
+      ],
+      "de": "maßen"
+    },
+    "distances": {
+      "lemma": "distance",
+      "pos": "noun",
+      "definition": "amounts of space between two places",
+      "synonyms": [
+        "lengths",
+        "spans",
+        "intervals"
+      ],
+      "de": "die Entfernung"
+    },
+    "counting": {
+      "lemma": "count",
+      "pos": "verb",
+      "definition": "to find the number of something by adding one at a time",
+      "synonyms": [
+        "tallying",
+        "numbering",
+        "reckoning"
+      ],
+      "de": "zählen"
+    },
+    "paces": {
+      "lemma": "pace",
+      "pos": "noun",
+      "definition": "single steps taken in walking",
+      "synonyms": [
+        "steps",
+        "strides"
+      ],
+      "de": "der Schritt"
+    },
+    "rosaries": {
+      "lemma": "rosary",
+      "pos": "noun",
+      "definition": "strings of prayer beads",
+      "synonyms": [
+        "prayer beads",
+        "prayer strings"
+      ],
+      "de": "die Gebetskette"
+    },
+    "beads": {
+      "lemma": "bead",
+      "pos": "noun",
+      "definition": "small balls threaded on a string",
+      "synonyms": [
+        "balls",
+        "pearls"
+      ],
+      "de": "die Perle"
+    },
+    "customary": {
+      "lemma": "customary",
+      "pos": "adjective",
+      "definition": "usual according to custom",
+      "synonyms": [
+        "usual",
+        "traditional",
+        "standard"
+      ],
+      "de": "üblich"
+    },
+    "hid": {
+      "lemma": "hide",
+      "pos": "verb",
+      "definition": "to put out of sight",
+      "synonyms": [
+        "concealed",
+        "stashed",
+        "secreted"
+      ],
+      "de": "versteckten"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "short written records of observations",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "inside": {
+      "lemma": "inside",
+      "pos": "preposition",
+      "definition": "in the interior of",
+      "synonyms": [
+        "within",
+        "in"
+      ],
+      "de": "in, innerhalb"
+    },
+    "prayer": {
+      "lemma": "prayer",
+      "pos": "noun",
+      "definition": "words spoken to a god; here, used like an adjective",
+      "synonyms": [
+        "devotion",
+        "worship"
+      ],
+      "de": "das Gebet, Gebets-"
+    },
+    "wheels": {
+      "lemma": "wheel",
+      "pos": "noun",
+      "definition": "round objects that turn; prayer wheels are spinning cylinders holding written prayers",
+      "synonyms": [
+        "cylinders",
+        "drums",
+        "rollers"
+      ],
+      "de": "das Rad"
+    },
+    "observations": {
+      "lemma": "observation",
+      "pos": "noun",
+      "definition": "facts noted by watching or measuring",
+      "synonyms": [
+        "measurements",
+        "findings",
+        "notes"
+      ],
+      "de": "die Beobachtung"
+    },
+    "reached": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at; to get to",
+      "synonyms": [
+        "got to",
+        "came to",
+        "arrived at"
+      ],
+      "de": "erreichten"
+    },
+    "public": {
+      "lemma": "public",
+      "pos": "noun",
+      "definition": "people in general",
+      "synonyms": [
+        "people",
+        "community",
+        "society"
+      ],
+      "de": "die Öffentlichkeit"
+    },
+    "reports": {
+      "lemma": "report",
+      "pos": "noun",
+      "definition": "official written accounts",
+      "synonyms": [
+        "accounts",
+        "statements",
+        "papers"
+      ],
+      "de": "der Bericht"
+    },
+    "written": {
+      "lemma": "write",
+      "pos": "verb",
+      "definition": "to put into writing",
+      "synonyms": [
+        "composed",
+        "authored",
+        "penned"
+      ],
+      "de": "geschrieben"
+    },
+    "supervised": {
+      "lemma": "supervise",
+      "pos": "verb",
+      "definition": "to watch over and direct someone's work",
+      "synonyms": [
+        "oversaw",
+        "directed",
+        "managed"
+      ],
+      "de": "beaufsichtigten"
+    },
+    "appeared": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to be shown or mentioned",
+      "synonyms": [
+        "featured",
+        "were mentioned",
+        "showed up"
+      ],
+      "de": "erschienen"
+    },
+    "code": {
+      "lemma": "code",
+      "pos": "noun",
+      "definition": "a system of secret words or symbols",
+      "synonyms": [
+        "cipher",
+        "secret term"
+      ],
+      "de": "der Code, der Deckname"
+    },
+    "names": {
+      "lemma": "name",
+      "pos": "noun",
+      "definition": "words by which people are known",
+      "synonyms": [
+        "labels",
+        "titles",
+        "designations"
+      ],
+      "de": "der Name"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "an expert who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "rohan": {
+      "lemma": "Rohan",
+      "pos": "proper noun",
+      "definition": "first name of the historian in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Historikers"
+    },
+    "mehta": {
+      "lemma": "Mehta",
+      "pos": "proper noun",
+      "definition": "family name of the historian in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Historikers"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to claim something and give reasons for it",
+      "synonyms": [
+        "contends",
+        "maintains",
+        "asserts"
+      ],
+      "de": "argumentiert"
+    },
+    "resulting": {
+      "lemma": "resulting",
+      "pos": "adjective",
+      "definition": "produced as a result",
+      "synonyms": [
+        "ensuing",
+        "consequent",
+        "derived"
+      ],
+      "de": "daraus entstanden"
+    },
+    "maps": {
+      "lemma": "map",
+      "pos": "noun",
+      "definition": "drawings of an area showing its features",
+      "synonyms": [
+        "charts",
+        "plans"
+      ],
+      "de": "die Karte"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "for ages",
+        "over many years"
+      ],
+      "de": "lange"
+    },
+    "admired": {
+      "lemma": "admire",
+      "pos": "verb",
+      "definition": "to regard with respect and approval",
+      "synonyms": [
+        "praised",
+        "respected",
+        "esteemed"
+      ],
+      "de": "bewundert"
+    },
+    "triumphs": {
+      "lemma": "triumph",
+      "pos": "noun",
+      "definition": "great achievements",
+      "synonyms": [
+        "achievements",
+        "successes",
+        "feats"
+      ],
+      "de": "der Triumph"
+    },
+    "imperial": {
+      "lemma": "imperial",
+      "pos": "adjective",
+      "definition": "relating to an empire",
+      "synonyms": [
+        "colonial",
+        "of empire"
+      ],
+      "de": "imperial, kolonial"
+    },
+    "science": {
+      "lemma": "science",
+      "pos": "noun",
+      "definition": "systematic study of the natural world through observation and measurement",
+      "synonyms": [
+        "knowledge",
+        "scholarship",
+        "research"
+      ],
+      "de": "die Wissenschaft"
+    },
+    "rested": {
+      "lemma": "rest",
+      "pos": "verb",
+      "definition": "to depend on",
+      "synonyms": [
+        "depended",
+        "relied",
+        "was based"
+      ],
+      "de": "beruhten"
+    },
+    "field": {
+      "lemma": "field",
+      "pos": "noun",
+      "definition": "work done outside, on site rather than in an office",
+      "synonyms": [
+        "on-site",
+        "outdoor"
+      ],
+      "de": "Feld-, im Gelände"
+    },
+    "techniques": {
+      "lemma": "technique",
+      "pos": "noun",
+      "definition": "ways of doing a task",
+      "synonyms": [
+        "methods",
+        "procedures",
+        "practices"
+      ],
+      "de": "die Technik, das Verfahren"
+    },
+    "refined": {
+      "lemma": "refine",
+      "pos": "verb",
+      "definition": "to improve by small changes",
+      "synonyms": [
+        "improved",
+        "perfected",
+        "polished"
+      ],
+      "de": "verfeinerten"
+    },
+    "debt": {
+      "lemma": "debt",
+      "pos": "noun",
+      "definition": "something owed, here recognition owed to someone",
+      "synonyms": [
+        "obligation",
+        "indebtedness"
+      ],
+      "de": "die Schuld, die Verpflichtung"
+    },
+    "published": {
+      "lemma": "published",
+      "pos": "adjective",
+      "definition": "printed and made available to the public",
+      "synonyms": [
+        "printed",
+        "issued",
+        "released"
+      ],
+      "de": "veröffentlicht"
+    },
+    "seldom": {
+      "lemma": "seldom",
+      "pos": "adverb",
+      "definition": "rarely",
+      "synonyms": [
+        "rarely",
+        "hardly ever",
+        "infrequently"
+      ],
+      "de": "selten"
+    },
+    "acknowledged": {
+      "lemma": "acknowledge",
+      "pos": "verb",
+      "definition": "to recognize and admit something openly",
+      "synonyms": [
+        "recognized",
+        "admitted",
+        "credited"
+      ],
+      "de": "anerkannten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers offered",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Wahl, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most fittingly; to the highest degree",
+      "synonyms": [
+        "most",
+        "most accurately"
+      ],
+      "de": "am besten"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to express something clearly",
+      "synonyms": [
+        "expresses",
+        "declares",
+        "puts"
+      ],
+      "de": "gibt an, formuliert"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or point",
+      "synonyms": [
+        "point",
+        "notion",
+        "concept"
+      ],
+      "de": "die Idee"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a written passage",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "celebrated": {
+      "lemma": "celebrate",
+      "pos": "verb",
+      "definition": "to praise publicly",
+      "synonyms": [
+        "praised",
+        "honored",
+        "acclaimed"
+      ],
+      "de": "gefeiert"
+    },
+    "owed": {
+      "lemma": "owe",
+      "pos": "verb",
+      "definition": "to be indebted to someone for something",
+      "synonyms": [
+        "was indebted",
+        "was due",
+        "was thanks to"
+      ],
+      "de": "verdankten"
+    },
+    "improvements": {
+      "lemma": "improvement",
+      "pos": "noun",
+      "definition": "changes that make something better",
+      "synonyms": [
+        "refinements",
+        "enhancements",
+        "advances"
+      ],
+      "de": "die Verbesserung"
+    },
+    "methods": {
+      "lemma": "method",
+      "pos": "noun",
+      "definition": "ways of doing something",
+      "synonyms": [
+        "techniques",
+        "procedures",
+        "means"
+      ],
+      "de": "die Methode"
+    },
+    "accounts": {
+      "lemma": "account",
+      "pos": "noun",
+      "definition": "written descriptions of events",
+      "synonyms": [
+        "reports",
+        "records",
+        "narratives"
+      ],
+      "de": "der Bericht"
+    },
+    "tended": {
+      "lemma": "tend",
+      "pos": "verb",
+      "definition": "to be inclined to do something usually",
+      "synonyms": [
+        "were inclined",
+        "were apt",
+        "were likely"
+      ],
+      "de": "neigten dazu"
+    },
+    "admit": {
+      "lemma": "admit",
+      "pos": "verb",
+      "definition": "to acknowledge that something is true",
+      "synonyms": [
+        "acknowledge",
+        "concede",
+        "confess"
+      ],
+      "de": "zugeben"
+    },
+    "escape": {
+      "lemma": "escape",
+      "pos": "verb",
+      "definition": "to avoid something dangerous or unwanted",
+      "synonyms": [
+        "evade",
+        "avoid",
+        "elude"
+      ],
+      "de": "entgehen"
+    },
+    "detection": {
+      "lemma": "detection",
+      "pos": "noun",
+      "definition": "the act of being noticed or discovered",
+      "synonyms": [
+        "discovery",
+        "exposure",
+        "notice"
+      ],
+      "de": "die Entdeckung"
+    },
+    "adapted": {
+      "lemma": "adapt",
+      "pos": "verb",
+      "definition": "to change something for a new use",
+      "synonyms": [
+        "modified",
+        "converted",
+        "altered"
+      ],
+      "de": "passte an, wandelte um"
+    },
+    "religious": {
+      "lemma": "religious",
+      "pos": "adjective",
+      "definition": "relating to religion",
+      "synonyms": [
+        "sacred",
+        "devotional",
+        "spiritual"
+      ],
+      "de": "religiös"
+    },
+    "objects": {
+      "lemma": "object",
+      "pos": "noun",
+      "definition": "things that can be seen and touched",
+      "synonyms": [
+        "items",
+        "articles",
+        "things"
+      ],
+      "de": "der Gegenstand"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "noun",
+      "definition": "the act of employing something",
+      "synonyms": [
+        "employment",
+        "service",
+        "application"
+      ],
+      "de": "der Gebrauch, die Verwendung"
+    },
+    "surveying": {
+      "lemma": "surveying",
+      "pos": "noun",
+      "definition": "measuring land in order to map it",
+      "synonyms": [
+        "mapping",
+        "measurement"
+      ],
+      "de": "die Vermessung, Vermessungs-"
+    },
+    "instruments": {
+      "lemma": "instrument",
+      "pos": "noun",
+      "definition": "tools for measuring",
+      "synonyms": [
+        "tools",
+        "devices",
+        "apparatus"
+      ],
+      "de": "das Instrument"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employed",
+        "applied",
+        "adopted"
+      ],
+      "de": "verwendeten"
+    },
+    "chiefly": {
+      "lemma": "chiefly",
+      "pos": "adverb",
+      "definition": "mainly",
+      "synonyms": [
+        "mainly",
+        "mostly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "protect": {
+      "lemma": "protect",
+      "pos": "verb",
+      "definition": "to keep safe from harm",
+      "synonyms": [
+        "shield",
+        "guard",
+        "safeguard"
+      ],
+      "de": "schützen"
+    },
+    "identified": {
+      "lemma": "identify",
+      "pos": "verb",
+      "definition": "to recognize who someone is",
+      "synonyms": [
+        "recognized",
+        "exposed",
+        "unmasked"
+      ],
+      "de": "identifiziert, erkannt"
+    },
+    "misrepresented": {
+      "lemma": "misrepresent",
+      "pos": "verb",
+      "definition": "to give a false account of something",
+      "synonyms": [
+        "distorted",
+        "falsified",
+        "misstated"
+      ],
+      "de": "falsch darstellten"
+    },
+    "attributing": {
+      "lemma": "attribute",
+      "pos": "verb",
+      "definition": "to say that something was done or made by someone",
+      "synonyms": [
+        "crediting",
+        "ascribing",
+        "assigning"
+      ],
+      "de": "zuschreiben"
+    },
+    "invented": {
+      "lemma": "invent",
+      "pos": "verb",
+      "definition": "to create something new for the first time",
+      "synonyms": [
+        "devised",
+        "originated",
+        "created"
+      ],
+      "de": "erfunden"
+    }
+  }
+}

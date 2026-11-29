@@ -1,0 +1,264 @@
+{
+  "id": "q-lovelace-notes",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "Ada Lovelace's 1843 notes on Charles Babbage's proposed Analytical Engine—a mechanical general-purpose computer that was never completed______ include what many historians regard as the first published computer program."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "completed,",
+    "B": "completed—",
+    "C": "completed;",
+    "D": "completed"
+  },
+  "answer": "B",
+  "explanation": "The description of the Analytical Engine opens with a dash, so it must close with a dash. Then the main clause reads \"Lovelace's 1843 notes … include …\".",
+  "why": {
+    "A": "Mismatched punctuation. A supplement opened with a dash cannot be closed with a comma.",
+    "C": "A semicolon would cut the subject (\"notes\") off from its verb (\"include\").",
+    "D": "Leaves the supplement unclosed, so \"never completed include\" runs together."
+  },
+  "glossary": {
+    "ada": {
+      "lemma": "Ada",
+      "pos": "proper noun",
+      "definition": "first name of Ada Lovelace (1815–1852), English mathematician",
+      "synonyms": [],
+      "de": "Vorname von Ada Lovelace, englische Mathematikerin"
+    },
+    "lovelace": {
+      "lemma": "Lovelace",
+      "pos": "proper noun",
+      "definition": "Ada Lovelace (1815–1852), English mathematician often called the first computer programmer",
+      "synonyms": [],
+      "de": "Ada Lovelace, englische Mathematikerin (1815–1852)"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a written explanation or comment added to a text",
+      "synonyms": [
+        "annotation",
+        "commentary",
+        "remark"
+      ],
+      "de": "die Anmerkung, die Notiz"
+    },
+    "charles": {
+      "lemma": "Charles",
+      "pos": "proper noun",
+      "definition": "first name of Charles Babbage (1791–1871), English mathematician and inventor",
+      "synonyms": [],
+      "de": "Vorname von Charles Babbage, englischer Mathematiker"
+    },
+    "babbage": {
+      "lemma": "Babbage",
+      "pos": "proper noun",
+      "definition": "Charles Babbage (1791–1871), English inventor who designed early mechanical computers",
+      "synonyms": [],
+      "de": "Charles Babbage, englischer Mathematiker und Erfinder (1791–1871)"
+    },
+    "proposed": {
+      "lemma": "proposed",
+      "pos": "adjective",
+      "definition": "suggested or planned but not yet made",
+      "synonyms": [
+        "planned",
+        "suggested",
+        "intended"
+      ],
+      "de": "vorgeschlagen, geplant"
+    },
+    "analytical": {
+      "lemma": "Analytical",
+      "pos": "proper noun",
+      "definition": "part of the name \"Analytical Engine\", Babbage's design for a programmable calculating machine",
+      "synonyms": [],
+      "de": "Teil von \"Analytische Maschine\" (Babbages Rechenmaschine)"
+    },
+    "engine": {
+      "lemma": "Engine",
+      "pos": "proper noun",
+      "definition": "part of the name \"Analytical Engine\"; here \"engine\" means a machine",
+      "synonyms": [],
+      "de": "Teil von \"Analytische Maschine\" (Babbages Rechenmaschine)"
+    },
+    "mechanical": {
+      "lemma": "mechanical",
+      "pos": "adjective",
+      "definition": "operated by moving parts such as gears and wheels, not by electricity",
+      "synonyms": [
+        "machine-driven",
+        "clockwork",
+        "automatic"
+      ],
+      "de": "mechanisch"
+    },
+    "general-purpose": {
+      "lemma": "general-purpose",
+      "pos": "adjective",
+      "definition": "able to be used for many different tasks, not just one",
+      "synonyms": [
+        "versatile",
+        "all-purpose",
+        "multipurpose"
+      ],
+      "de": "universell einsetzbar, Allzweck-"
+    },
+    "computer": {
+      "lemma": "computer",
+      "pos": "noun",
+      "definition": "a machine that carries out calculations and follows instructions",
+      "synonyms": [
+        "calculating machine",
+        "processor",
+        "computing device"
+      ],
+      "de": "der Computer, die Rechenmaschine"
+    },
+    "completed": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to finish making something",
+      "synonyms": [
+        "finish",
+        "build",
+        "finalize"
+      ],
+      "de": "fertigstellen, vollenden"
+    },
+    "include": {
+      "lemma": "include",
+      "pos": "verb",
+      "definition": "to contain something as a part",
+      "synonyms": [
+        "contain",
+        "comprise",
+        "incorporate"
+      ],
+      "de": "enthalten, umfassen"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "regard": {
+      "lemma": "regard",
+      "pos": "verb",
+      "definition": "to think about something in a particular way (\"regard as\")",
+      "synonyms": [
+        "consider",
+        "view",
+        "see"
+      ],
+      "de": "betrachten, ansehen (als)"
+    },
+    "published": {
+      "lemma": "published",
+      "pos": "adjective",
+      "definition": "printed and made available to the public",
+      "synonyms": [
+        "printed",
+        "issued",
+        "released"
+      ],
+      "de": "veröffentlicht"
+    },
+    "program": {
+      "lemma": "program",
+      "pos": "noun",
+      "definition": "a set of instructions that tells a computer what to do",
+      "synonyms": [
+        "code",
+        "algorithm",
+        "software"
+      ],
+      "de": "das Programm"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to finish something by adding what is missing",
+      "synonyms": [
+        "finish",
+        "conclude",
+        "fill in"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    }
+  }
+}

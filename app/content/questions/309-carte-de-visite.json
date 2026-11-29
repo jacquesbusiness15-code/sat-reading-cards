@@ -1,0 +1,1112 @@
+{
+  "id": "q-carte-de-visite",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "A daguerreotype, the dominant kind of photograph from 1839, was a one-of-a-kind image on a silver-coated metal plate; each sitting produced a single picture."
+    },
+    {
+      "kind": "note",
+      "text": "In 1854, Parisian photographer André Disdéri patented a camera with several lenses that made eight small portraits on one glass negative."
+    },
+    {
+      "kind": "note",
+      "text": "Because one sitting yielded eight poses and the negative could be printed on paper again and again, a carte de visite cost a fraction of a daguerreotype's price."
+    },
+    {
+      "kind": "note",
+      "text": "The prints were mounted on cards the size of the visiting cards people left when calling on friends, hence the name (French for \"visiting card\")."
+    },
+    {
+      "kind": "note",
+      "text": "Cheap cartes let sitters order dozens of copies to trade, and from about 1860 albums across Europe filled with cartes of family, friends and celebrities."
+    },
+    {
+      "kind": "note",
+      "text": "Historian Odile Marchetti argues that the tiny card format standardized portraiture, leaving little room for individual expression."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to explain what made cartes de visite cheaper than daguerreotypes and indicate a result of that lower cost. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Made eight at a time on a single glass negative, cartes de visite cost a fraction of a daguerreotype's price, and their tiny card format, Marchetti argues, standardized portraiture.",
+    "B": "Costing a fraction of what a one-of-a-kind daguerreotype did, cartes de visite let sitters order dozens of copies to trade, and albums across Europe soon filled with them.",
+    "C": "Since one sitting yielded eight poses on a negative that could be printed again and again, cartes cost a fraction of a daguerreotype's price; their name came from visiting cards.",
+    "D": "One sitting before Disdéri's several-lens camera produced eight portraits on a reprintable negative, so sitters could afford to order dozens of the cards to trade with friends."
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "The goal has two parts: what made the cartes cheaper, and a result of their lower cost. D gives the cause (eight portraits per sitting on a negative that could be printed again, note 3) and a result the notes tie to the low price: sitters could order dozens of copies to trade (note 5, \"Cheap cartes let sitters…\").",
+  "why": {
+    "A": "The strongest trap: it gives the cause and the lower price and adds a result, but Marchetti ties standardization to the tiny card format (note 6), not to the low cost.",
+    "B": "It gives the low price and its results, but the only contrast it offers (the daguerreotype was one of a kind) describes the older process; it never says what made the cartes cheap.",
+    "C": "It explains the lower cost fully, but the extra fact it adds, where the name came from, is not a result of the lower cost."
+  },
+  "glossary": {
+    "daguerreotype": {
+      "lemma": "daguerreotype",
+      "pos": "noun",
+      "definition": "an early photograph made directly on a silver-coated copper plate",
+      "synonyms": [
+        "plate photograph",
+        "early photograph"
+      ],
+      "de": "die Daguerreotypie"
+    },
+    "dominant": {
+      "lemma": "dominant",
+      "pos": "adjective",
+      "definition": "most powerful or widespread",
+      "synonyms": [
+        "prevailing",
+        "main",
+        "majority"
+      ],
+      "de": "dominant, vorherrschend"
+    },
+    "kind": {
+      "lemma": "kind",
+      "pos": "noun",
+      "definition": "a type or sort",
+      "synonyms": [
+        "type",
+        "sort",
+        "variety"
+      ],
+      "de": "die Art"
+    },
+    "photograph": {
+      "lemma": "photograph",
+      "pos": "noun",
+      "definition": "a picture made with a camera",
+      "synonyms": [
+        "photo",
+        "picture",
+        "image"
+      ],
+      "de": "die Fotografie, das Foto"
+    },
+    "one-of-a-kind": {
+      "lemma": "one-of-a-kind",
+      "pos": "adjective",
+      "definition": "the only one of its type; not able to be copied",
+      "synonyms": [
+        "unique",
+        "singular",
+        "unrepeatable"
+      ],
+      "de": "einzigartig, ein Unikat"
+    },
+    "image": {
+      "lemma": "image",
+      "pos": "noun",
+      "definition": "a picture produced by a camera",
+      "synonyms": [
+        "picture",
+        "photograph",
+        "likeness"
+      ],
+      "de": "das Bild"
+    },
+    "silver-coated": {
+      "lemma": "silver-coated",
+      "pos": "adjective",
+      "definition": "covered with a thin layer of silver",
+      "synonyms": [
+        "silvered",
+        "silver-plated"
+      ],
+      "de": "versilbert"
+    },
+    "metal": {
+      "lemma": "metal",
+      "pos": "noun",
+      "definition": "a hard, shiny substance such as iron, copper or mercury that conducts electricity",
+      "synonyms": [
+        "metallic element",
+        "metallic substance"
+      ],
+      "de": "das Metall"
+    },
+    "plate": {
+      "lemma": "plate",
+      "pos": "noun",
+      "definition": "a thin flat sheet of metal",
+      "synonyms": [
+        "sheet",
+        "panel",
+        "slab"
+      ],
+      "de": "die Platte"
+    },
+    "sitting": {
+      "lemma": "sitting",
+      "pos": "noun",
+      "definition": "a period in which a person sits to have a portrait made",
+      "synonyms": [
+        "session",
+        "pose",
+        "appointment"
+      ],
+      "de": "die Sitzung (beim Fotografen)"
+    },
+    "produced": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to cause or bring about",
+      "synonyms": [
+        "caused",
+        "created",
+        "generated"
+      ],
+      "de": "hervorrufen, erzeugen"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "definition": "only one",
+      "synonyms": [
+        "one",
+        "sole",
+        "lone",
+        "individual"
+      ],
+      "de": "einzig, einzeln"
+    },
+    "picture": {
+      "lemma": "picture",
+      "pos": "noun",
+      "definition": "an image made with a camera",
+      "synonyms": [
+        "image",
+        "photograph",
+        "likeness"
+      ],
+      "de": "das Bild"
+    },
+    "parisian": {
+      "lemma": "Parisian",
+      "pos": "adjective",
+      "definition": "from Paris, France",
+      "synonyms": [
+        "of Paris"
+      ],
+      "de": "Pariser"
+    },
+    "photographer": {
+      "lemma": "photographer",
+      "pos": "noun",
+      "definition": "a person who takes photographs, especially as an artist",
+      "synonyms": [
+        "photo artist",
+        "camera artist"
+      ],
+      "de": "der Fotograf, die Fotografin"
+    },
+    "andré": {
+      "lemma": "André Disdéri",
+      "pos": "proper noun",
+      "definition": "first name of André Disdéri (1819–1889), a French photographer",
+      "synonyms": [],
+      "de": "André (Vorname)"
+    },
+    "disdéri": {
+      "lemma": "Disdéri",
+      "pos": "proper noun",
+      "definition": "André-Adolphe-Eugène Disdéri, the French photographer who patented the carte de visite",
+      "synonyms": [],
+      "de": "Disdéri"
+    },
+    "patented": {
+      "lemma": "patent",
+      "pos": "verb",
+      "definition": "to get an official right that only you may make or sell an invention",
+      "synonyms": [
+        "registered",
+        "licensed",
+        "protected"
+      ],
+      "de": "patentieren"
+    },
+    "camera": {
+      "lemma": "camera",
+      "pos": "noun",
+      "definition": "a device for taking photographs or making films",
+      "synonyms": [
+        "apparatus",
+        "lens"
+      ],
+      "de": "die Kamera"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "lenses": {
+      "lemma": "lens",
+      "pos": "noun",
+      "definition": "curved pieces of glass in a camera that focus light",
+      "synonyms": [
+        "optics",
+        "glasses",
+        "objectives"
+      ],
+      "de": "die Linse, das Objektiv"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or create something from a material",
+      "synonyms": [
+        "produce",
+        "create",
+        "fashion"
+      ],
+      "de": "herstellen, machen"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "modest"
+      ],
+      "de": "klein"
+    },
+    "portraits": {
+      "lemma": "portrait",
+      "pos": "noun",
+      "definition": "pictures of a person",
+      "synonyms": [
+        "likenesses",
+        "pictures",
+        "images"
+      ],
+      "de": "das Porträt"
+    },
+    "glass": {
+      "lemma": "glass",
+      "pos": "noun",
+      "definition": "a hard, clear material used for windows and walls",
+      "synonyms": [
+        "glazing",
+        "pane"
+      ],
+      "de": "das Glas"
+    },
+    "negative": {
+      "lemma": "negative",
+      "pos": "noun",
+      "definition": "a photographic image in which light and dark are reversed, used to make prints",
+      "synonyms": [
+        "plate",
+        "film image"
+      ],
+      "de": "das Negativ"
+    },
+    "yielded": {
+      "lemma": "yield",
+      "pos": "verb",
+      "definition": "to produce a result",
+      "synonyms": [
+        "produce",
+        "give",
+        "generate"
+      ],
+      "de": "ergeben, liefern"
+    },
+    "poses": {
+      "lemma": "pose",
+      "pos": "noun",
+      "definition": "positions in which a person sits or stands for a picture",
+      "synonyms": [
+        "postures",
+        "positions",
+        "attitudes"
+      ],
+      "de": "die Pose"
+    },
+    "printed": {
+      "lemma": "print",
+      "pos": "verb",
+      "definition": "to make a photograph on paper from a negative",
+      "synonyms": [
+        "reproduced",
+        "copied",
+        "developed"
+      ],
+      "de": "abziehen, drucken"
+    },
+    "paper": {
+      "lemma": "paper",
+      "pos": "noun",
+      "definition": "thin material made from wood or cloth, used for writing and printing",
+      "synonyms": [
+        "sheets",
+        "stationery"
+      ],
+      "de": "das Papier"
+    },
+    "carte": {
+      "lemma": "carte de visite",
+      "pos": "noun",
+      "definition": "(French) a small photographic portrait mounted on a card",
+      "synonyms": [
+        "visiting-card photograph",
+        "card portrait"
+      ],
+      "de": "die Carte de Visite (Visitenkartenfoto)"
+    },
+    "de": {
+      "lemma": "de",
+      "pos": "preposition",
+      "definition": "French for \"of\", in \"carte de visite\"",
+      "synonyms": [
+        "of"
+      ],
+      "de": "von (französisch)"
+    },
+    "visite": {
+      "lemma": "carte de visite",
+      "pos": "noun",
+      "definition": "(French \"visit\") part of the phrase \"carte de visite\", visiting card",
+      "synonyms": [
+        "visit",
+        "call"
+      ],
+      "de": "Besuch (französisch)"
+    },
+    "cost": {
+      "lemma": "cost",
+      "pos": "verb",
+      "definition": "to have a certain price",
+      "synonyms": [
+        "was priced at",
+        "sold for",
+        "came to"
+      ],
+      "de": "kosten"
+    },
+    "fraction": {
+      "lemma": "fraction",
+      "pos": "noun",
+      "definition": "a small part of something",
+      "synonyms": [
+        "portion",
+        "part",
+        "bit"
+      ],
+      "de": "der Bruchteil"
+    },
+    "price": {
+      "lemma": "price",
+      "pos": "noun",
+      "definition": "the amount of money for which something is sold",
+      "synonyms": [
+        "cost",
+        "charge",
+        "rate"
+      ],
+      "de": "der Preis"
+    },
+    "prints": {
+      "lemma": "print",
+      "pos": "noun",
+      "definition": "photographs made on paper from a negative",
+      "synonyms": [
+        "photographs",
+        "copies",
+        "pictures"
+      ],
+      "de": "der Abzug"
+    },
+    "mounted": {
+      "lemma": "mount",
+      "pos": "verb",
+      "definition": "to fix something onto a support",
+      "synonyms": [
+        "fix",
+        "attach",
+        "set"
+      ],
+      "de": "montieren, befestigen"
+    },
+    "cards": {
+      "lemma": "card",
+      "pos": "noun",
+      "definition": "pieces of stiff paper",
+      "synonyms": [
+        "cardboards",
+        "boards",
+        "pasteboards"
+      ],
+      "de": "die Karte"
+    },
+    "size": {
+      "lemma": "size",
+      "pos": "noun",
+      "definition": "how big something is",
+      "synonyms": [
+        "area",
+        "dimensions",
+        "extent"
+      ],
+      "de": "die Größe"
+    },
+    "visiting": {
+      "lemma": "visiting",
+      "pos": "adjective",
+      "definition": "\"visiting card\": a small card with a person's name, left when calling on someone",
+      "synonyms": [
+        "calling",
+        "social"
+      ],
+      "de": "Besuchs- (die Visitenkarte)"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "definition": "persons; human beings",
+      "synonyms": [
+        "persons",
+        "inhabitants",
+        "population"
+      ],
+      "de": "die Menschen, die Leute"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to put something down and go away without it",
+      "synonyms": [
+        "dropped off",
+        "deposited"
+      ],
+      "de": "hinterlassen, abgeben"
+    },
+    "calling": {
+      "lemma": "call",
+      "pos": "verb",
+      "definition": "(\"call on\") to visit someone briefly",
+      "synonyms": [
+        "visiting",
+        "dropping in on"
+      ],
+      "de": "besuchen"
+    },
+    "friends": {
+      "lemma": "friend",
+      "pos": "noun",
+      "definition": "a person one knows and likes",
+      "synonyms": [
+        "companion",
+        "pal",
+        "acquaintance"
+      ],
+      "de": "der Freund, die Freundin"
+    },
+    "hence": {
+      "lemma": "hence",
+      "pos": "adverb",
+      "definition": "for this reason",
+      "synonyms": [
+        "therefore",
+        "consequently",
+        "thus"
+      ],
+      "de": "daher, folglich"
+    },
+    "name": {
+      "lemma": "name",
+      "pos": "noun",
+      "definition": "the word by which a person is known",
+      "synonyms": [
+        "title",
+        "label",
+        "designation"
+      ],
+      "de": "der Name"
+    },
+    "french": {
+      "lemma": "French",
+      "pos": "proper noun",
+      "definition": "from France",
+      "synonyms": [
+        "of France"
+      ],
+      "de": "französisch"
+    },
+    "card": {
+      "lemma": "card",
+      "pos": "noun",
+      "definition": "a piece of stiff paper",
+      "synonyms": [
+        "cardboard",
+        "board",
+        "pasteboard"
+      ],
+      "de": "die Karte"
+    },
+    "cheap": {
+      "lemma": "cheap",
+      "pos": "adjective",
+      "definition": "low in price",
+      "synonyms": [
+        "inexpensive",
+        "low-cost",
+        "affordable"
+      ],
+      "de": "billig"
+    },
+    "cartes": {
+      "lemma": "carte de visite",
+      "pos": "noun",
+      "definition": "(French, plural) small photographic portraits mounted on cards",
+      "synonyms": [
+        "visiting-card photographs",
+        "card portraits"
+      ],
+      "de": "die Carte de Visite (Visitenkartenfotos)"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "definition": "to allow",
+      "synonyms": [
+        "allow",
+        "permit"
+      ],
+      "de": "lassen"
+    },
+    "sitters": {
+      "lemma": "sitter",
+      "pos": "noun",
+      "definition": "a person who sits to have a portrait painted or photographed",
+      "synonyms": [
+        "subject",
+        "model",
+        "poser"
+      ],
+      "de": "das Modell, die porträtierte Person"
+    },
+    "order": {
+      "lemma": "order",
+      "pos": "verb",
+      "definition": "to ask for something to be made or delivered for you",
+      "synonyms": [
+        "request",
+        "commission",
+        "buy"
+      ],
+      "de": "bestellen"
+    },
+    "dozens": {
+      "lemma": "dozen",
+      "pos": "noun",
+      "definition": "a group of twelve ('dozens' = many, several groups of twelve)",
+      "synonyms": [
+        "many",
+        "scores",
+        "numerous"
+      ],
+      "de": "das Dutzend"
+    },
+    "copies": {
+      "lemma": "copy",
+      "pos": "noun",
+      "definition": "prints of the same photograph",
+      "synonyms": [
+        "prints",
+        "duplicates",
+        "reproductions"
+      ],
+      "de": "der Abzug, die Kopie"
+    },
+    "trade": {
+      "lemma": "trade",
+      "pos": "verb",
+      "definition": "to exchange one thing for another",
+      "synonyms": [
+        "swap",
+        "exchange",
+        "barter"
+      ],
+      "de": "tauschen"
+    },
+    "albums": {
+      "lemma": "album",
+      "pos": "noun",
+      "definition": "books with blank pages for keeping photographs",
+      "synonyms": [
+        "scrapbooks",
+        "photo books"
+      ],
+      "de": "das Album"
+    },
+    "europe": {
+      "lemma": "Europe",
+      "pos": "proper noun",
+      "definition": "the continent west of Asia and north of Africa",
+      "synonyms": [],
+      "de": "Europa"
+    },
+    "filled": {
+      "lemma": "fill",
+      "pos": "verb",
+      "definition": "to make something full",
+      "synonyms": [
+        "packed",
+        "stocked",
+        "crammed"
+      ],
+      "de": "füllen"
+    },
+    "family": {
+      "lemma": "family",
+      "pos": "noun",
+      "definition": "a group of people related by birth or marriage",
+      "synonyms": [
+        "kin",
+        "clan",
+        "household"
+      ],
+      "de": "die Familie"
+    },
+    "celebrities": {
+      "lemma": "celebrity",
+      "pos": "noun",
+      "definition": "famous people",
+      "synonyms": [
+        "stars",
+        "notables",
+        "personalities"
+      ],
+      "de": "die Berühmtheit, der Prominente"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "odile": {
+      "lemma": "Odile Marchetti",
+      "pos": "proper noun",
+      "definition": "first name of Odile Marchetti, a historian in the notes (an invented scholar)",
+      "synonyms": [],
+      "de": "Odile (Vorname)"
+    },
+    "marchetti": {
+      "lemma": "Marchetti",
+      "pos": "proper noun",
+      "definition": "family name of Odile Marchetti, a historian in the notes",
+      "synonyms": [],
+      "de": "Marchetti (Nachname)"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "tiny": {
+      "lemma": "tiny",
+      "pos": "adjective",
+      "definition": "very small",
+      "synonyms": [
+        "minute",
+        "minuscule",
+        "miniature"
+      ],
+      "de": "winzig"
+    },
+    "format": {
+      "lemma": "format",
+      "pos": "noun",
+      "definition": "the shape and size in which something is made",
+      "synonyms": [
+        "layout",
+        "form",
+        "design"
+      ],
+      "de": "das Format"
+    },
+    "standardized": {
+      "lemma": "standardize",
+      "pos": "verb",
+      "definition": "to make things all of the same type",
+      "synonyms": [
+        "regularized",
+        "uniformed",
+        "homogenized"
+      ],
+      "de": "standardisieren, vereinheitlichen"
+    },
+    "portraiture": {
+      "lemma": "portraiture",
+      "pos": "noun",
+      "definition": "the art of making portraits",
+      "synonyms": [
+        "portrait painting",
+        "portrait art"
+      ],
+      "de": "die Porträtkunst"
+    },
+    "leaving": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to let something remain",
+      "synonyms": [
+        "allowing",
+        "granting"
+      ],
+      "de": "(übrig) lassen"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "definition": "not much; only a small amount of",
+      "synonyms": [
+        "scant",
+        "small",
+        "slight"
+      ],
+      "de": "wenig, gering"
+    },
+    "room": {
+      "lemma": "room",
+      "pos": "noun",
+      "definition": "space or opportunity for something",
+      "synonyms": [
+        "space",
+        "scope",
+        "latitude"
+      ],
+      "de": "der Raum, der Spielraum"
+    },
+    "individual": {
+      "lemma": "individual",
+      "pos": "adjective",
+      "definition": "single; separate",
+      "synonyms": [
+        "single",
+        "separate",
+        "particular"
+      ],
+      "de": "einzeln"
+    },
+    "expression": {
+      "lemma": "expression",
+      "pos": "noun",
+      "definition": "the showing of one's personality or feelings",
+      "synonyms": [
+        "self-expression",
+        "display",
+        "manifestation"
+      ],
+      "de": "der Ausdruck"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "written down",
+        "made",
+        "jotted down"
+      ],
+      "de": "(Notizen) machen, anfertigen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "short pieces of writing that help you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give the reason for something",
+      "synonyms": [
+        "account for",
+        "clarify",
+        "make clear"
+      ],
+      "de": "erklären"
+    },
+    "cheaper": {
+      "lemma": "cheap",
+      "pos": "adjective",
+      "definition": "lower in price (comparative)",
+      "synonyms": [
+        "less costly",
+        "less expensive",
+        "more affordable"
+      ],
+      "de": "billiger"
+    },
+    "daguerreotypes": {
+      "lemma": "daguerreotype",
+      "pos": "noun",
+      "definition": "an early photograph made directly on a silver-coated copper plate",
+      "synonyms": [
+        "plate photographs",
+        "early photographs"
+      ],
+      "de": "die Daguerreotypie"
+    },
+    "indicate": {
+      "lemma": "indicate",
+      "pos": "verb",
+      "definition": "to show or point out",
+      "synonyms": [
+        "show",
+        "suggest",
+        "signal",
+        "reveal"
+      ],
+      "de": "zeigen, hinweisen auf"
+    },
+    "result": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "something caused by something else (in \"As a result\": because of this)",
+      "synonyms": [
+        "consequence",
+        "outcome",
+        "effect"
+      ],
+      "de": "das Ergebnis, die Folge (\"infolgedessen\")"
+    },
+    "lower": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "small in amount or level (lower = less)",
+      "synonyms": [
+        "colder",
+        "smaller",
+        "reduced"
+      ],
+      "de": "niedrig (niedriger)"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "(\"at a time\") together, in one go",
+      "synonyms": [
+        "at once",
+        "together",
+        "in one batch"
+      ],
+      "de": "auf einmal"
+    },
+    "costing": {
+      "lemma": "cost",
+      "pos": "verb",
+      "definition": "having a certain price",
+      "synonyms": [
+        "priced at",
+        "selling for"
+      ],
+      "de": "kosten"
+    },
+    "soon": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "definition": "a short time after",
+      "synonyms": [
+        "shortly",
+        "quickly",
+        "before long"
+      ],
+      "de": "bald, kurz (danach)"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to have its origin in a particular place",
+      "synonyms": [
+        "originate",
+        "derive",
+        "stem"
+      ],
+      "de": "stammen, herkommen"
+    },
+    "several-lens": {
+      "lemma": "several-lens",
+      "pos": "adjective",
+      "definition": "having several lenses",
+      "synonyms": [
+        "multi-lens",
+        "multilens"
+      ],
+      "de": "mit mehreren Objektiven"
+    },
+    "reprintable": {
+      "lemma": "reprintable",
+      "pos": "adjective",
+      "definition": "able to be printed again and again",
+      "synonyms": [
+        "reproducible",
+        "copyable"
+      ],
+      "de": "wieder abziehbar, vervielfältigbar"
+    },
+    "afford": {
+      "lemma": "afford",
+      "pos": "verb",
+      "definition": "(\"can afford to\") to have enough money to do something",
+      "synonyms": [
+        "manage",
+        "bear the cost",
+        "pay for"
+      ],
+      "de": "sich leisten"
+    }
+  }
+}

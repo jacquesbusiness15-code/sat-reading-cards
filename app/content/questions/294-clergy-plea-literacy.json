@@ -1,0 +1,956 @@
+{
+  "id": "q-clergy-plea-literacy",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "From the fourteenth century on, an English layman convicted of certain felonies could escape the gallows by \"pleading his clergy\": reading aloud a passage of scripture, nearly always the opening verse of Psalm 51, to show that he was literate and so entitled to the leniency once reserved for clerics. Because court records note whether each plea succeeded, some historians have used success rates to estimate literacy among ordinary men. Examining sixteenth-century Middlesex records, legal historian Imogen Thrale found that men from parishes with a grammar school pleaded successfully no more often than men from parishes without one, and that several convicts who failed the reading at one session passed it when tried for a new offense a few weeks later. Thrale's findings suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "grammar schools in sixteenth-century Middlesex probably did little to raise literacy among the men of their parishes.",
+    "B": "a convict who failed the reading at one session might pass it when tried for a new offense a few weeks later.",
+    "C": "judges often let men who could not read pass the test, reluctant to hang them for minor offenses.",
+    "D": "the share of pleas that succeeded may be an unreliable measure of how many such men could truly read."
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "Two details undercut the success rate as a literacy index. Schooling made no difference to success, and men who failed passed weeks later, too soon to have learned to read; since the test was \"nearly always the opening verse of Psalm 51\", passing could reflect something other than reading. D draws only the cautious conclusion that the measure may be unreliable.",
+  "why": {
+    "A": "The strongest trap: it takes the success rate as a true measure of literacy, which is exactly the assumption Thrale's findings call into question.",
+    "B": "The text reports this, but it is one of Thrale's findings, not what those findings suggest.",
+    "C": "It names one possible reason the test failed to measure reading, but nothing in the text mentions judges' leniency, so the claim is not established."
+  },
+  "glossary": {
+    "fourteenth": {
+      "lemma": "fourteenth",
+      "pos": "adjective",
+      "definition": "coming after thirteen others; \"the fourteenth century\" = the 1300s",
+      "synonyms": [
+        "14th"
+      ],
+      "de": "vierzehnte"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of 100 years",
+      "synonyms": [
+        "hundred years",
+        "age",
+        "era"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "adjective",
+      "definition": "from England",
+      "synonyms": [
+        "of England",
+        "Anglo"
+      ],
+      "de": "englisch"
+    },
+    "layman": {
+      "lemma": "layman",
+      "pos": "noun",
+      "definition": "a person who is not a priest or member of the clergy",
+      "synonyms": [
+        "layperson",
+        "secular person",
+        "non-cleric"
+      ],
+      "de": "der Laie"
+    },
+    "convicted": {
+      "lemma": "convict",
+      "pos": "verb",
+      "definition": "to find someone guilty of a crime in court",
+      "synonyms": [
+        "found guilty",
+        "condemned",
+        "sentenced"
+      ],
+      "de": "verurteilen"
+    },
+    "certain": {
+      "lemma": "certain",
+      "pos": "adjective",
+      "definition": "particular but not named",
+      "synonyms": [
+        "particular",
+        "specific",
+        "some"
+      ],
+      "de": "bestimmte"
+    },
+    "felonies": {
+      "lemma": "felony",
+      "pos": "noun",
+      "definition": "a serious crime",
+      "synonyms": [
+        "serious crimes",
+        "capital offenses",
+        "offenses"
+      ],
+      "de": "das Verbrechen, das Kapitalverbrechen"
+    },
+    "escape": {
+      "lemma": "escape",
+      "pos": "verb",
+      "definition": "to avoid something bad",
+      "synonyms": [
+        "avoid",
+        "evade",
+        "elude"
+      ],
+      "de": "entgehen"
+    },
+    "gallows": {
+      "lemma": "gallows",
+      "pos": "noun",
+      "definition": "a wooden frame used for hanging people as a punishment; also, death by hanging",
+      "synonyms": [
+        "gibbet",
+        "scaffold",
+        "noose"
+      ],
+      "de": "der Galgen"
+    },
+    "pleading": {
+      "lemma": "plead",
+      "pos": "verb",
+      "definition": "to claim something formally in a court of law",
+      "synonyms": [
+        "claiming",
+        "invoking",
+        "asserting"
+      ],
+      "de": "sich berufen auf, plädieren"
+    },
+    "clergy": {
+      "lemma": "clergy",
+      "pos": "noun",
+      "definition": "priests and other church officials; \"pleading one's clergy\" = claiming the legal privilege of a cleric",
+      "synonyms": [
+        "priesthood",
+        "clerics",
+        "ministry"
+      ],
+      "de": "der Klerus, die Geistlichkeit"
+    },
+    "reading": {
+      "lemma": "read",
+      "pos": "verb",
+      "definition": "to look at written words and say or understand them",
+      "synonyms": [
+        "reciting",
+        "speaking",
+        "perusing"
+      ],
+      "de": "lesen, vorlesen"
+    },
+    "aloud": {
+      "lemma": "aloud",
+      "pos": "adverb",
+      "definition": "in a voice that others can hear",
+      "synonyms": [
+        "out loud",
+        "audibly",
+        "vocally"
+      ],
+      "de": "laut"
+    },
+    "passage": {
+      "lemma": "passage",
+      "pos": "noun",
+      "definition": "a short section of a written text",
+      "synonyms": [
+        "excerpt",
+        "extract",
+        "section"
+      ],
+      "de": "die Textstelle"
+    },
+    "scripture": {
+      "lemma": "scripture",
+      "pos": "noun",
+      "definition": "the sacred writings of a religion; here, the Bible",
+      "synonyms": [
+        "Bible",
+        "holy writ",
+        "sacred text"
+      ],
+      "de": "die Heilige Schrift"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost",
+      "synonyms": [
+        "almost",
+        "close to",
+        "practically"
+      ],
+      "de": "fast, beinahe"
+    },
+    "opening": {
+      "lemma": "opening",
+      "pos": "adjective",
+      "definition": "coming first",
+      "synonyms": [
+        "first",
+        "initial",
+        "introductory"
+      ],
+      "de": "erste, Anfangs-"
+    },
+    "verse": {
+      "lemma": "verse",
+      "pos": "noun",
+      "definition": "one numbered line or short section of the Bible",
+      "synonyms": [
+        "line",
+        "stanza",
+        "text"
+      ],
+      "de": "der Vers"
+    },
+    "psalm": {
+      "lemma": "psalm",
+      "pos": "noun",
+      "definition": "a sacred song or poem, especially one in the Book of Psalms of the Bible",
+      "synonyms": [
+        "hymn",
+        "sacred song",
+        "canticle"
+      ],
+      "de": "der Psalm"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove that something is true",
+      "synonyms": [
+        "demonstrate",
+        "prove",
+        "establish"
+      ],
+      "de": "zeigen, beweisen"
+    },
+    "literate": {
+      "lemma": "literate",
+      "pos": "adjective",
+      "definition": "able to read and write",
+      "synonyms": [
+        "lettered",
+        "educated",
+        "schooled"
+      ],
+      "de": "lese- und schreibkundig"
+    },
+    "entitled": {
+      "lemma": "entitled",
+      "pos": "adjective",
+      "definition": "having a right to something",
+      "synonyms": [
+        "qualified",
+        "eligible",
+        "allowed"
+      ],
+      "de": "berechtigt"
+    },
+    "leniency": {
+      "lemma": "leniency",
+      "pos": "noun",
+      "definition": "milder punishment than usual",
+      "synonyms": [
+        "mercy",
+        "clemency",
+        "mildness"
+      ],
+      "de": "die Milde, die Nachsicht"
+    },
+    "reserved": {
+      "lemma": "reserve",
+      "pos": "verb",
+      "definition": "to keep something only for certain people",
+      "synonyms": [
+        "kept",
+        "set aside",
+        "restricted"
+      ],
+      "de": "vorbehalten"
+    },
+    "clerics": {
+      "lemma": "cleric",
+      "pos": "noun",
+      "definition": "a priest or other member of the clergy",
+      "synonyms": [
+        "priests",
+        "clergymen",
+        "churchmen"
+      ],
+      "de": "der Geistliche"
+    },
+    "court": {
+      "lemma": "court",
+      "pos": "noun",
+      "definition": "the place or body where legal cases are judged",
+      "synonyms": [
+        "tribunal",
+        "bench",
+        "law court"
+      ],
+      "de": "das Gericht"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "a written account kept as evidence of what happened",
+      "synonyms": [
+        "documents",
+        "registers",
+        "files"
+      ],
+      "de": "die Aufzeichnung, die Akte"
+    },
+    "note": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to write something down",
+      "synonyms": [
+        "record",
+        "log",
+        "register"
+      ],
+      "de": "vermerken, festhalten"
+    },
+    "plea": {
+      "lemma": "plea",
+      "pos": "noun",
+      "definition": "a formal claim made in court",
+      "synonyms": [
+        "claim",
+        "appeal",
+        "petition"
+      ],
+      "de": "das Plädoyer, die Berufung"
+    },
+    "succeeded": {
+      "lemma": "succeed",
+      "pos": "verb",
+      "definition": "to achieve the intended result",
+      "synonyms": [
+        "worked",
+        "prevailed",
+        "came off"
+      ],
+      "de": "Erfolg haben"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "chroniclers",
+        "scholars of the past",
+        "annalists"
+      ],
+      "de": "der Historiker"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employed",
+        "applied",
+        "drawn on"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "success": {
+      "lemma": "success",
+      "pos": "noun",
+      "definition": "the achieving of an aim",
+      "synonyms": [
+        "achievement",
+        "triumph",
+        "accomplishment"
+      ],
+      "de": "der Erfolg"
+    },
+    "rates": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "how often something happens, measured against a total",
+      "synonyms": [
+        "frequencies",
+        "proportions",
+        "ratios"
+      ],
+      "de": "die Rate, die Quote"
+    },
+    "estimate": {
+      "lemma": "estimate",
+      "pos": "verb",
+      "definition": "to judge roughly the size or amount of something",
+      "synonyms": [
+        "gauge",
+        "approximate",
+        "assess"
+      ],
+      "de": "schätzen"
+    },
+    "literacy": {
+      "lemma": "literacy",
+      "pos": "noun",
+      "definition": "the ability to read and write",
+      "synonyms": [
+        "reading ability",
+        "learning",
+        "education"
+      ],
+      "de": "die Lese- und Schreibfähigkeit"
+    },
+    "ordinary": {
+      "lemma": "ordinary",
+      "pos": "adjective",
+      "definition": "common; not special",
+      "synonyms": [
+        "common",
+        "average",
+        "everyday"
+      ],
+      "de": "gewöhnlich, einfach"
+    },
+    "men": {
+      "lemma": "man",
+      "pos": "noun",
+      "definition": "an adult male person",
+      "synonyms": [
+        "males",
+        "gentlemen",
+        "fellows"
+      ],
+      "de": "der Mann"
+    },
+    "examining": {
+      "lemma": "examine",
+      "pos": "verb",
+      "definition": "to study something closely",
+      "synonyms": [
+        "studying",
+        "inspecting",
+        "analyzing"
+      ],
+      "de": "untersuchen"
+    },
+    "sixteenth-century": {
+      "lemma": "sixteenth-century",
+      "pos": "adjective",
+      "definition": "from the 1500s",
+      "synonyms": [
+        "1500s",
+        "Tudor-era"
+      ],
+      "de": "aus dem 16. Jahrhundert"
+    },
+    "middlesex": {
+      "lemma": "Middlesex",
+      "pos": "proper noun",
+      "definition": "a former county of England that included part of London",
+      "synonyms": [],
+      "de": "Middlesex"
+    },
+    "legal": {
+      "lemma": "legal",
+      "pos": "adjective",
+      "definition": "having to do with the law",
+      "synonyms": [
+        "juridical",
+        "judicial",
+        "law-related"
+      ],
+      "de": "rechtlich, Rechts-"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "chronicler",
+        "scholar of the past",
+        "annalist"
+      ],
+      "de": "der Historiker"
+    },
+    "imogen": {
+      "lemma": "Imogen",
+      "pos": "proper noun",
+      "definition": "first name of the legal historian in the text",
+      "synonyms": [],
+      "de": "Imogen (Vorname)"
+    },
+    "thrale": {
+      "lemma": "Thrale",
+      "pos": "proper noun",
+      "definition": "family name of the legal historian in the text",
+      "synonyms": [],
+      "de": "Thrale (Nachname)"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to learn something through study or research",
+      "synonyms": [
+        "discovered",
+        "determined",
+        "established"
+      ],
+      "de": "herausfinden"
+    },
+    "parishes": {
+      "lemma": "parish",
+      "pos": "noun",
+      "definition": "a small area with its own church and priest",
+      "synonyms": [
+        "districts",
+        "communities",
+        "congregations"
+      ],
+      "de": "die Pfarrei, die Gemeinde"
+    },
+    "grammar": {
+      "lemma": "grammar",
+      "pos": "adjective",
+      "definition": "in \"grammar school\": in old England, a school that taught Latin and reading to boys",
+      "synonyms": [
+        "Latin",
+        "secondary",
+        "classical"
+      ],
+      "de": "Latein- (grammar school = Lateinschule)"
+    },
+    "school": {
+      "lemma": "school",
+      "pos": "noun",
+      "definition": "a place where children are taught",
+      "synonyms": [
+        "academy",
+        "schoolhouse",
+        "institution"
+      ],
+      "de": "die Schule"
+    },
+    "pleaded": {
+      "lemma": "plead",
+      "pos": "verb",
+      "definition": "to claim something formally in a court of law",
+      "synonyms": [
+        "claimed",
+        "argued",
+        "asserted"
+      ],
+      "de": "sich berufen auf, plädieren"
+    },
+    "successfully": {
+      "lemma": "successfully",
+      "pos": "adverb",
+      "definition": "with the intended result",
+      "synonyms": [
+        "effectively",
+        "with success",
+        "victoriously"
+      ],
+      "de": "erfolgreich"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere"
+    },
+    "convicts": {
+      "lemma": "convict",
+      "pos": "noun",
+      "definition": "a person found guilty of a crime",
+      "synonyms": [
+        "criminals",
+        "felons",
+        "prisoners"
+      ],
+      "de": "der Verurteilte"
+    },
+    "failed": {
+      "lemma": "fail",
+      "pos": "verb",
+      "definition": "to not succeed at something",
+      "synonyms": [
+        "flunked",
+        "did not pass",
+        "missed"
+      ],
+      "de": "nicht bestehen, scheitern"
+    },
+    "session": {
+      "lemma": "session",
+      "pos": "noun",
+      "definition": "a sitting of a court; one of the regular meetings at which cases are tried",
+      "synonyms": [
+        "sitting",
+        "hearing",
+        "term"
+      ],
+      "de": "die Sitzung"
+    },
+    "passed": {
+      "lemma": "pass",
+      "pos": "verb",
+      "definition": "to succeed in a test",
+      "synonyms": [
+        "succeeded in",
+        "got through",
+        "cleared"
+      ],
+      "de": "bestehen"
+    },
+    "tried": {
+      "lemma": "try",
+      "pos": "verb",
+      "definition": "to judge someone in a court of law",
+      "synonyms": [
+        "judged",
+        "prosecuted",
+        "heard"
+      ],
+      "de": "vor Gericht stellen, verhandeln"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "not existing before",
+      "synonyms": [
+        "fresh",
+        "further",
+        "another"
+      ],
+      "de": "neu"
+    },
+    "offense": {
+      "lemma": "offense",
+      "pos": "noun",
+      "definition": "a crime",
+      "synonyms": [
+        "crime",
+        "misdeed",
+        "violation"
+      ],
+      "de": "die Straftat"
+    },
+    "weeks": {
+      "lemma": "week",
+      "pos": "noun",
+      "definition": "a period of seven days",
+      "synonyms": [
+        "seven days",
+        "sennights"
+      ],
+      "de": "die Woche"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "after some time",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "then"
+      ],
+      "de": "später"
+    },
+    "findings": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "what a study finds",
+      "synonyms": [
+        "results",
+        "conclusions",
+        "discoveries"
+      ],
+      "de": "das Ergebnis, der Befund"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers to pick from",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahlmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows correct reasoning",
+      "synonyms": [
+        "rationally",
+        "reasonably",
+        "coherently"
+      ],
+      "de": "logisch"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "schools": {
+      "lemma": "school",
+      "pos": "noun",
+      "definition": "a place where children are taught",
+      "synonyms": [
+        "academies",
+        "schoolhouses",
+        "institutions"
+      ],
+      "de": "die Schule"
+    },
+    "probably": {
+      "lemma": "probably",
+      "pos": "adverb",
+      "definition": "very likely",
+      "synonyms": [
+        "likely",
+        "presumably",
+        "most likely"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "definition": "not much; only a small amount of",
+      "synonyms": [
+        "scant",
+        "slight",
+        "small"
+      ],
+      "de": "wenig, gering"
+    },
+    "raise": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to increase the level of something",
+      "synonyms": [
+        "increase",
+        "boost",
+        "lift"
+      ],
+      "de": "erhöhen, heben"
+    },
+    "convict": {
+      "lemma": "convict",
+      "pos": "noun",
+      "definition": "a person found guilty of a crime",
+      "synonyms": [
+        "criminal",
+        "felon",
+        "prisoner"
+      ],
+      "de": "der Verurteilte"
+    },
+    "pass": {
+      "lemma": "pass",
+      "pos": "verb",
+      "definition": "to succeed in a test",
+      "synonyms": [
+        "succeed in",
+        "get through",
+        "clear"
+      ],
+      "de": "bestehen"
+    },
+    "judges": {
+      "lemma": "judge",
+      "pos": "noun",
+      "definition": "a public official who decides cases in a court of law",
+      "synonyms": [
+        "justices",
+        "magistrates",
+        "adjudicators"
+      ],
+      "de": "der Richter"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "definition": "to allow someone to do something",
+      "synonyms": [
+        "allowed",
+        "permitted",
+        "enabled"
+      ],
+      "de": "lassen, erlauben"
+    },
+    "read": {
+      "lemma": "read",
+      "pos": "verb",
+      "definition": "to look at written words and understand them",
+      "synonyms": [
+        "decipher",
+        "peruse",
+        "make out"
+      ],
+      "de": "lesen"
+    },
+    "test": {
+      "lemma": "test",
+      "pos": "noun",
+      "definition": "a trial to find out what someone can do",
+      "synonyms": [
+        "examination",
+        "trial",
+        "check"
+      ],
+      "de": "die Prüfung, der Test"
+    },
+    "reluctant": {
+      "lemma": "reluctant",
+      "pos": "adjective",
+      "definition": "not wanting to do something",
+      "synonyms": [
+        "unwilling",
+        "loath",
+        "hesitant"
+      ],
+      "de": "widerwillig, abgeneigt"
+    },
+    "hang": {
+      "lemma": "hang",
+      "pos": "verb",
+      "definition": "to kill someone by hanging from a rope around the neck",
+      "synonyms": [
+        "execute",
+        "send to the gallows",
+        "string up"
+      ],
+      "de": "hängen, erhängen"
+    },
+    "minor": {
+      "lemma": "minor",
+      "pos": "adjective",
+      "definition": "not serious or important",
+      "synonyms": [
+        "petty",
+        "small",
+        "trivial"
+      ],
+      "de": "geringfügig"
+    },
+    "offenses": {
+      "lemma": "offense",
+      "pos": "noun",
+      "definition": "a crime",
+      "synonyms": [
+        "crimes",
+        "misdeeds",
+        "violations"
+      ],
+      "de": "die Straftat"
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "noun",
+      "definition": "a part of a whole; proportion",
+      "synonyms": [
+        "proportion",
+        "percentage",
+        "portion"
+      ],
+      "de": "der Anteil"
+    },
+    "pleas": {
+      "lemma": "plea",
+      "pos": "noun",
+      "definition": "a formal claim made in court",
+      "synonyms": [
+        "claims",
+        "appeals",
+        "petitions"
+      ],
+      "de": "das Plädoyer, die Berufung"
+    },
+    "unreliable": {
+      "lemma": "unreliable",
+      "pos": "adjective",
+      "definition": "not able to be trusted",
+      "synonyms": [
+        "undependable",
+        "untrustworthy",
+        "doubtful"
+      ],
+      "de": "unzuverlässig"
+    },
+    "measure": {
+      "lemma": "measure",
+      "pos": "noun",
+      "definition": "a way of judging or estimating something",
+      "synonyms": [
+        "gauge",
+        "indicator",
+        "yardstick"
+      ],
+      "de": "das Maß, der Maßstab"
+    },
+    "truly": {
+      "lemma": "truly",
+      "pos": "adverb",
+      "definition": "really; in fact",
+      "synonyms": [
+        "really",
+        "genuinely",
+        "actually"
+      ],
+      "de": "wirklich, tatsächlich"
+    }
+  }
+}

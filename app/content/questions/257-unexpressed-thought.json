@@ -1,0 +1,846 @@
+{
+  "id": "q-unexpressed-thought",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "blocks": [
+    {
+      "text": "The following text is from Paul Laurence Dunbar's 1896 poem \"Unexpressed.\"\n\nDeep in my heart that aches with the repression,\nAnd strives with plenitude of bitter pain,\nThere lives a thought that clamors for expression,\nAnd spends its undelivered force in vain.\n\nWhat boots it that some other may have thought it?\nThe right of thoughts' expression is divine;\nThe price of pain I pay for it has bought it,\nI care not who lays claim to it—'t is mine!\n\nAnd yet not mine until it be delivered;\nThe manner of its birth shall prove the test.\nAlas, alas, my rock of pride is shivered—\nI beat my brow—the thought still unexpressed."
+    }
+  ],
+  "question": "Which choice best describes the overall structure of the text?",
+  "choices": {
+    "A": "The speaker argues that a thought belongs to whoever has suffered for it, then decides that it belongs instead to whoever first gives it expression.",
+    "B": "An image of bodily pain in the first stanza is answered in the last by an image of birth, suggesting that the speaker's suffering will end once the thought is delivered.",
+    "C": "A claim the speaker makes in the middle of the poem is undercut by a condition that he then admits he has not met.",
+    "D": "The speaker rests his claim first on his suffering and then on the divine right of expression, two grounds that the final stanza sets against each other."
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "The claim comes in the second stanza: whoever else \"may have thought it,\" the pain he has paid \"has bought it\"—\"'t is mine!\" The third stanza adds a condition: \"not mine until it be delivered.\" The last line shows the condition unmet: \"the thought still unexpressed.\" So a claim made mid-poem is undercut by a condition he admits he has not satisfied, as C says.",
+  "why": {
+    "A": "The strongest trap: the third stanza does tie ownership to expression. But it never hands the thought to whoever expresses it first; the speaker has already said \"I care not who lays claim to it,\" and the condition concerns his own delivery of it and \"the manner of its birth,\" not who gets there first.",
+    "B": "The birth image is there (\"delivered,\" \"birth\"), but the last stanza promises no end to the suffering: it ends with his pride \"shivered\" and the thought still unexpressed, so the image marks a failure rather than a coming relief.",
+    "D": "Both grounds appear in the second stanza, but they work together there, and the final stanza does not weigh one against the other; it adds a new condition, delivery, that neither ground satisfies."
+  },
+  "glossary": {
+    "following": {
+      "lemma": "following",
+      "pos": "adjective",
+      "definition": "coming next in time",
+      "synonyms": [
+        "next",
+        "subsequent",
+        "succeeding"
+      ],
+      "de": "folgend, nachfolgend"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "paul": {
+      "lemma": "Paul Laurence Dunbar",
+      "pos": "proper noun",
+      "definition": "first name of Paul Laurence Dunbar, American poet (1872–1906)",
+      "synonyms": [],
+      "de": "Paul (Vorname)"
+    },
+    "laurence": {
+      "lemma": "Paul Laurence Dunbar",
+      "pos": "proper noun",
+      "definition": "middle name of the American poet Paul Laurence Dunbar",
+      "synonyms": [],
+      "de": "Laurence (zweiter Vorname)"
+    },
+    "dunbar": {
+      "lemma": "Dunbar",
+      "pos": "proper noun",
+      "definition": "Paul Laurence Dunbar, American poet and novelist (1872–1906)",
+      "synonyms": [],
+      "de": "Dunbar (Nachname)"
+    },
+    "poem": {
+      "lemma": "poem",
+      "pos": "noun",
+      "definition": "a piece of writing in verse",
+      "synonyms": [
+        "verse",
+        "lyric",
+        "ode"
+      ],
+      "de": "das Gedicht"
+    },
+    "unexpressed": {
+      "lemma": "unexpressed",
+      "pos": "adjective",
+      "definition": "not put into words; not yet said or written",
+      "synonyms": [
+        "unspoken",
+        "unvoiced",
+        "unuttered"
+      ],
+      "de": "unausgesprochen"
+    },
+    "deep": {
+      "lemma": "deep",
+      "pos": "adverb",
+      "definition": "far inside",
+      "synonyms": [
+        "far down",
+        "far inside",
+        "profoundly"
+      ],
+      "de": "tief"
+    },
+    "heart": {
+      "lemma": "heart",
+      "pos": "noun",
+      "definition": "the center of a person's feelings",
+      "synonyms": [
+        "soul",
+        "breast",
+        "spirit"
+      ],
+      "de": "das Herz"
+    },
+    "aches": {
+      "lemma": "ache",
+      "pos": "verb",
+      "definition": "to feel a dull, continuing pain",
+      "synonyms": [
+        "hurts",
+        "throbs",
+        "suffers"
+      ],
+      "de": "schmerzen, wehtun"
+    },
+    "repression": {
+      "lemma": "repression",
+      "pos": "noun",
+      "definition": "the holding back of a thought or feeling",
+      "synonyms": [
+        "restraint",
+        "suppression",
+        "holding back"
+      ],
+      "de": "die Unterdrückung"
+    },
+    "strives": {
+      "lemma": "strive",
+      "pos": "verb",
+      "definition": "to struggle hard",
+      "synonyms": [
+        "struggles",
+        "labors",
+        "battles"
+      ],
+      "de": "ringen, kämpfen"
+    },
+    "plenitude": {
+      "lemma": "plenitude",
+      "pos": "noun",
+      "definition": "a great abundance; fullness",
+      "synonyms": [
+        "abundance",
+        "fullness",
+        "profusion"
+      ],
+      "de": "die Fülle"
+    },
+    "bitter": {
+      "lemma": "bitter",
+      "pos": "adjective",
+      "definition": "causing deep sorrow or resentment",
+      "synonyms": [
+        "painful",
+        "harsh",
+        "grievous"
+      ],
+      "de": "bitter"
+    },
+    "pain": {
+      "lemma": "pain",
+      "pos": "noun",
+      "definition": "suffering of the mind or body",
+      "synonyms": [
+        "suffering",
+        "anguish",
+        "distress"
+      ],
+      "de": "der Schmerz"
+    },
+    "lives": {
+      "lemma": "live",
+      "pos": "verb",
+      "definition": "to exist; to be present",
+      "synonyms": [
+        "exists",
+        "dwells",
+        "abides"
+      ],
+      "de": "leben, wohnen"
+    },
+    "thought": {
+      "lemma": "thought",
+      "pos": "noun",
+      "definition": "an idea formed in the mind",
+      "synonyms": [
+        "idea",
+        "notion",
+        "conception"
+      ],
+      "de": "der Gedanke"
+    },
+    "clamors": {
+      "lemma": "clamor",
+      "pos": "verb",
+      "definition": "to demand something loudly and insistently",
+      "synonyms": [
+        "cries out",
+        "demands",
+        "pleads"
+      ],
+      "de": "lautstark verlangen"
+    },
+    "expression": {
+      "lemma": "expression",
+      "pos": "noun",
+      "definition": "the act of putting a thought into words",
+      "synonyms": [
+        "utterance",
+        "voicing",
+        "articulation"
+      ],
+      "de": "der Ausdruck"
+    },
+    "spends": {
+      "lemma": "spend",
+      "pos": "verb",
+      "definition": "to use up energy or force",
+      "synonyms": [
+        "uses up",
+        "expends",
+        "exhausts"
+      ],
+      "de": "verbrauchen, aufwenden"
+    },
+    "undelivered": {
+      "lemma": "undelivered",
+      "pos": "adjective",
+      "definition": "not released or brought out",
+      "synonyms": [
+        "unreleased",
+        "withheld",
+        "pent-up"
+      ],
+      "de": "nicht freigesetzt, ungeboren"
+    },
+    "force": {
+      "lemma": "force",
+      "pos": "noun",
+      "definition": "strength or energy",
+      "synonyms": [
+        "strength",
+        "energy",
+        "power"
+      ],
+      "de": "die Kraft"
+    },
+    "vain": {
+      "lemma": "vain",
+      "pos": "adjective",
+      "definition": "useless (\"in vain\" = without result)",
+      "synonyms": [
+        "futile",
+        "fruitless",
+        "useless"
+      ],
+      "de": "vergeblich (\"umsonst\")"
+    },
+    "boots": {
+      "lemma": "boot",
+      "pos": "verb",
+      "definition": "(old) to be of use; \"what boots it\" = what does it matter",
+      "synonyms": [
+        "avails",
+        "profits",
+        "matters"
+      ],
+      "de": "nützen (\"was nützt es\")"
+    },
+    "right": {
+      "lemma": "right",
+      "pos": "noun",
+      "definition": "a moral or legal claim to have or do something",
+      "synonyms": [
+        "entitlement",
+        "prerogative",
+        "privilege"
+      ],
+      "de": "das Recht"
+    },
+    "thoughts": {
+      "lemma": "thought",
+      "pos": "noun",
+      "definition": "an idea formed in the mind",
+      "synonyms": [
+        "ideas",
+        "notions",
+        "conceptions"
+      ],
+      "de": "der Gedanke"
+    },
+    "divine": {
+      "lemma": "divine",
+      "pos": "adjective",
+      "definition": "coming from God; sacred",
+      "synonyms": [
+        "godly",
+        "sacred",
+        "holy"
+      ],
+      "de": "göttlich"
+    },
+    "price": {
+      "lemma": "price",
+      "pos": "noun",
+      "definition": "what must be given up or suffered to get something",
+      "synonyms": [
+        "cost",
+        "sacrifice",
+        "toll"
+      ],
+      "de": "der Preis"
+    },
+    "pay": {
+      "lemma": "pay",
+      "pos": "verb",
+      "definition": "to suffer something as the cost of getting something",
+      "synonyms": [
+        "give",
+        "suffer",
+        "spend"
+      ],
+      "de": "bezahlen"
+    },
+    "bought": {
+      "lemma": "buy",
+      "pos": "verb",
+      "definition": "to gain something at a cost",
+      "synonyms": [
+        "purchased",
+        "earned",
+        "won"
+      ],
+      "de": "erkaufen, erwerben"
+    },
+    "care": {
+      "lemma": "care",
+      "pos": "verb",
+      "definition": "to mind or be concerned (\"I care not\" = I do not care)",
+      "synonyms": [
+        "mind",
+        "bother",
+        "worry"
+      ],
+      "de": "sich kümmern, sich scheren"
+    },
+    "lays": {
+      "lemma": "lay",
+      "pos": "verb",
+      "definition": "to put forward (\"lay claim to\" = say that something is yours)",
+      "synonyms": [
+        "stakes",
+        "asserts",
+        "puts forward"
+      ],
+      "de": "erheben (Anspruch)"
+    },
+    "claim": {
+      "lemma": "claim",
+      "pos": "noun",
+      "definition": "a demand to have something as one's own",
+      "synonyms": [
+        "title",
+        "entitlement",
+        "demand"
+      ],
+      "de": "der Anspruch"
+    },
+    "t": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "definition": "(old, poetic) short for \"it\" in \"'t is\" (it is)",
+      "synonyms": [
+        "it"
+      ],
+      "de": "es"
+    },
+    "delivered": {
+      "lemma": "deliver",
+      "pos": "verb",
+      "definition": "to bring forth, as in giving birth; here, to put into words",
+      "synonyms": [
+        "brought forth",
+        "uttered",
+        "released"
+      ],
+      "de": "zur Welt bringen, aussprechen"
+    },
+    "manner": {
+      "lemma": "manner",
+      "pos": "noun",
+      "definition": "the way something is done",
+      "synonyms": [
+        "way",
+        "style",
+        "fashion"
+      ],
+      "de": "die Art, die Weise"
+    },
+    "birth": {
+      "lemma": "birth",
+      "pos": "noun",
+      "definition": "the coming into being of something",
+      "synonyms": [
+        "emergence",
+        "origin",
+        "creation"
+      ],
+      "de": "die Geburt"
+    },
+    "prove": {
+      "lemma": "prove",
+      "pos": "verb",
+      "definition": "to serve as or turn out to be",
+      "synonyms": [
+        "serve as",
+        "turn out",
+        "constitute"
+      ],
+      "de": "sich erweisen als"
+    },
+    "test": {
+      "lemma": "test",
+      "pos": "noun",
+      "definition": "a way of deciding whether something is genuine",
+      "synonyms": [
+        "proof",
+        "criterion",
+        "trial"
+      ],
+      "de": "die Probe, der Prüfstein"
+    },
+    "alas": {
+      "lemma": "alas",
+      "pos": "interjection",
+      "definition": "(old) a cry of sorrow or regret",
+      "synonyms": [
+        "sadly",
+        "unfortunately",
+        "woe"
+      ],
+      "de": "ach, leider"
+    },
+    "rock": {
+      "lemma": "rock",
+      "pos": "noun",
+      "definition": "something solid one relies on (\"rock of pride\")",
+      "synonyms": [
+        "foundation",
+        "bulwark",
+        "mainstay"
+      ],
+      "de": "der Fels"
+    },
+    "pride": {
+      "lemma": "pride",
+      "pos": "noun",
+      "definition": "a high opinion of oneself and one's rights",
+      "synonyms": [
+        "self-esteem",
+        "dignity",
+        "self-respect"
+      ],
+      "de": "der Stolz"
+    },
+    "shivered": {
+      "lemma": "shiver",
+      "pos": "verb",
+      "definition": "(old) to break into many small pieces",
+      "synonyms": [
+        "shattered",
+        "smashed",
+        "splintered"
+      ],
+      "de": "zersplittern, zerschmettern"
+    },
+    "beat": {
+      "lemma": "beat",
+      "pos": "verb",
+      "definition": "to hit repeatedly",
+      "synonyms": [
+        "strike",
+        "pound",
+        "hit"
+      ],
+      "de": "schlagen"
+    },
+    "brow": {
+      "lemma": "brow",
+      "pos": "noun",
+      "definition": "the forehead",
+      "synonyms": [
+        "forehead",
+        "temple"
+      ],
+      "de": "die Stirn"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "describes": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "depict",
+        "characterize"
+      ],
+      "de": "beschreiben"
+    },
+    "overall": {
+      "lemma": "overall",
+      "pos": "adjective",
+      "definition": "taking everything into account",
+      "synonyms": [
+        "general",
+        "total",
+        "complete"
+      ],
+      "de": "gesamt, insgesamt"
+    },
+    "structure": {
+      "lemma": "structure",
+      "pos": "noun",
+      "definition": "the way the parts of something are organized",
+      "synonyms": [
+        "organization",
+        "arrangement",
+        "layout"
+      ],
+      "de": "die Struktur, der Aufbau"
+    },
+    "speaker": {
+      "lemma": "speaker",
+      "pos": "noun",
+      "definition": "the voice that speaks in a poem",
+      "synonyms": [
+        "voice",
+        "persona",
+        "narrator"
+      ],
+      "de": "der Sprecher, das lyrische Ich"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons for a view",
+      "synonyms": [
+        "contend",
+        "maintain",
+        "claim"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "belongs": {
+      "lemma": "belong",
+      "pos": "verb",
+      "definition": "to be the property of someone",
+      "synonyms": [
+        "is owned by",
+        "pertains",
+        "goes"
+      ],
+      "de": "gehören"
+    },
+    "whoever": {
+      "lemma": "whoever",
+      "pos": "pronoun",
+      "definition": "any person who; no matter who",
+      "synonyms": [
+        "anyone who",
+        "whatever person"
+      ],
+      "de": "wer auch immer"
+    },
+    "suffered": {
+      "lemma": "suffer",
+      "pos": "verb",
+      "definition": "to experience something bad",
+      "synonyms": [
+        "endure",
+        "experience",
+        "undergo"
+      ],
+      "de": "erleiden"
+    },
+    "decides": {
+      "lemma": "decide",
+      "pos": "verb",
+      "definition": "to come to a conclusion",
+      "synonyms": [
+        "concludes",
+        "determines",
+        "resolves"
+      ],
+      "de": "entscheiden, beschließen"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "in place of the thing just mentioned",
+      "synonyms": [
+        "alternatively",
+        "in its place",
+        "as a substitute"
+      ],
+      "de": "stattdessen"
+    },
+    "gives": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to provide (\"give expression to\" = express)",
+      "synonyms": [
+        "provides",
+        "lends",
+        "grants"
+      ],
+      "de": "geben, verleihen"
+    },
+    "image": {
+      "lemma": "image",
+      "pos": "noun",
+      "definition": "a picture formed in the mind",
+      "synonyms": [
+        "picture",
+        "idea",
+        "representation"
+      ],
+      "de": "das Bild, die Vorstellung"
+    },
+    "bodily": {
+      "lemma": "bodily",
+      "pos": "adjective",
+      "definition": "of the body",
+      "synonyms": [
+        "physical",
+        "corporeal",
+        "fleshly"
+      ],
+      "de": "körperlich"
+    },
+    "stanza": {
+      "lemma": "stanza",
+      "pos": "noun",
+      "definition": "a group of lines forming a section of a poem",
+      "synonyms": [
+        "verse",
+        "strophe"
+      ],
+      "de": "die Strophe"
+    },
+    "answered": {
+      "lemma": "answer",
+      "pos": "verb",
+      "definition": "to match or respond to something",
+      "synonyms": [
+        "matched",
+        "echoed",
+        "met"
+      ],
+      "de": "beantworten, entsprechen"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "adjective",
+      "definition": "final; coming at the end",
+      "synonyms": [
+        "final",
+        "closing",
+        "concluding"
+      ],
+      "de": "letzte(r)"
+    },
+    "suggesting": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to bring an idea or feeling to mind",
+      "synonyms": [
+        "evoking",
+        "implying",
+        "hinting at"
+      ],
+      "de": "andeuten, nahelegen"
+    },
+    "suffering": {
+      "lemma": "suffering",
+      "pos": "noun",
+      "definition": "pain or distress",
+      "synonyms": [
+        "pain",
+        "anguish",
+        "distress"
+      ],
+      "de": "das Leiden"
+    },
+    "end": {
+      "lemma": "end",
+      "pos": "verb",
+      "definition": "to come to a stop",
+      "synonyms": [
+        "stop",
+        "cease",
+        "finish"
+      ],
+      "de": "enden"
+    },
+    "makes": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause something to be a certain way",
+      "synonyms": [
+        "renders",
+        "causes",
+        "turns"
+      ],
+      "de": "machen"
+    },
+    "middle": {
+      "lemma": "middle",
+      "pos": "noun",
+      "definition": "the central point of a period",
+      "synonyms": [
+        "midpoint",
+        "center",
+        "midst"
+      ],
+      "de": "die Mitte"
+    },
+    "undercut": {
+      "lemma": "undercut",
+      "pos": "verb",
+      "definition": "to weaken something by undermining its basis",
+      "synonyms": [
+        "undermine",
+        "weaken",
+        "subvert"
+      ],
+      "de": "untergraben, unterminieren"
+    },
+    "condition": {
+      "lemma": "condition",
+      "pos": "noun",
+      "definition": "something that must happen before something else can",
+      "synonyms": [
+        "requirement",
+        "prerequisite",
+        "stipulation"
+      ],
+      "de": "die Bedingung"
+    },
+    "admits": {
+      "lemma": "admit",
+      "pos": "verb",
+      "definition": "to agree, often unwillingly, that something is true",
+      "synonyms": [
+        "concede",
+        "confess",
+        "acknowledge"
+      ],
+      "de": "zugeben, einräumen"
+    },
+    "met": {
+      "lemma": "meet",
+      "pos": "verb",
+      "definition": "to satisfy a requirement",
+      "synonyms": [
+        "satisfied",
+        "fulfilled",
+        "fulfil"
+      ],
+      "de": "erfüllen"
+    },
+    "rests": {
+      "lemma": "rest",
+      "pos": "verb",
+      "definition": "\"rest on\": to depend on or be based on",
+      "synonyms": [
+        "depends",
+        "relies",
+        "is based"
+      ],
+      "de": "beruhen"
+    },
+    "grounds": {
+      "lemma": "ground",
+      "pos": "noun",
+      "definition": "a reason or basis for a belief",
+      "synonyms": [
+        "reasons",
+        "bases",
+        "justifications"
+      ],
+      "de": "der Grund"
+    },
+    "final": {
+      "lemma": "final",
+      "pos": "adjective",
+      "definition": "coming at the end; last",
+      "synonyms": [
+        "last",
+        "closing",
+        "concluding"
+      ],
+      "de": "letzte, abschließend"
+    },
+    "sets": {
+      "lemma": "set",
+      "pos": "verb",
+      "definition": "to place (\"set against\" = oppose, compare)",
+      "synonyms": [
+        "places",
+        "puts",
+        "pits"
+      ],
+      "de": "stellen (\"gegenüberstellen\")"
+    }
+  }
+}

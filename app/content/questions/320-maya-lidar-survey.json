@@ -1,0 +1,512 @@
+{
+  "id": "q-maya-lidar-survey",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "Lidar, a survey method that maps the ground beneath a forest canopy by timing laser pulses reflected from it, has transformed the study of the ancient Maya. A 2018 survey of some 2,100 square kilometers in northern Guatemala revealed what decades of fieldwork on foot—slowed by dense vegetation, by seasonal flooding, and by the sheer extent of the ______ more than 60,000 structures, among them causeways, terraces, and defensive walls."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "region—had missed:",
+    "B": "region, had missed:",
+    "C": "region—had missed;",
+    "D": "region had missed—"
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "Two boundaries are tested. The interrupter \"slowed by dense vegetation, by seasonal flooding, and by the sheer extent of the region\" opened with a dash after \"fieldwork on foot,\" so it must close with a dash before the rest of the clause, \"had missed.\" Then \"A 2018 survey … revealed what decades of fieldwork on foot … had missed\" is a complete clause, and a colon introduces what was missed: \"more than 60,000 structures ….\" Only A does both.",
+  "why": {
+    "B": "The colon is right, but the interrupter opened with a dash, so a comma cannot close it; the commas inside it only separate its three \"by\" phrases.",
+    "C": "The closing dash is right, but a semicolon must be followed by an independent clause, and \"more than 60,000 structures, among them …\" has no verb.",
+    "D": "The dash after \"missed\" pairs with the opening dash, so \"had missed\" falls inside the interrupter and the main clause becomes \"revealed what decades of fieldwork on foot more than 60,000 structures,\" which has no verb for \"what.\""
+  },
+  "glossary": {
+    "ancient": {
+      "lemma": "ancient",
+      "pos": "adjective",
+      "definition": "very old; from long ago",
+      "synonyms": [
+        "old",
+        "early",
+        "bygone"
+      ],
+      "de": "antik, alt"
+    },
+    "beneath": {
+      "lemma": "beneath",
+      "pos": "preposition",
+      "definition": "under; lower than",
+      "synonyms": [
+        "under",
+        "below",
+        "underneath"
+      ],
+      "de": "unter, unterhalb"
+    },
+    "canopy": {
+      "lemma": "canopy",
+      "pos": "noun",
+      "definition": "the layer of treetops that covers a forest like a roof",
+      "synonyms": [
+        "treetops",
+        "cover",
+        "leaf cover"
+      ],
+      "de": "das Kronendach"
+    },
+    "causeways": {
+      "lemma": "causeway",
+      "pos": "noun",
+      "definition": "a raised road across low or wet ground",
+      "synonyms": [
+        "raised road",
+        "embankment",
+        "roadway"
+      ],
+      "de": "der Damm, die Dammstraße"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "decennium",
+        "ten-year span"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "defensive": {
+      "lemma": "defensive",
+      "pos": "adjective",
+      "definition": "built to protect against attack",
+      "synonyms": [
+        "protective",
+        "fortified",
+        "guarding"
+      ],
+      "de": "Verteidigungs-"
+    },
+    "dense": {
+      "lemma": "dense",
+      "pos": "adjective",
+      "definition": "thick and closely packed",
+      "synonyms": [
+        "thick",
+        "lush",
+        "impenetrable"
+      ],
+      "de": "dicht"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "extent": {
+      "lemma": "extent",
+      "pos": "noun",
+      "definition": "the size or area that something covers",
+      "synonyms": [
+        "size",
+        "area",
+        "expanse"
+      ],
+      "de": "die Ausdehnung"
+    },
+    "fieldwork": {
+      "lemma": "fieldwork",
+      "pos": "noun",
+      "definition": "research done at a site rather than in a lab or office",
+      "synonyms": [
+        "field research",
+        "excavation",
+        "on-site study"
+      ],
+      "de": "die Feldforschung"
+    },
+    "flooding": {
+      "lemma": "flooding",
+      "pos": "noun",
+      "definition": "water covering land that is normally dry",
+      "synonyms": [
+        "inundation",
+        "overflow",
+        "deluge"
+      ],
+      "de": "die Überschwemmung"
+    },
+    "foot": {
+      "lemma": "foot",
+      "pos": "noun",
+      "definition": "used in \"on foot\": walking, rather than using machines or aircraft",
+      "synonyms": [
+        "base",
+        "bottom",
+        "walking"
+      ],
+      "de": "der Fuß"
+    },
+    "forest": {
+      "lemma": "forest",
+      "pos": "noun",
+      "definition": "a large area covered with trees",
+      "synonyms": [
+        "woods",
+        "woodland",
+        "jungle"
+      ],
+      "de": "der Wald"
+    },
+    "ground": {
+      "lemma": "ground",
+      "pos": "noun",
+      "definition": "the surface of the earth",
+      "synonyms": [
+        "earth",
+        "soil",
+        "land"
+      ],
+      "de": "der Boden"
+    },
+    "guatemala": {
+      "lemma": "Guatemala",
+      "pos": "proper noun",
+      "definition": "a country in Central America",
+      "synonyms": [],
+      "de": "Guatemala"
+    },
+    "kilometers": {
+      "lemma": "kilometer",
+      "pos": "noun",
+      "definition": "a distance of 1,000 meters",
+      "synonyms": [
+        "km",
+        "thousand meters",
+        "klick"
+      ],
+      "de": "der Kilometer"
+    },
+    "laser": {
+      "lemma": "laser",
+      "pos": "noun",
+      "definition": "a device that makes a narrow, strong beam of light",
+      "synonyms": [
+        "light beam",
+        "ray",
+        "beam"
+      ],
+      "de": "der Laser"
+    },
+    "lidar": {
+      "lemma": "lidar",
+      "pos": "noun",
+      "definition": "a survey method that measures distance with laser pulses (light detection and ranging)",
+      "synonyms": [
+        "laser scanning",
+        "laser radar",
+        "laser survey"
+      ],
+      "de": "das Lidar"
+    },
+    "maps": {
+      "lemma": "map",
+      "pos": "verb",
+      "definition": "to make a map of an area",
+      "synonyms": [
+        "chart",
+        "plot",
+        "survey"
+      ],
+      "de": "kartieren"
+    },
+    "maya": {
+      "lemma": "Maya",
+      "pos": "proper noun",
+      "definition": "a people of southern Mexico and Central America whose cities flourished about AD 250-900",
+      "synonyms": [],
+      "de": "die Maya"
+    },
+    "method": {
+      "lemma": "method",
+      "pos": "noun",
+      "definition": "a way of doing something",
+      "synonyms": [
+        "technique",
+        "procedure",
+        "approach"
+      ],
+      "de": "die Methode"
+    },
+    "missed": {
+      "lemma": "miss",
+      "pos": "verb",
+      "definition": "to fail to notice or find something",
+      "synonyms": [
+        "overlook",
+        "fail to see",
+        "pass over"
+      ],
+      "de": "übersehen"
+    },
+    "northern": {
+      "lemma": "northern",
+      "pos": "adjective",
+      "definition": "in the north",
+      "synonyms": [
+        "north",
+        "northerly",
+        "upper"
+      ],
+      "de": "nördlich"
+    },
+    "pulses": {
+      "lemma": "pulse",
+      "pos": "noun",
+      "definition": "a short burst of light or energy",
+      "synonyms": [
+        "burst",
+        "flash",
+        "beat"
+      ],
+      "de": "der Impuls"
+    },
+    "reflected": {
+      "lemma": "reflect",
+      "pos": "verb",
+      "definition": "to send light back from a surface",
+      "synonyms": [
+        "bounce back",
+        "return",
+        "mirror"
+      ],
+      "de": "reflektieren, zurückwerfen"
+    },
+    "region": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "a large area of a country",
+      "synonyms": [
+        "area",
+        "district",
+        "zone"
+      ],
+      "de": "die Region, das Gebiet"
+    },
+    "revealed": {
+      "lemma": "reveal",
+      "pos": "verb",
+      "definition": "to show something that was hidden",
+      "synonyms": [
+        "uncover",
+        "expose",
+        "disclose"
+      ],
+      "de": "enthüllen, zeigen"
+    },
+    "seasonal": {
+      "lemma": "seasonal",
+      "pos": "adjective",
+      "definition": "happening only at certain times of the year (here: rivers that flow only in the wet season)",
+      "synonyms": [
+        "periodic",
+        "intermittent",
+        "occasional"
+      ],
+      "de": "saisonal, zeitweise"
+    },
+    "sheer": {
+      "lemma": "sheer",
+      "pos": "adjective",
+      "definition": "used to stress how great something is",
+      "synonyms": [
+        "pure",
+        "utter",
+        "absolute"
+      ],
+      "de": "schier, bloß"
+    },
+    "slowed": {
+      "lemma": "slow",
+      "pos": "verb",
+      "definition": "to make something go more slowly",
+      "synonyms": [
+        "delay",
+        "hinder",
+        "hold back"
+      ],
+      "de": "verlangsamen, bremsen"
+    },
+    "square": {
+      "lemma": "square",
+      "pos": "adjective",
+      "definition": "used with a unit to measure area (\"square kilometers\")",
+      "synonyms": [
+        "squared",
+        "area",
+        "quadrate"
+      ],
+      "de": "Quadrat-"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "structures": {
+      "lemma": "structure",
+      "pos": "noun",
+      "definition": "a building or other thing that has been built",
+      "synonyms": [
+        "building",
+        "construction",
+        "edifice"
+      ],
+      "de": "das Bauwerk"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "the work of learning about a subject",
+      "synonyms": [
+        "research",
+        "investigation",
+        "scholarship"
+      ],
+      "de": "die Erforschung, das Studium"
+    },
+    "survey": {
+      "lemma": "survey",
+      "pos": "noun",
+      "definition": "a careful measuring and mapping of an area",
+      "synonyms": [
+        "mapping",
+        "study",
+        "inspection"
+      ],
+      "de": "die Vermessung, die Untersuchung"
+    },
+    "terraces": {
+      "lemma": "terrace",
+      "pos": "noun",
+      "definition": "a flat strip cut into a hillside for farming",
+      "synonyms": [
+        "step",
+        "ledge",
+        "bench"
+      ],
+      "de": "die Terrasse"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "timing": {
+      "lemma": "time",
+      "pos": "verb",
+      "definition": "to measure how long something takes",
+      "synonyms": [
+        "clock",
+        "measure",
+        "gauge"
+      ],
+      "de": "die Zeit messen, stoppen"
+    },
+    "transformed": {
+      "lemma": "transform",
+      "pos": "verb",
+      "definition": "to change something completely",
+      "synonyms": [
+        "change",
+        "revolutionize",
+        "remake"
+      ],
+      "de": "verwandeln, grundlegend verändern"
+    },
+    "vegetation": {
+      "lemma": "vegetation",
+      "pos": "noun",
+      "definition": "plants and trees in an area",
+      "synonyms": [
+        "plant life",
+        "greenery",
+        "foliage"
+      ],
+      "de": "die Vegetation, der Pflanzenwuchs"
+    },
+    "walls": {
+      "lemma": "wall",
+      "pos": "noun",
+      "definition": "a long structure of stone or earth that encloses or protects an area",
+      "synonyms": [
+        "rampart",
+        "barrier",
+        "fortification"
+      ],
+      "de": "die Mauer"
+    }
+  }
+}

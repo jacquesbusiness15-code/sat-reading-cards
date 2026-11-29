@@ -1,0 +1,978 @@
+{
+  "id": "q-foxfire-clock",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "About 100 of the roughly 150,000 described species of fungi are known to glow, a light sometimes called foxfire."
+    },
+    {
+      "kind": "note",
+      "text": "One hypothesis holds that the glow is a by-product of metabolism with no function; another holds that it attracts insects that carry the fungus's spores away."
+    },
+    {
+      "kind": "note",
+      "text": "In 2019, mycologist Inês Carvalho found that the glow of a Brazilian forest mushroom is controlled by an internal clock, so that it peaks at night; since producing light costs a fungus energy, such a clock would be expected only if the glow serves some purpose."
+    },
+    {
+      "kind": "note",
+      "text": "Carvalho also set acrylic replicas of the mushroom on the forest floor at night, some lit by green LEDs and some unlit; the lit replicas caught many more insects, including beetles known to carry spores."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to explain why the timing of the mushroom's glow matters to the debate over whether fungal glow has a function. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "The glow peaks at night, Carvalho found, the same hours in which her lit replicas of the mushroom drew far more insects, spore-carrying beetles among them, than unlit ones did.",
+    "B": "Light costs a fungus energy, so the clock Carvalho found, which keeps the mushroom's glow to the hours when it can be seen, is hard to square with a glow that does nothing.",
+    "C": "Although producing light costs a fungus energy, the Brazilian mushroom Carvalho studied glows most strongly at night, when an internal clock brings its light to a peak.",
+    "D": "Whether fungal glow is a by-product of metabolism or a lure for spore carriers, Carvalho found that in one Brazilian mushroom an internal clock makes it peak at night."
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "The goal asks why the timing of the glow matters to the debate over whether it has a function. The reason is in the second half of the third note: light costs energy, so a clock that limits glowing to the hours when it can be seen would be expected only if the glow serves a purpose. Choice B gives exactly that link: because of the cost, a clock that keeps the glow to the visible hours does not fit the view that the glow does nothing (the by-product hypothesis).",
+  "why": {
+    "A": "The strongest trap. It joins the night-time peak to evidence that light draws spore carriers, but the replicas were simply tested at night; nothing in the notes says the insects come only then, so the choice never shows why the timing itself bears on the debate. The energy-cost reasoning that does is missing.",
+    "C": "It sets the energy cost beside the night-time peak, but its \"although\" presents the timing as a puzzle in spite of the cost; it never draws the conclusion that the timing points to a function, so it does not connect the finding to the debate.",
+    "D": "It names both sides of the debate and the timing finding, but it only places them side by side; it never says why a clock-controlled night peak favors one side."
+  },
+  "glossary": {
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "approximately",
+      "synonyms": [
+        "about",
+        "approximately",
+        "around"
+      ],
+      "de": "ungefähr, etwa"
+    },
+    "described": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "characterize",
+        "present"
+      ],
+      "de": "beschreiben"
+    },
+    "species": {
+      "lemma": "species",
+      "pos": "noun",
+      "definition": "a group of plants or animals of the same kind",
+      "synonyms": [
+        "kind",
+        "type",
+        "variety"
+      ],
+      "de": "die Art, die Spezies"
+    },
+    "fungi": {
+      "lemma": "fungus",
+      "pos": "noun",
+      "definition": "a living thing such as a mushroom or mold that feeds on other matter",
+      "synonyms": [
+        "mushroom",
+        "mold",
+        "mycete"
+      ],
+      "de": "der Pilz"
+    },
+    "known": {
+      "lemma": "known",
+      "pos": "adjective",
+      "definition": "recognized or familiar",
+      "synonyms": [
+        "recognized",
+        "established",
+        "familiar"
+      ],
+      "de": "bekannt"
+    },
+    "glow": {
+      "lemma": "glow",
+      "pos": "noun",
+      "definition": "a soft, steady light given off by something",
+      "synonyms": [
+        "gleam",
+        "shine",
+        "radiance"
+      ],
+      "de": "das Leuchten"
+    },
+    "light": {
+      "lemma": "light",
+      "pos": "noun",
+      "definition": "the energy from the sun or a lamp that makes things visible",
+      "synonyms": [
+        "illumination",
+        "radiation",
+        "brightness"
+      ],
+      "de": "das Licht"
+    },
+    "sometimes": {
+      "lemma": "sometimes",
+      "pos": "adverb",
+      "definition": "on some occasions but not always",
+      "synonyms": [
+        "occasionally",
+        "at times",
+        "now and then"
+      ],
+      "de": "manchmal"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "definition": "named; having a particular name",
+      "synonyms": [
+        "named",
+        "known as",
+        "termed"
+      ],
+      "de": "genannt"
+    },
+    "foxfire": {
+      "lemma": "foxfire",
+      "pos": "noun",
+      "definition": "the faint light given off by some fungi on rotting wood",
+      "synonyms": [
+        "fungal glow",
+        "fairy fire",
+        "bioluminescence"
+      ],
+      "de": "das Holzleuchten"
+    },
+    "hypothesis": {
+      "lemma": "hypothesis",
+      "pos": "noun",
+      "definition": "an idea or explanation that has not yet been proven and can be tested",
+      "synonyms": [
+        "theory",
+        "proposition",
+        "supposition"
+      ],
+      "de": "die Hypothese, die Annahme"
+    },
+    "holds": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to claim or believe (\"hold that\")",
+      "synonyms": [
+        "maintains",
+        "claims",
+        "contends"
+      ],
+      "de": "behaupten, die Auffassung vertreten"
+    },
+    "by-product": {
+      "lemma": "by-product",
+      "pos": "noun",
+      "definition": "something produced by accident while making something else",
+      "synonyms": [
+        "side effect",
+        "spin-off",
+        "offshoot"
+      ],
+      "de": "das Nebenprodukt"
+    },
+    "metabolism": {
+      "lemma": "metabolism",
+      "pos": "noun",
+      "definition": "the chemical processes by which a living thing uses food and energy",
+      "synonyms": [
+        "body chemistry",
+        "biochemistry",
+        "digestion"
+      ],
+      "de": "der Stoffwechsel"
+    },
+    "function": {
+      "lemma": "function",
+      "pos": "noun",
+      "definition": "the purpose or role something has",
+      "synonyms": [
+        "role",
+        "purpose",
+        "job"
+      ],
+      "de": "die Funktion"
+    },
+    "attracts": {
+      "lemma": "attract",
+      "pos": "verb",
+      "definition": "to draw an animal toward itself",
+      "synonyms": [
+        "draws",
+        "lures",
+        "pulls in"
+      ],
+      "de": "anlocken"
+    },
+    "insects": {
+      "lemma": "insect",
+      "pos": "noun",
+      "definition": "a small animal with six legs and a body in three parts, such as a fly or beetle",
+      "synonyms": [
+        "bug",
+        "arthropod"
+      ],
+      "de": "das Insekt"
+    },
+    "carry": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to take something from one place to another",
+      "synonyms": [
+        "transport",
+        "bring",
+        "convey"
+      ],
+      "de": "tragen, befördern"
+    },
+    "fungus": {
+      "lemma": "fungus",
+      "pos": "noun",
+      "definition": "a living thing such as a mushroom or mold that feeds on other matter",
+      "synonyms": [
+        "mushroom",
+        "mold",
+        "mycete"
+      ],
+      "de": "der Pilz"
+    },
+    "spores": {
+      "lemma": "spore",
+      "pos": "noun",
+      "definition": "a tiny cell a fungus releases, which can grow into a new fungus",
+      "synonyms": [
+        "seed",
+        "germ",
+        "propagule"
+      ],
+      "de": "die Spore"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "definition": "at a distance from a place",
+      "synonyms": [
+        "distant",
+        "off",
+        "removed"
+      ],
+      "de": "entfernt, weg"
+    },
+    "mycologist": {
+      "lemma": "mycologist",
+      "pos": "noun",
+      "definition": "a scientist who studies fungi",
+      "synonyms": [
+        "fungus scientist",
+        "fungal biologist",
+        "botanist"
+      ],
+      "de": "der Mykologe"
+    },
+    "inês": {
+      "lemma": "Inês",
+      "pos": "proper noun",
+      "definition": "first name of Inês Carvalho, an invented mycologist in the notes",
+      "synonyms": [],
+      "de": "Inês"
+    },
+    "carvalho": {
+      "lemma": "Carvalho",
+      "pos": "proper noun",
+      "definition": "family name of Inês Carvalho, an invented mycologist in the notes",
+      "synonyms": [],
+      "de": "Carvalho"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "brazilian": {
+      "lemma": "Brazilian",
+      "pos": "adjective",
+      "definition": "from Brazil",
+      "synonyms": [
+        "of Brazil"
+      ],
+      "de": "brasilianisch"
+    },
+    "forest": {
+      "lemma": "forest",
+      "pos": "noun",
+      "definition": "a large area covered with trees",
+      "synonyms": [
+        "woodland",
+        "woods",
+        "jungle"
+      ],
+      "de": "der Wald"
+    },
+    "mushroom": {
+      "lemma": "mushroom",
+      "pos": "noun",
+      "definition": "the part of a fungus that grows above the ground, often with a cap and stem",
+      "synonyms": [
+        "toadstool",
+        "fungus",
+        "fruiting body"
+      ],
+      "de": "der Pilz"
+    },
+    "controlled": {
+      "lemma": "control",
+      "pos": "verb",
+      "definition": "to direct or regulate how something works",
+      "synonyms": [
+        "regulated",
+        "governed",
+        "directed"
+      ],
+      "de": "steuern"
+    },
+    "internal": {
+      "lemma": "internal",
+      "pos": "adjective",
+      "definition": "inside the living thing itself",
+      "synonyms": [
+        "inner",
+        "inside",
+        "built-in"
+      ],
+      "de": "inner"
+    },
+    "clock": {
+      "lemma": "clock",
+      "pos": "noun",
+      "definition": "in biology, a system inside a cell that keeps a daily rhythm",
+      "synonyms": [
+        "timekeeper",
+        "pacemaker",
+        "oscillator"
+      ],
+      "de": "die Uhr (innere Uhr)"
+    },
+    "peaks": {
+      "lemma": "peak",
+      "pos": "verb",
+      "definition": "to reach its highest point",
+      "synonyms": [
+        "tops out",
+        "culminates",
+        "crests"
+      ],
+      "de": "seinen Höhepunkt erreichen"
+    },
+    "night": {
+      "lemma": "night",
+      "pos": "noun",
+      "definition": "the time of darkness between evening and morning",
+      "synonyms": [
+        "nighttime",
+        "darkness"
+      ],
+      "de": "die Nacht"
+    },
+    "producing": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to make or create something",
+      "synonyms": [
+        "making",
+        "creating",
+        "generating"
+      ],
+      "de": "erzeugen, produzieren"
+    },
+    "costs": {
+      "lemma": "cost",
+      "pos": "verb",
+      "definition": "to require something such as money or energy",
+      "synonyms": [
+        "requires",
+        "takes",
+        "demands"
+      ],
+      "de": "kosten"
+    },
+    "energy": {
+      "lemma": "energy",
+      "pos": "noun",
+      "definition": "the power a living thing needs to grow and act",
+      "synonyms": [
+        "fuel",
+        "power",
+        "strength"
+      ],
+      "de": "die Energie"
+    },
+    "expected": {
+      "lemma": "expected",
+      "pos": "adjective",
+      "definition": "thought likely to happen",
+      "synonyms": [
+        "anticipated",
+        "predicted",
+        "awaited"
+      ],
+      "de": "erwartet"
+    },
+    "serves": {
+      "lemma": "serve",
+      "pos": "verb",
+      "definition": "to have a use; to fulfill (\"serve a purpose\")",
+      "synonyms": [
+        "fulfills",
+        "meets",
+        "answers"
+      ],
+      "de": "dienen, erfüllen"
+    },
+    "purpose": {
+      "lemma": "purpose",
+      "pos": "noun",
+      "definition": "the reason something is done",
+      "synonyms": [
+        "aim",
+        "goal",
+        "function"
+      ],
+      "de": "der Zweck"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "verb",
+      "definition": "to put something in a place",
+      "synonyms": [
+        "placed",
+        "put",
+        "laid"
+      ],
+      "de": "aufstellen, legen"
+    },
+    "acrylic": {
+      "lemma": "acrylic",
+      "pos": "adjective",
+      "definition": "made of a clear, hard plastic",
+      "synonyms": [
+        "plastic",
+        "synthetic",
+        "Plexiglas"
+      ],
+      "de": "aus Acrylglas"
+    },
+    "replicas": {
+      "lemma": "replica",
+      "pos": "noun",
+      "definition": "an exact copy of something",
+      "synonyms": [
+        "copies",
+        "models",
+        "imitations"
+      ],
+      "de": "die Nachbildung"
+    },
+    "floor": {
+      "lemma": "floor",
+      "pos": "noun",
+      "definition": "the ground surface (\"forest floor\" = the ground in a forest)",
+      "synonyms": [
+        "ground",
+        "bottom",
+        "surface"
+      ],
+      "de": "der Boden"
+    },
+    "lit": {
+      "lemma": "lit",
+      "pos": "adjective",
+      "definition": "having lights; lighted",
+      "synonyms": [
+        "illuminated",
+        "lighted",
+        "bright"
+      ],
+      "de": "beleuchtet"
+    },
+    "green": {
+      "lemma": "green",
+      "pos": "adjective",
+      "definition": "having the color of grass",
+      "synonyms": [
+        "verdant",
+        "emerald",
+        "leaf-colored"
+      ],
+      "de": "grün"
+    },
+    "leds": {
+      "lemma": "LED",
+      "pos": "noun",
+      "definition": "a light-emitting diode, an energy-saving electric light",
+      "synonyms": [
+        "diode lights",
+        "LED lamps"
+      ],
+      "de": "die LEDs"
+    },
+    "unlit": {
+      "lemma": "unlit",
+      "pos": "adjective",
+      "definition": "without lights",
+      "synonyms": [
+        "dark",
+        "unlighted"
+      ],
+      "de": "unbeleuchtet"
+    },
+    "caught": {
+      "lemma": "catch",
+      "pos": "verb",
+      "definition": "to trap and hold an animal",
+      "synonyms": [
+        "trapped",
+        "captured",
+        "snared"
+      ],
+      "de": "fangen"
+    },
+    "including": {
+      "lemma": "include",
+      "pos": "verb",
+      "definition": "to contain as a part (\"including\": as well as)",
+      "synonyms": [
+        "comprising",
+        "counting",
+        "involving"
+      ],
+      "de": "einschließlich"
+    },
+    "beetles": {
+      "lemma": "beetle",
+      "pos": "noun",
+      "definition": "an insect with hard wing covers",
+      "synonyms": [
+        "insects",
+        "bugs"
+      ],
+      "de": "der Käfer"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (\"take notes\")",
+      "synonyms": [
+        "written",
+        "jotted",
+        "made"
+      ],
+      "de": "(Notizen) machen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short written record of facts, made while studying",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give the reason for something",
+      "synonyms": [
+        "account for",
+        "clarify",
+        "make clear"
+      ],
+      "de": "erklären"
+    },
+    "timing": {
+      "lemma": "timing",
+      "pos": "noun",
+      "definition": "the choice of when something happens",
+      "synonyms": [
+        "schedule",
+        "scheduling",
+        "time"
+      ],
+      "de": "der Zeitpunkt, das Timing"
+    },
+    "matters": {
+      "lemma": "matter",
+      "pos": "verb",
+      "definition": "to be important",
+      "synonyms": [
+        "counts",
+        "signifies",
+        "is significant"
+      ],
+      "de": "wichtig sein, zählen"
+    },
+    "debate": {
+      "lemma": "debate",
+      "pos": "noun",
+      "definition": "a discussion in which people hold different views",
+      "synonyms": [
+        "dispute",
+        "argument",
+        "controversy"
+      ],
+      "de": "die Debatte"
+    },
+    "fungal": {
+      "lemma": "fungal",
+      "pos": "adjective",
+      "definition": "relating to fungi",
+      "synonyms": [
+        "fungous",
+        "mycotic",
+        "mushroom"
+      ],
+      "de": "Pilz-"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "hours": {
+      "lemma": "hour",
+      "pos": "noun",
+      "definition": "a period of sixty minutes; in the plural, a part of the day",
+      "synonyms": [
+        "period",
+        "time"
+      ],
+      "de": "die Stunde"
+    },
+    "drew": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "to attract",
+      "synonyms": [
+        "attracted",
+        "lured",
+        "pulled in"
+      ],
+      "de": "anlocken, anziehen"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "a great deal"
+      ],
+      "de": "weit, viel"
+    },
+    "spore-carrying": {
+      "lemma": "spore-carrying",
+      "pos": "adjective",
+      "definition": "carrying a fungus's spores from place to place",
+      "synonyms": [
+        "spore-bearing",
+        "spore-transporting"
+      ],
+      "de": "sporentragend"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used to avoid repeating a noun (\"unlit ones\" = unlit replicas)",
+      "synonyms": [
+        "those",
+        "items"
+      ],
+      "de": "die (anderen)"
+    },
+    "keeps": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to hold within limits (\"keep to\")",
+      "synonyms": [
+        "confines",
+        "restricts",
+        "limits"
+      ],
+      "de": "beschränken"
+    },
+    "seen": {
+      "lemma": "see",
+      "pos": "verb",
+      "definition": "to notice with the eyes",
+      "synonyms": [
+        "observed",
+        "spotted",
+        "witnessed"
+      ],
+      "de": "sehen"
+    },
+    "hard": {
+      "lemma": "hard",
+      "pos": "adjective",
+      "definition": "difficult",
+      "synonyms": [
+        "difficult",
+        "tough",
+        "tricky"
+      ],
+      "de": "schwer, schwierig"
+    },
+    "square": {
+      "lemma": "square",
+      "pos": "verb",
+      "definition": "to make fit (\"hard to square with\" = hard to reconcile with)",
+      "synonyms": [
+        "reconcile",
+        "fit",
+        "match"
+      ],
+      "de": "in Einklang bringen"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "definition": "not anything",
+      "synonyms": [
+        "not anything",
+        "none",
+        "zero"
+      ],
+      "de": "nichts"
+    },
+    "studied": {
+      "lemma": "study",
+      "pos": "verb",
+      "definition": "to examine something carefully in order to learn about it",
+      "synonyms": [
+        "examined",
+        "researched",
+        "investigated"
+      ],
+      "de": "untersuchen, erforschen"
+    },
+    "glows": {
+      "lemma": "glow",
+      "pos": "verb",
+      "definition": "to give off a soft, steady light",
+      "synonyms": [
+        "shines",
+        "gleams",
+        "beams"
+      ],
+      "de": "leuchten"
+    },
+    "strongly": {
+      "lemma": "strongly",
+      "pos": "adverb",
+      "definition": "with great force or intensity",
+      "synonyms": [
+        "powerfully",
+        "intensely",
+        "forcefully"
+      ],
+      "de": "stark"
+    },
+    "brings": {
+      "lemma": "bring",
+      "pos": "verb",
+      "definition": "to cause to reach a state (\"bring to a peak\")",
+      "synonyms": [
+        "drives",
+        "raises",
+        "carries"
+      ],
+      "de": "bringen"
+    },
+    "peak": {
+      "lemma": "peak",
+      "pos": "noun",
+      "definition": "the highest point",
+      "synonyms": [
+        "height",
+        "maximum",
+        "high point"
+      ],
+      "de": "der Höhepunkt"
+    },
+    "lure": {
+      "lemma": "lure",
+      "pos": "verb",
+      "definition": "to attract an animal, often into a trap",
+      "synonyms": [
+        "attract",
+        "entice",
+        "draw"
+      ],
+      "de": "anlocken"
+    },
+    "spore": {
+      "lemma": "spore",
+      "pos": "noun",
+      "definition": "a tiny cell a fungus releases, which can grow into a new fungus (\"spore carrier\")",
+      "synonyms": [
+        "seed",
+        "germ",
+        "propagule"
+      ],
+      "de": "die Spore"
+    },
+    "carriers": {
+      "lemma": "carrier",
+      "pos": "noun",
+      "definition": "an animal that carries something, such as spores, from place to place",
+      "synonyms": [
+        "bearers",
+        "transporters",
+        "vectors"
+      ],
+      "de": "der Träger, der Überträger"
+    },
+    "makes": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause someone to be or feel something",
+      "synonyms": [
+        "causes",
+        "renders",
+        "leaves"
+      ],
+      "de": "machen, bewirken"
+    }
+  }
+}

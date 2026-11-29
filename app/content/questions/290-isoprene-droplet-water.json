@@ -1,0 +1,963 @@
+{
+  "id": "q-isoprene-droplet-water",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Over forests, isoprene, a gas released by leaves, is oxidized into compounds called epoxydiols, which become airborne particles only if they dissolve into existing droplets that are both wet and acidic—conditions that sulfate, formed from the sulfur dioxide emitted by coal plants, supplies at once, since it both acidifies droplets and draws water vapor into them. As coal-plant emissions in the southeastern United States fell by about 70 percent between 2001 and 2013, atmospheric chemist Rhea Thorvaldsen found that isoprene-derived particle mass fell at inland monitoring sites roughly in step with sulfate. At sites along the Gulf Coast, where humid sea air keeps droplets wet throughout the year, the decline was only about a third as large, though sulfate fell there by a similar amount. This pattern suggests that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "reducing sulfate lowers isoprene-derived particle mass chiefly by making droplets less acidic, an effect that coastal humidity partly offsets.",
+    "B": "falling coal-plant emissions reduced sulfate by a comparable amount at the Gulf Coast sites and at the inland monitoring sites.",
+    "C": "at the inland sites, part of the decline in these particles likely came from droplets drying out as sulfate fell, not only from their becoming less acidic.",
+    "D": "humid sea air makes Gulf Coast droplets more acidic than inland ones, so less sulfate is needed there to turn epoxydiols into particles."
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "Sulfate does two jobs: it acidifies droplets and \"draws water vapor into them.\" At the coast, sea air keeps droplets wet no matter what happens to sulfate, so the sulfate decline there removed only the acidity effect, and particle mass fell only a third as much. Inland, the same sulfate decline cut particle mass about three times as much, so the extra loss must come from the job the coast did not lose: keeping droplets wet. Inland, then, the particles fell partly because droplets dried out, not only because they became less acidic.",
+  "why": {
+    "A": "The strongest trap. It is cautious and uses the text's mechanism, but it picks the wrong job: humidity supplies water, not acidity, so it cannot offset lost acidity. The coastal comparison points to droplet water, not acidity, as the extra factor inland.",
+    "B": "True but unresponsive. The text states that sulfate fell by a similar amount at both kinds of sites; that is part of the setup, not a conclusion drawn from the pattern.",
+    "D": "Not supported. The text says sea air keeps droplets wet, not that it makes them acidic; this repeats the text's words (\"humid sea air\") while inventing a new role for them."
+  },
+  "glossary": {
+    "forests": {
+      "lemma": "forest",
+      "pos": "noun",
+      "definition": "a large area covered with trees",
+      "synonyms": [
+        "woods",
+        "woodland",
+        "timberland"
+      ],
+      "de": "der Wald"
+    },
+    "gas": {
+      "lemma": "gas",
+      "pos": "noun",
+      "definition": "a substance like air that is neither solid nor liquid",
+      "synonyms": [
+        "vapor",
+        "air"
+      ],
+      "de": "das Gas"
+    },
+    "released": {
+      "lemma": "release",
+      "pos": "verb",
+      "definition": "to let a substance escape into the air or surroundings",
+      "synonyms": [
+        "emit",
+        "give off",
+        "discharge"
+      ],
+      "de": "freisetzen, abgeben"
+    },
+    "leaves": {
+      "lemma": "leaf",
+      "pos": "noun",
+      "definition": "one of the flat green parts growing from a plant stem",
+      "synonyms": [
+        "foliage",
+        "blade",
+        "frond"
+      ],
+      "de": "das Blatt"
+    },
+    "oxidized": {
+      "lemma": "oxidize",
+      "pos": "verb",
+      "definition": "to change chemically by combining with oxygen",
+      "synonyms": [
+        "oxygenated",
+        "rusted"
+      ],
+      "de": "oxidiert"
+    },
+    "compounds": {
+      "lemma": "compound",
+      "pos": "noun",
+      "definition": "a chemical substance made of two or more elements",
+      "synonyms": [
+        "chemical",
+        "substance",
+        "molecule"
+      ],
+      "de": "die Verbindung (chemisch)"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "definition": "named; having a particular name",
+      "synonyms": [
+        "named",
+        "known as",
+        "termed"
+      ],
+      "de": "genannt"
+    },
+    "become": {
+      "lemma": "become",
+      "pos": "verb",
+      "definition": "to begin to be something",
+      "synonyms": [
+        "grow",
+        "turn",
+        "get"
+      ],
+      "de": "werden"
+    },
+    "airborne": {
+      "lemma": "airborne",
+      "pos": "adjective",
+      "definition": "carried through the air",
+      "synonyms": [
+        "in the air",
+        "floating",
+        "wind-borne"
+      ],
+      "de": "in der Luft befindlich, über die Luft verbreitet"
+    },
+    "particles": {
+      "lemma": "particle",
+      "pos": "noun",
+      "definition": "an extremely small piece of matter",
+      "synonyms": [
+        "grain",
+        "speck",
+        "fragment"
+      ],
+      "de": "das Teilchen, der Partikel"
+    },
+    "dissolve": {
+      "lemma": "dissolve",
+      "pos": "verb",
+      "definition": "to make a solid disappear into a liquid by mixing it in",
+      "synonyms": [
+        "melt",
+        "break down",
+        "liquefy"
+      ],
+      "de": "lösen, auflösen"
+    },
+    "existing": {
+      "lemma": "existing",
+      "pos": "adjective",
+      "definition": "already in use",
+      "synonyms": [
+        "current",
+        "present",
+        "established"
+      ],
+      "de": "bestehend, vorhanden"
+    },
+    "droplets": {
+      "lemma": "droplet",
+      "pos": "noun",
+      "definition": "a very small drop of liquid",
+      "synonyms": [
+        "drop",
+        "bead",
+        "particle"
+      ],
+      "de": "das Tröpfchen"
+    },
+    "wet": {
+      "lemma": "wet",
+      "pos": "adjective",
+      "definition": "containing water",
+      "synonyms": [
+        "moist",
+        "watery",
+        "damp"
+      ],
+      "de": "feucht, nass"
+    },
+    "acidic": {
+      "lemma": "acidic",
+      "pos": "adjective",
+      "definition": "containing acid",
+      "synonyms": [
+        "acid",
+        "sour"
+      ],
+      "de": "sauer"
+    },
+    "conditions": {
+      "lemma": "condition",
+      "pos": "noun",
+      "definition": "a situation or circumstance that affects how something happens",
+      "synonyms": [
+        "circumstances",
+        "situations",
+        "settings"
+      ],
+      "de": "die Bedingung"
+    },
+    "sulfate": {
+      "lemma": "sulfate",
+      "pos": "noun",
+      "definition": "a compound of sulfur and oxygen; in air, tiny acidic particles formed from sulfur dioxide",
+      "synonyms": [
+        "sulphate",
+        "SO4"
+      ],
+      "de": "das Sulfat"
+    },
+    "formed": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come into existence",
+      "synonyms": [
+        "develop",
+        "originate",
+        "arise"
+      ],
+      "de": "entstehen"
+    },
+    "sulfur": {
+      "lemma": "sulfur",
+      "pos": "noun",
+      "definition": "a yellow chemical element (\"sulfur dioxide\" = a gas given off when coal is burned)",
+      "synonyms": [
+        "sulphur",
+        "brimstone"
+      ],
+      "de": "der Schwefel"
+    },
+    "dioxide": {
+      "lemma": "dioxide",
+      "pos": "noun",
+      "definition": "a compound with two oxygen atoms",
+      "synonyms": [
+        "oxide"
+      ],
+      "de": "das Dioxid"
+    },
+    "coal": {
+      "lemma": "coal",
+      "pos": "noun",
+      "definition": "a black rock burned as fuel; here used before a noun",
+      "synonyms": [
+        "fuel",
+        "carbon"
+      ],
+      "de": "die Kohle; Kohle-"
+    },
+    "plants": {
+      "lemma": "plant",
+      "pos": "noun",
+      "definition": "a factory or power station",
+      "synonyms": [
+        "power stations",
+        "factories",
+        "works"
+      ],
+      "de": "das Kraftwerk"
+    },
+    "supplies": {
+      "lemma": "supply",
+      "pos": "verb",
+      "definition": "to provide",
+      "synonyms": [
+        "provides",
+        "gives",
+        "furnishes"
+      ],
+      "de": "liefern, bereitstellen"
+    },
+    "draws": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "to pull in",
+      "synonyms": [
+        "pulls",
+        "attracts",
+        "takes in"
+      ],
+      "de": "anziehen, aufnehmen"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid in seas, rivers and living bodies",
+      "synonyms": [
+        "H2O",
+        "liquid",
+        "fluid"
+      ],
+      "de": "das Wasser"
+    },
+    "vapor": {
+      "lemma": "vapor",
+      "pos": "noun",
+      "definition": "a gas formed from a liquid, such as water",
+      "synonyms": [
+        "steam",
+        "gas",
+        "mist"
+      ],
+      "de": "der Dampf"
+    },
+    "emissions": {
+      "lemma": "emission",
+      "pos": "noun",
+      "definition": "a gas sent out into the air",
+      "synonyms": [
+        "discharges",
+        "releases",
+        "output"
+      ],
+      "de": "die Emission, der Ausstoß"
+    },
+    "southeastern": {
+      "lemma": "southeastern",
+      "pos": "adjective",
+      "definition": "in or from the southeast",
+      "synonyms": [
+        "southeast"
+      ],
+      "de": "südöstlich"
+    },
+    "united": {
+      "lemma": "United",
+      "pos": "proper noun",
+      "definition": "part of the name United States",
+      "synonyms": [],
+      "de": "Vereinigte"
+    },
+    "states": {
+      "lemma": "States",
+      "pos": "proper noun",
+      "definition": "part of the name United States",
+      "synonyms": [],
+      "de": "Staaten"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become lower in amount",
+      "synonyms": [
+        "dropped",
+        "declined",
+        "decreased"
+      ],
+      "de": "fielen, sanken"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "definition": "parts out of every hundred",
+      "synonyms": [
+        "per cent",
+        "percentage"
+      ],
+      "de": "das Prozent"
+    },
+    "chemist": {
+      "lemma": "chemist",
+      "pos": "noun",
+      "definition": "a scientist who studies substances and how they react",
+      "synonyms": [
+        "chemical scientist",
+        "scientist"
+      ],
+      "de": "der Chemiker, die Chemikerin"
+    },
+    "rhea": {
+      "lemma": "Rhea",
+      "pos": "proper noun",
+      "definition": "first name of Rhea Thorvaldsen, an atmospheric chemist in the text (an invented scholar)",
+      "synonyms": [],
+      "de": "Rhea"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "particle": {
+      "lemma": "particle",
+      "pos": "noun",
+      "definition": "a very small piece of matter; used here before a noun",
+      "synonyms": [
+        "speck",
+        "grain",
+        "mote"
+      ],
+      "de": "das Teilchen, die Partikel"
+    },
+    "mass": {
+      "lemma": "mass",
+      "pos": "noun",
+      "definition": "the amount of matter in something",
+      "synonyms": [
+        "amount",
+        "weight",
+        "quantity"
+      ],
+      "de": "die Masse"
+    },
+    "inland": {
+      "lemma": "inland",
+      "pos": "adverb",
+      "definition": "away from the coast, toward the interior of a land",
+      "synonyms": [
+        "landward",
+        "into the interior",
+        "upcountry"
+      ],
+      "de": "landeinwärts"
+    },
+    "monitoring": {
+      "lemma": "monitor",
+      "pos": "verb",
+      "definition": "to watch something closely over time",
+      "synonyms": [
+        "tracking",
+        "observing",
+        "watching"
+      ],
+      "de": "überwachen, beobachten"
+    },
+    "sites": {
+      "lemma": "site",
+      "pos": "noun",
+      "definition": "a place where measurements are taken",
+      "synonyms": [
+        "locations",
+        "stations",
+        "spots"
+      ],
+      "de": "der Standort, die Messstelle"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "approximately",
+      "synonyms": [
+        "about",
+        "approximately",
+        "around"
+      ],
+      "de": "ungefähr, etwa"
+    },
+    "step": {
+      "lemma": "step",
+      "pos": "noun",
+      "definition": "\"in step with\": moving at the same pace as",
+      "synonyms": [
+        "pace",
+        "stride",
+        "rhythm"
+      ],
+      "de": "der Schritt, der Gleichschritt"
+    },
+    "gulf": {
+      "lemma": "Gulf",
+      "pos": "proper noun",
+      "definition": "the Gulf of Mexico (\"Gulf Coast\" = the U.S. coast along it)",
+      "synonyms": [],
+      "de": "Golf"
+    },
+    "coast": {
+      "lemma": "coast",
+      "pos": "noun",
+      "definition": "the land next to the sea",
+      "synonyms": [
+        "shore",
+        "seaside",
+        "seaboard"
+      ],
+      "de": "die Küste"
+    },
+    "sea": {
+      "lemma": "sea",
+      "pos": "noun",
+      "definition": "the salt water that covers most of the earth",
+      "synonyms": [
+        "ocean",
+        "the deep"
+      ],
+      "de": "das Meer, die See"
+    },
+    "air": {
+      "lemma": "air",
+      "pos": "noun",
+      "definition": "the mixture of gases around the earth that we breathe",
+      "synonyms": [
+        "atmosphere"
+      ],
+      "de": "die Luft"
+    },
+    "keeps": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to continue to have",
+      "synonyms": [
+        "retains",
+        "preserves",
+        "holds"
+      ],
+      "de": "behalten"
+    },
+    "throughout": {
+      "lemma": "throughout",
+      "pos": "preposition",
+      "definition": "during the whole of a period of time",
+      "synonyms": [
+        "during",
+        "all through",
+        "for the whole of"
+      ],
+      "de": "während des gesamten, hindurch"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "decline": {
+      "lemma": "decline",
+      "pos": "noun",
+      "definition": "a decrease in amount or quality",
+      "synonyms": [
+        "decrease",
+        "drop",
+        "fall"
+      ],
+      "de": "der Rückgang"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big in size or amount",
+      "synonyms": [
+        "big",
+        "great",
+        "considerable"
+      ],
+      "de": "groß"
+    },
+    "similar": {
+      "lemma": "similar",
+      "pos": "adjective",
+      "definition": "almost the same but not exactly",
+      "synonyms": [
+        "alike",
+        "comparable",
+        "close"
+      ],
+      "de": "ähnlich"
+    },
+    "amount": {
+      "lemma": "amount",
+      "pos": "noun",
+      "definition": "how much there is of something",
+      "synonyms": [
+        "quantity",
+        "volume",
+        "measure"
+      ],
+      "de": "die Menge"
+    },
+    "pattern": {
+      "lemma": "pattern",
+      "pos": "noun",
+      "definition": "a regular way in which something happens or appears",
+      "synonyms": [
+        "trend",
+        "regularity",
+        "tendency"
+      ],
+      "de": "das Muster"
+    },
+    "suggests": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to indicate that something is probably true",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "reducing": {
+      "lemma": "reduce",
+      "pos": "verb",
+      "definition": "to make smaller or less",
+      "synonyms": [
+        "decrease",
+        "lower",
+        "cut"
+      ],
+      "de": "verringern, reduzieren"
+    },
+    "lowers": {
+      "lemma": "lower",
+      "pos": "verb",
+      "definition": "to make something less",
+      "synonyms": [
+        "reduces",
+        "decreases",
+        "brings down"
+      ],
+      "de": "senken"
+    },
+    "chiefly": {
+      "lemma": "chiefly",
+      "pos": "adverb",
+      "definition": "mainly; mostly",
+      "synonyms": [
+        "mainly",
+        "primarily",
+        "principally"
+      ],
+      "de": "hauptsächlich, vor allem"
+    },
+    "making": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or create something",
+      "synonyms": [
+        "produce",
+        "create",
+        "shoot"
+      ],
+      "de": "machen, drehen"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a change that something causes",
+      "synonyms": [
+        "impact",
+        "influence",
+        "result"
+      ],
+      "de": "die Wirkung, der Effekt"
+    },
+    "coastal": {
+      "lemma": "coastal",
+      "pos": "adjective",
+      "definition": "on or near the coast",
+      "synonyms": [
+        "seaside",
+        "shoreline",
+        "littoral"
+      ],
+      "de": "Küsten-, an der Küste"
+    },
+    "humidity": {
+      "lemma": "humidity",
+      "pos": "noun",
+      "definition": "the amount of water vapor in the air",
+      "synonyms": [
+        "moisture",
+        "dampness",
+        "humidness"
+      ],
+      "de": "die Luftfeuchtigkeit"
+    },
+    "partly": {
+      "lemma": "partly",
+      "pos": "adverb",
+      "definition": "to some extent, not completely",
+      "synonyms": [
+        "partially",
+        "in part",
+        "somewhat"
+      ],
+      "de": "teilweise"
+    },
+    "falling": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become lower in amount",
+      "synonyms": [
+        "decline",
+        "drop",
+        "decrease"
+      ],
+      "de": "sinken, fallen"
+    },
+    "reduced": {
+      "lemma": "reduce",
+      "pos": "verb",
+      "definition": "to make something smaller in amount or degree",
+      "synonyms": [
+        "decrease",
+        "lessen",
+        "diminish"
+      ],
+      "de": "verringern, reduzieren"
+    },
+    "comparable": {
+      "lemma": "comparable",
+      "pos": "adjective",
+      "definition": "similar enough to be compared",
+      "synonyms": [
+        "similar",
+        "equivalent",
+        "alike"
+      ],
+      "de": "vergleichbar"
+    },
+    "part": {
+      "lemma": "part",
+      "pos": "noun",
+      "definition": "a portion of something; 'in part' means partly",
+      "synonyms": [
+        "portion",
+        "share",
+        "degree"
+      ],
+      "de": "der Teil; zum Teil"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to have its origin in a particular place",
+      "synonyms": [
+        "originate",
+        "derive",
+        "stem"
+      ],
+      "de": "stammen, herkommen"
+    },
+    "drying": {
+      "lemma": "dry",
+      "pos": "verb",
+      "definition": "\"drying out\": becoming dry",
+      "synonyms": [
+        "losing water",
+        "desiccating",
+        "parching"
+      ],
+      "de": "austrocknen"
+    },
+    "becoming": {
+      "lemma": "become",
+      "pos": "verb",
+      "definition": "to begin to be",
+      "synonyms": [
+        "turn into",
+        "come to be",
+        "grow into"
+      ],
+      "de": "werden"
+    },
+    "makes": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause someone to be or feel something",
+      "synonyms": [
+        "causes",
+        "renders",
+        "leaves"
+      ],
+      "de": "machen, bewirken"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used to avoid repeating a noun (\"ones\" = droplets)",
+      "synonyms": [
+        "those"
+      ],
+      "de": "die (welche)"
+    },
+    "needed": {
+      "lemma": "need",
+      "pos": "verb",
+      "definition": "to require something",
+      "synonyms": [
+        "require",
+        "must have",
+        "depend on"
+      ],
+      "de": "brauchen, benötigen"
+    },
+    "turn": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "\"turn into\": to change into",
+      "synonyms": [
+        "convert",
+        "change",
+        "transform"
+      ],
+      "de": "umwandeln"
+    },
+    "isoprene": {
+      "lemma": "isoprene",
+      "pos": "noun",
+      "definition": "a gas given off by many trees and plants",
+      "synonyms": [
+        "methylbutadiene",
+        "plant gas"
+      ],
+      "de": "das Isopren"
+    },
+    "epoxydiols": {
+      "lemma": "epoxydiol",
+      "pos": "noun",
+      "definition": "a compound formed when isoprene reacts in air",
+      "synonyms": [
+        "IEPOX",
+        "isoprene epoxydiol"
+      ],
+      "de": "das Epoxydiol"
+    },
+    "emitted": {
+      "lemma": "emit",
+      "pos": "verb",
+      "definition": "to send out a gas into the air",
+      "synonyms": [
+        "released",
+        "given off",
+        "discharged"
+      ],
+      "de": "ausstoßen"
+    },
+    "acidifies": {
+      "lemma": "acidify",
+      "pos": "verb",
+      "definition": "to make acidic",
+      "synonyms": [
+        "sours",
+        "makes acid"
+      ],
+      "de": "ansäuern"
+    },
+    "coal-plant": {
+      "lemma": "coal-plant",
+      "pos": "adjective",
+      "definition": "from power stations that burn coal",
+      "synonyms": [
+        "coal-fired",
+        "coal-burning"
+      ],
+      "de": "Kohlekraftwerks-"
+    },
+    "atmospheric": {
+      "lemma": "atmospheric",
+      "pos": "adjective",
+      "definition": "relating to the air around the earth",
+      "synonyms": [
+        "air",
+        "climatic",
+        "meteorological"
+      ],
+      "de": "atmosphärisch, Atmosphären-"
+    },
+    "thorvaldsen": {
+      "lemma": "Thorvaldsen",
+      "pos": "proper noun",
+      "definition": "family name of Rhea Thorvaldsen, an atmospheric chemist in the text (an invented scholar)",
+      "synonyms": [],
+      "de": "Thorvaldsen"
+    },
+    "isoprene-derived": {
+      "lemma": "isoprene-derived",
+      "pos": "adjective",
+      "definition": "made from isoprene",
+      "synonyms": [
+        "isoprene-based",
+        "from isoprene"
+      ],
+      "de": "aus Isopren gebildet"
+    },
+    "humid": {
+      "lemma": "humid",
+      "pos": "adjective",
+      "definition": "containing a lot of water vapor",
+      "synonyms": [
+        "moist",
+        "damp",
+        "muggy"
+      ],
+      "de": "feucht"
+    },
+    "offsets": {
+      "lemma": "offset",
+      "pos": "verb",
+      "definition": "to balance or cancel out",
+      "synonyms": [
+        "counteracts",
+        "cancels",
+        "compensates for"
+      ],
+      "de": "ausgleichen"
+    }
+  }
+}

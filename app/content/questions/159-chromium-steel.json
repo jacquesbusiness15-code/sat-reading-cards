@@ -1,0 +1,685 @@
+{
+  "id": "q-chromium-steel",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "Weathering steels contain small amounts of alloying elements that help the metal form a dense surface layer of rust, which slows further corrosion. Testing a steel with and without an added 2 percent chromium, metallurgist Hana Sato also varied whether the samples received a heat treatment after rolling. Sato concluded that chromium's benefit for corrosion resistance depends largely on the heat treatment."
+    }
+  ],
+  "table": {
+    "title": "Steel samples after two years of outdoor exposure",
+    "columns": [
+      "Chromium added",
+      "Heat treatment",
+      "Tensile strength (MPa)",
+      "Corrosion rate (mm per year)"
+    ],
+    "rows": [
+      [
+        "No",
+        "No",
+        "500",
+        "0.40"
+      ],
+      [
+        "No",
+        "Yes",
+        "520",
+        "0.38"
+      ],
+      [
+        "Yes",
+        "No",
+        "490",
+        "0.36"
+      ],
+      [
+        "Yes",
+        "Yes",
+        "515",
+        "0.12"
+      ]
+    ]
+  },
+  "question": "Which choice most effectively uses data from the table to support Sato's conclusion?",
+  "choices": {
+    "A": "The sample with both added chromium and heat treatment had the lowest corrosion rate of the four, 0.12 millimeters per year.",
+    "B": "Adding chromium lowered the corrosion rate only from 0.40 to 0.36 millimeters per year in untreated samples but from 0.38 to 0.12 in heat-treated ones.",
+    "C": "Heat treatment raised tensile strength both in samples without chromium (from 500 to 520 MPa) and in samples with it (from 490 to 515 MPa).",
+    "D": "Without added chromium, heat treatment lowered the corrosion rate only slightly, from 0.40 to 0.38 millimeters per year."
+  },
+  "answer": "B",
+  "explanation": "\"Chromium's benefit depends on the heat treatment\" means the effect of adding chromium must be compared with and without treatment. B does exactly that: a 0.04 drop untreated against a 0.26 drop treated.",
+  "why": {
+    "A": "Best result, no comparison. The lowest rate could come from heat treatment alone or from both factors; it does not show chromium's benefit changing with treatment.",
+    "C": "Wrong variable. The conclusion concerns corrosion resistance, not tensile strength.",
+    "D": "Half the comparison. It shows heat treatment does little without chromium but never measures what chromium adds in either condition."
+  },
+  "glossary": {
+    "weathering": {
+      "lemma": "weathering",
+      "pos": "adjective",
+      "definition": "made to resist damage from weather; used before a noun",
+      "synonyms": [
+        "weather-resistant",
+        "rust-protected"
+      ],
+      "de": "wetterfest"
+    },
+    "steels": {
+      "lemma": "steel",
+      "pos": "noun",
+      "definition": "a kind of steel",
+      "synonyms": [
+        "alloys",
+        "metals"
+      ],
+      "de": "die Stähle"
+    },
+    "contain": {
+      "lemma": "contain",
+      "pos": "verb",
+      "definition": "to have something inside",
+      "synonyms": [
+        "hold",
+        "include",
+        "enclose"
+      ],
+      "de": "enthalten"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "modest"
+      ],
+      "de": "klein"
+    },
+    "amounts": {
+      "lemma": "amount",
+      "pos": "noun",
+      "definition": "a quantity of something",
+      "synonyms": [
+        "quantity",
+        "measure",
+        "volume"
+      ],
+      "de": "die Menge"
+    },
+    "alloying": {
+      "lemma": "alloy",
+      "pos": "verb",
+      "definition": "to mix a metal with other elements; here used as an adjective",
+      "synonyms": [
+        "mixing",
+        "blending"
+      ],
+      "de": "Legierungs-"
+    },
+    "elements": {
+      "lemma": "element",
+      "pos": "noun",
+      "definition": "a chemical substance that cannot be broken down, such as chromium",
+      "synonyms": [
+        "substances",
+        "metals"
+      ],
+      "de": "die Elemente"
+    },
+    "help": {
+      "lemma": "help",
+      "pos": "verb",
+      "definition": "to make something easier",
+      "synonyms": [
+        "aid",
+        "assist",
+        "enable"
+      ],
+      "de": "helfen"
+    },
+    "metal": {
+      "lemma": "metal",
+      "pos": "noun",
+      "definition": "a hard, shiny substance such as iron, copper or mercury that conducts electricity",
+      "synonyms": [
+        "metallic element",
+        "metallic substance"
+      ],
+      "de": "das Metall"
+    },
+    "form": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to create or build up",
+      "synonyms": [
+        "develop",
+        "build",
+        "produce"
+      ],
+      "de": "bilden"
+    },
+    "dense": {
+      "lemma": "dense",
+      "pos": "adjective",
+      "definition": "thick, with parts very close together",
+      "synonyms": [
+        "thick",
+        "lush",
+        "crowded"
+      ],
+      "de": "dicht"
+    },
+    "surface": {
+      "lemma": "surface",
+      "pos": "noun",
+      "definition": "the outside or top layer of something",
+      "synonyms": [
+        "exterior",
+        "face",
+        "outside"
+      ],
+      "de": "die Oberfläche"
+    },
+    "layer": {
+      "lemma": "layer",
+      "pos": "noun",
+      "definition": "a level of material lying over or under another",
+      "synonyms": [
+        "stratum",
+        "bed",
+        "level"
+      ],
+      "de": "die Schicht"
+    },
+    "rust": {
+      "lemma": "rust",
+      "pos": "noun",
+      "definition": "the reddish-brown layer that forms on iron or steel in air and water",
+      "synonyms": [
+        "corrosion",
+        "oxide",
+        "tarnish"
+      ],
+      "de": "der Rost"
+    },
+    "slows": {
+      "lemma": "slow",
+      "pos": "verb",
+      "definition": "to make something move or happen more slowly",
+      "synonyms": [
+        "decelerate",
+        "retard",
+        "brake"
+      ],
+      "de": "verlangsamen, bremsen"
+    },
+    "further": {
+      "lemma": "further",
+      "pos": "adjective",
+      "definition": "additional; more",
+      "synonyms": [
+        "additional",
+        "more",
+        "extra"
+      ],
+      "de": "weiter"
+    },
+    "corrosion": {
+      "lemma": "corrosion",
+      "pos": "noun",
+      "definition": "the slow damage of metal by chemical action, such as rusting",
+      "synonyms": [
+        "rusting",
+        "decay",
+        "erosion"
+      ],
+      "de": "die Korrosion"
+    },
+    "testing": {
+      "lemma": "test",
+      "pos": "verb",
+      "definition": "to try out in order to measure",
+      "synonyms": [
+        "trying",
+        "examining",
+        "checking"
+      ],
+      "de": "testen"
+    },
+    "steel": {
+      "lemma": "steel",
+      "pos": "noun",
+      "definition": "a strong hard metal made of iron and carbon",
+      "synonyms": [
+        "iron alloy",
+        "metal"
+      ],
+      "de": "der Stahl"
+    },
+    "added": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to put in as an extra",
+      "synonyms": [
+        "included",
+        "mixed in",
+        "supplemented"
+      ],
+      "de": "hinzufügen"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "definition": "parts out of every hundred",
+      "synonyms": [
+        "per cent",
+        "percentage"
+      ],
+      "de": "das Prozent"
+    },
+    "chromium": {
+      "lemma": "chromium",
+      "pos": "noun",
+      "definition": "a hard metal element often added to steel",
+      "synonyms": [
+        "chrome",
+        "Cr"
+      ],
+      "de": "das Chrom"
+    },
+    "metallurgist": {
+      "lemma": "metallurgist",
+      "pos": "noun",
+      "definition": "a scientist who studies metals",
+      "synonyms": [
+        "metals scientist",
+        "materials scientist"
+      ],
+      "de": "der Metallurge, die Metallurgin"
+    },
+    "hana": {
+      "lemma": "Hana",
+      "pos": "proper noun",
+      "definition": "first name of the metallurgist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Metallurgin"
+    },
+    "sato": {
+      "lemma": "Sato",
+      "pos": "proper noun",
+      "definition": "family name of the metallurgist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Metallurgin"
+    },
+    "varied": {
+      "lemma": "vary",
+      "pos": "verb",
+      "definition": "to change or be different",
+      "synonyms": [
+        "fluctuated",
+        "changed",
+        "shifted"
+      ],
+      "de": "schwanken"
+    },
+    "samples": {
+      "lemma": "sample",
+      "pos": "noun",
+      "definition": "a small part or example taken for study",
+      "synonyms": [
+        "specimen",
+        "example",
+        "piece"
+      ],
+      "de": "die Probe, das Muster"
+    },
+    "received": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to get or be given something",
+      "synonyms": [
+        "get",
+        "obtain",
+        "take in"
+      ],
+      "de": "erhalten, empfangen"
+    },
+    "heat": {
+      "lemma": "heat",
+      "pos": "noun",
+      "definition": "high temperature; here used before a noun",
+      "synonyms": [
+        "warmth",
+        "high temperature"
+      ],
+      "de": "die Wärme; Wärme-"
+    },
+    "treatment": {
+      "lemma": "treatment",
+      "pos": "noun",
+      "definition": "a process used on a material to change its properties",
+      "synonyms": [
+        "process",
+        "processing",
+        "procedure"
+      ],
+      "de": "die Behandlung"
+    },
+    "rolling": {
+      "lemma": "rolling",
+      "pos": "noun",
+      "definition": "pressing metal into sheets between heavy rollers",
+      "synonyms": [
+        "pressing",
+        "flattening",
+        "milling"
+      ],
+      "de": "das Walzen"
+    },
+    "concluded": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "to decide that something is true after considering evidence",
+      "synonyms": [
+        "inferred",
+        "determined",
+        "judged"
+      ],
+      "de": "folgern, zu dem Schluss kommen"
+    },
+    "benefit": {
+      "lemma": "benefit",
+      "pos": "noun",
+      "definition": "an advantage or helpful effect",
+      "synonyms": [
+        "advantage",
+        "gain",
+        "good"
+      ],
+      "de": "der Nutzen, der Vorteil"
+    },
+    "resistance": {
+      "lemma": "resistance",
+      "pos": "noun",
+      "definition": "the ability not to be damaged by something",
+      "synonyms": [
+        "protection",
+        "immunity",
+        "endurance"
+      ],
+      "de": "die Beständigkeit"
+    },
+    "depends": {
+      "lemma": "depend",
+      "pos": "verb",
+      "definition": "to be decided or affected by something else",
+      "synonyms": [
+        "rely",
+        "hinge",
+        "be determined by"
+      ],
+      "de": "abhängen"
+    },
+    "largely": {
+      "lemma": "largely",
+      "pos": "adverb",
+      "definition": "mostly; to a great extent",
+      "synonyms": [
+        "mostly",
+        "mainly",
+        "for the most part"
+      ],
+      "de": "weitgehend, größtenteils"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and numbers collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ],
+      "de": "die Daten"
+    },
+    "table": {
+      "lemma": "table",
+      "pos": "noun",
+      "definition": "a set of facts or numbers arranged in rows and columns",
+      "synonyms": [
+        "chart",
+        "grid",
+        "tabulation"
+      ],
+      "de": "die Tabelle"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to give evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "conclusion": {
+      "lemma": "conclusion",
+      "pos": "noun",
+      "definition": "a judgment reached by reasoning",
+      "synonyms": [
+        "judgment",
+        "inference",
+        "verdict"
+      ],
+      "de": "die Schlussfolgerung"
+    },
+    "sample": {
+      "lemma": "sample",
+      "pos": "noun",
+      "definition": "a small part or example taken for study",
+      "synonyms": [
+        "specimen",
+        "piece",
+        "swatch"
+      ],
+      "de": "die Probe"
+    },
+    "lowest": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "small in amount (lowest = smallest)",
+      "synonyms": [
+        "smallest",
+        "least",
+        "minimum"
+      ],
+      "de": "niedrig (am niedrigsten)"
+    },
+    "rate": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "the speed at which something happens",
+      "synonyms": [
+        "speed",
+        "pace",
+        "rate of loss"
+      ],
+      "de": "die Rate, die Geschwindigkeit"
+    },
+    "millimeters": {
+      "lemma": "millimeter",
+      "pos": "noun",
+      "definition": "one thousandth of a meter",
+      "synonyms": [
+        "mm"
+      ],
+      "de": "die Millimeter"
+    },
+    "per": {
+      "lemma": "per",
+      "pos": "preposition",
+      "definition": "for each",
+      "synonyms": [
+        "for each",
+        "for every",
+        "a"
+      ],
+      "de": "pro, je"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "adding": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to put something with something else",
+      "synonyms": [
+        "include",
+        "attach",
+        "append"
+      ],
+      "de": "hinzufügen"
+    },
+    "lowered": {
+      "lemma": "lower",
+      "pos": "verb",
+      "definition": "to make something less",
+      "synonyms": [
+        "reduced",
+        "decreased",
+        "brought down"
+      ],
+      "de": "senken"
+    },
+    "untreated": {
+      "lemma": "untreated",
+      "pos": "adjective",
+      "definition": "not given a treatment",
+      "synonyms": [
+        "unprocessed",
+        "raw",
+        "plain"
+      ],
+      "de": "unbehandelt"
+    },
+    "heat-treated": {
+      "lemma": "heat-treated",
+      "pos": "adjective",
+      "definition": "given a heat treatment",
+      "synonyms": [
+        "annealed",
+        "tempered"
+      ],
+      "de": "wärmebehandelt"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used to avoid repeating a noun just mentioned",
+      "synonyms": [
+        "those",
+        "examples"
+      ],
+      "de": "die (jeweiligen)"
+    },
+    "raised": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to make higher",
+      "synonyms": [
+        "increased",
+        "boosted",
+        "lifted"
+      ],
+      "de": "erhöhen"
+    },
+    "tensile": {
+      "lemma": "tensile",
+      "pos": "adjective",
+      "definition": "relating to stretching or pulling",
+      "synonyms": [
+        "stretching",
+        "pulling",
+        "tension"
+      ],
+      "de": "Zug-"
+    },
+    "strength": {
+      "lemma": "strength",
+      "pos": "noun",
+      "definition": "how much force a material can take before breaking",
+      "synonyms": [
+        "toughness",
+        "sturdiness",
+        "robustness"
+      ],
+      "de": "die Festigkeit"
+    },
+    "mpa": {
+      "lemma": "MPa",
+      "pos": "noun",
+      "definition": "megapascal, a unit of pressure or strength",
+      "synonyms": [
+        "megapascals"
+      ],
+      "de": "das Megapascal"
+    },
+    "slightly": {
+      "lemma": "slightly",
+      "pos": "adverb",
+      "definition": "a little",
+      "synonyms": [
+        "a little",
+        "somewhat",
+        "marginally"
+      ],
+      "de": "leicht, etwas"
+    }
+  }
+}

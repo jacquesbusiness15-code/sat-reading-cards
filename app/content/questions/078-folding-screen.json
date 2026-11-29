@@ -1,0 +1,345 @@
+{
+  "id": "q-folding-screen",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "A self-taught draftsman whose earliest commissions were maps for a railway survey, ______ the precise, almost diagrammatic line that would later distinguish his etchings of the city's bridges."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "Odon Varga's early work gave him",
+    "B": "mapmaking taught Odon Varga",
+    "C": "Odon Varga acquired",
+    "D": "the railway survey gave Odon Varga"
+  },
+  "answer": "C",
+  "explanation": "The opening phrase, \"A self-taught draftsman whose earliest commissions were maps…\", describes a person, so the subject right after the comma must be that person. Only C makes Odon Varga the subject: \"…, Odon Varga acquired the precise, almost diagrammatic line…\"",
+  "why": {
+    "A": "Dangling modifier. The subject is \"work\", and work is not a self-taught draftsman. The possessive \"Varga's\" does not make Varga the subject.",
+    "B": "Dangling modifier. The subject is \"mapmaking\", which cannot be a draftsman, even though Varga appears later in the clause.",
+    "D": "Dangling modifier. The subject is \"the railway survey\", not the draftsman."
+  },
+  "glossary": {
+    "self-taught": {
+      "lemma": "self-taught",
+      "pos": "adjective",
+      "definition": "having learned a skill without a teacher",
+      "synonyms": [
+        "autodidactic",
+        "self-educated",
+        "untrained"
+      ],
+      "de": "autodidaktisch"
+    },
+    "draftsman": {
+      "lemma": "draftsman",
+      "pos": "noun",
+      "definition": "a person skilled at drawing, especially precise plans",
+      "synonyms": [
+        "drawer",
+        "illustrator",
+        "sketcher"
+      ],
+      "de": "der Zeichner"
+    },
+    "earliest": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "first in time (earliest = the very first)",
+      "synonyms": [
+        "first",
+        "initial",
+        "original"
+      ],
+      "de": "früheste(r)"
+    },
+    "commissions": {
+      "lemma": "commission",
+      "pos": "noun",
+      "definition": "a job that someone is paid to do, such as a work of art",
+      "synonyms": [
+        "assignment",
+        "order",
+        "contract"
+      ],
+      "de": "der Auftrag"
+    },
+    "maps": {
+      "lemma": "map",
+      "pos": "noun",
+      "definition": "drawings of an area showing its features",
+      "synonyms": [
+        "charts",
+        "plans"
+      ],
+      "de": "die Karte"
+    },
+    "railway": {
+      "lemma": "railway",
+      "pos": "noun",
+      "definition": "a track with rails for trains",
+      "synonyms": [
+        "railroad",
+        "rail line",
+        "train line"
+      ],
+      "de": "die Eisenbahn"
+    },
+    "survey": {
+      "lemma": "survey",
+      "pos": "noun",
+      "definition": "a detailed examination and recording of a site or area",
+      "synonyms": [
+        "inspection",
+        "study",
+        "examination"
+      ],
+      "de": "die Untersuchung, die Vermessung"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate in meaning",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "präzise, genau"
+    },
+    "diagrammatic": {
+      "lemma": "diagrammatic",
+      "pos": "adjective",
+      "definition": "like a diagram; clear and schematic",
+      "synonyms": [
+        "schematic",
+        "technical",
+        "graphic"
+      ],
+      "de": "schematisch, diagrammartig"
+    },
+    "line": {
+      "lemma": "line",
+      "pos": "noun",
+      "definition": "a series of musical notes forming a tune or one part",
+      "synonyms": [
+        "part",
+        "melody",
+        "phrase"
+      ],
+      "de": "die Linie, die Stimme"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adjective",
+      "definition": "coming at a time after something else",
+      "synonyms": [
+        "subsequent",
+        "following",
+        "more recent"
+      ],
+      "de": "später"
+    },
+    "distinguish": {
+      "lemma": "distinguish",
+      "pos": "verb",
+      "definition": "to be the feature that makes something different or special",
+      "synonyms": [
+        "mark",
+        "characterize",
+        "set apart"
+      ],
+      "de": "auszeichnen, kennzeichnen"
+    },
+    "etchings": {
+      "lemma": "etching",
+      "pos": "noun",
+      "definition": "a print made from a metal plate on which lines were burned in with acid",
+      "synonyms": [
+        "print",
+        "engraving",
+        "plate"
+      ],
+      "de": "die Radierung"
+    },
+    "city": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large town",
+      "synonyms": [
+        "town",
+        "metropolis",
+        "municipality"
+      ],
+      "de": "die Stadt"
+    },
+    "bridges": {
+      "lemma": "bridge",
+      "pos": "noun",
+      "definition": "a structure that carries a path or road over a river or valley",
+      "synonyms": [
+        "spans",
+        "crossings",
+        "viaducts"
+      ],
+      "de": "die Brücke"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "odon": {
+      "lemma": "Odon",
+      "pos": "proper noun",
+      "definition": "first name of Odon Varga, a draftsman mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Zeichners"
+    },
+    "varga": {
+      "lemma": "Varga",
+      "pos": "proper noun",
+      "definition": "surname of Odon Varga, a draftsman mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Zeichners"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "happening near the beginning of a period or development",
+      "synonyms": [
+        "first",
+        "initial",
+        "pioneering"
+      ],
+      "de": "früh"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "writing or art that someone has produced",
+      "synonyms": [
+        "writing",
+        "output",
+        "pieces"
+      ],
+      "de": "das Werk, die Arbeiten"
+    },
+    "gave": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to provide someone with something",
+      "synonyms": [
+        "provide",
+        "furnish",
+        "hand"
+      ],
+      "de": "geben, verschaffen"
+    },
+    "mapmaking": {
+      "lemma": "mapmaking",
+      "pos": "noun",
+      "definition": "the work of drawing maps",
+      "synonyms": [
+        "cartography",
+        "mapping",
+        "surveying"
+      ],
+      "de": "die Kartografie"
+    },
+    "taught": {
+      "lemma": "teach",
+      "pos": "verb",
+      "definition": "to give someone a skill or knowledge",
+      "synonyms": [
+        "train",
+        "instruct",
+        "school"
+      ],
+      "de": "lehren, beibringen"
+    },
+    "acquired": {
+      "lemma": "acquire",
+      "pos": "verb",
+      "definition": "to gain a skill or quality",
+      "synonyms": [
+        "gain",
+        "develop",
+        "obtain"
+      ],
+      "de": "erwerben, sich aneignen"
+    }
+  }
+}

@@ -1,0 +1,995 @@
+{
+  "id": "q-veblen-lawn-cow",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "blocks": [
+    {
+      "text": "The following text is from Thorstein Veblen's 1899 book The Theory of the Leisure Class. Veblen has argued that a well-kept lawn pleases the eye because it resembles a pasture."
+    },
+    {
+      "text": "For the aesthetic purpose the lawn is a cow pasture… The vulgar suggestion of thrift, which is nearly inseparable from the cow, is a standing objection to the decorative use of this animal. So that in all cases, except where luxurious surroundings negate this suggestion, the use of the cow as an object of taste must be avoided. Where the predilection for some grazing animal to fill out the suggestion of the pasture is too strong to be suppressed, the cow's place is often given to some more or less inadequate substitute, such as deer, antelopes, or some such exotic beast. These substitutes, although less beautiful to the pastoral eye of Western man than the cow, are in such cases preferred because of their superior expensiveness or futility, and their consequent repute."
+    }
+  ],
+  "question": "Which choice best states the main idea of the text?",
+  "choices": {
+    "A": "In ornamenting their grounds, owners will give up the animal that best completes the pastoral scene rather than seem to be keeping it for profit.",
+    "B": "Exotic grazing animals are often preferred to cows, the text suggests, because they are thought to look more graceful on a lawn than cows do.",
+    "C": "Cows may appear on ornamental grounds, but only in settings luxurious enough to remove any suggestion that their owners are being thrifty.",
+    "D": "The lawn appeals as a cow pasture, so owners keep a cow on it whenever the predilection for a grazing animal is too strong to be suppressed."
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "Two parts of the text combine. The substitutes are \"less beautiful to the pastoral eye\" than the cow, so the cow is the animal that would best complete the pasture scene. Yet the cow \"must be avoided\" because of its \"vulgar suggestion of thrift\" (it hints at a useful, money-making animal), and the substitutes win because of their \"expensiveness or futility.\" So the wish to avoid looking economical outweighs which animal looks best. A says this in new words.",
+  "why": {
+    "B": "The strongest trap: it gets right that deer and antelopes are preferred, but gives the wrong reason. Veblen calls them \"inadequate\" and \"less beautiful\" than the cow; they are chosen for their cost and uselessness, not their looks.",
+    "C": "Accurate, but it is only the exception Veblen notes in passing (\"except where luxurious surroundings negate this suggestion\"). It leaves out his main point about why the cow is replaced by costlier, less fitting animals.",
+    "D": "Reuses the text's wording but reverses its claim: when the wish for a grazing animal is too strong to suppress, the cow's place \"is often given\" to a substitute, not to a cow."
+  },
+  "glossary": {
+    "following": {
+      "lemma": "following",
+      "pos": "adjective",
+      "definition": "coming next in time",
+      "synonyms": [
+        "next",
+        "subsequent",
+        "succeeding"
+      ],
+      "de": "folgend, nachfolgend"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "thorstein": {
+      "lemma": "Thorstein",
+      "pos": "proper noun",
+      "definition": "first name of the American economist and social critic Thorstein Veblen (1857–1929)",
+      "synonyms": [],
+      "de": "Thorstein (Vorname)"
+    },
+    "veblen": {
+      "lemma": "Veblen",
+      "pos": "proper noun",
+      "definition": "Thorstein Veblen, American economist and social critic (1857–1929)",
+      "synonyms": [],
+      "de": "Veblen (Nachname)"
+    },
+    "book": {
+      "lemma": "book",
+      "pos": "noun",
+      "definition": "a long written work published as one volume",
+      "synonyms": [
+        "volume",
+        "work",
+        "publication"
+      ],
+      "de": "das Buch"
+    },
+    "theory": {
+      "lemma": "theory",
+      "pos": "noun",
+      "definition": "a set of ideas meant to explain why something happens",
+      "synonyms": [
+        "explanation",
+        "hypothesis",
+        "model"
+      ],
+      "de": "die Theorie"
+    },
+    "leisure": {
+      "lemma": "leisure",
+      "pos": "noun",
+      "definition": "free time for relaxation and enjoyment",
+      "synonyms": [
+        "recreation",
+        "free time",
+        "relaxation"
+      ],
+      "de": "die Freizeit"
+    },
+    "class": {
+      "lemma": "class",
+      "pos": "noun",
+      "definition": "a group of people in society with the same social and economic position",
+      "synonyms": [
+        "rank",
+        "stratum",
+        "caste"
+      ],
+      "de": "die Klasse, die Gesellschaftsschicht"
+    },
+    "argued": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "contend",
+        "maintain",
+        "claim"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "well-kept": {
+      "lemma": "well-kept",
+      "pos": "adjective",
+      "definition": "carefully looked after and in good condition",
+      "synonyms": [
+        "neat",
+        "tidy",
+        "well-tended"
+      ],
+      "de": "gepflegt"
+    },
+    "lawn": {
+      "lemma": "lawn",
+      "pos": "noun",
+      "definition": "an area of short, carefully cut grass around a house or in a park",
+      "synonyms": [
+        "grass",
+        "turf",
+        "greensward"
+      ],
+      "de": "der Rasen"
+    },
+    "pleases": {
+      "lemma": "please",
+      "pos": "verb",
+      "definition": "to give pleasure or satisfaction to",
+      "synonyms": [
+        "delights",
+        "gratifies",
+        "charms"
+      ],
+      "de": "gefallen, erfreuen"
+    },
+    "eye": {
+      "lemma": "eye",
+      "pos": "noun",
+      "definition": "the organ of sight; also a person's sense of what looks good",
+      "synonyms": [
+        "sight",
+        "gaze",
+        "vision"
+      ],
+      "de": "das Auge"
+    },
+    "resembles": {
+      "lemma": "resemble",
+      "pos": "verb",
+      "definition": "to look like something else",
+      "synonyms": [
+        "looks like",
+        "is similar to",
+        "mirrors"
+      ],
+      "de": "ähneln"
+    },
+    "pasture": {
+      "lemma": "pasture",
+      "pos": "noun",
+      "definition": "land covered with grass where farm animals feed",
+      "synonyms": [
+        "meadow",
+        "grazing land",
+        "grassland"
+      ],
+      "de": "die Weide"
+    },
+    "aesthetic": {
+      "lemma": "aesthetic",
+      "pos": "adjective",
+      "definition": "concerning beauty and the enjoyment of how things look",
+      "synonyms": [
+        "artistic",
+        "visual",
+        "decorative"
+      ],
+      "de": "ästhetisch"
+    },
+    "purpose": {
+      "lemma": "purpose",
+      "pos": "noun",
+      "definition": "the reason something is done",
+      "synonyms": [
+        "aim",
+        "goal",
+        "function"
+      ],
+      "de": "der Zweck"
+    },
+    "cow": {
+      "lemma": "cow",
+      "pos": "noun",
+      "definition": "a large farm animal kept for its milk",
+      "synonyms": [
+        "dairy animal",
+        "cattle",
+        "heifer"
+      ],
+      "de": "die Kuh"
+    },
+    "vulgar": {
+      "lemma": "vulgar",
+      "pos": "adjective",
+      "definition": "(in Veblen's sense) common and lacking refinement; suited to ordinary working people",
+      "synonyms": [
+        "common",
+        "coarse",
+        "low"
+      ],
+      "de": "gewöhnlich, vulgär"
+    },
+    "suggestion": {
+      "lemma": "suggestion",
+      "pos": "noun",
+      "definition": "a slight sign or hint of something",
+      "synonyms": [
+        "hint",
+        "trace",
+        "implication"
+      ],
+      "de": "die Andeutung, der Anschein"
+    },
+    "thrift": {
+      "lemma": "thrift",
+      "pos": "noun",
+      "definition": "careful use of money and goods; saving",
+      "synonyms": [
+        "economy",
+        "frugality",
+        "saving"
+      ],
+      "de": "die Sparsamkeit"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost",
+      "synonyms": [
+        "almost",
+        "close to",
+        "practically"
+      ],
+      "de": "fast, beinahe"
+    },
+    "inseparable": {
+      "lemma": "inseparable",
+      "pos": "adjective",
+      "definition": "unable to be separated",
+      "synonyms": [
+        "bound up",
+        "linked",
+        "intertwined"
+      ],
+      "de": "untrennbar"
+    },
+    "standing": {
+      "lemma": "standing",
+      "pos": "adjective",
+      "definition": "permanent; always present",
+      "synonyms": [
+        "permanent",
+        "constant",
+        "lasting"
+      ],
+      "de": "ständig, dauernd"
+    },
+    "objection": {
+      "lemma": "objection",
+      "pos": "noun",
+      "definition": "a statement of disapproval or disagreement",
+      "synonyms": [
+        "protest",
+        "complaint",
+        "criticism"
+      ],
+      "de": "der Einwand"
+    },
+    "decorative": {
+      "lemma": "decorative",
+      "pos": "adjective",
+      "definition": "serving to make something look attractive",
+      "synonyms": [
+        "ornamental",
+        "ornate",
+        "adorning"
+      ],
+      "de": "dekorativ, schmückend"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "noun",
+      "definition": "the act of using something for a purpose",
+      "synonyms": [
+        "employment",
+        "application",
+        "utilization"
+      ],
+      "de": "die Verwendung"
+    },
+    "animal": {
+      "lemma": "animal",
+      "pos": "noun",
+      "definition": "a living creature that is not a plant or person",
+      "synonyms": [
+        "creature",
+        "beast",
+        "organism"
+      ],
+      "de": "das Tier"
+    },
+    "cases": {
+      "lemma": "case",
+      "pos": "noun",
+      "definition": "an instance or situation of a particular kind",
+      "synonyms": [
+        "instances",
+        "situations",
+        "examples"
+      ],
+      "de": "der Fall"
+    },
+    "except": {
+      "lemma": "except",
+      "pos": "preposition",
+      "definition": "but not; apart from",
+      "synonyms": [
+        "besides",
+        "apart from",
+        "save"
+      ],
+      "de": "außer"
+    },
+    "luxurious": {
+      "lemma": "luxurious",
+      "pos": "adjective",
+      "definition": "very comfortable and expensive",
+      "synonyms": [
+        "lavish",
+        "opulent",
+        "sumptuous"
+      ],
+      "de": "luxuriös"
+    },
+    "surroundings": {
+      "lemma": "surroundings",
+      "pos": "noun",
+      "definition": "the conditions and things around a living thing",
+      "synonyms": [
+        "environment",
+        "setting",
+        "habitat"
+      ],
+      "de": "die Umgebung"
+    },
+    "negate": {
+      "lemma": "negate",
+      "pos": "verb",
+      "definition": "to cancel out the effect of something",
+      "synonyms": [
+        "cancel",
+        "nullify",
+        "neutralize"
+      ],
+      "de": "aufheben, zunichtemachen"
+    },
+    "object": {
+      "lemma": "object",
+      "pos": "noun",
+      "definition": "a thing toward which a feeling is directed (\"object of taste\": a thing chosen for its look)",
+      "synonyms": [
+        "thing",
+        "item",
+        "focus"
+      ],
+      "de": "der Gegenstand"
+    },
+    "taste": {
+      "lemma": "taste",
+      "pos": "noun",
+      "definition": "a person's liking for some styles over others",
+      "synonyms": [
+        "preference",
+        "fashion",
+        "liking"
+      ],
+      "de": "der Geschmack"
+    },
+    "avoided": {
+      "lemma": "avoid",
+      "pos": "verb",
+      "definition": "to keep away from doing or using something",
+      "synonyms": [
+        "shunned",
+        "shied away from",
+        "eschewed"
+      ],
+      "de": "meiden, vermeiden"
+    },
+    "predilection": {
+      "lemma": "predilection",
+      "pos": "noun",
+      "definition": "a strong liking for something",
+      "synonyms": [
+        "preference",
+        "fondness",
+        "liking"
+      ],
+      "de": "die Vorliebe"
+    },
+    "grazing": {
+      "lemma": "grazing",
+      "pos": "noun",
+      "definition": "the feeding of animals on grassland",
+      "synonyms": [
+        "pasturing",
+        "feeding"
+      ],
+      "de": "das Weiden, die Beweidung"
+    },
+    "fill": {
+      "lemma": "fill out",
+      "pos": "verb",
+      "definition": "\"fill out\": to make complete",
+      "synonyms": [
+        "complete",
+        "round out",
+        "flesh out"
+      ],
+      "de": "vervollständigen, abrunden"
+    },
+    "strong": {
+      "lemma": "strong",
+      "pos": "adjective",
+      "definition": "powerful and intense",
+      "synonyms": [
+        "powerful",
+        "violent",
+        "fierce"
+      ],
+      "de": "stark, heftig"
+    },
+    "suppressed": {
+      "lemma": "suppress",
+      "pos": "verb",
+      "definition": "to hold back a feeling or wish",
+      "synonyms": [
+        "restrained",
+        "stifled",
+        "curbed"
+      ],
+      "de": "unterdrücken"
+    },
+    "place": {
+      "lemma": "place",
+      "pos": "noun",
+      "definition": "the position or role that someone or something fills",
+      "synonyms": [
+        "position",
+        "role",
+        "spot"
+      ],
+      "de": "die Stelle, der Platz"
+    },
+    "given": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "handed over or assigned to someone or something",
+      "synonyms": [
+        "handed",
+        "assigned",
+        "granted"
+      ],
+      "de": "geben, überlassen"
+    },
+    "inadequate": {
+      "lemma": "inadequate",
+      "pos": "adjective",
+      "definition": "not good enough for the purpose",
+      "synonyms": [
+        "insufficient",
+        "deficient",
+        "poor"
+      ],
+      "de": "unzulänglich"
+    },
+    "substitute": {
+      "lemma": "substitute",
+      "pos": "noun",
+      "definition": "a thing used in place of another",
+      "synonyms": [
+        "replacement",
+        "stand-in",
+        "alternative"
+      ],
+      "de": "der Ersatz"
+    },
+    "deer": {
+      "lemma": "deer",
+      "pos": "noun",
+      "definition": "a fast, graceful animal with four legs; the males usually have antlers",
+      "synonyms": [
+        "stag",
+        "doe"
+      ],
+      "de": "der Hirsch, das Reh"
+    },
+    "antelopes": {
+      "lemma": "antelope",
+      "pos": "noun",
+      "definition": "a fast-running animal like a deer, found mainly in Africa and Asia",
+      "synonyms": [
+        "gazelle",
+        "impala"
+      ],
+      "de": "die Antilope"
+    },
+    "exotic": {
+      "lemma": "exotic",
+      "pos": "adjective",
+      "definition": "coming from a faraway foreign country",
+      "synonyms": [
+        "foreign",
+        "alien",
+        "strange"
+      ],
+      "de": "exotisch"
+    },
+    "beast": {
+      "lemma": "beast",
+      "pos": "noun",
+      "definition": "an animal, especially a large one",
+      "synonyms": [
+        "animal",
+        "creature",
+        "brute"
+      ],
+      "de": "das Tier"
+    },
+    "substitutes": {
+      "lemma": "substitute",
+      "pos": "noun",
+      "definition": "things used in place of another",
+      "synonyms": [
+        "replacements",
+        "stand-ins",
+        "alternatives"
+      ],
+      "de": "der Ersatz"
+    },
+    "beautiful": {
+      "lemma": "beautiful",
+      "pos": "adjective",
+      "definition": "very pleasing to look at",
+      "synonyms": [
+        "lovely",
+        "attractive",
+        "handsome"
+      ],
+      "de": "schön"
+    },
+    "pastoral": {
+      "lemma": "pastoral",
+      "pos": "adjective",
+      "definition": "having to do with country life and the keeping of grazing animals",
+      "synonyms": [
+        "rural",
+        "rustic",
+        "bucolic"
+      ],
+      "de": "ländlich, Hirten-"
+    },
+    "western": {
+      "lemma": "Western",
+      "pos": "adjective",
+      "definition": "of Europe and North America",
+      "synonyms": [
+        "European",
+        "Occidental",
+        "Euro-American"
+      ],
+      "de": "westlich, abendländisch"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "definition": "an adult male person",
+      "synonyms": [
+        "person",
+        "individual",
+        "candidate"
+      ],
+      "de": "der Mann"
+    },
+    "preferred": {
+      "lemma": "prefer",
+      "pos": "verb",
+      "definition": "to like one thing better than another",
+      "synonyms": [
+        "favor",
+        "choose",
+        "opt for"
+      ],
+      "de": "bevorzugen"
+    },
+    "superior": {
+      "lemma": "superior",
+      "pos": "adjective",
+      "definition": "greater or better than others",
+      "synonyms": [
+        "greater",
+        "higher",
+        "better"
+      ],
+      "de": "überlegen, höher"
+    },
+    "expensiveness": {
+      "lemma": "expensiveness",
+      "pos": "noun",
+      "definition": "the quality of costing a lot of money",
+      "synonyms": [
+        "costliness",
+        "high cost",
+        "dearness"
+      ],
+      "de": "die Kostspieligkeit"
+    },
+    "futility": {
+      "lemma": "futility",
+      "pos": "noun",
+      "definition": "uselessness; the quality of serving no practical purpose",
+      "synonyms": [
+        "uselessness",
+        "pointlessness",
+        "idleness"
+      ],
+      "de": "die Nutzlosigkeit"
+    },
+    "consequent": {
+      "lemma": "consequent",
+      "pos": "adjective",
+      "definition": "following as a result",
+      "synonyms": [
+        "resulting",
+        "ensuing",
+        "attendant"
+      ],
+      "de": "daraus folgend"
+    },
+    "repute": {
+      "lemma": "repute",
+      "pos": "noun",
+      "definition": "the opinion others have of someone; good name",
+      "synonyms": [
+        "reputation",
+        "standing",
+        "prestige"
+      ],
+      "de": "das Ansehen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to express something in words",
+      "synonyms": [
+        "expresses",
+        "says",
+        "declares"
+      ],
+      "de": "darlegen, ausdrücken"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or point being expressed",
+      "synonyms": [
+        "point",
+        "concept",
+        "message"
+      ],
+      "de": "die Idee, der Gedanke"
+    },
+    "ornamenting": {
+      "lemma": "ornament",
+      "pos": "verb",
+      "definition": "making something more attractive by adding decoration",
+      "synonyms": [
+        "decorating",
+        "adorning",
+        "embellishing"
+      ],
+      "de": "schmücken, verzieren"
+    },
+    "grounds": {
+      "lemma": "grounds",
+      "pos": "noun",
+      "definition": "the land around a large house or building",
+      "synonyms": [
+        "estate",
+        "park",
+        "gardens"
+      ],
+      "de": "das Grundstück, die Anlagen"
+    },
+    "owners": {
+      "lemma": "owner",
+      "pos": "noun",
+      "definition": "a person who owns something, here land or a house",
+      "synonyms": [
+        "proprietor",
+        "possessor",
+        "holder"
+      ],
+      "de": "der Eigentümer, die Eigentümerin"
+    },
+    "give": {
+      "lemma": "give up",
+      "pos": "verb",
+      "definition": "\"give up\": to stop having or using something",
+      "synonyms": [
+        "forgo",
+        "surrender",
+        "abandon"
+      ],
+      "de": "aufgeben, verzichten"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "scene": {
+      "lemma": "scene",
+      "pos": "noun",
+      "definition": "a view or picture of a place",
+      "synonyms": [
+        "view",
+        "landscape",
+        "picture"
+      ],
+      "de": "die Szene, das Bild"
+    },
+    "seem": {
+      "lemma": "seem",
+      "pos": "verb",
+      "definition": "to appear to be, judging from what is known",
+      "synonyms": [
+        "appear",
+        "look",
+        "come across as"
+      ],
+      "de": "scheinen"
+    },
+    "keeping": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "owning and caring for an animal",
+      "synonyms": [
+        "raising",
+        "owning",
+        "tending"
+      ],
+      "de": "halten"
+    },
+    "profit": {
+      "lemma": "profit",
+      "pos": "noun",
+      "definition": "money gained from business or selling something",
+      "synonyms": [
+        "gain",
+        "income",
+        "return"
+      ],
+      "de": "der Gewinn"
+    },
+    "animals": {
+      "lemma": "animal",
+      "pos": "noun",
+      "definition": "a living creature that is not a plant or person",
+      "synonyms": [
+        "creatures",
+        "beasts",
+        "fauna"
+      ],
+      "de": "das Tier"
+    },
+    "cows": {
+      "lemma": "cow",
+      "pos": "noun",
+      "definition": "a large farm animal kept for its milk or meat",
+      "synonyms": [
+        "cattle",
+        "kine"
+      ],
+      "de": "die Kuh"
+    },
+    "suggests": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to put forward an idea cautiously",
+      "synonyms": [
+        "proposes",
+        "implies",
+        "hints"
+      ],
+      "de": "andeuten, vorschlagen"
+    },
+    "thought": {
+      "lemma": "think",
+      "pos": "verb",
+      "definition": "believed or supposed (\"thought to\" = believed to)",
+      "synonyms": [
+        "believed",
+        "considered",
+        "supposed"
+      ],
+      "de": "halten für, glauben"
+    },
+    "look": {
+      "lemma": "look",
+      "pos": "verb",
+      "definition": "to seem",
+      "synonyms": [
+        "seem",
+        "appear"
+      ],
+      "de": "aussehen, wirken"
+    },
+    "graceful": {
+      "lemma": "graceful",
+      "pos": "adjective",
+      "definition": "moving or shaped in a smooth, elegant way",
+      "synonyms": [
+        "elegant",
+        "refined",
+        "lovely"
+      ],
+      "de": "anmutig, elegant"
+    },
+    "appear": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to show up or begin to be seen",
+      "synonyms": [
+        "emerge",
+        "arise",
+        "surface"
+      ],
+      "de": "auftreten, erscheinen"
+    },
+    "ornamental": {
+      "lemma": "ornamental",
+      "pos": "adjective",
+      "definition": "kept for beauty rather than use",
+      "synonyms": [
+        "decorative",
+        "showy",
+        "ornate"
+      ],
+      "de": "Zier-, dekorativ"
+    },
+    "settings": {
+      "lemma": "setting",
+      "pos": "noun",
+      "definition": "a place or situation in which something happens",
+      "synonyms": [
+        "context",
+        "situation",
+        "environment"
+      ],
+      "de": "das Umfeld, der Kontext"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "adverb",
+      "definition": "to the degree needed",
+      "synonyms": [
+        "sufficiently",
+        "adequately",
+        "amply"
+      ],
+      "de": "genug"
+    },
+    "remove": {
+      "lemma": "remove",
+      "pos": "verb",
+      "definition": "to take something away",
+      "synonyms": [
+        "eliminate",
+        "clear",
+        "take away"
+      ],
+      "de": "entfernen"
+    },
+    "thrifty": {
+      "lemma": "thrifty",
+      "pos": "adjective",
+      "definition": "careful with money and goods",
+      "synonyms": [
+        "frugal",
+        "economical",
+        "sparing"
+      ],
+      "de": "sparsam"
+    },
+    "appeals": {
+      "lemma": "appeal",
+      "pos": "verb",
+      "definition": "to be attractive or pleasing",
+      "synonyms": [
+        "attracts",
+        "charms",
+        "pleases"
+      ],
+      "de": "ansprechen, gefallen"
+    },
+    "keep": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to own and care for an animal",
+      "synonyms": [
+        "raise",
+        "own",
+        "tend"
+      ],
+      "de": "halten"
+    },
+    "whenever": {
+      "lemma": "whenever",
+      "pos": "conjunction",
+      "definition": "at any time that",
+      "synonyms": [
+        "any time",
+        "at whatever time"
+      ],
+      "de": "wann immer"
+    }
+  }
+}

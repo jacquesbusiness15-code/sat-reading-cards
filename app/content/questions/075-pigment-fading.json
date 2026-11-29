@@ -1,0 +1,634 @@
+{
+  "id": "q-pigment-fading",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "Organic pigments, which are made from plant or insect sources, are generally more sensitive to light than mineral pigments are. Conservator Inés Albarrán exposed samples of two organic pigments, madder lake and indigo, and two mineral pigments, vermilion and lead white, to controlled light, measuring each sample's color change on a scale on which higher scores indicate greater change. Albarrán observed that the two organic pigments did not respond to increasing exposure in the same way: ______"
+    }
+  ],
+  "table": {
+    "title": "Color change scores of four pigment samples",
+    "columns": [
+      "Pigment",
+      "Type",
+      "Score after 1 million lux hours",
+      "Score after 5 million lux hours"
+    ],
+    "rows": [
+      [
+        "Madder lake",
+        "organic",
+        "4.1",
+        "12.6"
+      ],
+      [
+        "Indigo",
+        "organic",
+        "3.5",
+        "6.1"
+      ],
+      [
+        "Vermilion",
+        "mineral",
+        "1.8",
+        "3.4"
+      ],
+      [
+        "Lead white",
+        "mineral",
+        "0.4",
+        "0.6"
+      ]
+    ]
+  },
+  "question": "Which choice most effectively uses data from the table to complete the statement?",
+  "choices": {
+    "A": "madder lake's score was higher than vermilion's after both 1 million and 5 million lux hours.",
+    "B": "both madder lake and indigo had higher scores after 5 million lux hours than after 1 million lux hours.",
+    "C": "whereas indigo's score did not quite double between the two exposure levels, madder lake's roughly tripled.",
+    "D": "lead white had the lowest score of the four pigments at each level of exposure."
+  },
+  "answer": "C",
+  "explanation": "The claim is about a difference between the two organic pigments as exposure rises. Indigo went from 3.5 to 6.1 (less than double), while madder lake went from 4.1 to 12.6 (about three times as much). Only C compares the two organic pigments' responses and shows they differ.",
+  "why": {
+    "A": "True but off target. It compares an organic pigment with a mineral one, which bears on the first sentence, not on how the two organic pigments differ.",
+    "B": "True but the opposite point. It shows the two organic pigments behaving alike (both rose), not differently.",
+    "D": "True but irrelevant. Lead white is a mineral pigment, so its score says nothing about the organic pigments."
+  },
+  "glossary": {
+    "organic": {
+      "lemma": "organic",
+      "pos": "adjective",
+      "definition": "made from living things such as plants or animals",
+      "synonyms": [
+        "natural",
+        "biological",
+        "plant-based"
+      ],
+      "de": "organisch"
+    },
+    "pigments": {
+      "lemma": "pigment",
+      "pos": "noun",
+      "definition": "a substance that gives color to paint",
+      "synonyms": [
+        "colorant",
+        "dye",
+        "color"
+      ],
+      "de": "das Pigment, der Farbstoff"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or create something from a material",
+      "synonyms": [
+        "produce",
+        "create",
+        "fashion"
+      ],
+      "de": "herstellen, machen"
+    },
+    "plant": {
+      "lemma": "plant",
+      "pos": "noun",
+      "definition": "a living thing that grows in the ground, such as a flower or tree",
+      "synonyms": [
+        "flora",
+        "vegetation",
+        "herb"
+      ],
+      "de": "die Pflanze"
+    },
+    "insect": {
+      "lemma": "insect",
+      "pos": "noun",
+      "definition": "a small animal with six legs, such as a beetle or fly",
+      "synonyms": [
+        "bug",
+        "beetle"
+      ],
+      "de": "das Insekt"
+    },
+    "sources": {
+      "lemma": "source",
+      "pos": "noun",
+      "definition": "the place or thing something comes from",
+      "synonyms": [
+        "origin",
+        "material",
+        "raw material"
+      ],
+      "de": "die Quelle, der Ursprung"
+    },
+    "generally": {
+      "lemma": "generally",
+      "pos": "adverb",
+      "definition": "in most cases",
+      "synonyms": [
+        "usually",
+        "typically",
+        "as a rule"
+      ],
+      "de": "im Allgemeinen"
+    },
+    "sensitive": {
+      "lemma": "sensitive",
+      "pos": "adjective",
+      "definition": "easily affected or changed by something",
+      "synonyms": [
+        "susceptible",
+        "vulnerable",
+        "responsive"
+      ],
+      "de": "empfindlich"
+    },
+    "light": {
+      "lemma": "light",
+      "pos": "noun",
+      "definition": "the energy from the sun or a lamp that makes things visible",
+      "synonyms": [
+        "illumination",
+        "radiation",
+        "brightness"
+      ],
+      "de": "das Licht"
+    },
+    "mineral": {
+      "lemma": "mineral",
+      "pos": "adjective",
+      "definition": "made from minerals, substances dug from the earth such as rocks and ores",
+      "synonyms": [
+        "inorganic",
+        "earth-based",
+        "metallic"
+      ],
+      "de": "mineralisch"
+    },
+    "conservator": {
+      "lemma": "conservator",
+      "pos": "noun",
+      "definition": "a person whose job is to protect and repair works of art",
+      "synonyms": [
+        "restorer",
+        "preserver",
+        "curator"
+      ],
+      "de": "der Restaurator, die Restauratorin"
+    },
+    "inés": {
+      "lemma": "Inés",
+      "pos": "proper noun",
+      "definition": "first name of Inés Albarrán, a conservator mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Restauratorin"
+    },
+    "albarrán": {
+      "lemma": "Albarrán",
+      "pos": "proper noun",
+      "definition": "surname of Inés Albarrán, a conservator mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Restauratorin"
+    },
+    "exposed": {
+      "lemma": "expose",
+      "pos": "verb",
+      "definition": "to place something where light or another force can act on it",
+      "synonyms": [
+        "subject",
+        "submit",
+        "lay open"
+      ],
+      "de": "aussetzen"
+    },
+    "samples": {
+      "lemma": "sample",
+      "pos": "noun",
+      "definition": "a small part or example taken for study",
+      "synonyms": [
+        "specimen",
+        "example",
+        "piece"
+      ],
+      "de": "die Probe, das Muster"
+    },
+    "madder": {
+      "lemma": "madder",
+      "pos": "noun",
+      "definition": "a plant whose root gives a red dye; 'madder lake' is a red pigment made from it",
+      "synonyms": [
+        "madder root",
+        "rose madder"
+      ],
+      "de": "der Krapp, die Färberröte"
+    },
+    "lake": {
+      "lemma": "lake",
+      "pos": "noun",
+      "definition": "a pigment made by fixing a dye onto a powder ('madder lake')",
+      "synonyms": [
+        "lake pigment",
+        "dye pigment"
+      ],
+      "de": "der Farblack ('madder lake' = der Krapplack)"
+    },
+    "indigo": {
+      "lemma": "indigo",
+      "pos": "noun",
+      "definition": "a deep blue dye or pigment made from plants",
+      "synonyms": [
+        "blue dye",
+        "woad"
+      ],
+      "de": "das Indigo"
+    },
+    "vermilion": {
+      "lemma": "vermilion",
+      "pos": "noun",
+      "definition": "a bright red pigment made from a mineral (mercury sulfide)",
+      "synonyms": [
+        "cinnabar red",
+        "scarlet pigment"
+      ],
+      "de": "das Zinnoberrot"
+    },
+    "lead": {
+      "lemma": "lead",
+      "pos": "noun",
+      "definition": "a soft, heavy gray metal ('lead white' = a white pigment made from it)",
+      "synonyms": [
+        "plumbum",
+        "metal"
+      ],
+      "de": "das Blei ('lead white' = das Bleiweiß)"
+    },
+    "white": {
+      "lemma": "white",
+      "pos": "noun",
+      "definition": "a white paint or pigment",
+      "synonyms": [
+        "white paint",
+        "whiteness"
+      ],
+      "de": "das Weiß"
+    },
+    "controlled": {
+      "lemma": "controlled",
+      "pos": "adjective",
+      "definition": "kept at a planned level for an experiment",
+      "synonyms": [
+        "regulated",
+        "measured",
+        "managed"
+      ],
+      "de": "kontrolliert"
+    },
+    "measuring": {
+      "lemma": "measure",
+      "pos": "verb",
+      "definition": "to find the size or amount of something",
+      "synonyms": [
+        "gauge",
+        "quantify",
+        "assess"
+      ],
+      "de": "messen"
+    },
+    "sample": {
+      "lemma": "sample",
+      "pos": "noun",
+      "definition": "a small part or example taken for study",
+      "synonyms": [
+        "specimen",
+        "piece",
+        "swatch"
+      ],
+      "de": "die Probe"
+    },
+    "color": {
+      "lemma": "color",
+      "pos": "noun",
+      "definition": "the quality of looking red, blue, green and so on",
+      "synonyms": [
+        "hue",
+        "tint",
+        "shade"
+      ],
+      "de": "die Farbe"
+    },
+    "change": {
+      "lemma": "change",
+      "pos": "noun",
+      "definition": "the act of becoming different",
+      "synonyms": [
+        "alteration",
+        "shift",
+        "variation"
+      ],
+      "de": "die Veränderung"
+    },
+    "scale": {
+      "lemma": "scale",
+      "pos": "noun",
+      "definition": "a system of numbers used for measuring",
+      "synonyms": [
+        "gauge",
+        "measure",
+        "range"
+      ],
+      "de": "die Skala"
+    },
+    "higher": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater in amount or strength",
+      "synonyms": [
+        "greater",
+        "stronger",
+        "increased"
+      ],
+      "de": "höher"
+    },
+    "scores": {
+      "lemma": "score",
+      "pos": "noun",
+      "definition": "the written form of a piece of music, showing all the parts",
+      "synonyms": [
+        "sheet music",
+        "music",
+        "notation"
+      ],
+      "de": "die Partitur, die Noten"
+    },
+    "indicate": {
+      "lemma": "indicate",
+      "pos": "verb",
+      "definition": "to show or point out",
+      "synonyms": [
+        "show",
+        "suggest",
+        "signal",
+        "reveal"
+      ],
+      "de": "zeigen, hinweisen auf"
+    },
+    "greater": {
+      "lemma": "great",
+      "pos": "adjective",
+      "definition": "large in amount (greater = larger)",
+      "synonyms": [
+        "larger",
+        "bigger",
+        "more"
+      ],
+      "de": "größer"
+    },
+    "observed": {
+      "lemma": "observe",
+      "pos": "verb",
+      "definition": "to see or watch something carefully",
+      "synonyms": [
+        "see",
+        "watch",
+        "examine"
+      ],
+      "de": "beobachten"
+    },
+    "respond": {
+      "lemma": "respond",
+      "pos": "verb",
+      "definition": "to react or reply to something",
+      "synonyms": [
+        "reply",
+        "react",
+        "answer"
+      ],
+      "de": "reagieren, antworten"
+    },
+    "increasing": {
+      "lemma": "increasing",
+      "pos": "adjective",
+      "definition": "becoming larger in amount",
+      "synonyms": [
+        "growing",
+        "rising",
+        "mounting"
+      ],
+      "de": "zunehmend, steigend"
+    },
+    "exposure": {
+      "lemma": "exposure",
+      "pos": "noun",
+      "definition": "the time during which light reaches the film or plate in a camera to make a picture",
+      "synonyms": [
+        "exposure time",
+        "shot",
+        "take"
+      ],
+      "de": "die Belichtung"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "a manner of doing something",
+      "synonyms": [
+        "manner",
+        "fashion",
+        "mode"
+      ],
+      "de": "die Art und Weise"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and numbers collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ],
+      "de": "die Daten"
+    },
+    "table": {
+      "lemma": "table",
+      "pos": "noun",
+      "definition": "a set of facts or numbers arranged in rows and columns",
+      "synonyms": [
+        "chart",
+        "grid",
+        "tabulation"
+      ],
+      "de": "die Tabelle"
+    },
+    "complete": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen"
+    },
+    "statement": {
+      "lemma": "statement",
+      "pos": "noun",
+      "definition": "something said or written that gives information",
+      "synonyms": [
+        "assertion",
+        "remark",
+        "sentence"
+      ],
+      "de": "die Aussage"
+    },
+    "score": {
+      "lemma": "score",
+      "pos": "noun",
+      "definition": "the written form of a piece of music or dance, showing all the parts",
+      "synonyms": [
+        "sheet music",
+        "notation",
+        "chart"
+      ],
+      "de": "die Partitur"
+    },
+    "million": {
+      "lemma": "million",
+      "pos": "noun",
+      "definition": "the number 1,000,000",
+      "synonyms": [
+        "thousand thousand"
+      ],
+      "de": "die Million"
+    },
+    "lux": {
+      "lemma": "lux",
+      "pos": "noun",
+      "definition": "a unit for measuring how bright light is ('lux hours' = brightness multiplied by time)",
+      "synonyms": [
+        "unit of illumination"
+      ],
+      "de": "das Lux"
+    },
+    "hours": {
+      "lemma": "hour",
+      "pos": "noun",
+      "definition": "a period of sixty minutes; in the plural, a part of the day",
+      "synonyms": [
+        "period",
+        "time"
+      ],
+      "de": "die Stunde"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand (shows a contrast)",
+      "synonyms": [
+        "while",
+        "although",
+        "but"
+      ],
+      "de": "während, wohingegen"
+    },
+    "double": {
+      "lemma": "double",
+      "pos": "verb",
+      "definition": "to become twice as large",
+      "synonyms": [
+        "redouble",
+        "grow twofold"
+      ],
+      "de": "sich verdoppeln"
+    },
+    "levels": {
+      "lemma": "level",
+      "pos": "noun",
+      "definition": "an amount on a scale",
+      "synonyms": [
+        "degree",
+        "amount",
+        "intensity"
+      ],
+      "de": "die Stufe, das Niveau"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "approximately",
+      "synonyms": [
+        "about",
+        "approximately",
+        "around"
+      ],
+      "de": "ungefähr, etwa"
+    },
+    "tripled": {
+      "lemma": "triple",
+      "pos": "verb",
+      "definition": "to become three times as large",
+      "synonyms": [
+        "treble",
+        "grow threefold"
+      ],
+      "de": "sich verdreifachen"
+    },
+    "lowest": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "small in amount (lowest = smallest)",
+      "synonyms": [
+        "smallest",
+        "least",
+        "minimum"
+      ],
+      "de": "niedrig (am niedrigsten)"
+    },
+    "level": {
+      "lemma": "level",
+      "pos": "noun",
+      "definition": "an amount on a scale",
+      "synonyms": [
+        "degree",
+        "amount",
+        "intensity"
+      ],
+      "de": "die Stufe, das Niveau"
+    }
+  }
+}

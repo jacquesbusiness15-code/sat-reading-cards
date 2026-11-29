@@ -1,0 +1,663 @@
+{
+  "id": "q-maya-cacao",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Classic Maya vessels painted with the hieroglyph for cacao are generally associated with royal feasting. Archaeologist Lucía Ek tested residues for theobromine, a compound characteristic of cacao, in vessels from both the palace and ordinary households of one Maya city, occupied from about 400 to 850 CE. Palace vessels from every phase of occupation contained the compound. Household pots from before 700 CE showed no trace of it, but about a third of those from after 700 CE did. Ek's findings therefore suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "access to cacao in the city may have widened over time instead of remaining a palace privilege throughout.",
+    "B": "the households that used cacao after 700 CE were ones with family ties to members of the royal court.",
+    "C": "cacao drinking had become about as common in the city's ordinary homes as in its palace after 700 CE.",
+    "D": "palace consumption of cacao declined after 700 CE as ordinary households began to acquire more of it."
+  },
+  "answer": "A",
+  "explanation": "The pivot is the change over time in the last sentence: no theobromine in household pots before 700 CE, some after. The palace had cacao throughout, so the safest inference is that cacao reached beyond the palace only later, that is, access widened. A uses the cautious \"may have.\"",
+  "why": {
+    "B": "Plausible but unsupported. Nothing in the text identifies which households had cacao or how they were connected to the court.",
+    "C": "Overstates. Only about a third of later household pots held theobromine, while palace vessels contained it in every phase.",
+    "D": "Invents a trade-off. The palace vessels show only that cacao was present, not how much was consumed, so no decline can be inferred."
+  },
+  "glossary": {
+    "classic": {
+      "lemma": "Classic",
+      "pos": "adjective",
+      "definition": "relating to the Classic period of Maya civilization, roughly 250 to 900 CE",
+      "synonyms": [
+        "Classic-period",
+        "golden-age",
+        "peak"
+      ],
+      "de": "klassisch"
+    },
+    "maya": {
+      "lemma": "Maya",
+      "pos": "adjective",
+      "definition": "relating to the Maya, a civilization of southern Mexico and Central America",
+      "synonyms": [
+        "Mayan",
+        "Mesoamerican"
+      ],
+      "de": "Maya-"
+    },
+    "drinking": {
+      "lemma": "drinking",
+      "pos": "adjective",
+      "definition": "used for drinking",
+      "synonyms": [
+        "drink",
+        "beverage",
+        "cup"
+      ],
+      "de": "Trink-"
+    },
+    "vessels": {
+      "lemma": "vessel",
+      "pos": "noun",
+      "definition": "a container such as a cup, bowl or jar",
+      "synonyms": [
+        "container",
+        "pot",
+        "receptacle"
+      ],
+      "de": "das Gefäß"
+    },
+    "painted": {
+      "lemma": "paint",
+      "pos": "verb",
+      "definition": "to put a picture or design on a surface with paint",
+      "synonyms": [
+        "decorate",
+        "color",
+        "mark"
+      ],
+      "de": "bemalen"
+    },
+    "hieroglyph": {
+      "lemma": "hieroglyph",
+      "pos": "noun",
+      "definition": "a picture-like sign used in some writing systems",
+      "synonyms": [
+        "glyph",
+        "sign",
+        "character"
+      ],
+      "de": "die Hieroglyphe"
+    },
+    "cacao": {
+      "lemma": "cacao",
+      "pos": "noun",
+      "definition": "the seeds of a tropical tree from which chocolate is made",
+      "synonyms": [
+        "cocoa",
+        "cocoa beans",
+        "chocolate"
+      ],
+      "de": "der Kakao"
+    },
+    "privilege": {
+      "lemma": "privilege",
+      "pos": "noun",
+      "definition": "a special advantage enjoyed by a favored group",
+      "synonyms": [
+        "advantage",
+        "special right",
+        "prerogative"
+      ],
+      "de": "das Privileg, das Vorrecht"
+    },
+    "archaeologist": {
+      "lemma": "archaeologist",
+      "pos": "noun",
+      "definition": "a scientist who studies the human past by digging up and examining remains",
+      "synonyms": [
+        "excavator",
+        "prehistorian",
+        "antiquarian"
+      ],
+      "de": "der Archäologe, die Archäologin"
+    },
+    "lucía": {
+      "lemma": "Lucía",
+      "pos": "proper noun",
+      "definition": "first name of Lucía Ek, an archaeologist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Archäologin"
+    },
+    "ek": {
+      "lemma": "Ek",
+      "pos": "proper noun",
+      "definition": "surname of Lucía Ek, an archaeologist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Archäologin"
+    },
+    "tested": {
+      "lemma": "test",
+      "pos": "verb",
+      "definition": "to examine something scientifically to find out what it contains",
+      "synonyms": [
+        "analyze",
+        "examine",
+        "check"
+      ],
+      "de": "testen, untersuchen"
+    },
+    "residues": {
+      "lemma": "residue",
+      "pos": "noun",
+      "definition": "a small amount of something left behind",
+      "synonyms": [
+        "remains",
+        "traces",
+        "deposit"
+      ],
+      "de": "der Rückstand"
+    },
+    "city": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large and important town",
+      "synonyms": [
+        "town",
+        "urban center",
+        "metropolis"
+      ],
+      "de": "die Stadt"
+    },
+    "theobromine": {
+      "lemma": "theobromine",
+      "pos": "noun",
+      "definition": "a bitter chemical compound found mainly in cacao",
+      "synonyms": [
+        "cacao alkaloid",
+        "xantheose"
+      ],
+      "de": "das Theobromin"
+    },
+    "compound": {
+      "lemma": "compound",
+      "pos": "noun",
+      "definition": "a substance made of two or more chemical elements",
+      "synonyms": [
+        "substance",
+        "chemical",
+        "molecule"
+      ],
+      "de": "die Verbindung"
+    },
+    "characteristic": {
+      "lemma": "characteristic",
+      "pos": "adjective",
+      "definition": "typical of something and helping to identify it",
+      "synonyms": [
+        "typical",
+        "distinctive",
+        "indicative"
+      ],
+      "de": "charakteristisch, kennzeichnend"
+    },
+    "palace": {
+      "lemma": "palace",
+      "pos": "noun",
+      "definition": "the official home of a king, queen or ruler",
+      "synonyms": [
+        "royal residence",
+        "court",
+        "castle"
+      ],
+      "de": "der Palast"
+    },
+    "pots": {
+      "lemma": "pot",
+      "pos": "noun",
+      "definition": "a round container, usually made of clay",
+      "synonyms": [
+        "jar",
+        "vessel",
+        "container"
+      ],
+      "de": "der Topf, das Gefäß"
+    },
+    "ordinary": {
+      "lemma": "ordinary",
+      "pos": "adjective",
+      "definition": "not of high rank or special status",
+      "synonyms": [
+        "common",
+        "average",
+        "everyday"
+      ],
+      "de": "gewöhnlich, einfach"
+    },
+    "households": {
+      "lemma": "household",
+      "pos": "noun",
+      "definition": "the people who live together in one home; the home itself",
+      "synonyms": [
+        "family",
+        "home",
+        "dwelling"
+      ],
+      "de": "der Haushalt"
+    },
+    "findings": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "result",
+        "discovery",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show or point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "utilize",
+        "apply"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "members": {
+      "lemma": "member",
+      "pos": "noun",
+      "definition": "a person who belongs to a group",
+      "synonyms": [
+        "insider",
+        "fellow",
+        "associate"
+      ],
+      "de": "das Mitglied"
+    },
+    "royal": {
+      "lemma": "royal",
+      "pos": "adjective",
+      "definition": "relating to a king or queen",
+      "synonyms": [
+        "regal",
+        "kingly",
+        "sovereign"
+      ],
+      "de": "königlich"
+    },
+    "court": {
+      "lemma": "court",
+      "pos": "noun",
+      "definition": "the king or ruler together with the officials and nobles around them",
+      "synonyms": [
+        "royal household",
+        "entourage",
+        "retinue"
+      ],
+      "de": "der Hof, der Königshof"
+    },
+    "throughout": {
+      "lemma": "throughout",
+      "pos": "preposition",
+      "definition": "during the whole of a period of time",
+      "synonyms": [
+        "during",
+        "all through",
+        "for the whole of"
+      ],
+      "de": "während des gesamten, hindurch"
+    },
+    "generally": {
+      "lemma": "generally",
+      "pos": "adverb",
+      "definition": "usually; by most people",
+      "synonyms": [
+        "usually",
+        "commonly",
+        "widely"
+      ],
+      "de": "allgemein, gewöhnlich"
+    },
+    "associated": {
+      "lemma": "associate",
+      "pos": "verb",
+      "definition": "to connect one thing with another in the mind",
+      "synonyms": [
+        "connect",
+        "link",
+        "relate"
+      ],
+      "de": "verbinden, in Verbindung bringen"
+    },
+    "feasting": {
+      "lemma": "feasting",
+      "pos": "noun",
+      "definition": "eating and drinking at large celebratory meals",
+      "synonyms": [
+        "banqueting",
+        "celebration",
+        "dining"
+      ],
+      "de": "das Festmahl, das Feiern"
+    },
+    "occupied": {
+      "lemma": "occupy",
+      "pos": "verb",
+      "definition": "to live in a place",
+      "synonyms": [
+        "inhabit",
+        "live in",
+        "settle"
+      ],
+      "de": "bewohnen"
+    },
+    "ce": {
+      "lemma": "CE",
+      "pos": "abbreviation",
+      "definition": "of the Common Era; used for years counted from year 1",
+      "synonyms": [
+        "AD",
+        "anno Domini"
+      ],
+      "de": "n. Chr., u. Z. (unserer Zeitrechnung)"
+    },
+    "phase": {
+      "lemma": "phase",
+      "pos": "noun",
+      "definition": "a distinct period in a process or history",
+      "synonyms": [
+        "stage",
+        "period",
+        "era"
+      ],
+      "de": "die Phase"
+    },
+    "occupation": {
+      "lemma": "occupation",
+      "pos": "noun",
+      "definition": "the period during which people lived in a place",
+      "synonyms": [
+        "habitation",
+        "residence",
+        "settlement"
+      ],
+      "de": "die Besiedlung, die Bewohnung"
+    },
+    "contained": {
+      "lemma": "contain",
+      "pos": "verb",
+      "definition": "to have something inside",
+      "synonyms": [
+        "hold",
+        "include",
+        "carry"
+      ],
+      "de": "enthalten"
+    },
+    "household": {
+      "lemma": "household",
+      "pos": "noun",
+      "definition": "the people who live together in one home; used here before a noun",
+      "synonyms": [
+        "domestic",
+        "family",
+        "home"
+      ],
+      "de": "Haushalts-"
+    },
+    "showed": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to have a visible sign of something",
+      "synonyms": [
+        "display",
+        "reveal",
+        "exhibit"
+      ],
+      "de": "zeigen, aufweisen"
+    },
+    "trace": {
+      "lemma": "trace",
+      "pos": "noun",
+      "definition": "a very small amount or sign of something",
+      "synonyms": [
+        "hint",
+        "sign",
+        "vestige"
+      ],
+      "de": "die Spur"
+    },
+    "therefore": {
+      "lemma": "therefore",
+      "pos": "adverb",
+      "definition": "for that reason",
+      "synonyms": [
+        "so",
+        "hence",
+        "consequently"
+      ],
+      "de": "daher, deshalb"
+    },
+    "access": {
+      "lemma": "access",
+      "pos": "noun",
+      "definition": "the chance or right to obtain or use something",
+      "synonyms": [
+        "availability",
+        "entry",
+        "opportunity"
+      ],
+      "de": "der Zugang"
+    },
+    "widened": {
+      "lemma": "widen",
+      "pos": "verb",
+      "definition": "to become broader or include more people",
+      "synonyms": [
+        "broaden",
+        "expand",
+        "extend"
+      ],
+      "de": "sich ausweiten, sich erweitern"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "the passing of years (\"over time\" = gradually)",
+      "synonyms": [
+        "years",
+        "duration",
+        "history"
+      ],
+      "de": "die Zeit"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative; rather than",
+      "synonyms": [
+        "rather",
+        "in place of that",
+        "alternatively"
+      ],
+      "de": "stattdessen"
+    },
+    "remaining": {
+      "lemma": "remain",
+      "pos": "verb",
+      "definition": "to stay in the same state",
+      "synonyms": [
+        "stay",
+        "continue",
+        "persist"
+      ],
+      "de": "bleiben"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used to avoid repeating a noun (\"ones\" = those households)",
+      "synonyms": [
+        "those",
+        "the ones"
+      ],
+      "de": "diejenigen"
+    },
+    "family": {
+      "lemma": "family",
+      "pos": "noun",
+      "definition": "a group of people related by birth or marriage",
+      "synonyms": [
+        "kin",
+        "clan",
+        "relatives"
+      ],
+      "de": "die Familie"
+    },
+    "ties": {
+      "lemma": "tie",
+      "pos": "noun",
+      "definition": "a connection between people",
+      "synonyms": [
+        "link",
+        "bond",
+        "connection"
+      ],
+      "de": "die Verbindung, die Bindung"
+    },
+    "become": {
+      "lemma": "become",
+      "pos": "verb",
+      "definition": "to begin to be",
+      "synonyms": [
+        "grow",
+        "turn",
+        "come to be"
+      ],
+      "de": "werden"
+    },
+    "common": {
+      "lemma": "common",
+      "pos": "adjective",
+      "definition": "happening often; widespread",
+      "synonyms": [
+        "widespread",
+        "usual",
+        "frequent"
+      ],
+      "de": "verbreitet, üblich"
+    },
+    "homes": {
+      "lemma": "home",
+      "pos": "noun",
+      "definition": "the place where a person lives",
+      "synonyms": [
+        "house",
+        "dwelling",
+        "residence"
+      ],
+      "de": "das Zuhause, das Haus"
+    },
+    "consumption": {
+      "lemma": "consumption",
+      "pos": "noun",
+      "definition": "the eating or drinking of something",
+      "synonyms": [
+        "intake",
+        "use",
+        "eating and drinking"
+      ],
+      "de": "der Verbrauch, der Konsum"
+    },
+    "declined": {
+      "lemma": "decline",
+      "pos": "verb",
+      "definition": "to become less",
+      "synonyms": [
+        "decrease",
+        "drop",
+        "fall"
+      ],
+      "de": "zurückgehen, sinken"
+    },
+    "began": {
+      "lemma": "begin",
+      "pos": "verb",
+      "definition": "to start doing something",
+      "synonyms": [
+        "start",
+        "commence",
+        "set out"
+      ],
+      "de": "beginnen, anfangen"
+    },
+    "acquire": {
+      "lemma": "acquire",
+      "pos": "verb",
+      "definition": "to get or obtain something",
+      "synonyms": [
+        "obtain",
+        "get",
+        "gain"
+      ],
+      "de": "erwerben, sich beschaffen"
+    }
+  }
+}

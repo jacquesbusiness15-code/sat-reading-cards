@@ -1,0 +1,424 @@
+{
+  "id": "q-black-smoker-plumes",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "Black smokers are hot springs on the deep seafloor whose dark plumes are clouds of tiny mineral particles. Rising in some cases more than 40 meters above the seafloor, ______"
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "the chimneys of these vents are built from metal sulfides that solidify when scalding vent fluid meets near-freezing seawater.",
+    "B": "metal sulfides, which solidify when scalding vent fluid meets near-freezing seawater, build the chimneys of these vents.",
+    "C": "scalding vent fluid meets near-freezing seawater, and metal sulfides solidify to build the chimneys of these vents.",
+    "D": "the solidifying of metal sulfides, when scalding vent fluid meets near-freezing seawater, builds the chimneys of these vents."
+  },
+  "answer": "A",
+  "explanation": "The opening phrase \"Rising in some cases more than 40 meters above the seafloor\" must describe the subject that comes right after the comma. Only the chimneys rise that high, so the subject must be \"the chimneys of these vents.\"",
+  "why": {
+    "B": "Dangling modifier. The phrase would describe \"metal sulfides,\" a material, not the tall structures that rise above the seafloor.",
+    "C": "Dangling modifier. The phrase would describe \"scalding vent fluid,\" which does not rise 40 meters as a standing structure.",
+    "D": "Dangling modifier. \"The solidifying\" is a process; a process cannot rise more than 40 meters above the seafloor."
+  },
+  "glossary": {
+    "black": {
+      "lemma": "black",
+      "pos": "adjective",
+      "definition": "very dark in color; \"black smoker\" is the name of a kind of deep-sea vent",
+      "synonyms": [
+        "dark",
+        "inky",
+        "sooty"
+      ],
+      "de": "schwarz"
+    },
+    "smokers": {
+      "lemma": "smoker",
+      "pos": "noun",
+      "definition": "\"black smoker\": a seafloor vent that gives off dark, smoke-like plumes",
+      "synonyms": [
+        "vent",
+        "fumarole"
+      ],
+      "de": "der Raucher (hier: Schwarzer Raucher)"
+    },
+    "hot": {
+      "lemma": "hot",
+      "pos": "adjective",
+      "definition": "having a high temperature",
+      "synonyms": [
+        "scorching",
+        "heated",
+        "burning"
+      ],
+      "de": "heiß"
+    },
+    "springs": {
+      "lemma": "spring",
+      "pos": "noun",
+      "definition": "a place where water flows up naturally from the ground",
+      "synonyms": [
+        "source",
+        "fountain",
+        "well"
+      ],
+      "de": "die Quelle"
+    },
+    "deep": {
+      "lemma": "deep",
+      "pos": "adjective",
+      "definition": "far below the surface",
+      "synonyms": [
+        "profound",
+        "low-lying",
+        "far down"
+      ],
+      "de": "tief"
+    },
+    "seafloor": {
+      "lemma": "seafloor",
+      "pos": "noun",
+      "definition": "the ground at the bottom of the sea",
+      "synonyms": [
+        "ocean floor",
+        "seabed",
+        "sea bottom"
+      ],
+      "de": "der Meeresboden"
+    },
+    "dark": {
+      "lemma": "dark",
+      "pos": "adjective",
+      "definition": "having little light or a deep, blackish color",
+      "synonyms": [
+        "dim",
+        "black",
+        "shadowy"
+      ],
+      "de": "dunkel"
+    },
+    "plumes": {
+      "lemma": "plume",
+      "pos": "noun",
+      "definition": "a long cloud of smoke or fluid that rises and spreads",
+      "synonyms": [
+        "cloud",
+        "column",
+        "billow"
+      ],
+      "de": "die Fahne, die Wolke"
+    },
+    "clouds": {
+      "lemma": "cloud",
+      "pos": "noun",
+      "definition": "a mass of tiny particles floating in air or water",
+      "synonyms": [
+        "plume",
+        "mass",
+        "haze"
+      ],
+      "de": "die Wolke"
+    },
+    "tiny": {
+      "lemma": "tiny",
+      "pos": "adjective",
+      "definition": "extremely small",
+      "synonyms": [
+        "minute",
+        "minuscule",
+        "very small"
+      ],
+      "de": "winzig"
+    },
+    "mineral": {
+      "lemma": "mineral",
+      "pos": "adjective",
+      "definition": "made of natural solid substances from the earth",
+      "synonyms": [
+        "inorganic",
+        "rock-forming"
+      ],
+      "de": "mineralisch, Mineral-"
+    },
+    "particles": {
+      "lemma": "particle",
+      "pos": "noun",
+      "definition": "an extremely small piece of matter",
+      "synonyms": [
+        "grain",
+        "speck",
+        "fragment"
+      ],
+      "de": "das Teilchen, der Partikel"
+    },
+    "rising": {
+      "lemma": "rise",
+      "pos": "verb",
+      "definition": "to stand high above the surroundings",
+      "synonyms": [
+        "tower",
+        "soar",
+        "stand"
+      ],
+      "de": "aufragen"
+    },
+    "cases": {
+      "lemma": "case",
+      "pos": "noun",
+      "definition": "an instance; \"in some cases\" means sometimes",
+      "synonyms": [
+        "instance",
+        "example",
+        "occurrence"
+      ],
+      "de": "der Fall"
+    },
+    "meters": {
+      "lemma": "meter",
+      "pos": "noun",
+      "definition": "a unit of length equal to 100 centimeters",
+      "synonyms": [
+        "metre",
+        "m"
+      ],
+      "de": "der Meter"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick from",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahlmöglichkeit, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "agree",
+        "fit"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "accepted",
+        "correct",
+        "formal"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [
+        "English language"
+      ],
+      "de": "das Englisch"
+    },
+    "chimneys": {
+      "lemma": "chimney",
+      "pos": "noun",
+      "definition": "a tall, narrow tube-shaped structure; here, one formed of minerals around a seafloor vent",
+      "synonyms": [
+        "stack",
+        "spire",
+        "column"
+      ],
+      "de": "der Schlot, der Schornstein"
+    },
+    "vents": {
+      "lemma": "vent",
+      "pos": "noun",
+      "definition": "an opening through which gas or liquid escapes",
+      "synonyms": [
+        "opening",
+        "outlet",
+        "fissure"
+      ],
+      "de": "der Schlot, die Austrittsöffnung"
+    },
+    "built": {
+      "lemma": "build",
+      "pos": "verb",
+      "definition": "to make by putting materials together",
+      "synonyms": [
+        "construct",
+        "form",
+        "assemble"
+      ],
+      "de": "bauen"
+    },
+    "metal": {
+      "lemma": "metal",
+      "pos": "noun",
+      "definition": "a hard, shiny substance such as iron, copper or mercury that conducts electricity",
+      "synonyms": [
+        "metallic element",
+        "metallic substance"
+      ],
+      "de": "das Metall"
+    },
+    "sulfides": {
+      "lemma": "sulfide",
+      "pos": "noun",
+      "definition": "a chemical compound of sulfur and another element, often a metal",
+      "synonyms": [
+        "sulfur compound",
+        "sulphide"
+      ],
+      "de": "das Sulfid"
+    },
+    "solidify": {
+      "lemma": "solidify",
+      "pos": "verb",
+      "definition": "to become solid",
+      "synonyms": [
+        "harden",
+        "set",
+        "crystallize"
+      ],
+      "de": "erstarren, fest werden"
+    },
+    "scalding": {
+      "lemma": "scalding",
+      "pos": "adjective",
+      "definition": "extremely hot",
+      "synonyms": [
+        "boiling",
+        "searing",
+        "burning"
+      ],
+      "de": "kochend heiß, siedend"
+    },
+    "vent": {
+      "lemma": "vent",
+      "pos": "noun",
+      "definition": "an opening through which gas or liquid escapes",
+      "synonyms": [
+        "opening",
+        "outlet",
+        "fissure"
+      ],
+      "de": "der Schlot, die Austrittsöffnung"
+    },
+    "fluid": {
+      "lemma": "fluid",
+      "pos": "noun",
+      "definition": "a liquid or gas that flows",
+      "synonyms": [
+        "liquid",
+        "solution"
+      ],
+      "de": "die Flüssigkeit"
+    },
+    "meets": {
+      "lemma": "meet",
+      "pos": "verb",
+      "definition": "to come into contact with",
+      "synonyms": [
+        "touch",
+        "contact",
+        "encounter"
+      ],
+      "de": "treffen auf"
+    },
+    "near-freezing": {
+      "lemma": "near-freezing",
+      "pos": "adjective",
+      "definition": "almost cold enough to turn into ice",
+      "synonyms": [
+        "ice-cold",
+        "frigid",
+        "icy"
+      ],
+      "de": "fast gefrierend, eiskalt"
+    },
+    "seawater": {
+      "lemma": "seawater",
+      "pos": "noun",
+      "definition": "the salty water of the sea",
+      "synonyms": [
+        "salt water",
+        "ocean water",
+        "brine"
+      ],
+      "de": "das Meerwasser"
+    },
+    "build": {
+      "lemma": "build",
+      "pos": "verb",
+      "definition": "to make by putting materials together",
+      "synonyms": [
+        "construct",
+        "form",
+        "assemble"
+      ],
+      "de": "bauen"
+    },
+    "solidifying": {
+      "lemma": "solidify",
+      "pos": "verb",
+      "definition": "to become solid",
+      "synonyms": [
+        "hardening",
+        "setting",
+        "crystallizing"
+      ],
+      "de": "erstarren, fest werden"
+    },
+    "builds": {
+      "lemma": "build",
+      "pos": "verb",
+      "definition": "to make by putting materials together",
+      "synonyms": [
+        "constructs",
+        "forms",
+        "assembles"
+      ],
+      "de": "bauen"
+    }
+  }
+}

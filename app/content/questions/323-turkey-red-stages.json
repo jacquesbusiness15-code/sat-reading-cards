@@ -1,0 +1,470 @@
+{
+  "id": "q-turkey-red-stages",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "The Turkey red that made cotton from Adrianople prized across nineteenth-century Europe depended less on the dye itself, ground madder root, than on the weeks of preparation that came before it. Dyers treated the yarn in three stages: an oiling, in which it was steeped again and again in rancid olive______ in which alum and tannin from oak galls were worked into the fibers; and only then a dyeing, in which the yarn simmered with madder for hours."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "oil, a mordanting,",
+    "B": "oil; a mordanting,",
+    "C": "oil: a mordanting,",
+    "D": "oil—a mordanting,"
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "The colon after \"three stages\" introduces a list, and each item (\"an oiling, in which …\", \"a mordanting, in which …\", \"a dyeing, in which …\") already contains a comma. Items that contain commas are separated by semicolons, as the writer does later with \"fibers; and only then a dyeing.\" So the first two items must also be separated by a semicolon.",
+  "why": {
+    "A": "A comma is the usual mark between list items, but here every item has a comma inside it, so commas cannot show where one item ends; the later \"; and\" confirms the list uses semicolons.",
+    "C": "The colon after \"stages\" has already introduced the list; a second colon between two items of that list is wrong.",
+    "D": "A dash would set off \"a mordanting …\" as an aside to the oiling instead of marking it as the next item, and it breaks the semicolon pattern the list needs."
+  },
+  "glossary": {
+    "turkey": {
+      "lemma": "Turkey",
+      "pos": "proper noun",
+      "definition": "\"Turkey red\": a bright, lasting red dye on cotton, first made in the Ottoman lands and India",
+      "synonyms": [],
+      "de": "Türkischrot"
+    },
+    "red": {
+      "lemma": "red",
+      "pos": "noun",
+      "definition": "the color of blood; here, a red dye",
+      "synonyms": [
+        "crimson",
+        "scarlet",
+        "red dye"
+      ],
+      "de": "das Rot"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause something to be in a certain state (\"made cotton prized\" = caused it to be valued)",
+      "synonyms": [
+        "render",
+        "cause to be",
+        "turn"
+      ],
+      "de": "machen (zu)"
+    },
+    "cotton": {
+      "lemma": "cotton",
+      "pos": "noun",
+      "definition": "cloth or thread made from the soft fibers of the cotton plant",
+      "synonyms": [
+        "cotton cloth",
+        "calico",
+        "cotton yarn"
+      ],
+      "de": "die Baumwolle"
+    },
+    "adrianople": {
+      "lemma": "Adrianople",
+      "pos": "proper noun",
+      "definition": "old name of Edirne, a city in European Turkey",
+      "synonyms": [],
+      "de": "Adrianopel (Edirne)"
+    },
+    "prized": {
+      "lemma": "prized",
+      "pos": "adjective",
+      "definition": "highly valued",
+      "synonyms": [
+        "valued",
+        "treasured",
+        "esteemed"
+      ],
+      "de": "geschätzt, begehrt"
+    },
+    "nineteenth-century": {
+      "lemma": "nineteenth-century",
+      "pos": "adjective",
+      "definition": "of the years 1801 to 1900",
+      "synonyms": [
+        "1800s",
+        "Victorian-era"
+      ],
+      "de": "des 19. Jahrhunderts"
+    },
+    "europe": {
+      "lemma": "Europe",
+      "pos": "proper noun",
+      "definition": "the continent that includes France, Germany and Britain",
+      "synonyms": [],
+      "de": "Europa"
+    },
+    "depended": {
+      "lemma": "depend",
+      "pos": "verb",
+      "definition": "to rely on something in order to exist or succeed",
+      "synonyms": [
+        "relied",
+        "rested",
+        "hinged"
+      ],
+      "de": "abhängen"
+    },
+    "dye": {
+      "lemma": "dye",
+      "pos": "noun",
+      "definition": "a substance used to color cloth",
+      "synonyms": [
+        "colorant",
+        "pigment",
+        "stain"
+      ],
+      "de": "der Farbstoff"
+    },
+    "ground": {
+      "lemma": "grind",
+      "pos": "verb",
+      "definition": "to crush into a powder",
+      "synonyms": [
+        "powdered",
+        "crushed",
+        "milled"
+      ],
+      "de": "mahlen (gemahlen)"
+    },
+    "madder": {
+      "lemma": "madder",
+      "pos": "noun",
+      "definition": "a plant whose root gives a red dye; also the dye itself",
+      "synonyms": [
+        "rubia",
+        "red root",
+        "alizarin plant"
+      ],
+      "de": "der Krapp"
+    },
+    "root": {
+      "lemma": "root",
+      "pos": "noun",
+      "definition": "the part of a plant that grows under the ground",
+      "synonyms": [
+        "rootstock",
+        "tuber",
+        "radix"
+      ],
+      "de": "die Wurzel"
+    },
+    "weeks": {
+      "lemma": "week",
+      "pos": "noun",
+      "definition": "a period of seven days",
+      "synonyms": [
+        "seven days",
+        "sennight"
+      ],
+      "de": "die Woche"
+    },
+    "preparation": {
+      "lemma": "preparation",
+      "pos": "noun",
+      "definition": "work done to make something ready",
+      "synonyms": [
+        "groundwork",
+        "readying",
+        "pretreatment"
+      ],
+      "de": "die Vorbereitung"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "\"came before\" = happened earlier than",
+      "synonyms": [
+        "went",
+        "occurred",
+        "took place"
+      ],
+      "de": "kommen"
+    },
+    "dyers": {
+      "lemma": "dyer",
+      "pos": "noun",
+      "definition": "a person whose job is coloring cloth or yarn",
+      "synonyms": [
+        "colorist",
+        "stainer",
+        "dye worker"
+      ],
+      "de": "der Färber"
+    },
+    "treated": {
+      "lemma": "treat",
+      "pos": "verb",
+      "definition": "to put a substance on or through something to change it",
+      "synonyms": [
+        "processed",
+        "prepared",
+        "conditioned"
+      ],
+      "de": "behandeln"
+    },
+    "yarn": {
+      "lemma": "yarn",
+      "pos": "noun",
+      "definition": "thread spun from fibers, used for weaving or knitting",
+      "synonyms": [
+        "thread",
+        "spun fiber",
+        "strand"
+      ],
+      "de": "das Garn"
+    },
+    "stages": {
+      "lemma": "stage",
+      "pos": "noun",
+      "definition": "one step in a process",
+      "synonyms": [
+        "step",
+        "phase",
+        "part"
+      ],
+      "de": "die Stufe, der Schritt"
+    },
+    "oiling": {
+      "lemma": "oiling",
+      "pos": "noun",
+      "definition": "the step of soaking something in oil",
+      "synonyms": [
+        "oil bath",
+        "oil treatment",
+        "greasing"
+      ],
+      "de": "das Ölen"
+    },
+    "steeped": {
+      "lemma": "steep",
+      "pos": "verb",
+      "definition": "to soak in a liquid",
+      "synonyms": [
+        "soaked",
+        "immersed",
+        "bathed"
+      ],
+      "de": "einweichen, tränken"
+    },
+    "rancid": {
+      "lemma": "rancid",
+      "pos": "adjective",
+      "definition": "(of oil or fat) gone bad and smelling sour",
+      "synonyms": [
+        "sour",
+        "spoiled",
+        "rank"
+      ],
+      "de": "ranzig"
+    },
+    "olive": {
+      "lemma": "olive",
+      "pos": "noun",
+      "definition": "a small fruit pressed for oil (\"olive oil\")",
+      "synonyms": [
+        "olive fruit",
+        "drupe"
+      ],
+      "de": "die Olive"
+    },
+    "alum": {
+      "lemma": "alum",
+      "pos": "noun",
+      "definition": "a mineral salt used to make dyes stick to cloth",
+      "synonyms": [
+        "potash alum",
+        "mordant salt",
+        "aluminum salt"
+      ],
+      "de": "der Alaun"
+    },
+    "tannin": {
+      "lemma": "tannin",
+      "pos": "noun",
+      "definition": "a bitter plant substance used in dyeing and tanning",
+      "synonyms": [
+        "tannic acid",
+        "tanning agent",
+        "gallotannin"
+      ],
+      "de": "das Tannin, der Gerbstoff"
+    },
+    "oak": {
+      "lemma": "oak",
+      "pos": "noun",
+      "definition": "a large tree that bears acorns",
+      "synonyms": [
+        "oak tree",
+        "quercus"
+      ],
+      "de": "die Eiche"
+    },
+    "galls": {
+      "lemma": "gall",
+      "pos": "noun",
+      "definition": "a round growth on an oak caused by insects, rich in tannin",
+      "synonyms": [
+        "oak apple",
+        "gallnut",
+        "growth"
+      ],
+      "de": "der Gallapfel"
+    },
+    "worked": {
+      "lemma": "work",
+      "pos": "verb",
+      "definition": "to press or rub a substance gradually into something",
+      "synonyms": [
+        "rubbed",
+        "kneaded",
+        "pressed"
+      ],
+      "de": "einarbeiten"
+    },
+    "fibers": {
+      "lemma": "fiber",
+      "pos": "noun",
+      "definition": "a thin thread of material, such as cotton, from which yarn is made",
+      "synonyms": [
+        "threads",
+        "filaments",
+        "strands"
+      ],
+      "de": "die Faser"
+    },
+    "dyeing": {
+      "lemma": "dyeing",
+      "pos": "noun",
+      "definition": "the step of coloring yarn or cloth with dye",
+      "synonyms": [
+        "coloring",
+        "staining",
+        "tinting"
+      ],
+      "de": "das Färben"
+    },
+    "simmered": {
+      "lemma": "simmer",
+      "pos": "verb",
+      "definition": "to cook in liquid just below boiling",
+      "synonyms": [
+        "stewed",
+        "poached",
+        "gently boiled"
+      ],
+      "de": "köcheln, sieden"
+    },
+    "hours": {
+      "lemma": "hour",
+      "pos": "noun",
+      "definition": "a period of sixty minutes",
+      "synonyms": [
+        "sixty minutes",
+        "time"
+      ],
+      "de": "die Stunde"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language; also, of England or written in English",
+      "synonyms": [],
+      "de": "Englisch; englisch"
+    },
+    "oil": {
+      "lemma": "oil",
+      "pos": "noun",
+      "definition": "a thick liquid from plants or animals that does not mix with water",
+      "synonyms": [
+        "grease",
+        "fat",
+        "lubricant"
+      ],
+      "de": "das Öl"
+    },
+    "mordanting": {
+      "lemma": "mordanting",
+      "pos": "noun",
+      "definition": "the step of treating fibers with a mordant, a substance that makes a dye stick and not wash out",
+      "synonyms": [
+        "fixing",
+        "dye fixing",
+        "mordant bath"
+      ],
+      "de": "das Beizen"
+    }
+  }
+}

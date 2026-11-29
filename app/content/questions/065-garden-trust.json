@@ -1,0 +1,761 @@
+{
+  "id": "q-garden-trust",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "blocks": [
+    {
+      "text": "Members of urban community gardens consistently report trusting their neighbors more than nonmembers do. Sociologist Marisol Ekwueme hypothesizes that the gardens themselves build this trust: shared plots require constant small acts of cooperation, such as lending tools or watering a neighbor's beds during an absence, and these repeated exchanges teach residents that others can be relied on. A skeptic might reply that trusting people are simply more likely to join gardens in the first place."
+    }
+  ],
+  "question": "Which finding, if true, would most directly support Ekwueme's hypothesis?",
+  "choices": {
+    "A": "Gardeners in cities with many community gardens reported higher trust in their neighbors than gardeners in cities with few such gardens did.",
+    "B": "Among residents who applied for plots, those who already trusted their neighbors most were the likeliest to keep gardening after one season.",
+    "C": "Among applicants assigned plots by lottery, winners reported greater trust in their neighbors a year later, whereas the losers' reported trust was unchanged.",
+    "D": "Residents who joined gardens reported higher trust after a year of membership than when they joined, as did residents who never joined."
+  },
+  "answer": "C",
+  "explanation": "Ekwueme says gardening itself builds trust; the skeptic says trusting people join. A lottery decides who gets a plot by chance among people who all applied, so winners and losers should start out alike. If only the winners' trust rose, having a plot, not self-selection, best explains the gain.",
+  "why": {
+    "A": "Off target. Comparing cities says nothing about whether gardening changes an individual's trust, and the skeptic's self-selection story still fits.",
+    "B": "Supports the skeptic instead: it shows trusting people selecting into continued gardening, not gardening creating trust.",
+    "D": "The subtle trap. Members' trust rose, but so did nonmembers', so the rise cannot be credited to the gardens."
+  },
+  "glossary": {
+    "members": {
+      "lemma": "member",
+      "pos": "noun",
+      "definition": "a person who belongs to a group or family",
+      "synonyms": [
+        "participant",
+        "associate",
+        "part"
+      ],
+      "de": "das Mitglied"
+    },
+    "urban": {
+      "lemma": "urban",
+      "pos": "adjective",
+      "definition": "relating to a city or town",
+      "synonyms": [
+        "city",
+        "municipal",
+        "metropolitan"
+      ],
+      "de": "städtisch"
+    },
+    "community": {
+      "lemma": "community",
+      "pos": "noun",
+      "definition": "the people living in one area; a \"community garden\" is shared by local residents",
+      "synonyms": [
+        "neighborhood",
+        "locality",
+        "public"
+      ],
+      "de": "die Gemeinschaft; Gemeinschafts-"
+    },
+    "gardens": {
+      "lemma": "garden",
+      "pos": "noun",
+      "definition": "a piece of land where flowers, fruit or vegetables are grown",
+      "synonyms": [
+        "plot",
+        "allotment",
+        "bed"
+      ],
+      "de": "der Garten"
+    },
+    "consistently": {
+      "lemma": "consistently",
+      "pos": "adverb",
+      "definition": "always in the same way; regularly",
+      "synonyms": [
+        "reliably",
+        "regularly",
+        "invariably"
+      ],
+      "de": "durchweg, beständig"
+    },
+    "report": {
+      "lemma": "report",
+      "pos": "verb",
+      "definition": "to say something about oneself, e.g. in a survey",
+      "synonyms": [
+        "state",
+        "say",
+        "indicate"
+      ],
+      "de": "angeben, berichten"
+    },
+    "trusting": {
+      "lemma": "trust",
+      "pos": "verb",
+      "definition": "to believe that someone is honest and reliable",
+      "synonyms": [
+        "rely on",
+        "have faith in",
+        "believe in"
+      ],
+      "de": "vertrauen"
+    },
+    "neighbors": {
+      "lemma": "neighbor",
+      "pos": "noun",
+      "definition": "a person who lives near another",
+      "synonyms": [
+        "fellow resident",
+        "local",
+        "person next door"
+      ],
+      "de": "der Nachbar, die Nachbarin"
+    },
+    "nonmembers": {
+      "lemma": "nonmember",
+      "pos": "noun",
+      "definition": "a person who does not belong to a group",
+      "synonyms": [
+        "outsider",
+        "nonparticipant"
+      ],
+      "de": "das Nichtmitglied"
+    },
+    "sociologist": {
+      "lemma": "sociologist",
+      "pos": "noun",
+      "definition": "an expert who studies human society and social groups",
+      "synonyms": [
+        "social scientist",
+        "social researcher"
+      ],
+      "de": "der Soziologe, die Soziologin"
+    },
+    "marisol": {
+      "lemma": "Marisol",
+      "pos": "proper noun",
+      "definition": "first name of Marisol Ekwueme, a sociologist mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Soziologin"
+    },
+    "ekwueme": {
+      "lemma": "Ekwueme",
+      "pos": "proper noun",
+      "definition": "surname of Marisol Ekwueme, a sociologist mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Soziologin"
+    },
+    "hypothesizes": {
+      "lemma": "hypothesize",
+      "pos": "verb",
+      "definition": "to suggest an explanation that can be tested",
+      "synonyms": [
+        "propose",
+        "suppose",
+        "theorize"
+      ],
+      "de": "die Hypothese aufstellen, vermuten"
+    },
+    "build": {
+      "lemma": "build",
+      "pos": "verb",
+      "definition": "to make something grow or develop over time",
+      "synonyms": [
+        "develop",
+        "create",
+        "foster"
+      ],
+      "de": "aufbauen, schaffen"
+    },
+    "trust": {
+      "lemma": "trust",
+      "pos": "noun",
+      "definition": "the belief that someone is honest and reliable",
+      "synonyms": [
+        "confidence",
+        "faith",
+        "reliance"
+      ],
+      "de": "das Vertrauen"
+    },
+    "shared": {
+      "lemma": "shared",
+      "pos": "adjective",
+      "definition": "used by several people together",
+      "synonyms": [
+        "common",
+        "joint",
+        "communal"
+      ],
+      "de": "gemeinsam, geteilt"
+    },
+    "plots": {
+      "lemma": "plot",
+      "pos": "noun",
+      "definition": "a small piece of land used for growing plants",
+      "synonyms": [
+        "patch",
+        "bed",
+        "allotment"
+      ],
+      "de": "die Parzelle, das Beet"
+    },
+    "require": {
+      "lemma": "require",
+      "pos": "verb",
+      "definition": "to need something",
+      "synonyms": [
+        "need",
+        "demand",
+        "call for"
+      ],
+      "de": "erfordern, verlangen"
+    },
+    "constant": {
+      "lemma": "constant",
+      "pos": "adjective",
+      "definition": "happening all the time",
+      "synonyms": [
+        "continual",
+        "steady",
+        "ongoing"
+      ],
+      "de": "ständig, fortwährend"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size or amount",
+      "synonyms": [
+        "slight",
+        "modest",
+        "minor"
+      ],
+      "de": "klein, gering"
+    },
+    "acts": {
+      "lemma": "act",
+      "pos": "noun",
+      "definition": "a thing that someone does",
+      "synonyms": [
+        "deed",
+        "action",
+        "gesture"
+      ],
+      "de": "die Handlung, die Tat"
+    },
+    "cooperation": {
+      "lemma": "cooperation",
+      "pos": "noun",
+      "definition": "working together toward a shared goal",
+      "synonyms": [
+        "collaboration",
+        "teamwork",
+        "mutual help"
+      ],
+      "de": "die Zusammenarbeit, die Kooperation"
+    },
+    "lending": {
+      "lemma": "lend",
+      "pos": "verb",
+      "definition": "to let someone use something for a time",
+      "synonyms": [
+        "loaning",
+        "giving temporarily"
+      ],
+      "de": "verleihen, ausleihen"
+    },
+    "tools": {
+      "lemma": "tool",
+      "pos": "noun",
+      "definition": "a piece of equipment used to do work by hand",
+      "synonyms": [
+        "implement",
+        "device",
+        "instrument"
+      ],
+      "de": "das Werkzeug, das Gerät"
+    },
+    "watering": {
+      "lemma": "water",
+      "pos": "verb",
+      "definition": "to give water to plants",
+      "synonyms": [
+        "irrigating",
+        "sprinkling",
+        "hosing"
+      ],
+      "de": "gießen, bewässern"
+    },
+    "neighbor": {
+      "lemma": "neighbor",
+      "pos": "noun",
+      "definition": "a person who lives near another",
+      "synonyms": [
+        "fellow resident",
+        "local",
+        "person next door"
+      ],
+      "de": "der Nachbar, die Nachbarin"
+    },
+    "beds": {
+      "lemma": "bed",
+      "pos": "noun",
+      "definition": "a piece of ground where plants are grown",
+      "synonyms": [
+        "plot",
+        "patch",
+        "border"
+      ],
+      "de": "das Beet"
+    },
+    "absence": {
+      "lemma": "absence",
+      "pos": "noun",
+      "definition": "a time when someone is away",
+      "synonyms": [
+        "time away",
+        "leave",
+        "trip"
+      ],
+      "de": "die Abwesenheit"
+    },
+    "repeated": {
+      "lemma": "repeated",
+      "pos": "adjective",
+      "definition": "done or happening many times",
+      "synonyms": [
+        "recurring",
+        "frequent",
+        "regular"
+      ],
+      "de": "wiederholt"
+    },
+    "exchanges": {
+      "lemma": "exchange",
+      "pos": "noun",
+      "definition": "an act of giving and receiving between people",
+      "synonyms": [
+        "interaction",
+        "trade",
+        "give-and-take"
+      ],
+      "de": "der Austausch"
+    },
+    "teach": {
+      "lemma": "teach",
+      "pos": "verb",
+      "definition": "to cause someone to learn something by experience",
+      "synonyms": [
+        "show",
+        "instruct",
+        "train"
+      ],
+      "de": "lehren, beibringen"
+    },
+    "residents": {
+      "lemma": "resident",
+      "pos": "noun",
+      "definition": "a person who lives in a particular place",
+      "synonyms": [
+        "inhabitant",
+        "local",
+        "dweller"
+      ],
+      "de": "der Bewohner, die Einwohnerin"
+    },
+    "others": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "definition": "other people",
+      "synonyms": [
+        "other people",
+        "the rest"
+      ],
+      "de": "andere"
+    },
+    "relied": {
+      "lemma": "rely",
+      "pos": "verb",
+      "definition": "to trust someone to help or do what is expected (\"rely on\")",
+      "synonyms": [
+        "depend",
+        "count",
+        "trust"
+      ],
+      "de": "sich verlassen (auf)"
+    },
+    "skeptic": {
+      "lemma": "skeptic",
+      "pos": "noun",
+      "definition": "a person who doubts what others accept",
+      "synonyms": [
+        "doubter",
+        "critic",
+        "questioner"
+      ],
+      "de": "der Skeptiker, die Skeptikerin"
+    },
+    "reply": {
+      "lemma": "reply",
+      "pos": "verb",
+      "definition": "to answer or respond",
+      "synonyms": [
+        "answer",
+        "respond",
+        "counter"
+      ],
+      "de": "antworten, entgegnen"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "definition": "persons; human beings",
+      "synonyms": [
+        "persons",
+        "individuals",
+        "humans"
+      ],
+      "de": "die Menschen, die Leute"
+    },
+    "simply": {
+      "lemma": "simply",
+      "pos": "adverb",
+      "definition": "only; just",
+      "synonyms": [
+        "just",
+        "merely",
+        "only"
+      ],
+      "de": "einfach, bloß"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "join": {
+      "lemma": "join",
+      "pos": "verb",
+      "definition": "to become a member of a group",
+      "synonyms": [
+        "enter",
+        "sign up for",
+        "enroll in"
+      ],
+      "de": "beitreten"
+    },
+    "place": {
+      "lemma": "place",
+      "pos": "noun",
+      "definition": "a position; \"in the first place\" means from the start",
+      "synonyms": [
+        "instance",
+        "start",
+        "outset"
+      ],
+      "de": "der Ort; in the first place: von vornherein"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "result",
+        "discovery",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "definition": "in accordance with fact (\"if true\": assuming it is a fact)",
+      "synonyms": [
+        "correct",
+        "accurate",
+        "factual"
+      ],
+      "de": "wahr, zutreffend"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "in a straightforward way, without anything in between",
+      "synonyms": [
+        "immediately",
+        "squarely",
+        "plainly"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to give evidence that something is true",
+      "synonyms": [
+        "back up",
+        "reinforce",
+        "confirm"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "hypothesis": {
+      "lemma": "hypothesis",
+      "pos": "noun",
+      "definition": "an idea or explanation that has not yet been proven and can be tested",
+      "synonyms": [
+        "theory",
+        "proposition",
+        "assumption"
+      ],
+      "de": "die Hypothese, die Annahme"
+    },
+    "gardeners": {
+      "lemma": "gardener",
+      "pos": "noun",
+      "definition": "a person who grows plants in a garden",
+      "synonyms": [
+        "grower",
+        "plot holder",
+        "cultivator"
+      ],
+      "de": "der Gärtner, die Gärtnerin"
+    },
+    "cities": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large and important town",
+      "synonyms": [
+        "town",
+        "metropolis",
+        "municipality"
+      ],
+      "de": "die Stadt"
+    },
+    "reported": {
+      "lemma": "report",
+      "pos": "verb",
+      "definition": "to say something about oneself, e.g. in a survey",
+      "synonyms": [
+        "stated",
+        "said",
+        "indicated"
+      ],
+      "de": "angeben, berichten"
+    },
+    "higher": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater in amount or level",
+      "synonyms": [
+        "greater",
+        "larger",
+        "stronger"
+      ],
+      "de": "höher"
+    },
+    "applied": {
+      "lemma": "apply",
+      "pos": "verb",
+      "definition": "to ask formally for something (\"apply for\")",
+      "synonyms": [
+        "request",
+        "put in",
+        "sign up"
+      ],
+      "de": "sich bewerben, beantragen"
+    },
+    "trusted": {
+      "lemma": "trust",
+      "pos": "verb",
+      "definition": "to believe that someone is honest and reliable",
+      "synonyms": [
+        "relied on",
+        "had faith in",
+        "believed in"
+      ],
+      "de": "vertrauen"
+    },
+    "likeliest": {
+      "lemma": "likely",
+      "pos": "adjective",
+      "definition": "most probable (likeliest = most likely)",
+      "synonyms": [
+        "most probable",
+        "most apt",
+        "most inclined"
+      ],
+      "de": "am wahrscheinlichsten"
+    },
+    "keep": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to continue doing something",
+      "synonyms": [
+        "continue",
+        "go on",
+        "carry on"
+      ],
+      "de": "weitermachen, fortfahren"
+    },
+    "gardening": {
+      "lemma": "garden",
+      "pos": "verb",
+      "definition": "to grow plants in a garden",
+      "synonyms": [
+        "cultivating",
+        "growing plants",
+        "tending a plot"
+      ],
+      "de": "gärtnern"
+    },
+    "season": {
+      "lemma": "season",
+      "pos": "noun",
+      "definition": "one of the periods of a year, here a growing period",
+      "synonyms": [
+        "growing period",
+        "year",
+        "term"
+      ],
+      "de": "die Saison, die Jahreszeit"
+    },
+    "applicants": {
+      "lemma": "applicant",
+      "pos": "noun",
+      "definition": "a person who asks formally to be given something",
+      "synonyms": [
+        "candidate",
+        "requester",
+        "entrant"
+      ],
+      "de": "der Bewerber, die Bewerberin"
+    },
+    "assigned": {
+      "lemma": "assign",
+      "pos": "verb",
+      "definition": "to give something to someone officially",
+      "synonyms": [
+        "allot",
+        "allocate",
+        "distribute"
+      ],
+      "de": "zuteilen, zuweisen"
+    },
+    "lottery": {
+      "lemma": "lottery",
+      "pos": "noun",
+      "definition": "a way of choosing by drawing names by chance",
+      "synonyms": [
+        "draw",
+        "random selection",
+        "raffle"
+      ],
+      "de": "die Lotterie, die Verlosung"
+    },
+    "winners": {
+      "lemma": "winner",
+      "pos": "noun",
+      "definition": "a person who wins something",
+      "synonyms": [
+        "victor",
+        "prizewinner",
+        "successful entrant"
+      ],
+      "de": "der Gewinner, die Gewinnerin"
+    },
+    "greater": {
+      "lemma": "great",
+      "pos": "adjective",
+      "definition": "larger in amount or degree",
+      "synonyms": [
+        "higher",
+        "larger",
+        "stronger"
+      ],
+      "de": "größer, höher"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "after some time",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "then"
+      ],
+      "de": "später"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand (shows a contrast)",
+      "synonyms": [
+        "while",
+        "but",
+        "although"
+      ],
+      "de": "während, wohingegen"
+    },
+    "losers": {
+      "lemma": "loser",
+      "pos": "noun",
+      "definition": "a person who does not win something",
+      "synonyms": [
+        "unsuccessful entrant",
+        "nonwinner",
+        "also-ran"
+      ],
+      "de": "der Verlierer, die Verliererin"
+    },
+    "unchanged": {
+      "lemma": "unchanged",
+      "pos": "adjective",
+      "definition": "not different from before",
+      "synonyms": [
+        "the same",
+        "unaltered",
+        "constant"
+      ],
+      "de": "unverändert"
+    },
+    "joined": {
+      "lemma": "join",
+      "pos": "verb",
+      "definition": "to become a member of a group",
+      "synonyms": [
+        "entered",
+        "signed up",
+        "enrolled"
+      ],
+      "de": "beitreten"
+    },
+    "membership": {
+      "lemma": "membership",
+      "pos": "noun",
+      "definition": "the state of belonging to a group",
+      "synonyms": [
+        "belonging",
+        "participation",
+        "enrollment"
+      ],
+      "de": "die Mitgliedschaft"
+    }
+  }
+}

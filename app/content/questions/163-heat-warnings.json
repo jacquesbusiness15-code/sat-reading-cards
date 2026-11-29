@@ -1,0 +1,689 @@
+{
+  "id": "q-heat-warnings",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "In 2016 a large Mediterranean city began issuing heat-health warnings: on forecast extreme-heat days, residents receive text alerts urging them to drink water, check on elderly neighbors, and visit public cooling centers. Since then, mortality on extreme-heat days has fallen. Epidemiologist Dario Conti attributes the decline to the warnings themselves rather than to a general improvement in residents' summer health."
+    }
+  ],
+  "chart": {
+    "kind": "line",
+    "title": "Average daily deaths per million residents in summer",
+    "yLabel": "Deaths per million",
+    "categories": [
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019"
+    ],
+    "series": [
+      {
+        "name": "Extreme-heat days",
+        "values": [
+          31,
+          30,
+          32,
+          24,
+          22,
+          21,
+          22
+        ]
+      },
+      {
+        "name": "Other summer days",
+        "values": [
+          18,
+          18,
+          17,
+          18,
+          17,
+          18,
+          17
+        ]
+      }
+    ]
+  },
+  "question": "Which choice most effectively uses data from the graph to support Conti's conclusion?",
+  "choices": {
+    "A": "Deaths on extreme-heat days fell from 32 per million in 2015 to between 21 and 24 per million in 2016 through 2019, while deaths on other summer days stayed at 17 or 18 throughout.",
+    "B": "In every year shown, before and after the warnings began, deaths per million were higher on extreme-heat days than on other summer days.",
+    "C": "From 2015 to 2016, the year the warnings began, deaths on extreme-heat days dropped by 8 per million, the largest one-year change in either series.",
+    "D": "After the warnings began, deaths on extreme-heat days never rose above 24 per million in 2016 through 2019, well below the 30 to 32 per million of 2013 through 2015."
+  },
+  "answer": "A",
+  "explanation": "Conti has to show two things: deaths on extreme-heat days fell once the warnings began, and the fall was not part of a general decline in summer deaths. A does both: the extreme-heat series drops after 2015, while deaths on other summer days, which the warnings do not target, stay flat at 17 or 18.",
+  "why": {
+    "B": "True but irrelevant. Hot days are deadlier than other days every year, before and after the warnings, so this says nothing about the warnings' effect.",
+    "C": "True but incomplete. It shows a sharp drop when the warnings began but does not rule out a general improvement, because it never shows that deaths on other days stayed level.",
+    "D": "True but incomplete. It compares extreme-heat days before and after the warnings, but without the other summer days it cannot separate the warnings from a general improvement in summer health."
+  },
+  "glossary": {
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big in size or amount",
+      "synonyms": [
+        "big",
+        "great",
+        "considerable"
+      ],
+      "de": "groß"
+    },
+    "mediterranean": {
+      "lemma": "Mediterranean",
+      "pos": "adjective",
+      "definition": "in or near the Mediterranean Sea, between southern Europe and North Africa",
+      "synonyms": [
+        "southern European",
+        "coastal"
+      ],
+      "de": "mediterran, Mittelmeer-"
+    },
+    "city": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large town",
+      "synonyms": [
+        "town",
+        "metropolis",
+        "municipality"
+      ],
+      "de": "die Stadt"
+    },
+    "began": {
+      "lemma": "begin",
+      "pos": "verb",
+      "definition": "to start doing something",
+      "synonyms": [
+        "start",
+        "commence",
+        "set out"
+      ],
+      "de": "beginnen, anfangen"
+    },
+    "issuing": {
+      "lemma": "issue",
+      "pos": "verb",
+      "definition": "to give out officially",
+      "synonyms": [
+        "putting out",
+        "releasing",
+        "announcing"
+      ],
+      "de": "herausgeben, ausgeben"
+    },
+    "heat-health": {
+      "lemma": "heat-health",
+      "pos": "adjective",
+      "definition": "about the dangers that hot weather poses to health",
+      "synonyms": [
+        "heat-safety",
+        "heat-risk"
+      ],
+      "de": "Hitze-Gesundheits-"
+    },
+    "warnings": {
+      "lemma": "warning",
+      "pos": "noun",
+      "definition": "a message telling people about a danger",
+      "synonyms": [
+        "alerts",
+        "alarms",
+        "cautions"
+      ],
+      "de": "die Warnung"
+    },
+    "forecast": {
+      "lemma": "forecast",
+      "pos": "adjective",
+      "definition": "predicted in advance, especially of the weather",
+      "synonyms": [
+        "predicted",
+        "expected",
+        "projected"
+      ],
+      "de": "vorhergesagt"
+    },
+    "extreme-heat": {
+      "lemma": "extreme-heat",
+      "pos": "adjective",
+      "definition": "with unusually and dangerously high temperatures",
+      "synonyms": [
+        "scorching",
+        "very hot",
+        "heat-wave"
+      ],
+      "de": "Hitze-, mit extremer Hitze"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period of twenty-four hours",
+      "synonyms": [
+        "24-hour periods",
+        "dates"
+      ],
+      "de": "die Tage"
+    },
+    "residents": {
+      "lemma": "resident",
+      "pos": "noun",
+      "definition": "a person who lives in a particular place",
+      "synonyms": [
+        "inhabitant",
+        "local",
+        "dweller"
+      ],
+      "de": "der Bewohner, die Einwohnerin"
+    },
+    "receive": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to be given something",
+      "synonyms": [
+        "get",
+        "be awarded",
+        "win"
+      ],
+      "de": "erhalten, bekommen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a short written message sent to a mobile phone; here, used before another noun",
+      "synonyms": [
+        "SMS",
+        "message",
+        "text message"
+      ],
+      "de": "die SMS; SMS-"
+    },
+    "alerts": {
+      "lemma": "alert",
+      "pos": "noun",
+      "definition": "a warning message",
+      "synonyms": [
+        "warnings",
+        "alarms",
+        "notices"
+      ],
+      "de": "die Warnmeldung"
+    },
+    "urging": {
+      "lemma": "urge",
+      "pos": "verb",
+      "definition": "to strongly advise someone to do something",
+      "synonyms": [
+        "pressing",
+        "encouraging",
+        "exhorting"
+      ],
+      "de": "dringend auffordern"
+    },
+    "drink": {
+      "lemma": "drink",
+      "pos": "verb",
+      "definition": "to take liquid into the mouth and swallow it",
+      "synonyms": [
+        "sip",
+        "consume",
+        "imbibe"
+      ],
+      "de": "trinken"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid in seas, rivers and living bodies",
+      "synonyms": [
+        "H2O",
+        "liquid",
+        "fluid"
+      ],
+      "de": "das Wasser"
+    },
+    "check": {
+      "lemma": "check",
+      "pos": "verb",
+      "definition": "'check on' = to visit or contact someone to make sure they are all right",
+      "synonyms": [
+        "look in",
+        "see about",
+        "look after"
+      ],
+      "de": "nach jemandem sehen"
+    },
+    "elderly": {
+      "lemma": "elderly",
+      "pos": "adjective",
+      "definition": "old",
+      "synonyms": [
+        "aged",
+        "old",
+        "senior"
+      ],
+      "de": "betagt, älter"
+    },
+    "neighbors": {
+      "lemma": "neighbor",
+      "pos": "noun",
+      "definition": "a person who lives near another",
+      "synonyms": [
+        "fellow resident",
+        "local",
+        "person next door"
+      ],
+      "de": "der Nachbar, die Nachbarin"
+    },
+    "visit": {
+      "lemma": "visit",
+      "pos": "verb",
+      "definition": "to go to a place for a short time",
+      "synonyms": [
+        "go to",
+        "attend",
+        "stop by"
+      ],
+      "de": "besuchen, aufsuchen"
+    },
+    "public": {
+      "lemma": "public",
+      "pos": "adjective",
+      "definition": "open to and provided for everyone",
+      "synonyms": [
+        "communal",
+        "municipal",
+        "open"
+      ],
+      "de": "öffentlich"
+    },
+    "cooling": {
+      "lemma": "cooling",
+      "pos": "adjective",
+      "definition": "making things or people cooler; 'cooling center' = an air-conditioned place where people can escape heat",
+      "synonyms": [
+        "chilling",
+        "refreshing",
+        "air-conditioned"
+      ],
+      "de": "kühlend; Kühl-"
+    },
+    "centers": {
+      "lemma": "center",
+      "pos": "noun",
+      "definition": "a building used for a particular purpose",
+      "synonyms": [
+        "facilities",
+        "sites",
+        "stations"
+      ],
+      "de": "das Zentrum, die Einrichtung"
+    },
+    "mortality": {
+      "lemma": "mortality",
+      "pos": "noun",
+      "definition": "the number of deaths in a population",
+      "synonyms": [
+        "death rate",
+        "deaths",
+        "fatality"
+      ],
+      "de": "die Sterblichkeit"
+    },
+    "fallen": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become lower in amount",
+      "synonyms": [
+        "dropped",
+        "declined",
+        "decreased"
+      ],
+      "de": "sinken, zurückgehen"
+    },
+    "epidemiologist": {
+      "lemma": "epidemiologist",
+      "pos": "noun",
+      "definition": "a scientist who studies the causes and patterns of disease in populations",
+      "synonyms": [
+        "public health researcher",
+        "disease researcher"
+      ],
+      "de": "der Epidemiologe, die Epidemiologin"
+    },
+    "dario": {
+      "lemma": "Dario",
+      "pos": "proper noun",
+      "definition": "first name of the epidemiologist in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Epidemiologen"
+    },
+    "conti": {
+      "lemma": "Conti",
+      "pos": "proper noun",
+      "definition": "family name of the epidemiologist in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Epidemiologen"
+    },
+    "attributes": {
+      "lemma": "attribute",
+      "pos": "verb",
+      "definition": "to say that something is caused by a particular thing (attribute X to Y)",
+      "synonyms": [
+        "ascribe",
+        "credit",
+        "assign"
+      ],
+      "de": "zuschreiben"
+    },
+    "decline": {
+      "lemma": "decline",
+      "pos": "noun",
+      "definition": "a decrease in amount or quality",
+      "synonyms": [
+        "decrease",
+        "drop",
+        "fall"
+      ],
+      "de": "der Rückgang"
+    },
+    "general": {
+      "lemma": "general",
+      "pos": "adjective",
+      "definition": "widespread; not limited to one case",
+      "synonyms": [
+        "overall",
+        "broad",
+        "usual"
+      ],
+      "de": "allgemein"
+    },
+    "improvement": {
+      "lemma": "improvement",
+      "pos": "noun",
+      "definition": "a change that makes something better",
+      "synonyms": [
+        "gain",
+        "betterment",
+        "progress"
+      ],
+      "de": "die Verbesserung"
+    },
+    "summer": {
+      "lemma": "summer",
+      "pos": "noun",
+      "definition": "the warmest season of the year; here, used before another noun",
+      "synonyms": [
+        "summertime",
+        "midyear"
+      ],
+      "de": "der Sommer; Sommer-"
+    },
+    "health": {
+      "lemma": "health",
+      "pos": "noun",
+      "definition": "the state of being free from disease; \"public health\" is the protection of a population's health",
+      "synonyms": [
+        "well-being",
+        "hygiene",
+        "welfare"
+      ],
+      "de": "die Gesundheit"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and measurements collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "findings"
+      ],
+      "de": "die Daten"
+    },
+    "graph": {
+      "lemma": "graph",
+      "pos": "noun",
+      "definition": "a drawing that shows how numbers relate, using lines or bars",
+      "synonyms": [
+        "chart",
+        "diagram",
+        "plot"
+      ],
+      "de": "das Diagramm, die Grafik"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to provide evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "conclusion": {
+      "lemma": "conclusion",
+      "pos": "noun",
+      "definition": "a judgment reached by reasoning",
+      "synonyms": [
+        "judgment",
+        "inference",
+        "verdict"
+      ],
+      "de": "die Schlussfolgerung"
+    },
+    "deaths": {
+      "lemma": "death",
+      "pos": "noun",
+      "definition": "the end of a person's life",
+      "synonyms": [
+        "fatalities",
+        "losses",
+        "demises"
+      ],
+      "de": "der Todesfall"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become lower in amount",
+      "synonyms": [
+        "dropped",
+        "declined",
+        "decreased"
+      ],
+      "de": "fielen, sanken"
+    },
+    "per": {
+      "lemma": "per",
+      "pos": "preposition",
+      "definition": "for each",
+      "synonyms": [
+        "for each",
+        "for every",
+        "a"
+      ],
+      "de": "pro, je"
+    },
+    "million": {
+      "lemma": "million",
+      "pos": "number",
+      "definition": "the number 1,000,000",
+      "synonyms": [
+        "thousand thousand",
+        "1,000,000"
+      ],
+      "de": "die Million"
+    },
+    "stayed": {
+      "lemma": "stay",
+      "pos": "verb",
+      "definition": "to remain in the same place or state",
+      "synonyms": [
+        "remained",
+        "kept",
+        "continued"
+      ],
+      "de": "bleiben"
+    },
+    "throughout": {
+      "lemma": "throughout",
+      "pos": "preposition",
+      "definition": "during the whole of a period of time",
+      "synonyms": [
+        "during",
+        "all through",
+        "for the whole of"
+      ],
+      "de": "während des gesamten, hindurch"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "shown": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to display, as in a graph",
+      "synonyms": [
+        "displayed",
+        "presented",
+        "depicted"
+      ],
+      "de": "zeigen, darstellen"
+    },
+    "higher": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater in amount or strength",
+      "synonyms": [
+        "greater",
+        "stronger",
+        "increased"
+      ],
+      "de": "höher"
+    },
+    "dropped": {
+      "lemma": "drop",
+      "pos": "verb",
+      "definition": "to fall to a lower level",
+      "synonyms": [
+        "fell",
+        "declined",
+        "decreased"
+      ],
+      "de": "sinken, zurückgehen"
+    },
+    "largest": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "biggest of all",
+      "synonyms": [
+        "biggest",
+        "greatest",
+        "most extensive"
+      ],
+      "de": "größte"
+    },
+    "one-year": {
+      "lemma": "one-year",
+      "pos": "adjective",
+      "definition": "lasting or covering one year",
+      "synonyms": [
+        "annual",
+        "yearlong",
+        "twelve-month"
+      ],
+      "de": "einjährig, Jahres-"
+    },
+    "change": {
+      "lemma": "change",
+      "pos": "noun",
+      "definition": "an alteration",
+      "synonyms": [
+        "alteration",
+        "modification",
+        "revision"
+      ],
+      "de": "die Änderung"
+    },
+    "series": {
+      "lemma": "series",
+      "pos": "noun",
+      "definition": "a set of numbers measured over time, shown as one line in a graph",
+      "synonyms": [
+        "data set",
+        "sequence",
+        "line"
+      ],
+      "de": "die Datenreihe"
+    },
+    "rose": {
+      "lemma": "rise",
+      "pos": "verb",
+      "definition": "to go up in amount",
+      "synonyms": [
+        "increased",
+        "climbed",
+        "went up"
+      ],
+      "de": "steigen"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "by a large amount; well below = far below",
+      "synonyms": [
+        "far",
+        "much",
+        "considerably"
+      ],
+      "de": "weit, deutlich"
+    }
+  }
+}

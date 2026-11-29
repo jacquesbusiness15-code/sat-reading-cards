@@ -1,0 +1,828 @@
+{
+  "id": "q-capuchin-rinse",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "When a new foraging technique spreads through an animal group, researchers often ask whether individuals copied it from others or discovered it independently. Primatologist Erica van Laar gave wild capuchin monkeys in four groups a fruit coated in sticky sand; in two groups a trained monkey demonstrated rubbing the fruit on a branch, and in the other two a trained monkey demonstrated rinsing it in a stream. Within months, nearly every monkey in each group cleaned fruit by the method demonstrated there. Several adult males that moved from a rubbing group to a rinsing group during the study switched to rinsing within days of arriving, although van Laar's measurements showed that rinsing removed no more sand than rubbing did. Van Laar's results suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "males that changed groups may have been unable to find suitable branches for rubbing fruit in their new territory.",
+    "B": "the capuchins' choice of method may have been shaped by local practice and not only by which method worked better.",
+    "C": "capuchins that learn a technique by watching others perform it more efficiently than those that discover it alone.",
+    "D": "each group's method was probably discovered independently, since nearly every monkey came to use one of them."
+  },
+  "answer": "B",
+  "explanation": "The decisive detail is the last sentence: the migrating males dropped a method they already knew for the local one, although the local one worked no better. Efficiency cannot explain the switch, but matching the group's practice can. B says the choice was shaped by local practice \"not only\" by effectiveness.",
+  "why": {
+    "A": "Possible in the world but unsupported. The text gives no information about branches in the new territory and offers a better-fitting explanation.",
+    "C": "Tests something the study did not. No monkeys discovered the technique alone, so the text cannot compare the two kinds of learners.",
+    "D": "Contradicts the design. Each group adopted the specific method a trained monkey demonstrated there, which points to copying, not independent discovery."
+  },
+  "glossary": {
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "not existing or known before",
+      "synonyms": [
+        "novel",
+        "fresh",
+        "recent"
+      ],
+      "de": "neu"
+    },
+    "foraging": {
+      "lemma": "foraging",
+      "pos": "adjective",
+      "definition": "relating to searching for food",
+      "synonyms": [
+        "food-gathering",
+        "feeding",
+        "provisioning"
+      ],
+      "de": "Nahrungssuche-"
+    },
+    "technique": {
+      "lemma": "technique",
+      "pos": "noun",
+      "definition": "a particular way of doing something skillfully",
+      "synonyms": [
+        "method",
+        "approach",
+        "procedure"
+      ],
+      "de": "die Technik"
+    },
+    "spreads": {
+      "lemma": "spread",
+      "pos": "verb",
+      "definition": "to move outward and reach more places",
+      "synonyms": [
+        "travels",
+        "extends",
+        "circulates"
+      ],
+      "de": "sich ausbreiten"
+    },
+    "animal": {
+      "lemma": "animal",
+      "pos": "noun",
+      "definition": "a living creature that is not a plant or person; used before a noun",
+      "synonyms": [
+        "creature",
+        "wildlife",
+        "fauna"
+      ],
+      "de": "das Tier, Tier-"
+    },
+    "group": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of things considered together",
+      "synonyms": [
+        "set",
+        "cluster",
+        "batch"
+      ],
+      "de": "die Gruppe"
+    },
+    "researchers": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies something carefully to find out new facts",
+      "synonyms": [
+        "scientist",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Forscher, die Forscherin"
+    },
+    "ask": {
+      "lemma": "ask",
+      "pos": "verb",
+      "definition": "to seek an answer to a question",
+      "synonyms": [
+        "inquire",
+        "question",
+        "wonder"
+      ],
+      "de": "fragen"
+    },
+    "individuals": {
+      "lemma": "individual",
+      "pos": "noun",
+      "definition": "a single animal or person",
+      "synonyms": [
+        "one",
+        "member",
+        "being"
+      ],
+      "de": "das Individuum"
+    },
+    "copied": {
+      "lemma": "copy",
+      "pos": "verb",
+      "definition": "to imitate what someone else does",
+      "synonyms": [
+        "imitate",
+        "mimic",
+        "emulate"
+      ],
+      "de": "nachahmen"
+    },
+    "others": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "definition": "other people",
+      "synonyms": [
+        "other people",
+        "the rest"
+      ],
+      "de": "andere"
+    },
+    "discovered": {
+      "lemma": "discover",
+      "pos": "verb",
+      "definition": "to find out something for the first time",
+      "synonyms": [
+        "find",
+        "uncover",
+        "hit upon"
+      ],
+      "de": "entdecken"
+    },
+    "independently": {
+      "lemma": "independently",
+      "pos": "adverb",
+      "definition": "without depending on or being caused by something else",
+      "synonyms": [
+        "separately",
+        "apart from",
+        "on its own"
+      ],
+      "de": "unabhängig"
+    },
+    "primatologist": {
+      "lemma": "primatologist",
+      "pos": "noun",
+      "definition": "a scientist who studies monkeys and apes",
+      "synonyms": [
+        "primate scientist",
+        "zoologist"
+      ],
+      "de": "der Primatologe, die Primatologin"
+    },
+    "erica": {
+      "lemma": "Erica",
+      "pos": "proper noun",
+      "definition": "first name of Erica van Laar, the primatologist in the text",
+      "synonyms": [],
+      "de": "Erica (Vorname)"
+    },
+    "van": {
+      "lemma": "van",
+      "pos": "proper noun",
+      "definition": "part of the surname van Laar",
+      "synonyms": [],
+      "de": "van (Namensteil)"
+    },
+    "laar": {
+      "lemma": "Laar",
+      "pos": "proper noun",
+      "definition": "part of the surname of Erica van Laar, the primatologist in the text",
+      "synonyms": [],
+      "de": "Laar (Nachname)"
+    },
+    "gave": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to hand something to someone",
+      "synonyms": [
+        "hand",
+        "provide",
+        "offer"
+      ],
+      "de": "geben"
+    },
+    "wild": {
+      "lemma": "wild",
+      "pos": "adjective",
+      "definition": "living in nature, not kept or raised by people",
+      "synonyms": [
+        "untamed",
+        "undomesticated",
+        "native"
+      ],
+      "de": "wild, wild lebend"
+    },
+    "capuchin": {
+      "lemma": "capuchin",
+      "pos": "noun",
+      "definition": "a small, clever monkey of Central and South America; used before a noun",
+      "synonyms": [
+        "capuchin monkey",
+        "Cebus"
+      ],
+      "de": "der Kapuzineraffe"
+    },
+    "monkeys": {
+      "lemma": "monkey",
+      "pos": "noun",
+      "definition": "a primate, usually with a long tail, that lives in trees",
+      "synonyms": [
+        "primate",
+        "ape",
+        "simian"
+      ],
+      "de": "der Affe"
+    },
+    "groups": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of things considered together",
+      "synonyms": [
+        "set",
+        "cluster",
+        "batch"
+      ],
+      "de": "die Gruppe"
+    },
+    "fruit": {
+      "lemma": "fruit",
+      "pos": "noun",
+      "definition": "the sweet, fleshy part of a plant that holds the seeds",
+      "synonyms": [
+        "produce",
+        "berry"
+      ],
+      "de": "die Frucht"
+    },
+    "coated": {
+      "lemma": "coat",
+      "pos": "verb",
+      "definition": "to cover with a layer",
+      "synonyms": [
+        "cover",
+        "encrust",
+        "plaster"
+      ],
+      "de": "überziehen"
+    },
+    "sticky": {
+      "lemma": "sticky",
+      "pos": "adjective",
+      "definition": "clinging to whatever touches it",
+      "synonyms": [
+        "gluey",
+        "tacky",
+        "clinging"
+      ],
+      "de": "klebrig"
+    },
+    "sand": {
+      "lemma": "sand",
+      "pos": "noun",
+      "definition": "loose material made of tiny grains of rock",
+      "synonyms": [
+        "grit",
+        "fine gravel"
+      ],
+      "de": "der Sand"
+    },
+    "trained": {
+      "lemma": "train",
+      "pos": "verb",
+      "definition": "to be taught the skills of a profession",
+      "synonyms": [
+        "schooled",
+        "educated",
+        "qualified"
+      ],
+      "de": "ausbilden, ausgebildet werden"
+    },
+    "monkey": {
+      "lemma": "monkey",
+      "pos": "noun",
+      "definition": "a primate, usually with a long tail, that lives in trees",
+      "synonyms": [
+        "primate",
+        "ape",
+        "simian"
+      ],
+      "de": "der Affe"
+    },
+    "demonstrated": {
+      "lemma": "demonstrate",
+      "pos": "verb",
+      "definition": "to show how something is done",
+      "synonyms": [
+        "show",
+        "model",
+        "display"
+      ],
+      "de": "vorführen"
+    },
+    "rubbing": {
+      "lemma": "rub",
+      "pos": "verb",
+      "definition": "to move something back and forth against a surface",
+      "synonyms": [
+        "scrub",
+        "scrape",
+        "wipe"
+      ],
+      "de": "reiben"
+    },
+    "branch": {
+      "lemma": "branch",
+      "pos": "noun",
+      "definition": "a part of a tree growing out from the trunk",
+      "synonyms": [
+        "bough",
+        "limb",
+        "twig"
+      ],
+      "de": "der Ast"
+    },
+    "rinsing": {
+      "lemma": "rinse",
+      "pos": "verb",
+      "definition": "to wash with water",
+      "synonyms": [
+        "wash",
+        "flush",
+        "bathe"
+      ],
+      "de": "abspülen"
+    },
+    "stream": {
+      "lemma": "stream",
+      "pos": "noun",
+      "definition": "a small river",
+      "synonyms": [
+        "brook",
+        "creek",
+        "rivulet"
+      ],
+      "de": "der Bach"
+    },
+    "months": {
+      "lemma": "month",
+      "pos": "noun",
+      "definition": "one of the twelve periods into which a year is divided",
+      "synonyms": [
+        "four weeks",
+        "calendar month"
+      ],
+      "de": "der Monat"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost; not quite",
+      "synonyms": [
+        "almost",
+        "practically",
+        "virtually"
+      ],
+      "de": "fast, beinahe"
+    },
+    "cleaned": {
+      "lemma": "clean",
+      "pos": "verb",
+      "definition": "to remove dirt from",
+      "synonyms": [
+        "wash",
+        "cleanse",
+        "scrub"
+      ],
+      "de": "säubern"
+    },
+    "method": {
+      "lemma": "method",
+      "pos": "noun",
+      "definition": "a particular way of doing something",
+      "synonyms": [
+        "technique",
+        "procedure",
+        "approach"
+      ],
+      "de": "die Methode"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "adult": {
+      "lemma": "adult",
+      "pos": "adjective",
+      "definition": "fully grown; no longer a child",
+      "synonyms": [
+        "grown-up",
+        "mature"
+      ],
+      "de": "erwachsen"
+    },
+    "males": {
+      "lemma": "male",
+      "pos": "noun",
+      "definition": "an animal of the sex that does not bear young",
+      "synonyms": [
+        "bulls",
+        "males"
+      ],
+      "de": "das Männchen"
+    },
+    "moved": {
+      "lemma": "move",
+      "pos": "verb",
+      "definition": "to go to live in another place",
+      "synonyms": [
+        "relocate",
+        "migrate",
+        "transfer"
+      ],
+      "de": "wechseln, umziehen"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a detailed piece of research on a subject",
+      "synonyms": [
+        "research",
+        "investigation",
+        "analysis"
+      ],
+      "de": "die Studie, die Untersuchung"
+    },
+    "switched": {
+      "lemma": "switch",
+      "pos": "verb",
+      "definition": "to change from one thing to another",
+      "synonyms": [
+        "changed",
+        "moved",
+        "converted"
+      ],
+      "de": "umgestiegen, gewechselt"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period of twenty-four hours",
+      "synonyms": [
+        "date",
+        "twenty-four hours"
+      ],
+      "de": "der Tag"
+    },
+    "arriving": {
+      "lemma": "arrive",
+      "pos": "verb",
+      "definition": "to reach a place",
+      "synonyms": [
+        "come",
+        "get there",
+        "reach"
+      ],
+      "de": "ankommen"
+    },
+    "measurements": {
+      "lemma": "measurement",
+      "pos": "noun",
+      "definition": "a number found by measuring something",
+      "synonyms": [
+        "readings",
+        "figures",
+        "data"
+      ],
+      "de": "die Messung"
+    },
+    "showed": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to have a visible sign of something",
+      "synonyms": [
+        "display",
+        "reveal",
+        "exhibit"
+      ],
+      "de": "zeigen, aufweisen"
+    },
+    "removed": {
+      "lemma": "remove",
+      "pos": "verb",
+      "definition": "to take something away",
+      "synonyms": [
+        "took away",
+        "eliminated",
+        "stripped"
+      ],
+      "de": "entfernen"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "what is found at the end of an experiment or study",
+      "synonyms": [
+        "findings",
+        "outcomes",
+        "data"
+      ],
+      "de": "das Ergebnis"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show or point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "a decision to pick one option; also one of the possible answers to a question",
+      "synonyms": [
+        "option",
+        "selection",
+        "alternative"
+      ],
+      "de": "die Wahl, die Antwortmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "changed": {
+      "lemma": "change",
+      "pos": "verb",
+      "definition": "to become different",
+      "synonyms": [
+        "altered",
+        "grown different",
+        "transformed"
+      ],
+      "de": "sich verändern"
+    },
+    "unable": {
+      "lemma": "unable",
+      "pos": "adjective",
+      "definition": "not able to do something",
+      "synonyms": [
+        "incapable",
+        "powerless",
+        "not able"
+      ],
+      "de": "unfähig, nicht in der Lage"
+    },
+    "find": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover by searching",
+      "synonyms": [
+        "locate",
+        "discover",
+        "identify"
+      ],
+      "de": "finden"
+    },
+    "suitable": {
+      "lemma": "suitable",
+      "pos": "adjective",
+      "definition": "right for a purpose",
+      "synonyms": [
+        "appropriate",
+        "fit",
+        "proper"
+      ],
+      "de": "geeignet"
+    },
+    "branches": {
+      "lemma": "branch",
+      "pos": "noun",
+      "definition": "a part of a tree growing out from the trunk",
+      "synonyms": [
+        "boughs",
+        "limbs",
+        "twigs"
+      ],
+      "de": "der Ast"
+    },
+    "territory": {
+      "lemma": "territory",
+      "pos": "noun",
+      "definition": "the area an animal group lives in and defends",
+      "synonyms": [
+        "range",
+        "domain",
+        "area"
+      ],
+      "de": "das Revier"
+    },
+    "capuchins": {
+      "lemma": "capuchin",
+      "pos": "noun",
+      "definition": "a small, clever monkey of Central and South America",
+      "synonyms": [
+        "capuchin monkeys",
+        "Cebus"
+      ],
+      "de": "der Kapuzineraffe"
+    },
+    "shaped": {
+      "lemma": "shape",
+      "pos": "verb",
+      "definition": "to influence the form of something",
+      "synonyms": [
+        "formed",
+        "molded",
+        "influenced"
+      ],
+      "de": "prägen, formen"
+    },
+    "local": {
+      "lemma": "local",
+      "pos": "adjective",
+      "definition": "belonging to a particular place",
+      "synonyms": [
+        "regional",
+        "native",
+        "indigenous"
+      ],
+      "de": "örtlich, einheimisch"
+    },
+    "practice": {
+      "lemma": "practice",
+      "pos": "noun",
+      "definition": "the usual way of doing something in a group",
+      "synonyms": [
+        "custom",
+        "habit",
+        "tradition"
+      ],
+      "de": "die Praxis, der Brauch"
+    },
+    "worked": {
+      "lemma": "work",
+      "pos": "verb",
+      "definition": "to function or succeed",
+      "synonyms": [
+        "function",
+        "succeed",
+        "perform"
+      ],
+      "de": "funktionieren"
+    },
+    "better": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "more successfully or suitably",
+      "synonyms": [
+        "more fully",
+        "more suitably"
+      ],
+      "de": "besser"
+    },
+    "learn": {
+      "lemma": "learn",
+      "pos": "verb",
+      "definition": "to gain knowledge or skill by study or experience",
+      "synonyms": [
+        "pick up",
+        "acquire",
+        "master"
+      ],
+      "de": "lernen"
+    },
+    "watching": {
+      "lemma": "watch",
+      "pos": "verb",
+      "definition": "to look at something closely for a time",
+      "synonyms": [
+        "observe",
+        "view",
+        "see"
+      ],
+      "de": "beobachten"
+    },
+    "perform": {
+      "lemma": "perform",
+      "pos": "verb",
+      "definition": "to carry out a task",
+      "synonyms": [
+        "carry out",
+        "execute",
+        "do"
+      ],
+      "de": "ausführen"
+    },
+    "efficiently": {
+      "lemma": "efficiently",
+      "pos": "adverb",
+      "definition": "in a way that achieves the result with little waste",
+      "synonyms": [
+        "effectively",
+        "productively",
+        "economically"
+      ],
+      "de": "effizient"
+    },
+    "discover": {
+      "lemma": "discover",
+      "pos": "verb",
+      "definition": "to find out something for the first time",
+      "synonyms": [
+        "find",
+        "uncover",
+        "hit upon"
+      ],
+      "de": "entdecken"
+    },
+    "alone": {
+      "lemma": "alone",
+      "pos": "adverb",
+      "definition": "only; without anything else",
+      "synonyms": [
+        "only",
+        "solely",
+        "by itself"
+      ],
+      "de": "allein"
+    },
+    "probably": {
+      "lemma": "probably",
+      "pos": "adverb",
+      "definition": "very likely",
+      "synonyms": [
+        "likely",
+        "presumably",
+        "most likely"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to reach a state over time (\"came to use\")",
+      "synonyms": [
+        "grow",
+        "get",
+        "become"
+      ],
+      "de": "dazu kommen"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "utilize"
+      ],
+      "de": "benutzen, verwenden"
+    }
+  }
+}

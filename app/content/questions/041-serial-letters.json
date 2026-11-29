@@ -1,0 +1,666 @@
+{
+  "id": "q-serial-letters",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "In nineteenth-century Brazil, many novels first appeared as folhetins—installments printed in daily newspapers—and readers sometimes wrote to the papers proposing turns of plot. Novelist Octávio Lemos publicly scorned such letters. Yet literary historian Renata Vaz has shown that Lemos ______ his correspondents' proposals: a shipwreck one reader urged on him resurfaces in a later installment as a carriage accident on a mountain road, and a long-lost brother suggested by another becomes a disinherited cousin. Both readers later wrote to the paper to complain that their ideas had been ignored."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "rebuffed",
+    "B": "transcribed",
+    "C": "solicited",
+    "D": "assimilated"
+  },
+  "answer": "D",
+  "explanation": "Lemos did use the readers' ideas: the shipwreck \"resurfaces\" as a carriage accident and the lost brother \"becomes\" a cousin. But he changed them so much that the readers who sent them did not recognize them. \"Assimilated\" means absorbed into one's own work so fully that the borrowed material blends in.",
+  "why": {
+    "A": "The readers' view, not the facts. They thought they were ignored, but \"Yet … Vaz has shown\" introduces evidence that Lemos used their ideas.",
+    "B": "A near-synonym for taking in material, but \"transcribed\" means copied exactly. A shipwreck turned into a carriage accident is not a copy.",
+    "C": "\"Solicited\" means asked for. The readers wrote on their own, and Lemos publicly scorned such letters."
+  },
+  "glossary": {
+    "nineteenth-century": {
+      "lemma": "nineteenth-century",
+      "pos": "adjective",
+      "definition": "from the years 1801 to 1900",
+      "synonyms": [
+        "Victorian-era",
+        "eighteen-hundreds"
+      ],
+      "de": "aus dem 19. Jahrhundert"
+    },
+    "brazil": {
+      "lemma": "Brazil",
+      "pos": "proper noun",
+      "definition": "a large country in South America",
+      "synonyms": [
+        "Brasil"
+      ],
+      "de": "Brasilien"
+    },
+    "novels": {
+      "lemma": "novel",
+      "pos": "noun",
+      "definition": "a long written story about imaginary people and events",
+      "synonyms": [
+        "fiction",
+        "story",
+        "narrative"
+      ],
+      "de": "der Roman"
+    },
+    "appeared": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to be published or become available",
+      "synonyms": [
+        "came out",
+        "was published",
+        "emerged"
+      ],
+      "de": "erscheinen"
+    },
+    "folhetins": {
+      "lemma": "folhetim",
+      "pos": "noun",
+      "definition": "(Portuguese) a novel published in parts in a newspaper",
+      "synonyms": [
+        "serials",
+        "installments",
+        "serial novels"
+      ],
+      "de": "der Fortsetzungsroman (in der Zeitung)"
+    },
+    "installments": {
+      "lemma": "installment",
+      "pos": "noun",
+      "definition": "one of the parts of a story published one after another",
+      "synonyms": [
+        "episode",
+        "part",
+        "segment"
+      ],
+      "de": "die Folge, die Fortsetzung"
+    },
+    "printed": {
+      "lemma": "print",
+      "pos": "verb",
+      "definition": "to produce words on paper with a machine",
+      "synonyms": [
+        "published",
+        "issued",
+        "run"
+      ],
+      "de": "drucken"
+    },
+    "daily": {
+      "lemma": "daily",
+      "pos": "adjective",
+      "definition": "appearing every day",
+      "synonyms": [
+        "everyday",
+        "day-to-day",
+        "quotidian"
+      ],
+      "de": "täglich, Tages-"
+    },
+    "newspapers": {
+      "lemma": "newspaper",
+      "pos": "noun",
+      "definition": "a regularly printed publication with news and articles",
+      "synonyms": [
+        "paper",
+        "journal",
+        "gazette"
+      ],
+      "de": "die Zeitung"
+    },
+    "readers": {
+      "lemma": "reader",
+      "pos": "noun",
+      "definition": "a person who reads, especially regularly reads a publication",
+      "synonyms": [
+        "audience member",
+        "subscriber",
+        "follower"
+      ],
+      "de": "der Leser, die Leserin"
+    },
+    "sometimes": {
+      "lemma": "sometimes",
+      "pos": "adverb",
+      "definition": "on some occasions but not always",
+      "synonyms": [
+        "occasionally",
+        "at times",
+        "now and then"
+      ],
+      "de": "manchmal"
+    },
+    "wrote": {
+      "lemma": "write",
+      "pos": "verb",
+      "definition": "to send a letter or message (write to someone)",
+      "synonyms": [
+        "sent letters",
+        "corresponded",
+        "wrote in"
+      ],
+      "de": "schreiben"
+    },
+    "papers": {
+      "lemma": "paper",
+      "pos": "noun",
+      "definition": "a newspaper",
+      "synonyms": [
+        "newspaper",
+        "journal",
+        "daily"
+      ],
+      "de": "die Zeitung"
+    },
+    "proposing": {
+      "lemma": "propose",
+      "pos": "verb",
+      "definition": "to suggest an idea for others to consider",
+      "synonyms": [
+        "suggesting",
+        "putting forward",
+        "recommending"
+      ],
+      "de": "vorschlagen"
+    },
+    "turns": {
+      "lemma": "turn",
+      "pos": "noun",
+      "definition": "a change in direction; a turn of plot is a twist in a story",
+      "synonyms": [
+        "twist",
+        "development",
+        "change"
+      ],
+      "de": "die Wendung"
+    },
+    "plot": {
+      "lemma": "plot",
+      "pos": "noun",
+      "definition": "the series of events that make up a story",
+      "synonyms": [
+        "storyline",
+        "narrative",
+        "story"
+      ],
+      "de": "die Handlung"
+    },
+    "novelist": {
+      "lemma": "novelist",
+      "pos": "noun",
+      "definition": "a person who writes novels",
+      "synonyms": [
+        "author",
+        "writer",
+        "fiction writer"
+      ],
+      "de": "der Romanautor, die Romanautorin"
+    },
+    "octávio": {
+      "lemma": "Octávio",
+      "pos": "proper noun",
+      "definition": "first name of Octávio Lemos, a novelist in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Romanautors"
+    },
+    "lemos": {
+      "lemma": "Lemos",
+      "pos": "proper noun",
+      "definition": "surname of Octávio Lemos, a novelist in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Romanautors"
+    },
+    "publicly": {
+      "lemma": "publicly",
+      "pos": "adverb",
+      "definition": "in a way that everyone can see or hear",
+      "synonyms": [
+        "openly",
+        "in public",
+        "overtly"
+      ],
+      "de": "öffentlich"
+    },
+    "scorned": {
+      "lemma": "scorn",
+      "pos": "verb",
+      "definition": "to treat something as worthless and unworthy of respect",
+      "synonyms": [
+        "despised",
+        "disdained",
+        "sneered at"
+      ],
+      "de": "verachten, verschmähen"
+    },
+    "letters": {
+      "lemma": "letter",
+      "pos": "noun",
+      "definition": "a written message sent to someone",
+      "synonyms": [
+        "message",
+        "note",
+        "correspondence"
+      ],
+      "de": "der Brief, der Leserbrief"
+    },
+    "literary": {
+      "lemma": "literary",
+      "pos": "adjective",
+      "definition": "relating to literature",
+      "synonyms": [
+        "bookish",
+        "scholarly",
+        "of literature"
+      ],
+      "de": "literarisch, Literatur-"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "chronicler",
+        "scholar of history",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "renata": {
+      "lemma": "Renata",
+      "pos": "proper noun",
+      "definition": "first name of Renata Vaz, a literary historian in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Historikerin"
+    },
+    "vaz": {
+      "lemma": "Vaz",
+      "pos": "proper noun",
+      "definition": "surname of Renata Vaz, a literary historian in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Historikerin"
+    },
+    "shown": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove something with evidence",
+      "synonyms": [
+        "demonstrated",
+        "proven",
+        "established"
+      ],
+      "de": "zeigen, nachweisen"
+    },
+    "correspondents": {
+      "lemma": "correspondent",
+      "pos": "noun",
+      "definition": "a person who writes letters to someone",
+      "synonyms": [
+        "letter writer",
+        "pen pal",
+        "writer"
+      ],
+      "de": "der Briefschreiber, die Briefschreiberin"
+    },
+    "proposals": {
+      "lemma": "proposal",
+      "pos": "noun",
+      "definition": "a suggestion put forward for consideration",
+      "synonyms": [
+        "suggestion",
+        "idea",
+        "recommendation"
+      ],
+      "de": "der Vorschlag"
+    },
+    "shipwreck": {
+      "lemma": "shipwreck",
+      "pos": "noun",
+      "definition": "the destruction of a ship at sea",
+      "synonyms": [
+        "wreck",
+        "sinking",
+        "disaster at sea"
+      ],
+      "de": "der Schiffbruch"
+    },
+    "reader": {
+      "lemma": "reader",
+      "pos": "noun",
+      "definition": "a person who reads, especially regularly reads a publication",
+      "synonyms": [
+        "subscriber",
+        "audience member",
+        "follower"
+      ],
+      "de": "der Leser, die Leserin"
+    },
+    "urged": {
+      "lemma": "urge",
+      "pos": "verb",
+      "definition": "to strongly recommend something to someone",
+      "synonyms": [
+        "pressed",
+        "recommended",
+        "pushed"
+      ],
+      "de": "drängen, nahelegen"
+    },
+    "resurfaces": {
+      "lemma": "resurface",
+      "pos": "verb",
+      "definition": "to appear again, often in a different form",
+      "synonyms": [
+        "reappears",
+        "returns",
+        "turns up"
+      ],
+      "de": "wieder auftauchen"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adjective",
+      "definition": "coming after others in time",
+      "synonyms": [
+        "subsequent",
+        "following",
+        "succeeding"
+      ],
+      "de": "später"
+    },
+    "installment": {
+      "lemma": "installment",
+      "pos": "noun",
+      "definition": "one of the parts of a story published one after another",
+      "synonyms": [
+        "episode",
+        "part",
+        "segment"
+      ],
+      "de": "die Folge, die Fortsetzung"
+    },
+    "carriage": {
+      "lemma": "carriage",
+      "pos": "noun",
+      "definition": "a vehicle with wheels pulled by horses",
+      "synonyms": [
+        "coach",
+        "wagon",
+        "buggy"
+      ],
+      "de": "die Kutsche"
+    },
+    "accident": {
+      "lemma": "accident",
+      "pos": "noun",
+      "definition": "an unexpected event that causes damage or injury",
+      "synonyms": [
+        "crash",
+        "mishap",
+        "disaster"
+      ],
+      "de": "der Unfall"
+    },
+    "mountain": {
+      "lemma": "mountain",
+      "pos": "noun",
+      "definition": "a very high hill",
+      "synonyms": [
+        "peak",
+        "mount",
+        "summit"
+      ],
+      "de": "der Berg"
+    },
+    "road": {
+      "lemma": "road",
+      "pos": "noun",
+      "definition": "a way for vehicles to travel along",
+      "synonyms": [
+        "route",
+        "way",
+        "highway"
+      ],
+      "de": "die Straße"
+    },
+    "long-lost": {
+      "lemma": "long-lost",
+      "pos": "adjective",
+      "definition": "missing or not seen for a long time",
+      "synonyms": [
+        "missing",
+        "vanished",
+        "absent"
+      ],
+      "de": "lang verschollen"
+    },
+    "brother": {
+      "lemma": "brother",
+      "pos": "noun",
+      "definition": "a man or boy with the same parents as another person",
+      "synonyms": [
+        "sibling",
+        "kinsman"
+      ],
+      "de": "der Bruder"
+    },
+    "suggested": {
+      "lemma": "suggested",
+      "pos": "adjective",
+      "definition": "put forward as an idea",
+      "synonyms": [
+        "proposed",
+        "recommended",
+        "offered"
+      ],
+      "de": "vorgeschlagen"
+    },
+    "becomes": {
+      "lemma": "become",
+      "pos": "verb",
+      "definition": "to change into something",
+      "synonyms": [
+        "turns into",
+        "changes into",
+        "grows into"
+      ],
+      "de": "werden zu"
+    },
+    "disinherited": {
+      "lemma": "disinherited",
+      "pos": "adjective",
+      "definition": "denied the property one would normally inherit",
+      "synonyms": [
+        "cut off",
+        "dispossessed",
+        "deprived"
+      ],
+      "de": "enterbt"
+    },
+    "cousin": {
+      "lemma": "cousin",
+      "pos": "noun",
+      "definition": "a child of one's uncle or aunt",
+      "synonyms": [
+        "relative",
+        "kinsman",
+        "relation"
+      ],
+      "de": "der Cousin, die Cousine"
+    },
+    "paper": {
+      "lemma": "paper",
+      "pos": "noun",
+      "definition": "a newspaper",
+      "synonyms": [
+        "newspaper",
+        "journal",
+        "daily"
+      ],
+      "de": "die Zeitung"
+    },
+    "complain": {
+      "lemma": "complain",
+      "pos": "verb",
+      "definition": "to say that one is unhappy about something",
+      "synonyms": [
+        "protest",
+        "grumble",
+        "object"
+      ],
+      "de": "sich beschweren"
+    },
+    "ideas": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or suggestion",
+      "synonyms": [
+        "suggestion",
+        "notion",
+        "proposal"
+      ],
+      "de": "die Idee"
+    },
+    "ignored": {
+      "lemma": "ignore",
+      "pos": "verb",
+      "definition": "to pay no attention to something",
+      "synonyms": [
+        "disregarded",
+        "overlooked",
+        "neglected"
+      ],
+      "de": "ignorieren"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "selection"
+      ],
+      "de": "die Auswahlmöglichkeit, die Antwortoption"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "following reasonably from what was said before",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate in meaning",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "präzise, genau"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language; 'word for word' means in exactly the same words",
+      "synonyms": [
+        "term",
+        "expression",
+        "vocable"
+      ],
+      "de": "das Wort (Wort für Wort)"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words that forms a unit of meaning",
+      "synonyms": [
+        "expression",
+        "wording",
+        "term"
+      ],
+      "de": "der Ausdruck, die Wendung"
+    },
+    "rebuffed": {
+      "lemma": "rebuff",
+      "pos": "verb",
+      "definition": "to reject something bluntly",
+      "synonyms": [
+        "rejected",
+        "spurned",
+        "turned down"
+      ],
+      "de": "zurückweisen, abblitzen lassen"
+    },
+    "transcribed": {
+      "lemma": "transcribe",
+      "pos": "verb",
+      "definition": "to copy something exactly in writing",
+      "synonyms": [
+        "copied",
+        "wrote out",
+        "reproduced"
+      ],
+      "de": "abschreiben, wörtlich übertragen"
+    },
+    "solicited": {
+      "lemma": "solicit",
+      "pos": "verb",
+      "definition": "to ask for something, such as ideas or help",
+      "synonyms": [
+        "requested",
+        "sought",
+        "invited"
+      ],
+      "de": "erbitten, einholen"
+    },
+    "assimilated": {
+      "lemma": "assimilate",
+      "pos": "verb",
+      "definition": "to absorb something and make it part of one's own work or thinking",
+      "synonyms": [
+        "absorbed",
+        "incorporated",
+        "integrated"
+      ],
+      "de": "aufnehmen, sich einverleiben"
+    }
+  }
+}

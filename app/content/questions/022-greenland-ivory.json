@@ -1,0 +1,918 @@
+{
+  "id": "q-greenland-ivory",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "blocks": [
+    {
+      "text": "The Norse settlements in Greenland, abandoned in the fifteenth century, have often been treated as victims of a cooling climate that made farming there impossible. Chemical and genetic analyses of walrus ivory from medieval European workshops have since shown that much of it came from Greenland, the colonies' chief export. The same period saw demand for walrus ivory in Europe decline as elephant ivory became more available. [[Archaeologist Sigrid Hallvardsen proposes that the colonies' decline may thus have been as much economic as environmental: settlers who relied on ivory to obtain imported iron and timber could have lost that lifeline before the cold grew severe.]]"
+    }
+  ],
+  "question": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+  "choices": {
+    "A": "Offers evidence showing that changes in climate played no part in the abandonment of the Greenland settlements.",
+    "B": "Describes the methods researchers used to establish that much medieval walrus ivory originated in Greenland.",
+    "C": "Explains why European buyers came to prefer elephant ivory over walrus ivory during the period in question.",
+    "D": "Advances an interpretation, informed by the ivory findings, that broadens a long-standing explanation of the colonies' fate."
+  },
+  "answer": "D",
+  "explanation": "The text first gives the usual explanation (climate), then new evidence about ivory exports and falling demand. The underlined sentence uses that evidence to propose that the decline \"may\" have been \"as much economic as environmental.\" It adds a factor without discarding climate, so it broadens the older explanation.",
+  "why": {
+    "A": "Overstates. \"As much economic as environmental\" keeps climate as a cause; the sentence offers a hypothesis, not evidence that climate played no part.",
+    "B": "Wrong sentence. The methods (\"chemical and genetic analyses\") are only mentioned in the second sentence, and the underlined sentence does not describe them.",
+    "C": "Half right. The falling demand comes from the third sentence, and no sentence explains why buyers preferred elephant ivory; the underlined sentence draws out a consequence for the settlers."
+  },
+  "glossary": {
+    "norse": {
+      "lemma": "Norse",
+      "pos": "adjective",
+      "definition": "relating to the medieval Scandinavians, such as the Vikings and their descendants",
+      "synonyms": [
+        "Scandinavian",
+        "Viking",
+        "Nordic"
+      ],
+      "de": "nordisch, altnordisch"
+    },
+    "settlements": {
+      "lemma": "settlement",
+      "pos": "noun",
+      "definition": "a place where people have come to live and build homes",
+      "synonyms": [
+        "colony",
+        "community",
+        "outpost"
+      ],
+      "de": "die Siedlung"
+    },
+    "greenland": {
+      "lemma": "Greenland",
+      "pos": "proper noun",
+      "definition": "a very large island in the North Atlantic, mostly covered in ice",
+      "synonyms": [],
+      "de": "Grönland"
+    },
+    "abandoned": {
+      "lemma": "abandon",
+      "pos": "verb",
+      "definition": "to leave a place for good",
+      "synonyms": [
+        "desert",
+        "vacate",
+        "leave"
+      ],
+      "de": "aufgeben, verlassen"
+    },
+    "fifteenth": {
+      "lemma": "fifteenth",
+      "pos": "adjective",
+      "definition": "coming after fourteen others in order (the fifteenth century = the 1400s)",
+      "synonyms": [
+        "fifteenth-place",
+        "15th"
+      ],
+      "de": "fünfzehnte"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "age",
+        "era"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "treated": {
+      "lemma": "treat",
+      "pos": "verb",
+      "definition": "to regard something in a particular way",
+      "synonyms": [
+        "regard",
+        "consider",
+        "view"
+      ],
+      "de": "behandeln, betrachten"
+    },
+    "victims": {
+      "lemma": "victim",
+      "pos": "noun",
+      "definition": "someone or something harmed or destroyed by a force or event",
+      "synonyms": [
+        "casualty",
+        "sufferer",
+        "prey"
+      ],
+      "de": "das Opfer"
+    },
+    "cooling": {
+      "lemma": "cooling",
+      "pos": "adjective",
+      "definition": "becoming colder",
+      "synonyms": [
+        "chilling",
+        "cooling-down",
+        "worsening"
+      ],
+      "de": "abkühlend"
+    },
+    "climate": {
+      "lemma": "climate",
+      "pos": "noun",
+      "definition": "the usual weather conditions of a region over a long period",
+      "synonyms": [
+        "weather",
+        "conditions",
+        "environment"
+      ],
+      "de": "das Klima"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause something to be a certain way",
+      "synonyms": [
+        "render",
+        "cause to be",
+        "leave"
+      ],
+      "de": "machen"
+    },
+    "farming": {
+      "lemma": "farming",
+      "pos": "noun",
+      "definition": "growing crops and raising animals",
+      "synonyms": [
+        "agriculture",
+        "husbandry",
+        "cultivation"
+      ],
+      "de": "die Landwirtschaft"
+    },
+    "impossible": {
+      "lemma": "impossible",
+      "pos": "adjective",
+      "definition": "not able to be done",
+      "synonyms": [
+        "unfeasible",
+        "unworkable",
+        "out of the question"
+      ],
+      "de": "unmöglich"
+    },
+    "chemical": {
+      "lemma": "chemical",
+      "pos": "adjective",
+      "definition": "relating to the substances things are made of and how they react",
+      "synonyms": [
+        "molecular",
+        "compositional",
+        "analytical"
+      ],
+      "de": "chemisch"
+    },
+    "genetic": {
+      "lemma": "genetic",
+      "pos": "adjective",
+      "definition": "relating to DNA, the material that carries inherited information",
+      "synonyms": [
+        "hereditary",
+        "DNA-based",
+        "genomic"
+      ],
+      "de": "genetisch"
+    },
+    "analyses": {
+      "lemma": "analysis",
+      "pos": "noun",
+      "definition": "a detailed scientific examination of something",
+      "synonyms": [
+        "test",
+        "examination",
+        "study"
+      ],
+      "de": "die Analyse, die Untersuchung"
+    },
+    "walrus": {
+      "lemma": "walrus",
+      "pos": "noun",
+      "definition": "a large Arctic sea mammal with long tusks",
+      "synonyms": [
+        "sea mammal",
+        "pinniped",
+        "sea horse"
+      ],
+      "de": "das Walross"
+    },
+    "ivory": {
+      "lemma": "ivory",
+      "pos": "noun",
+      "definition": "the hard white material of tusks, prized for carving",
+      "synonyms": [
+        "tusk",
+        "dentine",
+        "bone"
+      ],
+      "de": "das Elfenbein"
+    },
+    "medieval": {
+      "lemma": "medieval",
+      "pos": "adjective",
+      "definition": "belonging to the Middle Ages, roughly 500 to 1500 CE",
+      "synonyms": [
+        "of the Middle Ages",
+        "feudal"
+      ],
+      "de": "mittelalterlich"
+    },
+    "european": {
+      "lemma": "European",
+      "pos": "adjective",
+      "definition": "from or relating to Europe",
+      "synonyms": [
+        "Continental",
+        "Western"
+      ],
+      "de": "europäisch"
+    },
+    "workshops": {
+      "lemma": "workshop",
+      "pos": "noun",
+      "definition": "a room or building where things are made by hand",
+      "synonyms": [
+        "studio",
+        "atelier",
+        "workroom"
+      ],
+      "de": "die Werkstatt"
+    },
+    "shown": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove or make clear",
+      "synonyms": [
+        "demonstrate",
+        "prove",
+        "reveal"
+      ],
+      "de": "zeigen, nachweisen"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to have its origin in a particular place",
+      "synonyms": [
+        "originate",
+        "derive",
+        "stem"
+      ],
+      "de": "stammen, herkommen"
+    },
+    "colonies": {
+      "lemma": "colony",
+      "pos": "noun",
+      "definition": "a settlement in a new land that remains tied to a home country",
+      "synonyms": [
+        "settlement",
+        "outpost",
+        "territory"
+      ],
+      "de": "die Kolonie"
+    },
+    "chief": {
+      "lemma": "chief",
+      "pos": "adjective",
+      "definition": "most important; main",
+      "synonyms": [
+        "main",
+        "principal",
+        "primary"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "export": {
+      "lemma": "export",
+      "pos": "noun",
+      "definition": "a product sold to another country or region",
+      "synonyms": [
+        "trade good",
+        "shipment",
+        "commodity"
+      ],
+      "de": "das Exportgut, die Ausfuhr"
+    },
+    "period": {
+      "lemma": "period",
+      "pos": "noun",
+      "definition": "a particular length of time in history",
+      "synonyms": [
+        "era",
+        "age",
+        "epoch"
+      ],
+      "de": "die Periode, die Epoche, die Zeit"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "definition": "to be the time when something happens (\"the period saw...\")",
+      "synonyms": [
+        "witness",
+        "experience",
+        "undergo"
+      ],
+      "de": "erleben, sehen"
+    },
+    "demand": {
+      "lemma": "demand",
+      "pos": "noun",
+      "definition": "people's desire to buy something",
+      "synonyms": [
+        "market",
+        "desire",
+        "call"
+      ],
+      "de": "die Nachfrage"
+    },
+    "europe": {
+      "lemma": "Europe",
+      "pos": "proper noun",
+      "definition": "the continent west of Asia and north of Africa",
+      "synonyms": [],
+      "de": "Europa"
+    },
+    "decline": {
+      "lemma": "decline",
+      "pos": "noun",
+      "definition": "a fall or weakening; used here also as a verb, \"to become less\"",
+      "synonyms": [
+        "decrease",
+        "deterioration",
+        "fall"
+      ],
+      "de": "der Niedergang, der Rückgang; zurückgehen"
+    },
+    "elephant": {
+      "lemma": "elephant",
+      "pos": "noun",
+      "definition": "a very large animal with a trunk and tusks, living in Africa and Asia",
+      "synonyms": [
+        "pachyderm",
+        "tusker"
+      ],
+      "de": "der Elefant"
+    },
+    "became": {
+      "lemma": "become",
+      "pos": "verb",
+      "definition": "to begin to be",
+      "synonyms": [
+        "grow",
+        "turn",
+        "come to be"
+      ],
+      "de": "werden"
+    },
+    "available": {
+      "lemma": "available",
+      "pos": "adjective",
+      "definition": "able to be found, had or used",
+      "synonyms": [
+        "accessible",
+        "obtainable",
+        "at hand"
+      ],
+      "de": "verfügbar, zugänglich"
+    },
+    "archaeologist": {
+      "lemma": "archaeologist",
+      "pos": "noun",
+      "definition": "a scientist who studies the human past by digging up and examining remains",
+      "synonyms": [
+        "excavator",
+        "prehistorian",
+        "antiquarian"
+      ],
+      "de": "der Archäologe, die Archäologin"
+    },
+    "sigrid": {
+      "lemma": "Sigrid",
+      "pos": "proper noun",
+      "definition": "first name of Sigrid Hallvardsen, an archaeologist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Archäologin"
+    },
+    "hallvardsen": {
+      "lemma": "Hallvardsen",
+      "pos": "proper noun",
+      "definition": "surname of Sigrid Hallvardsen, an archaeologist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Archäologin"
+    },
+    "proposes": {
+      "lemma": "propose",
+      "pos": "verb",
+      "definition": "to suggest an idea for others to consider",
+      "synonyms": [
+        "suggest",
+        "put forward",
+        "offer"
+      ],
+      "de": "vorschlagen"
+    },
+    "economic": {
+      "lemma": "economic",
+      "pos": "adjective",
+      "definition": "relating to trade, money and the economy",
+      "synonyms": [
+        "financial",
+        "commercial",
+        "fiscal"
+      ],
+      "de": "wirtschaftlich, Wirtschafts-"
+    },
+    "environmental": {
+      "lemma": "environmental",
+      "pos": "adjective",
+      "definition": "relating to the natural world and conditions such as climate",
+      "synonyms": [
+        "ecological",
+        "natural",
+        "climatic"
+      ],
+      "de": "Umwelt-, umweltbedingt"
+    },
+    "settlers": {
+      "lemma": "settler",
+      "pos": "noun",
+      "definition": "a person who moves to a new place to live there",
+      "synonyms": [
+        "colonist",
+        "pioneer",
+        "homesteader"
+      ],
+      "de": "der Siedler"
+    },
+    "relied": {
+      "lemma": "rely",
+      "pos": "verb",
+      "definition": "to depend on something (rely on)",
+      "synonyms": [
+        "depend",
+        "count on",
+        "lean on"
+      ],
+      "de": "sich verlassen, angewiesen sein"
+    },
+    "obtain": {
+      "lemma": "obtain",
+      "pos": "verb",
+      "definition": "to get something, often with effort",
+      "synonyms": [
+        "acquire",
+        "get",
+        "secure"
+      ],
+      "de": "erhalten, beschaffen"
+    },
+    "imported": {
+      "lemma": "imported",
+      "pos": "adjective",
+      "definition": "brought in from another country or region",
+      "synonyms": [
+        "foreign",
+        "shipped-in",
+        "overseas"
+      ],
+      "de": "importiert, eingeführt"
+    },
+    "iron": {
+      "lemma": "iron",
+      "pos": "noun",
+      "definition": "a strong, hard metal used for tools",
+      "synonyms": [
+        "metal",
+        "ironware"
+      ],
+      "de": "das Eisen"
+    },
+    "timber": {
+      "lemma": "timber",
+      "pos": "noun",
+      "definition": "wood used for building",
+      "synonyms": [
+        "wood",
+        "lumber",
+        "beams"
+      ],
+      "de": "das Bauholz, das Holz"
+    },
+    "lost": {
+      "lemma": "lose",
+      "pos": "verb",
+      "definition": "to no longer have something",
+      "synonyms": [
+        "forfeit",
+        "be deprived of",
+        "miss"
+      ],
+      "de": "verlieren"
+    },
+    "lifeline": {
+      "lemma": "lifeline",
+      "pos": "noun",
+      "definition": "something that a person or group depends on to survive",
+      "synonyms": [
+        "support",
+        "mainstay",
+        "vital link"
+      ],
+      "de": "die Lebensader"
+    },
+    "cold": {
+      "lemma": "cold",
+      "pos": "noun",
+      "definition": "low temperature; cold weather",
+      "synonyms": [
+        "chill",
+        "frost",
+        "coldness"
+      ],
+      "de": "die Kälte"
+    },
+    "grew": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to become; to change gradually into a state",
+      "synonyms": [
+        "become",
+        "turn",
+        "get"
+      ],
+      "de": "werden"
+    },
+    "severe": {
+      "lemma": "severe",
+      "pos": "adjective",
+      "definition": "very bad or serious",
+      "synonyms": [
+        "harsh",
+        "extreme",
+        "intense"
+      ],
+      "de": "streng, hart"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "describes": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "depict",
+        "characterize"
+      ],
+      "de": "beschreiben"
+    },
+    "function": {
+      "lemma": "function",
+      "pos": "noun",
+      "definition": "the purpose or role something has",
+      "synonyms": [
+        "role",
+        "purpose",
+        "job"
+      ],
+      "de": "die Funktion"
+    },
+    "underlined": {
+      "lemma": "underlined",
+      "pos": "adjective",
+      "definition": "with a line drawn under it",
+      "synonyms": [
+        "underscored",
+        "marked",
+        "highlighted"
+      ],
+      "de": "unterstrichen"
+    },
+    "sentence": {
+      "lemma": "sentence",
+      "pos": "noun",
+      "definition": "a group of words that expresses a complete thought",
+      "synonyms": [
+        "statement",
+        "clause",
+        "line"
+      ],
+      "de": "der Satz"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "whole": {
+      "lemma": "whole",
+      "pos": "noun",
+      "definition": "the complete thing; 'as a whole' means considered all together",
+      "synonyms": [
+        "entirety",
+        "totality",
+        "entire thing"
+      ],
+      "de": "das Ganze"
+    },
+    "offers": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to give or provide something",
+      "synonyms": [
+        "provide",
+        "give",
+        "present"
+      ],
+      "de": "anbieten, liefern"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show whether something is true",
+      "synonyms": [
+        "proof",
+        "support",
+        "data"
+      ],
+      "de": "der Beweis, die Belege"
+    },
+    "showing": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove or make clear",
+      "synonyms": [
+        "demonstrating",
+        "proving",
+        "revealing"
+      ],
+      "de": "zeigen, nachweisen"
+    },
+    "changes": {
+      "lemma": "change",
+      "pos": "noun",
+      "definition": "the act or result of becoming different",
+      "synonyms": [
+        "shift",
+        "alteration",
+        "variation"
+      ],
+      "de": "die Veränderung"
+    },
+    "played": {
+      "lemma": "play",
+      "pos": "verb",
+      "definition": "to have a role in something (play a part)",
+      "synonyms": [
+        "have",
+        "take",
+        "perform"
+      ],
+      "de": "spielen"
+    },
+    "part": {
+      "lemma": "part",
+      "pos": "noun",
+      "definition": "a role; 'play a part' means to be one of the causes",
+      "synonyms": [
+        "role",
+        "share",
+        "hand"
+      ],
+      "de": "die Rolle, der Anteil"
+    },
+    "abandonment": {
+      "lemma": "abandonment",
+      "pos": "noun",
+      "definition": "the act of leaving a place for good",
+      "synonyms": [
+        "desertion",
+        "evacuation",
+        "leaving"
+      ],
+      "de": "die Aufgabe, das Verlassen"
+    },
+    "methods": {
+      "lemma": "method",
+      "pos": "noun",
+      "definition": "a particular way of doing something",
+      "synonyms": [
+        "technique",
+        "procedure",
+        "approach"
+      ],
+      "de": "die Methode"
+    },
+    "researchers": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies something carefully to find out new facts",
+      "synonyms": [
+        "scientist",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Forscher, die Forscherin"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "utilize",
+        "apply"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "establish": {
+      "lemma": "establish",
+      "pos": "verb",
+      "definition": "to show that something is true",
+      "synonyms": [
+        "prove",
+        "demonstrate",
+        "confirm"
+      ],
+      "de": "nachweisen, feststellen"
+    },
+    "originated": {
+      "lemma": "originate",
+      "pos": "verb",
+      "definition": "to come from a particular place",
+      "synonyms": [
+        "come from",
+        "arise",
+        "stem"
+      ],
+      "de": "stammen, herrühren"
+    },
+    "explains": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give a reason for something",
+      "synonyms": [
+        "clarify",
+        "account for",
+        "illustrate"
+      ],
+      "de": "erklären"
+    },
+    "buyers": {
+      "lemma": "buyer",
+      "pos": "noun",
+      "definition": "a person who buys something",
+      "synonyms": [
+        "purchaser",
+        "customer",
+        "client"
+      ],
+      "de": "der Käufer"
+    },
+    "prefer": {
+      "lemma": "prefer",
+      "pos": "verb",
+      "definition": "to like one thing more than another",
+      "synonyms": [
+        "favor",
+        "choose",
+        "opt for"
+      ],
+      "de": "bevorzugen, vorziehen"
+    },
+    "question": {
+      "lemma": "question",
+      "pos": "noun",
+      "definition": "a matter being discussed ('in question' means being talked about)",
+      "synonyms": [
+        "issue",
+        "matter",
+        "subject"
+      ],
+      "de": "die Frage; fraglich"
+    },
+    "advances": {
+      "lemma": "advance",
+      "pos": "verb",
+      "definition": "to put forward an idea for discussion",
+      "synonyms": [
+        "propose",
+        "put forward",
+        "present"
+      ],
+      "de": "vorbringen, vertreten"
+    },
+    "interpretation": {
+      "lemma": "interpretation",
+      "pos": "noun",
+      "definition": "an explanation of the meaning or cause of something",
+      "synonyms": [
+        "reading",
+        "explanation",
+        "account"
+      ],
+      "de": "die Deutung, die Interpretation"
+    },
+    "informed": {
+      "lemma": "inform",
+      "pos": "verb",
+      "definition": "to shape or influence an idea",
+      "synonyms": [
+        "shape",
+        "guide",
+        "underpin"
+      ],
+      "de": "prägen, beeinflussen"
+    },
+    "findings": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "result",
+        "discovery",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "broadens": {
+      "lemma": "broaden",
+      "pos": "verb",
+      "definition": "to make wider or more inclusive",
+      "synonyms": [
+        "widen",
+        "expand",
+        "extend"
+      ],
+      "de": "erweitern"
+    },
+    "long-standing": {
+      "lemma": "long-standing",
+      "pos": "adjective",
+      "definition": "having existed for a long time",
+      "synonyms": [
+        "established",
+        "long-held",
+        "traditional"
+      ],
+      "de": "seit Langem bestehend, althergebracht"
+    },
+    "explanation": {
+      "lemma": "explanation",
+      "pos": "noun",
+      "definition": "a reason or account that makes something clear",
+      "synonyms": [
+        "account",
+        "reason",
+        "interpretation"
+      ],
+      "de": "die Erklärung"
+    },
+    "fate": {
+      "lemma": "fate",
+      "pos": "noun",
+      "definition": "what finally happens to someone or something",
+      "synonyms": [
+        "end",
+        "destiny",
+        "outcome"
+      ],
+      "de": "das Schicksal"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    }
+  }
+}

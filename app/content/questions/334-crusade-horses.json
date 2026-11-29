@@ -1,0 +1,338 @@
+{
+  "id": "q-crusade-horses",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "Among the plunder that Venetian crusaders carried home after sacking Constantinople in 1204 ______ historians of ancient sculpture, some of whom date the team to the fourth century BCE and others to the second century CE."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "were four gilded copper horses whose origin still divides",
+    "B": "was four gilded copper horses whose origin still divides",
+    "C": "were four gilded copper horses whose origin still divide",
+    "D": "was four gilded copper horses whose origin still divide"
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "Two verbs must agree. The sentence is inverted: it opens with \"Among the plunder ... in 1204,\" and its subject comes after the first verb, so \"four gilded copper horses\" takes the plural \"were.\" Inside the relative clause, the subject of the second verb is \"origin,\" not \"horses,\" so it takes the singular \"divides.\" Only A has both.",
+  "why": {
+    "B": "Agreement error. \"Divides\" correctly agrees with \"origin,\" but \"was\" matches \"plunder\" or \"Constantinople\" in the opening phrase; the subject of the inverted sentence is the plural \"horses.\"",
+    "C": "Agreement error. \"Were\" correctly agrees with \"horses,\" but \"divide\" is plural, pulled by \"horses\"; the subject of the relative clause is the singular \"origin.\"",
+    "D": "Two errors. \"Was\" does not agree with the plural subject \"horses,\" and \"divide\" does not agree with the singular \"origin.\""
+  },
+  "glossary": {
+    "plunder": {
+      "lemma": "plunder",
+      "pos": "noun",
+      "definition": "goods stolen by force, especially in war",
+      "synonyms": [
+        "loot",
+        "spoils",
+        "booty"
+      ],
+      "de": "die Beute"
+    },
+    "venetian": {
+      "lemma": "Venetian",
+      "pos": "adjective",
+      "definition": "from Venice, a city in northern Italy",
+      "synonyms": [
+        "of Venice",
+        "Venice's"
+      ],
+      "de": "venezianisch"
+    },
+    "crusaders": {
+      "lemma": "crusader",
+      "pos": "noun",
+      "definition": "a soldier in one of the medieval Christian military expeditions called Crusades",
+      "synonyms": [
+        "holy warrior",
+        "knight",
+        "soldier"
+      ],
+      "de": "der Kreuzfahrer"
+    },
+    "carried": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to take from one place to another",
+      "synonyms": [
+        "take",
+        "transport",
+        "bear"
+      ],
+      "de": "tragen, bringen"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "adverb",
+      "definition": "to one's own country or city",
+      "synonyms": [
+        "homeward",
+        "back"
+      ],
+      "de": "nach Hause"
+    },
+    "sacking": {
+      "lemma": "sack",
+      "pos": "verb",
+      "definition": "to rob and destroy a captured city",
+      "synonyms": [
+        "plunder",
+        "pillage",
+        "loot"
+      ],
+      "de": "plündern"
+    },
+    "constantinople": {
+      "lemma": "Constantinople",
+      "pos": "proper noun",
+      "definition": "the capital of the Byzantine Empire, today Istanbul",
+      "synonyms": [],
+      "de": "Konstantinopel"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies the past",
+      "synonyms": [
+        "scholar",
+        "chronicler",
+        "annalist"
+      ],
+      "de": "der Historiker"
+    },
+    "ancient": {
+      "lemma": "ancient",
+      "pos": "adjective",
+      "definition": "from the distant past, especially before about 500 CE",
+      "synonyms": [
+        "antique",
+        "classical",
+        "old"
+      ],
+      "de": "antik"
+    },
+    "sculpture": {
+      "lemma": "sculpture",
+      "pos": "noun",
+      "definition": "the art of making figures from stone, metal or clay",
+      "synonyms": [
+        "statuary",
+        "carving",
+        "modeling"
+      ],
+      "de": "die Bildhauerei, die Skulptur"
+    },
+    "date": {
+      "lemma": "date",
+      "pos": "verb",
+      "definition": "to decide when something was made",
+      "synonyms": [
+        "assign to",
+        "place in",
+        "time"
+      ],
+      "de": "datieren"
+    },
+    "team": {
+      "lemma": "team",
+      "pos": "noun",
+      "definition": "a group of horses that pull a vehicle together",
+      "synonyms": [
+        "span",
+        "pair",
+        "group"
+      ],
+      "de": "das Gespann"
+    },
+    "fourth": {
+      "lemma": "fourth",
+      "pos": "adjective",
+      "definition": "number four in order",
+      "synonyms": [
+        "4th"
+      ],
+      "de": "vierte"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of a hundred years",
+      "synonyms": [
+        "hundred years",
+        "age",
+        "era"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "bce": {
+      "lemma": "BCE",
+      "pos": "proper noun",
+      "definition": "before the Common Era (the same years as BC)",
+      "synonyms": [],
+      "de": "v. u. Z. (vor Christus)"
+    },
+    "others": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "definition": "other people (here, other historians)",
+      "synonyms": [
+        "the rest",
+        "the remainder",
+        "different ones"
+      ],
+      "de": "andere"
+    },
+    "ce": {
+      "lemma": "CE",
+      "pos": "proper noun",
+      "definition": "the Common Era (the same years as AD)",
+      "synonyms": [],
+      "de": "n. u. Z. (nach Christus)"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "gilded": {
+      "lemma": "gilded",
+      "pos": "adjective",
+      "definition": "covered with a thin layer of gold",
+      "synonyms": [
+        "gilt",
+        "gold-plated",
+        "golden"
+      ],
+      "de": "vergoldet"
+    },
+    "copper": {
+      "lemma": "copper",
+      "pos": "noun",
+      "definition": "used before a noun: made of a reddish-brown metal",
+      "synonyms": [
+        "bronze",
+        "metal"
+      ],
+      "de": "das Kupfer; Kupfer-"
+    },
+    "horses": {
+      "lemma": "horse",
+      "pos": "noun",
+      "definition": "a large animal people ride or use to pull vehicles",
+      "synonyms": [
+        "steed",
+        "mount",
+        "stallion"
+      ],
+      "de": "das Pferd"
+    },
+    "origin": {
+      "lemma": "origin",
+      "pos": "noun",
+      "definition": "the place and time something comes from",
+      "synonyms": [
+        "source",
+        "provenance",
+        "beginning"
+      ],
+      "de": "die Herkunft"
+    },
+    "divides": {
+      "lemma": "divide",
+      "pos": "verb",
+      "definition": "to cause people to disagree",
+      "synonyms": [
+        "split",
+        "separate",
+        "polarize"
+      ],
+      "de": "spalten, entzweien"
+    },
+    "divide": {
+      "lemma": "divide",
+      "pos": "verb",
+      "definition": "to cause people to disagree",
+      "synonyms": [
+        "split",
+        "separate",
+        "polarize"
+      ],
+      "de": "spalten, entzweien"
+    }
+  }
+}

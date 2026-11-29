@@ -1,0 +1,845 @@
+{
+  "id": "q-hometown-remittances",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "blocks": [
+    {
+      "text": "Remittances, the money that migrants working abroad send home, are usually described as private transfers that raise the spending of individual households. Yet in villages in the Mexican state of Zacatecas where migrants had formed hometown associations, economist Lucía Ortega found that pooled contributions frequently paid for paved roads, water systems, and schools used by all residents, including families with no members abroad. Such projects were far rarer in villages whose migrants had dispersed across many destination cities, where opportunities to gather were few."
+    }
+  ],
+  "question": "Which choice best states the main idea of the text?",
+  "choices": {
+    "A": "Remittances sent to Zacatecas villages typically pay for roads, water systems, and schools used by all residents rather than raising household spending.",
+    "B": "Migrants who live far from one another tend to send smaller remittances home than migrants who live near one another do.",
+    "C": "The usual view of remittances as private transfers is mistaken, because pooled funds mostly benefit families with no members abroad.",
+    "D": "Money earned abroad sometimes serves whole villages rather than single households, and migrants' capacity to coordinate may determine whether it does."
+  },
+  "answer": "D",
+  "explanation": "The text contrasts the usual view (private transfers) with Ortega's finding that pooled contributions \"frequently\" paid for roads, water systems and schools \"used by all residents,\" and then adds a condition: such projects were \"far rarer\" where migrants had dispersed and \"opportunities to gather were few.\" D states both the finding and the condition in cautious terms.",
+  "why": {
+    "A": "Echoes the passage's list but overstates it: the projects were frequent only where migrants had formed associations, and nothing says they replaced household spending.",
+    "B": "Misreads the last sentence. Dispersed migrants funded fewer shared projects because they had few chances to gather; the text says nothing about how much money they sent.",
+    "C": "Overstates twice. The funds benefited all residents, \"including\" families with no members abroad, not \"mostly\" them, and the text qualifies the usual view rather than calling it mistaken."
+  },
+  "glossary": {
+    "remittances": {
+      "lemma": "remittance",
+      "pos": "noun",
+      "definition": "money sent home by someone working in another country",
+      "synonyms": [
+        "transfer",
+        "payment",
+        "money sent home"
+      ],
+      "de": "die Rücküberweisung, die Geldsendung"
+    },
+    "money": {
+      "lemma": "money",
+      "pos": "noun",
+      "definition": "coins, notes or funds used to buy things",
+      "synonyms": [
+        "cash",
+        "funds",
+        "finances"
+      ],
+      "de": "das Geld"
+    },
+    "migrants": {
+      "lemma": "migrant",
+      "pos": "noun",
+      "definition": "a person who moves to another place to work or live",
+      "synonyms": [
+        "emigrant",
+        "migrant worker",
+        "mover"
+      ],
+      "de": "der Migrant, die Migrantin"
+    },
+    "working": {
+      "lemma": "work",
+      "pos": "verb",
+      "definition": "to have a job",
+      "synonyms": [
+        "be employed",
+        "labor",
+        "earn a living"
+      ],
+      "de": "arbeiten"
+    },
+    "abroad": {
+      "lemma": "abroad",
+      "pos": "adverb",
+      "definition": "in or to a foreign country",
+      "synonyms": [
+        "overseas",
+        "in another country",
+        "away"
+      ],
+      "de": "im Ausland"
+    },
+    "send": {
+      "lemma": "send",
+      "pos": "verb",
+      "definition": "to cause something to go to a person or place",
+      "synonyms": [
+        "transfer",
+        "remit",
+        "dispatch"
+      ],
+      "de": "schicken, senden"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "adverb",
+      "definition": "to the place where one comes from",
+      "synonyms": [
+        "back",
+        "to one's family",
+        "homeward"
+      ],
+      "de": "nach Hause"
+    },
+    "usually": {
+      "lemma": "usually",
+      "pos": "adverb",
+      "definition": "in most cases",
+      "synonyms": [
+        "normally",
+        "commonly",
+        "typically"
+      ],
+      "de": "gewöhnlich, meistens"
+    },
+    "described": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "characterize",
+        "present"
+      ],
+      "de": "beschreiben"
+    },
+    "private": {
+      "lemma": "private",
+      "pos": "adjective",
+      "definition": "between individual people, not involving the public",
+      "synonyms": [
+        "personal",
+        "individual",
+        "nonpublic"
+      ],
+      "de": "privat"
+    },
+    "transfers": {
+      "lemma": "transfer",
+      "pos": "noun",
+      "definition": "a movement of money from one person to another",
+      "synonyms": [
+        "payment",
+        "remittance",
+        "transmission"
+      ],
+      "de": "die Überweisung, der Transfer"
+    },
+    "raise": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to increase in amount",
+      "synonyms": [
+        "increase",
+        "boost",
+        "lift"
+      ],
+      "de": "erhöhen, steigern"
+    },
+    "spending": {
+      "lemma": "spending",
+      "pos": "noun",
+      "definition": "the money that someone spends",
+      "synonyms": [
+        "expenditure",
+        "outlay",
+        "consumption"
+      ],
+      "de": "die Ausgaben"
+    },
+    "individual": {
+      "lemma": "individual",
+      "pos": "adjective",
+      "definition": "single; separate",
+      "synonyms": [
+        "single",
+        "separate",
+        "particular"
+      ],
+      "de": "einzeln"
+    },
+    "households": {
+      "lemma": "household",
+      "pos": "noun",
+      "definition": "all the people living together in one home",
+      "synonyms": [
+        "family",
+        "home",
+        "domestic unit"
+      ],
+      "de": "der Haushalt"
+    },
+    "villages": {
+      "lemma": "village",
+      "pos": "noun",
+      "definition": "a small group of houses in the country, smaller than a town",
+      "synonyms": [
+        "hamlet",
+        "settlement",
+        "community"
+      ],
+      "de": "das Dorf"
+    },
+    "mexican": {
+      "lemma": "Mexican",
+      "pos": "adjective",
+      "definition": "from or relating to Mexico",
+      "synonyms": [
+        "of Mexico"
+      ],
+      "de": "mexikanisch"
+    },
+    "state": {
+      "lemma": "state",
+      "pos": "noun",
+      "definition": "one of the regions that make up a country such as Mexico",
+      "synonyms": [
+        "region",
+        "province",
+        "territory"
+      ],
+      "de": "der Bundesstaat"
+    },
+    "zacatecas": {
+      "lemma": "Zacatecas",
+      "pos": "proper noun",
+      "definition": "a state in north-central Mexico",
+      "synonyms": [],
+      "de": "Zacatecas (mexikanischer Bundesstaat)"
+    },
+    "formed": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to start or set up a group",
+      "synonyms": [
+        "establish",
+        "found",
+        "create"
+      ],
+      "de": "gründen, bilden"
+    },
+    "hometown": {
+      "lemma": "hometown",
+      "pos": "noun",
+      "definition": "the town where someone was born or grew up; a \"hometown association\" links migrants from one town",
+      "synonyms": [
+        "home town",
+        "native town",
+        "birthplace"
+      ],
+      "de": "die Heimatstadt, der Heimatort"
+    },
+    "associations": {
+      "lemma": "association",
+      "pos": "noun",
+      "definition": "a group of people organized for a shared purpose",
+      "synonyms": [
+        "society",
+        "club",
+        "organization"
+      ],
+      "de": "der Verein, die Vereinigung"
+    },
+    "economist": {
+      "lemma": "economist",
+      "pos": "noun",
+      "definition": "an expert who studies how money, trade and markets work",
+      "synonyms": [
+        "economic scholar",
+        "financial analyst"
+      ],
+      "de": "der Ökonom, die Ökonomin"
+    },
+    "lucía": {
+      "lemma": "Lucía",
+      "pos": "proper noun",
+      "definition": "first name of Lucía Ortega, an economist mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Ökonomin"
+    },
+    "ortega": {
+      "lemma": "Ortega",
+      "pos": "proper noun",
+      "definition": "surname of Lucía Ortega, an economist mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Ökonomin"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "pooled": {
+      "lemma": "pool",
+      "pos": "verb",
+      "definition": "to put money from several people together for shared use",
+      "synonyms": [
+        "combine",
+        "gather",
+        "join"
+      ],
+      "de": "zusammenlegen, bündeln"
+    },
+    "contributions": {
+      "lemma": "contribution",
+      "pos": "noun",
+      "definition": "money that someone gives toward a shared fund",
+      "synonyms": [
+        "donation",
+        "payment",
+        "share"
+      ],
+      "de": "der Beitrag"
+    },
+    "frequently": {
+      "lemma": "frequently",
+      "pos": "adverb",
+      "definition": "often; many times",
+      "synonyms": [
+        "often",
+        "regularly",
+        "commonly"
+      ],
+      "de": "häufig, oft"
+    },
+    "paid": {
+      "lemma": "pay",
+      "pos": "verb",
+      "definition": "to give money for something (\"pay for\")",
+      "synonyms": [
+        "fund",
+        "finance",
+        "cover"
+      ],
+      "de": "bezahlen, finanzieren"
+    },
+    "paved": {
+      "lemma": "paved",
+      "pos": "adjective",
+      "definition": "covered with a hard surface such as asphalt",
+      "synonyms": [
+        "surfaced",
+        "asphalted",
+        "tarred"
+      ],
+      "de": "asphaltiert, gepflastert"
+    },
+    "roads": {
+      "lemma": "road",
+      "pos": "noun",
+      "definition": "a hard way built for vehicles",
+      "synonyms": [
+        "street",
+        "route",
+        "highway"
+      ],
+      "de": "die Straße"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid people drink; \"water systems\" deliver it",
+      "synonyms": [
+        "drinking water",
+        "supply"
+      ],
+      "de": "das Wasser"
+    },
+    "systems": {
+      "lemma": "system",
+      "pos": "noun",
+      "definition": "a set of connected pipes and equipment that does a job",
+      "synonyms": [
+        "network",
+        "installation",
+        "facility"
+      ],
+      "de": "das System, die Anlage"
+    },
+    "schools": {
+      "lemma": "school",
+      "pos": "noun",
+      "definition": "a place where children are taught",
+      "synonyms": [
+        "academy",
+        "educational building"
+      ],
+      "de": "die Schule"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "utilize"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "residents": {
+      "lemma": "resident",
+      "pos": "noun",
+      "definition": "a person who lives in a particular place",
+      "synonyms": [
+        "inhabitant",
+        "local",
+        "dweller"
+      ],
+      "de": "der Bewohner, die Einwohnerin"
+    },
+    "including": {
+      "lemma": "include",
+      "pos": "verb",
+      "definition": "to contain as a part (\"including\": as well as)",
+      "synonyms": [
+        "comprising",
+        "counting",
+        "involving"
+      ],
+      "de": "einschließlich"
+    },
+    "families": {
+      "lemma": "family",
+      "pos": "noun",
+      "definition": "a group of related people living together",
+      "synonyms": [
+        "household",
+        "kin",
+        "relatives"
+      ],
+      "de": "die Familie"
+    },
+    "members": {
+      "lemma": "member",
+      "pos": "noun",
+      "definition": "a person who belongs to a group or family",
+      "synonyms": [
+        "participant",
+        "associate",
+        "part"
+      ],
+      "de": "das Mitglied"
+    },
+    "projects": {
+      "lemma": "project",
+      "pos": "noun",
+      "definition": "a planned piece of work, such as building something",
+      "synonyms": [
+        "undertaking",
+        "scheme",
+        "venture"
+      ],
+      "de": "das Projekt, das Vorhaben"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "greatly"
+      ],
+      "de": "weit, viel"
+    },
+    "rarer": {
+      "lemma": "rare",
+      "pos": "adjective",
+      "definition": "not happening often (rarer = less common)",
+      "synonyms": [
+        "less common",
+        "less frequent",
+        "scarcer"
+      ],
+      "de": "seltener"
+    },
+    "dispersed": {
+      "lemma": "disperse",
+      "pos": "verb",
+      "definition": "to spread out over a wide area",
+      "synonyms": [
+        "scattered",
+        "spread out",
+        "split up"
+      ],
+      "de": "sich zerstreuen, sich verteilen"
+    },
+    "destination": {
+      "lemma": "destination",
+      "pos": "noun",
+      "definition": "the place someone travels to",
+      "synonyms": [
+        "target",
+        "end point",
+        "goal"
+      ],
+      "de": "das Ziel, der Zielort"
+    },
+    "cities": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large and important town",
+      "synonyms": [
+        "town",
+        "metropolis",
+        "municipality"
+      ],
+      "de": "die Stadt"
+    },
+    "opportunities": {
+      "lemma": "opportunity",
+      "pos": "noun",
+      "definition": "a time or situation that makes something possible",
+      "synonyms": [
+        "chance",
+        "occasion",
+        "opening"
+      ],
+      "de": "die Gelegenheit"
+    },
+    "gather": {
+      "lemma": "gather",
+      "pos": "verb",
+      "definition": "to come together in one place",
+      "synonyms": [
+        "meet",
+        "assemble",
+        "get together"
+      ],
+      "de": "sich versammeln, zusammenkommen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most suitably",
+        "ideally"
+      ],
+      "de": "am besten"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to express something clearly in words",
+      "synonyms": [
+        "express",
+        "declare",
+        "put"
+      ],
+      "de": "darlegen, angeben"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "central",
+        "chief",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or point being expressed",
+      "synonyms": [
+        "point",
+        "thought",
+        "notion"
+      ],
+      "de": "die Idee, der Gedanke"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing",
+      "synonyms": [
+        "passage",
+        "writing",
+        "piece"
+      ],
+      "de": "der Text"
+    },
+    "sent": {
+      "lemma": "send",
+      "pos": "verb",
+      "definition": "to cause something to go to someone by post",
+      "synonyms": [
+        "mailed",
+        "dispatched",
+        "posted"
+      ],
+      "de": "schicken, senden"
+    },
+    "typically": {
+      "lemma": "typically",
+      "pos": "adverb",
+      "definition": "usually; in most cases",
+      "synonyms": [
+        "usually",
+        "normally",
+        "generally"
+      ],
+      "de": "typischerweise, meistens"
+    },
+    "pay": {
+      "lemma": "pay",
+      "pos": "verb",
+      "definition": "to give money for something (\"pay for\")",
+      "synonyms": [
+        "fund",
+        "finance",
+        "cover"
+      ],
+      "de": "bezahlen, finanzieren"
+    },
+    "raising": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to increase in amount",
+      "synonyms": [
+        "increasing",
+        "boosting",
+        "lifting"
+      ],
+      "de": "erhöhen, steigern"
+    },
+    "household": {
+      "lemma": "household",
+      "pos": "noun",
+      "definition": "all the people living together in one home",
+      "synonyms": [
+        "family",
+        "home",
+        "domestic unit"
+      ],
+      "de": "der Haushalt"
+    },
+    "live": {
+      "lemma": "live",
+      "pos": "verb",
+      "definition": "to have one's home in a place",
+      "synonyms": [
+        "reside",
+        "dwell",
+        "stay"
+      ],
+      "de": "leben, wohnen"
+    },
+    "tend": {
+      "lemma": "tend",
+      "pos": "verb",
+      "definition": "to usually behave in a certain way",
+      "synonyms": [
+        "be inclined",
+        "be likely",
+        "lean"
+      ],
+      "de": "dazu neigen, tendieren"
+    },
+    "smaller": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "less in size or amount",
+      "synonyms": [
+        "lesser",
+        "lower",
+        "more modest"
+      ],
+      "de": "kleiner, geringer"
+    },
+    "usual": {
+      "lemma": "usual",
+      "pos": "adjective",
+      "definition": "normal; happening most often",
+      "synonyms": [
+        "normal",
+        "typical",
+        "ordinary"
+      ],
+      "de": "üblich, gewöhnlich"
+    },
+    "view": {
+      "lemma": "view",
+      "pos": "noun",
+      "definition": "an opinion or way of thinking about something",
+      "synonyms": [
+        "opinion",
+        "belief",
+        "idea"
+      ],
+      "de": "die Ansicht, die Sichtweise"
+    },
+    "mistaken": {
+      "lemma": "mistaken",
+      "pos": "adjective",
+      "definition": "wrong in one's opinion or judgment",
+      "synonyms": [
+        "wrong",
+        "incorrect",
+        "in error"
+      ],
+      "de": "falsch, irrig"
+    },
+    "funds": {
+      "lemma": "funds",
+      "pos": "noun",
+      "definition": "money collected for a purpose",
+      "synonyms": [
+        "money",
+        "resources",
+        "capital"
+      ],
+      "de": "die Gelder, die Mittel"
+    },
+    "mostly": {
+      "lemma": "mostly",
+      "pos": "adverb",
+      "definition": "mainly; for the most part",
+      "synonyms": [
+        "mainly",
+        "largely",
+        "chiefly"
+      ],
+      "de": "hauptsächlich, größtenteils"
+    },
+    "benefit": {
+      "lemma": "benefit",
+      "pos": "verb",
+      "definition": "to be useful or helpful to someone",
+      "synonyms": [
+        "help",
+        "serve",
+        "aid"
+      ],
+      "de": "nützen, zugutekommen"
+    },
+    "earned": {
+      "lemma": "earn",
+      "pos": "verb",
+      "definition": "to receive money as payment for work",
+      "synonyms": [
+        "make",
+        "receive",
+        "gain"
+      ],
+      "de": "verdienen"
+    },
+    "sometimes": {
+      "lemma": "sometimes",
+      "pos": "adverb",
+      "definition": "on some occasions but not always",
+      "synonyms": [
+        "occasionally",
+        "at times",
+        "now and then"
+      ],
+      "de": "manchmal"
+    },
+    "serves": {
+      "lemma": "serve",
+      "pos": "verb",
+      "definition": "to be useful to or benefit someone",
+      "synonyms": [
+        "benefits",
+        "helps",
+        "aids"
+      ],
+      "de": "dienen, zugutekommen"
+    },
+    "whole": {
+      "lemma": "whole",
+      "pos": "adjective",
+      "definition": "entire; complete",
+      "synonyms": [
+        "entire",
+        "complete",
+        "full"
+      ],
+      "de": "ganz"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "definition": "only one; individual",
+      "synonyms": [
+        "individual",
+        "separate",
+        "sole"
+      ],
+      "de": "einzeln"
+    },
+    "capacity": {
+      "lemma": "capacity",
+      "pos": "noun",
+      "definition": "the ability to do something",
+      "synonyms": [
+        "ability",
+        "power",
+        "means"
+      ],
+      "de": "die Fähigkeit"
+    },
+    "coordinate": {
+      "lemma": "coordinate",
+      "pos": "verb",
+      "definition": "to work together in an organized way",
+      "synonyms": [
+        "cooperate",
+        "organize",
+        "collaborate"
+      ],
+      "de": "sich abstimmen, koordinieren"
+    },
+    "determine": {
+      "lemma": "determine",
+      "pos": "verb",
+      "definition": "to be the main cause of what happens",
+      "synonyms": [
+        "decide",
+        "control",
+        "shape"
+      ],
+      "de": "bestimmen, entscheiden"
+    }
+  }
+}

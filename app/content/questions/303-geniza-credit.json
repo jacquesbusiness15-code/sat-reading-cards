@@ -1,0 +1,838 @@
+{
+  "id": "q-geniza-credit",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Most of what historians know about twelfth-century trade between Egypt and India comes from letters preserved in the Cairo Geniza, a synagogue storeroom where worn writings were deposited rather than destroyed. Because the letters' authors were Jewish merchants, the trade they describe was long pictured as a closed communal network, and the letters do show the writers extending credit on markedly easier terms to fellow Jews than to anyone else. Historian Ruth Abera, who has traced that preference through hundreds of loan records, regards it as real and significant. ______ she finds Muslim shipowners and Hindu agents throughout the letters as routine, trusted partners, entrusted with cargoes often worth more than the loans in question. The preference for coreligionists, she concludes, governed whom a merchant would lend to cheaply, not whom he would trust."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Granted,",
+    "B": "Accordingly,",
+    "C": "Even so,",
+    "D": "For example,"
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "The sentence before the blank says Abera accepts the credit preference as real and significant, which seems to support the old picture of a closed network. The sentence after the blank goes against what that would lead one to expect: outsiders were routine, trusted partners, handling cargoes worth more than the loans. The last sentence shows that this is Abera's main point (the preference governed lending, \"not whom he would trust\"). A main point made in spite of what was just accepted calls for \"Even so.\"",
+  "why": {
+    "A": "The strongest trap. \"Granted\" would make the Muslim and Hindu partners a point Abera concedes before going back to her main claim. But the last sentence shows that the trusted outsiders are her main claim (the preference did not govern \"whom he would trust\"). The concession is the sentence before the blank, where she accepts the credit preference.",
+    "B": "Would make the trusted outsiders follow from Abera's view that the credit preference is real. The preference points toward a closed network, so the outsiders appear in spite of it, not because of it.",
+    "D": "Would make the trusted Muslim and Hindu partners an example of the credit preference for fellow Jews. They are evidence of the opposite tendency: trust that reached beyond the community."
+  },
+  "glossary": {
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies history",
+      "synonyms": [
+        "chroniclers",
+        "scholars of the past"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "to have information about something",
+      "synonyms": [
+        "understand",
+        "be aware of",
+        "realize"
+      ],
+      "de": "wissen"
+    },
+    "twelfth-century": {
+      "lemma": "twelfth-century",
+      "pos": "adjective",
+      "definition": "from the years 1101 to 1200",
+      "synonyms": [
+        "medieval"
+      ],
+      "de": "aus dem zwölften Jahrhundert"
+    },
+    "trade": {
+      "lemma": "trade",
+      "pos": "noun",
+      "definition": "the buying and selling of goods",
+      "synonyms": [
+        "commerce",
+        "business",
+        "exchange"
+      ],
+      "de": "der Handel"
+    },
+    "egypt": {
+      "lemma": "Egypt",
+      "pos": "proper noun",
+      "definition": "a country in northeast Africa",
+      "synonyms": [],
+      "de": "Ägypten"
+    },
+    "india": {
+      "lemma": "India",
+      "pos": "proper noun",
+      "definition": "a large country in South Asia",
+      "synonyms": [],
+      "de": "Indien"
+    },
+    "comes": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to have its origin in (\"comes from\")",
+      "synonyms": [
+        "derives",
+        "stems",
+        "originates"
+      ],
+      "de": "stammen, herkommen"
+    },
+    "letters": {
+      "lemma": "letter",
+      "pos": "noun",
+      "definition": "a written message sent to someone",
+      "synonyms": [
+        "messages",
+        "correspondence",
+        "notes"
+      ],
+      "de": "der Brief"
+    },
+    "preserved": {
+      "lemma": "preserve",
+      "pos": "verb",
+      "definition": "to keep something from being lost or destroyed",
+      "synonyms": [
+        "kept",
+        "saved",
+        "conserved"
+      ],
+      "de": "erhalten, aufbewahren"
+    },
+    "cairo": {
+      "lemma": "Cairo",
+      "pos": "proper noun",
+      "definition": "the capital city of Egypt",
+      "synonyms": [],
+      "de": "Kairo"
+    },
+    "geniza": {
+      "lemma": "Geniza",
+      "pos": "proper noun",
+      "definition": "a storeroom in a synagogue for old writings that may not be thrown away (the Cairo Geniza is the most famous one)",
+      "synonyms": [],
+      "de": "die Geniza"
+    },
+    "synagogue": {
+      "lemma": "synagogue",
+      "pos": "noun",
+      "definition": "a building where Jewish people worship",
+      "synonyms": [
+        "temple",
+        "shul"
+      ],
+      "de": "die Synagoge"
+    },
+    "storeroom": {
+      "lemma": "storeroom",
+      "pos": "noun",
+      "definition": "a room for storing things",
+      "synonyms": [
+        "storage room",
+        "depository",
+        "store"
+      ],
+      "de": "der Lagerraum, die Abstellkammer"
+    },
+    "worn": {
+      "lemma": "worn",
+      "pos": "adjective",
+      "definition": "damaged by long use",
+      "synonyms": [
+        "used",
+        "tattered",
+        "old"
+      ],
+      "de": "abgenutzt"
+    },
+    "writings": {
+      "lemma": "writing",
+      "pos": "noun",
+      "definition": "a written text or document",
+      "synonyms": [
+        "documents",
+        "texts",
+        "papers"
+      ],
+      "de": "die Schrift, das Schriftstück"
+    },
+    "deposited": {
+      "lemma": "deposit",
+      "pos": "verb",
+      "definition": "to put something somewhere and leave it",
+      "synonyms": [
+        "placed",
+        "stored",
+        "left"
+      ],
+      "de": "ablegen, hinterlegen"
+    },
+    "destroyed": {
+      "lemma": "destroy",
+      "pos": "verb",
+      "definition": "to damage something so badly that it no longer exists",
+      "synonyms": [
+        "ruined",
+        "wrecked",
+        "demolished"
+      ],
+      "de": "zerstören, vernichten"
+    },
+    "authors": {
+      "lemma": "author",
+      "pos": "noun",
+      "definition": "the person who wrote something",
+      "synonyms": [
+        "writers",
+        "composers"
+      ],
+      "de": "der Verfasser, die Verfasserin"
+    },
+    "jewish": {
+      "lemma": "Jewish",
+      "pos": "adjective",
+      "definition": "belonging to the Jewish people or religion",
+      "synonyms": [
+        "Hebrew",
+        "Judaic"
+      ],
+      "de": "jüdisch"
+    },
+    "merchants": {
+      "lemma": "merchant",
+      "pos": "noun",
+      "definition": "a person who buys and sells goods, especially trade with other countries",
+      "synonyms": [
+        "traders",
+        "dealers",
+        "businessmen"
+      ],
+      "de": "der Kaufmann, die Händlerin"
+    },
+    "describe": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to tell what something is like",
+      "synonyms": [
+        "depict",
+        "portray",
+        "report"
+      ],
+      "de": "beschreiben"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "for ages",
+        "for years",
+        "traditionally"
+      ],
+      "de": "lange"
+    },
+    "pictured": {
+      "lemma": "picture",
+      "pos": "verb",
+      "definition": "to imagine or present something in a certain way",
+      "synonyms": [
+        "imagined",
+        "portrayed",
+        "depicted"
+      ],
+      "de": "sich vorstellen, darstellen"
+    },
+    "closed": {
+      "lemma": "closed",
+      "pos": "adjective",
+      "definition": "not open to outsiders",
+      "synonyms": [
+        "exclusive",
+        "shut",
+        "restricted"
+      ],
+      "de": "geschlossen"
+    },
+    "communal": {
+      "lemma": "communal",
+      "pos": "adjective",
+      "definition": "belonging to or limited to one community, especially a religious group",
+      "synonyms": [
+        "community-based",
+        "group",
+        "sectarian"
+      ],
+      "de": "gemeinschaftlich, Gemeinschafts-"
+    },
+    "network": {
+      "lemma": "network",
+      "pos": "noun",
+      "definition": "a large group of people connected to each other",
+      "synonyms": [
+        "web",
+        "system",
+        "circle"
+      ],
+      "de": "das Netzwerk"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to make clear or prove",
+      "synonyms": [
+        "reveal",
+        "demonstrate",
+        "indicate"
+      ],
+      "de": "zeigen"
+    },
+    "writers": {
+      "lemma": "writer",
+      "pos": "noun",
+      "definition": "a person who writes something",
+      "synonyms": [
+        "authors",
+        "correspondents"
+      ],
+      "de": "der Schreiber, der Verfasser"
+    },
+    "extending": {
+      "lemma": "extend",
+      "pos": "verb",
+      "definition": "to offer or give (here: to give credit)",
+      "synonyms": [
+        "granting",
+        "offering",
+        "giving"
+      ],
+      "de": "gewähren"
+    },
+    "credit": {
+      "lemma": "credit",
+      "pos": "noun",
+      "definition": "an arrangement to receive goods or money now and pay later",
+      "synonyms": [
+        "loans",
+        "lending",
+        "advance"
+      ],
+      "de": "der Kredit"
+    },
+    "markedly": {
+      "lemma": "markedly",
+      "pos": "adverb",
+      "definition": "clearly and noticeably",
+      "synonyms": [
+        "noticeably",
+        "distinctly",
+        "considerably"
+      ],
+      "de": "deutlich, merklich"
+    },
+    "easier": {
+      "lemma": "easy",
+      "pos": "adjective",
+      "definition": "less hard or strict",
+      "synonyms": [
+        "gentler",
+        "softer",
+        "more lenient"
+      ],
+      "de": "leichter, günstiger"
+    },
+    "terms": {
+      "lemma": "term",
+      "pos": "noun",
+      "definition": "the conditions of an agreement",
+      "synonyms": [
+        "conditions",
+        "arrangements",
+        "stipulations"
+      ],
+      "de": "die Bedingungen (Plural)"
+    },
+    "fellow": {
+      "lemma": "fellow",
+      "pos": "adjective",
+      "definition": "belonging to the same group",
+      "synonyms": [
+        "comrade",
+        "co-",
+        "kindred"
+      ],
+      "de": "Mit-, Glaubens-"
+    },
+    "jews": {
+      "lemma": "Jew",
+      "pos": "noun",
+      "definition": "a member of the Jewish people or religion",
+      "synonyms": [
+        "Jewish people",
+        "Hebrews"
+      ],
+      "de": "der Jude, die Jüdin"
+    },
+    "anyone": {
+      "lemma": "anyone",
+      "pos": "pronoun",
+      "definition": "any person at all",
+      "synonyms": [
+        "anybody",
+        "whoever",
+        "any person"
+      ],
+      "de": "irgendjemand, jeder"
+    },
+    "else": {
+      "lemma": "else",
+      "pos": "adverb",
+      "definition": "other, different",
+      "synonyms": [
+        "other",
+        "besides",
+        "different"
+      ],
+      "de": "sonst, anders"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies history",
+      "synonyms": [
+        "chronicler",
+        "scholar of the past"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "ruth": {
+      "lemma": "Ruth",
+      "pos": "proper noun",
+      "definition": "a first name (Ruth Abera, an invented historian)",
+      "synonyms": [],
+      "de": "Ruth"
+    },
+    "abera": {
+      "lemma": "Abera",
+      "pos": "proper noun",
+      "definition": "a family name (Ruth Abera, an invented historian)",
+      "synonyms": [],
+      "de": "Abera"
+    },
+    "traced": {
+      "lemma": "trace",
+      "pos": "verb",
+      "definition": "to follow something and find evidence of it",
+      "synonyms": [
+        "tracked",
+        "followed",
+        "documented"
+      ],
+      "de": "verfolgen, nachweisen"
+    },
+    "preference": {
+      "lemma": "preference",
+      "pos": "noun",
+      "definition": "the act of favoring one person or group over others",
+      "synonyms": [
+        "favoritism",
+        "partiality",
+        "bias"
+      ],
+      "de": "die Bevorzugung, die Vorliebe"
+    },
+    "hundreds": {
+      "lemma": "hundred",
+      "pos": "noun",
+      "definition": "a large number, more than a hundred (\"hundreds of\")",
+      "synonyms": [
+        "scores",
+        "many",
+        "masses"
+      ],
+      "de": "Hunderte"
+    },
+    "loan": {
+      "lemma": "loan",
+      "pos": "noun",
+      "definition": "money lent that must be paid back (here before a noun: \"loan records\")",
+      "synonyms": [
+        "credit",
+        "advance",
+        "lending"
+      ],
+      "de": "das Darlehen, der Kredit"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "a written account of something that happened",
+      "synonyms": [
+        "documents",
+        "files",
+        "entries"
+      ],
+      "de": "die Aufzeichnung, der Beleg"
+    },
+    "regards": {
+      "lemma": "regard",
+      "pos": "verb",
+      "definition": "to consider in a certain way",
+      "synonyms": [
+        "considers",
+        "views",
+        "sees"
+      ],
+      "de": "ansehen, betrachten"
+    },
+    "real": {
+      "lemma": "real",
+      "pos": "adjective",
+      "definition": "actually existing, not imagined",
+      "synonyms": [
+        "genuine",
+        "actual",
+        "true"
+      ],
+      "de": "real, tatsächlich"
+    },
+    "significant": {
+      "lemma": "significant",
+      "pos": "adjective",
+      "definition": "large or important enough to matter",
+      "synonyms": [
+        "important",
+        "considerable",
+        "meaningful"
+      ],
+      "de": "bedeutend, erheblich"
+    },
+    "finds": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover by studying",
+      "synonyms": [
+        "discovers",
+        "detects",
+        "identifies"
+      ],
+      "de": "finden, feststellen"
+    },
+    "muslim": {
+      "lemma": "Muslim",
+      "pos": "adjective",
+      "definition": "following the religion of Islam",
+      "synonyms": [
+        "Islamic",
+        "Moslem"
+      ],
+      "de": "muslimisch"
+    },
+    "shipowners": {
+      "lemma": "shipowner",
+      "pos": "noun",
+      "definition": "a person who owns ships",
+      "synonyms": [
+        "ship operators",
+        "owners of vessels"
+      ],
+      "de": "der Reeder, die Reederin"
+    },
+    "hindu": {
+      "lemma": "Hindu",
+      "pos": "adjective",
+      "definition": "following the religion of Hinduism",
+      "synonyms": [
+        "Hindu-born",
+        "of the Hindu faith"
+      ],
+      "de": "hinduistisch"
+    },
+    "agents": {
+      "lemma": "agent",
+      "pos": "noun",
+      "definition": "a person who does business for someone else",
+      "synonyms": [
+        "representatives",
+        "brokers",
+        "go-betweens"
+      ],
+      "de": "der Vertreter, der Agent"
+    },
+    "throughout": {
+      "lemma": "throughout",
+      "pos": "preposition",
+      "definition": "in every part of",
+      "synonyms": [
+        "all through",
+        "everywhere in",
+        "across"
+      ],
+      "de": "überall in, durchweg"
+    },
+    "routine": {
+      "lemma": "routine",
+      "pos": "adjective",
+      "definition": "ordinary and regular",
+      "synonyms": [
+        "regular",
+        "normal",
+        "everyday"
+      ],
+      "de": "gewöhnlich, routinemäßig"
+    },
+    "trusted": {
+      "lemma": "trusted",
+      "pos": "adjective",
+      "definition": "believed to be honest and reliable",
+      "synonyms": [
+        "reliable",
+        "dependable",
+        "trustworthy"
+      ],
+      "de": "vertrauenswürdig, bewährt"
+    },
+    "partners": {
+      "lemma": "partner",
+      "pos": "noun",
+      "definition": "a person you do business with",
+      "synonyms": [
+        "associates",
+        "collaborators",
+        "colleagues"
+      ],
+      "de": "der Partner, die Partnerin"
+    },
+    "entrusted": {
+      "lemma": "entrust",
+      "pos": "verb",
+      "definition": "to give someone something to look after",
+      "synonyms": [
+        "trusted",
+        "charged",
+        "handed"
+      ],
+      "de": "anvertraut"
+    },
+    "cargoes": {
+      "lemma": "cargo",
+      "pos": "noun",
+      "definition": "the goods carried by a ship",
+      "synonyms": [
+        "freight",
+        "loads",
+        "shipments"
+      ],
+      "de": "die Ladung, die Fracht"
+    },
+    "worth": {
+      "lemma": "worth",
+      "pos": "adjective",
+      "definition": "having a certain value",
+      "synonyms": [
+        "valued at",
+        "equal to",
+        "priced at"
+      ],
+      "de": "wert"
+    },
+    "loans": {
+      "lemma": "loan",
+      "pos": "noun",
+      "definition": "money lent that must be paid back",
+      "synonyms": [
+        "advances",
+        "credits",
+        "debts"
+      ],
+      "de": "das Darlehen, der Kredit"
+    },
+    "question": {
+      "lemma": "question",
+      "pos": "noun",
+      "definition": "a matter being discussed (\"in question\" = being talked about)",
+      "synonyms": [
+        "discussion",
+        "issue",
+        "matter"
+      ],
+      "de": "die Frage (\"die betreffenden\")"
+    },
+    "coreligionists": {
+      "lemma": "coreligionist",
+      "pos": "noun",
+      "definition": "a person who has the same religion as someone else",
+      "synonyms": [
+        "fellow believers",
+        "brethren",
+        "co-believers"
+      ],
+      "de": "der Glaubensgenosse"
+    },
+    "concludes": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "to decide after thinking about the evidence",
+      "synonyms": [
+        "decides",
+        "infers",
+        "determines"
+      ],
+      "de": "schließen, folgern"
+    },
+    "governed": {
+      "lemma": "govern",
+      "pos": "verb",
+      "definition": "to control or decide",
+      "synonyms": [
+        "controlled",
+        "determined",
+        "ruled"
+      ],
+      "de": "bestimmen, regeln"
+    },
+    "merchant": {
+      "lemma": "merchant",
+      "pos": "adjective",
+      "definition": "used for trade (merchant ship = a ship that carries goods for sale)",
+      "synonyms": [
+        "trading",
+        "commercial",
+        "cargo"
+      ],
+      "de": "Handels-"
+    },
+    "lend": {
+      "lemma": "lend",
+      "pos": "verb",
+      "definition": "to give money that must be paid back",
+      "synonyms": [
+        "loan",
+        "advance",
+        "credit"
+      ],
+      "de": "leihen, verleihen"
+    },
+    "cheaply": {
+      "lemma": "cheaply",
+      "pos": "adverb",
+      "definition": "at low cost",
+      "synonyms": [
+        "inexpensively",
+        "at low cost",
+        "economically"
+      ],
+      "de": "günstig, billig"
+    },
+    "trust": {
+      "lemma": "trust",
+      "pos": "verb",
+      "definition": "to believe that someone is honest and reliable",
+      "synonyms": [
+        "rely on",
+        "depend on",
+        "believe in"
+      ],
+      "de": "vertrauen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "granted": {
+      "lemma": "granted",
+      "pos": "adverb",
+      "definition": "used to admit a point before making a different one",
+      "synonyms": [
+        "admittedly",
+        "true",
+        "to be sure"
+      ],
+      "de": "zugegeben"
+    },
+    "accordingly": {
+      "lemma": "accordingly",
+      "pos": "adverb",
+      "definition": "for that reason, as a result",
+      "synonyms": [
+        "therefore",
+        "consequently",
+        "hence"
+      ],
+      "de": "folglich, dementsprechend"
+    },
+    "example": {
+      "lemma": "example",
+      "pos": "noun",
+      "definition": "one case that shows what a group is like (\"for example\" = as one case)",
+      "synonyms": [
+        "instance",
+        "case",
+        "illustration"
+      ],
+      "de": "das Beispiel (\"zum Beispiel\")"
+    }
+  }
+}

@@ -1,0 +1,625 @@
+{
+  "id": "q-khipus",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "The Inca Empire administered millions of people without writing in the conventional sense. Officials recorded census figures and tribute obligations on khipus, assemblages of knotted cords whose knot types and positions encoded numbers in a base-ten system. Using these conventions, scholars have reconstructed the accounts of entire provinces. ______ roughly a third of surviving khipus contain features, such as unusual cord colors and knot sequences, that match no known numerical convention, and their meaning remains disputed."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Therefore,",
+    "B": "For instance,",
+    "C": "Moreover,",
+    "D": "Still,"
+  },
+  "answer": "D",
+  "explanation": "The previous sentence describes what the known numerical code lets scholars do. The next says a large share of khipus match no known convention and remain disputed. \"Still\" marks a limitation that holds despite the success just described.",
+  "why": {
+    "A": "\"Therefore\" implies the unexplained features follow from scholars understanding the numerical code, which is backwards.",
+    "B": "\"For instance\" would make the unreadable khipus an example of reconstructing provincial accounts. They are the opposite.",
+    "C": "\"Moreover\" adds a point in the same direction, but this sentence describes a limit on what scholars can read, not a further achievement."
+  },
+  "glossary": {
+    "inca": {
+      "lemma": "Inca",
+      "pos": "proper noun",
+      "definition": "the people who ruled a large empire in the Andes of South America before the Spanish conquest",
+      "synonyms": [],
+      "de": "die Inka, Volk mit Großreich in den Anden"
+    },
+    "empire": {
+      "lemma": "empire",
+      "pos": "noun",
+      "definition": "a group of countries or peoples ruled by one ruler or government",
+      "synonyms": [
+        "realm",
+        "kingdom",
+        "domain"
+      ],
+      "de": "das Reich, das Imperium"
+    },
+    "administered": {
+      "lemma": "administer",
+      "pos": "verb",
+      "definition": "to manage and govern",
+      "synonyms": [
+        "governed",
+        "managed",
+        "ran"
+      ],
+      "de": "verwalten, regieren"
+    },
+    "millions": {
+      "lemma": "million",
+      "pos": "noun",
+      "definition": "the number 1,000,000 (in \"millions of\": a very large number)",
+      "synonyms": [
+        "masses",
+        "multitudes"
+      ],
+      "de": "die Million"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "definition": "persons; human beings",
+      "synonyms": [
+        "persons",
+        "inhabitants",
+        "population"
+      ],
+      "de": "die Menschen, die Leute"
+    },
+    "writing": {
+      "lemma": "writing",
+      "pos": "noun",
+      "definition": "a system of written signs for recording language",
+      "synonyms": [
+        "script",
+        "written language",
+        "letters"
+      ],
+      "de": "die Schrift"
+    },
+    "conventional": {
+      "lemma": "conventional",
+      "pos": "adjective",
+      "definition": "usual and generally accepted",
+      "synonyms": [
+        "usual",
+        "ordinary",
+        "traditional"
+      ],
+      "de": "herkömmlich, üblich"
+    },
+    "sense": {
+      "lemma": "sense",
+      "pos": "noun",
+      "definition": "a meaning of a word",
+      "synonyms": [
+        "meaning",
+        "definition",
+        "significance"
+      ],
+      "de": "der Sinn, die Bedeutung"
+    },
+    "officials": {
+      "lemma": "official",
+      "pos": "noun",
+      "definition": "a person who holds a position of authority in a government",
+      "synonyms": [
+        "administrators",
+        "functionaries",
+        "officers"
+      ],
+      "de": "der Beamte, der Amtsträger"
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to write down or store information so it is kept",
+      "synonyms": [
+        "noted",
+        "registered",
+        "logged"
+      ],
+      "de": "aufzeichnen, festhalten"
+    },
+    "census": {
+      "lemma": "census",
+      "pos": "noun",
+      "definition": "an official count of a country's population",
+      "synonyms": [
+        "population count",
+        "headcount",
+        "survey"
+      ],
+      "de": "die Volkszählung"
+    },
+    "figures": {
+      "lemma": "figure",
+      "pos": "noun",
+      "definition": "a number, especially in official data",
+      "synonyms": [
+        "numbers",
+        "statistics",
+        "data"
+      ],
+      "de": "die Zahl, die Ziffer"
+    },
+    "tribute": {
+      "lemma": "tribute",
+      "pos": "noun",
+      "definition": "payment in goods or labor that subjects had to give to a ruler",
+      "synonyms": [
+        "levy",
+        "tax",
+        "duty"
+      ],
+      "de": "der Tribut, die Abgabe"
+    },
+    "obligations": {
+      "lemma": "obligation",
+      "pos": "noun",
+      "definition": "something you must do or pay",
+      "synonyms": [
+        "duties",
+        "debts",
+        "requirements"
+      ],
+      "de": "die Verpflichtung, die Pflicht"
+    },
+    "khipus": {
+      "lemma": "khipu",
+      "pos": "noun",
+      "definition": "an Inca recording device made of knotted strings",
+      "synonyms": [
+        "quipus",
+        "knot records",
+        "cord records"
+      ],
+      "de": "das Khipu, die Knotenschnur der Inka"
+    },
+    "assemblages": {
+      "lemma": "assemblage",
+      "pos": "noun",
+      "definition": "a collection of things put together",
+      "synonyms": [
+        "collections",
+        "arrangements",
+        "groupings"
+      ],
+      "de": "die Ansammlung, das Gebilde"
+    },
+    "knotted": {
+      "lemma": "knotted",
+      "pos": "adjective",
+      "definition": "tied in knots",
+      "synonyms": [
+        "tied",
+        "looped",
+        "twisted"
+      ],
+      "de": "geknotet"
+    },
+    "cords": {
+      "lemma": "cord",
+      "pos": "noun",
+      "definition": "a piece of thin rope or string",
+      "synonyms": [
+        "strings",
+        "threads",
+        "ropes"
+      ],
+      "de": "die Schnur, die Kordel"
+    },
+    "knot": {
+      "lemma": "knot",
+      "pos": "noun",
+      "definition": "a place where a piece of string is tied around itself",
+      "synonyms": [
+        "tie",
+        "loop",
+        "hitch"
+      ],
+      "de": "der Knoten"
+    },
+    "types": {
+      "lemma": "type",
+      "pos": "noun",
+      "definition": "a kind or sort",
+      "synonyms": [
+        "kinds",
+        "sorts",
+        "varieties"
+      ],
+      "de": "die Art, der Typ"
+    },
+    "positions": {
+      "lemma": "position",
+      "pos": "noun",
+      "definition": "the place where something is",
+      "synonyms": [
+        "locations",
+        "placements",
+        "spots"
+      ],
+      "de": "die Position, die Lage"
+    },
+    "encoded": {
+      "lemma": "encode",
+      "pos": "verb",
+      "definition": "to represent information in a system of signs",
+      "synonyms": [
+        "represented",
+        "recorded",
+        "coded"
+      ],
+      "de": "kodieren, verschlüsseln"
+    },
+    "numbers": {
+      "lemma": "number",
+      "pos": "noun",
+      "definition": "an amount or quantity expressed in figures",
+      "synonyms": [
+        "figures",
+        "quantities",
+        "numerals"
+      ],
+      "de": "die Zahl"
+    },
+    "base-ten": {
+      "lemma": "base-ten",
+      "pos": "adjective",
+      "definition": "counting in groups of ten (decimal)",
+      "synonyms": [
+        "decimal",
+        "denary"
+      ],
+      "de": "dezimal, Zehner-"
+    },
+    "system": {
+      "lemma": "system",
+      "pos": "noun",
+      "definition": "an organized set of rules or methods",
+      "synonyms": [
+        "method",
+        "scheme",
+        "framework"
+      ],
+      "de": "das System"
+    },
+    "using": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "applying",
+        "employing",
+        "drawing on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule for how something is done (here: how knots stand for numbers)",
+      "synonyms": [
+        "rules",
+        "codes",
+        "standards"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "scholars": {
+      "lemma": "scholar",
+      "pos": "noun",
+      "definition": "a person who studies a subject in depth, especially at a university",
+      "synonyms": [
+        "academics",
+        "researchers",
+        "experts"
+      ],
+      "de": "der Gelehrte, der Wissenschaftler"
+    },
+    "reconstructed": {
+      "lemma": "reconstruct",
+      "pos": "verb",
+      "definition": "to work out how something was in the past from the evidence",
+      "synonyms": [
+        "recreated",
+        "pieced together",
+        "rebuilt"
+      ],
+      "de": "rekonstruieren"
+    },
+    "accounts": {
+      "lemma": "account",
+      "pos": "noun",
+      "definition": "a record of money, goods or payments",
+      "synonyms": [
+        "records",
+        "ledgers",
+        "books"
+      ],
+      "de": "die Abrechnung, die Buchführung"
+    },
+    "entire": {
+      "lemma": "entire",
+      "pos": "adjective",
+      "definition": "whole; complete",
+      "synonyms": [
+        "whole",
+        "complete",
+        "full"
+      ],
+      "de": "ganz, gesamt"
+    },
+    "provinces": {
+      "lemma": "province",
+      "pos": "noun",
+      "definition": "a region of a country or empire with its own administration",
+      "synonyms": [
+        "regions",
+        "districts",
+        "territories"
+      ],
+      "de": "die Provinz"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "approximately",
+      "synonyms": [
+        "about",
+        "approximately",
+        "around"
+      ],
+      "de": "ungefähr, etwa"
+    },
+    "surviving": {
+      "lemma": "surviving",
+      "pos": "adjective",
+      "definition": "still existing today",
+      "synonyms": [
+        "remaining",
+        "extant",
+        "existing"
+      ],
+      "de": "erhalten, überliefert"
+    },
+    "contain": {
+      "lemma": "contain",
+      "pos": "verb",
+      "definition": "to have something inside or as a part",
+      "synonyms": [
+        "include",
+        "hold",
+        "have"
+      ],
+      "de": "enthalten"
+    },
+    "features": {
+      "lemma": "feature",
+      "pos": "noun",
+      "definition": "a typical part or characteristic",
+      "synonyms": [
+        "characteristics",
+        "traits",
+        "elements"
+      ],
+      "de": "das Merkmal, die Eigenschaft"
+    },
+    "unusual": {
+      "lemma": "unusual",
+      "pos": "adjective",
+      "definition": "not common or normal",
+      "synonyms": [
+        "uncommon",
+        "strange",
+        "odd"
+      ],
+      "de": "ungewöhnlich"
+    },
+    "cord": {
+      "lemma": "cord",
+      "pos": "noun",
+      "definition": "a piece of thin rope or string",
+      "synonyms": [
+        "string",
+        "thread",
+        "rope"
+      ],
+      "de": "die Schnur, die Kordel"
+    },
+    "colors": {
+      "lemma": "color",
+      "pos": "noun",
+      "definition": "the appearance of something such as red, blue or green",
+      "synonyms": [
+        "hues",
+        "shades",
+        "tints"
+      ],
+      "de": "die Farbe"
+    },
+    "sequences": {
+      "lemma": "sequence",
+      "pos": "noun",
+      "definition": "a series of things in a particular order",
+      "synonyms": [
+        "series",
+        "orders",
+        "patterns"
+      ],
+      "de": "die Abfolge, die Reihenfolge"
+    },
+    "match": {
+      "lemma": "match",
+      "pos": "verb",
+      "definition": "to agree with or correspond to",
+      "synonyms": [
+        "fit",
+        "correspond to",
+        "agree with"
+      ],
+      "de": "übereinstimmen mit, entsprechen"
+    },
+    "known": {
+      "lemma": "known",
+      "pos": "adjective",
+      "definition": "recognized or familiar",
+      "synonyms": [
+        "recognized",
+        "established",
+        "familiar"
+      ],
+      "de": "bekannt"
+    },
+    "numerical": {
+      "lemma": "numerical",
+      "pos": "adjective",
+      "definition": "relating to numbers",
+      "synonyms": [
+        "numeric",
+        "arithmetical",
+        "mathematical"
+      ],
+      "de": "numerisch, Zahlen-"
+    },
+    "convention": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule for how something is done (here: how knots stand for numbers)",
+      "synonyms": [
+        "rule",
+        "code",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "meaning": {
+      "lemma": "meaning",
+      "pos": "noun",
+      "definition": "what something represents or expresses",
+      "synonyms": [
+        "significance",
+        "sense",
+        "message"
+      ],
+      "de": "die Bedeutung"
+    },
+    "remains": {
+      "lemma": "remain",
+      "pos": "verb",
+      "definition": "to continue to be",
+      "synonyms": [
+        "stays",
+        "continues to be",
+        "is still"
+      ],
+      "de": "bleiben"
+    },
+    "disputed": {
+      "lemma": "disputed",
+      "pos": "adjective",
+      "definition": "argued about; not agreed on",
+      "synonyms": [
+        "contested",
+        "debated",
+        "controversial"
+      ],
+      "de": "umstritten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahlmöglichkeit, die Antwortoption"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of written language",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense because it follows clearly from what came before",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "therefore": {
+      "lemma": "therefore",
+      "pos": "adverb",
+      "definition": "for that reason; as a result",
+      "synonyms": [
+        "thus",
+        "consequently",
+        "hence"
+      ],
+      "de": "deshalb, daher"
+    },
+    "instance": {
+      "lemma": "instance",
+      "pos": "noun",
+      "definition": "an example (in \"For instance\": for example)",
+      "synonyms": [
+        "example",
+        "case",
+        "illustration"
+      ],
+      "de": "das Beispiel (\"zum Beispiel\")"
+    },
+    "moreover": {
+      "lemma": "moreover",
+      "pos": "adverb",
+      "definition": "in addition; used to add a further point",
+      "synonyms": [
+        "furthermore",
+        "besides",
+        "in addition"
+      ],
+      "de": "außerdem, zudem"
+    }
+  }
+}

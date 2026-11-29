@@ -1,0 +1,1023 @@
+{
+  "id": "q-eggshell-speckling",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "blocks": [
+    {
+      "text": "Because heavily speckled eggshells are common among songbirds that breed on calcium-poor soils, many ornithologists accept the structural hypothesis: protoporphyrin, a reddish-brown pigment deposited where a shell is thinnest, is thought to stiffen eggs when the calcium needed to build thick shells is scarce. Surveying great tit nests at forty woodland sites in the Netherlands, ecologist Marijke Hoeve and her colleagues confirmed that speckling was densest where soil calcium was lowest. At twenty of the sites, the team then scattered calcium-rich snail shells, a favored food of laying females. Within two breeding seasons, shells at those sites had grown measurably thicker, but speckling declined only at the supplemented sites where a sparse canopy left nests exposed to strong sunlight; elsewhere it was unchanged."
+    }
+  ],
+  "question": "Which choice best states the main idea of the text?",
+  "choices": {
+    "A": "Hoeve's findings suggest that exposure to sunlight, rather than a scarcity of calcium, may be what chiefly determines how heavily great tit eggs are speckled.",
+    "B": "Providing calcium-rich snail shells seems to have enabled laying females at the supplemented sites to produce measurably thicker eggshells.",
+    "C": "The results tend to support the structural hypothesis, since speckling was densest where calcium was scarce and appears to have declined once calcium was supplied.",
+    "D": "Speckling is linked to scarce calcium, yet the team's results indicate that calcium alone cannot account for how heavily great tit eggs are marked."
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "Two pieces must be combined. First, the survey \"confirmed that speckling was densest where soil calcium was lowest\", so the link with calcium is real. Second, when calcium was added and shells thickened, speckling fell \"only at the supplemented sites where a sparse canopy left nests exposed to strong sunlight\" and was \"unchanged\" elsewhere. If calcium scarcity alone controlled speckling, it should have dropped at every supplemented site. D keeps both halves: the calcium link holds, but something else (here, linked to light) matters too.",
+  "why": {
+    "A": "Goes too far. Nothing shows light matters more than calcium: the calcium link was confirmed, and light only affected where adding calcium made a difference. \"Rather than\" throws out the half of the finding that holds.",
+    "B": "True but too narrow. The thicker shells are one finding, but the point of the passage is what the added calcium did not do to speckling at most sites.",
+    "C": "Drops the qualifier. Speckling declined \"only\" at the sunny supplemented sites and was \"unchanged\" at the others, so the results complicate the hypothesis rather than support it as stated."
+  },
+  "glossary": {
+    "heavily": {
+      "lemma": "heavily",
+      "pos": "adverb",
+      "definition": "to a great degree; densely",
+      "synonyms": [
+        "densely",
+        "thickly",
+        "greatly"
+      ],
+      "de": "stark, dicht"
+    },
+    "speckled": {
+      "lemma": "speckled",
+      "pos": "adjective",
+      "definition": "covered with many small spots",
+      "synonyms": [
+        "spotted",
+        "flecked",
+        "dotted"
+      ],
+      "de": "gesprenkelt"
+    },
+    "eggshells": {
+      "lemma": "eggshell",
+      "pos": "noun",
+      "definition": "the hard outer covering of an egg",
+      "synonyms": [
+        "shell",
+        "casing"
+      ],
+      "de": "die Eierschale"
+    },
+    "common": {
+      "lemma": "common",
+      "pos": "adjective",
+      "definition": "found often; widespread",
+      "synonyms": [
+        "widespread",
+        "frequent",
+        "usual"
+      ],
+      "de": "häufig, verbreitet"
+    },
+    "songbirds": {
+      "lemma": "songbird",
+      "pos": "noun",
+      "definition": "a small bird with a musical call, such as a tit or a sparrow",
+      "synonyms": [
+        "passerine",
+        "singing bird"
+      ],
+      "de": "der Singvogel"
+    },
+    "breed": {
+      "lemma": "breed",
+      "pos": "verb",
+      "definition": "to mate and raise young",
+      "synonyms": [
+        "reproduce",
+        "nest",
+        "raise young"
+      ],
+      "de": "brüten, sich fortpflanzen"
+    },
+    "calcium-poor": {
+      "lemma": "calcium-poor",
+      "pos": "adjective",
+      "definition": "containing little calcium",
+      "synonyms": [
+        "calcium-deficient",
+        "low-calcium"
+      ],
+      "de": "kalkarm, kalziumarm"
+    },
+    "soils": {
+      "lemma": "soil",
+      "pos": "noun",
+      "definition": "the top layer of earth in which plants grow",
+      "synonyms": [
+        "earth",
+        "ground",
+        "dirt"
+      ],
+      "de": "der Boden"
+    },
+    "ornithologists": {
+      "lemma": "ornithologist",
+      "pos": "noun",
+      "definition": "a scientist who studies birds",
+      "synonyms": [
+        "bird scientist",
+        "bird expert"
+      ],
+      "de": "der Ornithologe, die Ornithologin"
+    },
+    "accept": {
+      "lemma": "accept",
+      "pos": "verb",
+      "definition": "to believe that something is true",
+      "synonyms": [
+        "believe",
+        "endorse",
+        "agree with"
+      ],
+      "de": "annehmen, akzeptieren"
+    },
+    "structural": {
+      "lemma": "structural",
+      "pos": "adjective",
+      "definition": "relating to how something is built and holds together; here, the name of a hypothesis about shell strength",
+      "synonyms": [
+        "physical",
+        "mechanical",
+        "load-bearing"
+      ],
+      "de": "strukturell"
+    },
+    "hypothesis": {
+      "lemma": "hypothesis",
+      "pos": "noun",
+      "definition": "a proposed explanation that has yet to be proven",
+      "synonyms": [
+        "theory",
+        "proposal",
+        "conjecture"
+      ],
+      "de": "die Hypothese"
+    },
+    "protoporphyrin": {
+      "lemma": "protoporphyrin",
+      "pos": "noun",
+      "definition": "a reddish-brown pigment that forms the brown spots on many birds' eggs",
+      "synonyms": [
+        "egg pigment"
+      ],
+      "de": "das Protoporphyrin"
+    },
+    "reddish-brown": {
+      "lemma": "reddish-brown",
+      "pos": "adjective",
+      "definition": "brown with a red tinge",
+      "synonyms": [
+        "rust-colored",
+        "russet",
+        "auburn"
+      ],
+      "de": "rotbraun"
+    },
+    "pigment": {
+      "lemma": "pigment",
+      "pos": "noun",
+      "definition": "a substance that gives color",
+      "synonyms": [
+        "colorant",
+        "coloring",
+        "dye"
+      ],
+      "de": "das Pigment, der Farbstoff"
+    },
+    "deposited": {
+      "lemma": "deposit",
+      "pos": "verb",
+      "definition": "to lay down or leave a substance somewhere",
+      "synonyms": [
+        "lay down",
+        "place",
+        "leave"
+      ],
+      "de": "ablagern, einlagern"
+    },
+    "shell": {
+      "lemma": "shell",
+      "pos": "noun",
+      "definition": "the hard outer covering of an egg",
+      "synonyms": [
+        "eggshell",
+        "casing",
+        "covering"
+      ],
+      "de": "die Schale"
+    },
+    "thinnest": {
+      "lemma": "thin",
+      "pos": "adjective",
+      "definition": "having little distance between its two surfaces",
+      "synonyms": [
+        "narrow",
+        "slender",
+        "fine"
+      ],
+      "de": "dünn"
+    },
+    "thought": {
+      "lemma": "think",
+      "pos": "verb",
+      "definition": "to believe or suppose (\"is thought to\")",
+      "synonyms": [
+        "believe",
+        "suppose",
+        "consider"
+      ],
+      "de": "denken, annehmen"
+    },
+    "stiffen": {
+      "lemma": "stiffen",
+      "pos": "verb",
+      "definition": "to make firmer and harder to bend or break",
+      "synonyms": [
+        "strengthen",
+        "harden",
+        "reinforce"
+      ],
+      "de": "versteifen, verstärken"
+    },
+    "eggs": {
+      "lemma": "egg",
+      "pos": "noun",
+      "definition": "the oval object, with a shell, that a bird lays and from which a chick hatches",
+      "synonyms": [
+        "ovum"
+      ],
+      "de": "das Ei"
+    },
+    "calcium": {
+      "lemma": "calcium",
+      "pos": "noun",
+      "definition": "a chemical element in bones, shells and chalk",
+      "synonyms": [
+        "lime",
+        "mineral"
+      ],
+      "de": "das Kalzium"
+    },
+    "needed": {
+      "lemma": "need",
+      "pos": "verb",
+      "definition": "to require",
+      "synonyms": [
+        "require",
+        "call for",
+        "want"
+      ],
+      "de": "benötigen, brauchen"
+    },
+    "build": {
+      "lemma": "build",
+      "pos": "verb",
+      "definition": "to make something by putting material together",
+      "synonyms": [
+        "construct",
+        "form",
+        "make"
+      ],
+      "de": "bauen, aufbauen"
+    },
+    "thick": {
+      "lemma": "thick",
+      "pos": "adjective",
+      "definition": "having a large distance between its two surfaces",
+      "synonyms": [
+        "solid",
+        "heavy",
+        "sturdy"
+      ],
+      "de": "dick"
+    },
+    "shells": {
+      "lemma": "shell",
+      "pos": "noun",
+      "definition": "the hard outer covering of an egg or a snail",
+      "synonyms": [
+        "casing",
+        "covering",
+        "husk"
+      ],
+      "de": "die Schale, das Gehäuse"
+    },
+    "scarce": {
+      "lemma": "scarce",
+      "pos": "adjective",
+      "definition": "in short supply",
+      "synonyms": [
+        "lacking",
+        "rare",
+        "insufficient"
+      ],
+      "de": "knapp, selten"
+    },
+    "surveying": {
+      "lemma": "survey",
+      "pos": "verb",
+      "definition": "to examine and record many examples in an area",
+      "synonyms": [
+        "examine",
+        "inspect",
+        "study"
+      ],
+      "de": "untersuchen, erfassen"
+    },
+    "great": {
+      "lemma": "great tit",
+      "pos": "noun",
+      "definition": "in \"great tit\": a common European songbird with a black head and yellow breast",
+      "synonyms": [
+        "Parus major"
+      ],
+      "de": "die Kohlmeise"
+    },
+    "tit": {
+      "lemma": "great tit",
+      "pos": "noun",
+      "definition": "in \"great tit\": a common European songbird with a black head and yellow breast",
+      "synonyms": [
+        "Parus major"
+      ],
+      "de": "die Kohlmeise"
+    },
+    "nests": {
+      "lemma": "nest",
+      "pos": "noun",
+      "definition": "a structure a bird builds to lay its eggs in",
+      "synonyms": [
+        "roost",
+        "brood site"
+      ],
+      "de": "das Nest"
+    },
+    "forty": {
+      "lemma": "forty",
+      "pos": "number",
+      "definition": "the number 40",
+      "synonyms": [
+        "40",
+        "two score"
+      ],
+      "de": "vierzig"
+    },
+    "woodland": {
+      "lemma": "woodland",
+      "pos": "noun",
+      "definition": "land covered with trees",
+      "synonyms": [
+        "forest",
+        "woods",
+        "timberland"
+      ],
+      "de": "der Wald, das Waldgebiet"
+    },
+    "sites": {
+      "lemma": "site",
+      "pos": "noun",
+      "definition": "a place where something is located or studied",
+      "synonyms": [
+        "location",
+        "place",
+        "spot"
+      ],
+      "de": "der Standort, die Fundstelle"
+    },
+    "netherlands": {
+      "lemma": "Netherlands",
+      "pos": "proper noun",
+      "definition": "a country in northwestern Europe",
+      "synonyms": [],
+      "de": "die Niederlande"
+    },
+    "ecologist": {
+      "lemma": "ecologist",
+      "pos": "noun",
+      "definition": "a scientist who studies living things and their environment",
+      "synonyms": [
+        "environmental scientist",
+        "biologist"
+      ],
+      "de": "der Ökologe, die Ökologin"
+    },
+    "marijke": {
+      "lemma": "Marijke",
+      "pos": "proper noun",
+      "definition": "first name of the ecologist Marijke Hoeve (an invented scientist)",
+      "synonyms": [],
+      "de": "Marijke"
+    },
+    "hoeve": {
+      "lemma": "Hoeve",
+      "pos": "proper noun",
+      "definition": "Marijke Hoeve, the ecologist who led the study (an invented scientist)",
+      "synonyms": [],
+      "de": "Hoeve"
+    },
+    "colleagues": {
+      "lemma": "colleague",
+      "pos": "noun",
+      "definition": "a person you work with",
+      "synonyms": [
+        "coworker",
+        "associate",
+        "collaborator"
+      ],
+      "de": "der Kollege, die Kollegin"
+    },
+    "confirmed": {
+      "lemma": "confirm",
+      "pos": "verb",
+      "definition": "to show that something is true",
+      "synonyms": [
+        "verify",
+        "establish",
+        "corroborate"
+      ],
+      "de": "bestätigen"
+    },
+    "speckling": {
+      "lemma": "speckling",
+      "pos": "noun",
+      "definition": "a pattern of small spots",
+      "synonyms": [
+        "spotting",
+        "flecking",
+        "mottling"
+      ],
+      "de": "die Sprenkelung"
+    },
+    "densest": {
+      "lemma": "dense",
+      "pos": "adjective",
+      "definition": "closely packed; with many spots close together",
+      "synonyms": [
+        "thick",
+        "heavy",
+        "concentrated"
+      ],
+      "de": "dicht"
+    },
+    "soil": {
+      "lemma": "soil",
+      "pos": "noun",
+      "definition": "the top layer of earth in which plants grow",
+      "synonyms": [
+        "earth",
+        "ground",
+        "dirt"
+      ],
+      "de": "der Boden"
+    },
+    "lowest": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "small in amount",
+      "synonyms": [
+        "little",
+        "meager",
+        "scant"
+      ],
+      "de": "niedrig"
+    },
+    "twenty": {
+      "lemma": "twenty",
+      "pos": "number",
+      "definition": "the number 20",
+      "synonyms": [
+        "20",
+        "a score"
+      ],
+      "de": "zwanzig"
+    },
+    "team": {
+      "lemma": "team",
+      "pos": "noun",
+      "definition": "a group working together",
+      "synonyms": [
+        "group",
+        "crew",
+        "unit"
+      ],
+      "de": "das Team"
+    },
+    "scattered": {
+      "lemma": "scatter",
+      "pos": "verb",
+      "definition": "to throw or spread over an area",
+      "synonyms": [
+        "spread",
+        "strew",
+        "sprinkle"
+      ],
+      "de": "verstreuen"
+    },
+    "calcium-rich": {
+      "lemma": "calcium-rich",
+      "pos": "adjective",
+      "definition": "containing a lot of calcium",
+      "synonyms": [
+        "high-calcium",
+        "lime-rich"
+      ],
+      "de": "kalziumreich"
+    },
+    "snail": {
+      "lemma": "snail",
+      "pos": "noun",
+      "definition": "a small slow animal with a coiled shell",
+      "synonyms": [
+        "gastropod",
+        "mollusk"
+      ],
+      "de": "die Schnecke"
+    },
+    "favored": {
+      "lemma": "favored",
+      "pos": "adjective",
+      "definition": "preferred; liked best",
+      "synonyms": [
+        "preferred",
+        "favorite",
+        "chosen"
+      ],
+      "de": "bevorzugt, Lieblings-"
+    },
+    "food": {
+      "lemma": "food",
+      "pos": "noun",
+      "definition": "what animals eat",
+      "synonyms": [
+        "nourishment",
+        "diet",
+        "fare"
+      ],
+      "de": "die Nahrung, das Futter"
+    },
+    "laying": {
+      "lemma": "lay",
+      "pos": "verb",
+      "definition": "of a bird: to produce eggs",
+      "synonyms": [
+        "produce",
+        "deposit"
+      ],
+      "de": "legen"
+    },
+    "females": {
+      "lemma": "female",
+      "pos": "noun",
+      "definition": "a female animal",
+      "synonyms": [
+        "hen",
+        "she"
+      ],
+      "de": "das Weibchen"
+    },
+    "breeding": {
+      "lemma": "breeding",
+      "pos": "noun",
+      "definition": "mating and raising young",
+      "synonyms": [
+        "reproduction",
+        "nesting"
+      ],
+      "de": "die Brut, die Fortpflanzung"
+    },
+    "seasons": {
+      "lemma": "season",
+      "pos": "noun",
+      "definition": "a part of the year when something regularly happens",
+      "synonyms": [
+        "period",
+        "time",
+        "spell"
+      ],
+      "de": "die Saison, die Zeit"
+    },
+    "grown": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to become gradually",
+      "synonyms": [
+        "become",
+        "turn",
+        "get"
+      ],
+      "de": "werden, wachsen"
+    },
+    "measurably": {
+      "lemma": "measurably",
+      "pos": "adverb",
+      "definition": "by an amount large enough to be measured",
+      "synonyms": [
+        "noticeably",
+        "detectably",
+        "perceptibly"
+      ],
+      "de": "messbar"
+    },
+    "thicker": {
+      "lemma": "thick",
+      "pos": "adjective",
+      "definition": "having a larger distance between the two surfaces",
+      "synonyms": [
+        "heavier",
+        "sturdier",
+        "more solid"
+      ],
+      "de": "dicker"
+    },
+    "declined": {
+      "lemma": "decline",
+      "pos": "verb",
+      "definition": "to become less",
+      "synonyms": [
+        "decrease",
+        "diminish",
+        "fall"
+      ],
+      "de": "abnehmen, zurückgehen"
+    },
+    "supplemented": {
+      "lemma": "supplement",
+      "pos": "verb",
+      "definition": "to add something extra to make up for a lack",
+      "synonyms": [
+        "enrich",
+        "augment",
+        "boost"
+      ],
+      "de": "ergänzen, anreichern"
+    },
+    "sparse": {
+      "lemma": "sparse",
+      "pos": "adjective",
+      "definition": "thin and scattered; not dense",
+      "synonyms": [
+        "thin",
+        "scanty",
+        "meager"
+      ],
+      "de": "spärlich, licht"
+    },
+    "canopy": {
+      "lemma": "canopy",
+      "pos": "noun",
+      "definition": "the upper layer of leaves and branches in a forest",
+      "synonyms": [
+        "treetops",
+        "foliage",
+        "crown"
+      ],
+      "de": "das Kronendach"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to cause to be in a certain state",
+      "synonyms": [
+        "cause",
+        "make",
+        "render"
+      ],
+      "de": "lassen"
+    },
+    "exposed": {
+      "lemma": "exposed",
+      "pos": "adjective",
+      "definition": "open to and unprotected from something",
+      "synonyms": [
+        "unprotected",
+        "open",
+        "vulnerable"
+      ],
+      "de": "ausgesetzt"
+    },
+    "strong": {
+      "lemma": "strong",
+      "pos": "adjective",
+      "definition": "intense",
+      "synonyms": [
+        "intense",
+        "powerful",
+        "bright"
+      ],
+      "de": "stark"
+    },
+    "sunlight": {
+      "lemma": "sunlight",
+      "pos": "noun",
+      "definition": "light from the sun",
+      "synonyms": [
+        "sunshine",
+        "daylight"
+      ],
+      "de": "das Sonnenlicht"
+    },
+    "elsewhere": {
+      "lemma": "elsewhere",
+      "pos": "adverb",
+      "definition": "in other places",
+      "synonyms": [
+        "in other places",
+        "somewhere else"
+      ],
+      "de": "anderswo"
+    },
+    "unchanged": {
+      "lemma": "unchanged",
+      "pos": "adjective",
+      "definition": "not changed; the same as before",
+      "synonyms": [
+        "unaltered",
+        "the same",
+        "constant"
+      ],
+      "de": "unverändert"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly"
+      ],
+      "de": "am besten"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to express something clearly in words",
+      "synonyms": [
+        "express",
+        "declare",
+        "say"
+      ],
+      "de": "darlegen, angeben"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or point being expressed",
+      "synonyms": [
+        "point",
+        "concept",
+        "message"
+      ],
+      "de": "die Idee, der Gedanke"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "excerpt",
+        "writing"
+      ],
+      "de": "der Text"
+    },
+    "findings": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "result",
+        "discovery",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to indicate that something is probably true",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen"
+    },
+    "exposure": {
+      "lemma": "exposure",
+      "pos": "noun",
+      "definition": "the state of being open to something such as light",
+      "synonyms": [
+        "subjection",
+        "openness"
+      ],
+      "de": "die Aussetzung, die Exposition"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "what a study finds",
+      "synonyms": [
+        "finding",
+        "outcome",
+        "data"
+      ],
+      "de": "das Ergebnis"
+    },
+    "marked": {
+      "lemma": "marked",
+      "pos": "adjective",
+      "definition": "covered with marks or spots",
+      "synonyms": [
+        "spotted",
+        "patterned",
+        "flecked"
+      ],
+      "de": "gezeichnet, markiert"
+    },
+    "scarcity": {
+      "lemma": "scarcity",
+      "pos": "noun",
+      "definition": "a shortage; the state of being scarce",
+      "synonyms": [
+        "shortage",
+        "lack",
+        "dearth"
+      ],
+      "de": "der Mangel, die Knappheit"
+    },
+    "chiefly": {
+      "lemma": "chiefly",
+      "pos": "adverb",
+      "definition": "mainly; above all",
+      "synonyms": [
+        "mainly",
+        "mostly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "determines": {
+      "lemma": "determine",
+      "pos": "verb",
+      "definition": "to control or decide the result of something",
+      "synonyms": [
+        "control",
+        "decide",
+        "govern"
+      ],
+      "de": "bestimmen"
+    },
+    "providing": {
+      "lemma": "provide",
+      "pos": "verb",
+      "definition": "to supply something",
+      "synonyms": [
+        "supply",
+        "give",
+        "furnish"
+      ],
+      "de": "bereitstellen, liefern"
+    },
+    "seems": {
+      "lemma": "seem",
+      "pos": "verb",
+      "definition": "to appear to be the case",
+      "synonyms": [
+        "appear",
+        "look",
+        "come across"
+      ],
+      "de": "scheinen"
+    },
+    "enabled": {
+      "lemma": "enable",
+      "pos": "verb",
+      "definition": "to make someone able to do something",
+      "synonyms": [
+        "allow",
+        "permit",
+        "empower"
+      ],
+      "de": "ermöglichen"
+    },
+    "produce": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to make or create",
+      "synonyms": [
+        "make",
+        "create",
+        "form"
+      ],
+      "de": "erzeugen, hervorbringen"
+    },
+    "tend": {
+      "lemma": "tend",
+      "pos": "verb",
+      "definition": "in \"tend to\": to be likely to; to lean toward",
+      "synonyms": [
+        "incline",
+        "be apt",
+        "lean"
+      ],
+      "de": "neigen, tendieren"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to give evidence for a claim",
+      "synonyms": [
+        "back",
+        "bear out",
+        "corroborate"
+      ],
+      "de": "stützen, bestätigen"
+    },
+    "appears": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to seem",
+      "synonyms": [
+        "seem",
+        "look",
+        "come across"
+      ],
+      "de": "scheinen"
+    },
+    "supplied": {
+      "lemma": "supply",
+      "pos": "verb",
+      "definition": "to provide something that is needed",
+      "synonyms": [
+        "provide",
+        "give",
+        "furnish"
+      ],
+      "de": "liefern, bereitstellen"
+    },
+    "linked": {
+      "lemma": "link",
+      "pos": "verb",
+      "definition": "to connect",
+      "synonyms": [
+        "connect",
+        "tie",
+        "associate"
+      ],
+      "de": "verknüpfen, verbinden"
+    },
+    "indicate": {
+      "lemma": "indicate",
+      "pos": "verb",
+      "definition": "to show or point to",
+      "synonyms": [
+        "show",
+        "reveal",
+        "suggest"
+      ],
+      "de": "zeigen, darauf hinweisen"
+    },
+    "alone": {
+      "lemma": "alone",
+      "pos": "adverb",
+      "definition": "without anything else; only",
+      "synonyms": [
+        "only",
+        "by itself",
+        "solely"
+      ],
+      "de": "allein"
+    },
+    "account": {
+      "lemma": "account for",
+      "pos": "verb",
+      "definition": "in \"account for\": to explain",
+      "synonyms": [
+        "explain",
+        "justify",
+        "answer for"
+      ],
+      "de": "erklären"
+    }
+  }
+}

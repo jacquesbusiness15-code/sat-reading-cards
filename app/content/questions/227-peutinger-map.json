@@ -1,0 +1,906 @@
+{
+  "id": "q-peutinger-map",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "The Tabula Peutingeriana is a medieval parchment copy, made around 1200, of an ancient Roman map of the empire's road network."
+    },
+    {
+      "kind": "note",
+      "text": "The map is about 6.7 meters long but only 34 centimeters tall, so lands and seas are stretched sideways and squeezed vertically."
+    },
+    {
+      "kind": "note",
+      "text": "Historian Anneliese Kroll argues that its shape reflects a scroll format meant to be carried and consulted by travelers on the road. She dates the lost Roman original to the fourth century CE."
+    },
+    {
+      "kind": "note",
+      "text": "Historian Dario Menegatti argues that it was designed for display, perhaps on a palace wall, to celebrate the reach of Roman power. He dates the original to the first century CE."
+    },
+    {
+      "kind": "note",
+      "text": "Both historians agree that the mapmakers cared more about the order of stopping places and the distances between them than about accurate coastlines."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to emphasize how Kroll's and Menegatti's views of the map's purpose differ. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Kroll and Menegatti both hold that the mapmakers cared more about the order of stopping places and the distances between them than about accurate coastlines.",
+    "B": "Kroll dates the lost Roman original of the map to the fourth century CE, whereas Menegatti places it three centuries earlier, in the first century CE.",
+    "C": "According to Kroll, the map's long, narrow shape reflects a scroll format that was meant to be carried and consulted by travelers on the road.",
+    "D": "While Kroll believes the map was made to be carried and consulted on the road, Menegatti believes it was made for display, perhaps on a palace wall."
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "The goal is narrow: a difference, and specifically a difference about the map's purpose. D sets Kroll's view (a scroll for travelers to consult on the road) against Menegatti's (an object made for display), which is exactly that.",
+  "why": {
+    "A": "Accurate, but it gives the point on which the two historians agree, not how they differ.",
+    "B": "The strongest trap: it does emphasize a difference between the two historians, but a difference in dating, not in their views of the map's purpose.",
+    "C": "It gives Kroll's view of the map's purpose but leaves out Menegatti's, so no difference is shown."
+  },
+  "glossary": {
+    "tabula": {
+      "lemma": "Tabula Peutingeriana",
+      "pos": "proper noun",
+      "definition": "(Latin \"Peutinger table\") the name of a famous Roman road map known from a medieval copy",
+      "synonyms": [],
+      "de": "Tabula Peutingeriana (die Peutingersche Tafel)"
+    },
+    "peutingeriana": {
+      "lemma": "Tabula Peutingeriana",
+      "pos": "proper noun",
+      "definition": "part of the map's name, after Konrad Peutinger, a German scholar who once owned it",
+      "synonyms": [],
+      "de": "Peutingeriana"
+    },
+    "medieval": {
+      "lemma": "medieval",
+      "pos": "adjective",
+      "definition": "from the Middle Ages (about 500 to 1500)",
+      "synonyms": [
+        "of the Middle Ages",
+        "Gothic"
+      ],
+      "de": "mittelalterlich"
+    },
+    "parchment": {
+      "lemma": "parchment",
+      "pos": "noun",
+      "definition": "animal skin prepared as a material to write or draw on",
+      "synonyms": [
+        "vellum",
+        "skin"
+      ],
+      "de": "das Pergament"
+    },
+    "copy": {
+      "lemma": "copy",
+      "pos": "noun",
+      "definition": "a thing made to be the same as another",
+      "synonyms": [
+        "reproduction",
+        "duplicate",
+        "replica"
+      ],
+      "de": "die Kopie, die Abschrift"
+    },
+    "ancient": {
+      "lemma": "ancient",
+      "pos": "adjective",
+      "definition": "from a very long time ago, especially before the Middle Ages",
+      "synonyms": [
+        "antique",
+        "classical",
+        "age-old"
+      ],
+      "de": "antik, alt"
+    },
+    "roman": {
+      "lemma": "Roman",
+      "pos": "adjective",
+      "definition": "of ancient Rome and its empire",
+      "synonyms": [
+        "Latin",
+        "imperial"
+      ],
+      "de": "römisch"
+    },
+    "map": {
+      "lemma": "map",
+      "pos": "noun",
+      "definition": "a drawing of an area showing places, roads and coasts",
+      "synonyms": [
+        "chart",
+        "plan"
+      ],
+      "de": "die Karte, die Landkarte"
+    },
+    "empire": {
+      "lemma": "empire",
+      "pos": "noun",
+      "definition": "a group of lands ruled by one state or emperor",
+      "synonyms": [
+        "realm",
+        "dominion"
+      ],
+      "de": "das Reich, das Imperium"
+    },
+    "road": {
+      "lemma": "road",
+      "pos": "noun",
+      "definition": "a way built for travel between places",
+      "synonyms": [
+        "route",
+        "highway",
+        "way"
+      ],
+      "de": "die Straße"
+    },
+    "network": {
+      "lemma": "network",
+      "pos": "noun",
+      "definition": "a system of connected lines, such as roads",
+      "synonyms": [
+        "system",
+        "web",
+        "grid"
+      ],
+      "de": "das Netz"
+    },
+    "meters": {
+      "lemma": "meter",
+      "pos": "noun",
+      "definition": "a unit of length equal to 100 centimeters",
+      "synonyms": [
+        "metres",
+        "m"
+      ],
+      "de": "der Meter"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adjective",
+      "definition": "measuring a great distance from one end to the other; here, measuring a stated length",
+      "synonyms": [
+        "lengthy",
+        "extended"
+      ],
+      "de": "lang"
+    },
+    "centimeters": {
+      "lemma": "centimeter",
+      "pos": "noun",
+      "definition": "a unit of length; 100 centimeters make one meter",
+      "synonyms": [
+        "centimetres",
+        "cm"
+      ],
+      "de": "der Zentimeter"
+    },
+    "tall": {
+      "lemma": "tall",
+      "pos": "adjective",
+      "definition": "measuring a stated height from bottom to top",
+      "synonyms": [
+        "high",
+        "in height"
+      ],
+      "de": "hoch"
+    },
+    "lands": {
+      "lemma": "land",
+      "pos": "noun",
+      "definition": "areas of ground, as opposed to sea",
+      "synonyms": [
+        "territories",
+        "countries",
+        "terrain"
+      ],
+      "de": "das Land"
+    },
+    "seas": {
+      "lemma": "sea",
+      "pos": "noun",
+      "definition": "large areas of salt water",
+      "synonyms": [
+        "oceans",
+        "waters"
+      ],
+      "de": "das Meer, die See"
+    },
+    "stretched": {
+      "lemma": "stretch",
+      "pos": "verb",
+      "definition": "to make something longer or wider than it really is",
+      "synonyms": [
+        "elongated",
+        "extended",
+        "drawn out"
+      ],
+      "de": "strecken, dehnen"
+    },
+    "sideways": {
+      "lemma": "sideways",
+      "pos": "adverb",
+      "definition": "toward the side; from left to right",
+      "synonyms": [
+        "horizontally",
+        "laterally"
+      ],
+      "de": "seitwärts, in die Breite"
+    },
+    "squeezed": {
+      "lemma": "squeeze",
+      "pos": "verb",
+      "definition": "to press something into a smaller space",
+      "synonyms": [
+        "compressed",
+        "squashed",
+        "flattened"
+      ],
+      "de": "zusammendrücken, stauchen"
+    },
+    "vertically": {
+      "lemma": "vertically",
+      "pos": "adverb",
+      "definition": "in the up-and-down direction",
+      "synonyms": [
+        "upright",
+        "perpendicularly"
+      ],
+      "de": "senkrecht, in der Höhe"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies history",
+      "synonyms": [
+        "scholar of the past",
+        "chronicler"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "anneliese": {
+      "lemma": "Anneliese Kroll",
+      "pos": "proper noun",
+      "definition": "first name of a historian in the notes (an invented scholar)",
+      "synonyms": [],
+      "de": "Anneliese (Vorname)"
+    },
+    "kroll": {
+      "lemma": "Kroll",
+      "pos": "proper noun",
+      "definition": "family name of a historian in the notes",
+      "synonyms": [],
+      "de": "Kroll (Nachname)"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons for an opinion",
+      "synonyms": [
+        "contends",
+        "maintains",
+        "claims"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "shape": {
+      "lemma": "shape",
+      "pos": "noun",
+      "definition": "the outer form of something",
+      "synonyms": [
+        "form",
+        "outline",
+        "proportions"
+      ],
+      "de": "die Form"
+    },
+    "reflects": {
+      "lemma": "reflect",
+      "pos": "verb",
+      "definition": "to show or result from something",
+      "synonyms": [
+        "shows",
+        "reveals",
+        "expresses"
+      ],
+      "de": "widerspiegeln"
+    },
+    "scroll": {
+      "lemma": "scroll",
+      "pos": "noun",
+      "definition": "a long roll of paper or parchment for writing",
+      "synonyms": [
+        "roll",
+        "rolled document"
+      ],
+      "de": "die Schriftrolle"
+    },
+    "format": {
+      "lemma": "format",
+      "pos": "noun",
+      "definition": "the shape and size in which something is made",
+      "synonyms": [
+        "layout",
+        "form",
+        "design"
+      ],
+      "de": "das Format"
+    },
+    "meant": {
+      "lemma": "mean",
+      "pos": "verb",
+      "definition": "to intend for a purpose",
+      "synonyms": [
+        "intended",
+        "designed",
+        "made"
+      ],
+      "de": "vorgesehen, gedacht"
+    },
+    "carried": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to take something along with you",
+      "synonyms": [
+        "transported",
+        "borne",
+        "taken along"
+      ],
+      "de": "tragen, mitnehmen"
+    },
+    "consulted": {
+      "lemma": "consult",
+      "pos": "verb",
+      "definition": "to look at something for information",
+      "synonyms": [
+        "referred to",
+        "checked",
+        "looked at"
+      ],
+      "de": "konsultieren, nachschlagen"
+    },
+    "travelers": {
+      "lemma": "traveler",
+      "pos": "noun",
+      "definition": "a person who is on a journey",
+      "synonyms": [
+        "wayfarers",
+        "voyagers",
+        "journeyers"
+      ],
+      "de": "der Reisende"
+    },
+    "dario": {
+      "lemma": "Dario Menegatti",
+      "pos": "proper noun",
+      "definition": "first name of a historian in the notes (an invented scholar)",
+      "synonyms": [],
+      "de": "Dario (Vorname)"
+    },
+    "menegatti": {
+      "lemma": "Menegatti",
+      "pos": "proper noun",
+      "definition": "family name of a historian in the notes",
+      "synonyms": [],
+      "de": "Menegatti (Nachname)"
+    },
+    "designed": {
+      "lemma": "design",
+      "pos": "verb",
+      "definition": "to plan and make something for a particular purpose",
+      "synonyms": [
+        "intended",
+        "created",
+        "planned"
+      ],
+      "de": "entwerfen, bestimmen"
+    },
+    "display": {
+      "lemma": "display",
+      "pos": "noun",
+      "definition": "the act of showing something for people to look at",
+      "synonyms": [
+        "exhibition",
+        "show",
+        "showcase"
+      ],
+      "de": "die Ausstellung, das Zurschaustellen"
+    },
+    "palace": {
+      "lemma": "palace",
+      "pos": "noun",
+      "definition": "the large house of a ruler",
+      "synonyms": [
+        "royal residence",
+        "court"
+      ],
+      "de": "der Palast"
+    },
+    "wall": {
+      "lemma": "wall",
+      "pos": "noun",
+      "definition": "an upright side of a room or building",
+      "synonyms": [
+        "partition",
+        "surface"
+      ],
+      "de": "die Wand"
+    },
+    "celebrate": {
+      "lemma": "celebrate",
+      "pos": "verb",
+      "definition": "to praise and honor something publicly",
+      "synonyms": [
+        "honor",
+        "glorify",
+        "commemorate"
+      ],
+      "de": "feiern, verherrlichen"
+    },
+    "reach": {
+      "lemma": "reach",
+      "pos": "noun",
+      "definition": "the area or distance over which something has power",
+      "synonyms": [
+        "extent",
+        "range",
+        "scope"
+      ],
+      "de": "die Reichweite, die Ausdehnung"
+    },
+    "power": {
+      "lemma": "power",
+      "pos": "noun",
+      "definition": "control over people and lands",
+      "synonyms": [
+        "rule",
+        "authority",
+        "dominion"
+      ],
+      "de": "die Macht"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "people who study history",
+      "synonyms": [
+        "scholars",
+        "chroniclers"
+      ],
+      "de": "der Historiker"
+    },
+    "agree": {
+      "lemma": "agree",
+      "pos": "verb",
+      "definition": "to have the same opinion",
+      "synonyms": [
+        "concur",
+        "see eye to eye",
+        "accord"
+      ],
+      "de": "übereinstimmen, sich einig sein"
+    },
+    "mapmakers": {
+      "lemma": "mapmaker",
+      "pos": "noun",
+      "definition": "a person who draws maps",
+      "synonyms": [
+        "cartographers",
+        "map drawers"
+      ],
+      "de": "der Kartograf, der Kartenzeichner"
+    },
+    "cared": {
+      "lemma": "care",
+      "pos": "verb",
+      "definition": "to think something is important",
+      "synonyms": [
+        "minded",
+        "valued",
+        "attended"
+      ],
+      "de": "Wert legen auf, sich kümmern um"
+    },
+    "order": {
+      "lemma": "order",
+      "pos": "noun",
+      "definition": "the sequence in which things follow each other",
+      "synonyms": [
+        "sequence",
+        "succession",
+        "arrangement"
+      ],
+      "de": "die Reihenfolge"
+    },
+    "stopping": {
+      "lemma": "stop",
+      "pos": "verb",
+      "definition": "halting on a journey (\"stopping places\": places where travelers stop)",
+      "synonyms": [
+        "halting",
+        "resting"
+      ],
+      "de": "halten, anhalten"
+    },
+    "places": {
+      "lemma": "place",
+      "pos": "noun",
+      "definition": "particular points or areas",
+      "synonyms": [
+        "spots",
+        "locations",
+        "sites"
+      ],
+      "de": "der Ort"
+    },
+    "distances": {
+      "lemma": "distance",
+      "pos": "noun",
+      "definition": "the amount of space between two places",
+      "synonyms": [
+        "spans",
+        "lengths",
+        "intervals"
+      ],
+      "de": "die Entfernung"
+    },
+    "accurate": {
+      "lemma": "accurate",
+      "pos": "adjective",
+      "definition": "correct in every detail",
+      "synonyms": [
+        "exact",
+        "precise",
+        "correct"
+      ],
+      "de": "genau"
+    },
+    "coastlines": {
+      "lemma": "coastline",
+      "pos": "noun",
+      "definition": "the shape of the land along the sea",
+      "synonyms": [
+        "shores",
+        "coasts",
+        "seaboards"
+      ],
+      "de": "die Küstenlinie"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "written down",
+        "made",
+        "jotted down"
+      ],
+      "de": "(Notizen) machen, anfertigen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short piece of writing that helps you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "views": {
+      "lemma": "view",
+      "pos": "noun",
+      "definition": "an opinion or way of thinking about something",
+      "synonyms": [
+        "opinions",
+        "positions",
+        "interpretations"
+      ],
+      "de": "die Ansicht"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "hold": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to believe or maintain an opinion",
+      "synonyms": [
+        "maintain",
+        "believe",
+        "contend"
+      ],
+      "de": "der Ansicht sein, vertreten"
+    },
+    "differ": {
+      "lemma": "differ",
+      "pos": "verb",
+      "definition": "to disagree; to have different opinions",
+      "synonyms": [
+        "disagree",
+        "diverge",
+        "part ways"
+      ],
+      "de": "sich unterscheiden, uneinig sein"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or create",
+      "synonyms": [
+        "produced",
+        "created",
+        "drawn"
+      ],
+      "de": "herstellen, anfertigen"
+    },
+    "dates": {
+      "lemma": "date",
+      "pos": "verb",
+      "definition": "to say when something was made",
+      "synonyms": [
+        "assigns to",
+        "places in time",
+        "times"
+      ],
+      "de": "datieren"
+    },
+    "lost": {
+      "lemma": "lost",
+      "pos": "adjective",
+      "definition": "no longer existing or not able to be found",
+      "synonyms": [
+        "vanished",
+        "missing",
+        "destroyed"
+      ],
+      "de": "verloren"
+    },
+    "original": {
+      "lemma": "original",
+      "pos": "noun",
+      "definition": "the first version, from which copies were made",
+      "synonyms": [
+        "prototype",
+        "source",
+        "master copy"
+      ],
+      "de": "das Original"
+    },
+    "fourth": {
+      "lemma": "fourth",
+      "pos": "adjective",
+      "definition": "coming after the third",
+      "synonyms": [
+        "4th"
+      ],
+      "de": "vierte"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "ce": {
+      "lemma": "CE",
+      "pos": "abbreviation",
+      "definition": "Common Era: the years counted from year 1 (same as AD)",
+      "synonyms": [
+        "AD",
+        "Common Era"
+      ],
+      "de": "n. Chr. (unserer Zeitrechnung)"
+    },
+    "emphasize": {
+      "lemma": "emphasize",
+      "pos": "verb",
+      "definition": "to give special importance to something",
+      "synonyms": [
+        "stress",
+        "highlight",
+        "underline"
+      ],
+      "de": "betonen, hervorheben"
+    },
+    "purpose": {
+      "lemma": "purpose",
+      "pos": "noun",
+      "definition": "the reason something is made",
+      "synonyms": [
+        "aim",
+        "function",
+        "intention"
+      ],
+      "de": "der Zweck"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "in contrast to the fact that",
+      "synonyms": [
+        "while",
+        "but",
+        "on the other hand"
+      ],
+      "de": "wohingegen, während"
+    },
+    "centuries": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "periods of one hundred years",
+      "synonyms": [
+        "hundreds of years"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "earlier": {
+      "lemma": "early",
+      "pos": "adverb",
+      "definition": "at a time before (comparative)",
+      "synonyms": [
+        "before",
+        "sooner",
+        "previously"
+      ],
+      "de": "früher"
+    },
+    "according": {
+      "lemma": "according to",
+      "pos": "preposition",
+      "definition": "(in \"according to\") as stated by",
+      "synonyms": [
+        "as stated by",
+        "in the view of",
+        "per"
+      ],
+      "de": "laut, gemäß"
+    },
+    "narrow": {
+      "lemma": "narrow",
+      "pos": "adjective",
+      "definition": "small from top to bottom or side to side",
+      "synonyms": [
+        "thin",
+        "slim",
+        "slender"
+      ],
+      "de": "schmal"
+    },
+    "believes": {
+      "lemma": "believe",
+      "pos": "verb",
+      "definition": "to think that something is true",
+      "synonyms": [
+        "thinks",
+        "holds",
+        "maintains"
+      ],
+      "de": "glauben, meinen"
+    }
+  }
+}

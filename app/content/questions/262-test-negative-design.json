@@ -1,0 +1,1145 @@
+{
+  "id": "q-test-negative-design",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "blocks": [
+    {
+      "text": "Estimating how well a flu vaccine works from routine medical records is complicated by the fact that people who get vaccinated also tend to visit doctors more readily, which inflates their apparent share of diagnosed cases. The test-negative design sidesteps this problem: it includes only patients who sought care for similar respiratory symptoms, comparing those who tested positive for influenza with those who tested negative. [[Because both groups chose to see a doctor, any general tendency to seek care should be equally present in each.]] Epidemiologist Rosa Antunes has noted, however, that the design's logic holds only if vaccination does not itself change who seeks care once infected; a vaccine that turned would-be clinic visits into mild illnesses handled at home would remove vaccinated cases from the comparison and make the vaccine look more effective than it is."
+    }
+  ],
+  "question": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+  "choices": {
+    "A": "It describes the bias in routine records that the test-negative design was devised to overcome.",
+    "B": "It states an assumption of the design that Antunes argues is false for vaccines that make infections milder.",
+    "C": "It offers evidence that people who are vaccinated are no more likely than others to seek care when ill.",
+    "D": "It gives the rationale for the method's chief advantage, a rationale the text then shows to rest on a further condition."
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "The underlined sentence explains why the design works: since every patient in it chose to see a doctor, a general habit of seeking care is balanced across the two groups. Antunes does not dispute that; she adds that the logic \"holds only if\" something else is true, namely that vaccination does not itself change which infected people seek care. So the sentence supplies the reasoning behind the design's advantage, and the next sentence shows that this reasoning depends on an additional condition.",
+  "why": {
+    "A": "The bias (vaccinated people visit doctors more readily) is described in the first sentence. The underlined sentence explains why the design cancels that bias; it does not describe the bias itself.",
+    "B": "The strongest trap, because Antunes's point follows with \"however.\" But she leaves the underlined claim standing: a general tendency to seek care is still balanced. Her worry is a different assumption, that the vaccine does not change care-seeking among the infected, and she says such a vaccine \"would\" distort results, not that the assumption is false.",
+    "C": "Reuses the text's wording but misreads the sentence. It is reasoning about the design, not evidence about vaccinated people; in fact the first sentence says vaccinated people visit doctors more readily."
+  },
+  "glossary": {
+    "estimating": {
+      "de": "schätzen",
+      "definition": "to judge an amount roughly",
+      "lemma": "estimate",
+      "pos": "verb",
+      "synonyms": [
+        "calculate",
+        "reckon",
+        "gauge"
+      ]
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "effectively (in \"how well\": how effectively)",
+      "synonyms": [
+        "effectively",
+        "successfully",
+        "properly"
+      ],
+      "de": "gut"
+    },
+    "flu": {
+      "lemma": "flu",
+      "pos": "noun",
+      "definition": "influenza, an infectious illness of the airways",
+      "synonyms": [
+        "influenza",
+        "grippe"
+      ],
+      "de": "die Grippe"
+    },
+    "vaccine": {
+      "de": "der Impfstoff",
+      "definition": "a substance given to train the body to resist a disease",
+      "lemma": "vaccine",
+      "pos": "noun",
+      "synonyms": [
+        "inoculation",
+        "immunization",
+        "shot"
+      ]
+    },
+    "works": {
+      "lemma": "work",
+      "pos": "verb",
+      "definition": "to have the intended effect",
+      "synonyms": [
+        "functions",
+        "succeeds",
+        "is effective"
+      ],
+      "de": "wirkt, funktioniert"
+    },
+    "routine": {
+      "de": "gewöhnlich, routinemäßig",
+      "definition": "ordinary and regular",
+      "lemma": "routine",
+      "pos": "adjective",
+      "synonyms": [
+        "regular",
+        "normal",
+        "everyday"
+      ]
+    },
+    "medical": {
+      "lemma": "medical",
+      "pos": "adjective",
+      "definition": "relating to medicine and the treatment of illness",
+      "synonyms": [
+        "clinical",
+        "health",
+        "healthcare"
+      ],
+      "de": "medizinisch, ärztlich"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "a written account kept of facts or events",
+      "synonyms": [
+        "files",
+        "documents",
+        "registers"
+      ],
+      "de": "die Akte, die Aufzeichnung"
+    },
+    "complicated": {
+      "de": "kompliziert, vielschichtig",
+      "definition": "made of many parts; not simple",
+      "lemma": "complicated",
+      "pos": "adjective",
+      "synonyms": [
+        "complex",
+        "intricate",
+        "involved"
+      ]
+    },
+    "fact": {
+      "de": "die Tatsache; tatsächlich (in fact)",
+      "definition": "something that is true; \"in fact\" means actually",
+      "lemma": "fact",
+      "pos": "noun",
+      "synonyms": [
+        "truth",
+        "reality",
+        "actuality"
+      ]
+    },
+    "people": {
+      "de": "die Menschen, die Leute",
+      "definition": "persons; human beings",
+      "lemma": "people",
+      "pos": "noun",
+      "synonyms": [
+        "persons",
+        "inhabitants",
+        "population"
+      ]
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "definition": "to receive (in \"get vaccinated\": to be vaccinated)",
+      "synonyms": [
+        "receive",
+        "obtain",
+        "undergo"
+      ],
+      "de": "bekommen, sich (impfen) lassen"
+    },
+    "vaccinated": {
+      "lemma": "vaccinate",
+      "pos": "verb",
+      "definition": "given a vaccine to protect against a disease",
+      "synonyms": [
+        "immunized",
+        "inoculated",
+        "jabbed"
+      ],
+      "de": "geimpft"
+    },
+    "tend": {
+      "de": "dazu neigen, tendieren",
+      "definition": "to usually behave in a certain way",
+      "lemma": "tend",
+      "pos": "verb",
+      "synonyms": [
+        "be inclined",
+        "be likely",
+        "lean"
+      ]
+    },
+    "visit": {
+      "de": "besuchen, aufsuchen",
+      "definition": "to go to a place for a short time",
+      "lemma": "visit",
+      "pos": "verb",
+      "synonyms": [
+        "go to",
+        "attend",
+        "stop by"
+      ]
+    },
+    "doctors": {
+      "de": "der Arzt",
+      "definition": "people trained in medicine",
+      "lemma": "doctor",
+      "pos": "noun",
+      "synonyms": [
+        "physicians",
+        "medical practitioners"
+      ]
+    },
+    "readily": {
+      "de": "bereitwillig, leicht",
+      "definition": "easily; without difficulty",
+      "lemma": "readily",
+      "pos": "adverb",
+      "synonyms": [
+        "easily",
+        "freely",
+        "quickly"
+      ]
+    },
+    "inflates": {
+      "lemma": "inflate",
+      "pos": "verb",
+      "definition": "to make something larger than it really is",
+      "synonyms": [
+        "exaggerates",
+        "boosts",
+        "overstates"
+      ],
+      "de": "aufbläht, übertreibt"
+    },
+    "apparent": {
+      "de": "offensichtlich, scheinbar",
+      "definition": "seeming to be real or true",
+      "lemma": "apparent",
+      "pos": "adjective",
+      "synonyms": [
+        "seeming",
+        "evident",
+        "visible"
+      ]
+    },
+    "share": {
+      "de": "der Anteil",
+      "definition": "a part of something that is divided among several people",
+      "lemma": "share",
+      "pos": "noun",
+      "synonyms": [
+        "portion",
+        "part",
+        "cut"
+      ]
+    },
+    "diagnosed": {
+      "lemma": "diagnose",
+      "pos": "verb",
+      "definition": "identified by a doctor as having a disease",
+      "synonyms": [
+        "identified",
+        "detected",
+        "confirmed"
+      ],
+      "de": "diagnostiziert"
+    },
+    "cases": {
+      "lemma": "case",
+      "pos": "noun",
+      "definition": "an instance of a disease in a person",
+      "synonyms": [
+        "instances",
+        "infections",
+        "patients"
+      ],
+      "de": "der (Krankheits-)Fall"
+    },
+    "test-negative": {
+      "lemma": "test-negative",
+      "pos": "adjective",
+      "definition": "in \"test-negative design\": a study comparing patients who test positive with those who test negative",
+      "synonyms": [
+        "control-by-test",
+        "negative-control"
+      ],
+      "de": "Test-negativ- (Studiendesign)"
+    },
+    "design": {
+      "lemma": "design",
+      "pos": "noun",
+      "definition": "the plan for how a study is set up",
+      "synonyms": [
+        "plan",
+        "method",
+        "setup",
+        "framework"
+      ],
+      "de": "das Studiendesign"
+    },
+    "sidesteps": {
+      "lemma": "sidestep",
+      "pos": "verb",
+      "definition": "to avoid a problem rather than face it",
+      "synonyms": [
+        "avoids",
+        "bypasses",
+        "evades"
+      ],
+      "de": "umgeht"
+    },
+    "problem": {
+      "de": "das Problem",
+      "definition": "a difficulty that has to be solved",
+      "lemma": "problem",
+      "pos": "noun",
+      "synonyms": [
+        "difficulty",
+        "obstacle",
+        "challenge"
+      ]
+    },
+    "includes": {
+      "lemma": "include",
+      "pos": "verb",
+      "definition": "to take in as part of a group",
+      "synonyms": [
+        "admits",
+        "contains",
+        "takes in"
+      ],
+      "de": "einschließt, aufnimmt"
+    },
+    "patients": {
+      "de": "die Patienten",
+      "definition": "a person who receives medical care",
+      "lemma": "patient",
+      "pos": "noun",
+      "synonyms": [
+        "sick people",
+        "cases"
+      ]
+    },
+    "sought": {
+      "lemma": "seek",
+      "pos": "verb",
+      "definition": "to try to get (in \"sought care\": went to a doctor)",
+      "synonyms": [
+        "looked for",
+        "requested",
+        "pursued"
+      ],
+      "de": "suchten, nahmen in Anspruch"
+    },
+    "care": {
+      "lemma": "care",
+      "pos": "noun",
+      "definition": "medical treatment and attention",
+      "synonyms": [
+        "treatment",
+        "medical attention",
+        "help"
+      ],
+      "de": "die (ärztliche) Versorgung"
+    },
+    "similar": {
+      "de": "ähnlich",
+      "definition": "almost the same but not exactly",
+      "lemma": "similar",
+      "pos": "adjective",
+      "synonyms": [
+        "alike",
+        "comparable",
+        "close"
+      ]
+    },
+    "respiratory": {
+      "lemma": "respiratory",
+      "pos": "adjective",
+      "definition": "relating to breathing and the airways",
+      "synonyms": [
+        "breathing",
+        "pulmonary",
+        "airway"
+      ],
+      "de": "Atemwegs-, respiratorisch"
+    },
+    "symptoms": {
+      "lemma": "symptom",
+      "pos": "noun",
+      "definition": "a sign of an illness felt or seen in the body",
+      "synonyms": [
+        "signs",
+        "indications",
+        "complaints"
+      ],
+      "de": "das Symptom"
+    },
+    "comparing": {
+      "de": "vergleichen",
+      "definition": "to show how things are alike or different",
+      "lemma": "compare",
+      "pos": "verb",
+      "synonyms": [
+        "contrasting",
+        "measuring",
+        "setting against"
+      ]
+    },
+    "tested": {
+      "lemma": "test",
+      "pos": "verb",
+      "definition": "examined for a disease (in \"tested positive/negative\")",
+      "synonyms": [
+        "screened",
+        "examined",
+        "checked"
+      ],
+      "de": "getestet werden"
+    },
+    "positive": {
+      "lemma": "positive",
+      "pos": "adjective",
+      "definition": "showing that a disease is present",
+      "synonyms": [
+        "affirmative",
+        "confirmed",
+        "infected"
+      ],
+      "de": "positiv"
+    },
+    "influenza": {
+      "de": "die Grippe, die Influenza",
+      "definition": "a contagious viral disease of the airways, the flu",
+      "lemma": "influenza",
+      "pos": "noun",
+      "synonyms": [
+        "flu",
+        "grippe"
+      ]
+    },
+    "negative": {
+      "lemma": "negative",
+      "pos": "adjective",
+      "definition": "showing that a disease is not present",
+      "synonyms": [
+        "clear",
+        "uninfected",
+        "unconfirmed"
+      ],
+      "de": "negativ"
+    },
+    "groups": {
+      "de": "die Gruppe",
+      "definition": "a number of things considered together",
+      "lemma": "group",
+      "pos": "noun",
+      "synonyms": [
+        "set",
+        "cluster",
+        "batch"
+      ]
+    },
+    "chose": {
+      "de": "entschieden sich",
+      "definition": "to decide to do something",
+      "lemma": "choose",
+      "pos": "verb",
+      "synonyms": [
+        "decided",
+        "elected",
+        "opted"
+      ]
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "definition": "to visit someone for advice (in \"see a doctor\")",
+      "synonyms": [
+        "visit",
+        "consult",
+        "go to"
+      ],
+      "de": "aufsuchen"
+    },
+    "doctor": {
+      "lemma": "doctor",
+      "pos": "noun",
+      "definition": "a person trained in medicine who treats sick people",
+      "synonyms": [
+        "physician",
+        "medic",
+        "practitioner"
+      ],
+      "de": "der Arzt, die Ärztin"
+    },
+    "general": {
+      "de": "allgemein",
+      "definition": "widespread; not limited to one case",
+      "lemma": "general",
+      "pos": "adjective",
+      "synonyms": [
+        "overall",
+        "broad",
+        "usual"
+      ]
+    },
+    "tendency": {
+      "lemma": "tendency",
+      "pos": "noun",
+      "definition": "a habit of behaving in a certain way",
+      "synonyms": [
+        "inclination",
+        "propensity",
+        "disposition"
+      ],
+      "de": "die Neigung, die Tendenz"
+    },
+    "seek": {
+      "lemma": "seek",
+      "pos": "verb",
+      "definition": "to try to get (in \"seek care\")",
+      "synonyms": [
+        "look for",
+        "request",
+        "pursue"
+      ],
+      "de": "suchen, in Anspruch nehmen"
+    },
+    "equally": {
+      "de": "gleichermaßen",
+      "definition": "to the same degree",
+      "lemma": "equally",
+      "pos": "adverb",
+      "synonyms": [
+        "evenly",
+        "alike",
+        "just as much"
+      ]
+    },
+    "present": {
+      "lemma": "present",
+      "pos": "adjective",
+      "definition": "existing in a place or group",
+      "synonyms": [
+        "existing",
+        "found",
+        "in evidence"
+      ],
+      "de": "vorhanden"
+    },
+    "epidemiologist": {
+      "de": "der Epidemiologe, die Epidemiologin",
+      "definition": "a scientist who studies the causes and patterns of disease in populations",
+      "lemma": "epidemiologist",
+      "pos": "noun",
+      "synonyms": [
+        "public health researcher",
+        "disease researcher"
+      ]
+    },
+    "rosa": {
+      "lemma": "Rosa Antunes",
+      "pos": "proper noun",
+      "definition": "first name of Rosa Antunes, an epidemiologist in the text",
+      "synonyms": [],
+      "de": "Rosa (Vorname)"
+    },
+    "antunes": {
+      "lemma": "Antunes",
+      "pos": "proper noun",
+      "definition": "family name of the epidemiologist Rosa Antunes in the text",
+      "synonyms": [],
+      "de": "Antunes (Nachname)"
+    },
+    "noted": {
+      "de": "hervorheben, feststellen",
+      "definition": "to mention or point out something important",
+      "lemma": "note",
+      "pos": "verb",
+      "synonyms": [
+        "point out",
+        "observe",
+        "remark",
+        "mention"
+      ]
+    },
+    "however": {
+      "de": "jedoch, allerdings",
+      "definition": "used to introduce a contrasting statement",
+      "lemma": "however",
+      "pos": "adverb",
+      "synonyms": [
+        "but",
+        "nevertheless",
+        "yet"
+      ]
+    },
+    "logic": {
+      "de": "die Logik",
+      "definition": "the rules of correct reasoning",
+      "lemma": "logic",
+      "pos": "noun",
+      "synonyms": [
+        "reasoning",
+        "rational thought",
+        "rules of inference"
+      ]
+    },
+    "holds": {
+      "de": "zutreffen, gelten",
+      "definition": "to be true or valid",
+      "lemma": "hold",
+      "pos": "verb",
+      "synonyms": [
+        "is true",
+        "applies",
+        "stands"
+      ]
+    },
+    "vaccination": {
+      "de": "die Impfung",
+      "definition": "the practice of giving vaccine to protect people from disease",
+      "lemma": "vaccination",
+      "pos": "noun",
+      "synonyms": [
+        "immunization",
+        "inoculation"
+      ]
+    },
+    "change": {
+      "lemma": "change",
+      "pos": "verb",
+      "definition": "to make different",
+      "synonyms": [
+        "alter",
+        "modify",
+        "affect"
+      ],
+      "de": "verändern"
+    },
+    "seeks": {
+      "lemma": "seek",
+      "pos": "verb",
+      "definition": "tries to get (in \"seeks care\")",
+      "synonyms": [
+        "looks for",
+        "requests",
+        "pursues"
+      ],
+      "de": "sucht, nimmt in Anspruch"
+    },
+    "infected": {
+      "lemma": "infected",
+      "pos": "adjective",
+      "definition": "having caught a disease from a germ or virus",
+      "synonyms": [
+        "ill",
+        "sick",
+        "contaminated"
+      ],
+      "de": "infiziert"
+    },
+    "turned": {
+      "lemma": "turn into",
+      "pos": "verb",
+      "definition": "to make something become something else (in \"turned … into\")",
+      "synonyms": [
+        "converted",
+        "transformed",
+        "changed"
+      ],
+      "de": "verwandeln (in)"
+    },
+    "would-be": {
+      "lemma": "would-be",
+      "pos": "adjective",
+      "definition": "that would otherwise have happened",
+      "synonyms": [
+        "potential",
+        "prospective",
+        "intended"
+      ],
+      "de": "möglich, eigentlich vorgesehen"
+    },
+    "clinic": {
+      "lemma": "clinic",
+      "pos": "noun",
+      "definition": "a place where patients see doctors",
+      "synonyms": [
+        "surgery",
+        "health center",
+        "practice"
+      ],
+      "de": "die Praxis, die Klinik"
+    },
+    "visits": {
+      "de": "der Besuch",
+      "definition": "an occasion of going to a place",
+      "lemma": "visit",
+      "pos": "noun",
+      "synonyms": [
+        "calls",
+        "trips",
+        "approaches"
+      ]
+    },
+    "mild": {
+      "lemma": "mild",
+      "pos": "adjective",
+      "definition": "not severe",
+      "synonyms": [
+        "light",
+        "slight",
+        "minor"
+      ],
+      "de": "leicht, mild"
+    },
+    "illnesses": {
+      "lemma": "illness",
+      "pos": "noun",
+      "definition": "a disease or period of being sick",
+      "synonyms": [
+        "sicknesses",
+        "ailments",
+        "diseases"
+      ],
+      "de": "die Krankheit"
+    },
+    "handled": {
+      "lemma": "handle",
+      "pos": "verb",
+      "definition": "to deal with",
+      "synonyms": [
+        "managed",
+        "dealt with",
+        "treated"
+      ],
+      "de": "behandeln, bewältigen"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "noun",
+      "definition": "the place where one lives (in \"at home\")",
+      "synonyms": [
+        "house",
+        "residence",
+        "household"
+      ],
+      "de": "das Zuhause"
+    },
+    "remove": {
+      "de": "entfernen",
+      "definition": "to take something away",
+      "lemma": "remove",
+      "pos": "verb",
+      "synonyms": [
+        "eliminate",
+        "clear",
+        "take away"
+      ]
+    },
+    "comparison": {
+      "de": "der Vergleich",
+      "definition": "the act of examining how two things are alike or different",
+      "lemma": "comparison",
+      "pos": "noun",
+      "synonyms": [
+        "contrast",
+        "juxtaposition",
+        "matching"
+      ]
+    },
+    "make": {
+      "de": "erscheinen lassen",
+      "definition": "to cause to seem a certain way",
+      "lemma": "make",
+      "pos": "verb",
+      "synonyms": [
+        "cause",
+        "render",
+        "have"
+      ]
+    },
+    "look": {
+      "de": "aussehen, wirken",
+      "definition": "to seem",
+      "lemma": "look",
+      "pos": "verb",
+      "synonyms": [
+        "seem",
+        "appear"
+      ]
+    },
+    "effective": {
+      "de": "wirksam, effektiv",
+      "definition": "producing the desired result",
+      "lemma": "effective",
+      "pos": "adjective",
+      "synonyms": [
+        "successful",
+        "useful",
+        "potent"
+      ]
+    },
+    "choice": {
+      "de": "die Auswahl, die Antwortmöglichkeit",
+      "definition": "one of the possible answers you can pick",
+      "lemma": "choice",
+      "pos": "noun",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ]
+    },
+    "best": {
+      "de": "am besten",
+      "definition": "most well; in the most suitable way",
+      "lemma": "best",
+      "pos": "adverb",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ]
+    },
+    "describes": {
+      "de": "beschreiben",
+      "definition": "to say what something is like",
+      "lemma": "describe",
+      "pos": "verb",
+      "synonyms": [
+        "portray",
+        "depict",
+        "characterize"
+      ]
+    },
+    "function": {
+      "de": "die Funktion",
+      "definition": "the purpose or role something has",
+      "lemma": "function",
+      "pos": "noun",
+      "synonyms": [
+        "role",
+        "purpose",
+        "job"
+      ]
+    },
+    "underlined": {
+      "de": "unterstrichen",
+      "definition": "with a line drawn under it",
+      "lemma": "underlined",
+      "pos": "adjective",
+      "synonyms": [
+        "underscored",
+        "marked",
+        "highlighted"
+      ]
+    },
+    "sentence": {
+      "de": "der Satz",
+      "definition": "a group of words that expresses a complete thought",
+      "lemma": "sentence",
+      "pos": "noun",
+      "synonyms": [
+        "statement",
+        "clause",
+        "line"
+      ]
+    },
+    "text": {
+      "de": "der Text",
+      "definition": "a piece of writing that you read",
+      "lemma": "text",
+      "pos": "noun",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ]
+    },
+    "whole": {
+      "de": "das Ganze",
+      "definition": "the complete thing; 'as a whole' means considered all together",
+      "lemma": "whole",
+      "pos": "noun",
+      "synonyms": [
+        "entirety",
+        "totality",
+        "entire thing"
+      ]
+    },
+    "bias": {
+      "lemma": "bias",
+      "pos": "noun",
+      "definition": "a distortion that makes results lean one way",
+      "synonyms": [
+        "distortion",
+        "skew",
+        "slant"
+      ],
+      "de": "die Verzerrung"
+    },
+    "devised": {
+      "lemma": "devise",
+      "pos": "verb",
+      "definition": "to plan or invent something",
+      "synonyms": [
+        "designed",
+        "invented",
+        "conceived"
+      ],
+      "de": "entwickelt, ersonnen"
+    },
+    "overcome": {
+      "lemma": "overcome",
+      "pos": "verb",
+      "definition": "to deal successfully with a problem",
+      "synonyms": [
+        "defeat",
+        "surmount",
+        "get past"
+      ],
+      "de": "überwinden"
+    },
+    "states": {
+      "de": "darlegen, angeben",
+      "definition": "to express something clearly in words",
+      "lemma": "state",
+      "pos": "verb",
+      "synonyms": [
+        "express",
+        "declare",
+        "say"
+      ]
+    },
+    "assumption": {
+      "de": "die Annahme",
+      "definition": "something believed to be true without proof",
+      "lemma": "assumption",
+      "pos": "noun",
+      "synonyms": [
+        "belief",
+        "premise",
+        "supposition"
+      ]
+    },
+    "argues": {
+      "de": "argumentieren, behaupten",
+      "definition": "to give reasons in support of a claim",
+      "lemma": "argue",
+      "pos": "verb",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ]
+    },
+    "false": {
+      "lemma": "false",
+      "pos": "adjective",
+      "definition": "not true; wrong",
+      "synonyms": [
+        "untrue",
+        "incorrect",
+        "mistaken"
+      ],
+      "de": "falsch"
+    },
+    "vaccines": {
+      "lemma": "vaccine",
+      "pos": "noun",
+      "definition": "a substance given to train the body to resist a disease",
+      "synonyms": [
+        "inoculations",
+        "immunizations",
+        "shots"
+      ],
+      "de": "der Impfstoff"
+    },
+    "infections": {
+      "de": "die Infektion",
+      "definition": "a disease caused by germs spreading in the body",
+      "lemma": "infection",
+      "pos": "noun",
+      "synonyms": [
+        "diseases",
+        "illnesses",
+        "contagions"
+      ]
+    },
+    "milder": {
+      "lemma": "mild",
+      "pos": "adjective",
+      "definition": "less severe (comparative of \"mild\")",
+      "synonyms": [
+        "lighter",
+        "gentler",
+        "less serious"
+      ],
+      "de": "milder, leichter"
+    },
+    "offers": {
+      "de": "anbieten, liefern",
+      "definition": "to give or provide something",
+      "lemma": "offer",
+      "pos": "verb",
+      "synonyms": [
+        "provide",
+        "give",
+        "present"
+      ]
+    },
+    "evidence": {
+      "de": "der Beweis, die Belege",
+      "definition": "facts or signs that show whether something is true",
+      "lemma": "evidence",
+      "pos": "noun",
+      "synonyms": [
+        "proof",
+        "support",
+        "data"
+      ]
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adjective",
+      "definition": "having a good chance of doing something",
+      "synonyms": [
+        "apt",
+        "inclined",
+        "prone"
+      ],
+      "de": "wahrscheinlich, geneigt"
+    },
+    "others": {
+      "de": "andere",
+      "definition": "other people",
+      "lemma": "other",
+      "pos": "pronoun",
+      "synonyms": [
+        "other people",
+        "the rest"
+      ]
+    },
+    "ill": {
+      "lemma": "ill",
+      "pos": "adjective",
+      "definition": "sick; not well",
+      "synonyms": [
+        "sick",
+        "unwell",
+        "ailing"
+      ],
+      "de": "krank"
+    },
+    "gives": {
+      "de": "geben, liefern",
+      "definition": "to provide or offer something",
+      "lemma": "give",
+      "pos": "verb",
+      "synonyms": [
+        "provide",
+        "supply",
+        "offer"
+      ]
+    },
+    "rationale": {
+      "de": "die Begründung",
+      "definition": "the set of reasons that explain why something is so",
+      "lemma": "rationale",
+      "pos": "noun",
+      "synonyms": [
+        "reasoning",
+        "explanation",
+        "justification"
+      ]
+    },
+    "method": {
+      "de": "die Methode",
+      "definition": "a particular way of doing something",
+      "lemma": "method",
+      "pos": "noun",
+      "synonyms": [
+        "technique",
+        "procedure",
+        "approach"
+      ]
+    },
+    "chief": {
+      "de": "Haupt-, wichtigste",
+      "definition": "most important; main",
+      "lemma": "chief",
+      "pos": "adjective",
+      "synonyms": [
+        "main",
+        "principal",
+        "primary"
+      ]
+    },
+    "advantage": {
+      "de": "der Vorteil",
+      "definition": "something that puts one in a better position than others",
+      "lemma": "advantage",
+      "pos": "noun",
+      "synonyms": [
+        "edge",
+        "benefit",
+        "superiority"
+      ]
+    },
+    "shows": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to make clear; to prove",
+      "synonyms": [
+        "demonstrates",
+        "reveals",
+        "proves"
+      ],
+      "de": "zeigt"
+    },
+    "rest": {
+      "lemma": "rest",
+      "pos": "verb",
+      "definition": "to depend on (in \"rest on\")",
+      "synonyms": [
+        "depend",
+        "rely",
+        "hinge"
+      ],
+      "de": "beruhen (auf)"
+    },
+    "further": {
+      "de": "weiter",
+      "definition": "additional; going beyond what has already happened",
+      "lemma": "further",
+      "pos": "adjective",
+      "synonyms": [
+        "additional",
+        "more",
+        "continued"
+      ]
+    },
+    "condition": {
+      "lemma": "condition",
+      "pos": "noun",
+      "definition": "something that must be true for something else to hold",
+      "synonyms": [
+        "requirement",
+        "prerequisite",
+        "proviso"
+      ],
+      "de": "die Bedingung, die Voraussetzung"
+    }
+  }
+}

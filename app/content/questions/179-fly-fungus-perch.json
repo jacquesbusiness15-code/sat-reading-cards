@@ -1,0 +1,647 @@
+{
+  "id": "q-fly-fungus-perch",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Fungi in the genus Ophiocordyceps infect carpenter ants and drive them to climb plants and clamp onto a leaf before dying, a position from which the fungus can rain spores onto ants passing below. Fungi of the unrelated genus Entomophthora infect houseflies, an entirely different host, and produce fruiting bodies that look nothing like those of Ophiocordyceps. ______ infected flies climb to a high perch shortly before death and raise their wings, a posture that mycologist Johan Brekke argues serves the same purpose: lifting the fungus to a height from which its spores can reach new hosts."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "By contrast,",
+    "B": "Similarly,",
+    "C": "Therefore,",
+    "D": "For instance,"
+  },
+  "answer": "B",
+  "explanation": "The first sentence describes ants being driven to climb so spores can fall on new hosts. The blank sentence describes infected flies doing the same: climbing high before death, a posture Brekke says \"serves the same purpose.\" Although the second sentence stresses how different the two fungi are, the blank sentence draws a parallel with the first, so \"Similarly\" fits.",
+  "why": {
+    "A": "The strongest trap. The second sentence piles up differences (\"unrelated,\" \"entirely different host,\" \"look nothing like\"), which makes a contrast feel likely. But the blank sentence describes behavior that matches the ants', as \"serves the same purpose\" makes clear.",
+    "C": "\"Therefore\" signals a conclusion. The flies' climbing does not follow from the facts that the fungi are unrelated and look different.",
+    "D": "\"For instance\" introduces an example of the claim just made. The flies' climbing is not an example of the fungi looking different; it is a parallel to the ants' behavior."
+  },
+  "glossary": {
+    "plants": {
+      "lemma": "plant",
+      "pos": "noun",
+      "definition": "a living thing that grows in the ground, such as a flower or tree",
+      "synonyms": [
+        "flora",
+        "vegetation",
+        "herb"
+      ],
+      "de": "die Pflanze"
+    },
+    "leaf": {
+      "lemma": "leaf",
+      "pos": "noun",
+      "definition": "one of the flat green parts of a plant that grow from a stem",
+      "synonyms": [
+        "foliage",
+        "blade",
+        "frond"
+      ],
+      "de": "das Blatt"
+    },
+    "position": {
+      "lemma": "position",
+      "pos": "noun",
+      "definition": "the place where something is",
+      "synonyms": [
+        "location",
+        "place",
+        "spot"
+      ],
+      "de": "die Position, die Stellung"
+    },
+    "rain": {
+      "lemma": "rain",
+      "pos": "verb",
+      "definition": "to fall or drop down in large amounts, like rain",
+      "synonyms": [
+        "shower",
+        "drop",
+        "pour"
+      ],
+      "de": "herabregnen"
+    },
+    "passing": {
+      "lemma": "pass",
+      "pos": "verb",
+      "definition": "to go past",
+      "synonyms": [
+        "go by",
+        "walk by",
+        "move past"
+      ],
+      "de": "vorbeigehen"
+    },
+    "unrelated": {
+      "lemma": "unrelated",
+      "pos": "adjective",
+      "definition": "having no connection",
+      "synonyms": [
+        "unconnected",
+        "irrelevant",
+        "separate"
+      ],
+      "de": "ohne Zusammenhang"
+    },
+    "entirely": {
+      "lemma": "entirely",
+      "pos": "adverb",
+      "definition": "completely",
+      "synonyms": [
+        "completely",
+        "wholly",
+        "totally"
+      ],
+      "de": "völlig, gänzlich"
+    },
+    "different": {
+      "lemma": "different",
+      "pos": "adjective",
+      "definition": "not the same as another",
+      "synonyms": [
+        "distinct",
+        "various",
+        "separate"
+      ],
+      "de": "verschieden, unterschiedlich"
+    },
+    "host": {
+      "lemma": "host",
+      "pos": "noun",
+      "definition": "an animal or plant that a parasite lives on or in",
+      "synonyms": [
+        "carrier",
+        "victim",
+        "target"
+      ],
+      "de": "der Wirt"
+    },
+    "produce": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to make or create something",
+      "synonyms": [
+        "make",
+        "create",
+        "generate"
+      ],
+      "de": "erzeugen, hervorbringen"
+    },
+    "bodies": {
+      "lemma": "body",
+      "pos": "noun",
+      "definition": "a mass or structure (fruiting body = the part of a fungus that makes spores)",
+      "synonyms": [
+        "structure",
+        "mass",
+        "organ"
+      ],
+      "de": "der Körper (Fruchtkörper)"
+    },
+    "look": {
+      "lemma": "look",
+      "pos": "verb",
+      "definition": "to seem or appear in a certain way",
+      "synonyms": [
+        "appear",
+        "seem",
+        "resemble"
+      ],
+      "de": "aussehen"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "definition": "not anything",
+      "synonyms": [
+        "not anything",
+        "none",
+        "zero"
+      ],
+      "de": "nichts"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "definition": "similar to",
+      "synonyms": [
+        "similar to",
+        "resembling",
+        "akin to"
+      ],
+      "de": "ähnlich, wie"
+    },
+    "high": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "far above the ground",
+      "synonyms": [
+        "elevated",
+        "lofty",
+        "tall"
+      ],
+      "de": "hoch"
+    },
+    "shortly": {
+      "lemma": "shortly",
+      "pos": "adverb",
+      "definition": "soon; a short time",
+      "synonyms": [
+        "soon",
+        "not long",
+        "briefly"
+      ],
+      "de": "kurz"
+    },
+    "death": {
+      "lemma": "death",
+      "pos": "noun",
+      "definition": "the end of life",
+      "synonyms": [
+        "demise",
+        "passing",
+        "dying"
+      ],
+      "de": "der Tod"
+    },
+    "raise": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to lift something to a higher position",
+      "synonyms": [
+        "lift",
+        "hoist",
+        "elevate"
+      ],
+      "de": "heben"
+    },
+    "wings": {
+      "lemma": "wing",
+      "pos": "noun",
+      "definition": "one of the limbs an insect or bird uses for flying",
+      "synonyms": [
+        "pinion",
+        "flight limb"
+      ],
+      "de": "der Flügel"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "serves": {
+      "lemma": "serve",
+      "pos": "verb",
+      "definition": "to fulfill a particular purpose",
+      "synonyms": [
+        "fulfill",
+        "perform",
+        "answer"
+      ],
+      "de": "dienen, erfüllen"
+    },
+    "purpose": {
+      "lemma": "purpose",
+      "pos": "noun",
+      "definition": "the reason something is done",
+      "synonyms": [
+        "aim",
+        "goal",
+        "function"
+      ],
+      "de": "der Zweck"
+    },
+    "reach": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at a certain point or state",
+      "synonyms": [
+        "arrive at",
+        "attain",
+        "achieve"
+      ],
+      "de": "erreichen"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "not used or met before",
+      "synonyms": [
+        "fresh",
+        "other",
+        "further"
+      ],
+      "de": "neu"
+    },
+    "hosts": {
+      "lemma": "host",
+      "pos": "noun",
+      "definition": "an animal or plant that a parasite lives on or in",
+      "synonyms": [
+        "carrier",
+        "victim",
+        "target"
+      ],
+      "de": "der Wirt"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "contrast": {
+      "lemma": "contrast",
+      "pos": "noun",
+      "definition": "a clear difference between things; \"by contrast\" introduces an opposite point",
+      "synonyms": [
+        "difference",
+        "opposition",
+        "distinction"
+      ],
+      "de": "der Gegensatz; by contrast: im Gegensatz dazu"
+    },
+    "similarly": {
+      "lemma": "similarly",
+      "pos": "adverb",
+      "definition": "in a like way",
+      "synonyms": [
+        "likewise",
+        "in the same way",
+        "correspondingly"
+      ],
+      "de": "ähnlich, gleichermaßen"
+    },
+    "therefore": {
+      "lemma": "therefore",
+      "pos": "adverb",
+      "definition": "for that reason; as a result",
+      "synonyms": [
+        "thus",
+        "consequently",
+        "hence"
+      ],
+      "de": "deshalb, daher"
+    },
+    "instance": {
+      "lemma": "instance",
+      "pos": "noun",
+      "definition": "an example (in \"For instance\": for example)",
+      "synonyms": [
+        "example",
+        "case",
+        "illustration"
+      ],
+      "de": "das Beispiel (\"zum Beispiel\")"
+    },
+    "fungi": {
+      "lemma": "fungus",
+      "pos": "noun",
+      "definition": "a living thing such as a mushroom or mold that feeds on other matter",
+      "synonyms": [
+        "mushroom",
+        "mold",
+        "mycete"
+      ],
+      "de": "der Pilz"
+    },
+    "genus": {
+      "lemma": "genus",
+      "pos": "noun",
+      "definition": "a group of closely related species",
+      "synonyms": [
+        "group",
+        "class",
+        "family"
+      ],
+      "de": "die Gattung"
+    },
+    "ophiocordyceps": {
+      "lemma": "Ophiocordyceps",
+      "pos": "proper noun",
+      "definition": "a genus of fungi that infect insects, especially ants",
+      "synonyms": [],
+      "de": "Ophiocordyceps"
+    },
+    "infect": {
+      "lemma": "infect",
+      "pos": "verb",
+      "definition": "to enter a living thing and cause disease",
+      "synonyms": [
+        "invade",
+        "contaminate",
+        "attack"
+      ],
+      "de": "infizieren, befallen"
+    },
+    "carpenter": {
+      "lemma": "carpenter",
+      "pos": "noun",
+      "definition": "a person who makes things out of wood (carpenter ant = a large ant that nests in wood)",
+      "synonyms": [
+        "woodworker",
+        "joiner",
+        "woodwright"
+      ],
+      "de": "der Zimmermann (Rossameise)"
+    },
+    "ants": {
+      "lemma": "ant",
+      "pos": "noun",
+      "definition": "a small insect that lives in large organized groups",
+      "synonyms": [
+        "emmet",
+        "insect",
+        "formicid"
+      ],
+      "de": "die Ameise"
+    },
+    "drive": {
+      "lemma": "drive",
+      "pos": "verb",
+      "definition": "to force someone to do something",
+      "synonyms": [
+        "compel",
+        "force",
+        "push"
+      ],
+      "de": "treiben, zwingen"
+    },
+    "climb": {
+      "lemma": "climb",
+      "pos": "verb",
+      "definition": "to go up something",
+      "synonyms": [
+        "ascend",
+        "scale",
+        "mount"
+      ],
+      "de": "klettern"
+    },
+    "clamp": {
+      "lemma": "clamp",
+      "pos": "verb",
+      "definition": "to hold on to something tightly",
+      "synonyms": [
+        "grip",
+        "clench",
+        "fasten"
+      ],
+      "de": "sich festklammern, festbeißen"
+    },
+    "dying": {
+      "lemma": "die",
+      "pos": "verb",
+      "definition": "to stop living",
+      "synonyms": [
+        "perish",
+        "expire",
+        "pass away"
+      ],
+      "de": "sterben"
+    },
+    "fungus": {
+      "lemma": "fungus",
+      "pos": "noun",
+      "definition": "a living thing such as a mushroom or mold that feeds on other matter",
+      "synonyms": [
+        "mushroom",
+        "mold",
+        "mycete"
+      ],
+      "de": "der Pilz"
+    },
+    "spores": {
+      "lemma": "spore",
+      "pos": "noun",
+      "definition": "a tiny cell a fungus releases, which can grow into a new fungus",
+      "synonyms": [
+        "seed",
+        "germ",
+        "propagule"
+      ],
+      "de": "die Spore"
+    },
+    "entomophthora": {
+      "lemma": "Entomophthora",
+      "pos": "proper noun",
+      "definition": "a genus of fungi that infect insects, especially flies",
+      "synonyms": [],
+      "de": "Entomophthora"
+    },
+    "houseflies": {
+      "lemma": "housefly",
+      "pos": "noun",
+      "definition": "a common fly found in and around houses",
+      "synonyms": [
+        "fly",
+        "common fly",
+        "musca"
+      ],
+      "de": "die Stubenfliege"
+    },
+    "fruiting": {
+      "lemma": "fruiting",
+      "pos": "adjective",
+      "definition": "producing spores or fruit (fruiting body = the part of a fungus that makes spores)",
+      "synonyms": [
+        "spore-bearing",
+        "reproductive",
+        "bearing"
+      ],
+      "de": "Frucht- (Fruchtkörper)"
+    },
+    "infected": {
+      "lemma": "infected",
+      "pos": "adjective",
+      "definition": "having a disease caused by a parasite or germ",
+      "synonyms": [
+        "diseased",
+        "contaminated",
+        "afflicted"
+      ],
+      "de": "infiziert, befallen"
+    },
+    "flies": {
+      "lemma": "fly",
+      "pos": "noun",
+      "definition": "a small flying insect with two wings",
+      "synonyms": [
+        "insect",
+        "housefly",
+        "gnat"
+      ],
+      "de": "die Fliege"
+    },
+    "perch": {
+      "lemma": "perch",
+      "pos": "noun",
+      "definition": "a high place where a bird or insect rests",
+      "synonyms": [
+        "roost",
+        "resting place",
+        "vantage point"
+      ],
+      "de": "der Sitzplatz, die Sitzwarte"
+    },
+    "posture": {
+      "lemma": "posture",
+      "pos": "noun",
+      "definition": "the position in which a body is held",
+      "synonyms": [
+        "pose",
+        "stance",
+        "position"
+      ],
+      "de": "die Haltung"
+    },
+    "mycologist": {
+      "lemma": "mycologist",
+      "pos": "noun",
+      "definition": "a scientist who studies fungi",
+      "synonyms": [
+        "fungus scientist",
+        "fungal biologist",
+        "botanist"
+      ],
+      "de": "der Mykologe"
+    },
+    "johan": {
+      "lemma": "Johan",
+      "pos": "proper noun",
+      "definition": "first name of Johan Brekke, the mycologist in the text",
+      "synonyms": [],
+      "de": "Johan"
+    },
+    "brekke": {
+      "lemma": "Brekke",
+      "pos": "proper noun",
+      "definition": "family name of Johan Brekke, the mycologist in the text",
+      "synonyms": [],
+      "de": "Brekke"
+    },
+    "lifting": {
+      "lemma": "lift",
+      "pos": "verb",
+      "definition": "to raise something to a higher position",
+      "synonyms": [
+        "raise",
+        "hoist",
+        "elevate"
+      ],
+      "de": "heben"
+    },
+    "height": {
+      "lemma": "height",
+      "pos": "noun",
+      "definition": "a distance above the ground",
+      "synonyms": [
+        "elevation",
+        "altitude",
+        "high point"
+      ],
+      "de": "die Höhe"
+    }
+  }
+}

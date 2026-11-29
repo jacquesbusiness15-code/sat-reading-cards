@@ -1,0 +1,900 @@
+{
+  "id": "q-mill-lane",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "blocks": [
+    {
+      "text": "The following text is from Harriet Colvane's 1884 novel The Mill Lane. Clara Penrose has returned to the village where she grew up after an absence of ten years."
+    },
+    {
+      "text": "The lane ran down to the mill exactly as it had always run, between the same hawthorn hedges, and the miller's dog—or one so like it as made no difference—rose from the same patch of dust to bark at her. Even the crooked gate of the Ashby farm hung at its old angle, as though no hand had touched it in all the years she had been gone. [[It was this very faithfulness of things, rather than any alteration, that troubled her; for the lane seemed to be waiting for a girl who would not come back, and to have no greeting at all for the woman who walked in her place.]]"
+    }
+  ],
+  "question": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+  "choices": {
+    "A": "It explains why the village has escaped the changes that have transformed the surrounding countryside.",
+    "B": "It reveals that the unchanged appearance of the village makes Clara aware of how much she herself has changed.",
+    "C": "It indicates that Clara regrets having left the village and now intends to remain there for good.",
+    "D": "It suggests that the people of the village have forgotten Clara and no longer recognize her."
+  },
+  "answer": "B",
+  "explanation": "The first two sentences list things that have not changed: the lane, the hedges, the dog, the gate. The underlined sentence turns to Clara. The \"faithfulness of things\" troubles her because the lane seems to wait for \"a girl who would not come back\", while she is now \"the woman who walked in her place\". The unchanged village shows her that she is the one who has changed.",
+  "why": {
+    "A": "Not in the text. The passage never mentions the surrounding countryside or why the village stayed the same; the sentence is about Clara's reaction.",
+    "C": "Unsupported. She is troubled, but nothing suggests regret about leaving or a plan to stay.",
+    "D": "Half right. \"No greeting\" sounds like being forgotten, but it is the lane that has no greeting, and no villagers appear. The point is that Clara has changed, not that people forgot her."
+  },
+  "glossary": {
+    "following": {
+      "lemma": "following",
+      "pos": "adjective",
+      "definition": "coming next; about to be given",
+      "synonyms": [
+        "next",
+        "below",
+        "subsequent"
+      ],
+      "de": "folgend"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "harriet": {
+      "lemma": "Harriet",
+      "pos": "proper noun",
+      "definition": "first name of Harriet Colvane, an author in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Autorin"
+    },
+    "colvane": {
+      "lemma": "Colvane",
+      "pos": "proper noun",
+      "definition": "surname of Harriet Colvane, an author in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Autorin"
+    },
+    "novel": {
+      "lemma": "novel",
+      "pos": "noun",
+      "definition": "a long written story about imaginary people and events",
+      "synonyms": [
+        "fiction",
+        "story",
+        "narrative"
+      ],
+      "de": "der Roman"
+    },
+    "mill": {
+      "lemma": "mill",
+      "pos": "noun",
+      "definition": "a building with machinery for grinding grain into flour",
+      "synonyms": [
+        "grinding house",
+        "watermill",
+        "flour mill"
+      ],
+      "de": "die Mühle"
+    },
+    "lane": {
+      "lemma": "lane",
+      "pos": "noun",
+      "definition": "a narrow road in the country",
+      "synonyms": [
+        "path",
+        "track",
+        "byway"
+      ],
+      "de": "der Weg, die Gasse"
+    },
+    "clara": {
+      "lemma": "Clara",
+      "pos": "proper noun",
+      "definition": "first name of Clara Penrose, a character in the novel",
+      "synonyms": [],
+      "de": "Vorname einer Romanfigur"
+    },
+    "penrose": {
+      "lemma": "Penrose",
+      "pos": "proper noun",
+      "definition": "surname of Clara Penrose, a character in the novel",
+      "synonyms": [],
+      "de": "Nachname einer Romanfigur"
+    },
+    "returned": {
+      "lemma": "return",
+      "pos": "verb",
+      "definition": "to come back to a place",
+      "synonyms": [
+        "came back",
+        "went back",
+        "revisited"
+      ],
+      "de": "zurückkehren"
+    },
+    "village": {
+      "lemma": "village",
+      "pos": "noun",
+      "definition": "a small group of houses in the countryside",
+      "synonyms": [
+        "hamlet",
+        "settlement",
+        "small town"
+      ],
+      "de": "das Dorf"
+    },
+    "grew": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to develop from a child into an adult (grow up)",
+      "synonyms": [
+        "was raised",
+        "matured",
+        "was brought up"
+      ],
+      "de": "aufwachsen"
+    },
+    "absence": {
+      "lemma": "absence",
+      "pos": "noun",
+      "definition": "a period of being away",
+      "synonyms": [
+        "time away",
+        "departure",
+        "leave"
+      ],
+      "de": "die Abwesenheit"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelvemonth",
+        "annum",
+        "season"
+      ],
+      "de": "das Jahr"
+    },
+    "ran": {
+      "lemma": "run",
+      "pos": "verb",
+      "definition": "(of a road) to lead or extend in a certain direction",
+      "synonyms": [
+        "led",
+        "went",
+        "extended"
+      ],
+      "de": "verlaufen, führen"
+    },
+    "exactly": {
+      "lemma": "exactly",
+      "pos": "adverb",
+      "definition": "in every way; precisely",
+      "synonyms": [
+        "precisely",
+        "just",
+        "entirely"
+      ],
+      "de": "genau"
+    },
+    "run": {
+      "lemma": "run",
+      "pos": "verb",
+      "definition": "(of a road) to lead or extend in a certain direction",
+      "synonyms": [
+        "lead",
+        "go",
+        "extend"
+      ],
+      "de": "verlaufen, führen"
+    },
+    "hawthorn": {
+      "lemma": "hawthorn",
+      "pos": "noun",
+      "definition": "a thorny bush with white or pink flowers, often used for hedges",
+      "synonyms": [
+        "thornbush",
+        "may tree",
+        "whitethorn"
+      ],
+      "de": "der Weißdorn"
+    },
+    "hedges": {
+      "lemma": "hedge",
+      "pos": "noun",
+      "definition": "a row of bushes forming a fence",
+      "synonyms": [
+        "hedgerow",
+        "bushes",
+        "border"
+      ],
+      "de": "die Hecke"
+    },
+    "miller": {
+      "lemma": "miller",
+      "pos": "noun",
+      "definition": "a person who owns or works a mill",
+      "synonyms": [
+        "grinder",
+        "mill owner",
+        "flour maker"
+      ],
+      "de": "der Müller"
+    },
+    "dog": {
+      "lemma": "dog",
+      "pos": "noun",
+      "definition": "a common animal kept by people as a pet or guard",
+      "synonyms": [
+        "hound",
+        "cur",
+        "canine"
+      ],
+      "de": "der Hund"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "definition": "similar to",
+      "synonyms": [
+        "similar to",
+        "resembling",
+        "akin to"
+      ],
+      "de": "ähnlich, wie"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause something (made no difference = did not matter)",
+      "synonyms": [
+        "caused",
+        "produced",
+        "created"
+      ],
+      "de": "machen"
+    },
+    "difference": {
+      "lemma": "difference",
+      "pos": "noun",
+      "definition": "the way in which two things are not the same",
+      "synonyms": [
+        "distinction",
+        "contrast",
+        "dissimilarity"
+      ],
+      "de": "der Unterschied"
+    },
+    "rose": {
+      "lemma": "rise",
+      "pos": "verb",
+      "definition": "to get up from lying or sitting",
+      "synonyms": [
+        "got up",
+        "stood up",
+        "stirred"
+      ],
+      "de": "aufstehen, sich erheben"
+    },
+    "patch": {
+      "lemma": "patch",
+      "pos": "noun",
+      "definition": "a small area of something",
+      "synonyms": [
+        "spot",
+        "area",
+        "stretch"
+      ],
+      "de": "die Stelle, der Fleck"
+    },
+    "dust": {
+      "lemma": "dust",
+      "pos": "noun",
+      "definition": "fine dry powder of earth",
+      "synonyms": [
+        "dirt",
+        "earth",
+        "grit"
+      ],
+      "de": "der Staub"
+    },
+    "bark": {
+      "lemma": "bark",
+      "pos": "verb",
+      "definition": "(of a dog) to make its short loud sound",
+      "synonyms": [
+        "yap",
+        "woof",
+        "bay"
+      ],
+      "de": "bellen"
+    },
+    "crooked": {
+      "lemma": "crooked",
+      "pos": "adjective",
+      "definition": "bent or twisted, not straight",
+      "synonyms": [
+        "bent",
+        "askew",
+        "lopsided"
+      ],
+      "de": "schief, krumm"
+    },
+    "gate": {
+      "lemma": "gate",
+      "pos": "noun",
+      "definition": "a door in a fence or wall",
+      "synonyms": [
+        "entrance",
+        "barrier",
+        "portal"
+      ],
+      "de": "das Tor, die Pforte"
+    },
+    "ashby": {
+      "lemma": "Ashby",
+      "pos": "proper noun",
+      "definition": "the name of a farm (and its family) in the novel",
+      "synonyms": [],
+      "de": "Name eines Bauernhofs im Roman"
+    },
+    "farm": {
+      "lemma": "farm",
+      "pos": "noun",
+      "definition": "land and buildings used for growing crops or raising animals",
+      "synonyms": [
+        "homestead",
+        "ranch",
+        "holding"
+      ],
+      "de": "der Bauernhof"
+    },
+    "hung": {
+      "lemma": "hang",
+      "pos": "verb",
+      "definition": "to be attached at the top or side so that it can move",
+      "synonyms": [
+        "dangled",
+        "hinged",
+        "sat"
+      ],
+      "de": "hängen"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "former; as before",
+      "synonyms": [
+        "former",
+        "previous",
+        "usual"
+      ],
+      "de": "alt, früher"
+    },
+    "angle": {
+      "lemma": "angle",
+      "pos": "noun",
+      "definition": "the slant or tilt of something",
+      "synonyms": [
+        "slant",
+        "tilt",
+        "slope"
+      ],
+      "de": "der Winkel, die Schräge"
+    },
+    "hand": {
+      "lemma": "hand",
+      "pos": "noun",
+      "definition": "the part of the arm at the end used for holding; (here) a person",
+      "synonyms": [
+        "person",
+        "worker",
+        "fingers"
+      ],
+      "de": "die Hand"
+    },
+    "touched": {
+      "lemma": "touch",
+      "pos": "verb",
+      "definition": "to put a hand on something; to handle it",
+      "synonyms": [
+        "handled",
+        "moved",
+        "disturbed"
+      ],
+      "de": "berühren, anfassen"
+    },
+    "gone": {
+      "lemma": "go",
+      "pos": "verb",
+      "definition": "to leave a place (be gone = be away)",
+      "synonyms": [
+        "away",
+        "departed",
+        "absent"
+      ],
+      "de": "weg sein, fort sein"
+    },
+    "faithfulness": {
+      "lemma": "faithfulness",
+      "pos": "noun",
+      "definition": "the quality of staying exactly the same, loyal to the past",
+      "synonyms": [
+        "constancy",
+        "loyalty",
+        "steadfastness"
+      ],
+      "de": "die Treue, die Beständigkeit"
+    },
+    "things": {
+      "lemma": "thing",
+      "pos": "noun",
+      "definition": "an object; (things) the surroundings in general",
+      "synonyms": [
+        "object",
+        "item",
+        "surroundings"
+      ],
+      "de": "das Ding"
+    },
+    "alteration": {
+      "lemma": "alteration",
+      "pos": "noun",
+      "definition": "a change",
+      "synonyms": [
+        "change",
+        "modification",
+        "transformation"
+      ],
+      "de": "die Veränderung"
+    },
+    "troubled": {
+      "lemma": "trouble",
+      "pos": "verb",
+      "definition": "to make someone worried or uneasy",
+      "synonyms": [
+        "disturbed",
+        "worried",
+        "unsettled"
+      ],
+      "de": "beunruhigen, bekümmern"
+    },
+    "seemed": {
+      "lemma": "seem",
+      "pos": "verb",
+      "definition": "to give the impression of being something",
+      "synonyms": [
+        "appeared",
+        "looked",
+        "felt"
+      ],
+      "de": "scheinen"
+    },
+    "waiting": {
+      "lemma": "wait",
+      "pos": "verb",
+      "definition": "to stay in place until someone comes",
+      "synonyms": [
+        "expecting",
+        "awaiting",
+        "lingering"
+      ],
+      "de": "warten"
+    },
+    "girl": {
+      "lemma": "girl",
+      "pos": "noun",
+      "definition": "a female child or young woman",
+      "synonyms": [
+        "lass",
+        "young woman",
+        "maiden"
+      ],
+      "de": "das Mädchen"
+    },
+    "come": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to move toward a place (come back = return)",
+      "synonyms": [
+        "return",
+        "arrive",
+        "approach"
+      ],
+      "de": "kommen"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adverb",
+      "definition": "to a former place (come back = return)",
+      "synonyms": [
+        "again",
+        "home",
+        "in return"
+      ],
+      "de": "zurück"
+    },
+    "greeting": {
+      "lemma": "greeting",
+      "pos": "noun",
+      "definition": "words or signs of welcome",
+      "synonyms": [
+        "welcome",
+        "salutation",
+        "hello"
+      ],
+      "de": "der Gruß, die Begrüßung"
+    },
+    "woman": {
+      "lemma": "woman",
+      "pos": "noun",
+      "definition": "an adult female person",
+      "synonyms": [
+        "lady",
+        "female",
+        "adult"
+      ],
+      "de": "die Frau"
+    },
+    "walked": {
+      "lemma": "walk",
+      "pos": "verb",
+      "definition": "to move on foot",
+      "synonyms": [
+        "strolled",
+        "went",
+        "stepped"
+      ],
+      "de": "gehen, laufen"
+    },
+    "place": {
+      "lemma": "place",
+      "pos": "noun",
+      "definition": "position (in her place = instead of her)",
+      "synonyms": [
+        "stead",
+        "position",
+        "room"
+      ],
+      "de": "der Platz, die Stelle"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "selection"
+      ],
+      "de": "die Auswahlmöglichkeit, die Antwortoption"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most suitably or accurately (best describes = describes most accurately)",
+      "synonyms": [
+        "most accurately",
+        "most fully",
+        "most suitably"
+      ],
+      "de": "am besten"
+    },
+    "describes": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "characterize",
+        "depict"
+      ],
+      "de": "beschreiben"
+    },
+    "function": {
+      "lemma": "function",
+      "pos": "noun",
+      "definition": "the job or purpose that something has",
+      "synonyms": [
+        "role",
+        "purpose",
+        "job"
+      ],
+      "de": "die Funktion, die Aufgabe"
+    },
+    "underlined": {
+      "lemma": "underlined",
+      "pos": "adjective",
+      "definition": "with a line drawn under it to mark it",
+      "synonyms": [
+        "marked",
+        "highlighted",
+        "emphasized"
+      ],
+      "de": "unterstrichen"
+    },
+    "sentence": {
+      "lemma": "sentence",
+      "pos": "noun",
+      "definition": "a group of words that expresses a complete thought",
+      "synonyms": [
+        "statement",
+        "clause",
+        "line"
+      ],
+      "de": "der Satz"
+    },
+    "whole": {
+      "lemma": "whole",
+      "pos": "noun",
+      "definition": "the complete thing (as a whole = taken all together)",
+      "synonyms": [
+        "entirety",
+        "totality",
+        "unit"
+      ],
+      "de": "das Ganze"
+    },
+    "explains": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give the reason for something",
+      "synonyms": [
+        "accounts for",
+        "clarifies",
+        "makes clear"
+      ],
+      "de": "erklären"
+    },
+    "escaped": {
+      "lemma": "escape",
+      "pos": "verb",
+      "definition": "to avoid something unwanted",
+      "synonyms": [
+        "avoided",
+        "evaded",
+        "been spared"
+      ],
+      "de": "entgehen, verschont bleiben"
+    },
+    "changes": {
+      "lemma": "change",
+      "pos": "noun",
+      "definition": "the act of becoming different",
+      "synonyms": [
+        "alteration",
+        "transformation",
+        "shift"
+      ],
+      "de": "die Veränderung"
+    },
+    "transformed": {
+      "lemma": "transform",
+      "pos": "verb",
+      "definition": "to change something completely",
+      "synonyms": [
+        "changed",
+        "reshaped",
+        "altered"
+      ],
+      "de": "verwandeln, umgestalten"
+    },
+    "surrounding": {
+      "lemma": "surrounding",
+      "pos": "adjective",
+      "definition": "all around a place",
+      "synonyms": [
+        "nearby",
+        "neighboring",
+        "adjacent"
+      ],
+      "de": "umliegend, umgebend"
+    },
+    "countryside": {
+      "lemma": "countryside",
+      "pos": "noun",
+      "definition": "land outside towns and cities",
+      "synonyms": [
+        "rural area",
+        "country",
+        "landscape"
+      ],
+      "de": "die Landschaft, das Land"
+    },
+    "reveals": {
+      "lemma": "reveal",
+      "pos": "verb",
+      "definition": "to make something known that was hidden",
+      "synonyms": [
+        "shows",
+        "discloses",
+        "uncovers"
+      ],
+      "de": "enthüllen, offenbaren"
+    },
+    "unchanged": {
+      "lemma": "unchanged",
+      "pos": "adjective",
+      "definition": "not changed; the same as before",
+      "synonyms": [
+        "unaltered",
+        "the same",
+        "constant"
+      ],
+      "de": "unverändert"
+    },
+    "appearance": {
+      "lemma": "appearance",
+      "pos": "noun",
+      "definition": "the way something looks",
+      "synonyms": [
+        "look",
+        "aspect",
+        "outward form"
+      ],
+      "de": "das Aussehen, die Erscheinung"
+    },
+    "makes": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause someone to be or feel something",
+      "synonyms": [
+        "causes",
+        "renders",
+        "leaves"
+      ],
+      "de": "machen, bewirken"
+    },
+    "aware": {
+      "lemma": "aware",
+      "pos": "adjective",
+      "definition": "knowing or realizing something",
+      "synonyms": [
+        "conscious",
+        "mindful",
+        "cognizant"
+      ],
+      "de": "bewusst"
+    },
+    "changed": {
+      "lemma": "change",
+      "pos": "verb",
+      "definition": "to become different",
+      "synonyms": [
+        "altered",
+        "grown different",
+        "transformed"
+      ],
+      "de": "sich verändern"
+    },
+    "indicates": {
+      "lemma": "indicate",
+      "pos": "verb",
+      "definition": "to show or suggest something",
+      "synonyms": [
+        "shows",
+        "signals",
+        "suggests"
+      ],
+      "de": "anzeigen, darauf hindeuten"
+    },
+    "regrets": {
+      "lemma": "regret",
+      "pos": "verb",
+      "definition": "to feel sorry about something one has done",
+      "synonyms": [
+        "rues",
+        "repents",
+        "laments"
+      ],
+      "de": "bereuen, bedauern"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to go away from a place",
+      "synonyms": [
+        "departed",
+        "quit",
+        "abandoned"
+      ],
+      "de": "verlassen"
+    },
+    "intends": {
+      "lemma": "intend",
+      "pos": "verb",
+      "definition": "to plan to do something",
+      "synonyms": [
+        "plans",
+        "means",
+        "aims"
+      ],
+      "de": "beabsichtigen, vorhaben"
+    },
+    "remain": {
+      "lemma": "remain",
+      "pos": "verb",
+      "definition": "to stay in a place",
+      "synonyms": [
+        "stay",
+        "stop",
+        "settle"
+      ],
+      "de": "bleiben"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "noun",
+      "definition": "benefit (for good = forever, permanently)",
+      "synonyms": [
+        "permanently",
+        "forever",
+        "for always"
+      ],
+      "de": "für immer (for good)"
+    },
+    "suggests": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to indicate something indirectly",
+      "synonyms": [
+        "implies",
+        "hints",
+        "indicates"
+      ],
+      "de": "nahelegen, andeuten"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "definition": "men, women and children; the inhabitants of a place",
+      "synonyms": [
+        "residents",
+        "inhabitants",
+        "folk"
+      ],
+      "de": "die Leute, die Menschen"
+    },
+    "forgotten": {
+      "lemma": "forget",
+      "pos": "verb",
+      "definition": "to fail to remember",
+      "synonyms": [
+        "failed to remember",
+        "lost track of",
+        "overlooked"
+      ],
+      "de": "vergessen"
+    },
+    "longer": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time (no longer = not anymore)",
+      "synonyms": [
+        "anymore",
+        "any more",
+        "still"
+      ],
+      "de": "länger (nicht mehr)"
+    },
+    "recognize": {
+      "lemma": "recognize",
+      "pos": "verb",
+      "definition": "to know who someone is when you see them",
+      "synonyms": [
+        "know",
+        "identify",
+        "remember"
+      ],
+      "de": "erkennen, wiedererkennen"
+    }
+  }
+}

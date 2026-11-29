@@ -1,0 +1,811 @@
+{
+  "id": "q-hot-jupiter-reinflation",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "blocks": [
+    {
+      "text": "Many hot Jupiters—gas giants orbiting very close to their stars—are larger than models of planetary cooling predict. One class of explanation holds that part of the starlight such a planet receives is carried deep into its interior, heating it; another holds that these planets simply cool and contract more slowly than expected after forming. Astronomer Tomas Leclerc pointed out that only the first would allow a planet to swell again if its star grew brighter, as stars do late in their lives. In a survey of hot Jupiters orbiting such aging stars, his team found several that appear larger than even slowed cooling could explain."
+    }
+  ],
+  "question": "Which choice best states the main idea of the text?",
+  "choices": {
+    "A": "Leclerc's survey indicates that hot Jupiters orbiting aging stars are, on average, larger than those orbiting younger stars.",
+    "B": "Hot Jupiters' unexpected sizes are better accounted for by slowed cooling than by heat carried into their interiors.",
+    "C": "A prediction that separates two accounts of hot Jupiters' sizes has yielded observations that lend support to one of them.",
+    "D": "Astronomers cannot yet choose between two accounts of hot Jupiters' sizes, since both predict that the planets should be large."
+  },
+  "answer": "C",
+  "explanation": "The text lays out two explanations, describes a prediction only one of them makes (a planet swelling again as its star brightens), and reports planets around aging stars that \"appear larger than even slowed cooling could explain.\" That result supports the heating explanation, so the text as a whole is about a test that favors one account.",
+  "why": {
+    "A": "A comparison the text never makes. The survey looked at planets around aging stars; nothing is said about planets around younger stars or about averages.",
+    "B": "Reverses the result. The planets found are larger than \"even slowed cooling could explain,\" which favors the heating explanation.",
+    "D": "Half right. Both explanations do account for large planets, but Leclerc's test and survey are the text's point: they give a way to choose between them."
+  },
+  "glossary": {
+    "hot": {
+      "lemma": "hot",
+      "pos": "adjective",
+      "definition": "having a high temperature",
+      "synonyms": [
+        "scorching",
+        "heated",
+        "burning"
+      ],
+      "de": "heiß"
+    },
+    "jupiters": {
+      "lemma": "Jupiter",
+      "pos": "noun",
+      "definition": "\"hot Jupiter\": a giant gas planet, like Jupiter, that orbits very close to its star",
+      "synonyms": [
+        "gas giant",
+        "giant planet"
+      ],
+      "de": "der Jupiter (hier: Gasriese)"
+    },
+    "gas": {
+      "lemma": "gas",
+      "pos": "noun",
+      "definition": "a substance like air that is neither solid nor liquid",
+      "synonyms": [
+        "vapor",
+        "air"
+      ],
+      "de": "das Gas"
+    },
+    "giants": {
+      "lemma": "giant",
+      "pos": "noun",
+      "definition": "something much larger than others of its kind; \"gas giant\" means a huge planet made mostly of gas",
+      "synonyms": [
+        "colossus",
+        "titan",
+        "behemoth"
+      ],
+      "de": "der Riese"
+    },
+    "orbiting": {
+      "lemma": "orbit",
+      "pos": "verb",
+      "definition": "to move in a curved path around a star or planet",
+      "synonyms": [
+        "circle",
+        "revolve around",
+        "circuit"
+      ],
+      "de": "umkreisen"
+    },
+    "close": {
+      "lemma": "close",
+      "pos": "adverb",
+      "definition": "a short distance away",
+      "synonyms": [
+        "near",
+        "nearby"
+      ],
+      "de": "nah"
+    },
+    "stars": {
+      "lemma": "star",
+      "pos": "noun",
+      "definition": "a huge ball of burning gas in space, such as the Sun",
+      "synonyms": [
+        "sun",
+        "celestial body"
+      ],
+      "de": "der Stern"
+    },
+    "larger": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "greater in size",
+      "synonyms": [
+        "bigger",
+        "greater",
+        "more massive"
+      ],
+      "de": "größer"
+    },
+    "models": {
+      "lemma": "model",
+      "pos": "noun",
+      "definition": "a mathematical description used to predict how something works",
+      "synonyms": [
+        "simulation",
+        "framework",
+        "representation"
+      ],
+      "de": "das Modell"
+    },
+    "planetary": {
+      "lemma": "planetary",
+      "pos": "adjective",
+      "definition": "having to do with planets",
+      "synonyms": [
+        "planet-related",
+        "astronomical"
+      ],
+      "de": "planetar, Planeten-"
+    },
+    "cooling": {
+      "lemma": "cooling",
+      "pos": "noun",
+      "definition": "the process of becoming colder",
+      "synonyms": [
+        "chilling",
+        "loss of heat"
+      ],
+      "de": "die Abkühlung"
+    },
+    "predict": {
+      "lemma": "predict",
+      "pos": "verb",
+      "definition": "to say that something will happen or be true",
+      "synonyms": [
+        "forecast",
+        "anticipate",
+        "project"
+      ],
+      "de": "vorhersagen"
+    },
+    "class": {
+      "lemma": "class",
+      "pos": "noun",
+      "definition": "a group of things that share features",
+      "synonyms": [
+        "category",
+        "type",
+        "group"
+      ],
+      "de": "die Klasse, die Gruppe"
+    },
+    "explanation": {
+      "lemma": "explanation",
+      "pos": "noun",
+      "definition": "a reason or account that makes clear why something happens",
+      "synonyms": [
+        "account",
+        "interpretation",
+        "theory"
+      ],
+      "de": "die Erklärung"
+    },
+    "holds": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to believe or state that something is true",
+      "synonyms": [
+        "maintain",
+        "assert",
+        "contend"
+      ],
+      "de": "behaupten, vertreten"
+    },
+    "part": {
+      "lemma": "part",
+      "pos": "noun",
+      "definition": "a portion of something",
+      "synonyms": [
+        "portion",
+        "share",
+        "fraction"
+      ],
+      "de": "der Teil"
+    },
+    "starlight": {
+      "lemma": "starlight",
+      "pos": "noun",
+      "definition": "light given off by a star",
+      "synonyms": [
+        "stellar light",
+        "radiance"
+      ],
+      "de": "das Sternenlicht"
+    },
+    "planet": {
+      "lemma": "planet",
+      "pos": "noun",
+      "definition": "a large round body in space that moves around a star",
+      "synonyms": [
+        "world",
+        "celestial body"
+      ],
+      "de": "der Planet"
+    },
+    "receives": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to get or be given something",
+      "synonyms": [
+        "get",
+        "obtain",
+        "take in"
+      ],
+      "de": "empfangen, erhalten"
+    },
+    "carried": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to move something from one place to another",
+      "synonyms": [
+        "transport",
+        "convey",
+        "transfer"
+      ],
+      "de": "transportieren, tragen"
+    },
+    "deep": {
+      "lemma": "deep",
+      "pos": "adjective",
+      "definition": "far below the surface",
+      "synonyms": [
+        "profound",
+        "low-lying",
+        "far down"
+      ],
+      "de": "tief"
+    },
+    "interior": {
+      "lemma": "interior",
+      "pos": "noun",
+      "definition": "the inside part of something",
+      "synonyms": [
+        "inside",
+        "core",
+        "center"
+      ],
+      "de": "das Innere"
+    },
+    "heating": {
+      "lemma": "heat",
+      "pos": "verb",
+      "definition": "to make something warmer",
+      "synonyms": [
+        "warm",
+        "heat up"
+      ],
+      "de": "erhitzen, erwärmen"
+    },
+    "planets": {
+      "lemma": "planet",
+      "pos": "noun",
+      "definition": "a large round body in space that moves around a star",
+      "synonyms": [
+        "world",
+        "celestial body"
+      ],
+      "de": "der Planet"
+    },
+    "simply": {
+      "lemma": "simply",
+      "pos": "adverb",
+      "definition": "only; just",
+      "synonyms": [
+        "merely",
+        "just",
+        "only"
+      ],
+      "de": "einfach, bloß"
+    },
+    "cool": {
+      "lemma": "cool",
+      "pos": "verb",
+      "definition": "to become colder",
+      "synonyms": [
+        "chill",
+        "lose heat"
+      ],
+      "de": "abkühlen"
+    },
+    "contract": {
+      "lemma": "contract",
+      "pos": "verb",
+      "definition": "to become smaller",
+      "synonyms": [
+        "shrink",
+        "condense",
+        "compress"
+      ],
+      "de": "schrumpfen, sich zusammenziehen"
+    },
+    "slowly": {
+      "lemma": "slowly",
+      "pos": "adverb",
+      "definition": "at a low speed; gradually",
+      "synonyms": [
+        "gradually",
+        "unhurriedly"
+      ],
+      "de": "langsam"
+    },
+    "expected": {
+      "lemma": "expect",
+      "pos": "verb",
+      "definition": "to think that something will or should happen",
+      "synonyms": [
+        "anticipate",
+        "predict",
+        "foresee"
+      ],
+      "de": "erwarten"
+    },
+    "forming": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come into existence",
+      "synonyms": [
+        "develop",
+        "originate",
+        "arise"
+      ],
+      "de": "entstehen"
+    },
+    "astronomer": {
+      "lemma": "astronomer",
+      "pos": "noun",
+      "definition": "a scientist who studies stars, planets and space",
+      "synonyms": [
+        "stargazer",
+        "space scientist"
+      ],
+      "de": "der Astronom, die Astronomin"
+    },
+    "tomas": {
+      "lemma": "Tomas",
+      "pos": "proper noun",
+      "definition": "first name of Tomas Leclerc, an astronomer in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Astronomen"
+    },
+    "leclerc": {
+      "lemma": "Leclerc",
+      "pos": "proper noun",
+      "definition": "surname of Tomas Leclerc, an astronomer in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Astronomen"
+    },
+    "pointed": {
+      "lemma": "point",
+      "pos": "verb",
+      "definition": "\"point out\": to draw attention to a fact",
+      "synonyms": [
+        "indicate",
+        "note",
+        "observe"
+      ],
+      "de": "hinweisen"
+    },
+    "allow": {
+      "lemma": "allow",
+      "pos": "verb",
+      "definition": "to make something possible",
+      "synonyms": [
+        "permit",
+        "enable",
+        "let"
+      ],
+      "de": "ermöglichen, erlauben"
+    },
+    "swell": {
+      "lemma": "swell",
+      "pos": "verb",
+      "definition": "to become larger, especially by expanding",
+      "synonyms": [
+        "expand",
+        "inflate",
+        "enlarge"
+      ],
+      "de": "anschwellen, sich ausdehnen"
+    },
+    "star": {
+      "lemma": "star",
+      "pos": "noun",
+      "definition": "a huge ball of burning gas in space, such as the Sun",
+      "synonyms": [
+        "sun",
+        "celestial body"
+      ],
+      "de": "der Stern"
+    },
+    "grew": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to become; to change into a certain state",
+      "synonyms": [
+        "become",
+        "turn",
+        "get"
+      ],
+      "de": "werden"
+    },
+    "brighter": {
+      "lemma": "bright",
+      "pos": "adjective",
+      "definition": "giving off much light",
+      "synonyms": [
+        "luminous",
+        "radiant",
+        "brilliant"
+      ],
+      "de": "hell"
+    },
+    "late": {
+      "lemma": "late",
+      "pos": "adverb",
+      "definition": "near the end of a period of time",
+      "synonyms": [
+        "toward the end",
+        "at a late stage"
+      ],
+      "de": "spät"
+    },
+    "lives": {
+      "lemma": "life",
+      "pos": "noun",
+      "definition": "the period during which something exists",
+      "synonyms": [
+        "lifetime",
+        "existence",
+        "lifespan"
+      ],
+      "de": "das Leben"
+    },
+    "survey": {
+      "lemma": "survey",
+      "pos": "noun",
+      "definition": "a systematic study of a group of things",
+      "synonyms": [
+        "study",
+        "census",
+        "review"
+      ],
+      "de": "die Durchmusterung, die Untersuchung"
+    },
+    "aging": {
+      "lemma": "aging",
+      "pos": "adjective",
+      "definition": "growing old",
+      "synonyms": [
+        "ageing",
+        "elderly",
+        "maturing"
+      ],
+      "de": "alternd"
+    },
+    "team": {
+      "lemma": "team",
+      "pos": "noun",
+      "definition": "a group of people who work together",
+      "synonyms": [
+        "group",
+        "crew",
+        "unit"
+      ],
+      "de": "das Team"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research or study",
+      "synonyms": [
+        "discover",
+        "determine",
+        "detect"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not a lot",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere"
+    },
+    "appear": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to seem",
+      "synonyms": [
+        "seem",
+        "look",
+        "come across as"
+      ],
+      "de": "scheinen, wirken"
+    },
+    "slowed": {
+      "lemma": "slow",
+      "pos": "adjective",
+      "definition": "made slower than normal",
+      "synonyms": [
+        "reduced",
+        "decelerated",
+        "delayed"
+      ],
+      "de": "verlangsamt"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give a reason for something",
+      "synonyms": [
+        "account for",
+        "make clear",
+        "clarify"
+      ],
+      "de": "erklären"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick from",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahlmöglichkeit, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly"
+      ],
+      "de": "am besten"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to express something clearly in words",
+      "synonyms": [
+        "express",
+        "declare",
+        "say"
+      ],
+      "de": "angeben, darlegen"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "central",
+        "chief",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or point being expressed",
+      "synonyms": [
+        "point",
+        "notion",
+        "message"
+      ],
+      "de": "die Idee, der Gedanke"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing"
+      ],
+      "de": "der Text"
+    },
+    "indicates": {
+      "lemma": "indicate",
+      "pos": "verb",
+      "definition": "to show or suggest something",
+      "synonyms": [
+        "show",
+        "suggest",
+        "point to"
+      ],
+      "de": "anzeigen, darauf hindeuten"
+    },
+    "average": {
+      "lemma": "average",
+      "pos": "noun",
+      "definition": "the typical amount, found by adding numbers and dividing by how many there are",
+      "synonyms": [
+        "mean",
+        "norm",
+        "typical amount"
+      ],
+      "de": "der Durchschnitt"
+    },
+    "younger": {
+      "lemma": "young",
+      "pos": "adjective",
+      "definition": "having existed for a shorter time",
+      "synonyms": [
+        "newer",
+        "less old"
+      ],
+      "de": "jünger"
+    },
+    "unexpected": {
+      "lemma": "unexpected",
+      "pos": "adjective",
+      "definition": "not predicted or anticipated",
+      "synonyms": [
+        "surprising",
+        "unforeseen",
+        "unanticipated"
+      ],
+      "de": "unerwartet"
+    },
+    "sizes": {
+      "lemma": "size",
+      "pos": "noun",
+      "definition": "how big something is",
+      "synonyms": [
+        "dimensions",
+        "bulk",
+        "extent"
+      ],
+      "de": "die Größe"
+    },
+    "better": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "more successfully or suitably",
+      "synonyms": [
+        "more fully",
+        "more suitably"
+      ],
+      "de": "besser"
+    },
+    "accounted": {
+      "lemma": "account",
+      "pos": "verb",
+      "definition": "\"account for\": to explain",
+      "synonyms": [
+        "explain",
+        "justify",
+        "cover"
+      ],
+      "de": "erklären"
+    },
+    "heat": {
+      "lemma": "heat",
+      "pos": "noun",
+      "definition": "energy that makes something warm",
+      "synonyms": [
+        "warmth",
+        "thermal energy"
+      ],
+      "de": "die Wärme"
+    },
+    "interiors": {
+      "lemma": "interior",
+      "pos": "noun",
+      "definition": "the inside part of something",
+      "synonyms": [
+        "inside",
+        "core",
+        "center"
+      ],
+      "de": "das Innere"
+    },
+    "prediction": {
+      "lemma": "prediction",
+      "pos": "noun",
+      "definition": "a statement about what will happen",
+      "synonyms": [
+        "forecast",
+        "projection",
+        "expectation"
+      ],
+      "de": "die Vorhersage, die Prognose"
+    },
+    "separates": {
+      "lemma": "separate",
+      "pos": "verb",
+      "definition": "to tell two things apart",
+      "synonyms": [
+        "distinguish",
+        "differentiate",
+        "divide"
+      ],
+      "de": "unterscheiden, trennen"
+    },
+    "accounts": {
+      "lemma": "account",
+      "pos": "noun",
+      "definition": "an explanation of how or why something happens",
+      "synonyms": [
+        "explanation",
+        "theory",
+        "version"
+      ],
+      "de": "die Erklärung"
+    },
+    "yielded": {
+      "lemma": "yield",
+      "pos": "verb",
+      "definition": "to produce a result",
+      "synonyms": [
+        "produce",
+        "give",
+        "generate"
+      ],
+      "de": "ergeben, liefern"
+    },
+    "observations": {
+      "lemma": "observation",
+      "pos": "noun",
+      "definition": "something noticed or measured by watching carefully",
+      "synonyms": [
+        "finding",
+        "measurement",
+        "sighting"
+      ],
+      "de": "die Beobachtung"
+    },
+    "lend": {
+      "lemma": "lend",
+      "pos": "verb",
+      "definition": "\"lend support to\": to add support to",
+      "synonyms": [
+        "give",
+        "add",
+        "provide"
+      ],
+      "de": "verleihen, geben"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "noun",
+      "definition": "evidence or help that makes an idea more believable",
+      "synonyms": [
+        "backing",
+        "confirmation",
+        "corroboration"
+      ],
+      "de": "die Stütze, die Bestätigung"
+    },
+    "astronomers": {
+      "lemma": "astronomer",
+      "pos": "noun",
+      "definition": "a scientist who studies stars, planets and space",
+      "synonyms": [
+        "stargazer",
+        "space scientist"
+      ],
+      "de": "der Astronom, die Astronomin"
+    },
+    "choose": {
+      "lemma": "choose",
+      "pos": "verb",
+      "definition": "to pick one from several possibilities",
+      "synonyms": [
+        "select",
+        "decide",
+        "pick"
+      ],
+      "de": "wählen, sich entscheiden"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big in size or amount",
+      "synonyms": [
+        "big",
+        "great",
+        "considerable"
+      ],
+      "de": "groß"
+    }
+  }
+}

@@ -1,0 +1,673 @@
+{
+  "id": "q-cactus-wrens",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "After a 1998 fire swept through a coastal sage scrub reserve in southern California, volunteer naturalist Lena Ortiz wrote in her field log that the reserve's cactus wrens might recover sooner where burned prickly-pear cactus, in which the birds nest, resprouted from surviving roots than where it had to regrow from seed. The log was filed away and went unread until 2021. Ortiz's speculation ______ the central conclusion of a ten-year study published in 2019: wren recovery after fire tracked how quickly nest-sized cactus returned, which was far faster where roots had survived, rather than the total amount of new cactus."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "corroborated",
+    "B": "anticipated",
+    "C": "informed",
+    "D": "echoed"
+  },
+  "answer": "B",
+  "explanation": "To anticipate is to foresee something before it happens. Ortiz's guess came first (1998) and matches what the 2019 study later concluded. The dates and the word \"speculation\" rule out every near-synonym: the log was unread until 2021, and it held a guess, not data.",
+  "why": {
+    "A": "Fails on the word \"speculation.\" Corroborating means confirming with evidence, but Ortiz only wrote what the wrens \"might\" do. A guess cannot confirm a conclusion.",
+    "C": "Fails on the dates. The log \"went unread until 2021,\" two years after the study appeared, so it cannot have informed the study.",
+    "D": "Reverses the order. To echo is to repeat something said earlier, but Ortiz wrote first; if anything the study echoed her."
+  },
+  "glossary": {
+    "fire": {
+      "lemma": "fire",
+      "pos": "noun",
+      "definition": "flames that burn and destroy plants and land",
+      "synonyms": [
+        "blaze",
+        "wildfire",
+        "burning"
+      ],
+      "de": "das Feuer, der Brand"
+    },
+    "swept": {
+      "lemma": "sweep",
+      "pos": "verb",
+      "definition": "to move quickly and with force across an area",
+      "synonyms": [
+        "raced",
+        "spread",
+        "rushed"
+      ],
+      "de": "fegen, sich ausbreiten"
+    },
+    "coastal": {
+      "lemma": "coastal",
+      "pos": "adjective",
+      "definition": "on or near the coast",
+      "synonyms": [
+        "seaside",
+        "shoreline",
+        "littoral"
+      ],
+      "de": "Küsten-, an der Küste"
+    },
+    "sage": {
+      "lemma": "sage",
+      "pos": "noun",
+      "definition": "a plant with grayish leaves; 'coastal sage scrub' is a dry shrubland near the California coast",
+      "synonyms": [
+        "sagebrush",
+        "salvia"
+      ],
+      "de": "der Salbei"
+    },
+    "scrub": {
+      "lemma": "scrub",
+      "pos": "noun",
+      "definition": "land covered with low bushes and small trees",
+      "synonyms": [
+        "brush",
+        "shrubland",
+        "bushland"
+      ],
+      "de": "das Buschland, das Gestrüpp"
+    },
+    "reserve": {
+      "lemma": "reserve",
+      "pos": "noun",
+      "definition": "an area of land where nature is protected",
+      "synonyms": [
+        "preserve",
+        "sanctuary",
+        "park"
+      ],
+      "de": "das Schutzgebiet, das Reservat"
+    },
+    "southern": {
+      "lemma": "southern",
+      "pos": "adjective",
+      "definition": "in or from the south",
+      "synonyms": [
+        "south",
+        "meridional"
+      ],
+      "de": "südlich, Süd-"
+    },
+    "california": {
+      "lemma": "California",
+      "pos": "proper noun",
+      "definition": "a state on the west coast of the United States",
+      "synonyms": [],
+      "de": "Kalifornien"
+    },
+    "volunteer": {
+      "lemma": "volunteer",
+      "pos": "adjective",
+      "definition": "working without pay, by choice",
+      "synonyms": [
+        "unpaid",
+        "voluntary",
+        "amateur"
+      ],
+      "de": "ehrenamtlich, freiwillig"
+    },
+    "naturalist": {
+      "lemma": "naturalist",
+      "pos": "noun",
+      "definition": "a person who studies plants and animals, especially by watching them in nature",
+      "synonyms": [
+        "nature observer",
+        "field biologist",
+        "natural historian"
+      ],
+      "de": "der Naturforscher, die Naturforscherin"
+    },
+    "lena": {
+      "lemma": "Lena",
+      "pos": "proper noun",
+      "definition": "first name of Lena Ortiz, an ecologist mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Ökologin"
+    },
+    "ortiz": {
+      "lemma": "Ortiz",
+      "pos": "proper noun",
+      "definition": "surname of Lena Ortiz, an ecologist mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Ökologin"
+    },
+    "wrote": {
+      "lemma": "write",
+      "pos": "verb",
+      "definition": "to put words on paper",
+      "synonyms": [
+        "recorded",
+        "noted",
+        "jotted down"
+      ],
+      "de": "schreiben"
+    },
+    "field": {
+      "lemma": "field",
+      "pos": "noun",
+      "definition": "the natural environment, outside the laboratory; used before a noun ('field study')",
+      "synonyms": [
+        "outdoor",
+        "in situ"
+      ],
+      "de": "das Feld, Feld-, Freiland-"
+    },
+    "log": {
+      "lemma": "log",
+      "pos": "noun",
+      "definition": "a written daily record of events or observations",
+      "synonyms": [
+        "journal",
+        "diary",
+        "record"
+      ],
+      "de": "das Protokoll, das Tagebuch"
+    },
+    "cactus": {
+      "lemma": "cactus",
+      "pos": "noun",
+      "definition": "a desert plant with a thick stem, usually covered in spines",
+      "synonyms": [
+        "succulent",
+        "prickly plant"
+      ],
+      "de": "der Kaktus"
+    },
+    "wrens": {
+      "lemma": "wren",
+      "pos": "noun",
+      "definition": "a small brown songbird",
+      "synonyms": [
+        "songbirds",
+        "small birds"
+      ],
+      "de": "der Zaunkönig"
+    },
+    "recover": {
+      "lemma": "recover",
+      "pos": "verb",
+      "definition": "(of a population) to grow back to its former size",
+      "synonyms": [
+        "rebound",
+        "come back",
+        "revive"
+      ],
+      "de": "sich erholen"
+    },
+    "sooner": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "definition": "after a short time (sooner = earlier)",
+      "synonyms": [
+        "earlier",
+        "more quickly",
+        "faster"
+      ],
+      "de": "früher, eher"
+    },
+    "burned": {
+      "lemma": "burned",
+      "pos": "adjective",
+      "definition": "damaged or destroyed by fire",
+      "synonyms": [
+        "burnt",
+        "scorched",
+        "charred"
+      ],
+      "de": "verbrannt, abgebrannt"
+    },
+    "prickly-pear": {
+      "lemma": "prickly pear",
+      "pos": "noun",
+      "definition": "a cactus with flat, spiny pads and edible fruit",
+      "synonyms": [
+        "opuntia",
+        "nopal"
+      ],
+      "de": "der Feigenkaktus"
+    },
+    "birds": {
+      "lemma": "bird",
+      "pos": "noun",
+      "definition": "an animal with feathers and wings that usually can fly",
+      "synonyms": [
+        "avians",
+        "fowl"
+      ],
+      "de": "der Vogel"
+    },
+    "nest": {
+      "lemma": "nest",
+      "pos": "verb",
+      "definition": "to build or live in a nest",
+      "synonyms": [
+        "roost",
+        "breed",
+        "lodge"
+      ],
+      "de": "nisten"
+    },
+    "resprouted": {
+      "lemma": "resprout",
+      "pos": "verb",
+      "definition": "to grow new shoots again after being damaged",
+      "synonyms": [
+        "regrew",
+        "sprouted again",
+        "regenerated"
+      ],
+      "de": "wieder austreiben"
+    },
+    "surviving": {
+      "lemma": "surviving",
+      "pos": "adjective",
+      "definition": "still alive after a danger",
+      "synonyms": [
+        "remaining",
+        "living",
+        "enduring"
+      ],
+      "de": "überlebend"
+    },
+    "roots": {
+      "lemma": "root",
+      "pos": "noun",
+      "definition": "the part of a plant that grows underground",
+      "synonyms": [
+        "rootstock",
+        "underground parts"
+      ],
+      "de": "die Wurzel"
+    },
+    "regrow": {
+      "lemma": "regrow",
+      "pos": "verb",
+      "definition": "to grow again after being damaged",
+      "synonyms": [
+        "grow back",
+        "regenerate",
+        "recover"
+      ],
+      "de": "nachwachsen"
+    },
+    "seed": {
+      "lemma": "seed",
+      "pos": "noun",
+      "definition": "the small part of a plant from which a new plant grows ('seed bank' = the store of seeds in the soil)",
+      "synonyms": [
+        "grain",
+        "kernel"
+      ],
+      "de": "der Samen"
+    },
+    "filed": {
+      "lemma": "file",
+      "pos": "verb",
+      "definition": "to put a document away in a place for storage ('filed away')",
+      "synonyms": [
+        "stored",
+        "put away",
+        "archived"
+      ],
+      "de": "ablegen, abheften"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "definition": "to or in another place; aside ('filed away', 'turned away')",
+      "synonyms": [
+        "aside",
+        "off",
+        "elsewhere"
+      ],
+      "de": "weg, beiseite"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "definition": "to become or remain ('went unread' = stayed unread)",
+      "synonyms": [
+        "remained",
+        "stayed",
+        "became"
+      ],
+      "de": "bleiben ('went unread' = blieb ungelesen)"
+    },
+    "unread": {
+      "lemma": "unread",
+      "pos": "adjective",
+      "definition": "not read by anyone",
+      "synonyms": [
+        "unexamined",
+        "unopened",
+        "ignored"
+      ],
+      "de": "ungelesen"
+    },
+    "speculation": {
+      "lemma": "speculation",
+      "pos": "noun",
+      "definition": "a guess formed without firm evidence",
+      "synonyms": [
+        "conjecture",
+        "guess",
+        "supposition"
+      ],
+      "de": "die Vermutung, die Spekulation"
+    },
+    "central": {
+      "lemma": "central",
+      "pos": "adjective",
+      "definition": "most important; main",
+      "synonyms": [
+        "main",
+        "chief",
+        "key"
+      ],
+      "de": "zentral, Haupt-"
+    },
+    "conclusion": {
+      "lemma": "conclusion",
+      "pos": "noun",
+      "definition": "a judgment reached after considering evidence",
+      "synonyms": [
+        "inference",
+        "judgment",
+        "verdict"
+      ],
+      "de": "die Schlussfolgerung"
+    },
+    "ten-year": {
+      "lemma": "ten-year",
+      "pos": "adjective",
+      "definition": "lasting ten years",
+      "synonyms": [
+        "decade-long",
+        "ten-year-long"
+      ],
+      "de": "zehnjährig"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a piece of scientific research",
+      "synonyms": [
+        "investigation",
+        "research project",
+        "experiment"
+      ],
+      "de": "die Studie"
+    },
+    "published": {
+      "lemma": "publish",
+      "pos": "verb",
+      "definition": "to make writing available to the public, for example in a journal",
+      "synonyms": [
+        "issued",
+        "printed",
+        "released"
+      ],
+      "de": "veröffentlichen"
+    },
+    "wren": {
+      "lemma": "wren",
+      "pos": "noun",
+      "definition": "a small brown songbird ('cactus wren' = a large wren of dry regions)",
+      "synonyms": [
+        "songbird",
+        "small bird"
+      ],
+      "de": "der Zaunkönig"
+    },
+    "recovery": {
+      "lemma": "recovery",
+      "pos": "noun",
+      "definition": "a return to a normal or healthy state after a loss",
+      "synonyms": [
+        "comeback",
+        "rebound",
+        "revival"
+      ],
+      "de": "die Erholung"
+    },
+    "tracked": {
+      "lemma": "track",
+      "pos": "verb",
+      "definition": "to follow and record something over time",
+      "synonyms": [
+        "followed",
+        "monitored",
+        "traced"
+      ],
+      "de": "verfolgen"
+    },
+    "quickly": {
+      "lemma": "quickly",
+      "pos": "adverb",
+      "definition": "fast; in a short time",
+      "synonyms": [
+        "rapidly",
+        "fast",
+        "swiftly"
+      ],
+      "de": "schnell"
+    },
+    "nest-sized": {
+      "lemma": "nest-sized",
+      "pos": "adjective",
+      "definition": "big enough to hold a nest",
+      "synonyms": [
+        "large enough for nesting",
+        "nest-ready"
+      ],
+      "de": "groß genug für ein Nest"
+    },
+    "returned": {
+      "lemma": "return",
+      "pos": "verb",
+      "definition": "to come or go back to a place or state",
+      "synonyms": [
+        "came back",
+        "went back",
+        "reverted"
+      ],
+      "de": "zurückkehren"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "a long way; also 'much', as in 'far more' or 'far colder'",
+      "synonyms": [
+        "much",
+        "greatly",
+        "a long way"
+      ],
+      "de": "weit; viel (vor Komparativ)"
+    },
+    "faster": {
+      "lemma": "fast",
+      "pos": "adverb",
+      "definition": "quickly (faster = more quickly)",
+      "synonyms": [
+        "quicker",
+        "more rapidly",
+        "more swiftly"
+      ],
+      "de": "schnell (schneller)"
+    },
+    "survived": {
+      "lemma": "survive",
+      "pos": "verb",
+      "definition": "to stay alive through a danger",
+      "synonyms": [
+        "outlived",
+        "withstood",
+        "endured"
+      ],
+      "de": "überleben"
+    },
+    "total": {
+      "lemma": "total",
+      "pos": "adjective",
+      "definition": "complete; counting everything",
+      "synonyms": [
+        "overall",
+        "entire",
+        "whole"
+      ],
+      "de": "gesamt, Gesamt-"
+    },
+    "amount": {
+      "lemma": "amount",
+      "pos": "noun",
+      "definition": "how much there is of something",
+      "synonyms": [
+        "quantity",
+        "volume",
+        "measure"
+      ],
+      "de": "die Menge"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "recently made or appeared",
+      "synonyms": [
+        "novel",
+        "fresh",
+        "recent"
+      ],
+      "de": "neu"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "following clearly and sensibly from what came before",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "genau, präzise"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language",
+      "synonyms": [
+        "term",
+        "expression",
+        "vocable"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words that go together",
+      "synonyms": [
+        "expression",
+        "wording",
+        "word group"
+      ],
+      "de": "der Ausdruck, die Wendung"
+    },
+    "corroborated": {
+      "lemma": "corroborate",
+      "pos": "verb",
+      "definition": "to confirm something with additional evidence",
+      "synonyms": [
+        "confirmed",
+        "substantiated",
+        "verified"
+      ],
+      "de": "bestätigen, untermauern"
+    },
+    "anticipated": {
+      "lemma": "anticipate",
+      "pos": "verb",
+      "definition": "to foresee or express something before it actually happens",
+      "synonyms": [
+        "foresaw",
+        "foreshadowed",
+        "predicted"
+      ],
+      "de": "vorwegnehmen, vorhersehen"
+    },
+    "informed": {
+      "lemma": "inform",
+      "pos": "verb",
+      "definition": "to influence or shape by supplying ideas or knowledge",
+      "synonyms": [
+        "shaped",
+        "guided",
+        "influenced"
+      ],
+      "de": "prägen, beeinflussen"
+    },
+    "echoed": {
+      "lemma": "echo",
+      "pos": "verb",
+      "definition": "to repeat something that was said earlier",
+      "synonyms": [
+        "repeated",
+        "restated",
+        "mirrored"
+      ],
+      "de": "wiederholen, widerspiegeln"
+    }
+  }
+}

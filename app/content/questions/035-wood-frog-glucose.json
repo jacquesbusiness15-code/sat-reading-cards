@@ -1,0 +1,653 @@
+{
+  "id": "q-wood-frog-glucose",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "blocks": [
+    {
+      "text": "Wood frogs survive winter by allowing much of their body water to freeze while flooding their cells with glucose, which acts as a natural antifreeze. Frogs from interior Alaska tolerate far colder temperatures than frogs from Ohio do, and when frozen they accumulate markedly higher concentrations of glucose. Physiologist Anya Petrov hypothesizes that this difference is inherited rather than produced by each frog's own exposure to harsh winters."
+    }
+  ],
+  "question": "Which finding, if true, would most directly support Petrov's hypothesis?",
+  "choices": {
+    "A": "Wood frogs from Alaska survive freezing at temperatures several degrees lower than those Ohio frogs can tolerate.",
+    "B": "Alaskan frogs raised from eggs under the same mild laboratory conditions as Ohio frogs accumulated more glucose when frozen than the Ohio frogs did.",
+    "C": "Ohio frogs kept for several weeks at temperatures typical of an Alaskan autumn accumulated as much glucose when frozen as Alaskan frogs did.",
+    "D": "In Alaskan frogs, glucose levels during freezing were higher after unusually harsh winters than after mild ones."
+  },
+  "answer": "B",
+  "explanation": "To show the difference is inherited, you must remove the frogs' own experience of harsh winters. Raising both groups from eggs under the same mild conditions does that. If the Alaskan frogs still make more glucose, the difference cannot come from their exposure to cold, which supports Petrov.",
+  "why": {
+    "A": "Restates what the text already says (Alaskan frogs tolerate colder temperatures). It does not separate inheritance from experience.",
+    "C": "Weakens the hypothesis. If cold exposure alone makes Ohio frogs match Alaskan ones, the difference looks like a response to conditions.",
+    "D": "Points the wrong way. Glucose rising after harsher winters suggests each frog's exposure matters, which is the alternative Petrov rejects."
+  },
+  "glossary": {
+    "wood": {
+      "lemma": "wood",
+      "pos": "noun",
+      "definition": "a forest; 'wood frog' is a frog of North American forests",
+      "synonyms": [
+        "forest",
+        "woodland"
+      ],
+      "de": "der Wald (Waldfrosch)"
+    },
+    "frogs": {
+      "lemma": "frog",
+      "pos": "noun",
+      "definition": "a small animal with smooth skin and long legs for jumping that lives in and near water",
+      "synonyms": [
+        "amphibians",
+        "anurans"
+      ],
+      "de": "der Frosch"
+    },
+    "survive": {
+      "lemma": "survive",
+      "pos": "verb",
+      "definition": "to stay alive through a difficult period",
+      "synonyms": [
+        "endure",
+        "outlast",
+        "withstand"
+      ],
+      "de": "überleben"
+    },
+    "winter": {
+      "lemma": "winter",
+      "pos": "noun",
+      "definition": "the coldest season of the year",
+      "synonyms": [
+        "wintertime",
+        "cold season"
+      ],
+      "de": "der Winter"
+    },
+    "allowing": {
+      "lemma": "allow",
+      "pos": "verb",
+      "definition": "to let something happen",
+      "synonyms": [
+        "letting",
+        "permitting",
+        "enabling"
+      ],
+      "de": "zulassen, erlauben"
+    },
+    "body": {
+      "lemma": "body",
+      "pos": "noun",
+      "definition": "the whole physical structure of an animal",
+      "synonyms": [
+        "physique",
+        "frame",
+        "form"
+      ],
+      "de": "der Körper"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid in seas, rivers and living bodies",
+      "synonyms": [
+        "H2O",
+        "liquid",
+        "fluid"
+      ],
+      "de": "das Wasser"
+    },
+    "freeze": {
+      "lemma": "freeze",
+      "pos": "verb",
+      "definition": "to turn into ice because of cold",
+      "synonyms": [
+        "ice over",
+        "solidify",
+        "turn to ice"
+      ],
+      "de": "gefrieren"
+    },
+    "flooding": {
+      "lemma": "flood",
+      "pos": "verb",
+      "definition": "to fill something completely with a substance",
+      "synonyms": [
+        "filling",
+        "saturating",
+        "inundating"
+      ],
+      "de": "überfluten, füllen"
+    },
+    "cells": {
+      "lemma": "cell",
+      "pos": "noun",
+      "definition": "the smallest living unit of a plant or animal",
+      "synonyms": [
+        "units",
+        "cellules"
+      ],
+      "de": "die Zelle"
+    },
+    "glucose": {
+      "lemma": "glucose",
+      "pos": "noun",
+      "definition": "a simple sugar that living things use for energy",
+      "synonyms": [
+        "blood sugar",
+        "dextrose",
+        "sugar"
+      ],
+      "de": "die Glukose, der Traubenzucker"
+    },
+    "acts": {
+      "lemma": "act",
+      "pos": "verb",
+      "definition": "to work or serve as something",
+      "synonyms": [
+        "serves",
+        "functions",
+        "works"
+      ],
+      "de": "wirken, fungieren"
+    },
+    "natural": {
+      "lemma": "natural",
+      "pos": "adjective",
+      "definition": "made by nature, not by people",
+      "synonyms": [
+        "organic",
+        "biological",
+        "native"
+      ],
+      "de": "natürlich"
+    },
+    "antifreeze": {
+      "lemma": "antifreeze",
+      "pos": "noun",
+      "definition": "a substance that lowers the freezing point of a liquid",
+      "synonyms": [
+        "cryoprotectant",
+        "de-icer"
+      ],
+      "de": "das Frostschutzmittel"
+    },
+    "interior": {
+      "lemma": "interior",
+      "pos": "adjective",
+      "definition": "away from the coast; inland",
+      "synonyms": [
+        "inland",
+        "inner",
+        "central"
+      ],
+      "de": "Inland-, im Landesinneren"
+    },
+    "alaska": {
+      "lemma": "Alaska",
+      "pos": "proper noun",
+      "definition": "a large US state in the far northwest of North America",
+      "synonyms": [],
+      "de": "Alaska"
+    },
+    "tolerate": {
+      "lemma": "tolerate",
+      "pos": "verb",
+      "definition": "to be able to survive harsh conditions",
+      "synonyms": [
+        "endure",
+        "withstand",
+        "bear"
+      ],
+      "de": "aushalten, vertragen"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "a long way; also 'much', as in 'far more' or 'far colder'",
+      "synonyms": [
+        "much",
+        "greatly",
+        "a long way"
+      ],
+      "de": "weit; viel (vor Komparativ)"
+    },
+    "colder": {
+      "lemma": "cold",
+      "pos": "adjective",
+      "definition": "having a low temperature (colder = less warm)",
+      "synonyms": [
+        "chillier",
+        "icier",
+        "frostier"
+      ],
+      "de": "kalt (kälter)"
+    },
+    "temperatures": {
+      "lemma": "temperature",
+      "pos": "noun",
+      "definition": "how hot or cold something is",
+      "synonyms": [
+        "heat levels",
+        "warmth",
+        "degrees"
+      ],
+      "de": "die Temperatur"
+    },
+    "ohio": {
+      "lemma": "Ohio",
+      "pos": "proper noun",
+      "definition": "a state in the midwestern United States",
+      "synonyms": [],
+      "de": "Ohio"
+    },
+    "frozen": {
+      "lemma": "frozen",
+      "pos": "adjective",
+      "definition": "turned to ice because of cold",
+      "synonyms": [
+        "iced",
+        "solidified",
+        "frosted"
+      ],
+      "de": "gefroren"
+    },
+    "accumulate": {
+      "lemma": "accumulate",
+      "pos": "verb",
+      "definition": "to gather or build up gradually",
+      "synonyms": [
+        "build up",
+        "collect",
+        "amass"
+      ],
+      "de": "anreichern, ansammeln"
+    },
+    "markedly": {
+      "lemma": "markedly",
+      "pos": "adverb",
+      "definition": "in a clearly noticeable way",
+      "synonyms": [
+        "noticeably",
+        "considerably",
+        "distinctly"
+      ],
+      "de": "deutlich, merklich"
+    },
+    "higher": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "large in amount (higher = larger)",
+      "synonyms": [
+        "greater",
+        "larger",
+        "bigger"
+      ],
+      "de": "hoch (höher)"
+    },
+    "concentrations": {
+      "lemma": "concentration",
+      "pos": "noun",
+      "definition": "the amount of a substance in a certain volume",
+      "synonyms": [
+        "levels",
+        "amounts",
+        "densities"
+      ],
+      "de": "die Konzentration"
+    },
+    "physiologist": {
+      "lemma": "physiologist",
+      "pos": "noun",
+      "definition": "a scientist who studies how the bodies of living things work",
+      "synonyms": [
+        "biologist",
+        "life scientist"
+      ],
+      "de": "der Physiologe, die Physiologin"
+    },
+    "anya": {
+      "lemma": "Anya",
+      "pos": "proper noun",
+      "definition": "first name of Anya Petrov, a physiologist mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Physiologin"
+    },
+    "petrov": {
+      "lemma": "Petrov",
+      "pos": "proper noun",
+      "definition": "surname of Anya Petrov, a physiologist mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Physiologin"
+    },
+    "hypothesizes": {
+      "lemma": "hypothesize",
+      "pos": "verb",
+      "definition": "to suggest an explanation that can then be tested",
+      "synonyms": [
+        "proposes",
+        "theorizes",
+        "supposes"
+      ],
+      "de": "die Hypothese aufstellen, vermuten"
+    },
+    "difference": {
+      "lemma": "difference",
+      "pos": "noun",
+      "definition": "the way in which two things are not the same",
+      "synonyms": [
+        "gap",
+        "disparity",
+        "contrast"
+      ],
+      "de": "der Unterschied"
+    },
+    "inherited": {
+      "lemma": "inherited",
+      "pos": "adjective",
+      "definition": "passed from parents to offspring through genes",
+      "synonyms": [
+        "genetic",
+        "hereditary",
+        "innate"
+      ],
+      "de": "vererbt, angeboren"
+    },
+    "produced": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to cause or bring about",
+      "synonyms": [
+        "caused",
+        "created",
+        "generated"
+      ],
+      "de": "hervorrufen, erzeugen"
+    },
+    "frog": {
+      "lemma": "frog",
+      "pos": "noun",
+      "definition": "a small animal with smooth skin and long legs for jumping",
+      "synonyms": [
+        "amphibian",
+        "anuran"
+      ],
+      "de": "der Frosch"
+    },
+    "exposure": {
+      "lemma": "exposure",
+      "pos": "noun",
+      "definition": "the state of being in contact with something, such as harsh weather",
+      "synonyms": [
+        "contact",
+        "subjection",
+        "experience"
+      ],
+      "de": "die Aussetzung, die Exposition"
+    },
+    "harsh": {
+      "lemma": "harsh",
+      "pos": "adjective",
+      "definition": "severe and difficult to live through",
+      "synonyms": [
+        "severe",
+        "bitter",
+        "brutal"
+      ],
+      "de": "rau, streng"
+    },
+    "winters": {
+      "lemma": "winter",
+      "pos": "noun",
+      "definition": "the coldest season of the year",
+      "synonyms": [
+        "wintertimes",
+        "cold seasons"
+      ],
+      "de": "der Winter"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "result",
+        "discovery",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "definition": "correct; matching the facts ('if true' = supposing it is correct)",
+      "synonyms": [
+        "accurate",
+        "correct",
+        "factual"
+      ],
+      "de": "wahr, zutreffend"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "in a straight way, without anything in between",
+      "synonyms": [
+        "immediately",
+        "plainly",
+        "squarely"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to provide evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "hypothesis": {
+      "lemma": "hypothesis",
+      "pos": "noun",
+      "definition": "an idea or explanation that has not yet been proven and can be tested",
+      "synonyms": [
+        "theory",
+        "proposition",
+        "supposition"
+      ],
+      "de": "die Hypothese, die Annahme"
+    },
+    "freezing": {
+      "lemma": "freezing",
+      "pos": "noun",
+      "definition": "the process of turning into ice",
+      "synonyms": [
+        "icing",
+        "solidification",
+        "frost"
+      ],
+      "de": "das Gefrieren"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "degrees": {
+      "lemma": "degree",
+      "pos": "noun",
+      "definition": "a unit for measuring temperature",
+      "synonyms": [
+        "units",
+        "points"
+      ],
+      "de": "der Grad"
+    },
+    "lower": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "small in amount or level (lower = less)",
+      "synonyms": [
+        "colder",
+        "smaller",
+        "reduced"
+      ],
+      "de": "niedrig (niedriger)"
+    },
+    "alaskan": {
+      "lemma": "Alaskan",
+      "pos": "adjective",
+      "definition": "from or relating to Alaska",
+      "synonyms": [
+        "of Alaska"
+      ],
+      "de": "aus Alaska, alaskisch"
+    },
+    "raised": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to care for a young animal until it is grown",
+      "synonyms": [
+        "reared",
+        "bred",
+        "brought up"
+      ],
+      "de": "aufziehen"
+    },
+    "eggs": {
+      "lemma": "egg",
+      "pos": "noun",
+      "definition": "the round object from which a young animal hatches",
+      "synonyms": [
+        "ova",
+        "spawn"
+      ],
+      "de": "das Ei"
+    },
+    "mild": {
+      "lemma": "mild",
+      "pos": "adjective",
+      "definition": "not very cold or severe",
+      "synonyms": [
+        "gentle",
+        "moderate",
+        "temperate"
+      ],
+      "de": "mild"
+    },
+    "laboratory": {
+      "lemma": "laboratory",
+      "pos": "noun",
+      "definition": "a room or building where scientific experiments are done; used before a noun",
+      "synonyms": [
+        "lab",
+        "research facility"
+      ],
+      "de": "das Labor, Labor-"
+    },
+    "conditions": {
+      "lemma": "condition",
+      "pos": "noun",
+      "definition": "the circumstances in which something lives or happens",
+      "synonyms": [
+        "circumstances",
+        "environment",
+        "surroundings"
+      ],
+      "de": "die Bedingung"
+    },
+    "accumulated": {
+      "lemma": "accumulate",
+      "pos": "verb",
+      "definition": "to gather or build up gradually",
+      "synonyms": [
+        "built up",
+        "collected",
+        "amassed"
+      ],
+      "de": "anreichern, ansammeln"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to hold an animal in a certain place or condition",
+      "synonyms": [
+        "held",
+        "housed",
+        "maintained"
+      ],
+      "de": "halten"
+    },
+    "weeks": {
+      "lemma": "week",
+      "pos": "noun",
+      "definition": "a period of seven days",
+      "synonyms": [
+        "seven days",
+        "sennights"
+      ],
+      "de": "die Woche"
+    },
+    "typical": {
+      "lemma": "typical",
+      "pos": "adjective",
+      "definition": "usual for a particular place or time",
+      "synonyms": [
+        "characteristic",
+        "normal",
+        "usual"
+      ],
+      "de": "typisch"
+    },
+    "autumn": {
+      "lemma": "autumn",
+      "pos": "noun",
+      "definition": "the season between summer and winter",
+      "synonyms": [
+        "fall",
+        "harvest time"
+      ],
+      "de": "der Herbst"
+    },
+    "levels": {
+      "lemma": "level",
+      "pos": "noun",
+      "definition": "an amount or quantity",
+      "synonyms": [
+        "amounts",
+        "concentrations",
+        "quantities"
+      ],
+      "de": "der Spiegel, der Wert"
+    },
+    "unusually": {
+      "lemma": "unusually",
+      "pos": "adverb",
+      "definition": "more than is usual",
+      "synonyms": [
+        "exceptionally",
+        "remarkably",
+        "abnormally"
+      ],
+      "de": "ungewöhnlich"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used instead of repeating a noun ('mild ones' = mild winters)",
+      "synonyms": [
+        "those"
+      ],
+      "de": "die (Ersatzwort für ein Nomen)"
+    }
+  }
+}

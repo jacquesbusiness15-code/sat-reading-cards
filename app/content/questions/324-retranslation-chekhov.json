@@ -1,0 +1,555 @@
+{
+  "id": "q-retranslation-chekhov",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "Although the translation theorist Antoine Berman proposed in 1990 that first translations tend to domesticate a foreign work, smoothing its strangeness so that new readers will accept it, and that later translations, freed from the task of introducing the author, can afford to stay closer to the original______ studies of successive English versions of Chekhov's stories have found the reverse pattern nearly as often as the predicted one. Translator Daria Ostrowska suggests that the hypothesis mistakes a common sequence for a rule."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "original; studies",
+    "B": "original: studies",
+    "C": "original, and studies",
+    "D": "original, studies"
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "The sentence opens with \"Although,\" so everything up to \"original\" is one long dependent clause, however many commas and \"that\" clauses it contains. The main clause is \"studies of successive English versions … have found the reverse pattern.\" A dependent clause that comes first is joined to the main clause with a comma alone, as in D.",
+  "why": {
+    "A": "A semicolon needs an independent clause on each side, but the part before it is the \"Although\" clause, which cannot stand alone.",
+    "B": "A colon must follow an independent clause. The words before it are still the dependent \"Although\" clause.",
+    "C": "\"and\" would join the main clause to the \"Although\" clause as if they were equals, so the sentence would have no main clause at all."
+  },
+  "glossary": {
+    "translation": {
+      "lemma": "translation",
+      "pos": "noun",
+      "definition": "the act or study of putting a text into another language",
+      "synonyms": [
+        "rendering",
+        "interpretation",
+        "conversion"
+      ],
+      "de": "die Übersetzung"
+    },
+    "theorist": {
+      "lemma": "theorist",
+      "pos": "noun",
+      "definition": "a person who develops general ideas about a subject",
+      "synonyms": [
+        "thinker",
+        "scholar",
+        "theoretician"
+      ],
+      "de": "der Theoretiker"
+    },
+    "antoine": {
+      "lemma": "Antoine",
+      "pos": "proper noun",
+      "definition": "a French man's first name",
+      "synonyms": [],
+      "de": "Antoine (Vorname)"
+    },
+    "berman": {
+      "lemma": "Berman",
+      "pos": "proper noun",
+      "definition": "Antoine Berman (1942–1991), a French translator and translation theorist",
+      "synonyms": [],
+      "de": "Berman (Nachname)"
+    },
+    "proposed": {
+      "lemma": "propose",
+      "pos": "verb",
+      "definition": "to put forward an idea for others to consider",
+      "synonyms": [
+        "suggested",
+        "put forward",
+        "advanced"
+      ],
+      "de": "vorschlagen, die These aufstellen"
+    },
+    "translations": {
+      "lemma": "translation",
+      "pos": "noun",
+      "definition": "a version of a text in another language",
+      "synonyms": [
+        "rendering",
+        "version",
+        "rendition"
+      ],
+      "de": "die Übersetzung"
+    },
+    "tend": {
+      "lemma": "tend",
+      "pos": "verb",
+      "definition": "to be likely to do something",
+      "synonyms": [
+        "be inclined",
+        "be apt",
+        "usually do"
+      ],
+      "de": "dazu neigen, tendieren"
+    },
+    "domesticate": {
+      "lemma": "domesticate",
+      "pos": "verb",
+      "definition": "(in translation) to make a foreign text sound familiar to the new readers, removing what seems foreign",
+      "synonyms": [
+        "naturalize",
+        "adapt",
+        "assimilate"
+      ],
+      "de": "einbürgern, domestizieren"
+    },
+    "foreign": {
+      "lemma": "foreign",
+      "pos": "adjective",
+      "definition": "from another country or language",
+      "synonyms": [
+        "alien",
+        "overseas",
+        "non-native"
+      ],
+      "de": "fremd, ausländisch"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "a book or other piece of writing",
+      "synonyms": [
+        "text",
+        "book",
+        "composition"
+      ],
+      "de": "das Werk"
+    },
+    "smoothing": {
+      "lemma": "smooth",
+      "pos": "verb",
+      "definition": "to remove roughness or difficulties (\"smoothing its strangeness\" = making it less strange)",
+      "synonyms": [
+        "softening",
+        "easing",
+        "evening out"
+      ],
+      "de": "glätten"
+    },
+    "strangeness": {
+      "lemma": "strangeness",
+      "pos": "noun",
+      "definition": "the quality of being unfamiliar or odd",
+      "synonyms": [
+        "oddness",
+        "unfamiliarity",
+        "foreignness"
+      ],
+      "de": "die Fremdheit"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "meeting something for the first time",
+      "synonyms": [
+        "unfamiliar",
+        "fresh",
+        "first-time"
+      ],
+      "de": "neu"
+    },
+    "readers": {
+      "lemma": "reader",
+      "pos": "noun",
+      "definition": "a person who reads books",
+      "synonyms": [
+        "audience member",
+        "book lover",
+        "reading public"
+      ],
+      "de": "der Leser"
+    },
+    "accept": {
+      "lemma": "accept",
+      "pos": "verb",
+      "definition": "to receive something as welcome or suitable",
+      "synonyms": [
+        "welcome",
+        "take to",
+        "embrace"
+      ],
+      "de": "annehmen, akzeptieren"
+    },
+    "later": {
+      "lemma": "late",
+      "pos": "adjective",
+      "definition": "coming after in time (\"later\" = subsequent)",
+      "synonyms": [
+        "subsequent",
+        "following",
+        "succeeding"
+      ],
+      "de": "später"
+    },
+    "freed": {
+      "lemma": "free",
+      "pos": "verb",
+      "definition": "to release from a duty or burden",
+      "synonyms": [
+        "released",
+        "relieved",
+        "spared"
+      ],
+      "de": "befreien"
+    },
+    "task": {
+      "lemma": "task",
+      "pos": "noun",
+      "definition": "a piece of work to be done",
+      "synonyms": [
+        "job",
+        "duty",
+        "assignment"
+      ],
+      "de": "die Aufgabe"
+    },
+    "introducing": {
+      "lemma": "introduce",
+      "pos": "verb",
+      "definition": "to present something to people for the first time",
+      "synonyms": [
+        "presenting",
+        "launching",
+        "bringing in"
+      ],
+      "de": "vorstellen, einführen"
+    },
+    "author": {
+      "lemma": "author",
+      "pos": "noun",
+      "definition": "the writer of a book",
+      "synonyms": [
+        "writer",
+        "novelist",
+        "creator"
+      ],
+      "de": "der Autor"
+    },
+    "afford": {
+      "lemma": "afford",
+      "pos": "verb",
+      "definition": "\"can afford to\" = can do something without risk",
+      "synonyms": [
+        "manage",
+        "be free",
+        "be able"
+      ],
+      "de": "sich leisten können"
+    },
+    "stay": {
+      "lemma": "stay",
+      "pos": "verb",
+      "definition": "to remain",
+      "synonyms": [
+        "remain",
+        "keep",
+        "stick"
+      ],
+      "de": "bleiben"
+    },
+    "closer": {
+      "lemma": "close",
+      "pos": "adjective",
+      "definition": "near; here, more faithful (\"closer to the original\")",
+      "synonyms": [
+        "nearer",
+        "more faithful",
+        "more literal"
+      ],
+      "de": "näher, genauer"
+    },
+    "original": {
+      "lemma": "original",
+      "pos": "noun",
+      "definition": "the text in its first language, from which translations are made",
+      "synonyms": [
+        "source text",
+        "first version",
+        "source"
+      ],
+      "de": "das Original"
+    },
+    "studies": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a piece of research",
+      "synonyms": [
+        "investigation",
+        "analysis",
+        "research"
+      ],
+      "de": "die Studie"
+    },
+    "successive": {
+      "lemma": "successive",
+      "pos": "adjective",
+      "definition": "following one after another",
+      "synonyms": [
+        "consecutive",
+        "subsequent",
+        "sequential"
+      ],
+      "de": "aufeinanderfolgend"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language; also, of England or written in English",
+      "synonyms": [],
+      "de": "Englisch; englisch"
+    },
+    "versions": {
+      "lemma": "version",
+      "pos": "noun",
+      "definition": "one particular form of a text, here a translation",
+      "synonyms": [
+        "rendering",
+        "edition",
+        "form"
+      ],
+      "de": "die Fassung, die Version"
+    },
+    "chekhov": {
+      "lemma": "Chekhov",
+      "pos": "proper noun",
+      "definition": "Anton Chekhov (1860–1904), Russian writer of short stories and plays",
+      "synonyms": [],
+      "de": "Tschechow"
+    },
+    "stories": {
+      "lemma": "story",
+      "pos": "noun",
+      "definition": "a short piece of fiction",
+      "synonyms": [
+        "tale",
+        "narrative",
+        "short story"
+      ],
+      "de": "die Erzählung, die Geschichte"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover by research",
+      "synonyms": [
+        "discovered",
+        "observed",
+        "detected"
+      ],
+      "de": "finden, feststellen"
+    },
+    "reverse": {
+      "lemma": "reverse",
+      "pos": "adjective",
+      "definition": "opposite in direction or order",
+      "synonyms": [
+        "opposite",
+        "contrary",
+        "inverse"
+      ],
+      "de": "umgekehrt"
+    },
+    "pattern": {
+      "lemma": "pattern",
+      "pos": "noun",
+      "definition": "a regular way in which something happens",
+      "synonyms": [
+        "trend",
+        "tendency",
+        "order"
+      ],
+      "de": "das Muster"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost",
+      "synonyms": [
+        "almost",
+        "close to",
+        "practically"
+      ],
+      "de": "fast, beinahe"
+    },
+    "predicted": {
+      "lemma": "predict",
+      "pos": "verb",
+      "definition": "to say in advance what will happen",
+      "synonyms": [
+        "forecast",
+        "expected",
+        "foreseen"
+      ],
+      "de": "vorhersagen"
+    },
+    "translator": {
+      "lemma": "translator",
+      "pos": "noun",
+      "definition": "a person who puts texts into another language",
+      "synonyms": [
+        "interpreter",
+        "renderer",
+        "linguist"
+      ],
+      "de": "der Übersetzer"
+    },
+    "daria": {
+      "lemma": "Daria",
+      "pos": "proper noun",
+      "definition": "a woman's first name",
+      "synonyms": [],
+      "de": "Daria (Vorname)"
+    },
+    "ostrowska": {
+      "lemma": "Ostrowska",
+      "pos": "proper noun",
+      "definition": "a family name",
+      "synonyms": [],
+      "de": "Ostrowska (Nachname)"
+    },
+    "suggests": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to put forward an idea cautiously",
+      "synonyms": [
+        "proposes",
+        "implies",
+        "hints"
+      ],
+      "de": "andeuten, vorschlagen"
+    },
+    "hypothesis": {
+      "lemma": "hypothesis",
+      "pos": "noun",
+      "definition": "an idea put forward to be tested",
+      "synonyms": [
+        "theory",
+        "supposition",
+        "conjecture"
+      ],
+      "de": "die Hypothese"
+    },
+    "mistakes": {
+      "lemma": "mistake",
+      "pos": "verb",
+      "definition": "\"mistake A for B\" = wrongly think that A is B",
+      "synonyms": [
+        "confuses",
+        "misidentifies",
+        "misreads"
+      ],
+      "de": "verwechseln, halten für"
+    },
+    "common": {
+      "lemma": "common",
+      "pos": "adjective",
+      "definition": "happening often",
+      "synonyms": [
+        "frequent",
+        "usual",
+        "widespread"
+      ],
+      "de": "häufig, verbreitet"
+    },
+    "sequence": {
+      "lemma": "sequence",
+      "pos": "noun",
+      "definition": "an order in which things follow one another",
+      "synonyms": [
+        "order",
+        "succession",
+        "progression"
+      ],
+      "de": "die Abfolge"
+    },
+    "rule": {
+      "lemma": "rule",
+      "pos": "noun",
+      "definition": "something that always or normally holds true",
+      "synonyms": [
+        "law",
+        "principle",
+        "norm"
+      ],
+      "de": "die Regel"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    }
+  }
+}

@@ -1,0 +1,726 @@
+{
+  "id": "q-protege-prep",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "blocks": [
+    {
+      "text": "Students who teach material to a peer often remember it better than students who simply study it, a pattern sometimes called the protégé effect. Two explanations compete: the gains may come from preparing to teach, which pushes learners to organize the material for an audience, or from the act of teaching itself, which forces them to explain ideas and answer questions on the spot. Education researcher Lena Okonkwo holds that preparation, not delivery, accounts for most of the benefit."
+    }
+  ],
+  "question": "Which finding, if true, would most directly support Okonkwo's position?",
+  "choices": {
+    "A": "Students who prepared to teach but were then told their session had been canceled scored about as well on a later test as students who prepared and then taught.",
+    "B": "Those who prepared a lesson and taught it to a peer outscored students who studied the same material in order to take a test.",
+    "C": "After teaching a peer, students reported more interest in the material than students who had studied it alone did.",
+    "D": "Peers who received a lesson from another student scored lower on a later test than the students who had taught them."
+  },
+  "answer": "A",
+  "explanation": "Okonkwo's position separates preparing from delivering. A keeps preparation and removes delivery: if students who never taught score about as well as those who did, delivery adds little, so preparation accounts for the gain.",
+  "why": {
+    "B": "Does not separate the two causes. The winning group both prepared and taught, so the result fits either explanation.",
+    "C": "Wrong outcome. The debate is about remembering the material; reported interest is a different variable.",
+    "D": "Wrong comparison. It contrasts teachers with listeners, which shows teaching helps the teacher but not whether the help comes from preparation or delivery."
+  },
+  "glossary": {
+    "students": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying",
+      "synonyms": [
+        "pupils",
+        "learners"
+      ],
+      "de": "die Studierenden, die Schüler"
+    },
+    "teach": {
+      "lemma": "teach",
+      "pos": "verb",
+      "definition": "to explain a subject so someone learns it",
+      "synonyms": [
+        "instruct",
+        "tutor",
+        "educate"
+      ],
+      "de": "unterrichten, beibringen"
+    },
+    "material": {
+      "lemma": "material",
+      "pos": "noun",
+      "definition": "information or content to be learned",
+      "synonyms": [
+        "content",
+        "subject matter",
+        "information"
+      ],
+      "de": "der Stoff"
+    },
+    "peer": {
+      "lemma": "peer",
+      "pos": "noun",
+      "definition": "a person of the same age or level, such as a classmate",
+      "synonyms": [
+        "classmate",
+        "fellow student",
+        "equal"
+      ],
+      "de": "der Mitschüler, die Mitschülerin"
+    },
+    "remember": {
+      "lemma": "remember",
+      "pos": "verb",
+      "definition": "to keep in the mind",
+      "synonyms": [
+        "recall",
+        "retain",
+        "recollect"
+      ],
+      "de": "sich erinnern, behalten"
+    },
+    "better": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "more successfully or suitably",
+      "synonyms": [
+        "more fully",
+        "more suitably"
+      ],
+      "de": "besser"
+    },
+    "simply": {
+      "lemma": "simply",
+      "pos": "adverb",
+      "definition": "only; just",
+      "synonyms": [
+        "merely",
+        "only",
+        "just"
+      ],
+      "de": "einfach, bloß"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "verb",
+      "definition": "to spend time learning about a subject",
+      "synonyms": [
+        "learn",
+        "review",
+        "read up on"
+      ],
+      "de": "lernen"
+    },
+    "pattern": {
+      "lemma": "pattern",
+      "pos": "noun",
+      "definition": "a regular way in which something happens or appears",
+      "synonyms": [
+        "trend",
+        "regularity",
+        "tendency"
+      ],
+      "de": "das Muster"
+    },
+    "sometimes": {
+      "lemma": "sometimes",
+      "pos": "adverb",
+      "definition": "on some occasions but not always",
+      "synonyms": [
+        "occasionally",
+        "at times",
+        "now and then"
+      ],
+      "de": "manchmal"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "definition": "named; having a particular name",
+      "synonyms": [
+        "named",
+        "known as",
+        "termed"
+      ],
+      "de": "genannt"
+    },
+    "protégé": {
+      "lemma": "protégé",
+      "pos": "noun",
+      "definition": "a person who is taught and guided by someone more experienced",
+      "synonyms": [
+        "pupil",
+        "student",
+        "mentee"
+      ],
+      "de": "der Schützling"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a change that something causes",
+      "synonyms": [
+        "impact",
+        "influence",
+        "result"
+      ],
+      "de": "die Wirkung, der Effekt"
+    },
+    "explanations": {
+      "lemma": "explanation",
+      "pos": "noun",
+      "definition": "a reason that makes something clear",
+      "synonyms": [
+        "accounts",
+        "theories",
+        "reasons"
+      ],
+      "de": "die Erklärungen"
+    },
+    "compete": {
+      "lemma": "compete",
+      "pos": "verb",
+      "definition": "to be rivals; to be set against each other",
+      "synonyms": [
+        "vie",
+        "contend",
+        "rival each other"
+      ],
+      "de": "konkurrieren"
+    },
+    "gains": {
+      "lemma": "gain",
+      "pos": "noun",
+      "definition": "an increase or benefit",
+      "synonyms": [
+        "benefits",
+        "profits",
+        "advantages"
+      ],
+      "de": "der Gewinn, der Zuwachs"
+    },
+    "come": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "'come from' = to be caused by",
+      "synonyms": [
+        "arise",
+        "result",
+        "stem"
+      ],
+      "de": "kommen, herrühren"
+    },
+    "preparing": {
+      "lemma": "prepare",
+      "pos": "verb",
+      "definition": "to get ready",
+      "synonyms": [
+        "getting ready",
+        "planning",
+        "readying"
+      ],
+      "de": "das Vorbereiten"
+    },
+    "pushes": {
+      "lemma": "push",
+      "pos": "verb",
+      "definition": "to strongly encourage someone to do something",
+      "synonyms": [
+        "drives",
+        "urges",
+        "spurs"
+      ],
+      "de": "drängen, antreiben"
+    },
+    "learners": {
+      "lemma": "learner",
+      "pos": "noun",
+      "definition": "a person who is learning",
+      "synonyms": [
+        "students",
+        "pupils"
+      ],
+      "de": "die Lernenden"
+    },
+    "organize": {
+      "lemma": "organize",
+      "pos": "verb",
+      "definition": "to arrange in a clear order",
+      "synonyms": [
+        "arrange",
+        "structure",
+        "order"
+      ],
+      "de": "ordnen, strukturieren"
+    },
+    "audience": {
+      "lemma": "audience",
+      "pos": "noun",
+      "definition": "the people who read or listen to something",
+      "synonyms": [
+        "readers",
+        "listeners",
+        "public"
+      ],
+      "de": "das Publikum, die Leserschaft"
+    },
+    "act": {
+      "lemma": "act",
+      "pos": "noun",
+      "definition": "the doing of something",
+      "synonyms": [
+        "action",
+        "deed",
+        "process"
+      ],
+      "de": "der Akt, die Handlung"
+    },
+    "teaching": {
+      "lemma": "teach",
+      "pos": "verb",
+      "definition": "to explain a subject so someone learns it",
+      "synonyms": [
+        "instructing",
+        "tutoring",
+        "educating"
+      ],
+      "de": "das Unterrichten"
+    },
+    "forces": {
+      "lemma": "force",
+      "pos": "verb",
+      "definition": "to make someone do something",
+      "synonyms": [
+        "compels",
+        "obliges",
+        "makes"
+      ],
+      "de": "zwingen"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give the reason for something",
+      "synonyms": [
+        "account for",
+        "clarify",
+        "make clear"
+      ],
+      "de": "erklären"
+    },
+    "ideas": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or suggestion",
+      "synonyms": [
+        "suggestion",
+        "notion",
+        "proposal"
+      ],
+      "de": "die Idee"
+    },
+    "answer": {
+      "lemma": "answer",
+      "pos": "verb",
+      "definition": "to reply to",
+      "synonyms": [
+        "respond to",
+        "reply to",
+        "address"
+      ],
+      "de": "beantworten"
+    },
+    "questions": {
+      "lemma": "question",
+      "pos": "noun",
+      "definition": "a sentence or task on a test that asks for an answer",
+      "synonyms": [
+        "item",
+        "query",
+        "problem"
+      ],
+      "de": "die Frage"
+    },
+    "spot": {
+      "lemma": "spot",
+      "pos": "noun",
+      "definition": "'on the spot' = immediately, without preparation",
+      "synonyms": [
+        "moment",
+        "instant"
+      ],
+      "de": "auf der Stelle"
+    },
+    "education": {
+      "lemma": "education",
+      "pos": "noun",
+      "definition": "the process of teaching and learning; its study",
+      "synonyms": [
+        "teaching",
+        "schooling",
+        "pedagogy"
+      ],
+      "de": "die Bildung, die Erziehungswissenschaft"
+    },
+    "researcher": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies something carefully to discover facts",
+      "synonyms": [
+        "scholar",
+        "investigator",
+        "scientist"
+      ],
+      "de": "der Forscher, die Forscherin"
+    },
+    "lena": {
+      "lemma": "Lena",
+      "pos": "proper noun",
+      "definition": "first name of the education researcher in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Bildungsforscherin"
+    },
+    "okonkwo": {
+      "lemma": "Okonkwo",
+      "pos": "proper noun",
+      "definition": "family name of the education researcher in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Bildungsforscherin"
+    },
+    "holds": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to believe or claim",
+      "synonyms": [
+        "maintains",
+        "believes",
+        "contends"
+      ],
+      "de": "die Ansicht vertreten"
+    },
+    "preparation": {
+      "lemma": "preparation",
+      "pos": "noun",
+      "definition": "the work of getting ready",
+      "synonyms": [
+        "planning",
+        "groundwork",
+        "readying"
+      ],
+      "de": "die Vorbereitung"
+    },
+    "delivery": {
+      "lemma": "delivery",
+      "pos": "noun",
+      "definition": "the act of actually giving a lesson or talk",
+      "synonyms": [
+        "presentation",
+        "performance",
+        "execution"
+      ],
+      "de": "der Vortrag, die Durchführung"
+    },
+    "accounts": {
+      "lemma": "account",
+      "pos": "verb",
+      "definition": "'account for' = to explain or be the cause of",
+      "synonyms": [
+        "explains",
+        "causes",
+        "produces"
+      ],
+      "de": "erklären, ausmachen"
+    },
+    "benefit": {
+      "lemma": "benefit",
+      "pos": "noun",
+      "definition": "an advantage or helpful effect",
+      "synonyms": [
+        "advantage",
+        "gain",
+        "good"
+      ],
+      "de": "der Nutzen, der Vorteil"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "discovery",
+        "result",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "definition": "in accordance with fact; correct",
+      "synonyms": [
+        "accurate",
+        "correct",
+        "factual"
+      ],
+      "de": "wahr, zutreffend"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "in a clear, immediate way, without anything in between",
+      "synonyms": [
+        "straightforwardly",
+        "immediately",
+        "plainly"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to give evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "position": {
+      "lemma": "position",
+      "pos": "noun",
+      "definition": "an opinion on a question",
+      "synonyms": [
+        "view",
+        "stance",
+        "standpoint"
+      ],
+      "de": "die Position, der Standpunkt"
+    },
+    "prepared": {
+      "lemma": "prepare",
+      "pos": "verb",
+      "definition": "to get ready",
+      "synonyms": [
+        "got ready",
+        "planned",
+        "readied"
+      ],
+      "de": "sich vorbereiten"
+    },
+    "told": {
+      "lemma": "tell",
+      "pos": "verb",
+      "definition": "to give information to someone",
+      "synonyms": [
+        "informed",
+        "notified",
+        "advised"
+      ],
+      "de": "sagen, mitteilen"
+    },
+    "session": {
+      "lemma": "session",
+      "pos": "noun",
+      "definition": "a period of time given to an activity, such as one class meeting",
+      "synonyms": [
+        "meeting",
+        "period",
+        "class"
+      ],
+      "de": "die Sitzung"
+    },
+    "canceled": {
+      "lemma": "cancel",
+      "pos": "verb",
+      "definition": "to call off something planned",
+      "synonyms": [
+        "called off",
+        "scrapped",
+        "dropped"
+      ],
+      "de": "absagen"
+    },
+    "scored": {
+      "lemma": "score",
+      "pos": "verb",
+      "definition": "to get a number of points on a test",
+      "synonyms": [
+        "earned",
+        "achieved",
+        "performed"
+      ],
+      "de": "abschneiden, erzielen"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "'as well as' = to the same degree as",
+      "synonyms": [
+        "equally",
+        "similarly"
+      ],
+      "de": "genauso gut"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adjective",
+      "definition": "coming at a time after something else",
+      "synonyms": [
+        "subsequent",
+        "following",
+        "more recent"
+      ],
+      "de": "später"
+    },
+    "test": {
+      "lemma": "test",
+      "pos": "noun",
+      "definition": "an exam that checks what someone knows",
+      "synonyms": [
+        "exam",
+        "quiz",
+        "assessment"
+      ],
+      "de": "der Test, die Prüfung"
+    },
+    "taught": {
+      "lemma": "teach",
+      "pos": "verb",
+      "definition": "to give someone a skill or knowledge",
+      "synonyms": [
+        "train",
+        "instruct",
+        "school"
+      ],
+      "de": "lehren, beibringen"
+    },
+    "lesson": {
+      "lemma": "lesson",
+      "pos": "noun",
+      "definition": "a period of teaching on a topic",
+      "synonyms": [
+        "class",
+        "session",
+        "tutorial"
+      ],
+      "de": "die Unterrichtsstunde, die Lektion"
+    },
+    "outscored": {
+      "lemma": "outscore",
+      "pos": "verb",
+      "definition": "to get more points than",
+      "synonyms": [
+        "outperformed",
+        "beat",
+        "surpassed"
+      ],
+      "de": "besser abschneiden als"
+    },
+    "studied": {
+      "lemma": "study",
+      "pos": "verb",
+      "definition": "to spend time learning about a subject",
+      "synonyms": [
+        "learned",
+        "reviewed",
+        "read up on"
+      ],
+      "de": "lernen"
+    },
+    "order": {
+      "lemma": "order",
+      "pos": "noun",
+      "definition": "in order to = for the purpose of",
+      "synonyms": [
+        "purpose",
+        "aim"
+      ],
+      "de": "die Ordnung (in order to = um zu)"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to sit (a test or exam)",
+      "synonyms": [
+        "sit",
+        "do",
+        "complete"
+      ],
+      "de": "ablegen, schreiben"
+    },
+    "reported": {
+      "lemma": "report",
+      "pos": "verb",
+      "definition": "to say or describe, as in a survey",
+      "synonyms": [
+        "stated",
+        "said",
+        "described"
+      ],
+      "de": "angeben"
+    },
+    "interest": {
+      "lemma": "interest",
+      "pos": "noun",
+      "definition": "the feeling of wanting to know about or enjoy something",
+      "synonyms": [
+        "curiosity",
+        "enthusiasm",
+        "attention"
+      ],
+      "de": "das Interesse"
+    },
+    "alone": {
+      "lemma": "alone",
+      "pos": "adverb",
+      "definition": "only; without anything else",
+      "synonyms": [
+        "only",
+        "solely",
+        "by itself"
+      ],
+      "de": "allein"
+    },
+    "peers": {
+      "lemma": "peer",
+      "pos": "noun",
+      "definition": "a person of the same age or level, such as a classmate",
+      "synonyms": [
+        "classmates",
+        "fellow students",
+        "equals"
+      ],
+      "de": "die Mitschüler"
+    },
+    "received": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to get or be given something",
+      "synonyms": [
+        "get",
+        "obtain",
+        "take in"
+      ],
+      "de": "erhalten, empfangen"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "lower": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "small in amount or level (lower = less)",
+      "synonyms": [
+        "smaller",
+        "reduced",
+        "inferior"
+      ],
+      "de": "niedriger"
+    }
+  }
+}

@@ -1,0 +1,869 @@
+{
+  "id": "q-bo-bardi",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "blocks": [
+    {
+      "text": "The architect Lina Bo Bardi is often grouped with the European modernists who, in the mid-twentieth century, favored unornamented concrete and glass. Her São Paulo Museum of Art (1968), a glass box suspended above an open plaza, fits comfortably within that tradition. Bo Bardi's writings from the same years, however, repeatedly praise the improvised building techniques of Brazil's rural northeast, and her later SESC Pompéia leisure center (1982) retains the rough brick walls of the factory it replaced, with irregular openings that recall vernacular construction."
+    }
+  ],
+  "question": "Which choice best describes the overall structure of the text?",
+  "choices": {
+    "A": "It describes two buildings by Bo Bardi and then argues that the later one is more successful than the earlier one.",
+    "B": "It presents two buildings by Bo Bardi as evidence that her style shifted from modernist to vernacular over the course of her career.",
+    "C": "It presents a common classification of Bo Bardi, notes evidence consistent with it, and then introduces evidence that complicates it.",
+    "D": "It explains why critics have mistakenly linked Bo Bardi with European modernism and proposes a more accurate classification."
+  },
+  "answer": "C",
+  "explanation": "Sentence 1 gives the usual classification (European modernist). Sentence 2 offers a building that fits it. Sentence 3 (\"however\") brings in her writings and a later building that complicate it.",
+  "why": {
+    "A": "Unsupported evaluation. The text never judges either building as more successful.",
+    "B": "Tempting because the vernacular building is later, but the writings praising rural techniques date from \"the same years\" as the modernist museum. The text is about both strands existing at once, not a change of style over time.",
+    "D": "Overstates. The text complicates the classification; it does not call it a mistake or offer a replacement."
+  },
+  "glossary": {
+    "architect": {
+      "lemma": "architect",
+      "pos": "noun",
+      "definition": "a person who designs buildings",
+      "synonyms": [
+        "designer",
+        "building designer",
+        "planner"
+      ],
+      "de": "der Architekt, die Architektin"
+    },
+    "lina": {
+      "lemma": "Lina",
+      "pos": "proper noun",
+      "definition": "first name of Lina Bo Bardi (1914–1992), an Italian-born Brazilian architect",
+      "synonyms": [],
+      "de": "Vorname einer italienisch-brasilianischen Architektin"
+    },
+    "bo": {
+      "lemma": "Bo",
+      "pos": "proper noun",
+      "definition": "part of the surname of the architect Lina Bo Bardi",
+      "synonyms": [],
+      "de": "Teil des Nachnamens der Architektin Lina Bo Bardi"
+    },
+    "bardi": {
+      "lemma": "Bardi",
+      "pos": "proper noun",
+      "definition": "part of the surname of the architect Lina Bo Bardi",
+      "synonyms": [],
+      "de": "Teil des Nachnamens der Architektin Lina Bo Bardi"
+    },
+    "grouped": {
+      "lemma": "group",
+      "pos": "verb",
+      "definition": "to put people or things together in the same category",
+      "synonyms": [
+        "classify",
+        "categorize",
+        "class"
+      ],
+      "de": "einordnen, gruppieren"
+    },
+    "european": {
+      "lemma": "European",
+      "pos": "adjective",
+      "definition": "from or relating to Europe",
+      "synonyms": [
+        "Continental",
+        "Western"
+      ],
+      "de": "europäisch"
+    },
+    "modernists": {
+      "lemma": "modernist",
+      "pos": "noun",
+      "definition": "an artist or architect who follows modernism, a 20th-century style that rejected traditional forms",
+      "synonyms": [
+        "avant-gardist",
+        "modern architect"
+      ],
+      "de": "der Modernist, die Modernistin"
+    },
+    "mid-twentieth": {
+      "lemma": "mid-twentieth",
+      "pos": "adjective",
+      "definition": "in the middle of the twentieth century (around the 1940s–1960s)",
+      "synonyms": [
+        "mid-century",
+        "1950s-era"
+      ],
+      "de": "Mitte des zwanzigsten (Jahrhunderts)"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "era"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "favored": {
+      "lemma": "favor",
+      "pos": "verb",
+      "definition": "to prefer or choose one thing over others",
+      "synonyms": [
+        "prefer",
+        "choose",
+        "embrace"
+      ],
+      "de": "bevorzugen"
+    },
+    "unornamented": {
+      "lemma": "unornamented",
+      "pos": "adjective",
+      "definition": "without decoration",
+      "synonyms": [
+        "plain",
+        "undecorated",
+        "unadorned"
+      ],
+      "de": "schmucklos, unverziert"
+    },
+    "concrete": {
+      "lemma": "concrete",
+      "pos": "noun",
+      "definition": "a hard building material made from cement, sand, stones and water",
+      "synonyms": [
+        "cement",
+        "reinforced concrete"
+      ],
+      "de": "der Beton"
+    },
+    "glass": {
+      "lemma": "glass",
+      "pos": "noun",
+      "definition": "a hard, clear material used for windows and walls",
+      "synonyms": [
+        "glazing",
+        "pane"
+      ],
+      "de": "das Glas"
+    },
+    "são": {
+      "lemma": "São",
+      "pos": "proper noun",
+      "definition": "part of São Paulo, the largest city in Brazil",
+      "synonyms": [],
+      "de": "Teil von São Paulo, größte Stadt Brasiliens"
+    },
+    "paulo": {
+      "lemma": "Paulo",
+      "pos": "proper noun",
+      "definition": "part of São Paulo, the largest city in Brazil",
+      "synonyms": [],
+      "de": "Teil von São Paulo, größte Stadt Brasiliens"
+    },
+    "museum": {
+      "lemma": "museum",
+      "pos": "noun",
+      "definition": "a building where art or historical objects are shown to the public",
+      "synonyms": [
+        "gallery",
+        "exhibition hall"
+      ],
+      "de": "das Museum"
+    },
+    "art": {
+      "lemma": "art",
+      "pos": "noun",
+      "definition": "paintings, sculptures and other works made by artists",
+      "synonyms": [
+        "artwork",
+        "fine art"
+      ],
+      "de": "die Kunst"
+    },
+    "box": {
+      "lemma": "box",
+      "pos": "noun",
+      "definition": "a container or structure with straight sides, like a cube",
+      "synonyms": [
+        "case",
+        "container",
+        "cube"
+      ],
+      "de": "die Kiste, der Kasten"
+    },
+    "suspended": {
+      "lemma": "suspended",
+      "pos": "adjective",
+      "definition": "hanging or held up above the ground",
+      "synonyms": [
+        "hanging",
+        "raised",
+        "elevated"
+      ],
+      "de": "aufgehängt, schwebend"
+    },
+    "open": {
+      "lemma": "open",
+      "pos": "adjective",
+      "definition": "not enclosed or covered",
+      "synonyms": [
+        "uncovered",
+        "clear",
+        "unenclosed"
+      ],
+      "de": "offen, frei"
+    },
+    "plaza": {
+      "lemma": "plaza",
+      "pos": "noun",
+      "definition": "a public square or open space in a city",
+      "synonyms": [
+        "square",
+        "piazza",
+        "courtyard"
+      ],
+      "de": "der Platz"
+    },
+    "fits": {
+      "lemma": "fit",
+      "pos": "verb",
+      "definition": "to belong naturally within a group or category",
+      "synonyms": [
+        "belong",
+        "match",
+        "suit"
+      ],
+      "de": "passen"
+    },
+    "comfortably": {
+      "lemma": "comfortably",
+      "pos": "adverb",
+      "definition": "easily, without any difficulty",
+      "synonyms": [
+        "easily",
+        "readily",
+        "neatly"
+      ],
+      "de": "problemlos, bequem"
+    },
+    "tradition": {
+      "lemma": "tradition",
+      "pos": "noun",
+      "definition": "a style or way of doing things passed on over time",
+      "synonyms": [
+        "school",
+        "heritage",
+        "convention"
+      ],
+      "de": "die Tradition"
+    },
+    "writings": {
+      "lemma": "writing",
+      "pos": "noun",
+      "definition": "texts written by a particular person",
+      "synonyms": [
+        "works",
+        "texts",
+        "essays"
+      ],
+      "de": "die Schriften"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a contrasting statement",
+      "synonyms": [
+        "but",
+        "nevertheless",
+        "yet"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "repeatedly": {
+      "lemma": "repeatedly",
+      "pos": "adverb",
+      "definition": "many times",
+      "synonyms": [
+        "again and again",
+        "often",
+        "frequently"
+      ],
+      "de": "wiederholt, immer wieder"
+    },
+    "praise": {
+      "lemma": "praise",
+      "pos": "verb",
+      "definition": "to say good things about someone or something",
+      "synonyms": [
+        "admire",
+        "commend",
+        "applaud"
+      ],
+      "de": "loben, preisen"
+    },
+    "improvised": {
+      "lemma": "improvised",
+      "pos": "adjective",
+      "definition": "made with whatever materials are available, without a formal plan",
+      "synonyms": [
+        "makeshift",
+        "improvisational",
+        "spontaneous"
+      ],
+      "de": "improvisiert"
+    },
+    "building": {
+      "lemma": "building",
+      "pos": "noun",
+      "definition": "the activity of constructing houses and other structures",
+      "synonyms": [
+        "construction",
+        "architecture"
+      ],
+      "de": "das Bauen, der Bau"
+    },
+    "buildings": {
+      "lemma": "building",
+      "pos": "noun",
+      "definition": "a structure with walls and a roof, such as a house or museum",
+      "synonyms": [
+        "structure",
+        "edifice",
+        "construction"
+      ],
+      "de": "das Gebäude"
+    },
+    "techniques": {
+      "lemma": "technique",
+      "pos": "noun",
+      "definition": "a particular way of doing something",
+      "synonyms": [
+        "method",
+        "approach",
+        "procedure"
+      ],
+      "de": "die Technik, das Verfahren"
+    },
+    "brazil": {
+      "lemma": "Brazil",
+      "pos": "proper noun",
+      "definition": "the largest country in South America",
+      "synonyms": [],
+      "de": "Brasilien, Land in Südamerika"
+    },
+    "rural": {
+      "lemma": "rural",
+      "pos": "adjective",
+      "definition": "relating to the countryside",
+      "synonyms": [
+        "country",
+        "agricultural",
+        "pastoral"
+      ],
+      "de": "ländlich"
+    },
+    "northeast": {
+      "lemma": "northeast",
+      "pos": "noun",
+      "definition": "the north-eastern region of a country",
+      "synonyms": [
+        "northeastern region"
+      ],
+      "de": "der Nordosten"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adjective",
+      "definition": "coming at a time after something else",
+      "synonyms": [
+        "subsequent",
+        "following",
+        "more recent"
+      ],
+      "de": "später"
+    },
+    "sesc": {
+      "lemma": "SESC",
+      "pos": "proper noun",
+      "definition": "a Brazilian organization that runs cultural and leisure centers",
+      "synonyms": [],
+      "de": "brasilianische Kultur- und Freizeitorganisation"
+    },
+    "pompéia": {
+      "lemma": "Pompéia",
+      "pos": "proper noun",
+      "definition": "a district of São Paulo; the SESC Pompéia is a leisure center there",
+      "synonyms": [],
+      "de": "Stadtteil von São Paulo"
+    },
+    "leisure": {
+      "lemma": "leisure",
+      "pos": "noun",
+      "definition": "free time for relaxation and enjoyment",
+      "synonyms": [
+        "recreation",
+        "free time",
+        "relaxation"
+      ],
+      "de": "die Freizeit"
+    },
+    "center": {
+      "lemma": "center",
+      "pos": "noun",
+      "definition": "a building used for a particular activity",
+      "synonyms": [
+        "complex",
+        "facility",
+        "venue"
+      ],
+      "de": "das Zentrum"
+    },
+    "retains": {
+      "lemma": "retain",
+      "pos": "verb",
+      "definition": "to keep something rather than remove it",
+      "synonyms": [
+        "keep",
+        "preserve",
+        "maintain"
+      ],
+      "de": "beibehalten, bewahren"
+    },
+    "rough": {
+      "lemma": "rough",
+      "pos": "adjective",
+      "definition": "with an uneven, unfinished surface",
+      "synonyms": [
+        "coarse",
+        "uneven",
+        "raw"
+      ],
+      "de": "rau, grob"
+    },
+    "brick": {
+      "lemma": "brick",
+      "pos": "noun",
+      "definition": "a block of baked clay used for building walls",
+      "synonyms": [
+        "block",
+        "masonry"
+      ],
+      "de": "der Ziegel, der Backstein"
+    },
+    "walls": {
+      "lemma": "wall",
+      "pos": "noun",
+      "definition": "a vertical structure that forms the side of a building",
+      "synonyms": [
+        "partition",
+        "barrier"
+      ],
+      "de": "die Wand, die Mauer"
+    },
+    "factory": {
+      "lemma": "factory",
+      "pos": "noun",
+      "definition": "a building where goods are made by machines",
+      "synonyms": [
+        "plant",
+        "works",
+        "mill"
+      ],
+      "de": "die Fabrik"
+    },
+    "replaced": {
+      "lemma": "replace",
+      "pos": "verb",
+      "definition": "to take the place of something",
+      "synonyms": [
+        "succeed",
+        "supersede",
+        "substitute for"
+      ],
+      "de": "ersetzen"
+    },
+    "irregular": {
+      "lemma": "irregular",
+      "pos": "adjective",
+      "definition": "not even or regular in shape or arrangement",
+      "synonyms": [
+        "uneven",
+        "asymmetrical",
+        "odd-shaped"
+      ],
+      "de": "unregelmäßig"
+    },
+    "openings": {
+      "lemma": "opening",
+      "pos": "noun",
+      "definition": "a hole or gap, such as a window, in a wall",
+      "synonyms": [
+        "aperture",
+        "gap",
+        "hole"
+      ],
+      "de": "die Öffnung"
+    },
+    "recall": {
+      "lemma": "recall",
+      "pos": "verb",
+      "definition": "to remind people of something",
+      "synonyms": [
+        "evoke",
+        "suggest",
+        "echo"
+      ],
+      "de": "erinnern an"
+    },
+    "vernacular": {
+      "lemma": "vernacular",
+      "pos": "adjective",
+      "definition": "in the local, traditional style of ordinary people of a region",
+      "synonyms": [
+        "local",
+        "traditional",
+        "folk"
+      ],
+      "de": "volkstümlich, regionaltypisch"
+    },
+    "construction": {
+      "lemma": "construction",
+      "pos": "noun",
+      "definition": "the way something is built",
+      "synonyms": [
+        "building",
+        "structure",
+        "architecture"
+      ],
+      "de": "die Bauweise, der Bau"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "describes": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "depict",
+        "characterize"
+      ],
+      "de": "beschreiben"
+    },
+    "overall": {
+      "lemma": "overall",
+      "pos": "adjective",
+      "definition": "taking everything into account",
+      "synonyms": [
+        "general",
+        "total",
+        "complete"
+      ],
+      "de": "gesamt, insgesamt"
+    },
+    "structure": {
+      "lemma": "structure",
+      "pos": "noun",
+      "definition": "the way the parts of something are organized",
+      "synonyms": [
+        "organization",
+        "arrangement",
+        "layout"
+      ],
+      "de": "die Struktur, der Aufbau"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "successful": {
+      "lemma": "successful",
+      "pos": "adjective",
+      "definition": "achieving its aim well",
+      "synonyms": [
+        "accomplished",
+        "effective",
+        "triumphant"
+      ],
+      "de": "erfolgreich"
+    },
+    "earlier": {
+      "lemma": "earlier",
+      "pos": "adjective",
+      "definition": "happening before something else",
+      "synonyms": [
+        "previous",
+        "prior",
+        "former"
+      ],
+      "de": "früher"
+    },
+    "presents": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to show or offer something for others to consider",
+      "synonyms": [
+        "offer",
+        "put forward",
+        "introduce"
+      ],
+      "de": "präsentieren, darstellen"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show whether something is true",
+      "synonyms": [
+        "proof",
+        "support",
+        "data"
+      ],
+      "de": "der Beweis, die Belege"
+    },
+    "style": {
+      "lemma": "style",
+      "pos": "noun",
+      "definition": "a particular way of designing things",
+      "synonyms": [
+        "manner",
+        "approach",
+        "mode"
+      ],
+      "de": "der Stil"
+    },
+    "shifted": {
+      "lemma": "shift",
+      "pos": "verb",
+      "definition": "to change from one position or direction to another",
+      "synonyms": [
+        "change",
+        "move",
+        "switch"
+      ],
+      "de": "sich verschieben, sich wandeln"
+    },
+    "modernist": {
+      "lemma": "modernist",
+      "pos": "adjective",
+      "definition": "following modernism, a 20th-century style that rejected traditional forms",
+      "synonyms": [
+        "modern",
+        "avant-garde"
+      ],
+      "de": "modernistisch"
+    },
+    "course": {
+      "lemma": "course",
+      "pos": "noun",
+      "definition": "the development of something over time",
+      "synonyms": [
+        "span",
+        "progression",
+        "duration"
+      ],
+      "de": "der Verlauf"
+    },
+    "career": {
+      "lemma": "career",
+      "pos": "noun",
+      "definition": "the work a person does over their working life",
+      "synonyms": [
+        "profession",
+        "working life",
+        "vocation"
+      ],
+      "de": "die Karriere, die Laufbahn"
+    },
+    "common": {
+      "lemma": "common",
+      "pos": "adjective",
+      "definition": "widely shared or used",
+      "synonyms": [
+        "widespread",
+        "usual",
+        "popular"
+      ],
+      "de": "verbreitet, üblich"
+    },
+    "classification": {
+      "lemma": "classification",
+      "pos": "noun",
+      "definition": "putting someone or something into a category",
+      "synonyms": [
+        "categorization",
+        "grouping",
+        "label"
+      ],
+      "de": "die Einordnung, die Klassifizierung"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to mention or point out",
+      "synonyms": [
+        "mention",
+        "observe",
+        "point out"
+      ],
+      "de": "anführen, bemerken"
+    },
+    "consistent": {
+      "lemma": "consistent",
+      "pos": "adjective",
+      "definition": "in agreement with something",
+      "synonyms": [
+        "compatible",
+        "in keeping",
+        "in line"
+      ],
+      "de": "vereinbar, übereinstimmend"
+    },
+    "introduces": {
+      "lemma": "introduce",
+      "pos": "verb",
+      "definition": "to bring something up for the first time",
+      "synonyms": [
+        "present",
+        "bring in",
+        "raise"
+      ],
+      "de": "einführen, vorbringen"
+    },
+    "complicates": {
+      "lemma": "complicate",
+      "pos": "verb",
+      "definition": "to make something less simple or clear",
+      "synonyms": [
+        "muddy",
+        "confuse",
+        "challenge"
+      ],
+      "de": "verkomplizieren, erschweren"
+    },
+    "explains": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give the reason for something",
+      "synonyms": [
+        "clarify",
+        "account for",
+        "justify"
+      ],
+      "de": "erklären"
+    },
+    "critics": {
+      "lemma": "critic",
+      "pos": "noun",
+      "definition": "a person who judges and writes about art, buildings or books",
+      "synonyms": [
+        "reviewer",
+        "commentator",
+        "judge"
+      ],
+      "de": "der Kritiker, die Kritikerin"
+    },
+    "mistakenly": {
+      "lemma": "mistakenly",
+      "pos": "adverb",
+      "definition": "wrongly; because of an error",
+      "synonyms": [
+        "wrongly",
+        "erroneously",
+        "incorrectly"
+      ],
+      "de": "fälschlicherweise"
+    },
+    "linked": {
+      "lemma": "link",
+      "pos": "verb",
+      "definition": "to connect one thing with another",
+      "synonyms": [
+        "connect",
+        "associate",
+        "tie"
+      ],
+      "de": "in Verbindung bringen, verknüpfen"
+    },
+    "modernism": {
+      "lemma": "modernism",
+      "pos": "noun",
+      "definition": "a 20th-century movement in art and architecture that rejected traditional styles",
+      "synonyms": [
+        "modern movement",
+        "avant-garde"
+      ],
+      "de": "die Moderne, der Modernismus"
+    },
+    "proposes": {
+      "lemma": "propose",
+      "pos": "verb",
+      "definition": "to suggest an idea for others to consider",
+      "synonyms": [
+        "suggest",
+        "put forward",
+        "offer"
+      ],
+      "de": "vorschlagen"
+    },
+    "accurate": {
+      "lemma": "accurate",
+      "pos": "adjective",
+      "definition": "correct and true in every detail",
+      "synonyms": [
+        "correct",
+        "precise",
+        "exact"
+      ],
+      "de": "zutreffend, genau"
+    }
+  }
+}

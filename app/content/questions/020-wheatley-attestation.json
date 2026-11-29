@@ -1,0 +1,572 @@
+{
+  "id": "q-wheatley-attestation",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "Phillis Wheatley was an enslaved poet in colonial Boston."
+    },
+    {
+      "kind": "note",
+      "text": "In 1773, her book Poems on Various Subjects, Religious and Moral was published in London."
+    },
+    {
+      "kind": "note",
+      "text": "Boston printers had earlier declined to publish it."
+    },
+    {
+      "kind": "note",
+      "text": "The book included an attestation signed by eighteen prominent Boston men confirming that Wheatley had written the poems."
+    },
+    {
+      "kind": "note",
+      "text": "Some scholars read the attestation as evidence of the doubts Wheatley faced about her authorship."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to present the attestation and its significance to an audience unfamiliar with Phillis Wheatley. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "The attestation in Wheatley's 1773 book, signed by eighteen prominent Boston men, is read by some scholars as evidence of the doubts she faced about her authorship.",
+    "B": "Phillis Wheatley was an enslaved poet in colonial Boston whose book Poems on Various Subjects, Religious and Moral was published in London in 1773 after Boston printers declined it.",
+    "C": "Phillis Wheatley, an enslaved poet in colonial Boston, published a book of poems in 1773 that included an attestation from eighteen prominent Boston men confirming her authorship—a document some scholars read as evidence of the doubts she faced.",
+    "D": "Because Boston printers declined to publish her book, Phillis Wheatley included an attestation signed by eighteen prominent Boston men confirming that she had written the poems."
+  },
+  "answer": "C",
+  "explanation": "The goal has three parts: introduce Wheatley to readers who don't know her, present the attestation, and give its significance. Only C does all three: who she was, what the attestation was, and how scholars read it.",
+  "why": {
+    "A": "The strongest trap. It presents the attestation and its significance but never tells an unfamiliar reader who Wheatley was.",
+    "B": "Introduces Wheatley but leaves out the attestation, the thing the student wants to present.",
+    "D": "Invents a cause. The notes never say the attestation was added because Boston printers refused the book, and the choice leaves out its significance."
+  },
+  "glossary": {
+    "phillis": {
+      "lemma": "Phillis",
+      "pos": "proper noun",
+      "definition": "first name of Phillis Wheatley",
+      "synonyms": [],
+      "de": "Vorname der Dichterin Phillis Wheatley"
+    },
+    "wheatley": {
+      "lemma": "Wheatley",
+      "pos": "proper noun",
+      "definition": "Phillis Wheatley (c. 1753–1784), an enslaved African American poet",
+      "synonyms": [],
+      "de": "versklavte Dichterin im kolonialen Boston"
+    },
+    "enslaved": {
+      "lemma": "enslaved",
+      "pos": "adjective",
+      "definition": "forced to be a slave, owned by another person",
+      "synonyms": [
+        "held in slavery",
+        "in bondage",
+        "unfree"
+      ],
+      "de": "versklavt"
+    },
+    "poet": {
+      "lemma": "poet",
+      "pos": "noun",
+      "definition": "a person who writes poems",
+      "synonyms": [
+        "versifier",
+        "bard",
+        "writer"
+      ],
+      "de": "der Dichter, die Dichterin"
+    },
+    "colonial": {
+      "lemma": "colonial",
+      "pos": "adjective",
+      "definition": "relating to a colony, especially the British colonies in America before independence",
+      "synonyms": [
+        "settler",
+        "pre-independence"
+      ],
+      "de": "kolonial, Kolonial-"
+    },
+    "boston": {
+      "lemma": "Boston",
+      "pos": "proper noun",
+      "definition": "a city in Massachusetts, USA",
+      "synonyms": [],
+      "de": "Stadt in Massachusetts, USA"
+    },
+    "book": {
+      "lemma": "book",
+      "pos": "noun",
+      "definition": "a written work printed on pages bound together",
+      "synonyms": [
+        "volume",
+        "work",
+        "publication"
+      ],
+      "de": "das Buch"
+    },
+    "poems": {
+      "lemma": "poem",
+      "pos": "noun",
+      "definition": "a piece of writing in verse",
+      "synonyms": [
+        "verses",
+        "poetry",
+        "rhymes"
+      ],
+      "de": "das Gedicht"
+    },
+    "various": {
+      "lemma": "various",
+      "pos": "adjective",
+      "definition": "several different",
+      "synonyms": [
+        "diverse",
+        "assorted",
+        "different"
+      ],
+      "de": "verschieden"
+    },
+    "subjects": {
+      "lemma": "subject",
+      "pos": "noun",
+      "definition": "a topic that is written about",
+      "synonyms": [
+        "topics",
+        "themes",
+        "matters"
+      ],
+      "de": "das Thema, der Gegenstand"
+    },
+    "religious": {
+      "lemma": "religious",
+      "pos": "adjective",
+      "definition": "relating to religion or faith",
+      "synonyms": [
+        "spiritual",
+        "sacred",
+        "devotional"
+      ],
+      "de": "religiös"
+    },
+    "moral": {
+      "lemma": "moral",
+      "pos": "adjective",
+      "definition": "relating to right and wrong behavior",
+      "synonyms": [
+        "ethical",
+        "virtuous",
+        "principled"
+      ],
+      "de": "moralisch"
+    },
+    "published": {
+      "lemma": "publish",
+      "pos": "verb",
+      "definition": "to print and sell a book so the public can read it",
+      "synonyms": [
+        "issued",
+        "printed",
+        "released"
+      ],
+      "de": "veröffentlichen"
+    },
+    "london": {
+      "lemma": "London",
+      "pos": "proper noun",
+      "definition": "the capital of England",
+      "synonyms": [],
+      "de": "Hauptstadt Englands"
+    },
+    "printers": {
+      "lemma": "printer",
+      "pos": "noun",
+      "definition": "a person or business that prints and produces books",
+      "synonyms": [
+        "publishers",
+        "presses",
+        "print shops"
+      ],
+      "de": "der Drucker, die Druckerei"
+    },
+    "earlier": {
+      "lemma": "earlier",
+      "pos": "adverb",
+      "definition": "at a time before",
+      "synonyms": [
+        "before",
+        "previously",
+        "beforehand"
+      ],
+      "de": "früher, zuvor"
+    },
+    "declined": {
+      "lemma": "decline",
+      "pos": "verb",
+      "definition": "to refuse",
+      "synonyms": [
+        "refused",
+        "turned down",
+        "rejected"
+      ],
+      "de": "ablehnen"
+    },
+    "publish": {
+      "lemma": "publish",
+      "pos": "verb",
+      "definition": "to print and sell a book so the public can read it",
+      "synonyms": [
+        "issue",
+        "print",
+        "release"
+      ],
+      "de": "veröffentlichen"
+    },
+    "included": {
+      "lemma": "include",
+      "pos": "verb",
+      "definition": "to contain as a part",
+      "synonyms": [
+        "contained",
+        "featured",
+        "incorporated"
+      ],
+      "de": "enthalten, beinhalten"
+    },
+    "attestation": {
+      "lemma": "attestation",
+      "pos": "noun",
+      "definition": "a formal written statement confirming that something is true",
+      "synonyms": [
+        "certification",
+        "declaration",
+        "testimony"
+      ],
+      "de": "die Bescheinigung, die Beglaubigung"
+    },
+    "signed": {
+      "lemma": "sign",
+      "pos": "verb",
+      "definition": "to write your name on a document to show you agree with it",
+      "synonyms": [
+        "endorsed",
+        "undersigned",
+        "autographed"
+      ],
+      "de": "unterschreiben, unterzeichnen"
+    },
+    "eighteen": {
+      "lemma": "eighteen",
+      "pos": "determiner",
+      "definition": "the number 18",
+      "synonyms": [
+        "18"
+      ],
+      "de": "achtzehn"
+    },
+    "prominent": {
+      "lemma": "prominent",
+      "pos": "adjective",
+      "definition": "important and well known",
+      "synonyms": [
+        "eminent",
+        "distinguished",
+        "respected"
+      ],
+      "de": "prominent, angesehen"
+    },
+    "men": {
+      "lemma": "man",
+      "pos": "noun",
+      "definition": "an adult male person",
+      "synonyms": [
+        "gentlemen",
+        "males"
+      ],
+      "de": "der Mann"
+    },
+    "confirming": {
+      "lemma": "confirm",
+      "pos": "verb",
+      "definition": "to state or show that something is true",
+      "synonyms": [
+        "verifying",
+        "certifying",
+        "affirming"
+      ],
+      "de": "bestätigen"
+    },
+    "written": {
+      "lemma": "write",
+      "pos": "verb",
+      "definition": "to create a text or poem",
+      "synonyms": [
+        "composed",
+        "authored",
+        "penned"
+      ],
+      "de": "schreiben, verfassen"
+    },
+    "scholars": {
+      "lemma": "scholar",
+      "pos": "noun",
+      "definition": "a person who studies a subject in depth, especially at a university",
+      "synonyms": [
+        "academics",
+        "researchers",
+        "experts"
+      ],
+      "de": "der Gelehrte, der Wissenschaftler"
+    },
+    "read": {
+      "lemma": "read",
+      "pos": "verb",
+      "definition": "to interpret or understand in a particular way",
+      "synonyms": [
+        "interpret",
+        "understand",
+        "see"
+      ],
+      "de": "deuten, auffassen"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show something is true",
+      "synonyms": [
+        "proof",
+        "indication",
+        "sign"
+      ],
+      "de": "der Beweis, der Beleg"
+    },
+    "doubts": {
+      "lemma": "doubt",
+      "pos": "noun",
+      "definition": "a feeling of not being sure that something is true",
+      "synonyms": [
+        "suspicions",
+        "skepticism",
+        "uncertainty"
+      ],
+      "de": "der Zweifel"
+    },
+    "faced": {
+      "lemma": "face",
+      "pos": "verb",
+      "definition": "to have to deal with something difficult",
+      "synonyms": [
+        "confronted",
+        "encountered",
+        "met"
+      ],
+      "de": "konfrontiert sein mit, sich stellen müssen"
+    },
+    "authorship": {
+      "lemma": "authorship",
+      "pos": "noun",
+      "definition": "the fact of being the person who wrote something",
+      "synonyms": [
+        "origin",
+        "creation",
+        "paternity"
+      ],
+      "de": "die Urheberschaft, die Autorschaft"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "written down",
+        "made",
+        "jotted down"
+      ],
+      "de": "(Notizen) machen, anfertigen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short piece of writing that helps you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "present": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to introduce or show something to others",
+      "synonyms": [
+        "introduce",
+        "show",
+        "describe"
+      ],
+      "de": "vorstellen, präsentieren"
+    },
+    "significance": {
+      "lemma": "significance",
+      "pos": "noun",
+      "definition": "importance or meaning",
+      "synonyms": [
+        "importance",
+        "meaning",
+        "relevance"
+      ],
+      "de": "die Bedeutung, die Tragweite"
+    },
+    "audience": {
+      "lemma": "audience",
+      "pos": "noun",
+      "definition": "the people who read or listen to something",
+      "synonyms": [
+        "readers",
+        "listeners",
+        "public"
+      ],
+      "de": "das Publikum, die Leserschaft"
+    },
+    "unfamiliar": {
+      "lemma": "unfamiliar",
+      "pos": "adjective",
+      "definition": "not knowing about something",
+      "synonyms": [
+        "unacquainted",
+        "new to",
+        "unaware of"
+      ],
+      "de": "nicht vertraut, unbekannt"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahlmöglichkeit, die Antwortoption"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that achieves the desired result well",
+      "synonyms": [
+        "successfully",
+        "efficiently",
+        "well"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to do something with a thing for a purpose",
+      "synonyms": [
+        "employs",
+        "applies",
+        "utilizes"
+      ],
+      "de": "verwenden, nutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "document": {
+      "lemma": "document",
+      "pos": "noun",
+      "definition": "an official piece of paper with written information",
+      "synonyms": [
+        "record",
+        "paper",
+        "certificate"
+      ],
+      "de": "das Dokument, die Urkunde"
+    }
+  }
+}

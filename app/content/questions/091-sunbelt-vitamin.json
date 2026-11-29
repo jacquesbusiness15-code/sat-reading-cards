@@ -1,0 +1,565 @@
+{
+  "id": "q-sunbelt-vitamin",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "Because skin makes vitamin D when exposed to ultraviolet light, physicians in sunny regions long regarded deficiency as a concern mainly for patients at high latitudes. That assumption was not baseless, but it was ______: it held for people who spent much of the day outdoors with their skin uncovered, and a recent survey of several sunny cities found that such people now make up a minority of residents, most of whom work indoors and dress to shield themselves from the heat."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "provisional",
+    "B": "arbitrary",
+    "C": "unverifiable",
+    "D": "contingent"
+  },
+  "answer": "D",
+  "explanation": "The assumption was \"not baseless\" (it was true for some people), but it \"held for\" only one group: people who spent much of the day outdoors uncovered. Something that is true only when certain conditions are met is contingent, here on how people live, and the survey shows those conditions no longer apply to most residents.",
+  "why": {
+    "A": "Near-synonym trap. \"Provisional\" means accepted for now until it can be confirmed, but nothing suggests physicians treated the idea as temporary; the point is that it was true only under certain conditions.",
+    "B": "Contradicts \"not baseless.\" An arbitrary assumption has no reason behind it, but this one rested on real biology and held for some people.",
+    "C": "Contradicts the text. The survey checked the assumption's condition and found who it holds for, so it could be tested."
+  },
+  "glossary": {
+    "skin": {
+      "lemma": "skin",
+      "pos": "noun",
+      "definition": "the outer covering of the body",
+      "synonyms": [
+        "dermis",
+        "hide"
+      ],
+      "de": "die Haut"
+    },
+    "makes": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or create",
+      "synonyms": [
+        "produces",
+        "generates",
+        "creates"
+      ],
+      "de": "herstellen, bilden"
+    },
+    "vitamin": {
+      "lemma": "vitamin",
+      "pos": "noun",
+      "definition": "a substance in food that the body needs in small amounts to stay healthy",
+      "synonyms": [
+        "nutrient",
+        "micronutrient"
+      ],
+      "de": "das Vitamin"
+    },
+    "d": {
+      "lemma": "D",
+      "pos": "noun",
+      "definition": "the letter naming a particular vitamin (vitamin D)",
+      "synonyms": [
+        "letter D"
+      ],
+      "de": "D (Vitamin D)"
+    },
+    "exposed": {
+      "lemma": "expose",
+      "pos": "verb",
+      "definition": "to leave something open to the effect of something, such as light",
+      "synonyms": [
+        "subjected",
+        "laid open",
+        "uncovered"
+      ],
+      "de": "aussetzen"
+    },
+    "ultraviolet": {
+      "lemma": "ultraviolet",
+      "pos": "adjective",
+      "definition": "describing light just beyond violet that people cannot see, found in sunlight",
+      "synonyms": [
+        "UV"
+      ],
+      "de": "ultraviolett"
+    },
+    "light": {
+      "lemma": "light",
+      "pos": "noun",
+      "definition": "the energy from the sun that makes things visible",
+      "synonyms": [
+        "radiation",
+        "rays",
+        "illumination"
+      ],
+      "de": "das Licht"
+    },
+    "physicians": {
+      "lemma": "physician",
+      "pos": "noun",
+      "definition": "a medical doctor",
+      "synonyms": [
+        "doctors",
+        "medics",
+        "clinicians"
+      ],
+      "de": "die Ärzte, die Ärztinnen"
+    },
+    "sunny": {
+      "lemma": "sunny",
+      "pos": "adjective",
+      "definition": "having a lot of sunshine",
+      "synonyms": [
+        "sunlit",
+        "bright",
+        "sun-drenched"
+      ],
+      "de": "sonnig"
+    },
+    "regions": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "an area of a country or of the world",
+      "synonyms": [
+        "areas",
+        "zones",
+        "territories"
+      ],
+      "de": "die Regionen, die Gebiete"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "for ages",
+        "lengthily",
+        "for years"
+      ],
+      "de": "lange"
+    },
+    "regarded": {
+      "lemma": "regard",
+      "pos": "verb",
+      "definition": "to think of in a particular way",
+      "synonyms": [
+        "considered",
+        "viewed",
+        "saw"
+      ],
+      "de": "betrachten, ansehen"
+    },
+    "deficiency": {
+      "lemma": "deficiency",
+      "pos": "noun",
+      "definition": "a lack of something the body needs",
+      "synonyms": [
+        "shortage",
+        "lack",
+        "insufficiency"
+      ],
+      "de": "der Mangel"
+    },
+    "concern": {
+      "lemma": "concern",
+      "pos": "noun",
+      "definition": "a matter that causes worry",
+      "synonyms": [
+        "worry",
+        "problem",
+        "issue"
+      ],
+      "de": "das Problem, die Sorge"
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "adverb",
+      "definition": "mostly; above all",
+      "synonyms": [
+        "chiefly",
+        "mostly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "patients": {
+      "lemma": "patient",
+      "pos": "noun",
+      "definition": "a person who receives medical care",
+      "synonyms": [
+        "sick people",
+        "cases"
+      ],
+      "de": "die Patienten"
+    },
+    "high": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "large in amount or level; above normal",
+      "synonyms": [
+        "elevated",
+        "great",
+        "raised"
+      ],
+      "de": "hoch"
+    },
+    "latitudes": {
+      "lemma": "latitude",
+      "pos": "noun",
+      "definition": "distance north or south of the equator; \"high latitudes\" are regions far from it",
+      "synonyms": [
+        "regions",
+        "zones"
+      ],
+      "de": "die Breiten, die Breitengrade"
+    },
+    "assumption": {
+      "lemma": "assumption",
+      "pos": "noun",
+      "definition": "something believed to be true without proof",
+      "synonyms": [
+        "belief",
+        "premise",
+        "supposition"
+      ],
+      "de": "die Annahme"
+    },
+    "baseless": {
+      "lemma": "baseless",
+      "pos": "adjective",
+      "definition": "not supported by any facts",
+      "synonyms": [
+        "unfounded",
+        "groundless",
+        "unsupported"
+      ],
+      "de": "grundlos, unbegründet"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to be true or valid",
+      "synonyms": [
+        "applied",
+        "was true",
+        "stood"
+      ],
+      "de": "gelten, zutreffen"
+    },
+    "people": {
+      "lemma": "person",
+      "pos": "noun",
+      "definition": "human beings",
+      "synonyms": [
+        "persons",
+        "individuals",
+        "humans"
+      ],
+      "de": "die Menschen, die Leute"
+    },
+    "spent": {
+      "lemma": "spend",
+      "pos": "verb",
+      "definition": "to pass time in a certain way",
+      "synonyms": [
+        "passed",
+        "used",
+        "devoted"
+      ],
+      "de": "verbringen"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period of twenty-four hours",
+      "synonyms": [
+        "twenty-four hours",
+        "date"
+      ],
+      "de": "der Tag"
+    },
+    "outdoors": {
+      "lemma": "outdoors",
+      "pos": "adverb",
+      "definition": "outside, in the open air",
+      "synonyms": [
+        "outside",
+        "in the open",
+        "out of doors"
+      ],
+      "de": "draußen, im Freien"
+    },
+    "uncovered": {
+      "lemma": "uncovered",
+      "pos": "adjective",
+      "definition": "not covered, bare",
+      "synonyms": [
+        "bare",
+        "exposed",
+        "unclothed"
+      ],
+      "de": "unbedeckt"
+    },
+    "recent": {
+      "lemma": "recent",
+      "pos": "adjective",
+      "definition": "happening a short time ago",
+      "synonyms": [
+        "new",
+        "latest",
+        "current"
+      ],
+      "de": "neu, jüngst"
+    },
+    "survey": {
+      "lemma": "survey",
+      "pos": "noun",
+      "definition": "a study that gathers information from many people",
+      "synonyms": [
+        "study",
+        "poll",
+        "examination"
+      ],
+      "de": "die Erhebung, die Umfrage"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "adjective",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "various",
+        "some"
+      ],
+      "de": "mehrere"
+    },
+    "cities": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large town",
+      "synonyms": [
+        "towns",
+        "metropolises",
+        "urban areas"
+      ],
+      "de": "die Städte"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discovered",
+        "determined",
+        "learned"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "\"make up\": to form a part of a whole",
+      "synonyms": [
+        "form",
+        "constitute",
+        "comprise"
+      ],
+      "de": "ausmachen, bilden"
+    },
+    "minority": {
+      "lemma": "minority",
+      "pos": "noun",
+      "definition": "the smaller part of a group, less than half",
+      "synonyms": [
+        "smaller part",
+        "fewer"
+      ],
+      "de": "die Minderheit"
+    },
+    "residents": {
+      "lemma": "resident",
+      "pos": "noun",
+      "definition": "a person who lives in a place",
+      "synonyms": [
+        "inhabitants",
+        "locals",
+        "citizens"
+      ],
+      "de": "die Einwohner"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "verb",
+      "definition": "to do a job",
+      "synonyms": [
+        "labor",
+        "are employed",
+        "toil"
+      ],
+      "de": "arbeiten"
+    },
+    "indoors": {
+      "lemma": "indoors",
+      "pos": "adverb",
+      "definition": "inside a building",
+      "synonyms": [
+        "inside",
+        "under a roof",
+        "within doors"
+      ],
+      "de": "drinnen"
+    },
+    "dress": {
+      "lemma": "dress",
+      "pos": "verb",
+      "definition": "to put on clothes",
+      "synonyms": [
+        "clothe themselves",
+        "cover up",
+        "wear clothes"
+      ],
+      "de": "sich kleiden"
+    },
+    "shield": {
+      "lemma": "shield",
+      "pos": "verb",
+      "definition": "to protect from something",
+      "synonyms": [
+        "protect",
+        "guard",
+        "screen"
+      ],
+      "de": "schützen, abschirmen"
+    },
+    "heat": {
+      "lemma": "heat",
+      "pos": "noun",
+      "definition": "hot weather",
+      "synonyms": [
+        "hot weather",
+        "warmth",
+        "high temperatures"
+      ],
+      "de": "die Hitze"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing you read and answer questions about",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "following clearly and sensibly from what comes before",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate in meaning",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "genau, präzise"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language with a meaning",
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words used together",
+      "synonyms": [
+        "expression",
+        "wording",
+        "word group"
+      ],
+      "de": "die Wendung, der Ausdruck"
+    },
+    "provisional": {
+      "lemma": "provisional",
+      "pos": "adjective",
+      "definition": "accepted for now but likely to be changed later",
+      "synonyms": [
+        "temporary",
+        "tentative",
+        "interim"
+      ],
+      "de": "vorläufig"
+    },
+    "arbitrary": {
+      "lemma": "arbitrary",
+      "pos": "adjective",
+      "definition": "based on chance or whim rather than reason",
+      "synonyms": [
+        "random",
+        "unreasoned",
+        "capricious"
+      ],
+      "de": "willkürlich"
+    },
+    "unverifiable": {
+      "lemma": "unverifiable",
+      "pos": "adjective",
+      "definition": "impossible to check or prove",
+      "synonyms": [
+        "untestable",
+        "unprovable",
+        "uncheckable"
+      ],
+      "de": "nicht überprüfbar"
+    },
+    "contingent": {
+      "lemma": "contingent",
+      "pos": "adjective",
+      "definition": "true or valid only if certain conditions are met",
+      "synonyms": [
+        "conditional",
+        "dependent",
+        "circumstantial"
+      ],
+      "de": "bedingt, abhängig (von Umständen)"
+    }
+  }
+}

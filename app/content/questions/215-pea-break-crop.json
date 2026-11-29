@@ -1,0 +1,714 @@
+{
+  "id": "q-pea-break-crop",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "Wheat planted after a crop of peas typically yields more than wheat planted after wheat, and the boost is usually credited to nitrogen: bacteria in pea roots draw the nutrient from the air and leave it in the soil. Agronomist Priya Raman suspects that much of the boost has another source, such as the break peas provide from root diseases that attack wheat. In a field trial, she grew wheat after either peas or wheat and gave it no nitrogen fertilizer, a moderate dose typical of local farms, or a high dose that, unlike the moderate one, exceeded what the crop could take up."
+    }
+  ],
+  "table": {
+    "title": "Wheat yield in Raman's field trial",
+    "columns": [
+      "Previous crop",
+      "Nitrogen fertilizer",
+      "Wheat yield (tons per hectare)"
+    ],
+    "rows": [
+      [
+        "Wheat",
+        "None",
+        "4.1"
+      ],
+      [
+        "Peas",
+        "None",
+        "5.6"
+      ],
+      [
+        "Wheat",
+        "Moderate",
+        "5.4"
+      ],
+      [
+        "Peas",
+        "Moderate",
+        "6.6"
+      ],
+      [
+        "Wheat",
+        "High",
+        "6.2"
+      ],
+      [
+        "Peas",
+        "High",
+        "7.3"
+      ]
+    ]
+  },
+  "question": "Which choice most effectively uses data from the table to support Raman's suspicion?",
+  "choices": {
+    "A": "Without fertilizer, wheat grown after peas yielded 5.6 tons per hectare, 1.5 tons more than the 4.1 tons of wheat grown after wheat.",
+    "B": "Given a moderate dose, wheat after peas still outyielded wheat after wheat by 1.2 tons per hectare, most of the gap seen without fertilizer.",
+    "C": "Fertilizer at the high dose raised yields after wheat by 2.1 tons per hectare but raised yields after peas by only 1.7 tons.",
+    "D": "At the high dose, wheat after peas still outyielded wheat after wheat by 1.1 tons per hectare, nearly three-quarters of the gap seen without fertilizer."
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "To show that most of the pea boost is not nitrogen, the boost has to survive where nitrogen cannot be the difference. The text says only the high dose \"exceeded what the crop could take up,\" so only in high-dose plots was no wheat short of nitrogen. There wheat after peas still yielded 7.3 tons versus 6.2: a 1.1-ton boost, about three-quarters of the 1.5-ton boost without fertilizer. So much of the boost has a source other than nitrogen.",
+  "why": {
+    "A": "The usual explanation fits it. Without fertilizer, the nitrogen peas leave behind could account for the whole 1.5-ton boost, so this does not point to another source.",
+    "B": "The strongest trap: it has the same shape as D, but the moderate dose did not exceed what the crop could take up, so wheat after wheat may still have been short of nitrogen and the 1.2-ton gap could still be the peas' nitrogen.",
+    "C": "Fits the usual explanation instead. Fertilizer helped less after peas, which suggests the peas had already supplied some nitrogen; it does not show that the boost survives once nitrogen is no longer limiting."
+  },
+  "glossary": {
+    "wheat": {
+      "lemma": "wheat",
+      "pos": "noun",
+      "definition": "a cereal grain used to make flour and bread",
+      "synonyms": [
+        "grain",
+        "corn",
+        "cereal"
+      ],
+      "de": "der Weizen"
+    },
+    "planted": {
+      "lemma": "plant",
+      "pos": "verb",
+      "definition": "to put seeds or plants in the ground to grow",
+      "synonyms": [
+        "sown",
+        "seeded",
+        "set"
+      ],
+      "de": "pflanzen, säen"
+    },
+    "crop": {
+      "lemma": "crop",
+      "pos": "noun",
+      "definition": "a plant grown in large amounts on a farm",
+      "synonyms": [
+        "harvest",
+        "planting"
+      ],
+      "de": "die Feldfrucht, die Kultur"
+    },
+    "peas": {
+      "lemma": "pea",
+      "pos": "noun",
+      "definition": "a plant whose round green seeds grow in pods",
+      "synonyms": [
+        "legumes",
+        "pulses"
+      ],
+      "de": "die Erbse"
+    },
+    "typically": {
+      "lemma": "typically",
+      "pos": "adverb",
+      "definition": "usually; in most cases",
+      "synonyms": [
+        "usually",
+        "normally",
+        "generally"
+      ],
+      "de": "typischerweise, üblicherweise"
+    },
+    "yields": {
+      "lemma": "yield",
+      "pos": "noun",
+      "definition": "the amount of a crop produced",
+      "synonyms": [
+        "harvests",
+        "output",
+        "production"
+      ],
+      "de": "der Ertrag"
+    },
+    "boost": {
+      "lemma": "boost",
+      "pos": "noun",
+      "definition": "an increase that helps someone",
+      "synonyms": [
+        "increase",
+        "lift",
+        "gain"
+      ],
+      "de": "der Schub, der Zuwachs"
+    },
+    "usually": {
+      "lemma": "usually",
+      "pos": "adverb",
+      "definition": "in most cases",
+      "synonyms": [
+        "normally",
+        "generally",
+        "typically"
+      ],
+      "de": "gewöhnlich, meistens"
+    },
+    "credited": {
+      "lemma": "credit",
+      "pos": "verb",
+      "definition": "to say that someone is responsible for something",
+      "synonyms": [
+        "attribute",
+        "ascribe",
+        "assign"
+      ],
+      "de": "zuschreiben"
+    },
+    "nitrogen": {
+      "lemma": "nitrogen",
+      "pos": "noun",
+      "definition": "a chemical element that plants need to grow",
+      "synonyms": [
+        "N"
+      ],
+      "de": "der Stickstoff"
+    },
+    "bacteria": {
+      "lemma": "bacterium",
+      "pos": "noun",
+      "definition": "very small single-celled organisms, some of which cause disease",
+      "synonyms": [
+        "germs",
+        "microbes",
+        "microorganisms"
+      ],
+      "de": "die Bakterie"
+    },
+    "pea": {
+      "lemma": "pea",
+      "pos": "noun",
+      "definition": "a plant whose round green seeds grow in pods; here used before another noun",
+      "synonyms": [
+        "legume",
+        "pulse"
+      ],
+      "de": "die Erbse; Erbsen-"
+    },
+    "roots": {
+      "lemma": "root",
+      "pos": "noun",
+      "definition": "the part of a plant that grows underground",
+      "synonyms": [
+        "rootlet",
+        "tuber",
+        "rhizome"
+      ],
+      "de": "die Wurzel"
+    },
+    "draw": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "to take from a source (draw on = use)",
+      "synonyms": [
+        "rely",
+        "build",
+        "take"
+      ],
+      "de": "schöpfen (aus)"
+    },
+    "nutrient": {
+      "lemma": "nutrient",
+      "pos": "noun",
+      "definition": "a substance that living things need to grow",
+      "synonyms": [
+        "nourishment",
+        "food"
+      ],
+      "de": "der Nährstoff"
+    },
+    "air": {
+      "lemma": "air",
+      "pos": "noun",
+      "definition": "the mixture of gases around the earth that we breathe",
+      "synonyms": [
+        "atmosphere"
+      ],
+      "de": "die Luft"
+    },
+    "leave": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to let something stay where it is or as it is",
+      "synonyms": [
+        "abandon",
+        "let remain",
+        "drop"
+      ],
+      "de": "(übrig) lassen"
+    },
+    "soil": {
+      "lemma": "soil",
+      "pos": "noun",
+      "definition": "the top layer of earth in which plants grow",
+      "synonyms": [
+        "earth",
+        "ground",
+        "dirt"
+      ],
+      "de": "der Boden, die Erde"
+    },
+    "agronomist": {
+      "lemma": "agronomist",
+      "pos": "noun",
+      "definition": "a scientist who studies soil and how to grow crops",
+      "synonyms": [
+        "crop scientist",
+        "agricultural scientist"
+      ],
+      "de": "der Agronom, die Agronomin"
+    },
+    "priya": {
+      "lemma": "Priya",
+      "pos": "proper noun",
+      "definition": "first name of Priya Raman, an agronomist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Agronomin"
+    },
+    "raman": {
+      "lemma": "Raman",
+      "pos": "proper noun",
+      "definition": "surname of Priya Raman, an agronomist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Agronomin"
+    },
+    "suspects": {
+      "lemma": "suspect",
+      "pos": "verb",
+      "definition": "to believe something is probably true without being certain",
+      "synonyms": [
+        "supposes",
+        "believes",
+        "surmises"
+      ],
+      "de": "vermuten"
+    },
+    "source": {
+      "lemma": "source",
+      "pos": "noun",
+      "definition": "the place or thing something comes from",
+      "synonyms": [
+        "origin",
+        "cause",
+        "root"
+      ],
+      "de": "die Quelle, der Ursprung"
+    },
+    "break": {
+      "lemma": "break",
+      "pos": "noun",
+      "definition": "a pause or rest from something",
+      "synonyms": [
+        "respite",
+        "rest",
+        "pause"
+      ],
+      "de": "die Pause, die Unterbrechung"
+    },
+    "provide": {
+      "lemma": "provide",
+      "pos": "verb",
+      "definition": "to give or supply",
+      "synonyms": [
+        "supply",
+        "offer",
+        "furnish"
+      ],
+      "de": "liefern, bieten"
+    },
+    "root": {
+      "lemma": "root",
+      "pos": "noun",
+      "definition": "the part of a plant that grows underground; here used before another noun",
+      "synonyms": [
+        "radicle",
+        "rootlet"
+      ],
+      "de": "die Wurzel, Wurzel-"
+    },
+    "diseases": {
+      "lemma": "disease",
+      "pos": "noun",
+      "definition": "an illness of a living thing",
+      "synonyms": [
+        "illnesses",
+        "infections",
+        "blights"
+      ],
+      "de": "die Krankheit"
+    },
+    "attack": {
+      "lemma": "attack",
+      "pos": "verb",
+      "definition": "to begin to eat or damage something",
+      "synonyms": [
+        "assail",
+        "set upon",
+        "consume"
+      ],
+      "de": "angreifen, befallen"
+    },
+    "field": {
+      "lemma": "field",
+      "pos": "noun",
+      "definition": "an area of farmland; here used before another noun, meaning carried out outdoors on real farmland",
+      "synonyms": [
+        "farmland",
+        "open-air",
+        "on-farm"
+      ],
+      "de": "das Feld; Feld-"
+    },
+    "trial": {
+      "lemma": "trial",
+      "pos": "noun",
+      "definition": "a test of how well something works",
+      "synonyms": [
+        "test",
+        "experiment",
+        "study"
+      ],
+      "de": "der Versuch, die Studie"
+    },
+    "grew": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to raise plants",
+      "synonyms": [
+        "cultivated",
+        "raised",
+        "farmed"
+      ],
+      "de": "anbauen"
+    },
+    "gave": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "\"give way\": to collapse or break under pressure",
+      "synonyms": [
+        "collapse",
+        "yield",
+        "break"
+      ],
+      "de": "nachgeben, einstürzen (give way)"
+    },
+    "fertilizer": {
+      "lemma": "fertilizer",
+      "pos": "noun",
+      "definition": "a substance added to soil to help plants grow",
+      "synonyms": [
+        "plant food",
+        "manure"
+      ],
+      "de": "der Dünger"
+    },
+    "dose": {
+      "lemma": "dose",
+      "pos": "noun",
+      "definition": "an amount of a substance given at one time; here, of fertilizer",
+      "synonyms": [
+        "amount",
+        "quantity",
+        "application"
+      ],
+      "de": "die Dosis, die Gabe"
+    },
+    "typical": {
+      "lemma": "typical",
+      "pos": "adjective",
+      "definition": "usual for a particular place or time",
+      "synonyms": [
+        "characteristic",
+        "normal",
+        "usual"
+      ],
+      "de": "typisch"
+    },
+    "local": {
+      "lemma": "local",
+      "pos": "adjective",
+      "definition": "belonging to a particular place",
+      "synonyms": [
+        "regional",
+        "native",
+        "indigenous"
+      ],
+      "de": "örtlich, einheimisch"
+    },
+    "farms": {
+      "lemma": "farm",
+      "pos": "noun",
+      "definition": "an area of land used for growing crops or raising animals",
+      "synonyms": [
+        "holdings",
+        "ranches",
+        "homesteads"
+      ],
+      "de": "der Bauernhof, der Betrieb"
+    },
+    "high": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater than normal in level",
+      "synonyms": [
+        "elevated",
+        "raised",
+        "abundant"
+      ],
+      "de": "hoch"
+    },
+    "unlike": {
+      "lemma": "unlike",
+      "pos": "preposition",
+      "definition": "in contrast to; different from",
+      "synonyms": [
+        "in contrast to",
+        "different from",
+        "as opposed to"
+      ],
+      "de": "im Gegensatz zu, anders als"
+    },
+    "exceeded": {
+      "lemma": "exceed",
+      "pos": "verb",
+      "definition": "to be greater than",
+      "synonyms": [
+        "surpassed",
+        "topped",
+        "outstripped"
+      ],
+      "de": "übertreffen"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "'take up' = to absorb or accept something into oneself",
+      "synonyms": [
+        "absorb",
+        "acquire",
+        "adopt"
+      ],
+      "de": "aufnehmen ('take up')"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and numbers collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ],
+      "de": "die Daten"
+    },
+    "table": {
+      "lemma": "table",
+      "pos": "noun",
+      "definition": "a set of facts or numbers arranged in rows and columns",
+      "synonyms": [
+        "chart",
+        "grid",
+        "tabulation"
+      ],
+      "de": "die Tabelle"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to provide evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "suspicion": {
+      "lemma": "suspicion",
+      "pos": "noun",
+      "definition": "a belief that something is probably true",
+      "synonyms": [
+        "hunch",
+        "supposition",
+        "idea"
+      ],
+      "de": "die Vermutung"
+    },
+    "grown": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to cultivate crops",
+      "synonyms": [
+        "cultivated",
+        "raised",
+        "produced"
+      ],
+      "de": "angebaut"
+    },
+    "yielded": {
+      "lemma": "yield",
+      "pos": "verb",
+      "definition": "to produce a result",
+      "synonyms": [
+        "produce",
+        "give",
+        "generate"
+      ],
+      "de": "ergeben, liefern"
+    },
+    "tons": {
+      "lemma": "ton",
+      "pos": "noun",
+      "definition": "a unit of weight (a metric ton is 1,000 kilograms)",
+      "synonyms": [
+        "tonnes"
+      ],
+      "de": "die Tonne"
+    },
+    "per": {
+      "lemma": "per",
+      "pos": "preposition",
+      "definition": "for each",
+      "synonyms": [
+        "for each",
+        "for every",
+        "a"
+      ],
+      "de": "pro, je"
+    },
+    "hectare": {
+      "lemma": "hectare",
+      "pos": "noun",
+      "definition": "a unit of area equal to 10,000 square meters",
+      "synonyms": [
+        "10,000 m²"
+      ],
+      "de": "der Hektar"
+    },
+    "given": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to provide with something",
+      "synonyms": [
+        "supplied",
+        "provided",
+        "treated with"
+      ],
+      "de": "versorgen mit, geben"
+    },
+    "outyielded": {
+      "lemma": "outyield",
+      "pos": "verb",
+      "definition": "to produce a larger harvest than",
+      "synonyms": [
+        "outproduced",
+        "out-cropped",
+        "beaten"
+      ],
+      "de": "mehr Ertrag bringen als"
+    },
+    "gap": {
+      "lemma": "gap",
+      "pos": "noun",
+      "definition": "a large difference between two amounts",
+      "synonyms": [
+        "difference",
+        "disparity",
+        "divide"
+      ],
+      "de": "die Lücke, der Unterschied"
+    },
+    "seen": {
+      "lemma": "see",
+      "pos": "verb",
+      "definition": "to notice with the eyes",
+      "synonyms": [
+        "observed",
+        "spotted",
+        "witnessed"
+      ],
+      "de": "sehen"
+    },
+    "raised": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to increase",
+      "synonyms": [
+        "increased",
+        "boosted",
+        "lifted"
+      ],
+      "de": "steigern, erhöhen"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost; not quite",
+      "synonyms": [
+        "almost",
+        "practically",
+        "virtually"
+      ],
+      "de": "fast, beinahe"
+    },
+    "moderate": {
+      "lemma": "moderate",
+      "pos": "adjective",
+      "definition": "neither large nor small; medium",
+      "synonyms": [
+        "medium",
+        "middling",
+        "average"
+      ],
+      "de": "mäßig, mittel"
+    },
+    "three-quarters": {
+      "lemma": "three-quarters",
+      "pos": "noun",
+      "definition": "three of four equal parts; 75 percent",
+      "synonyms": [
+        "75 percent",
+        "most"
+      ],
+      "de": "drei Viertel"
+    }
+  }
+}

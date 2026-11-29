@@ -1,0 +1,371 @@
+{
+  "id": "q-kintsugi-dash",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "The exhibition arranged its chairs in three rooms by material: bentwood pieces, steamed and bent into sweeping curves; tubular-steel frames, whose cantilevered seats appeared to float without rear ______ molded plywood shells, each pressed into one continuous form."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "legs; and",
+    "B": "legs, and",
+    "C": "legs and",
+    "D": "legs: and"
+  },
+  "answer": "A",
+  "explanation": "The colon introduces a list of three items, and each item contains its own commas (\"bentwood pieces, steamed and bent…\"). In such a list the items are separated by semicolons, as the text already does after \"curves.\" The last item must be set off the same way: \"…without rear legs; and molded plywood shells.\"",
+  "why": {
+    "B": "The strongest trap: a normal serial comma. Because the list items already contain commas, and the first two items are separated by a semicolon, a comma here blurs where the second item ends.",
+    "C": "No punctuation runs the second and third items together, and it breaks the semicolon pattern the list has set up.",
+    "D": "A colon cannot separate items in a list. The sentence already used its colon to introduce the list."
+  },
+  "glossary": {
+    "exhibition": {
+      "lemma": "exhibition",
+      "pos": "noun",
+      "definition": "a public show of art or other objects",
+      "synonyms": [
+        "show",
+        "display",
+        "exposition"
+      ],
+      "de": "die Ausstellung"
+    },
+    "arranged": {
+      "lemma": "arrange",
+      "pos": "verb",
+      "definition": "to put things in a particular order or place",
+      "synonyms": [
+        "organize",
+        "group",
+        "lay out"
+      ],
+      "de": "anordnen"
+    },
+    "chairs": {
+      "lemma": "chair",
+      "pos": "noun",
+      "definition": "a seat for one person, with a back",
+      "synonyms": [
+        "seat",
+        "stool"
+      ],
+      "de": "der Stuhl"
+    },
+    "rooms": {
+      "lemma": "room",
+      "pos": "noun",
+      "definition": "a space in a building separated by walls",
+      "synonyms": [
+        "chamber",
+        "space",
+        "compartment"
+      ],
+      "de": "der Raum, das Zimmer"
+    },
+    "material": {
+      "lemma": "material",
+      "pos": "noun",
+      "definition": "the stuff out of which something is made",
+      "synonyms": [
+        "matter",
+        "substance",
+        "stuff"
+      ],
+      "de": "das Material"
+    },
+    "bentwood": {
+      "lemma": "bentwood",
+      "pos": "noun",
+      "definition": "wood bent into curves by steam, used for furniture",
+      "synonyms": [
+        "steam-bent wood",
+        "curved wood"
+      ],
+      "de": "das Bugholz"
+    },
+    "pieces": {
+      "lemma": "piece",
+      "pos": "noun",
+      "definition": "a single item of a kind, such as a piece of furniture",
+      "synonyms": [
+        "item",
+        "object",
+        "article"
+      ],
+      "de": "das Stück"
+    },
+    "steamed": {
+      "lemma": "steam",
+      "pos": "verb",
+      "definition": "to treat something with hot water vapor",
+      "synonyms": [
+        "heat",
+        "soften with steam"
+      ],
+      "de": "dämpfen"
+    },
+    "bent": {
+      "lemma": "bend",
+      "pos": "verb",
+      "definition": "to make something curved",
+      "synonyms": [
+        "curve",
+        "flex",
+        "bow"
+      ],
+      "de": "biegen"
+    },
+    "sweeping": {
+      "lemma": "sweeping",
+      "pos": "adjective",
+      "definition": "long and curved",
+      "synonyms": [
+        "curving",
+        "flowing",
+        "graceful"
+      ],
+      "de": "geschwungen, ausladend"
+    },
+    "curves": {
+      "lemma": "curve",
+      "pos": "noun",
+      "definition": "a line or shape that bends smoothly",
+      "synonyms": [
+        "arc",
+        "bend",
+        "arch"
+      ],
+      "de": "die Kurve, der Bogen"
+    },
+    "tubular-steel": {
+      "lemma": "tubular-steel",
+      "pos": "adjective",
+      "definition": "made of hollow steel tubes",
+      "synonyms": [
+        "steel-tube",
+        "metal-tube"
+      ],
+      "de": "Stahlrohr-"
+    },
+    "frames": {
+      "lemma": "frame",
+      "pos": "noun",
+      "definition": "the structure that supports something such as a chair",
+      "synonyms": [
+        "structure",
+        "skeleton",
+        "framework"
+      ],
+      "de": "das Gestell, der Rahmen"
+    },
+    "cantilevered": {
+      "lemma": "cantilevered",
+      "pos": "adjective",
+      "definition": "supported at only one end, so the other end sticks out freely",
+      "synonyms": [
+        "projecting",
+        "overhanging",
+        "freestanding"
+      ],
+      "de": "freitragend, auskragend"
+    },
+    "seats": {
+      "lemma": "seat",
+      "pos": "noun",
+      "definition": "a place to sit, especially in a theater or hall",
+      "synonyms": [
+        "chair",
+        "place",
+        "spot"
+      ],
+      "de": "der Sitz, der Sitzplatz"
+    },
+    "appeared": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to be found or seen in a place",
+      "synonyms": [
+        "occur",
+        "be found",
+        "show up"
+      ],
+      "de": "vorkommen, erscheinen"
+    },
+    "float": {
+      "lemma": "float",
+      "pos": "verb",
+      "definition": "to seem to hang in the air without support",
+      "synonyms": [
+        "hover",
+        "drift",
+        "hang"
+      ],
+      "de": "schweben"
+    },
+    "rear": {
+      "lemma": "rear",
+      "pos": "adjective",
+      "definition": "at the back",
+      "synonyms": [
+        "back",
+        "hind",
+        "posterior"
+      ],
+      "de": "hintere, Hinter-"
+    },
+    "molded": {
+      "lemma": "molded",
+      "pos": "adjective",
+      "definition": "shaped by pressing into a mold",
+      "synonyms": [
+        "shaped",
+        "formed",
+        "pressed"
+      ],
+      "de": "geformt, formgepresst"
+    },
+    "plywood": {
+      "lemma": "plywood",
+      "pos": "noun",
+      "definition": "board made of thin layers of wood glued together",
+      "synonyms": [
+        "laminated wood",
+        "veneer board"
+      ],
+      "de": "das Sperrholz"
+    },
+    "shells": {
+      "lemma": "shell",
+      "pos": "noun",
+      "definition": "a hard, curved outer form; here, a chair seat made in one curved piece",
+      "synonyms": [
+        "casing",
+        "form",
+        "body"
+      ],
+      "de": "die Schale"
+    },
+    "pressed": {
+      "lemma": "press",
+      "pos": "verb",
+      "definition": "to shape something by pushing it firmly into a mold",
+      "synonyms": [
+        "mold",
+        "shape",
+        "form"
+      ],
+      "de": "pressen"
+    },
+    "continuous": {
+      "lemma": "continuous",
+      "pos": "adjective",
+      "definition": "going on without stopping",
+      "synonyms": [
+        "constant",
+        "uninterrupted",
+        "permanent"
+      ],
+      "de": "ständig, durchgehend"
+    },
+    "form": {
+      "lemma": "form",
+      "pos": "noun",
+      "definition": "a particular version or kind of something",
+      "synonyms": [
+        "version",
+        "variety",
+        "type"
+      ],
+      "de": "die Form"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "legs": {
+      "lemma": "leg",
+      "pos": "noun",
+      "definition": "one of the supports of a chair or table",
+      "synonyms": [
+        "support",
+        "post",
+        "foot"
+      ],
+      "de": "das Bein, das Stuhlbein"
+    }
+  }
+}

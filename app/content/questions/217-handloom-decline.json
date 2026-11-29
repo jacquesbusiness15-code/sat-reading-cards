@@ -1,0 +1,689 @@
+{
+  "id": "q-handloom-decline",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Economic historians long held that the spread of power looms in early nineteenth-century Lancashire drove the region's handloom weavers out of their trade, as mills undercut the price of cloth woven at home. Parish and tax records studied by historian Miriam Achterberg suggest a slower story: in most villages, the number of households listing weaving as their main work was already falling a decade before a mill opened nearby. The records do show that some workshops closed within months of a mill's arrival. ______ even these workshops, Achterberg notes, had typically lost most of their merchant orders in the year before that arrival."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Still,",
+    "B": "Indeed,",
+    "C": "Instead,",
+    "D": "Granted,"
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "The third sentence is a concession against Achterberg: some workshops closed right after a mill arrived, which looks like the mills were to blame. The last sentence pushes back on that concession: even those workshops were losing orders before the mill came. \"Still\" returns to the main claim after a concession.",
+  "why": {
+    "B": "The strongest trap. \"Indeed, even\" sounds right because the last sentence supports Achterberg's main claim, but \"Indeed\" would have to reinforce the sentence just before it, and that sentence is a concession that the last sentence argues against.",
+    "C": "\"Instead\" signals that one thing replaces another. The workshops did close soon after the mills arrived; the last sentence does not replace that fact but adds a reason to read it differently.",
+    "D": "\"Granted\" introduces a concession. The concession has already been made in the third sentence; the last sentence answers it."
+  },
+  "glossary": {
+    "economic": {
+      "lemma": "economic",
+      "pos": "adjective",
+      "definition": "relating to trade, money and the economy",
+      "synonyms": [
+        "financial",
+        "commercial",
+        "fiscal"
+      ],
+      "de": "wirtschaftlich, Wirtschafts-"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholars",
+        "chroniclers",
+        "researchers"
+      ],
+      "de": "die Historiker"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "for ages",
+        "for a long time",
+        "for years"
+      ],
+      "de": "seit Langem, lange"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to believe or claim",
+      "synonyms": [
+        "believed",
+        "maintained",
+        "argued"
+      ],
+      "de": "die Ansicht vertreten"
+    },
+    "spread": {
+      "lemma": "spread",
+      "pos": "noun",
+      "definition": "the process of becoming common in more places",
+      "synonyms": [
+        "expansion",
+        "diffusion",
+        "proliferation"
+      ],
+      "de": "die Verbreitung"
+    },
+    "power": {
+      "lemma": "power",
+      "pos": "noun",
+      "definition": "energy from machines ('power loom' = a loom driven by a machine)",
+      "synonyms": [
+        "mechanical power",
+        "machine power",
+        "engine power"
+      ],
+      "de": "die Kraft ('power loom' = der mechanische Webstuhl)"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "happening near the beginning of a period or development",
+      "synonyms": [
+        "first",
+        "initial",
+        "pioneering"
+      ],
+      "de": "früh"
+    },
+    "nineteenth-century": {
+      "lemma": "nineteenth-century",
+      "pos": "adjective",
+      "definition": "from the years 1801 to 1900",
+      "synonyms": [
+        "Victorian-era",
+        "eighteen-hundreds"
+      ],
+      "de": "aus dem 19. Jahrhundert"
+    },
+    "drove": {
+      "lemma": "drive",
+      "pos": "verb",
+      "definition": "'drive out' = to force someone to leave",
+      "synonyms": [
+        "forced",
+        "pushed",
+        "expelled"
+      ],
+      "de": "vertreiben ('drive out')"
+    },
+    "region": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "an area of land",
+      "synonyms": [
+        "area",
+        "territory",
+        "zone"
+      ],
+      "de": "die Region"
+    },
+    "trade": {
+      "lemma": "trade",
+      "pos": "noun",
+      "definition": "a skilled job or craft",
+      "synonyms": [
+        "craft",
+        "occupation",
+        "line of work"
+      ],
+      "de": "das Handwerk, das Gewerbe"
+    },
+    "price": {
+      "lemma": "price",
+      "pos": "noun",
+      "definition": "the amount of money for which something is sold",
+      "synonyms": [
+        "cost",
+        "charge",
+        "rate"
+      ],
+      "de": "der Preis"
+    },
+    "woven": {
+      "lemma": "weave",
+      "pos": "verb",
+      "definition": "to make cloth by crossing threads over and under each other",
+      "synonyms": [
+        "loomed",
+        "interlaced",
+        "made"
+      ],
+      "de": "weben"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "noun",
+      "definition": "the place where one lives ('at home')",
+      "synonyms": [
+        "house",
+        "dwelling",
+        "household"
+      ],
+      "de": "das Zuhause ('at home' = zu Hause)"
+    },
+    "parish": {
+      "lemma": "parish",
+      "pos": "noun",
+      "definition": "a church district; here used before a noun",
+      "synonyms": [
+        "church",
+        "congregation"
+      ],
+      "de": "die Pfarrei; Pfarr-"
+    },
+    "tax": {
+      "lemma": "tax",
+      "pos": "noun",
+      "definition": "money that people must pay to a government",
+      "synonyms": [
+        "levy",
+        "duty",
+        "tariff"
+      ],
+      "de": "die Steuer"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "an accurate account that preserves information about something",
+      "synonyms": [
+        "account",
+        "document",
+        "register"
+      ],
+      "de": "die Aufzeichnung, das Dokument"
+    },
+    "studied": {
+      "lemma": "study",
+      "pos": "verb",
+      "definition": "to examine something carefully in order to learn about it",
+      "synonyms": [
+        "examined",
+        "researched",
+        "investigated"
+      ],
+      "de": "untersuchen, erforschen"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show or point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "slower": {
+      "lemma": "slow",
+      "pos": "adjective",
+      "definition": "not fast (slower = less fast)",
+      "synonyms": [
+        "more gradual",
+        "less rapid"
+      ],
+      "de": "langsam (langsamer)"
+    },
+    "story": {
+      "lemma": "story",
+      "pos": "noun",
+      "definition": "an account or explanation of how something happened",
+      "synonyms": [
+        "account",
+        "narrative",
+        "version"
+      ],
+      "de": "die Geschichte, die Darstellung"
+    },
+    "villages": {
+      "lemma": "village",
+      "pos": "noun",
+      "definition": "a small group of houses in the country, smaller than a town",
+      "synonyms": [
+        "hamlet",
+        "settlement",
+        "community"
+      ],
+      "de": "das Dorf"
+    },
+    "number": {
+      "lemma": "number",
+      "pos": "noun",
+      "definition": "an amount or total counted",
+      "synonyms": [
+        "count",
+        "quantity",
+        "total"
+      ],
+      "de": "die Anzahl, die Zahl"
+    },
+    "households": {
+      "lemma": "household",
+      "pos": "noun",
+      "definition": "the people who live together in one home; the home itself",
+      "synonyms": [
+        "family",
+        "home",
+        "dwelling"
+      ],
+      "de": "der Haushalt"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "a job; what one does to earn a living",
+      "synonyms": [
+        "occupation",
+        "job",
+        "trade"
+      ],
+      "de": "die Arbeit, der Beruf"
+    },
+    "falling": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become lower in amount",
+      "synonyms": [
+        "decline",
+        "drop",
+        "decrease"
+      ],
+      "de": "sinken, fallen"
+    },
+    "decade": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "decennium"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "mill": {
+      "lemma": "mill",
+      "pos": "noun",
+      "definition": "a factory, here one that makes cloth",
+      "synonyms": [
+        "factory",
+        "works",
+        "plant"
+      ],
+      "de": "die Fabrik, die Spinnerei"
+    },
+    "opened": {
+      "lemma": "open",
+      "pos": "verb",
+      "definition": "to start operating",
+      "synonyms": [
+        "launched",
+        "inaugurated",
+        "started"
+      ],
+      "de": "eröffnete"
+    },
+    "nearby": {
+      "lemma": "nearby",
+      "pos": "adverb",
+      "definition": "close by; not far away",
+      "synonyms": [
+        "close by",
+        "in the area",
+        "near"
+      ],
+      "de": "in der Nähe"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to make clear; to contain evidence of",
+      "synonyms": [
+        "reveal",
+        "indicate",
+        "record"
+      ],
+      "de": "zeigen, belegen"
+    },
+    "workshops": {
+      "lemma": "workshop",
+      "pos": "noun",
+      "definition": "a room or building where things are made by hand",
+      "synonyms": [
+        "studio",
+        "atelier",
+        "workroom"
+      ],
+      "de": "die Werkstatt"
+    },
+    "closed": {
+      "lemma": "close",
+      "pos": "verb",
+      "definition": "to stop doing business for good",
+      "synonyms": [
+        "shut down",
+        "folded",
+        "ceased trading"
+      ],
+      "de": "schließen"
+    },
+    "months": {
+      "lemma": "month",
+      "pos": "noun",
+      "definition": "one of the twelve periods into which a year is divided",
+      "synonyms": [
+        "four weeks",
+        "calendar month"
+      ],
+      "de": "der Monat"
+    },
+    "arrival": {
+      "lemma": "arrival",
+      "pos": "noun",
+      "definition": "the act of reaching a place",
+      "synonyms": [
+        "coming",
+        "appearance",
+        "landing"
+      ],
+      "de": "die Ankunft"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to mention or point out",
+      "synonyms": [
+        "observe",
+        "remark",
+        "point out"
+      ],
+      "de": "bemerken, feststellen"
+    },
+    "typically": {
+      "lemma": "typically",
+      "pos": "adverb",
+      "definition": "usually; in most cases",
+      "synonyms": [
+        "usually",
+        "normally",
+        "generally"
+      ],
+      "de": "typischerweise, üblicherweise"
+    },
+    "lost": {
+      "lemma": "lose",
+      "pos": "verb",
+      "definition": "to no longer have something",
+      "synonyms": [
+        "forfeit",
+        "be deprived of",
+        "miss"
+      ],
+      "de": "verlieren"
+    },
+    "merchant": {
+      "lemma": "merchant",
+      "pos": "noun",
+      "definition": "a person who buys and sells goods as a business",
+      "synonyms": [
+        "trader",
+        "dealer",
+        "businessman"
+      ],
+      "de": "der Kaufmann, der Händler"
+    },
+    "orders": {
+      "lemma": "order",
+      "pos": "noun",
+      "definition": "a request to buy and supply goods",
+      "synonyms": [
+        "commissions",
+        "purchases",
+        "contracts"
+      ],
+      "de": "die Aufträge, die Bestellungen"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "indeed": {
+      "lemma": "indeed",
+      "pos": "adverb",
+      "definition": "used to confirm and strengthen what was just said (\"in fact\")",
+      "synonyms": [
+        "in fact",
+        "certainly",
+        "truly"
+      ],
+      "de": "in der Tat, tatsächlich"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative; in place of that",
+      "synonyms": [
+        "rather",
+        "alternatively",
+        "in its place"
+      ],
+      "de": "stattdessen"
+    },
+    "granted": {
+      "lemma": "granted",
+      "pos": "adverb",
+      "definition": "used to admit that something is true before making a contrasting point",
+      "synonyms": [
+        "admittedly",
+        "true",
+        "certainly"
+      ],
+      "de": "zugegeben"
+    },
+    "mills": {
+      "lemma": "mill",
+      "pos": "noun",
+      "definition": "a factory, here one that makes cloth",
+      "synonyms": [
+        "factories",
+        "works",
+        "plants"
+      ],
+      "de": "die Fabriken"
+    },
+    "looms": {
+      "lemma": "loom",
+      "pos": "noun",
+      "definition": "a machine or frame for weaving thread into cloth",
+      "synonyms": [
+        "weaving machines",
+        "weaving frames"
+      ],
+      "de": "die Webstühle"
+    },
+    "lancashire": {
+      "lemma": "Lancashire",
+      "pos": "proper noun",
+      "definition": "a county in northwest England, a center of the cotton industry",
+      "synonyms": [],
+      "de": "Lancashire (Grafschaft in Nordwestengland)"
+    },
+    "handloom": {
+      "lemma": "handloom",
+      "pos": "noun",
+      "definition": "a loom worked by hand; here used before a noun",
+      "synonyms": [
+        "hand loom",
+        "manual loom"
+      ],
+      "de": "der Handwebstuhl; Handweber-"
+    },
+    "weavers": {
+      "lemma": "weaver",
+      "pos": "noun",
+      "definition": "a person who makes cloth by weaving",
+      "synonyms": [
+        "cloth makers",
+        "textile workers",
+        "loom workers"
+      ],
+      "de": "die Weber"
+    },
+    "undercut": {
+      "lemma": "undercut",
+      "pos": "verb",
+      "definition": "to sell at a lower price than a competitor",
+      "synonyms": [
+        "underpriced",
+        "undersold",
+        "beat on price"
+      ],
+      "de": "unterbieten"
+    },
+    "cloth": {
+      "lemma": "cloth",
+      "pos": "noun",
+      "definition": "material made by weaving threads",
+      "synonyms": [
+        "fabric",
+        "textile",
+        "material"
+      ],
+      "de": "der Stoff, das Tuch"
+    },
+    "miriam": {
+      "lemma": "Miriam",
+      "pos": "proper noun",
+      "definition": "first name of the historian in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Historikerin"
+    },
+    "achterberg": {
+      "lemma": "Achterberg",
+      "pos": "proper noun",
+      "definition": "family name of the historian in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Historikerin"
+    },
+    "listing": {
+      "lemma": "list",
+      "pos": "verb",
+      "definition": "to name in a record",
+      "synonyms": [
+        "naming",
+        "giving",
+        "recording"
+      ],
+      "de": "angeben, aufführen"
+    },
+    "weaving": {
+      "lemma": "weaving",
+      "pos": "noun",
+      "definition": "the work of making cloth on a loom",
+      "synonyms": [
+        "cloth making",
+        "loom work",
+        "textile work"
+      ],
+      "de": "das Weben"
+    }
+  }
+}

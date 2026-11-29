@@ -1,0 +1,786 @@
+{
+  "id": "q-cold-heat-pumps",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "Heat pumps warm buildings by moving heat from outdoor air indoors, and their efficiency is expressed as a coefficient of performance (COP): units of heat delivered per unit of electricity used. Because extracting heat grows harder as outdoor air cools, every heat pump loses efficiency in cold weather. Engineer Sigrid Nyland, who tested a standard model and a model designed for cold climates, reports that the two are nearly indistinguishable in mild weather but that the cold-climate model's advantage grows as temperatures fall."
+    }
+  ],
+  "chart": {
+    "kind": "bar",
+    "title": "Coefficient of performance at four outdoor temperatures",
+    "yLabel": "COP",
+    "xLabel": "Outdoor temperature",
+    "categories": [
+      "10°C",
+      "0°C",
+      "−10°C",
+      "−20°C"
+    ],
+    "series": [
+      {
+        "name": "Standard model",
+        "values": [
+          4.0,
+          3.0,
+          2.0,
+          1.2
+        ]
+      },
+      {
+        "name": "Cold-climate model",
+        "values": [
+          4.1,
+          3.5,
+          3.0,
+          2.5
+        ]
+      }
+    ]
+  },
+  "question": "Which choice most effectively uses data from the graph to support Nyland's report?",
+  "choices": {
+    "A": "Both models became less efficient with each drop in outdoor temperature shown, and both had their lowest COP at minus 20 degrees.",
+    "B": "At 10 degrees Celsius the two models' COPs differed by only 0.1, but at minus 20 degrees the cold-climate model's COP was more than twice the standard model's.",
+    "C": "Between 10 degrees Celsius and minus 20 degrees, the standard model's COP fell from 4.0 to 1.2, losing more than two-thirds of its efficiency.",
+    "D": "Compared with the standard model, the cold-climate model had a COP 0.5 higher at 0 degrees Celsius, 3.5 against 3.0."
+  },
+  "answer": "B",
+  "explanation": "Nyland's report has two parts: the models are nearly the same in mild weather, and the gap widens in the cold. B covers both: a difference of only 0.1 at 10 degrees (4.0 against 4.1), and at minus 20 degrees a COP of 2.5 against 1.2, more than double.",
+  "why": {
+    "A": "True but irrelevant. The text already says every heat pump loses efficiency in the cold; this says nothing about how the two models compare.",
+    "C": "True but one-sided. It tracks only the standard model, so it cannot show an advantage for the cold-climate model.",
+    "D": "True but half the report. It shows a gap at one temperature, but not that the models are nearly equal in mild weather or that the gap grows as it gets colder."
+  },
+  "glossary": {
+    "heat": {
+      "lemma": "heat",
+      "pos": "noun",
+      "definition": "warmth; the energy that makes things hot",
+      "synonyms": [
+        "warmth",
+        "thermal energy",
+        "hotness"
+      ],
+      "de": "die Wärme"
+    },
+    "pumps": {
+      "lemma": "pump",
+      "pos": "noun",
+      "definition": "a machine that moves a fluid or heat from one place to another; 'heat pump' = a machine that moves heat into a building",
+      "synonyms": [
+        "compressors",
+        "heaters"
+      ],
+      "de": "die Pumpe (Wärmepumpe)"
+    },
+    "warm": {
+      "lemma": "warm",
+      "pos": "verb",
+      "definition": "to make warmer",
+      "synonyms": [
+        "heat",
+        "warm up",
+        "raise the temperature of"
+      ],
+      "de": "wärmen, heizen"
+    },
+    "buildings": {
+      "lemma": "building",
+      "pos": "noun",
+      "definition": "a structure with walls and a roof, such as a house or museum",
+      "synonyms": [
+        "structure",
+        "edifice",
+        "construction"
+      ],
+      "de": "das Gebäude"
+    },
+    "moving": {
+      "lemma": "move",
+      "pos": "verb",
+      "definition": "to carry from one place to another",
+      "synonyms": [
+        "transferring",
+        "carrying",
+        "shifting"
+      ],
+      "de": "bewegen, transportieren"
+    },
+    "outdoor": {
+      "lemma": "outdoor",
+      "pos": "adjective",
+      "definition": "outside a building",
+      "synonyms": [
+        "outside",
+        "external",
+        "open-air"
+      ],
+      "de": "Außen-"
+    },
+    "air": {
+      "lemma": "air",
+      "pos": "noun",
+      "definition": "the mixture of gases around the earth that we breathe",
+      "synonyms": [
+        "atmosphere"
+      ],
+      "de": "die Luft"
+    },
+    "indoors": {
+      "lemma": "indoors",
+      "pos": "adverb",
+      "definition": "inside a building",
+      "synonyms": [
+        "inside",
+        "under a roof",
+        "within doors"
+      ],
+      "de": "drinnen"
+    },
+    "efficiency": {
+      "lemma": "efficiency",
+      "pos": "noun",
+      "definition": "the quality of producing a lot with little waste",
+      "synonyms": [
+        "productivity",
+        "effectiveness",
+        "economy"
+      ],
+      "de": "die Effizienz, die Leistungsfähigkeit"
+    },
+    "expressed": {
+      "lemma": "express",
+      "pos": "verb",
+      "definition": "to show or state in a particular form",
+      "synonyms": [
+        "stated",
+        "given",
+        "represented"
+      ],
+      "de": "ausdrücken, angeben"
+    },
+    "coefficient": {
+      "lemma": "coefficient",
+      "pos": "noun",
+      "definition": "a number that measures a property; 'coefficient of performance' = heat delivered per unit of electricity",
+      "synonyms": [
+        "ratio",
+        "factor",
+        "index"
+      ],
+      "de": "der Koeffizient"
+    },
+    "performance": {
+      "lemma": "performance",
+      "pos": "noun",
+      "definition": "how well a machine works",
+      "synonyms": [
+        "efficiency",
+        "output",
+        "operation"
+      ],
+      "de": "die Leistung"
+    },
+    "cop": {
+      "lemma": "COP",
+      "pos": "noun",
+      "definition": "coefficient of performance: units of heat a heat pump delivers per unit of electricity it uses",
+      "synonyms": [
+        "efficiency rating",
+        "performance ratio"
+      ],
+      "de": "die Leistungszahl (COP)"
+    },
+    "units": {
+      "lemma": "unit",
+      "pos": "noun",
+      "definition": "a fixed amount used as a standard of measurement",
+      "synonyms": [
+        "measures",
+        "quantities",
+        "amounts"
+      ],
+      "de": "die Einheit"
+    },
+    "delivered": {
+      "lemma": "deliver",
+      "pos": "verb",
+      "definition": "to bring or carry something to a place",
+      "synonyms": [
+        "supplied",
+        "conveyed",
+        "brought"
+      ],
+      "de": "geliefert, zugeführt"
+    },
+    "per": {
+      "lemma": "per",
+      "pos": "preposition",
+      "definition": "for each",
+      "synonyms": [
+        "for each",
+        "for every",
+        "a"
+      ],
+      "de": "pro, je"
+    },
+    "unit": {
+      "lemma": "unit",
+      "pos": "noun",
+      "definition": "a fixed amount used as a standard of measurement",
+      "synonyms": [
+        "measure",
+        "quantity",
+        "amount"
+      ],
+      "de": "die Einheit"
+    },
+    "electricity": {
+      "lemma": "electricity",
+      "pos": "noun",
+      "definition": "the energy that powers lights and machines in homes",
+      "synonyms": [
+        "power",
+        "electric power",
+        "energy"
+      ],
+      "de": "der Strom, die Elektrizität"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employed",
+        "utilized",
+        "applied"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "extracting": {
+      "lemma": "extract",
+      "pos": "verb",
+      "definition": "to take something out of something else",
+      "synonyms": [
+        "drawing out",
+        "removing",
+        "pulling out"
+      ],
+      "de": "entziehen, gewinnen"
+    },
+    "grows": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to become gradually",
+      "synonyms": [
+        "becomes",
+        "gets",
+        "turns"
+      ],
+      "de": "werden"
+    },
+    "harder": {
+      "lemma": "hard",
+      "pos": "adjective",
+      "definition": "difficult",
+      "synonyms": [
+        "more difficult",
+        "tougher",
+        "more demanding"
+      ],
+      "de": "schwerer, schwieriger"
+    },
+    "cools": {
+      "lemma": "cool",
+      "pos": "verb",
+      "definition": "to become colder",
+      "synonyms": [
+        "chills",
+        "gets colder",
+        "drops in temperature"
+      ],
+      "de": "abkühlen"
+    },
+    "pump": {
+      "lemma": "pump",
+      "pos": "noun",
+      "definition": "a machine that moves a fluid or heat from one place to another; 'heat pump' = a machine that moves heat into a building",
+      "synonyms": [
+        "compressor",
+        "heater"
+      ],
+      "de": "die Pumpe (Wärmepumpe)"
+    },
+    "loses": {
+      "lemma": "lose",
+      "pos": "verb",
+      "definition": "to have less of something than before",
+      "synonyms": [
+        "sheds",
+        "forfeits",
+        "gives up"
+      ],
+      "de": "verlieren"
+    },
+    "cold": {
+      "lemma": "cold",
+      "pos": "adjective",
+      "definition": "having a low temperature",
+      "synonyms": [
+        "chilly",
+        "freezing",
+        "frigid"
+      ],
+      "de": "kalt"
+    },
+    "weather": {
+      "lemma": "weather",
+      "pos": "noun",
+      "definition": "conditions of the air, such as heat, cold, wind and rain",
+      "synonyms": [
+        "climate",
+        "conditions",
+        "elements"
+      ],
+      "de": "das Wetter"
+    },
+    "engineer": {
+      "lemma": "engineer",
+      "pos": "noun",
+      "definition": "a person who designs machines or buildings",
+      "synonyms": [
+        "designer",
+        "builder",
+        "technician"
+      ],
+      "de": "der Ingenieur"
+    },
+    "sigrid": {
+      "lemma": "Sigrid",
+      "pos": "proper noun",
+      "definition": "first name of the engineer in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Ingenieurin"
+    },
+    "nyland": {
+      "lemma": "Nyland",
+      "pos": "proper noun",
+      "definition": "family name of the engineer in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Ingenieurin"
+    },
+    "tested": {
+      "lemma": "test",
+      "pos": "verb",
+      "definition": "to try something out to see how well it works",
+      "synonyms": [
+        "trialed",
+        "checked",
+        "examined"
+      ],
+      "de": "testen, prüfen"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "ordinary; of the usual kind",
+      "synonyms": [
+        "regular",
+        "conventional",
+        "normal"
+      ],
+      "de": "Standard-, herkömmlich"
+    },
+    "model": {
+      "lemma": "model",
+      "pos": "noun",
+      "definition": "a particular design or version of a machine",
+      "synonyms": [
+        "version",
+        "type",
+        "design"
+      ],
+      "de": "das Modell"
+    },
+    "designed": {
+      "lemma": "design",
+      "pos": "verb",
+      "definition": "to plan something for a particular purpose",
+      "synonyms": [
+        "intend",
+        "plan",
+        "mean"
+      ],
+      "de": "bestimmen, planen"
+    },
+    "climates": {
+      "lemma": "climate",
+      "pos": "noun",
+      "definition": "the usual weather conditions of a region",
+      "synonyms": [
+        "regions",
+        "zones",
+        "weather patterns"
+      ],
+      "de": "das Klima"
+    },
+    "reports": {
+      "lemma": "report",
+      "pos": "verb",
+      "definition": "to describe the results of a study",
+      "synonyms": [
+        "describes",
+        "presents",
+        "relates"
+      ],
+      "de": "berichten"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost; not quite",
+      "synonyms": [
+        "almost",
+        "practically",
+        "virtually"
+      ],
+      "de": "fast, beinahe"
+    },
+    "indistinguishable": {
+      "lemma": "indistinguishable",
+      "pos": "adjective",
+      "definition": "so alike that they cannot be told apart",
+      "synonyms": [
+        "identical",
+        "alike",
+        "equivalent"
+      ],
+      "de": "nicht unterscheidbar"
+    },
+    "mild": {
+      "lemma": "mild",
+      "pos": "adjective",
+      "definition": "not very cold or severe",
+      "synonyms": [
+        "gentle",
+        "moderate",
+        "temperate"
+      ],
+      "de": "mild"
+    },
+    "cold-climate": {
+      "lemma": "cold-climate",
+      "pos": "adjective",
+      "definition": "made for places with cold weather",
+      "synonyms": [
+        "cold-weather",
+        "winterized",
+        "cold-region"
+      ],
+      "de": "für kaltes Klima"
+    },
+    "advantage": {
+      "lemma": "advantage",
+      "pos": "noun",
+      "definition": "something that puts one in a better position than others",
+      "synonyms": [
+        "edge",
+        "benefit",
+        "superiority"
+      ],
+      "de": "der Vorteil"
+    },
+    "temperatures": {
+      "lemma": "temperature",
+      "pos": "noun",
+      "definition": "how hot or cold something is",
+      "synonyms": [
+        "heat levels",
+        "warmth",
+        "degrees"
+      ],
+      "de": "die Temperatur"
+    },
+    "fall": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become lower",
+      "synonyms": [
+        "drop",
+        "decline",
+        "sink"
+      ],
+      "de": "sinken, fallen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and measurements collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "findings"
+      ],
+      "de": "die Daten"
+    },
+    "graph": {
+      "lemma": "graph",
+      "pos": "noun",
+      "definition": "a drawing that shows how numbers relate, using lines or bars",
+      "synonyms": [
+        "chart",
+        "diagram",
+        "plot"
+      ],
+      "de": "das Diagramm, die Grafik"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to provide evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "report": {
+      "lemma": "report",
+      "pos": "noun",
+      "definition": "an account of what a study found",
+      "synonyms": [
+        "account",
+        "finding",
+        "statement"
+      ],
+      "de": "der Bericht"
+    },
+    "models": {
+      "lemma": "model",
+      "pos": "noun",
+      "definition": "a particular design or version of a machine",
+      "synonyms": [
+        "versions",
+        "types",
+        "designs"
+      ],
+      "de": "das Modell"
+    },
+    "became": {
+      "lemma": "become",
+      "pos": "verb",
+      "definition": "to begin to be",
+      "synonyms": [
+        "grow",
+        "turn",
+        "come to be"
+      ],
+      "de": "werden"
+    },
+    "efficient": {
+      "lemma": "efficient",
+      "pos": "adjective",
+      "definition": "working well without waste",
+      "synonyms": [
+        "economical",
+        "effective",
+        "streamlined"
+      ],
+      "de": "effizient"
+    },
+    "drop": {
+      "lemma": "drop",
+      "pos": "noun",
+      "definition": "a fall to a lower level",
+      "synonyms": [
+        "decrease",
+        "decline",
+        "fall"
+      ],
+      "de": "der Rückgang, das Absinken"
+    },
+    "temperature": {
+      "lemma": "temperature",
+      "pos": "noun",
+      "definition": "how hot or cold something is",
+      "synonyms": [
+        "heat",
+        "warmth",
+        "degree"
+      ],
+      "de": "die Temperatur"
+    },
+    "shown": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to display, as in a graph",
+      "synonyms": [
+        "displayed",
+        "presented",
+        "depicted"
+      ],
+      "de": "zeigen, darstellen"
+    },
+    "lowest": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "small in amount (lowest = smallest)",
+      "synonyms": [
+        "smallest",
+        "least",
+        "minimum"
+      ],
+      "de": "niedrig (am niedrigsten)"
+    },
+    "minus": {
+      "lemma": "minus",
+      "pos": "adjective",
+      "definition": "below zero",
+      "synonyms": [
+        "negative",
+        "below zero",
+        "sub-zero"
+      ],
+      "de": "minus"
+    },
+    "degrees": {
+      "lemma": "degree",
+      "pos": "noun",
+      "definition": "a unit for measuring temperature",
+      "synonyms": [
+        "units",
+        "points"
+      ],
+      "de": "das Grad"
+    },
+    "celsius": {
+      "lemma": "Celsius",
+      "pos": "proper noun",
+      "definition": "the temperature scale on which water freezes at 0 and boils at 100 degrees",
+      "synonyms": [],
+      "de": "Celsius"
+    },
+    "cops": {
+      "lemma": "COP",
+      "pos": "noun",
+      "definition": "plural of COP, the efficiency figure of a heat pump",
+      "synonyms": [
+        "efficiency ratings",
+        "performance ratios"
+      ],
+      "de": "die Leistungszahlen (COP)"
+    },
+    "differed": {
+      "lemma": "differ",
+      "pos": "verb",
+      "definition": "to be unlike something else",
+      "synonyms": [
+        "varied",
+        "contrasted",
+        "departed"
+      ],
+      "de": "sich unterscheiden"
+    },
+    "twice": {
+      "lemma": "twice",
+      "pos": "adverb",
+      "definition": "two times as much or as many",
+      "synonyms": [
+        "double",
+        "two times",
+        "doubly"
+      ],
+      "de": "doppelt, zweimal"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become lower in amount",
+      "synonyms": [
+        "dropped",
+        "declined",
+        "decreased"
+      ],
+      "de": "fielen, sanken"
+    },
+    "losing": {
+      "lemma": "lose",
+      "pos": "verb",
+      "definition": "to stop having something",
+      "synonyms": [
+        "giving up",
+        "forfeiting",
+        "shedding"
+      ],
+      "de": "verlieren"
+    },
+    "two-thirds": {
+      "lemma": "two-thirds",
+      "pos": "noun",
+      "definition": "two of three equal parts",
+      "synonyms": [
+        "66 percent",
+        "most"
+      ],
+      "de": "zwei Drittel"
+    },
+    "compared": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to look at things to see how they are alike or different",
+      "synonyms": [
+        "contrasted",
+        "set side by side",
+        "weighed"
+      ],
+      "de": "vergleichen"
+    },
+    "higher": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater in amount or strength",
+      "synonyms": [
+        "greater",
+        "stronger",
+        "increased"
+      ],
+      "de": "höher"
+    }
+  }
+}

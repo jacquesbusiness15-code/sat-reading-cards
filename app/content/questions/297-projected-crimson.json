@@ -1,0 +1,718 @@
+{
+  "id": "q-projected-crimson",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Restoring a faded painting with projected light instead of fresh paint can seem perverse when the pigment that faded, such as the lithol red in many mid-twentieth-century canvases, was destroyed by light in the first place (specifically, by the wavelengths it absorbs, since absorbed light is what breaks the pigment down). The projection system designed by imaging engineer Kofi Asante emits almost nothing at those wavelengths and rebuilds the missing crimson from the ones the pigment reflects. Its beam is, to be sure, several times brighter than ordinary gallery lighting, but all of that extra brightness falls in wavelengths the pigment sends straight back. ______ a canvas lit by Asante's projector receives less of the light that harms it than it would under a gallery's ordinary white lamps."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Even so,",
+    "B": "As a result,",
+    "C": "Admittedly,",
+    "D": "Instead,"
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "The parenthesis in the first sentence says the harmful light is the light the pigment absorbs. The second sentence says the projector sends almost none of it, and the third adds that its extra brightness is all in wavelengths the pigment reflects, which do no harm. White lamps include the absorbed wavelengths, so less harmful light reaching the canvas is a consequence of all this, which \"As a result\" signals.",
+  "why": {
+    "A": "The strongest trap. Right after \"several times brighter than ordinary gallery lighting,\" a claim of less harmful light looks like a surprise, so \"Even so\" seems to fit. But the same sentence goes on to say the extra brightness is all reflected light, and the first sentence's parenthesis says only absorbed light does damage. The brightness is no obstacle, so the last sentence follows rather than holding despite it.",
+    "C": "\"Admittedly\" concedes a point that cuts against the writer's argument. Less harmful light supports the method the text describes; it is not a concession. The concession in the text is the third sentence's \"to be sure\" clause, which has already been answered.",
+    "D": "\"Instead\" signals that one thing replaces another. The last sentence does not replace the projector's design or its brightness; it follows from them."
+  },
+  "glossary": {
+    "restoring": {
+      "lemma": "restore",
+      "pos": "verb",
+      "definition": "to bring back to an earlier, better condition",
+      "synonyms": [
+        "repairing",
+        "renewing",
+        "reviving"
+      ],
+      "de": "restaurieren, wiederherstellen"
+    },
+    "faded": {
+      "lemma": "fade",
+      "pos": "verb",
+      "definition": "to lose color or brightness",
+      "synonyms": [
+        "paled",
+        "dulled",
+        "bleached"
+      ],
+      "de": "verblassen"
+    },
+    "painting": {
+      "lemma": "painting",
+      "pos": "noun",
+      "definition": "a picture made with paint",
+      "synonyms": [
+        "picture",
+        "artwork",
+        "canvas"
+      ],
+      "de": "das Gemälde"
+    },
+    "projected": {
+      "lemma": "project",
+      "pos": "verb",
+      "definition": "to cast light or an image onto a surface",
+      "synonyms": [
+        "cast",
+        "beamed",
+        "shone"
+      ],
+      "de": "projizieren"
+    },
+    "light": {
+      "lemma": "light",
+      "pos": "noun",
+      "definition": "the energy that makes things visible, as from the sun or a lamp",
+      "synonyms": [
+        "illumination",
+        "brightness",
+        "radiance"
+      ],
+      "de": "das Licht"
+    },
+    "fresh": {
+      "lemma": "fresh",
+      "pos": "adjective",
+      "definition": "new; just added",
+      "synonyms": [
+        "new",
+        "newly applied",
+        "additional"
+      ],
+      "de": "frisch, neu"
+    },
+    "paint": {
+      "lemma": "paint",
+      "pos": "noun",
+      "definition": "a colored liquid put on a surface to make a picture",
+      "synonyms": [
+        "color",
+        "pigment",
+        "coating"
+      ],
+      "de": "die Farbe"
+    },
+    "seem": {
+      "lemma": "seem",
+      "pos": "verb",
+      "definition": "to give the impression of being",
+      "synonyms": [
+        "appear",
+        "look",
+        "come across as"
+      ],
+      "de": "scheinen, wirken"
+    },
+    "perverse": {
+      "lemma": "perverse",
+      "pos": "adjective",
+      "definition": "contrary to what makes sense; going against reason",
+      "synonyms": [
+        "contrary",
+        "unreasonable",
+        "wrong-headed"
+      ],
+      "de": "widersinnig, verkehrt"
+    },
+    "pigment": {
+      "lemma": "pigment",
+      "pos": "noun",
+      "definition": "a powder that gives paint its color",
+      "synonyms": [
+        "colorant",
+        "dye",
+        "tint"
+      ],
+      "de": "das Pigment, der Farbstoff"
+    },
+    "lithol": {
+      "lemma": "lithol",
+      "pos": "noun",
+      "definition": "\"lithol red\" = a bright red synthetic pigment that fades in light",
+      "synonyms": [
+        "lithol red pigment"
+      ],
+      "de": "Litholrot (\"lithol red\")"
+    },
+    "red": {
+      "lemma": "red",
+      "pos": "noun",
+      "definition": "the color of blood; here a red pigment",
+      "synonyms": [
+        "crimson",
+        "scarlet",
+        "vermilion"
+      ],
+      "de": "das Rot"
+    },
+    "mid-twentieth-century": {
+      "lemma": "mid-twentieth-century",
+      "pos": "adjective",
+      "definition": "from about the 1940s to the 1960s",
+      "synonyms": [
+        "midcentury",
+        "postwar"
+      ],
+      "de": "aus der Mitte des 20. Jahrhunderts"
+    },
+    "canvases": {
+      "lemma": "canvas",
+      "pos": "noun",
+      "definition": "a painting made on strong cloth",
+      "synonyms": [
+        "paintings",
+        "pictures",
+        "works"
+      ],
+      "de": "die Leinwand, das Gemälde"
+    },
+    "destroyed": {
+      "lemma": "destroy",
+      "pos": "verb",
+      "definition": "to damage so badly that it no longer exists or works",
+      "synonyms": [
+        "ruined",
+        "wrecked",
+        "broken down"
+      ],
+      "de": "zerstören"
+    },
+    "place": {
+      "lemma": "place",
+      "pos": "noun",
+      "definition": "\"in the first place\" = at the beginning; as the original cause",
+      "synonyms": [
+        "start",
+        "outset",
+        "origin"
+      ],
+      "de": "die Stelle (\"in the first place\" = überhaupt erst, ursprünglich)"
+    },
+    "projection": {
+      "lemma": "projection",
+      "pos": "noun",
+      "definition": "the casting of light or an image onto a surface; here used before a noun",
+      "synonyms": [
+        "projecting",
+        "beaming",
+        "casting"
+      ],
+      "de": "die Projektion; Projektions-"
+    },
+    "system": {
+      "lemma": "system",
+      "pos": "noun",
+      "definition": "a set of machines and parts that work together",
+      "synonyms": [
+        "setup",
+        "apparatus",
+        "device"
+      ],
+      "de": "das System, die Anlage"
+    },
+    "designed": {
+      "lemma": "design",
+      "pos": "verb",
+      "definition": "to plan and make something for a purpose",
+      "synonyms": [
+        "devised",
+        "created",
+        "engineered"
+      ],
+      "de": "entwerfen, konstruieren"
+    },
+    "imaging": {
+      "lemma": "imaging",
+      "pos": "noun",
+      "definition": "the making of images with cameras and computers; here used before a noun",
+      "synonyms": [
+        "image processing",
+        "photography",
+        "visual technology"
+      ],
+      "de": "die Bildgebung; Bildgebungs-"
+    },
+    "engineer": {
+      "lemma": "engineer",
+      "pos": "noun",
+      "definition": "a person who designs machines or technical systems",
+      "synonyms": [
+        "designer",
+        "technologist",
+        "inventor"
+      ],
+      "de": "der Ingenieur, die Ingenieurin"
+    },
+    "kofi": {
+      "lemma": "Kofi",
+      "pos": "proper noun",
+      "definition": "first name of the engineer in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Ingenieurs"
+    },
+    "asante": {
+      "lemma": "Asante",
+      "pos": "proper noun",
+      "definition": "family name of the engineer in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Ingenieurs"
+    },
+    "emits": {
+      "lemma": "emit",
+      "pos": "verb",
+      "definition": "to send out light, heat or sound",
+      "synonyms": [
+        "gives off",
+        "sends out",
+        "radiates"
+      ],
+      "de": "aussenden, abgeben"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "definition": "not anything; no amount",
+      "synonyms": [
+        "none",
+        "zero",
+        "nil"
+      ],
+      "de": "nichts"
+    },
+    "wavelengths": {
+      "lemma": "wavelength",
+      "pos": "noun",
+      "definition": "the size of a light wave, which decides its color",
+      "synonyms": [
+        "frequencies",
+        "bands",
+        "colors of light"
+      ],
+      "de": "die Wellenlänge"
+    },
+    "absorbs": {
+      "lemma": "absorb",
+      "pos": "verb",
+      "definition": "to take in light or energy instead of sending it back",
+      "synonyms": [
+        "takes in",
+        "soaks up",
+        "swallows"
+      ],
+      "de": "absorbieren, aufnehmen"
+    },
+    "absorbed": {
+      "lemma": "absorb",
+      "pos": "verb",
+      "definition": "to take in light or energy instead of sending it back",
+      "synonyms": [
+        "taken in",
+        "soaked up",
+        "swallowed"
+      ],
+      "de": "absorbieren, aufnehmen"
+    },
+    "rebuilds": {
+      "lemma": "rebuild",
+      "pos": "verb",
+      "definition": "to make again what was lost",
+      "synonyms": [
+        "reconstructs",
+        "recreates",
+        "restores"
+      ],
+      "de": "wieder aufbauen, rekonstruieren"
+    },
+    "missing": {
+      "lemma": "missing",
+      "pos": "adjective",
+      "definition": "no longer there; lost",
+      "synonyms": [
+        "lost",
+        "absent",
+        "vanished"
+      ],
+      "de": "fehlend, verloren"
+    },
+    "crimson": {
+      "lemma": "crimson",
+      "pos": "noun",
+      "definition": "a deep red color",
+      "synonyms": [
+        "deep red",
+        "scarlet",
+        "carmine"
+      ],
+      "de": "das Karminrot, das Purpurrot"
+    },
+    "reflects": {
+      "lemma": "reflect",
+      "pos": "verb",
+      "definition": "to send light back from a surface",
+      "synonyms": [
+        "throws back",
+        "bounces back",
+        "mirrors"
+      ],
+      "de": "reflektieren, zurückwerfen"
+    },
+    "canvas": {
+      "lemma": "canvas",
+      "pos": "noun",
+      "definition": "a painting made on strong cloth",
+      "synonyms": [
+        "painting",
+        "picture",
+        "work"
+      ],
+      "de": "die Leinwand, das Gemälde"
+    },
+    "lit": {
+      "lemma": "light",
+      "pos": "verb",
+      "definition": "to shine light on",
+      "synonyms": [
+        "illuminated",
+        "lighted",
+        "brightened"
+      ],
+      "de": "beleuchten"
+    },
+    "projector": {
+      "lemma": "projector",
+      "pos": "noun",
+      "definition": "a machine that casts light or images onto a surface",
+      "synonyms": [
+        "beamer",
+        "projection device",
+        "lamp"
+      ],
+      "de": "der Projektor"
+    },
+    "receives": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to get or be exposed to",
+      "synonyms": [
+        "gets",
+        "takes in",
+        "is exposed to"
+      ],
+      "de": "erhalten, abbekommen"
+    },
+    "harms": {
+      "lemma": "harm",
+      "pos": "verb",
+      "definition": "to damage",
+      "synonyms": [
+        "damages",
+        "injures",
+        "hurts"
+      ],
+      "de": "schaden, beschädigen"
+    },
+    "gallery": {
+      "lemma": "gallery",
+      "pos": "noun",
+      "definition": "a room or building where art is shown",
+      "synonyms": [
+        "museum",
+        "exhibition hall",
+        "showroom"
+      ],
+      "de": "die Galerie"
+    },
+    "ordinary": {
+      "lemma": "ordinary",
+      "pos": "adjective",
+      "definition": "normal; usual",
+      "synonyms": [
+        "normal",
+        "usual",
+        "standard"
+      ],
+      "de": "gewöhnlich, normal"
+    },
+    "white": {
+      "lemma": "white",
+      "pos": "adjective",
+      "definition": "(of light) containing all colors mixed",
+      "synonyms": [
+        "full-spectrum",
+        "plain",
+        "clear"
+      ],
+      "de": "weiß"
+    },
+    "lamps": {
+      "lemma": "lamp",
+      "pos": "noun",
+      "definition": "a device that gives light",
+      "synonyms": [
+        "lights",
+        "bulbs",
+        "lanterns"
+      ],
+      "de": "die Lampe"
+    },
+    "result": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "\"as a result\" = because of this",
+      "synonyms": [
+        "consequence",
+        "outcome",
+        "effect"
+      ],
+      "de": "das Ergebnis (\"as a result\" = folglich)"
+    },
+    "specifically": {
+      "lemma": "specifically",
+      "pos": "adverb",
+      "definition": "to be exact; in particular",
+      "synonyms": [
+        "precisely",
+        "in particular",
+        "namely"
+      ],
+      "de": "genauer gesagt"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used instead of a noun already mentioned (here: wavelengths)",
+      "synonyms": [
+        "those",
+        "the wavelengths"
+      ],
+      "de": "die (hier: die Wellenlängen)"
+    },
+    "breaks": {
+      "lemma": "break",
+      "pos": "verb",
+      "definition": "\"break down\" = to destroy chemically, little by little",
+      "synonyms": [
+        "decomposes",
+        "degrades",
+        "destroys"
+      ],
+      "de": "zersetzen (\"break down\")"
+    },
+    "beam": {
+      "lemma": "beam",
+      "pos": "noun",
+      "definition": "a line of light sent out by a lamp or projector",
+      "synonyms": [
+        "ray",
+        "shaft",
+        "stream"
+      ],
+      "de": "der Lichtstrahl"
+    },
+    "sure": {
+      "lemma": "sure",
+      "pos": "adjective",
+      "definition": "\"to be sure\" = it is true (used to admit a point)",
+      "synonyms": [
+        "certain",
+        "admittedly",
+        "granted"
+      ],
+      "de": "sicher (\"to be sure\" = zwar, gewiss)"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "adjective",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "some",
+        "a number of",
+        "various"
+      ],
+      "de": "mehrere"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "\"several times brighter\" = brighter by a multiple",
+      "synonyms": [
+        "fold",
+        "multiples"
+      ],
+      "de": "mal (\"several times\" = um ein Mehrfaches)"
+    },
+    "brighter": {
+      "lemma": "bright",
+      "pos": "adjective",
+      "definition": "giving out much light (brighter = giving more light)",
+      "synonyms": [
+        "more intense",
+        "stronger",
+        "more luminous"
+      ],
+      "de": "hell (heller)"
+    },
+    "lighting": {
+      "lemma": "lighting",
+      "pos": "noun",
+      "definition": "the lamps or light used in a room",
+      "synonyms": [
+        "illumination",
+        "lights",
+        "lamps"
+      ],
+      "de": "die Beleuchtung"
+    },
+    "extra": {
+      "lemma": "extra",
+      "pos": "adjective",
+      "definition": "more than usual; additional",
+      "synonyms": [
+        "additional",
+        "added",
+        "surplus"
+      ],
+      "de": "zusätzlich"
+    },
+    "brightness": {
+      "lemma": "brightness",
+      "pos": "noun",
+      "definition": "the amount of light something gives out",
+      "synonyms": [
+        "intensity",
+        "luminosity",
+        "radiance"
+      ],
+      "de": "die Helligkeit"
+    },
+    "falls": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to belong to a range or group",
+      "synonyms": [
+        "lies",
+        "belongs",
+        "comes"
+      ],
+      "de": "liegen, fallen (in einen Bereich)"
+    },
+    "sends": {
+      "lemma": "send",
+      "pos": "verb",
+      "definition": "\"send back\" = to reflect",
+      "synonyms": [
+        "throws",
+        "returns",
+        "bounces"
+      ],
+      "de": "zurückwerfen (\"send back\")"
+    },
+    "straight": {
+      "lemma": "straight",
+      "pos": "adverb",
+      "definition": "directly; at once",
+      "synonyms": [
+        "directly",
+        "right",
+        "immediately"
+      ],
+      "de": "direkt, sofort"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adverb",
+      "definition": "toward where it came from",
+      "synonyms": [
+        "away",
+        "backward",
+        "in return"
+      ],
+      "de": "zurück"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative; in place of that",
+      "synonyms": [
+        "rather",
+        "alternatively",
+        "in its place"
+      ],
+      "de": "stattdessen"
+    },
+    "admittedly": {
+      "lemma": "admittedly",
+      "pos": "adverb",
+      "definition": "used to admit that something is true before answering it",
+      "synonyms": [
+        "granted",
+        "it is true",
+        "to be sure"
+      ],
+      "de": "zugegebenermaßen"
+    }
+  }
+}

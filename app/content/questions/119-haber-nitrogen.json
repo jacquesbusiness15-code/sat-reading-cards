@@ -1,0 +1,603 @@
+{
+  "id": "q-haber-nitrogen",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "In the early twentieth century, chemist Fritz Haber and industrial chemist Carl Bosch developed a process for converting nitrogen from the air into ammonia, the basis of synthetic fertilizer. Synthetic nitrogen fertilizer is now applied to farmland on every inhabited continent, and it is widely credited with the dramatic rise in crop yields over the past century. ______ the fertilizer's reach extends well beyond the crops it was meant to feed: by some estimates, plants take up less than half of the nitrogen spread on fields, and the rest escapes into the air or washes into rivers and coastal waters."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Indeed,",
+    "B": "Consequently,",
+    "C": "Even so,",
+    "D": "Likewise,"
+  },
+  "answer": "C",
+  "explanation": "The previous sentence gives the fertilizer credit for higher yields. The last sentence qualifies that credit: most of the nitrogen never reaches the crops and ends up in air and water instead. A concession followed by a limitation calls for \"Even so.\"",
+  "why": {
+    "A": "The strongest trap. \"Reach extends well beyond\" sounds like it amplifies \"every inhabited continent,\" but the colon explains that the \"reach\" is wasted nitrogen escaping from fields. That qualifies the praise; it does not reinforce it.",
+    "B": "\"Consequently\" says the waste results from the rise in yields or the fertilizer's wide use. The text gives no such cause; it presents the waste as a limitation.",
+    "D": "\"Likewise\" signals a second point of the same kind. Lost nitrogen is not another success like higher yields."
+  },
+  "glossary": {
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "happening near the beginning of a period",
+      "synonyms": [
+        "first",
+        "initial",
+        "opening"
+      ],
+      "de": "früh"
+    },
+    "twentieth": {
+      "lemma": "twentieth",
+      "pos": "adjective",
+      "definition": "number 20 in order (the twentieth century = the years 1901 to 2000)",
+      "synonyms": [
+        "20th"
+      ],
+      "de": "zwanzigste"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "era"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "chemist": {
+      "lemma": "chemist",
+      "pos": "noun",
+      "definition": "a scientist who studies chemistry",
+      "synonyms": [
+        "chemical scientist",
+        "researcher"
+      ],
+      "de": "der Chemiker"
+    },
+    "fritz": {
+      "lemma": "Fritz",
+      "pos": "proper noun",
+      "definition": "first name of Fritz Haber (1868–1934), a German chemist",
+      "synonyms": [],
+      "de": "Fritz (Vorname)"
+    },
+    "haber": {
+      "lemma": "Haber",
+      "pos": "proper noun",
+      "definition": "surname of Fritz Haber, a German chemist who found how to make ammonia from air",
+      "synonyms": [],
+      "de": "Haber (deutscher Chemiker)"
+    },
+    "industrial": {
+      "lemma": "industrial",
+      "pos": "adjective",
+      "definition": "relating to factories and large-scale production",
+      "synonyms": [
+        "manufacturing",
+        "commercial",
+        "factory"
+      ],
+      "de": "industriell, Industrie-"
+    },
+    "carl": {
+      "lemma": "Carl",
+      "pos": "proper noun",
+      "definition": "first name of Carl Bosch (1874–1940), a German industrial chemist",
+      "synonyms": [],
+      "de": "Carl (Vorname)"
+    },
+    "bosch": {
+      "lemma": "Bosch",
+      "pos": "proper noun",
+      "definition": "surname of Carl Bosch, who scaled up ammonia production for industry",
+      "synonyms": [],
+      "de": "Bosch (deutscher Chemiker)"
+    },
+    "developed": {
+      "lemma": "develop",
+      "pos": "verb",
+      "definition": "to create something new over time",
+      "synonyms": [
+        "created",
+        "devised",
+        "invented"
+      ],
+      "de": "entwickelten"
+    },
+    "process": {
+      "lemma": "process",
+      "pos": "noun",
+      "definition": "a series of steps used to make something",
+      "synonyms": [
+        "method",
+        "procedure",
+        "technique"
+      ],
+      "de": "das Verfahren"
+    },
+    "converting": {
+      "lemma": "convert",
+      "pos": "verb",
+      "definition": "to change something into a different form",
+      "synonyms": [
+        "transforming",
+        "turning",
+        "changing"
+      ],
+      "de": "umwandeln"
+    },
+    "nitrogen": {
+      "lemma": "nitrogen",
+      "pos": "noun",
+      "definition": "a gas that makes up most of the air; plants need it to grow",
+      "synonyms": [
+        "N"
+      ],
+      "de": "der Stickstoff"
+    },
+    "air": {
+      "lemma": "air",
+      "pos": "noun",
+      "definition": "the mixture of gases around the earth",
+      "synonyms": [
+        "atmosphere",
+        "sky"
+      ],
+      "de": "die Luft"
+    },
+    "ammonia": {
+      "lemma": "ammonia",
+      "pos": "noun",
+      "definition": "a compound of nitrogen and hydrogen, used to make fertilizer",
+      "synonyms": [
+        "NH3"
+      ],
+      "de": "das Ammoniak"
+    },
+    "basis": {
+      "lemma": "basis",
+      "pos": "noun",
+      "definition": "the thing from which something is made or developed",
+      "synonyms": [
+        "foundation",
+        "base",
+        "starting point"
+      ],
+      "de": "die Grundlage"
+    },
+    "synthetic": {
+      "lemma": "synthetic",
+      "pos": "adjective",
+      "definition": "made by chemical processes, not natural",
+      "synonyms": [
+        "artificial",
+        "man-made",
+        "manufactured"
+      ],
+      "de": "synthetisch, künstlich"
+    },
+    "fertilizer": {
+      "lemma": "fertilizer",
+      "pos": "noun",
+      "definition": "a substance added to soil to help plants grow",
+      "synonyms": [
+        "plant food",
+        "manure"
+      ],
+      "de": "der Dünger"
+    },
+    "applied": {
+      "lemma": "apply",
+      "pos": "verb",
+      "definition": "to use a rule or method in a particular case",
+      "synonyms": [
+        "used",
+        "employed",
+        "brought to bear"
+      ],
+      "de": "angewendet"
+    },
+    "farmland": {
+      "lemma": "farmland",
+      "pos": "noun",
+      "definition": "land used for farming",
+      "synonyms": [
+        "agricultural land",
+        "fields",
+        "cropland"
+      ],
+      "de": "das Ackerland"
+    },
+    "inhabited": {
+      "lemma": "inhabited",
+      "pos": "adjective",
+      "definition": "having people living there",
+      "synonyms": [
+        "populated",
+        "settled",
+        "occupied"
+      ],
+      "de": "bewohnt"
+    },
+    "continent": {
+      "lemma": "continent",
+      "pos": "noun",
+      "definition": "one of the earth's large land masses, such as Africa or Asia",
+      "synonyms": [
+        "landmass",
+        "mainland"
+      ],
+      "de": "der Kontinent"
+    },
+    "widely": {
+      "lemma": "widely",
+      "pos": "adverb",
+      "definition": "by many people; in many places",
+      "synonyms": [
+        "broadly",
+        "extensively",
+        "commonly"
+      ],
+      "de": "weithin, vielfach"
+    },
+    "credited": {
+      "lemma": "credit",
+      "pos": "verb",
+      "definition": "to say that someone or something caused a good result (credit with)",
+      "synonyms": [
+        "acknowledged",
+        "recognized",
+        "praised"
+      ],
+      "de": "angerechnet, zugeschrieben"
+    },
+    "dramatic": {
+      "lemma": "dramatic",
+      "pos": "adjective",
+      "definition": "very large and sudden",
+      "synonyms": [
+        "striking",
+        "spectacular",
+        "sharp"
+      ],
+      "de": "dramatisch, gewaltig"
+    },
+    "rise": {
+      "lemma": "rise",
+      "pos": "noun",
+      "definition": "an increase",
+      "synonyms": [
+        "increase",
+        "growth",
+        "climb"
+      ],
+      "de": "der Anstieg"
+    },
+    "crop": {
+      "lemma": "crop",
+      "pos": "noun",
+      "definition": "a plant grown in large amounts on a farm; used before a noun",
+      "synonyms": [
+        "harvest",
+        "farm",
+        "agricultural"
+      ],
+      "de": "die Ernte, Ernte-"
+    },
+    "yields": {
+      "lemma": "yield",
+      "pos": "noun",
+      "definition": "the amount of a crop produced",
+      "synonyms": [
+        "harvests",
+        "output",
+        "production"
+      ],
+      "de": "der Ertrag"
+    },
+    "past": {
+      "lemma": "past",
+      "pos": "adjective",
+      "definition": "just gone by",
+      "synonyms": [
+        "last",
+        "preceding",
+        "previous"
+      ],
+      "de": "vergangen"
+    },
+    "reach": {
+      "lemma": "reach",
+      "pos": "noun",
+      "definition": "how far something extends or has an effect",
+      "synonyms": [
+        "extent",
+        "range",
+        "spread"
+      ],
+      "de": "die Reichweite"
+    },
+    "extends": {
+      "lemma": "extend",
+      "pos": "verb",
+      "definition": "to stretch or spread to a place",
+      "synonyms": [
+        "stretches",
+        "spreads",
+        "goes"
+      ],
+      "de": "erstreckt sich"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "also (as well = too)",
+      "synonyms": [
+        "too",
+        "also",
+        "besides"
+      ],
+      "de": "ebenfalls"
+    },
+    "crops": {
+      "lemma": "crop",
+      "pos": "noun",
+      "definition": "a plant grown in large amounts on a farm",
+      "synonyms": [
+        "plants",
+        "harvests",
+        "plantings"
+      ],
+      "de": "die Feldfrucht, die Kultur"
+    },
+    "meant": {
+      "lemma": "mean",
+      "pos": "verb",
+      "definition": "to intend (meant to = intended to)",
+      "synonyms": [
+        "intended",
+        "designed",
+        "supposed"
+      ],
+      "de": "gedacht, bestimmt"
+    },
+    "feed": {
+      "lemma": "feed",
+      "pos": "verb",
+      "definition": "to give plants the nutrients they need",
+      "synonyms": [
+        "nourish",
+        "fertilize",
+        "supply"
+      ],
+      "de": "ernähren, düngen"
+    },
+    "estimates": {
+      "lemma": "estimate",
+      "pos": "noun",
+      "definition": "a careful guess about an amount",
+      "synonyms": [
+        "calculations",
+        "approximations",
+        "assessments"
+      ],
+      "de": "die Schätzung"
+    },
+    "plants": {
+      "lemma": "plant",
+      "pos": "noun",
+      "definition": "a living thing that grows in soil, such as a crop",
+      "synonyms": [
+        "crops",
+        "vegetation",
+        "flora"
+      ],
+      "de": "die Pflanze"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to absorb (take up = absorb or use)",
+      "synonyms": [
+        "absorb",
+        "use",
+        "draw in"
+      ],
+      "de": "aufnehmen"
+    },
+    "half": {
+      "lemma": "half",
+      "pos": "noun",
+      "definition": "one of two equal parts",
+      "synonyms": [
+        "fifty percent",
+        "fifty per cent"
+      ],
+      "de": "die Hälfte"
+    },
+    "spread": {
+      "lemma": "spread",
+      "pos": "verb",
+      "definition": "to put a substance over an area",
+      "synonyms": [
+        "applied",
+        "scattered",
+        "distributed"
+      ],
+      "de": "ausgebracht, verteilt"
+    },
+    "fields": {
+      "lemma": "field",
+      "pos": "noun",
+      "definition": "an area of land used for growing crops",
+      "synonyms": [
+        "plots",
+        "farmland",
+        "acreage"
+      ],
+      "de": "das Feld"
+    },
+    "rest": {
+      "lemma": "rest",
+      "pos": "noun",
+      "definition": "the part that is left",
+      "synonyms": [
+        "remainder",
+        "remaining part",
+        "balance"
+      ],
+      "de": "der Rest"
+    },
+    "escapes": {
+      "lemma": "escape",
+      "pos": "verb",
+      "definition": "to leak out or get away",
+      "synonyms": [
+        "leaks",
+        "seeps",
+        "gets away"
+      ],
+      "de": "entweicht"
+    },
+    "washes": {
+      "lemma": "wash",
+      "pos": "verb",
+      "definition": "to be carried by water",
+      "synonyms": [
+        "flows",
+        "drains",
+        "runs"
+      ],
+      "de": "wird ausgewaschen"
+    },
+    "rivers": {
+      "lemma": "river",
+      "pos": "noun",
+      "definition": "a large natural stream of water flowing to the sea",
+      "synonyms": [
+        "streams",
+        "waterways",
+        "watercourses"
+      ],
+      "de": "der Fluss"
+    },
+    "coastal": {
+      "lemma": "coastal",
+      "pos": "adjective",
+      "definition": "on or near the coast",
+      "synonyms": [
+        "seaside",
+        "shoreline",
+        "littoral"
+      ],
+      "de": "Küsten-"
+    },
+    "waters": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "an area of sea or lake (coastal waters = the sea near a coast)",
+      "synonyms": [
+        "seas",
+        "bays",
+        "estuaries"
+      ],
+      "de": "die Gewässer"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigt, ergänzt"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense because it follows clearly from what came before",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that links one idea to the next",
+      "synonyms": [
+        "link",
+        "connective",
+        "bridge"
+      ],
+      "de": "der Übergang, das Bindewort"
+    },
+    "indeed": {
+      "lemma": "indeed",
+      "pos": "adverb",
+      "definition": "used to add a stronger statement that supports the last one",
+      "synonyms": [
+        "in fact",
+        "really",
+        "certainly"
+      ],
+      "de": "in der Tat"
+    },
+    "consequently": {
+      "lemma": "consequently",
+      "pos": "adverb",
+      "definition": "as a result",
+      "synonyms": [
+        "as a result",
+        "therefore",
+        "so"
+      ],
+      "de": "folglich"
+    },
+    "likewise": {
+      "lemma": "likewise",
+      "pos": "adverb",
+      "definition": "in the same way; also",
+      "synonyms": [
+        "similarly",
+        "also",
+        "in the same way"
+      ],
+      "de": "ebenso"
+    }
+  }
+}

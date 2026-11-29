@@ -1,0 +1,563 @@
+{
+  "id": "q-aria-ornament",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "Because many eighteenth-century opera scores notate only a bare melodic line in their slow arias, twentieth-century performers often treated added ornamentation as a liberty that singers took at composers' expense. Musicologist Livia Strand contends that composers instead ______ such embellishment: in several arias by the Neapolitan composer Tommaso Ruggi, the notated line is so sparse over long sustained chords that it makes musical sense only if a singer fills it in."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "condoned",
+    "B": "improvised",
+    "C": "transcribed",
+    "D": "presupposed"
+  },
+  "answer": "D",
+  "explanation": "Strand's evidence is that Ruggi's written line \"makes musical sense only if a singer fills it in.\" A composer who writes music that is incomplete without ornaments must have taken those ornaments for granted from the start, which is what \"presupposed\" means. It also fits the contrast with \"instead\": ornamentation was not a liberty taken against the composer but something the composer counted on.",
+  "why": {
+    "A": "Near-synonym with the wrong connotation. \"Condoned\" means accepted something one regards as wrong, so it keeps the very view (ornamentation as a liberty) that \"instead\" rejects, and it is too weak for a line that needs filling in.",
+    "B": "Wrong agent. The singers improvised the ornaments; the sentence is about what the composers did.",
+    "C": "Contradicts the text. \"Transcribed\" means wrote down, but the scores notate \"only a bare melodic line\", so the composers did not write the ornaments out."
+  },
+  "glossary": {
+    "eighteenth-century": {
+      "lemma": "eighteenth-century",
+      "pos": "adjective",
+      "definition": "from the 1700s",
+      "synonyms": [
+        "of the 1700s",
+        "Georgian"
+      ],
+      "de": "aus dem 18. Jahrhundert"
+    },
+    "opera": {
+      "lemma": "opera",
+      "pos": "noun",
+      "definition": "a play in which all or most of the words are sung to music",
+      "synonyms": [
+        "musical drama",
+        "lyric theater"
+      ],
+      "de": "die Oper"
+    },
+    "scores": {
+      "lemma": "score",
+      "pos": "noun",
+      "definition": "the written form of a piece of music, showing all the parts",
+      "synonyms": [
+        "sheet music",
+        "music",
+        "notation"
+      ],
+      "de": "die Partitur, die Noten"
+    },
+    "notate": {
+      "lemma": "notate",
+      "pos": "verb",
+      "definition": "to write music down in symbols",
+      "synonyms": [
+        "write down",
+        "transcribe",
+        "set down"
+      ],
+      "de": "notieren, aufschreiben"
+    },
+    "bare": {
+      "lemma": "bare",
+      "pos": "adjective",
+      "definition": "basic, with nothing added",
+      "synonyms": [
+        "plain",
+        "simple",
+        "unadorned"
+      ],
+      "de": "bloß, schlicht"
+    },
+    "melodic": {
+      "lemma": "melodic",
+      "pos": "adjective",
+      "definition": "relating to melody, the main tune of a piece of music",
+      "synonyms": [
+        "tuneful",
+        "musical"
+      ],
+      "de": "melodisch"
+    },
+    "line": {
+      "lemma": "line",
+      "pos": "noun",
+      "definition": "a series of musical notes forming a tune or one part",
+      "synonyms": [
+        "part",
+        "melody",
+        "phrase"
+      ],
+      "de": "die Linie, die Stimme"
+    },
+    "slow": {
+      "lemma": "slow",
+      "pos": "adjective",
+      "definition": "moving or played at a low speed",
+      "synonyms": [
+        "unhurried",
+        "leisurely",
+        "measured"
+      ],
+      "de": "langsam"
+    },
+    "arias": {
+      "lemma": "aria",
+      "pos": "noun",
+      "definition": "a song for one voice in an opera",
+      "synonyms": [
+        "solo",
+        "air",
+        "song"
+      ],
+      "de": "die Arie"
+    },
+    "twentieth-century": {
+      "lemma": "twentieth-century",
+      "pos": "adjective",
+      "definition": "from the 1900s",
+      "synonyms": [
+        "modern",
+        "of the 1900s"
+      ],
+      "de": "aus dem 20. Jahrhundert"
+    },
+    "performers": {
+      "lemma": "performer",
+      "pos": "noun",
+      "definition": "a person who sings, plays or acts in front of an audience",
+      "synonyms": [
+        "musician",
+        "artist",
+        "player"
+      ],
+      "de": "der Interpret, die Interpretin"
+    },
+    "treated": {
+      "lemma": "treat",
+      "pos": "verb",
+      "definition": "to regard something as being of a certain kind",
+      "synonyms": [
+        "regard",
+        "consider",
+        "view"
+      ],
+      "de": "behandeln, betrachten"
+    },
+    "added": {
+      "lemma": "added",
+      "pos": "adjective",
+      "definition": "put in as an extra",
+      "synonyms": [
+        "additional",
+        "extra",
+        "supplementary"
+      ],
+      "de": "hinzugefügt, zusätzlich"
+    },
+    "ornamentation": {
+      "lemma": "ornamentation",
+      "pos": "noun",
+      "definition": "extra notes added to decorate a melody",
+      "synonyms": [
+        "embellishment",
+        "decoration",
+        "flourishes"
+      ],
+      "de": "die Verzierung, die Ornamentik"
+    },
+    "liberty": {
+      "lemma": "liberty",
+      "pos": "noun",
+      "definition": "an action that goes beyond what one is allowed ('take a liberty')",
+      "synonyms": [
+        "freedom",
+        "license",
+        "presumption"
+      ],
+      "de": "die Freiheit (sich eine Freiheit herausnehmen)"
+    },
+    "singers": {
+      "lemma": "singer",
+      "pos": "noun",
+      "definition": "a person who sings, especially as a job",
+      "synonyms": [
+        "vocalist",
+        "soloist",
+        "performer"
+      ],
+      "de": "der Sänger, die Sängerin"
+    },
+    "took": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to do or perform an action ('take a liberty')",
+      "synonyms": [
+        "seize",
+        "assume",
+        "exercise"
+      ],
+      "de": "sich (etwas) herausnehmen"
+    },
+    "composers": {
+      "lemma": "composer",
+      "pos": "noun",
+      "definition": "a person who writes music",
+      "synonyms": [
+        "songwriter",
+        "musician",
+        "author"
+      ],
+      "de": "der Komponist, die Komponistin"
+    },
+    "expense": {
+      "lemma": "expense",
+      "pos": "noun",
+      "definition": "harm or loss to someone ('at someone's expense' = to their disadvantage)",
+      "synonyms": [
+        "cost",
+        "detriment",
+        "loss"
+      ],
+      "de": "die Kosten (auf Kosten von)"
+    },
+    "musicologist": {
+      "lemma": "musicologist",
+      "pos": "noun",
+      "definition": "a scholar who studies music and its history",
+      "synonyms": [
+        "music historian",
+        "music scholar"
+      ],
+      "de": "der Musikwissenschaftler, die Musikwissenschaftlerin"
+    },
+    "livia": {
+      "lemma": "Livia",
+      "pos": "proper noun",
+      "definition": "first name of Livia Strand, a musicologist mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Musikwissenschaftlerin"
+    },
+    "strand": {
+      "lemma": "Strand",
+      "pos": "proper noun",
+      "definition": "surname of Livia Strand, a musicologist mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Musikwissenschaftlerin"
+    },
+    "contends": {
+      "lemma": "contend",
+      "pos": "verb",
+      "definition": "to argue that something is true",
+      "synonyms": [
+        "argue",
+        "maintain",
+        "claim"
+      ],
+      "de": "behaupten, die Ansicht vertreten"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative; in place of that",
+      "synonyms": [
+        "rather",
+        "alternatively",
+        "in its place"
+      ],
+      "de": "stattdessen"
+    },
+    "embellishment": {
+      "lemma": "embellishment",
+      "pos": "noun",
+      "definition": "a decorative detail; in music, extra notes added to a melody",
+      "synonyms": [
+        "ornamentation",
+        "decoration",
+        "flourish"
+      ],
+      "de": "die Verzierung, die Ausschmückung"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "neapolitan": {
+      "lemma": "Neapolitan",
+      "pos": "adjective",
+      "definition": "from or relating to Naples, a city in southern Italy",
+      "synonyms": [
+        "of Naples",
+        "southern Italian"
+      ],
+      "de": "neapolitanisch"
+    },
+    "composer": {
+      "lemma": "composer",
+      "pos": "noun",
+      "definition": "a person who writes music",
+      "synonyms": [
+        "songwriter",
+        "musician",
+        "author"
+      ],
+      "de": "der Komponist"
+    },
+    "tommaso": {
+      "lemma": "Tommaso",
+      "pos": "proper noun",
+      "definition": "first name of Tommaso Ruggi, a composer mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Komponisten"
+    },
+    "ruggi": {
+      "lemma": "Ruggi",
+      "pos": "proper noun",
+      "definition": "surname of Tommaso Ruggi, a composer mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Komponisten"
+    },
+    "notated": {
+      "lemma": "notated",
+      "pos": "adjective",
+      "definition": "written down in musical symbols",
+      "synonyms": [
+        "written",
+        "transcribed",
+        "set down"
+      ],
+      "de": "notiert, niedergeschrieben"
+    },
+    "sparse": {
+      "lemma": "sparse",
+      "pos": "adjective",
+      "definition": "thin; with few notes or parts",
+      "synonyms": [
+        "thin",
+        "spare",
+        "meager"
+      ],
+      "de": "spärlich, dünn"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adjective",
+      "definition": "lasting a great amount of time, or measuring a great distance from end to end",
+      "synonyms": [
+        "lengthy",
+        "extended",
+        "prolonged"
+      ],
+      "de": "lang"
+    },
+    "sustained": {
+      "lemma": "sustained",
+      "pos": "adjective",
+      "definition": "held for a long time without stopping",
+      "synonyms": [
+        "held",
+        "prolonged",
+        "continuous"
+      ],
+      "de": "ausgehalten, gehalten"
+    },
+    "chords": {
+      "lemma": "chord",
+      "pos": "noun",
+      "definition": "several musical notes played together",
+      "synonyms": [
+        "harmony",
+        "triad"
+      ],
+      "de": "der Akkord"
+    },
+    "makes": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to have a certain quality ('make sense' = be understandable)",
+      "synonyms": [
+        "produce",
+        "yield",
+        "create"
+      ],
+      "de": "ergeben (Sinn ergeben)"
+    },
+    "musical": {
+      "lemma": "musical",
+      "pos": "adjective",
+      "definition": "relating to music",
+      "synonyms": [
+        "harmonic",
+        "melodic",
+        "tonal"
+      ],
+      "de": "musikalisch"
+    },
+    "sense": {
+      "lemma": "sense",
+      "pos": "noun",
+      "definition": "a clear meaning ('make sense' = be understandable or logical)",
+      "synonyms": [
+        "meaning",
+        "logic",
+        "coherence"
+      ],
+      "de": "der Sinn"
+    },
+    "singer": {
+      "lemma": "singer",
+      "pos": "noun",
+      "definition": "a person who sings, especially as a job",
+      "synonyms": [
+        "vocalist",
+        "soloist",
+        "performer"
+      ],
+      "de": "der Sänger, die Sängerin"
+    },
+    "fills": {
+      "lemma": "fill",
+      "pos": "verb",
+      "definition": "to put something into an empty space ('fill in' = complete)",
+      "synonyms": [
+        "complete",
+        "supply",
+        "furnish"
+      ],
+      "de": "ausfüllen, ergänzen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate in meaning",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "präzise, genau"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language that has a meaning",
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words that express one idea",
+      "synonyms": [
+        "expression",
+        "wording",
+        "term"
+      ],
+      "de": "die Wendung, der Ausdruck"
+    },
+    "condoned": {
+      "lemma": "condone",
+      "pos": "verb",
+      "definition": "to accept or allow behavior one considers wrong",
+      "synonyms": [
+        "tolerate",
+        "overlook",
+        "excuse"
+      ],
+      "de": "dulden, billigen"
+    },
+    "improvised": {
+      "lemma": "improvise",
+      "pos": "verb",
+      "definition": "to make up music or words while performing, without preparing them",
+      "synonyms": [
+        "extemporize",
+        "ad-lib",
+        "make up"
+      ],
+      "de": "improvisieren"
+    },
+    "transcribed": {
+      "lemma": "transcribe",
+      "pos": "verb",
+      "definition": "to write something down in full",
+      "synonyms": [
+        "write out",
+        "notate",
+        "record"
+      ],
+      "de": "aufschreiben, niederschreiben"
+    },
+    "presupposed": {
+      "lemma": "presuppose",
+      "pos": "verb",
+      "definition": "to take something for granted in advance; to require it as a condition",
+      "synonyms": [
+        "assume",
+        "take for granted",
+        "count on"
+      ],
+      "de": "voraussetzen"
+    }
+  }
+}

@@ -1,0 +1,703 @@
+{
+  "id": "q-noise-song-pitch",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "Great tits and blackbirds living in cities often sing with a higher minimum frequency (the lowest pitch in a song) than rural birds of the same species do, which may keep their songs from being masked by low-pitched traffic noise. Whether this shift is a flexible adjustment or a fixed trait of urban populations is debated. Ornithologist Maren Holt played recorded traffic noise at quiet rural sites and recorded urban birds during street closures. She concludes that, for great tits at least, the shift is a flexible response to the noise a bird hears at the moment."
+    }
+  ],
+  "chart": {
+    "kind": "bar",
+    "title": "Average minimum song frequency",
+    "yLabel": "Frequency (kHz)",
+    "categories": [
+      "Rural, quiet",
+      "Rural, noise played",
+      "Urban, ordinary day",
+      "Urban, street closure"
+    ],
+    "series": [
+      {
+        "name": "Great tit",
+        "values": [
+          2.8,
+          3.4,
+          3.5,
+          2.9
+        ]
+      },
+      {
+        "name": "Blackbird",
+        "values": [
+          1.9,
+          2.0,
+          2.4,
+          2.3
+        ]
+      }
+    ]
+  },
+  "question": "Which choice most effectively uses data from the graph to support Holt's conclusion?",
+  "choices": {
+    "A": "Under ordinary conditions, urban great tits sang with a minimum frequency of 3.5 kHz, compared with 2.8 kHz for rural great tits.",
+    "B": "During street closures, urban blackbirds lowered their minimum frequency by only 0.1 kHz, from 2.4 to 2.3 kHz.",
+    "C": "Great tits raised their minimum frequency by 0.6 kHz when noise was played at rural sites and lowered it by 0.6 kHz during urban street closures.",
+    "D": "For both species, the highest minimum frequency in the graph was that of urban birds singing on an ordinary day."
+  },
+  "answer": "C",
+  "explanation": "A flexible response means the same birds change their songs when the noise around them changes. C shows this in great tits in both directions: rural birds sang higher when noise was added (2.8 to 3.4 kHz), and urban birds sang lower when the noise was taken away (3.5 to 2.9 kHz).",
+  "why": {
+    "A": "True but consistent with both views. Urban great tits singing higher than rural ones is the very pattern under debate; a fixed urban trait would produce it too.",
+    "B": "Wrong species. Holt's conclusion is about great tits, and a blackbird barely changing its song during closures, if anything, suggests the shift is not flexible in that species.",
+    "D": "True but consistent with both views. The highest value appearing among urban birds on ordinary days fits a fixed urban trait just as well as a flexible response."
+  },
+  "glossary": {
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "definition": "in 'great tit', part of the name of a common European songbird",
+      "synonyms": [
+        "large",
+        "big"
+      ],
+      "de": "Kohl- (in Kohlmeise)"
+    },
+    "tits": {
+      "lemma": "tit",
+      "pos": "noun",
+      "definition": "a small songbird; 'great tits' are common black, yellow and white songbirds",
+      "synonyms": [
+        "titmice",
+        "chickadees",
+        "songbirds"
+      ],
+      "de": "die Meise (Kohlmeise)"
+    },
+    "blackbirds": {
+      "lemma": "blackbird",
+      "pos": "noun",
+      "definition": "a common European songbird; the male is black with a yellow bill",
+      "synonyms": [
+        "merles",
+        "thrushes",
+        "songbirds"
+      ],
+      "de": "die Amsel"
+    },
+    "living": {
+      "lemma": "living",
+      "pos": "adjective",
+      "definition": "alive; having life",
+      "synonyms": [
+        "alive",
+        "animate",
+        "breathing"
+      ],
+      "de": "lebend, lebendig"
+    },
+    "cities": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large and important town",
+      "synonyms": [
+        "town",
+        "metropolis",
+        "municipality"
+      ],
+      "de": "die Stadt"
+    },
+    "sing": {
+      "lemma": "sing",
+      "pos": "verb",
+      "definition": "to make musical sounds with the voice",
+      "synonyms": [
+        "chirp",
+        "warble",
+        "call"
+      ],
+      "de": "singen"
+    },
+    "higher": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater in amount or strength",
+      "synonyms": [
+        "greater",
+        "stronger",
+        "increased"
+      ],
+      "de": "höher"
+    },
+    "minimum": {
+      "lemma": "minimum",
+      "pos": "adjective",
+      "definition": "lowest; smallest possible",
+      "synonyms": [
+        "lowest",
+        "least",
+        "bottom"
+      ],
+      "de": "Mindest-, niedrigste(r)"
+    },
+    "frequency": {
+      "lemma": "frequency",
+      "pos": "noun",
+      "definition": "how high or low a sound is, measured in vibrations per second",
+      "synonyms": [
+        "pitch",
+        "tone",
+        "wavelength"
+      ],
+      "de": "die Frequenz"
+    },
+    "lowest": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "small in amount (lowest = smallest)",
+      "synonyms": [
+        "smallest",
+        "least",
+        "minimum"
+      ],
+      "de": "niedrig (am niedrigsten)"
+    },
+    "pitch": {
+      "lemma": "pitch",
+      "pos": "noun",
+      "definition": "how high or low a sound is",
+      "synonyms": [
+        "tone",
+        "frequency",
+        "key"
+      ],
+      "de": "die Tonhöhe"
+    },
+    "song": {
+      "lemma": "song",
+      "pos": "noun",
+      "definition": "the musical sounds a bird makes",
+      "synonyms": [
+        "call",
+        "birdsong",
+        "tune"
+      ],
+      "de": "der Gesang"
+    },
+    "rural": {
+      "lemma": "rural",
+      "pos": "adjective",
+      "definition": "relating to the countryside",
+      "synonyms": [
+        "country",
+        "agricultural",
+        "pastoral"
+      ],
+      "de": "ländlich"
+    },
+    "birds": {
+      "lemma": "bird",
+      "pos": "noun",
+      "definition": "an animal with feathers, a beak and wings",
+      "synonyms": [
+        "fowl",
+        "feathered animal"
+      ],
+      "de": "der Vogel"
+    },
+    "species": {
+      "lemma": "species",
+      "pos": "noun",
+      "definition": "a particular kind or type of something",
+      "synonyms": [
+        "kind",
+        "type",
+        "sort"
+      ],
+      "de": "die Art, die Spielart"
+    },
+    "keep": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to stop something from happening ('keep X from' = prevent)",
+      "synonyms": [
+        "prevent",
+        "stop",
+        "protect"
+      ],
+      "de": "bewahren (vor), verhindern"
+    },
+    "songs": {
+      "lemma": "song",
+      "pos": "noun",
+      "definition": "the musical sounds a bird makes",
+      "synonyms": [
+        "calls",
+        "birdsongs",
+        "tunes"
+      ],
+      "de": "der Gesang, die Gesänge"
+    },
+    "masked": {
+      "lemma": "mask",
+      "pos": "verb",
+      "definition": "to hide something so it cannot be noticed",
+      "synonyms": [
+        "hide",
+        "obscure",
+        "conceal"
+      ],
+      "de": "verdecken, überdecken"
+    },
+    "low-pitched": {
+      "lemma": "low-pitched",
+      "pos": "adjective",
+      "definition": "having a deep sound",
+      "synonyms": [
+        "deep",
+        "bass",
+        "rumbling"
+      ],
+      "de": "tief, tieftönend"
+    },
+    "traffic": {
+      "lemma": "traffic",
+      "pos": "noun",
+      "definition": "cars and other vehicles moving on roads",
+      "synonyms": [
+        "vehicles",
+        "cars",
+        "road traffic"
+      ],
+      "de": "der Verkehr"
+    },
+    "noise": {
+      "lemma": "noise",
+      "pos": "noun",
+      "definition": "an unwanted or loud sound",
+      "synonyms": [
+        "sound",
+        "racket",
+        "din"
+      ],
+      "de": "der Lärm, das Geräusch"
+    },
+    "shift": {
+      "lemma": "shift",
+      "pos": "noun",
+      "definition": "a change in position or direction",
+      "synonyms": [
+        "change",
+        "move",
+        "switch"
+      ],
+      "de": "die Verschiebung, der Wechsel"
+    },
+    "flexible": {
+      "lemma": "flexible",
+      "pos": "adjective",
+      "definition": "able to change easily to suit conditions",
+      "synonyms": [
+        "adaptable",
+        "adjustable",
+        "changeable"
+      ],
+      "de": "flexibel"
+    },
+    "adjustment": {
+      "lemma": "adjustment",
+      "pos": "noun",
+      "definition": "a small change made to suit new conditions",
+      "synonyms": [
+        "adaptation",
+        "modification",
+        "change"
+      ],
+      "de": "die Anpassung"
+    },
+    "fixed": {
+      "lemma": "fixed",
+      "pos": "adjective",
+      "definition": "not changing",
+      "synonyms": [
+        "set",
+        "unchanging",
+        "permanent"
+      ],
+      "de": "fest, unveränderlich"
+    },
+    "trait": {
+      "lemma": "trait",
+      "pos": "noun",
+      "definition": "an inherited feature of a living thing",
+      "synonyms": [
+        "characteristic",
+        "feature",
+        "attribute"
+      ],
+      "de": "das Merkmal"
+    },
+    "urban": {
+      "lemma": "urban",
+      "pos": "adjective",
+      "definition": "living in or connected with towns and cities",
+      "synonyms": [
+        "city",
+        "town",
+        "metropolitan"
+      ],
+      "de": "städtisch"
+    },
+    "populations": {
+      "lemma": "population",
+      "pos": "noun",
+      "definition": "all the animals of one species living in a particular area",
+      "synonyms": [
+        "groups",
+        "communities",
+        "colonies"
+      ],
+      "de": "die Population"
+    },
+    "debated": {
+      "lemma": "debate",
+      "pos": "verb",
+      "definition": "to be argued about; to be disputed",
+      "synonyms": [
+        "disputed",
+        "contested",
+        "argued over"
+      ],
+      "de": "umstritten sein, diskutieren"
+    },
+    "ornithologist": {
+      "lemma": "ornithologist",
+      "pos": "noun",
+      "definition": "a scientist who studies birds",
+      "synonyms": [
+        "bird scientist",
+        "bird expert"
+      ],
+      "de": "der Ornithologe, die Vogelkundlerin"
+    },
+    "maren": {
+      "lemma": "Maren",
+      "pos": "proper noun",
+      "definition": "first name of the ornithologist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Ornithologin"
+    },
+    "holt": {
+      "lemma": "Holt",
+      "pos": "proper noun",
+      "definition": "family name of the ornithologist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Ornithologin"
+    },
+    "played": {
+      "lemma": "play",
+      "pos": "verb",
+      "definition": "to make a recording produce sound",
+      "synonyms": [
+        "broadcast",
+        "sounded",
+        "ran"
+      ],
+      "de": "abspielen"
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to capture sounds so they can be played again",
+      "synonyms": [
+        "taped",
+        "captured",
+        "registered"
+      ],
+      "de": "aufnehmen"
+    },
+    "quiet": {
+      "lemma": "quiet",
+      "pos": "adjective",
+      "definition": "with little noise",
+      "synonyms": [
+        "silent",
+        "calm",
+        "peaceful"
+      ],
+      "de": "ruhig, leise"
+    },
+    "sites": {
+      "lemma": "site",
+      "pos": "noun",
+      "definition": "a place used for a particular purpose, such as a study",
+      "synonyms": [
+        "locations",
+        "places",
+        "spots"
+      ],
+      "de": "der Standort"
+    },
+    "street": {
+      "lemma": "street",
+      "pos": "noun",
+      "definition": "a road in a town",
+      "synonyms": [
+        "road",
+        "avenue",
+        "lane"
+      ],
+      "de": "die Straße"
+    },
+    "closures": {
+      "lemma": "closure",
+      "pos": "noun",
+      "definition": "the shutting of a road to traffic",
+      "synonyms": [
+        "shutdowns",
+        "blockings",
+        "closings"
+      ],
+      "de": "die Sperrung"
+    },
+    "concludes": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "to decide something is true after thinking about the evidence",
+      "synonyms": [
+        "infer",
+        "deduce",
+        "determine"
+      ],
+      "de": "schlussfolgern, folgern"
+    },
+    "response": {
+      "lemma": "response",
+      "pos": "noun",
+      "definition": "a reaction to something",
+      "synonyms": [
+        "reaction",
+        "answer",
+        "reply"
+      ],
+      "de": "die Reaktion, die Antwort"
+    },
+    "bird": {
+      "lemma": "bird",
+      "pos": "noun",
+      "definition": "an animal with feathers and wings that usually can fly",
+      "synonyms": [
+        "fowl",
+        "songbird"
+      ],
+      "de": "der Vogel"
+    },
+    "hears": {
+      "lemma": "hear",
+      "pos": "verb",
+      "definition": "to notice sounds with the ears",
+      "synonyms": [
+        "perceives",
+        "detects",
+        "catches"
+      ],
+      "de": "hören"
+    },
+    "moment": {
+      "lemma": "moment",
+      "pos": "noun",
+      "definition": "a particular point in time",
+      "synonyms": [
+        "instant",
+        "point in time",
+        "time"
+      ],
+      "de": "der Augenblick, der Zeitpunkt"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and measurements collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "findings"
+      ],
+      "de": "die Daten"
+    },
+    "graph": {
+      "lemma": "graph",
+      "pos": "noun",
+      "definition": "a drawing that shows how numbers relate, using lines or bars",
+      "synonyms": [
+        "chart",
+        "diagram",
+        "plot"
+      ],
+      "de": "das Diagramm, die Grafik"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to provide evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "conclusion": {
+      "lemma": "conclusion",
+      "pos": "noun",
+      "definition": "a judgment reached by reasoning",
+      "synonyms": [
+        "judgment",
+        "inference",
+        "verdict"
+      ],
+      "de": "die Schlussfolgerung"
+    },
+    "ordinary": {
+      "lemma": "ordinary",
+      "pos": "adjective",
+      "definition": "normal; usual",
+      "synonyms": [
+        "normal",
+        "typical",
+        "regular"
+      ],
+      "de": "gewöhnlich, normal"
+    },
+    "conditions": {
+      "lemma": "condition",
+      "pos": "noun",
+      "definition": "a situation or circumstance that affects how something happens",
+      "synonyms": [
+        "circumstances",
+        "situations",
+        "settings"
+      ],
+      "de": "die Bedingung"
+    },
+    "sang": {
+      "lemma": "sing",
+      "pos": "verb",
+      "definition": "to make musical sounds with the voice",
+      "synonyms": [
+        "chirped",
+        "warbled",
+        "called"
+      ],
+      "de": "singen"
+    },
+    "khz": {
+      "lemma": "kHz",
+      "pos": "noun",
+      "definition": "kilohertz: a unit of sound frequency equal to 1,000 vibrations per second",
+      "synonyms": [
+        "kilohertz",
+        "thousand hertz"
+      ],
+      "de": "das Kilohertz (kHz)"
+    },
+    "compared": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to look at things to see how they are alike or different",
+      "synonyms": [
+        "contrasted",
+        "set side by side",
+        "weighed"
+      ],
+      "de": "vergleichen"
+    },
+    "lowered": {
+      "lemma": "lower",
+      "pos": "verb",
+      "definition": "to make lower",
+      "synonyms": [
+        "reduced",
+        "decreased",
+        "dropped"
+      ],
+      "de": "senken"
+    },
+    "raised": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to make higher",
+      "synonyms": [
+        "lifted",
+        "increased",
+        "boosted"
+      ],
+      "de": "erhöhen, anheben"
+    },
+    "highest": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greatest in amount or level",
+      "synonyms": [
+        "top",
+        "greatest",
+        "maximum"
+      ],
+      "de": "höchste(r)"
+    },
+    "singing": {
+      "lemma": "sing",
+      "pos": "verb",
+      "definition": "to make musical sounds with the voice",
+      "synonyms": [
+        "chirping",
+        "warbling",
+        "calling"
+      ],
+      "de": "singen"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period of twenty-four hours, or the time when it is light",
+      "synonyms": [
+        "daytime",
+        "twenty-four hours"
+      ],
+      "de": "der Tag"
+    }
+  }
+}

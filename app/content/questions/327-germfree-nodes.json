@@ -1,0 +1,536 @@
+{
+  "id": "q-germfree-nodes",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "Today the microbes living in the gut are counted among the trainers of the immune system, but the idea took decades to win acceptance. The observation that mice raised in completely germ-free conditions develop smaller lymph nodes and fewer antibody-producing cells than mice raised normally, first reported more than sixty years ago______ was long treated by many immunologists as a quirk of laboratory husbandry rather than as evidence about how immunity develops."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "ago;",
+    "B": "ago—",
+    "C": "ago",
+    "D": "ago,"
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "The subject is \"The observation that mice raised … than mice raised normally,\" and its verb is \"was long treated.\" Between them, \"first reported more than sixty years ago\" is a supplementary phrase describing the observation, and it has already been opened by the comma after \"normally.\" A phrase opened with a comma must be closed with a comma, so \"ago,\" is right.",
+  "why": {
+    "A": "A semicolon must separate two independent clauses. Here it would cut the long subject off from its verb \"was long treated,\" leaving both halves incomplete.",
+    "B": "The phrase \"first reported more than sixty years ago\" was opened with a comma after \"normally,\" so it cannot be closed with a dash. A dash pair or a comma pair must match.",
+    "C": "The rule against putting a comma between a subject and its verb does not apply here, because the comma after \"normally\" opened a supplementary phrase. Without a closing comma, that phrase is left open and runs into the verb."
+  },
+  "glossary": {
+    "today": {
+      "lemma": "today",
+      "pos": "adverb",
+      "definition": "in the present time",
+      "synonyms": [
+        "nowadays",
+        "now",
+        "currently"
+      ],
+      "de": "heute"
+    },
+    "microbes": {
+      "lemma": "microbe",
+      "pos": "noun",
+      "definition": "a living thing too small to see without a microscope",
+      "synonyms": [
+        "microorganism",
+        "bacterium",
+        "germ"
+      ],
+      "de": "die Mikrobe"
+    },
+    "living": {
+      "lemma": "live",
+      "pos": "verb",
+      "definition": "to be alive and stay in a place",
+      "synonyms": [
+        "dwelling",
+        "residing",
+        "existing"
+      ],
+      "de": "leben"
+    },
+    "gut": {
+      "lemma": "gut",
+      "pos": "noun",
+      "definition": "the stomach and intestines; the tube through which food passes",
+      "synonyms": [
+        "intestines",
+        "bowel",
+        "digestive tract"
+      ],
+      "de": "der Darm"
+    },
+    "counted": {
+      "lemma": "count",
+      "pos": "verb",
+      "definition": "to consider someone as part of a group (\"counted among\" = regarded as one of)",
+      "synonyms": [
+        "reckoned",
+        "included",
+        "numbered"
+      ],
+      "de": "zählen (zu)"
+    },
+    "trainers": {
+      "lemma": "trainer",
+      "pos": "noun",
+      "definition": "something that teaches or shapes how another thing develops",
+      "synonyms": [
+        "teachers",
+        "coaches",
+        "instructors"
+      ],
+      "de": "der Trainer, der Ausbilder"
+    },
+    "immune": {
+      "lemma": "immune",
+      "pos": "adjective",
+      "definition": "relating to the body's defense against disease (\"immune system\")",
+      "synonyms": [
+        "defensive",
+        "protective",
+        "immunological"
+      ],
+      "de": "Immun-"
+    },
+    "system": {
+      "lemma": "system",
+      "pos": "noun",
+      "definition": "a set of organs and cells in the body that work together",
+      "synonyms": [
+        "network",
+        "apparatus",
+        "organization"
+      ],
+      "de": "das System"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or point being expressed",
+      "synonyms": [
+        "point",
+        "concept",
+        "message"
+      ],
+      "de": "die Idee, der Gedanke"
+    },
+    "took": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to need or require (time)",
+      "synonyms": [
+        "require",
+        "need",
+        "demand"
+      ],
+      "de": "dauern, erfordern"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "generation"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "win": {
+      "lemma": "win",
+      "pos": "verb",
+      "definition": "to get something such as approval through effort",
+      "synonyms": [
+        "gain",
+        "earn",
+        "achieve"
+      ],
+      "de": "gewinnen, finden"
+    },
+    "acceptance": {
+      "lemma": "acceptance",
+      "pos": "noun",
+      "definition": "general agreement that something is true",
+      "synonyms": [
+        "approval",
+        "recognition",
+        "endorsement"
+      ],
+      "de": "die Anerkennung, die Akzeptanz"
+    },
+    "observation": {
+      "lemma": "observation",
+      "pos": "noun",
+      "definition": "something that someone has noticed or seen",
+      "synonyms": [
+        "finding",
+        "remark",
+        "note"
+      ],
+      "de": "die Beobachtung"
+    },
+    "mice": {
+      "lemma": "mouse",
+      "pos": "noun",
+      "definition": "a small rodent with a long tail",
+      "synonyms": [
+        "rodent",
+        "field mouse"
+      ],
+      "de": "die Maus"
+    },
+    "raised": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to care for a young animal until it is grown",
+      "synonyms": [
+        "reared",
+        "bred",
+        "brought up"
+      ],
+      "de": "aufziehen"
+    },
+    "completely": {
+      "lemma": "completely",
+      "pos": "adverb",
+      "definition": "fully; totally",
+      "synonyms": [
+        "fully",
+        "entirely",
+        "wholly"
+      ],
+      "de": "vollständig"
+    },
+    "germ-free": {
+      "lemma": "germ-free",
+      "pos": "adjective",
+      "definition": "with no bacteria or other microbes at all",
+      "synonyms": [
+        "sterile",
+        "germless",
+        "aseptic"
+      ],
+      "de": "keimfrei"
+    },
+    "conditions": {
+      "lemma": "condition",
+      "pos": "noun",
+      "definition": "a situation or circumstance that affects how something happens",
+      "synonyms": [
+        "circumstances",
+        "situations",
+        "settings"
+      ],
+      "de": "die Bedingung"
+    },
+    "develop": {
+      "lemma": "develop",
+      "pos": "verb",
+      "definition": "to grow or form over time",
+      "synonyms": [
+        "form",
+        "grow",
+        "acquire"
+      ],
+      "de": "entwickeln, ausbilden"
+    },
+    "smaller": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "less in size or amount",
+      "synonyms": [
+        "lesser",
+        "little",
+        "minor"
+      ],
+      "de": "klein (kleiner)"
+    },
+    "lymph": {
+      "lemma": "lymph",
+      "pos": "noun",
+      "definition": "a clear fluid that carries white blood cells through the body (\"lymph node\" = a small organ where immune cells gather)",
+      "synonyms": [
+        "body fluid",
+        "lymphatic fluid",
+        "tissue fluid"
+      ],
+      "de": "die Lymphe"
+    },
+    "nodes": {
+      "lemma": "node",
+      "pos": "noun",
+      "definition": "a small swelling or lump in the body (\"lymph node\" = a small organ where immune cells gather)",
+      "synonyms": [
+        "gland",
+        "knot",
+        "lump"
+      ],
+      "de": "der Knoten (Lymphknoten)"
+    },
+    "fewer": {
+      "lemma": "few",
+      "pos": "adjective",
+      "definition": "a smaller number of",
+      "synonyms": [
+        "less",
+        "not as many"
+      ],
+      "de": "weniger"
+    },
+    "antibody-producing": {
+      "lemma": "antibody-producing",
+      "pos": "adjective",
+      "definition": "making antibodies, the proteins that attach to germs",
+      "synonyms": [
+        "antibody-making",
+        "antibody-secreting",
+        "antibody-forming"
+      ],
+      "de": "antikörperbildend"
+    },
+    "cells": {
+      "lemma": "cell",
+      "pos": "noun",
+      "definition": "the smallest living unit of an animal or plant",
+      "synonyms": [
+        "units",
+        "corpuscles",
+        "building blocks"
+      ],
+      "de": "die Zelle"
+    },
+    "normally": {
+      "lemma": "normally",
+      "pos": "adverb",
+      "definition": "usually",
+      "synonyms": [
+        "usually",
+        "ordinarily",
+        "typically"
+      ],
+      "de": "normalerweise"
+    },
+    "reported": {
+      "lemma": "report",
+      "pos": "verb",
+      "definition": "to describe a result in a scientific publication",
+      "synonyms": [
+        "published",
+        "described",
+        "announced"
+      ],
+      "de": "berichten, veröffentlichen"
+    },
+    "sixty": {
+      "lemma": "sixty",
+      "pos": "number",
+      "definition": "the number 60",
+      "synonyms": [
+        "threescore",
+        "six tens"
+      ],
+      "de": "sechzig"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "ago": {
+      "lemma": "ago",
+      "pos": "adverb",
+      "definition": "before now",
+      "synonyms": [
+        "back",
+        "previously",
+        "earlier"
+      ],
+      "de": "vor (zeitlich)"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "for ages",
+        "for a long time",
+        "for years"
+      ],
+      "de": "seit Langem, lange"
+    },
+    "treated": {
+      "lemma": "treat",
+      "pos": "verb",
+      "definition": "to regard something in a particular way",
+      "synonyms": [
+        "regard",
+        "consider",
+        "view"
+      ],
+      "de": "behandeln, betrachten"
+    },
+    "immunologists": {
+      "lemma": "immunologist",
+      "pos": "noun",
+      "definition": "a scientist who studies the immune system",
+      "synonyms": [
+        "immunity researcher",
+        "immune scientist",
+        "medical scientist"
+      ],
+      "de": "der Immunologe"
+    },
+    "quirk": {
+      "lemma": "quirk",
+      "pos": "noun",
+      "definition": "an odd feature that does not seem to matter much",
+      "synonyms": [
+        "oddity",
+        "peculiarity",
+        "curiosity"
+      ],
+      "de": "die Eigenart, die Kuriosität"
+    },
+    "laboratory": {
+      "lemma": "laboratory",
+      "pos": "noun",
+      "definition": "a room or building for scientific experiments",
+      "synonyms": [
+        "lab",
+        "research facility"
+      ],
+      "de": "das Labor"
+    },
+    "husbandry": {
+      "lemma": "husbandry",
+      "pos": "noun",
+      "definition": "the care and breeding of animals (\"laboratory husbandry\" = how lab animals are kept)",
+      "synonyms": [
+        "animal care",
+        "breeding",
+        "keeping"
+      ],
+      "de": "die Tierhaltung"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show whether something is true",
+      "synonyms": [
+        "proof",
+        "support",
+        "data"
+      ],
+      "de": "der Beweis, die Belege"
+    },
+    "immunity": {
+      "lemma": "immunity",
+      "pos": "noun",
+      "definition": "the body's ability to resist disease",
+      "synonyms": [
+        "resistance",
+        "protection",
+        "defense"
+      ],
+      "de": "die Immunität"
+    },
+    "develops": {
+      "lemma": "develop",
+      "pos": "verb",
+      "definition": "to grow or form over time",
+      "synonyms": [
+        "forms",
+        "grows",
+        "matures"
+      ],
+      "de": "sich entwickeln"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    }
+  }
+}

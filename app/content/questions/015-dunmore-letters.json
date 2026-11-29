@@ -1,0 +1,383 @@
+{
+  "id": "q-dunmore-letters",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "The collection of letters exchanged between the eighteenth-century naturalist Hester Dunmore and her European correspondents, many of which describe plants unknown to the scholars of her day, ______ historians a rare view of how colonial naturalists participated in transatlantic scientific networks."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "offers",
+    "B": "offer",
+    "C": "are offering",
+    "D": "have offered"
+  },
+  "answer": "A",
+  "explanation": "The subject is the singular \"collection\". \"Of letters\", \"correspondents\" and the clause \"many of which describe …\" all sit between the subject and its verb. A singular subject takes the singular \"offers\".",
+  "why": {
+    "B": "Plural verb pulled in by the nearest nouns (\"letters\", \"correspondents\"). The subject is \"collection\".",
+    "C": "Plural verb (\"are\"). Same agreement error.",
+    "D": "Plural verb (\"have\"). Same agreement error."
+  },
+  "glossary": {
+    "collection": {
+      "lemma": "collection",
+      "pos": "noun",
+      "definition": "a group of things gathered and kept together",
+      "synonyms": [
+        "set",
+        "body",
+        "archive"
+      ],
+      "de": "die Sammlung"
+    },
+    "letters": {
+      "lemma": "letter",
+      "pos": "noun",
+      "definition": "a written message sent to someone",
+      "synonyms": [
+        "correspondence",
+        "messages",
+        "epistles"
+      ],
+      "de": "der Brief"
+    },
+    "exchanged": {
+      "lemma": "exchange",
+      "pos": "verb",
+      "definition": "to give and receive in return (here: write to each other)",
+      "synonyms": [
+        "swapped",
+        "traded",
+        "sent back and forth"
+      ],
+      "de": "austauschen, wechseln"
+    },
+    "eighteenth-century": {
+      "lemma": "eighteenth-century",
+      "pos": "adjective",
+      "definition": "from or relating to the 1700s",
+      "synonyms": [
+        "1700s",
+        "Georgian-era"
+      ],
+      "de": "aus dem 18. Jahrhundert"
+    },
+    "naturalist": {
+      "lemma": "naturalist",
+      "pos": "noun",
+      "definition": "a person who studies plants and animals",
+      "synonyms": [
+        "natural scientist",
+        "botanist",
+        "biologist"
+      ],
+      "de": "der Naturforscher, die Naturforscherin"
+    },
+    "hester": {
+      "lemma": "Hester",
+      "pos": "proper noun",
+      "definition": "first name of Hester Dunmore, a naturalist",
+      "synonyms": [],
+      "de": "Vorname der Naturforscherin Hester Dunmore"
+    },
+    "dunmore": {
+      "lemma": "Dunmore",
+      "pos": "proper noun",
+      "definition": "Hester Dunmore, an eighteenth-century colonial naturalist",
+      "synonyms": [],
+      "de": "fiktive Naturforscherin im 18. Jahrhundert"
+    },
+    "european": {
+      "lemma": "European",
+      "pos": "adjective",
+      "definition": "from or relating to Europe",
+      "synonyms": [
+        "Continental",
+        "Old World"
+      ],
+      "de": "europäisch"
+    },
+    "correspondents": {
+      "lemma": "correspondent",
+      "pos": "noun",
+      "definition": "a person you regularly exchange letters with",
+      "synonyms": [
+        "letter writers",
+        "pen pals",
+        "contacts"
+      ],
+      "de": "der Briefpartner, der Korrespondenzpartner"
+    },
+    "describe": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say or write what something is like",
+      "synonyms": [
+        "depict",
+        "portray",
+        "characterize"
+      ],
+      "de": "beschreiben"
+    },
+    "plants": {
+      "lemma": "plant",
+      "pos": "noun",
+      "definition": "a living thing that grows in the ground, such as a tree or flower",
+      "synonyms": [
+        "flora",
+        "vegetation",
+        "herbs"
+      ],
+      "de": "die Pflanze"
+    },
+    "unknown": {
+      "lemma": "unknown",
+      "pos": "adjective",
+      "definition": "not known or familiar",
+      "synonyms": [
+        "unfamiliar",
+        "undiscovered",
+        "unrecorded"
+      ],
+      "de": "unbekannt"
+    },
+    "scholars": {
+      "lemma": "scholar",
+      "pos": "noun",
+      "definition": "a person who studies a subject in depth, especially at a university",
+      "synonyms": [
+        "academics",
+        "researchers",
+        "experts"
+      ],
+      "de": "der Gelehrte, der Wissenschaftler"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a particular period of time (in \"of her day\": her lifetime)",
+      "synonyms": [
+        "time",
+        "era",
+        "age"
+      ],
+      "de": "die Zeit, die Epoche"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies or writes about the past",
+      "synonyms": [
+        "chroniclers",
+        "scholars of history"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "rare": {
+      "lemma": "rare",
+      "pos": "adjective",
+      "definition": "not often found or seen; unusual and valuable",
+      "synonyms": [
+        "uncommon",
+        "unusual",
+        "exceptional"
+      ],
+      "de": "selten"
+    },
+    "view": {
+      "lemma": "view",
+      "pos": "noun",
+      "definition": "a chance to see or understand something",
+      "synonyms": [
+        "insight",
+        "glimpse",
+        "look"
+      ],
+      "de": "der Einblick, der Blick"
+    },
+    "colonial": {
+      "lemma": "colonial",
+      "pos": "adjective",
+      "definition": "relating to a colony, especially the British colonies in America before independence",
+      "synonyms": [
+        "settler",
+        "pre-independence"
+      ],
+      "de": "kolonial, Kolonial-"
+    },
+    "naturalists": {
+      "lemma": "naturalist",
+      "pos": "noun",
+      "definition": "a person who studies plants and animals",
+      "synonyms": [
+        "natural scientists",
+        "botanists",
+        "biologists"
+      ],
+      "de": "der Naturforscher, die Naturforscherin"
+    },
+    "participated": {
+      "lemma": "participate",
+      "pos": "verb",
+      "definition": "to take part in something",
+      "synonyms": [
+        "took part",
+        "engaged",
+        "joined in"
+      ],
+      "de": "teilnehmen, sich beteiligen"
+    },
+    "transatlantic": {
+      "lemma": "transatlantic",
+      "pos": "adjective",
+      "definition": "crossing the Atlantic Ocean; between Europe and America",
+      "synonyms": [
+        "cross-Atlantic",
+        "intercontinental"
+      ],
+      "de": "transatlantisch"
+    },
+    "scientific": {
+      "lemma": "scientific",
+      "pos": "adjective",
+      "definition": "relating to science",
+      "synonyms": [
+        "scholarly",
+        "research-based",
+        "academic"
+      ],
+      "de": "wissenschaftlich"
+    },
+    "networks": {
+      "lemma": "network",
+      "pos": "noun",
+      "definition": "a group of people who are connected and exchange information",
+      "synonyms": [
+        "webs",
+        "circles",
+        "communities"
+      ],
+      "de": "das Netzwerk"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahlmöglichkeit, die Antwortoption"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of written language",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "complies",
+        "agrees",
+        "fits"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule of correct grammar, usage or punctuation",
+      "synonyms": [
+        "rules",
+        "norms",
+        "standards"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "generally accepted as correct and normal (as in \"Standard English\")",
+      "synonyms": [
+        "accepted",
+        "normal",
+        "established"
+      ],
+      "de": "Standard-, normgerecht"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch, die englische Sprache"
+    },
+    "offers": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to give or provide (singular form, agreeing with \"collection\")",
+      "synonyms": [
+        "provides",
+        "gives",
+        "affords"
+      ],
+      "de": "bieten, liefern"
+    },
+    "offer": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to give or provide (plural form)",
+      "synonyms": [
+        "provide",
+        "give",
+        "afford"
+      ],
+      "de": "bieten, liefern"
+    },
+    "offering": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to give or provide (here in the continuous form \"are offering\")",
+      "synonyms": [
+        "providing",
+        "giving",
+        "affording"
+      ],
+      "de": "bieten, liefern"
+    },
+    "offered": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to give or provide (here in the perfect form \"have offered\")",
+      "synonyms": [
+        "provided",
+        "given",
+        "afforded"
+      ],
+      "de": "bieten, liefern"
+    }
+  }
+}

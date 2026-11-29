@@ -1,0 +1,716 @@
+{
+  "id": "q-edition-counts",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Literary historians often treat the number of editions a nineteenth-century novel went through as a rough measure of its popularity. Examining a London publisher's records for novelist Amelia Wrexham, scholar Joan Iturbe found that Wrexham's The Glass Orchard ran through eleven editions in the decade after its release, far more than any of her other novels did. Iturbe also found that each edition of The Glass Orchard consisted of roughly 250 copies, whereas Wrexham's other novels were typically issued in a single edition of 3,000 copies or more. Thus, ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "relying on a count of editions alone may overstate how widely The Glass Orchard circulated compared with Wrexham's other novels.",
+    "B": "The Glass Orchard was most likely the least commercially successful of all the novels that Wrexham published.",
+    "C": "publishers of the period generally issued smaller editions of novels that they expected to be in strong demand.",
+    "D": "readers' interest in The Glass Orchard must have declined steadily during the decade in which its editions appeared."
+  },
+  "answer": "A",
+  "explanation": "Eleven editions of about 250 copies come to roughly 2,750 copies, fewer than a single typical edition of 3,000 or more of Wrexham's other novels. So the edition count makes The Glass Orchard look far more widespread than the copy numbers do. Choice A draws that cautious conclusion about the measure itself.",
+  "why": {
+    "B": "Overstates. \"Typically\" leaves room for smaller printings of other novels, and copies printed are not the same as copies sold.",
+    "C": "Unsupported. The text gives no reason for the small editions and says nothing about publishers in general.",
+    "D": "Unsupported. Nothing indicates how sales changed over the decade; repeated editions could even suggest continuing demand."
+  },
+  "glossary": {
+    "literary": {
+      "lemma": "literary",
+      "pos": "adjective",
+      "definition": "relating to literature",
+      "synonyms": [
+        "bookish",
+        "scholarly",
+        "of literature"
+      ],
+      "de": "literarisch, Literatur-"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "chronicler",
+        "scholar of history",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "treat": {
+      "lemma": "treat",
+      "pos": "verb",
+      "definition": "to regard or use something in a certain way",
+      "synonyms": [
+        "regard",
+        "consider",
+        "handle"
+      ],
+      "de": "behandeln, betrachten"
+    },
+    "number": {
+      "lemma": "number",
+      "pos": "noun",
+      "definition": "an amount or total",
+      "synonyms": [
+        "count",
+        "total",
+        "quantity"
+      ],
+      "de": "die Anzahl"
+    },
+    "editions": {
+      "lemma": "edition",
+      "pos": "noun",
+      "definition": "all the copies of a book printed at one time",
+      "synonyms": [
+        "printing",
+        "issue",
+        "impression"
+      ],
+      "de": "die Auflage"
+    },
+    "nineteenth-century": {
+      "lemma": "nineteenth-century",
+      "pos": "adjective",
+      "definition": "from the years 1801 to 1900",
+      "synonyms": [
+        "Victorian-era",
+        "eighteen-hundreds"
+      ],
+      "de": "aus dem 19. Jahrhundert"
+    },
+    "novel": {
+      "lemma": "novel",
+      "pos": "noun",
+      "definition": "a long written story about imaginary people and events",
+      "synonyms": [
+        "fiction",
+        "story",
+        "narrative"
+      ],
+      "de": "der Roman"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "definition": "to pass through (go through editions = be printed again and again)",
+      "synonyms": [
+        "passed",
+        "ran",
+        "moved"
+      ],
+      "de": "durchlaufen"
+    },
+    "rough": {
+      "lemma": "rough",
+      "pos": "adjective",
+      "definition": "approximate, not exact",
+      "synonyms": [
+        "approximate",
+        "loose",
+        "crude"
+      ],
+      "de": "grob, ungefähr"
+    },
+    "measure": {
+      "lemma": "measure",
+      "pos": "noun",
+      "definition": "a way of judging or assessing something",
+      "synonyms": [
+        "gauge",
+        "indicator",
+        "yardstick"
+      ],
+      "de": "der Maßstab"
+    },
+    "popularity": {
+      "lemma": "popularity",
+      "pos": "noun",
+      "definition": "the state of being liked by many people",
+      "synonyms": [
+        "appeal",
+        "favor",
+        "acclaim"
+      ],
+      "de": "die Beliebtheit"
+    },
+    "examining": {
+      "lemma": "examine",
+      "pos": "verb",
+      "definition": "to look at something closely",
+      "synonyms": [
+        "studying",
+        "inspecting",
+        "analyzing"
+      ],
+      "de": "untersuchen"
+    },
+    "london": {
+      "lemma": "London",
+      "pos": "proper noun",
+      "definition": "the capital city of England",
+      "synonyms": [],
+      "de": "London"
+    },
+    "publisher": {
+      "lemma": "publisher",
+      "pos": "noun",
+      "definition": "a company or person that prints and sells books",
+      "synonyms": [
+        "press",
+        "publishing house",
+        "printer"
+      ],
+      "de": "der Verlag, der Verleger"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "written information kept as evidence",
+      "synonyms": [
+        "accounts",
+        "files",
+        "documents"
+      ],
+      "de": "die Unterlagen, die Aufzeichnungen"
+    },
+    "novelist": {
+      "lemma": "novelist",
+      "pos": "noun",
+      "definition": "a person who writes novels",
+      "synonyms": [
+        "author",
+        "writer",
+        "fiction writer"
+      ],
+      "de": "der Romanautor, die Romanautorin"
+    },
+    "amelia": {
+      "lemma": "Amelia",
+      "pos": "proper noun",
+      "definition": "first name of Amelia Wrexham, a novelist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Romanautorin"
+    },
+    "wrexham": {
+      "lemma": "Wrexham",
+      "pos": "proper noun",
+      "definition": "surname of Amelia Wrexham, a novelist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Romanautorin"
+    },
+    "scholar": {
+      "lemma": "scholar",
+      "pos": "noun",
+      "definition": "a person who studies a subject in depth",
+      "synonyms": [
+        "academic",
+        "expert",
+        "researcher"
+      ],
+      "de": "der Gelehrte, die Wissenschaftlerin"
+    },
+    "joan": {
+      "lemma": "Joan",
+      "pos": "proper noun",
+      "definition": "first name of Joan Iturbe, a scholar in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Wissenschaftlerin"
+    },
+    "iturbe": {
+      "lemma": "Iturbe",
+      "pos": "proper noun",
+      "definition": "surname of Joan Iturbe, a scholar in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Wissenschaftlerin"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discovered",
+        "determined",
+        "established"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "glass": {
+      "lemma": "glass",
+      "pos": "noun",
+      "definition": "a hard clear material used for windows; part of the title The Glass Orchard",
+      "synonyms": [
+        "crystal",
+        "pane"
+      ],
+      "de": "das Glas"
+    },
+    "orchard": {
+      "lemma": "orchard",
+      "pos": "noun",
+      "definition": "a piece of land where fruit trees are grown",
+      "synonyms": [
+        "fruit garden",
+        "grove",
+        "plantation"
+      ],
+      "de": "der Obstgarten"
+    },
+    "ran": {
+      "lemma": "run",
+      "pos": "verb",
+      "definition": "to go through (run through editions = be printed many times)",
+      "synonyms": [
+        "went",
+        "passed",
+        "continued"
+      ],
+      "de": "durchlaufen"
+    },
+    "eleven": {
+      "lemma": "eleven",
+      "pos": "numeral",
+      "definition": "the number 11",
+      "synonyms": [
+        "11"
+      ],
+      "de": "elf"
+    },
+    "decade": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "decennium"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "release": {
+      "lemma": "release",
+      "pos": "noun",
+      "definition": "the act of making a book available to the public",
+      "synonyms": [
+        "publication",
+        "launch",
+        "appearance"
+      ],
+      "de": "die Veröffentlichung"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a great amount (far more = much more)",
+      "synonyms": [
+        "much",
+        "considerably",
+        "greatly"
+      ],
+      "de": "weit, viel"
+    },
+    "novels": {
+      "lemma": "novel",
+      "pos": "noun",
+      "definition": "a long written story about imaginary people and events",
+      "synonyms": [
+        "fiction",
+        "story",
+        "narrative"
+      ],
+      "de": "der Roman"
+    },
+    "edition": {
+      "lemma": "edition",
+      "pos": "noun",
+      "definition": "all the copies of a book printed at one time",
+      "synonyms": [
+        "printing",
+        "issue",
+        "impression"
+      ],
+      "de": "die Auflage"
+    },
+    "consisted": {
+      "lemma": "consist",
+      "pos": "verb",
+      "definition": "to be made up of something",
+      "synonyms": [
+        "comprised",
+        "was made up",
+        "contained"
+      ],
+      "de": "bestehen (aus)"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "approximately",
+      "synonyms": [
+        "approximately",
+        "about",
+        "around"
+      ],
+      "de": "ungefähr, etwa"
+    },
+    "copies": {
+      "lemma": "copy",
+      "pos": "noun",
+      "definition": "a single printed book of an edition",
+      "synonyms": [
+        "volume",
+        "exemplar",
+        "print"
+      ],
+      "de": "das Exemplar"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand",
+      "synonyms": [
+        "while",
+        "but",
+        "in contrast"
+      ],
+      "de": "während, wohingegen"
+    },
+    "typically": {
+      "lemma": "typically",
+      "pos": "adverb",
+      "definition": "usually; in most cases",
+      "synonyms": [
+        "usually",
+        "normally",
+        "generally"
+      ],
+      "de": "typischerweise, üblicherweise"
+    },
+    "issued": {
+      "lemma": "issue",
+      "pos": "verb",
+      "definition": "to publish or put out something",
+      "synonyms": [
+        "published",
+        "released",
+        "put out"
+      ],
+      "de": "herausgeben, veröffentlichen"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "definition": "only one",
+      "synonyms": [
+        "one",
+        "sole",
+        "solitary"
+      ],
+      "de": "einzig, einzeln"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "selection"
+      ],
+      "de": "die Auswahlmöglichkeit, die Antwortoption"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "sensibly",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "relying": {
+      "lemma": "rely",
+      "pos": "verb",
+      "definition": "to depend on something",
+      "synonyms": [
+        "depending",
+        "counting",
+        "leaning"
+      ],
+      "de": "sich verlassen (auf)"
+    },
+    "count": {
+      "lemma": "count",
+      "pos": "noun",
+      "definition": "the total number reached by counting",
+      "synonyms": [
+        "tally",
+        "total",
+        "number"
+      ],
+      "de": "die Zählung, die Anzahl"
+    },
+    "alone": {
+      "lemma": "alone",
+      "pos": "adverb",
+      "definition": "only; without anything else",
+      "synonyms": [
+        "only",
+        "solely",
+        "by itself"
+      ],
+      "de": "allein"
+    },
+    "overstate": {
+      "lemma": "overstate",
+      "pos": "verb",
+      "definition": "to make something seem larger or more important than it is",
+      "synonyms": [
+        "exaggerate",
+        "inflate",
+        "overplay"
+      ],
+      "de": "übertreiben, überbewerten"
+    },
+    "widely": {
+      "lemma": "widely",
+      "pos": "adverb",
+      "definition": "over a large area or among many people",
+      "synonyms": [
+        "broadly",
+        "extensively",
+        "far"
+      ],
+      "de": "weit, weithin"
+    },
+    "circulated": {
+      "lemma": "circulate",
+      "pos": "verb",
+      "definition": "to pass from person to person",
+      "synonyms": [
+        "spread",
+        "went around",
+        "was distributed"
+      ],
+      "de": "zirkulieren, sich verbreiten"
+    },
+    "compared": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to look at things to see how they are alike or different (compared with = in relation to)",
+      "synonyms": [
+        "measured against",
+        "set beside",
+        "contrasted"
+      ],
+      "de": "vergleichen"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably (most likely = most probably)",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "commercially": {
+      "lemma": "commercially",
+      "pos": "adverb",
+      "definition": "in terms of sales and money",
+      "synonyms": [
+        "financially",
+        "economically",
+        "in sales"
+      ],
+      "de": "kommerziell, geschäftlich"
+    },
+    "successful": {
+      "lemma": "successful",
+      "pos": "adjective",
+      "definition": "achieving the desired result, such as good sales",
+      "synonyms": [
+        "profitable",
+        "prosperous",
+        "thriving"
+      ],
+      "de": "erfolgreich"
+    },
+    "published": {
+      "lemma": "publish",
+      "pos": "verb",
+      "definition": "to produce and sell a book for the public",
+      "synonyms": [
+        "issued",
+        "released",
+        "brought out"
+      ],
+      "de": "veröffentlichen"
+    },
+    "publishers": {
+      "lemma": "publisher",
+      "pos": "noun",
+      "definition": "a company or person that prints and sells books",
+      "synonyms": [
+        "press",
+        "publishing house",
+        "printer"
+      ],
+      "de": "der Verlag, der Verleger"
+    },
+    "period": {
+      "lemma": "period",
+      "pos": "noun",
+      "definition": "a length of time in history",
+      "synonyms": [
+        "era",
+        "age",
+        "time"
+      ],
+      "de": "der Zeitraum, die Epoche"
+    },
+    "generally": {
+      "lemma": "generally",
+      "pos": "adverb",
+      "definition": "usually; in most cases",
+      "synonyms": [
+        "usually",
+        "as a rule",
+        "mostly"
+      ],
+      "de": "im Allgemeinen"
+    },
+    "smaller": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size (smaller = less large)",
+      "synonyms": [
+        "lesser",
+        "more limited",
+        "reduced"
+      ],
+      "de": "kleiner"
+    },
+    "expected": {
+      "lemma": "expect",
+      "pos": "verb",
+      "definition": "to think that something will happen",
+      "synonyms": [
+        "anticipated",
+        "predicted",
+        "foresaw"
+      ],
+      "de": "erwarten"
+    },
+    "strong": {
+      "lemma": "strong",
+      "pos": "adjective",
+      "definition": "great in amount or intensity",
+      "synonyms": [
+        "high",
+        "great",
+        "keen"
+      ],
+      "de": "stark, hoch"
+    },
+    "demand": {
+      "lemma": "demand",
+      "pos": "noun",
+      "definition": "the desire of buyers for a product",
+      "synonyms": [
+        "market",
+        "call",
+        "appetite"
+      ],
+      "de": "die Nachfrage"
+    },
+    "readers": {
+      "lemma": "reader",
+      "pos": "noun",
+      "definition": "a person who reads",
+      "synonyms": [
+        "audience",
+        "public",
+        "book buyers"
+      ],
+      "de": "der Leser, die Leserin"
+    },
+    "interest": {
+      "lemma": "interest",
+      "pos": "noun",
+      "definition": "the feeling of wanting to know about or enjoy something",
+      "synonyms": [
+        "curiosity",
+        "enthusiasm",
+        "attention"
+      ],
+      "de": "das Interesse"
+    },
+    "declined": {
+      "lemma": "decline",
+      "pos": "verb",
+      "definition": "to become smaller or weaker",
+      "synonyms": [
+        "dropped",
+        "fell",
+        "waned"
+      ],
+      "de": "abnehmen, sinken"
+    },
+    "steadily": {
+      "lemma": "steadily",
+      "pos": "adverb",
+      "definition": "gradually and continuously",
+      "synonyms": [
+        "continuously",
+        "gradually",
+        "constantly"
+      ],
+      "de": "stetig"
+    },
+    "appeared": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to be published or become available",
+      "synonyms": [
+        "came out",
+        "were published",
+        "emerged"
+      ],
+      "de": "erscheinen"
+    }
+  }
+}

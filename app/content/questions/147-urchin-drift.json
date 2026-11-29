@@ -1,0 +1,957 @@
+{
+  "id": "q-urchin-drift",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "blocks": [
+    {
+      "text": "Along many rocky coasts, kelp forests have given way to urchin barrens, stretches of bare rock where sea urchins have grazed away almost all the kelp. The usual explanation is that barrens form when the urchins' predators decline and urchin numbers climb. Marine ecologist Paulo Mendes argues that numbers alone are not the main trigger. Urchins in healthy forests, he notes, mostly hide in crevices and feed on pieces of kelp that break off and drift to the seafloor; in his view, barrens form chiefly when this supply of drifting kelp falls and hungry urchins leave their shelters to attack the living plants."
+    }
+  ],
+  "question": "Which finding, if true, would most directly support Mendes's argument?",
+  "choices": {
+    "A": "Urchin densities in barrens are often ten times as high as the urchin densities recorded in neighboring kelp forests along the same coast.",
+    "B": "Barrens have repeatedly formed at sites where urchin numbers had not risen, in years when storms or warm water reduced the drift kelp reaching the seafloor.",
+    "C": "Following the loss of a major urchin predator, the sunflower sea star, urchin populations along several coasts increased sharply within a few years.",
+    "D": "At sites with similar urchin densities, urchins living in barrens were smaller and had less stored energy than urchins living in kelp forests."
+  },
+  "answer": "B",
+  "explanation": "Mendes says a fall in drift kelp, not a rise in urchin numbers, is the main trigger. Barrens forming where numbers stayed flat but drift kelp dropped is exactly the pattern his account predicts and the usual account cannot explain.",
+  "why": {
+    "A": "Consistent with the usual explanation. High densities in barrens are what a numbers-based account predicts, and they do not show what caused the barrens.",
+    "C": "Supports the explanation Mendes rejects: predators decline and urchin numbers climb.",
+    "D": "Despite comparing like with like, it describes a consequence of life in a barren, poor feeding, not what triggers barrens to form."
+  },
+  "glossary": {
+    "rocky": {
+      "lemma": "rocky",
+      "pos": "adjective",
+      "definition": "made of or covered with rocks",
+      "synonyms": [
+        "stony",
+        "rugged",
+        "craggy"
+      ],
+      "de": "felsig, steinig"
+    },
+    "coasts": {
+      "lemma": "coast",
+      "pos": "noun",
+      "definition": "the land beside the sea",
+      "synonyms": [
+        "shore",
+        "coastline",
+        "seaboard"
+      ],
+      "de": "die Küste"
+    },
+    "kelp": {
+      "lemma": "kelp",
+      "pos": "noun",
+      "definition": "a large brown seaweed that grows in underwater forests",
+      "synonyms": [
+        "seaweed",
+        "algae"
+      ],
+      "de": "der Seetang, der Kelp"
+    },
+    "forests": {
+      "lemma": "forest",
+      "pos": "noun",
+      "definition": "a large area densely covered with trees or, under water, with kelp",
+      "synonyms": [
+        "woods",
+        "woodland",
+        "stand"
+      ],
+      "de": "der Wald"
+    },
+    "given": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "'give way to': to be replaced by",
+      "synonyms": [
+        "yielded",
+        "ceded",
+        "surrendered"
+      ],
+      "de": "weichen ('Platz machen für')"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "'give way to': to be replaced by",
+      "synonyms": [
+        "place",
+        "room"
+      ],
+      "de": "der Weg ('Platz machen')"
+    },
+    "urchin": {
+      "lemma": "urchin",
+      "pos": "noun",
+      "definition": "a small sea animal with a round spiny shell (sea urchin); used before a noun",
+      "synonyms": [
+        "sea urchin",
+        "echinoid"
+      ],
+      "de": "der Seeigel, Seeigel-"
+    },
+    "barrens": {
+      "lemma": "barren",
+      "pos": "noun",
+      "definition": "an area where almost nothing grows ('urchin barrens' = seafloor stripped bare by urchins)",
+      "synonyms": [
+        "wasteland",
+        "desert",
+        "bare ground"
+      ],
+      "de": "die Ödfläche, die Kahlfläche"
+    },
+    "stretches": {
+      "lemma": "stretch",
+      "pos": "noun",
+      "definition": "a continuous area of land or sea",
+      "synonyms": [
+        "expanse",
+        "tract",
+        "area",
+        "extent"
+      ],
+      "de": "die Strecke, der Abschnitt"
+    },
+    "bare": {
+      "lemma": "bare",
+      "pos": "adjective",
+      "definition": "not covered by plants or anything else",
+      "synonyms": [
+        "naked",
+        "exposed",
+        "denuded"
+      ],
+      "de": "kahl, nackt"
+    },
+    "rock": {
+      "lemma": "rock",
+      "pos": "noun",
+      "definition": "the hard mineral material that forms part of the earth's surface",
+      "synonyms": [
+        "stone",
+        "bedrock"
+      ],
+      "de": "der Fels, das Gestein"
+    },
+    "sea": {
+      "lemma": "sea",
+      "pos": "noun",
+      "definition": "the salt water that covers most of the earth",
+      "synonyms": [
+        "ocean",
+        "the deep"
+      ],
+      "de": "das Meer, die See"
+    },
+    "urchins": {
+      "lemma": "urchin",
+      "pos": "noun",
+      "definition": "a small sea animal with a round spiny shell (sea urchin)",
+      "synonyms": [
+        "sea urchin",
+        "echinoid"
+      ],
+      "de": "der Seeigel"
+    },
+    "grazed": {
+      "lemma": "graze",
+      "pos": "verb",
+      "definition": "to feed on small organisms or plants ('grazed upon' = fed on)",
+      "synonyms": [
+        "eaten",
+        "fed on",
+        "nibbled"
+      ],
+      "de": "abweiden, fressen"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "definition": "at a distance from a place",
+      "synonyms": [
+        "distant",
+        "off",
+        "removed"
+      ],
+      "de": "entfernt, weg"
+    },
+    "usual": {
+      "lemma": "usual",
+      "pos": "adjective",
+      "definition": "normal; happening most often",
+      "synonyms": [
+        "normal",
+        "typical",
+        "ordinary"
+      ],
+      "de": "üblich, gewöhnlich"
+    },
+    "explanation": {
+      "lemma": "explanation",
+      "pos": "noun",
+      "definition": "a reason or account that makes something clear",
+      "synonyms": [
+        "account",
+        "reason",
+        "interpretation"
+      ],
+      "de": "die Erklärung"
+    },
+    "form": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come into being",
+      "synonyms": [
+        "develop",
+        "arise",
+        "appear"
+      ],
+      "de": "entstehen"
+    },
+    "predators": {
+      "lemma": "predator",
+      "pos": "noun",
+      "definition": "an animal that hunts and eats other animals",
+      "synonyms": [
+        "hunter",
+        "killer",
+        "carnivore"
+      ],
+      "de": "der Fressfeind, das Raubtier"
+    },
+    "decline": {
+      "lemma": "decline",
+      "pos": "noun",
+      "definition": "a decrease in amount or quality",
+      "synonyms": [
+        "decrease",
+        "drop",
+        "fall"
+      ],
+      "de": "der Rückgang"
+    },
+    "numbers": {
+      "lemma": "number",
+      "pos": "noun",
+      "definition": "the total count of animals in a group; population",
+      "synonyms": [
+        "population",
+        "count",
+        "total"
+      ],
+      "de": "die Anzahl, der Bestand"
+    },
+    "climb": {
+      "lemma": "climb",
+      "pos": "verb",
+      "definition": "to increase",
+      "synonyms": [
+        "rise",
+        "grow",
+        "mount"
+      ],
+      "de": "steigen"
+    },
+    "marine": {
+      "lemma": "marine",
+      "pos": "adjective",
+      "definition": "relating to the sea",
+      "synonyms": [
+        "sea",
+        "ocean",
+        "oceanic"
+      ],
+      "de": "Meeres-, marin"
+    },
+    "ecologist": {
+      "lemma": "ecologist",
+      "pos": "noun",
+      "definition": "a scientist who studies how living things relate to each other and their environment",
+      "synonyms": [
+        "environmental scientist",
+        "biologist",
+        "naturalist"
+      ],
+      "de": "der Ökologe, die Ökologin"
+    },
+    "paulo": {
+      "lemma": "Paulo",
+      "pos": "proper noun",
+      "definition": "first name of Paulo Mendes, a marine ecologist in the text",
+      "synonyms": [],
+      "de": "Paulo (Vorname)"
+    },
+    "mendes": {
+      "lemma": "Mendes",
+      "pos": "proper noun",
+      "definition": "surname of Paulo Mendes, a marine ecologist in the text",
+      "synonyms": [],
+      "de": "Mendes (Nachname)"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "alone": {
+      "lemma": "alone",
+      "pos": "adverb",
+      "definition": "only; without anything else",
+      "synonyms": [
+        "only",
+        "solely",
+        "by itself"
+      ],
+      "de": "allein"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "trigger": {
+      "lemma": "trigger",
+      "pos": "verb",
+      "definition": "to cause something to start",
+      "synonyms": [
+        "activate",
+        "set off",
+        "start"
+      ],
+      "de": "auslösen"
+    },
+    "healthy": {
+      "lemma": "healthy",
+      "pos": "adjective",
+      "definition": "in good condition; not damaged",
+      "synonyms": [
+        "thriving",
+        "flourishing",
+        "intact"
+      ],
+      "de": "gesund, intakt"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to mention or point out",
+      "synonyms": [
+        "observe",
+        "remark",
+        "point out"
+      ],
+      "de": "bemerken, feststellen"
+    },
+    "mostly": {
+      "lemma": "mostly",
+      "pos": "adverb",
+      "definition": "mainly; most of the time",
+      "synonyms": [
+        "mainly",
+        "largely",
+        "chiefly"
+      ],
+      "de": "hauptsächlich, meist"
+    },
+    "hide": {
+      "lemma": "hide",
+      "pos": "verb",
+      "definition": "to stay out of sight",
+      "synonyms": [
+        "shelter",
+        "take cover",
+        "lurk"
+      ],
+      "de": "sich verstecken"
+    },
+    "crevices": {
+      "lemma": "crevice",
+      "pos": "noun",
+      "definition": "a narrow opening or crack in rock",
+      "synonyms": [
+        "crack",
+        "cleft",
+        "fissure",
+        "nook"
+      ],
+      "de": "die Spalte, die Felsritze"
+    },
+    "feed": {
+      "lemma": "feed",
+      "pos": "verb",
+      "definition": "(of an animal) to eat",
+      "synonyms": [
+        "eat",
+        "graze",
+        "dine"
+      ],
+      "de": "fressen, sich ernähren"
+    },
+    "pieces": {
+      "lemma": "piece",
+      "pos": "noun",
+      "definition": "a part of something that has been broken off",
+      "synonyms": [
+        "fragment",
+        "bit",
+        "chunk"
+      ],
+      "de": "das Stück"
+    },
+    "break": {
+      "lemma": "break",
+      "pos": "verb",
+      "definition": "to split into pieces",
+      "synonyms": [
+        "shatter",
+        "fracture",
+        "smash"
+      ],
+      "de": "zerbrechen"
+    },
+    "drift": {
+      "lemma": "drift",
+      "pos": "noun",
+      "definition": "material carried loose by currents; used before a noun ('drift kelp')",
+      "synonyms": [
+        "floating",
+        "loose",
+        "detached"
+      ],
+      "de": "das Treibgut, Treib-"
+    },
+    "seafloor": {
+      "lemma": "seafloor",
+      "pos": "noun",
+      "definition": "the ground at the bottom of the sea",
+      "synonyms": [
+        "ocean floor",
+        "seabed",
+        "sea bottom"
+      ],
+      "de": "der Meeresboden"
+    },
+    "view": {
+      "lemma": "view",
+      "pos": "noun",
+      "definition": "an opinion or way of thinking about something",
+      "synonyms": [
+        "opinion",
+        "position",
+        "belief",
+        "perspective"
+      ],
+      "de": "die Ansicht, die Auffassung"
+    },
+    "chiefly": {
+      "lemma": "chiefly",
+      "pos": "adverb",
+      "definition": "mainly; mostly",
+      "synonyms": [
+        "mainly",
+        "primarily",
+        "principally"
+      ],
+      "de": "hauptsächlich, vor allem"
+    },
+    "supply": {
+      "lemma": "supply",
+      "pos": "noun",
+      "definition": "an amount of something provided for use",
+      "synonyms": [
+        "provision",
+        "stock",
+        "flow"
+      ],
+      "de": "die Versorgung"
+    },
+    "drifting": {
+      "lemma": "drift",
+      "pos": "verb",
+      "definition": "to be carried along slowly by water or air",
+      "synonyms": [
+        "floating",
+        "wafting",
+        "coasting"
+      ],
+      "de": "treiben"
+    },
+    "falls": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become less in amount",
+      "synonyms": [
+        "drops",
+        "declines",
+        "decreases"
+      ],
+      "de": "sinken, zurückgehen"
+    },
+    "hungry": {
+      "lemma": "hungry",
+      "pos": "adjective",
+      "definition": "needing or wanting food",
+      "synonyms": [
+        "starving",
+        "famished",
+        "ravenous"
+      ],
+      "de": "hungrig"
+    },
+    "leave": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to go away from a place or position",
+      "synonyms": [
+        "quit",
+        "depart",
+        "exit"
+      ],
+      "de": "verlassen"
+    },
+    "shelters": {
+      "lemma": "shelter",
+      "pos": "noun",
+      "definition": "a place that gives protection",
+      "synonyms": [
+        "refuge",
+        "hiding place",
+        "cover"
+      ],
+      "de": "der Unterschlupf"
+    },
+    "attack": {
+      "lemma": "attack",
+      "pos": "verb",
+      "definition": "to begin to eat or damage something",
+      "synonyms": [
+        "assail",
+        "set upon",
+        "consume"
+      ],
+      "de": "angreifen, befallen"
+    },
+    "living": {
+      "lemma": "living",
+      "pos": "adjective",
+      "definition": "alive",
+      "synonyms": [
+        "live",
+        "growing",
+        "standing"
+      ],
+      "de": "lebend"
+    },
+    "plants": {
+      "lemma": "plant",
+      "pos": "noun",
+      "definition": "a living thing that grows in the ground, such as a flower or tree",
+      "synonyms": [
+        "flora",
+        "vegetation",
+        "herb"
+      ],
+      "de": "die Pflanze"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "discovery",
+        "result",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "definition": "in accordance with fact; correct",
+      "synonyms": [
+        "accurate",
+        "correct",
+        "factual"
+      ],
+      "de": "wahr, zutreffend"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "in a clear, immediate way, without anything in between",
+      "synonyms": [
+        "straightforwardly",
+        "immediately",
+        "plainly"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to agree with and argue in favor of something",
+      "synonyms": [
+        "back",
+        "endorse",
+        "agree with"
+      ],
+      "de": "unterstützen, befürworten"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim and the reasons given for believing it",
+      "synonyms": [
+        "case",
+        "claim",
+        "reasoning",
+        "thesis"
+      ],
+      "de": "das Argument, die These"
+    },
+    "densities": {
+      "lemma": "density",
+      "pos": "noun",
+      "definition": "the number of animals in a given area",
+      "synonyms": [
+        "concentration",
+        "abundance",
+        "crowding"
+      ],
+      "de": "die Dichte"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "used after a number to show how much bigger one amount is than another (\"three times as many\")",
+      "synonyms": [
+        "-fold",
+        "multiple"
+      ],
+      "de": "-mal (z. B. dreimal so viele)"
+    },
+    "high": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater than normal in level",
+      "synonyms": [
+        "elevated",
+        "raised",
+        "abundant"
+      ],
+      "de": "hoch"
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "written down so that it can be kept",
+      "synonyms": [
+        "documented",
+        "written down",
+        "noted"
+      ],
+      "de": "aufgezeichnet, festgehalten"
+    },
+    "neighboring": {
+      "lemma": "neighboring",
+      "pos": "adjective",
+      "definition": "nearby; next to another place",
+      "synonyms": [
+        "nearby",
+        "adjacent",
+        "adjoining"
+      ],
+      "de": "benachbart"
+    },
+    "coast": {
+      "lemma": "coast",
+      "pos": "noun",
+      "definition": "the land beside the sea",
+      "synonyms": [
+        "shore",
+        "coastline",
+        "seaboard"
+      ],
+      "de": "die Küste"
+    },
+    "repeatedly": {
+      "lemma": "repeatedly",
+      "pos": "adverb",
+      "definition": "many times",
+      "synonyms": [
+        "again and again",
+        "often",
+        "frequently"
+      ],
+      "de": "wiederholt, immer wieder"
+    },
+    "formed": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come into existence",
+      "synonyms": [
+        "develop",
+        "originate",
+        "arise"
+      ],
+      "de": "entstehen"
+    },
+    "sites": {
+      "lemma": "site",
+      "pos": "noun",
+      "definition": "a place used for a particular purpose",
+      "synonyms": [
+        "place",
+        "spot",
+        "location"
+      ],
+      "de": "die Stätte, der Ort"
+    },
+    "risen": {
+      "lemma": "rise",
+      "pos": "verb",
+      "definition": "to increase",
+      "synonyms": [
+        "increased",
+        "climbed",
+        "grown"
+      ],
+      "de": "steigen"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "storms": {
+      "lemma": "storm",
+      "pos": "noun",
+      "definition": "very bad weather with strong winds and rough seas",
+      "synonyms": [
+        "gale",
+        "tempest",
+        "squall"
+      ],
+      "de": "der Sturm"
+    },
+    "warm": {
+      "lemma": "warm",
+      "pos": "adjective",
+      "definition": "fairly hot",
+      "synonyms": [
+        "hot",
+        "heated",
+        "tepid"
+      ],
+      "de": "warm"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid in seas, rivers and living bodies",
+      "synonyms": [
+        "H2O",
+        "liquid",
+        "fluid"
+      ],
+      "de": "das Wasser"
+    },
+    "reduced": {
+      "lemma": "reduce",
+      "pos": "verb",
+      "definition": "to make something smaller in amount or degree",
+      "synonyms": [
+        "decrease",
+        "lessen",
+        "diminish"
+      ],
+      "de": "verringern, reduzieren"
+    },
+    "reaching": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at a place",
+      "synonyms": [
+        "getting to",
+        "arriving at",
+        "attaining"
+      ],
+      "de": "erreichen"
+    },
+    "following": {
+      "lemma": "following",
+      "pos": "preposition",
+      "definition": "after; as a result of",
+      "synonyms": [
+        "after",
+        "subsequent to",
+        "in the wake of"
+      ],
+      "de": "nach, infolge"
+    },
+    "loss": {
+      "lemma": "loss",
+      "pos": "noun",
+      "definition": "the state of no longer having something valuable",
+      "synonyms": [
+        "deprivation",
+        "damage",
+        "forfeiture"
+      ],
+      "de": "der Verlust"
+    },
+    "major": {
+      "lemma": "major",
+      "pos": "adjective",
+      "definition": "very important; large",
+      "synonyms": [
+        "leading",
+        "chief",
+        "principal"
+      ],
+      "de": "bedeutend, wichtig"
+    },
+    "predator": {
+      "lemma": "predator",
+      "pos": "noun",
+      "definition": "an animal that hunts and eats other animals",
+      "synonyms": [
+        "hunter",
+        "carnivore",
+        "killer"
+      ],
+      "de": "das Raubtier, der Fressfeind"
+    },
+    "sunflower": {
+      "lemma": "sunflower",
+      "pos": "noun",
+      "definition": "a tall plant with a large yellow flower; 'sunflower sea star' is a large sea star with many arms",
+      "synonyms": [
+        "helianthus"
+      ],
+      "de": "die Sonnenblume ('Sonnenblumen-Seestern')"
+    },
+    "star": {
+      "lemma": "star",
+      "pos": "noun",
+      "definition": "'sea star': a starfish, a sea animal with arms that spread from a center",
+      "synonyms": [
+        "starfish",
+        "asteroid"
+      ],
+      "de": "der Stern ('Seestern')"
+    },
+    "populations": {
+      "lemma": "population",
+      "pos": "noun",
+      "definition": "all the people of a particular type living in a place",
+      "synonyms": [
+        "community",
+        "inhabitants",
+        "group"
+      ],
+      "de": "die Bevölkerung"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "increased": {
+      "lemma": "increase",
+      "pos": "verb",
+      "definition": "to make or become larger in amount",
+      "synonyms": [
+        "raise",
+        "boost",
+        "grow"
+      ],
+      "de": "erhöhen, steigern"
+    },
+    "sharply": {
+      "lemma": "sharply",
+      "pos": "adverb",
+      "definition": "suddenly and by a large amount",
+      "synonyms": [
+        "steeply",
+        "dramatically",
+        "abruptly"
+      ],
+      "de": "stark, steil"
+    },
+    "similar": {
+      "lemma": "similar",
+      "pos": "adjective",
+      "definition": "almost the same but not exactly",
+      "synonyms": [
+        "alike",
+        "comparable",
+        "close"
+      ],
+      "de": "ähnlich"
+    },
+    "smaller": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "less in size or amount",
+      "synonyms": [
+        "lesser",
+        "little",
+        "minor"
+      ],
+      "de": "klein (kleiner)"
+    },
+    "stored": {
+      "lemma": "store",
+      "pos": "verb",
+      "definition": "to hold or keep something",
+      "synonyms": [
+        "held",
+        "kept",
+        "contained"
+      ],
+      "de": "speichern"
+    },
+    "energy": {
+      "lemma": "energy",
+      "pos": "noun",
+      "definition": "the power stored in the body and used for activity and growth",
+      "synonyms": [
+        "reserves",
+        "fuel",
+        "vigor"
+      ],
+      "de": "die Energie"
+    }
+  }
+}

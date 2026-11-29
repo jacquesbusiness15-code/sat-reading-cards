@@ -1,0 +1,898 @@
+{
+  "id": "q-printing-cities",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "blocks": [
+    {
+      "label": "Text 1",
+      "text": "In a widely cited analysis, economist Hal Brenner found that European cities that adopted the printing press before 1500 grew substantially faster over the following century than otherwise comparable cities that did not. Brenner attributes the difference to printing itself, arguing that printed manuals on arithmetic and bookkeeping spread commercial skills among urban merchants."
+    },
+    {
+      "label": "Text 2",
+      "text": "Early printers, historian Ana Ferrer observes, did not set up shop at random. Because they needed large sums to buy type and paper and a ready market for their output, they tended to settle in cities that were already flourishing trading hubs with expanding populations of literate merchants."
+    }
+  ],
+  "question": "Based on the texts, how would Ferrer (Text 2) most likely respond to Brenner's explanation (Text 1)?",
+  "choices": {
+    "A": "She would argue that printed manuals on bookkeeping were less widely read than Brenner assumes.",
+    "B": "She would caution that the faster growth of early-adopting cities might partly reflect advantages those cities already had before printing arrived.",
+    "C": "She would reject Brenner's finding that cities adopting the press before 1500 grew faster than other cities did.",
+    "D": "She would support Brenner's view, noting that literate merchants were the chief buyers of printed manuals."
+  },
+  "answer": "B",
+  "explanation": "Brenner credits printing with the faster growth. Ferrer points out that printers chose cities that were already flourishing and growing. That suggests a selection effect: some of the later growth could come from conditions that existed before printing.",
+  "why": {
+    "A": "Unsupported. Ferrer says nothing about how widely the manuals were read.",
+    "C": "Attacks the wrong target. Ferrer questions what caused the growth gap, not whether it existed.",
+    "D": "Half right. Ferrer mentions literate merchants, but as a reason printers chose already-prosperous cities. That undercuts Brenner's causal claim rather than supporting it."
+  },
+  "glossary": {
+    "widely": {
+      "lemma": "widely",
+      "pos": "adverb",
+      "definition": "by many people; over a large area",
+      "synonyms": [
+        "broadly",
+        "extensively",
+        "commonly"
+      ],
+      "de": "weithin, vielfach"
+    },
+    "cited": {
+      "lemma": "cited",
+      "pos": "adjective",
+      "definition": "mentioned or quoted as an authority or example",
+      "synonyms": [
+        "quoted",
+        "referenced",
+        "mentioned"
+      ],
+      "de": "zitiert"
+    },
+    "analysis": {
+      "lemma": "analysis",
+      "pos": "noun",
+      "definition": "a detailed study of something to understand it",
+      "synonyms": [
+        "study",
+        "examination",
+        "investigation"
+      ],
+      "de": "die Analyse, die Untersuchung"
+    },
+    "economist": {
+      "lemma": "economist",
+      "pos": "noun",
+      "definition": "an expert who studies how money, trade and industry work",
+      "synonyms": [
+        "economic scholar",
+        "financial analyst"
+      ],
+      "de": "der Ökonom, die Ökonomin"
+    },
+    "hal": {
+      "lemma": "Hal",
+      "pos": "proper noun",
+      "definition": "first name of Hal Brenner, an economist mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Ökonomen"
+    },
+    "brenner": {
+      "lemma": "Brenner",
+      "pos": "proper noun",
+      "definition": "surname of Hal Brenner, an economist mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Ökonomen"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "european": {
+      "lemma": "European",
+      "pos": "adjective",
+      "definition": "from or relating to Europe",
+      "synonyms": [
+        "Continental",
+        "Western"
+      ],
+      "de": "europäisch"
+    },
+    "cities": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large and important town",
+      "synonyms": [
+        "town",
+        "metropolis",
+        "municipality"
+      ],
+      "de": "die Stadt"
+    },
+    "adopted": {
+      "lemma": "adopt",
+      "pos": "verb",
+      "definition": "to start using a new method or technology",
+      "synonyms": [
+        "take up",
+        "embrace",
+        "introduce"
+      ],
+      "de": "übernehmen, einführen"
+    },
+    "printing": {
+      "lemma": "printing",
+      "pos": "noun",
+      "definition": "the process of producing books and papers with a machine; 'printing press' is that machine",
+      "synonyms": [
+        "typography",
+        "publishing"
+      ],
+      "de": "der Buchdruck, das Drucken"
+    },
+    "press": {
+      "lemma": "press",
+      "pos": "noun",
+      "definition": "a machine for printing (printing press)",
+      "synonyms": [
+        "printing press",
+        "printing machine"
+      ],
+      "de": "die Druckerpresse"
+    },
+    "grew": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to become larger in size or population",
+      "synonyms": [
+        "expand",
+        "increase",
+        "develop"
+      ],
+      "de": "wachsen"
+    },
+    "substantially": {
+      "lemma": "substantially",
+      "pos": "adverb",
+      "definition": "by a large amount",
+      "synonyms": [
+        "considerably",
+        "significantly",
+        "greatly"
+      ],
+      "de": "erheblich, wesentlich"
+    },
+    "faster": {
+      "lemma": "fast",
+      "pos": "adverb",
+      "definition": "quickly (faster = more quickly)",
+      "synonyms": [
+        "quickly",
+        "rapidly",
+        "swiftly"
+      ],
+      "de": "schnell (schneller)"
+    },
+    "following": {
+      "lemma": "following",
+      "pos": "adjective",
+      "definition": "coming next in time",
+      "synonyms": [
+        "next",
+        "subsequent",
+        "succeeding"
+      ],
+      "de": "folgend, nachfolgend"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "era"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "otherwise": {
+      "lemma": "otherwise",
+      "pos": "adverb",
+      "definition": "in other ways or respects",
+      "synonyms": [
+        "in other respects",
+        "apart from that",
+        "else"
+      ],
+      "de": "ansonsten, im Übrigen"
+    },
+    "comparable": {
+      "lemma": "comparable",
+      "pos": "adjective",
+      "definition": "similar enough to be compared",
+      "synonyms": [
+        "similar",
+        "equivalent",
+        "alike"
+      ],
+      "de": "vergleichbar"
+    },
+    "attributes": {
+      "lemma": "attribute",
+      "pos": "verb",
+      "definition": "to say that something is caused by a particular thing (attribute X to Y)",
+      "synonyms": [
+        "ascribe",
+        "credit",
+        "assign"
+      ],
+      "de": "zuschreiben"
+    },
+    "difference": {
+      "lemma": "difference",
+      "pos": "noun",
+      "definition": "the way in which two things are not the same",
+      "synonyms": [
+        "gap",
+        "disparity",
+        "contrast"
+      ],
+      "de": "der Unterschied"
+    },
+    "arguing": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "argue": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "printed": {
+      "lemma": "printed",
+      "pos": "adjective",
+      "definition": "produced by a printing machine",
+      "synonyms": [
+        "published",
+        "typeset"
+      ],
+      "de": "gedruckt"
+    },
+    "manuals": {
+      "lemma": "manual",
+      "pos": "noun",
+      "definition": "a book that gives instructions or teaches a skill",
+      "synonyms": [
+        "handbook",
+        "guide",
+        "textbook"
+      ],
+      "de": "das Handbuch, die Anleitung"
+    },
+    "arithmetic": {
+      "lemma": "arithmetic",
+      "pos": "noun",
+      "definition": "basic calculation with numbers",
+      "synonyms": [
+        "calculation",
+        "math",
+        "reckoning"
+      ],
+      "de": "die Arithmetik, das Rechnen"
+    },
+    "bookkeeping": {
+      "lemma": "bookkeeping",
+      "pos": "noun",
+      "definition": "the work of keeping records of a business's money",
+      "synonyms": [
+        "accounting",
+        "accountancy",
+        "record-keeping"
+      ],
+      "de": "die Buchhaltung, die Buchführung"
+    },
+    "spread": {
+      "lemma": "spread",
+      "pos": "verb",
+      "definition": "to make something reach more people or places",
+      "synonyms": [
+        "disseminate",
+        "distribute",
+        "circulate"
+      ],
+      "de": "verbreiten"
+    },
+    "commercial": {
+      "lemma": "commercial",
+      "pos": "adjective",
+      "definition": "relating to trade and business",
+      "synonyms": [
+        "business",
+        "trade",
+        "mercantile"
+      ],
+      "de": "kaufmännisch, geschäftlich"
+    },
+    "skills": {
+      "lemma": "skill",
+      "pos": "noun",
+      "definition": "the ability to do something well",
+      "synonyms": [
+        "ability",
+        "know-how",
+        "expertise"
+      ],
+      "de": "die Fähigkeit, die Fertigkeit"
+    },
+    "urban": {
+      "lemma": "urban",
+      "pos": "adjective",
+      "definition": "relating to a city or town",
+      "synonyms": [
+        "city",
+        "municipal",
+        "metropolitan"
+      ],
+      "de": "städtisch"
+    },
+    "merchants": {
+      "lemma": "merchant",
+      "pos": "noun",
+      "definition": "a person who buys and sells goods as a business",
+      "synonyms": [
+        "trader",
+        "dealer",
+        "businessman"
+      ],
+      "de": "der Kaufmann, der Händler"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "happening near the beginning of a period or development",
+      "synonyms": [
+        "first",
+        "initial",
+        "pioneering"
+      ],
+      "de": "früh"
+    },
+    "printers": {
+      "lemma": "printer",
+      "pos": "noun",
+      "definition": "a person whose business is printing books and papers",
+      "synonyms": [
+        "typographer",
+        "publisher"
+      ],
+      "de": "der Drucker, der Buchdrucker"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "ana": {
+      "lemma": "Ana",
+      "pos": "proper noun",
+      "definition": "first name of Ana Ferrer, a historian mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Historikerin"
+    },
+    "ferrer": {
+      "lemma": "Ferrer",
+      "pos": "proper noun",
+      "definition": "surname of Ana Ferrer, a historian mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Historikerin"
+    },
+    "observes": {
+      "lemma": "observe",
+      "pos": "verb",
+      "definition": "to make a remark or point out",
+      "synonyms": [
+        "remark",
+        "note",
+        "point out"
+      ],
+      "de": "bemerken, feststellen"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "verb",
+      "definition": "to start a business (set up shop)",
+      "synonyms": [
+        "establish",
+        "start",
+        "open"
+      ],
+      "de": "(ein Geschäft) eröffnen, sich niederlassen"
+    },
+    "shop": {
+      "lemma": "shop",
+      "pos": "noun",
+      "definition": "a business or workshop; 'set up shop' means start a business in a place",
+      "synonyms": [
+        "business",
+        "workshop",
+        "store"
+      ],
+      "de": "das Geschäft, die Werkstatt"
+    },
+    "random": {
+      "lemma": "random",
+      "pos": "adjective",
+      "definition": "chosen without a plan or pattern ('at random' = by chance)",
+      "synonyms": [
+        "arbitrary",
+        "haphazard",
+        "chance"
+      ],
+      "de": "zufällig; aufs Geratewohl"
+    },
+    "needed": {
+      "lemma": "need",
+      "pos": "verb",
+      "definition": "to require something",
+      "synonyms": [
+        "require",
+        "must have",
+        "depend on"
+      ],
+      "de": "brauchen, benötigen"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big in size or amount",
+      "synonyms": [
+        "big",
+        "great",
+        "considerable"
+      ],
+      "de": "groß"
+    },
+    "sums": {
+      "lemma": "sum",
+      "pos": "noun",
+      "definition": "an amount of money",
+      "synonyms": [
+        "amount",
+        "quantity",
+        "total"
+      ],
+      "de": "die Summe, der Betrag"
+    },
+    "buy": {
+      "lemma": "buy",
+      "pos": "verb",
+      "definition": "to get something by paying money for it",
+      "synonyms": [
+        "purchase",
+        "acquire",
+        "pay for"
+      ],
+      "de": "kaufen"
+    },
+    "type": {
+      "lemma": "type",
+      "pos": "noun",
+      "definition": "small metal blocks with raised letters used for printing",
+      "synonyms": [
+        "typeface",
+        "movable type",
+        "font"
+      ],
+      "de": "die Lettern, die Drucktypen"
+    },
+    "paper": {
+      "lemma": "paper",
+      "pos": "noun",
+      "definition": "thin material made from wood or cloth, used for writing and printing",
+      "synonyms": [
+        "sheets",
+        "stationery"
+      ],
+      "de": "das Papier"
+    },
+    "ready": {
+      "lemma": "ready",
+      "pos": "adjective",
+      "definition": "easily available; prepared to buy",
+      "synonyms": [
+        "available",
+        "willing",
+        "eager"
+      ],
+      "de": "bereit, verfügbar"
+    },
+    "market": {
+      "lemma": "market",
+      "pos": "noun",
+      "definition": "people who want to buy a product",
+      "synonyms": [
+        "demand",
+        "customers",
+        "clientele"
+      ],
+      "de": "der Markt, die Nachfrage"
+    },
+    "output": {
+      "lemma": "output",
+      "pos": "noun",
+      "definition": "the amount of goods produced",
+      "synonyms": [
+        "production",
+        "products",
+        "yield"
+      ],
+      "de": "die Produktion, der Ausstoß"
+    },
+    "tended": {
+      "lemma": "tend",
+      "pos": "verb",
+      "definition": "to usually do something or behave in a certain way",
+      "synonyms": [
+        "be inclined",
+        "be apt",
+        "usually"
+      ],
+      "de": "dazu neigen, tendieren"
+    },
+    "settle": {
+      "lemma": "settle",
+      "pos": "verb",
+      "definition": "to go and live or work in a place permanently",
+      "synonyms": [
+        "establish oneself",
+        "locate",
+        "move to"
+      ],
+      "de": "sich niederlassen, sich ansiedeln"
+    },
+    "flourishing": {
+      "lemma": "flourishing",
+      "pos": "adjective",
+      "definition": "growing and successful",
+      "synonyms": [
+        "thriving",
+        "prosperous",
+        "booming"
+      ],
+      "de": "blühend, florierend"
+    },
+    "trading": {
+      "lemma": "trading",
+      "pos": "noun",
+      "definition": "the buying and selling of goods",
+      "synonyms": [
+        "commerce",
+        "trade",
+        "business"
+      ],
+      "de": "der Handel"
+    },
+    "hubs": {
+      "lemma": "hub",
+      "pos": "noun",
+      "definition": "a center of activity",
+      "synonyms": [
+        "center",
+        "focal point",
+        "heart"
+      ],
+      "de": "das Zentrum, der Knotenpunkt"
+    },
+    "expanding": {
+      "lemma": "expanding",
+      "pos": "adjective",
+      "definition": "growing larger",
+      "synonyms": [
+        "growing",
+        "increasing",
+        "enlarging"
+      ],
+      "de": "wachsend"
+    },
+    "populations": {
+      "lemma": "population",
+      "pos": "noun",
+      "definition": "all the people of a particular type living in a place",
+      "synonyms": [
+        "community",
+        "inhabitants",
+        "group"
+      ],
+      "de": "die Bevölkerung"
+    },
+    "literate": {
+      "lemma": "literate",
+      "pos": "adjective",
+      "definition": "able to read and write",
+      "synonyms": [
+        "educated",
+        "lettered",
+        "reading"
+      ],
+      "de": "lese- und schreibkundig"
+    },
+    "based": {
+      "lemma": "base",
+      "pos": "verb",
+      "definition": "to use something as the source for a judgment (based on)",
+      "synonyms": [
+        "found",
+        "ground",
+        "rest"
+      ],
+      "de": "basieren, stützen (auf)"
+    },
+    "texts": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "respond": {
+      "lemma": "respond",
+      "pos": "verb",
+      "definition": "to answer or react to something",
+      "synonyms": [
+        "reply",
+        "react",
+        "answer"
+      ],
+      "de": "antworten, reagieren"
+    },
+    "explanation": {
+      "lemma": "explanation",
+      "pos": "noun",
+      "definition": "a reason given for why something happened",
+      "synonyms": [
+        "account",
+        "reason",
+        "interpretation"
+      ],
+      "de": "die Erklärung"
+    },
+    "read": {
+      "lemma": "read",
+      "pos": "verb",
+      "definition": "to look at and understand written words",
+      "synonyms": [
+        "peruse",
+        "study",
+        "look at"
+      ],
+      "de": "lesen"
+    },
+    "assumes": {
+      "lemma": "assume",
+      "pos": "verb",
+      "definition": "to believe something is true without proof",
+      "synonyms": [
+        "suppose",
+        "presume",
+        "take for granted"
+      ],
+      "de": "annehmen, voraussetzen"
+    },
+    "caution": {
+      "lemma": "caution",
+      "pos": "verb",
+      "definition": "to warn someone to be careful about a conclusion",
+      "synonyms": [
+        "warn",
+        "advise",
+        "counsel"
+      ],
+      "de": "warnen, zur Vorsicht mahnen"
+    },
+    "growth": {
+      "lemma": "growth",
+      "pos": "noun",
+      "definition": "an increase in size or amount",
+      "synonyms": [
+        "expansion",
+        "increase",
+        "development"
+      ],
+      "de": "das Wachstum"
+    },
+    "early-adopting": {
+      "lemma": "early-adopting",
+      "pos": "adjective",
+      "definition": "starting to use a new technology before most others",
+      "synonyms": [
+        "pioneering",
+        "first-moving",
+        "early"
+      ],
+      "de": "früh übernehmend, als Erste einführend"
+    },
+    "partly": {
+      "lemma": "partly",
+      "pos": "adverb",
+      "definition": "to some extent, not completely",
+      "synonyms": [
+        "partially",
+        "in part",
+        "somewhat"
+      ],
+      "de": "teilweise"
+    },
+    "reflect": {
+      "lemma": "reflect",
+      "pos": "verb",
+      "definition": "to show or be the result of something",
+      "synonyms": [
+        "indicate",
+        "reveal",
+        "stem from"
+      ],
+      "de": "widerspiegeln"
+    },
+    "advantages": {
+      "lemma": "advantage",
+      "pos": "noun",
+      "definition": "something that puts one in a better position",
+      "synonyms": [
+        "benefit",
+        "edge",
+        "asset"
+      ],
+      "de": "der Vorteil"
+    },
+    "arrived": {
+      "lemma": "arrive",
+      "pos": "verb",
+      "definition": "to come to a place; to be introduced",
+      "synonyms": [
+        "come",
+        "appear",
+        "be introduced"
+      ],
+      "de": "ankommen, aufkommen"
+    },
+    "reject": {
+      "lemma": "reject",
+      "pos": "verb",
+      "definition": "to refuse to accept or believe",
+      "synonyms": [
+        "dismiss",
+        "deny",
+        "rule out"
+      ],
+      "de": "ablehnen, zurückweisen"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "discovery",
+        "result",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "adopting": {
+      "lemma": "adopt",
+      "pos": "verb",
+      "definition": "to start using a new method or technology",
+      "synonyms": [
+        "take up",
+        "embrace",
+        "introduce"
+      ],
+      "de": "übernehmen, einführen"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to agree with and argue in favor of something",
+      "synonyms": [
+        "back",
+        "endorse",
+        "agree with"
+      ],
+      "de": "unterstützen, befürworten"
+    },
+    "view": {
+      "lemma": "view",
+      "pos": "noun",
+      "definition": "an opinion or way of thinking about something",
+      "synonyms": [
+        "opinion",
+        "position",
+        "perspective"
+      ],
+      "de": "die Ansicht, die Sichtweise"
+    },
+    "noting": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to mention or point out",
+      "synonyms": [
+        "mention",
+        "observe",
+        "point out"
+      ],
+      "de": "anmerken, darauf hinweisen"
+    },
+    "chief": {
+      "lemma": "chief",
+      "pos": "adjective",
+      "definition": "most important; main",
+      "synonyms": [
+        "main",
+        "principal",
+        "primary"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "buyers": {
+      "lemma": "buyer",
+      "pos": "noun",
+      "definition": "a person who buys something",
+      "synonyms": [
+        "purchaser",
+        "customer",
+        "client"
+      ],
+      "de": "der Käufer"
+    }
+  }
+}

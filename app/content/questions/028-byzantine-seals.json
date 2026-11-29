@@ -1,0 +1,384 @@
+{
+  "id": "q-byzantine-seals",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "Byzantine officials sealed their letters with lead rather than wax. Pressed with iron pincers onto the cords that bound a folded letter, ______"
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "Byzantine officials both closed the document and identified themselves with a small lead seal.",
+    "B": "the document was kept shut by a small lead seal that also identified its sender.",
+    "C": "a small lead seal both closed the document and identified the official who sent it.",
+    "D": "officials' names and titles appeared on a small lead seal that also closed the document."
+  },
+  "answer": "C",
+  "explanation": "The opening phrase \"Pressed with iron pincers onto the cords that bound a folded letter\" must describe the noun that comes right after the comma. Only the seal was pressed onto the cords, so the main clause must begin with \"a small lead seal.\"",
+  "why": {
+    "A": "Dangling modifier. It says the officials were pressed with pincers onto the cords.",
+    "B": "Dangling modifier. The document was not pressed onto its own cords; the seal was. The passive voice hides the error.",
+    "D": "Dangling modifier. It says the names and titles were pressed onto the cords, not the seal that carried them."
+  },
+  "glossary": {
+    "lead": {
+      "lemma": "lead",
+      "pos": "noun",
+      "definition": "a soft, heavy gray metal",
+      "synonyms": [
+        "metal",
+        "plumbum"
+      ],
+      "de": "das Blei"
+    },
+    "byzantine": {
+      "lemma": "Byzantine",
+      "pos": "adjective",
+      "definition": "relating to the Byzantine Empire, the eastern Roman Empire ruled from Constantinople",
+      "synonyms": [
+        "East Roman",
+        "Constantinopolitan"
+      ],
+      "de": "byzantinisch"
+    },
+    "officials": {
+      "lemma": "official",
+      "pos": "noun",
+      "definition": "a person who holds a position of authority in a government",
+      "synonyms": [
+        "administrator",
+        "functionary",
+        "officer"
+      ],
+      "de": "der Beamte, der Amtsträger"
+    },
+    "pressed": {
+      "lemma": "press",
+      "pos": "verb",
+      "definition": "to push something firmly onto a surface",
+      "synonyms": [
+        "stamp",
+        "squeeze",
+        "clamp"
+      ],
+      "de": "pressen, drücken"
+    },
+    "cords": {
+      "lemma": "cord",
+      "pos": "noun",
+      "definition": "a piece of thin rope or string",
+      "synonyms": [
+        "string",
+        "thread",
+        "twine"
+      ],
+      "de": "die Schnur, die Kordel"
+    },
+    "letters": {
+      "lemma": "letter",
+      "pos": "noun",
+      "definition": "a written message sent to someone",
+      "synonyms": [
+        "correspondence",
+        "message",
+        "epistle"
+      ],
+      "de": "der Brief"
+    },
+    "seal": {
+      "lemma": "seal",
+      "pos": "noun",
+      "definition": "a piece of metal or wax stamped with a design, used to close a letter and show who sent it",
+      "synonyms": [
+        "stamp",
+        "signet",
+        "bulla"
+      ],
+      "de": "das Siegel"
+    },
+    "official": {
+      "lemma": "official",
+      "pos": "noun",
+      "definition": "a person who holds a position of authority in a government",
+      "synonyms": [
+        "administrator",
+        "functionary",
+        "officer"
+      ],
+      "de": "der Beamte, der Amtsträger"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "sealed": {
+      "lemma": "seal",
+      "pos": "verb",
+      "definition": "to close something so it cannot be opened without breaking the closure",
+      "synonyms": [
+        "close",
+        "fasten",
+        "secure"
+      ],
+      "de": "versiegeln"
+    },
+    "wax": {
+      "lemma": "wax",
+      "pos": "noun",
+      "definition": "a soft substance that melts easily, used for candles and seals",
+      "synonyms": [
+        "beeswax",
+        "sealing wax",
+        "paraffin"
+      ],
+      "de": "das Wachs"
+    },
+    "iron": {
+      "lemma": "iron",
+      "pos": "noun",
+      "definition": "a strong, hard metal",
+      "synonyms": [
+        "metal",
+        "ironware"
+      ],
+      "de": "das Eisen"
+    },
+    "pincers": {
+      "lemma": "pincers",
+      "pos": "noun",
+      "definition": "a tool with two jaws for gripping or pressing",
+      "synonyms": [
+        "pliers",
+        "tongs",
+        "nippers"
+      ],
+      "de": "die Zange"
+    },
+    "bound": {
+      "lemma": "bind",
+      "pos": "verb",
+      "definition": "to tie something tightly",
+      "synonyms": [
+        "tie",
+        "fasten",
+        "secure"
+      ],
+      "de": "binden, zusammenbinden"
+    },
+    "folded": {
+      "lemma": "folded",
+      "pos": "adjective",
+      "definition": "bent over on itself",
+      "synonyms": [
+        "doubled",
+        "creased",
+        "closed"
+      ],
+      "de": "gefaltet"
+    },
+    "letter": {
+      "lemma": "letter",
+      "pos": "noun",
+      "definition": "a written message sent to someone",
+      "synonyms": [
+        "message",
+        "note",
+        "missive"
+      ],
+      "de": "der Brief"
+    },
+    "closed": {
+      "lemma": "close",
+      "pos": "verb",
+      "definition": "to shut or seal something",
+      "synonyms": [
+        "seal",
+        "shut",
+        "fasten"
+      ],
+      "de": "verschließen"
+    },
+    "document": {
+      "lemma": "document",
+      "pos": "noun",
+      "definition": "a piece of written or printed material",
+      "synonyms": [
+        "paper",
+        "letter",
+        "record"
+      ],
+      "de": "das Dokument, das Schriftstück"
+    },
+    "identified": {
+      "lemma": "identify",
+      "pos": "verb",
+      "definition": "to show who someone is",
+      "synonyms": [
+        "name",
+        "reveal",
+        "indicate"
+      ],
+      "de": "identifizieren, kenntlich machen"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "modest"
+      ],
+      "de": "klein"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to make something stay in a certain state",
+      "synonyms": [
+        "hold",
+        "maintain",
+        "leave"
+      ],
+      "de": "halten"
+    },
+    "shut": {
+      "lemma": "shut",
+      "pos": "adjective",
+      "definition": "closed",
+      "synonyms": [
+        "closed",
+        "sealed",
+        "fastened"
+      ],
+      "de": "geschlossen, zu"
+    },
+    "sender": {
+      "lemma": "sender",
+      "pos": "noun",
+      "definition": "the person who sends a letter",
+      "synonyms": [
+        "writer",
+        "author",
+        "dispatcher"
+      ],
+      "de": "der Absender"
+    },
+    "sent": {
+      "lemma": "send",
+      "pos": "verb",
+      "definition": "to cause a letter to go to someone",
+      "synonyms": [
+        "dispatch",
+        "mail",
+        "post"
+      ],
+      "de": "senden, schicken"
+    },
+    "names": {
+      "lemma": "name",
+      "pos": "noun",
+      "definition": "the word by which a person is known",
+      "synonyms": [
+        "title",
+        "designation",
+        "appellation"
+      ],
+      "de": "der Name"
+    },
+    "titles": {
+      "lemma": "title",
+      "pos": "noun",
+      "definition": "a word showing a person's rank or office",
+      "synonyms": [
+        "rank",
+        "designation",
+        "position"
+      ],
+      "de": "der Titel"
+    },
+    "appeared": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to be shown or present somewhere",
+      "synonyms": [
+        "show",
+        "feature",
+        "be displayed"
+      ],
+      "de": "erscheinen, stehen"
+    }
+  }
+}

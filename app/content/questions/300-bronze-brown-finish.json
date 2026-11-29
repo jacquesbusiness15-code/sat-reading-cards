@@ -1,0 +1,869 @@
+{
+  "id": "q-bronze-brown-finish",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Conservators who strip the green corrosion from outdoor bronze statues and seal the metal with wax are often accused of erasing the color the sculptors intended. Foundry records analyzed by art historian Lionel Ostrander suggest otherwise: most nineteenth-century bronzes left the foundry with a dark brown finish, and the green came only later, from decades of coal smoke and acid rain. ______ several founders' price lists offered a \"green antique\" finish, brushed on with copper salts to imitate the look of age, and Ostrander found it ordered for a handful of public monuments. Those orders cluster in the century's final decade, when, the same records show, many older brown statues in those cities had already turned green from the smoke; the patrons were matching a color that pollution had made familiar, not one sculptors had first chosen."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Admittedly,",
+    "B": "Indeed,",
+    "C": "Specifically,",
+    "D": "Instead,"
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "The sentence with the blank, taken by itself, helps the critics: some bronzes were given a green finish on purpose. The last sentence then explains those orders away (patrons late in the century were copying the green that smoke had already produced). A point that cuts against the writer's claim and is answered afterward is a concession, introduced by \"Admittedly.\"",
+  "why": {
+    "B": "The strongest trap. Read with the last sentence, the green finishes end up fitting Ostrander's view, so \"Indeed\" can seem to fit. But \"Indeed\" would present the sentence as confirming the one before it, and on its own the sentence says the opposite: some bronzes were made green on purpose. Only the later timing evidence takes that point away, which is why it is a concession.",
+    "C": "\"Specifically\" introduces details of a claim just made. Green finishes ordered for monuments are not details of the claim that most bronzes left the foundry brown; they are an exception to it.",
+    "D": "\"Instead\" signals that one thing replaces another. The green-antique orders did not replace the brown finishes; they were a small number of orders alongside them."
+  },
+  "glossary": {
+    "conservators": {
+      "lemma": "conservator",
+      "pos": "noun",
+      "definition": "an expert who repairs and protects works of art",
+      "synonyms": [
+        "restorers",
+        "art restorers",
+        "preservers"
+      ],
+      "de": "die Restauratoren"
+    },
+    "strip": {
+      "lemma": "strip",
+      "pos": "verb",
+      "definition": "to remove a covering layer",
+      "synonyms": [
+        "remove",
+        "peel off",
+        "scrape off"
+      ],
+      "de": "entfernen, abziehen"
+    },
+    "green": {
+      "lemma": "green",
+      "pos": "adjective",
+      "definition": "having the color of grass",
+      "synonyms": [
+        "verdant",
+        "greenish",
+        "emerald"
+      ],
+      "de": "grün"
+    },
+    "corrosion": {
+      "lemma": "corrosion",
+      "pos": "noun",
+      "definition": "the slow damage of metal by chemicals or weather; the crust this leaves",
+      "synonyms": [
+        "rust",
+        "oxidation",
+        "decay"
+      ],
+      "de": "die Korrosion"
+    },
+    "outdoor": {
+      "lemma": "outdoor",
+      "pos": "adjective",
+      "definition": "standing or used outside",
+      "synonyms": [
+        "outside",
+        "open-air",
+        "exterior"
+      ],
+      "de": "im Freien, Außen-"
+    },
+    "bronze": {
+      "lemma": "bronze",
+      "pos": "noun",
+      "definition": "a brown metal made of copper and tin; here used before a noun",
+      "synonyms": [
+        "copper alloy",
+        "brass"
+      ],
+      "de": "die Bronze; Bronze-"
+    },
+    "statues": {
+      "lemma": "statue",
+      "pos": "noun",
+      "definition": "a figure of a person or animal made of stone or metal",
+      "synonyms": [
+        "sculptures",
+        "figures",
+        "monuments"
+      ],
+      "de": "die Statue"
+    },
+    "seal": {
+      "lemma": "seal",
+      "pos": "verb",
+      "definition": "to cover so that air and water cannot get in",
+      "synonyms": [
+        "coat",
+        "close",
+        "protect"
+      ],
+      "de": "versiegeln"
+    },
+    "metal": {
+      "lemma": "metal",
+      "pos": "noun",
+      "definition": "a hard material such as iron, copper or bronze",
+      "synonyms": [
+        "alloy",
+        "bronze",
+        "ore"
+      ],
+      "de": "das Metall"
+    },
+    "wax": {
+      "lemma": "wax",
+      "pos": "noun",
+      "definition": "a soft substance that melts easily, used to protect surfaces",
+      "synonyms": [
+        "paraffin",
+        "beeswax",
+        "polish"
+      ],
+      "de": "das Wachs"
+    },
+    "accused": {
+      "lemma": "accuse",
+      "pos": "verb",
+      "definition": "to say that someone has done something wrong",
+      "synonyms": [
+        "charged",
+        "blamed",
+        "criticized"
+      ],
+      "de": "beschuldigen, vorwerfen"
+    },
+    "erasing": {
+      "lemma": "erase",
+      "pos": "verb",
+      "definition": "to remove completely",
+      "synonyms": [
+        "removing",
+        "wiping out",
+        "destroying"
+      ],
+      "de": "auslöschen, entfernen"
+    },
+    "color": {
+      "lemma": "color",
+      "pos": "noun",
+      "definition": "the look of a surface as red, green, brown and so on",
+      "synonyms": [
+        "hue",
+        "shade",
+        "tint"
+      ],
+      "de": "die Farbe"
+    },
+    "sculptors": {
+      "lemma": "sculptor",
+      "pos": "noun",
+      "definition": "an artist who makes figures from stone, metal or wood",
+      "synonyms": [
+        "artists",
+        "carvers",
+        "modelers"
+      ],
+      "de": "der Bildhauer"
+    },
+    "intended": {
+      "lemma": "intend",
+      "pos": "verb",
+      "definition": "to plan or mean something",
+      "synonyms": [
+        "meant",
+        "planned",
+        "wanted"
+      ],
+      "de": "beabsichtigen"
+    },
+    "foundry": {
+      "lemma": "foundry",
+      "pos": "noun",
+      "definition": "a workshop where metal is melted and cast; here also before a noun",
+      "synonyms": [
+        "casting works",
+        "metalworks",
+        "forge"
+      ],
+      "de": "die Gießerei; Gießerei-"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "a written account kept as information",
+      "synonyms": [
+        "documents",
+        "files",
+        "registers"
+      ],
+      "de": "die Aufzeichnung, die Akte"
+    },
+    "analyzed": {
+      "lemma": "analyze",
+      "pos": "verb",
+      "definition": "to study something closely and in detail",
+      "synonyms": [
+        "examined",
+        "studied",
+        "investigated"
+      ],
+      "de": "analysieren"
+    },
+    "art": {
+      "lemma": "art",
+      "pos": "noun",
+      "definition": "paintings, sculptures and other works made to be looked at; here used before a noun",
+      "synonyms": [
+        "fine art",
+        "artwork"
+      ],
+      "de": "die Kunst; Kunst-"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker"
+    },
+    "lionel": {
+      "lemma": "Lionel",
+      "pos": "proper noun",
+      "definition": "first name of the art historian in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Kunsthistorikers"
+    },
+    "ostrander": {
+      "lemma": "Ostrander",
+      "pos": "proper noun",
+      "definition": "family name of the art historian in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Kunsthistorikers"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen"
+    },
+    "otherwise": {
+      "lemma": "otherwise",
+      "pos": "adverb",
+      "definition": "something different",
+      "synonyms": [
+        "differently",
+        "the opposite",
+        "else"
+      ],
+      "de": "anders, etwas anderes"
+    },
+    "nineteenth-century": {
+      "lemma": "nineteenth-century",
+      "pos": "adjective",
+      "definition": "from the years 1801 to 1900",
+      "synonyms": [
+        "1800s",
+        "Victorian-era"
+      ],
+      "de": "aus dem 19. Jahrhundert"
+    },
+    "bronzes": {
+      "lemma": "bronze",
+      "pos": "noun",
+      "definition": "a sculpture made of bronze",
+      "synonyms": [
+        "bronze statues",
+        "castings",
+        "sculptures"
+      ],
+      "de": "die Bronze, die Bronzeplastik"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to go away from a place",
+      "synonyms": [
+        "departed",
+        "exited",
+        "went out of"
+      ],
+      "de": "verlassen"
+    },
+    "dark": {
+      "lemma": "dark",
+      "pos": "adjective",
+      "definition": "(of a color) deep, close to black",
+      "synonyms": [
+        "deep",
+        "dusky",
+        "shadowy"
+      ],
+      "de": "dunkel"
+    },
+    "brown": {
+      "lemma": "brown",
+      "pos": "adjective",
+      "definition": "having the color of earth or wood",
+      "synonyms": [
+        "chestnut",
+        "umber",
+        "bronze-colored"
+      ],
+      "de": "braun"
+    },
+    "finish": {
+      "lemma": "finish",
+      "pos": "noun",
+      "definition": "the surface coating or look given to an object",
+      "synonyms": [
+        "coating",
+        "surface",
+        "patina"
+      ],
+      "de": "die Oberflächenbehandlung, das Finish"
+    },
+    "turned": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "to change and become",
+      "synonyms": [
+        "became",
+        "grew",
+        "went"
+      ],
+      "de": "werden"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "decennia"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "coal": {
+      "lemma": "coal",
+      "pos": "noun",
+      "definition": "a black rock burned as fuel; here used before a noun",
+      "synonyms": [
+        "fuel",
+        "carbon"
+      ],
+      "de": "die Kohle; Kohle-"
+    },
+    "smoke": {
+      "lemma": "smoke",
+      "pos": "noun",
+      "definition": "the gray or black gas that rises from something burning",
+      "synonyms": [
+        "fumes",
+        "soot",
+        "exhaust"
+      ],
+      "de": "der Rauch"
+    },
+    "acid": {
+      "lemma": "acid",
+      "pos": "noun",
+      "definition": "\"acid rain\" = rain made acidic by pollution in the air",
+      "synonyms": [
+        "acidic",
+        "corrosive"
+      ],
+      "de": "die Säure (\"acid rain\" = der saure Regen)"
+    },
+    "rain": {
+      "lemma": "rain",
+      "pos": "noun",
+      "definition": "water falling from clouds",
+      "synonyms": [
+        "rainfall",
+        "precipitation",
+        "showers"
+      ],
+      "de": "der Regen"
+    },
+    "founders": {
+      "lemma": "founder",
+      "pos": "noun",
+      "definition": "a person who casts metal in a foundry",
+      "synonyms": [
+        "metal casters",
+        "foundrymen",
+        "casters"
+      ],
+      "de": "der Gießer"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to appear; to arise",
+      "synonyms": [
+        "arose",
+        "appeared",
+        "developed"
+      ],
+      "de": "kommen, entstehen"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "at a time after",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "eventually"
+      ],
+      "de": "später"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "adjective",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "some",
+        "a number of",
+        "various"
+      ],
+      "de": "mehrere"
+    },
+    "price": {
+      "lemma": "price",
+      "pos": "noun",
+      "definition": "the amount of money for which something is sold; here used before a noun",
+      "synonyms": [
+        "cost",
+        "charge",
+        "rate"
+      ],
+      "de": "der Preis; Preis-"
+    },
+    "lists": {
+      "lemma": "list",
+      "pos": "noun",
+      "definition": "a set of items written one below the other (\"price list\" = a list of goods and what they cost)",
+      "synonyms": [
+        "catalogues",
+        "registers",
+        "tables"
+      ],
+      "de": "die Liste (\"price list\" = die Preisliste)"
+    },
+    "offered": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to make available for sale",
+      "synonyms": [
+        "provided",
+        "sold",
+        "advertised"
+      ],
+      "de": "anbieten"
+    },
+    "antique": {
+      "lemma": "antique",
+      "pos": "adjective",
+      "definition": "made to look old",
+      "synonyms": [
+        "old-looking",
+        "aged",
+        "vintage"
+      ],
+      "de": "antik, auf alt gemacht"
+    },
+    "brushed": {
+      "lemma": "brush",
+      "pos": "verb",
+      "definition": "to put on with a brush",
+      "synonyms": [
+        "painted",
+        "applied",
+        "daubed"
+      ],
+      "de": "aufpinseln"
+    },
+    "copper": {
+      "lemma": "copper",
+      "pos": "noun",
+      "definition": "a reddish-brown metal; here used before a noun",
+      "synonyms": [
+        "Cu",
+        "cupric"
+      ],
+      "de": "das Kupfer; Kupfer-"
+    },
+    "salts": {
+      "lemma": "salt",
+      "pos": "noun",
+      "definition": "a chemical compound formed from an acid and a metal",
+      "synonyms": [
+        "compounds",
+        "chemicals",
+        "crystals"
+      ],
+      "de": "das Salz (chemisch)"
+    },
+    "imitate": {
+      "lemma": "imitate",
+      "pos": "verb",
+      "definition": "to copy the look of",
+      "synonyms": [
+        "copy",
+        "mimic",
+        "reproduce"
+      ],
+      "de": "nachahmen"
+    },
+    "look": {
+      "lemma": "look",
+      "pos": "noun",
+      "definition": "appearance",
+      "synonyms": [
+        "appearance",
+        "aspect",
+        "effect"
+      ],
+      "de": "das Aussehen"
+    },
+    "age": {
+      "lemma": "age",
+      "pos": "noun",
+      "definition": "being old; the effects of time",
+      "synonyms": [
+        "oldness",
+        "antiquity",
+        "the years"
+      ],
+      "de": "das Alter"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover by searching or studying",
+      "synonyms": [
+        "discovered",
+        "detected",
+        "observed"
+      ],
+      "de": "finden, feststellen"
+    },
+    "ordered": {
+      "lemma": "order",
+      "pos": "verb",
+      "definition": "to ask for something to be made or supplied",
+      "synonyms": [
+        "commissioned",
+        "requested",
+        "purchased"
+      ],
+      "de": "bestellen, in Auftrag geben"
+    },
+    "handful": {
+      "lemma": "handful",
+      "pos": "noun",
+      "definition": "a small number",
+      "synonyms": [
+        "few",
+        "small number",
+        "scattering"
+      ],
+      "de": "die Handvoll"
+    },
+    "public": {
+      "lemma": "public",
+      "pos": "adjective",
+      "definition": "for everyone; owned by a city or the people",
+      "synonyms": [
+        "civic",
+        "municipal",
+        "communal"
+      ],
+      "de": "öffentlich"
+    },
+    "monuments": {
+      "lemma": "monument",
+      "pos": "noun",
+      "definition": "a statue or building made to remember a person or event",
+      "synonyms": [
+        "memorials",
+        "statues",
+        "landmarks"
+      ],
+      "de": "das Denkmal"
+    },
+    "orders": {
+      "lemma": "order",
+      "pos": "noun",
+      "definition": "a request for goods to be made or supplied",
+      "synonyms": [
+        "commissions",
+        "requests",
+        "purchases"
+      ],
+      "de": "der Auftrag, die Bestellung"
+    },
+    "cluster": {
+      "lemma": "cluster",
+      "pos": "verb",
+      "definition": "to be grouped closely together (here, in time)",
+      "synonyms": [
+        "bunch",
+        "concentrate",
+        "gather"
+      ],
+      "de": "sich häufen"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of 100 years",
+      "synonyms": [
+        "hundred years",
+        "era",
+        "age"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "final": {
+      "lemma": "final",
+      "pos": "adjective",
+      "definition": "last",
+      "synonyms": [
+        "last",
+        "closing",
+        "concluding"
+      ],
+      "de": "letzte"
+    },
+    "decade": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "decennium"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to make clear; to contain evidence of",
+      "synonyms": [
+        "reveal",
+        "indicate",
+        "record"
+      ],
+      "de": "zeigen, belegen"
+    },
+    "older": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "made long ago (older = made earlier)",
+      "synonyms": [
+        "earlier",
+        "aged",
+        "previous"
+      ],
+      "de": "alt (älter)"
+    },
+    "cities": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large town",
+      "synonyms": [
+        "towns",
+        "municipalities",
+        "urban areas"
+      ],
+      "de": "die Stadt"
+    },
+    "patrons": {
+      "lemma": "patron",
+      "pos": "noun",
+      "definition": "a person or group that orders and pays for a work of art",
+      "synonyms": [
+        "sponsors",
+        "clients",
+        "commissioners"
+      ],
+      "de": "der Auftraggeber"
+    },
+    "matching": {
+      "lemma": "match",
+      "pos": "verb",
+      "definition": "to make the same as; to copy",
+      "synonyms": [
+        "copying",
+        "imitating",
+        "equaling"
+      ],
+      "de": "angleichen, nachahmen"
+    },
+    "pollution": {
+      "lemma": "pollution",
+      "pos": "noun",
+      "definition": "harmful substances in the air, water or soil",
+      "synonyms": [
+        "contamination",
+        "smog",
+        "dirt"
+      ],
+      "de": "die Umweltverschmutzung"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause to be",
+      "synonyms": [
+        "rendered",
+        "caused to be",
+        "turned"
+      ],
+      "de": "machen"
+    },
+    "familiar": {
+      "lemma": "familiar",
+      "pos": "adjective",
+      "definition": "well known; often seen",
+      "synonyms": [
+        "well-known",
+        "common",
+        "recognizable"
+      ],
+      "de": "vertraut, bekannt"
+    },
+    "chosen": {
+      "lemma": "choose",
+      "pos": "verb",
+      "definition": "to pick from several options",
+      "synonyms": [
+        "picked",
+        "selected",
+        "decided on"
+      ],
+      "de": "wählen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative; in place of that",
+      "synonyms": [
+        "rather",
+        "alternatively",
+        "in its place"
+      ],
+      "de": "stattdessen"
+    },
+    "indeed": {
+      "lemma": "indeed",
+      "pos": "adverb",
+      "definition": "used to confirm and strengthen what was just said (\"in fact\")",
+      "synonyms": [
+        "in fact",
+        "certainly",
+        "truly"
+      ],
+      "de": "in der Tat, tatsächlich"
+    },
+    "admittedly": {
+      "lemma": "admittedly",
+      "pos": "adverb",
+      "definition": "used to admit that something is true before answering it",
+      "synonyms": [
+        "granted",
+        "it is true",
+        "to be sure"
+      ],
+      "de": "zugegebenermaßen"
+    },
+    "specifically": {
+      "lemma": "specifically",
+      "pos": "adverb",
+      "definition": "in detail; to be exact",
+      "synonyms": [
+        "precisely",
+        "in particular",
+        "namely"
+      ],
+      "de": "genauer gesagt, im Einzelnen"
+    }
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "id": "q-leavitt-cepheids",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "In 1912 Henrietta Swan Leavitt, one of the women Harvard College Observatory employed to measure stars on photographic plates, published the periods of 25 variable stars in the Small Magellanic Cloud, a satellite galaxy of the Milky ______ of them, all lying at roughly the same distance from Earth, pulsed the most slowly."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "Way, the brightest",
+    "B": "Way; and the brightest",
+    "C": "Way; the brightest",
+    "D": "Way, with the brightest"
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "The words before the blank form a complete clause (\"Henrietta Swan Leavitt … published the periods of 25 variable stars …\"). The words after it form a second one: \"the brightest of them … pulsed the most slowly,\" with \"all lying at roughly the same distance from Earth\" as an interrupter between subject and verb. Two independent clauses with no conjunction are joined by a semicolon, so C is right.",
+  "why": {
+    "A": "Comma splice. After the appositive \"a satellite galaxy of the Milky Way,\" a comma makes \"the brightest\" look like one more description, but \"the brightest … pulsed\" has its own verb, so it is a second independent clause.",
+    "B": "A semicolon already joins the clauses, so adding \"and\" after it is incorrect; a coordinating conjunction would take a comma, not a semicolon.",
+    "D": "\"With\" turns \"the brightest of them\" into a prepositional phrase, which cannot take the verb \"pulsed\"; the sentence would need \"pulsing\" instead, so the clause is left without a proper subject."
+  },
+  "glossary": {
+    "brightest": {
+      "lemma": "bright",
+      "pos": "adjective",
+      "definition": "giving off much light",
+      "synonyms": [
+        "brilliant",
+        "luminous",
+        "radiant"
+      ],
+      "de": "hell"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "cloud": {
+      "lemma": "cloud",
+      "pos": "noun",
+      "definition": "here part of a name: a small galaxy that looks like a faint cloud in the night sky",
+      "synonyms": [
+        "cluster",
+        "haze",
+        "nebula"
+      ],
+      "de": "die Wolke"
+    },
+    "college": {
+      "lemma": "college",
+      "pos": "noun",
+      "definition": "a university or a part of one",
+      "synonyms": [
+        "university",
+        "academy",
+        "school"
+      ],
+      "de": "das College, die Hochschule"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "distance": {
+      "lemma": "distance",
+      "pos": "noun",
+      "definition": "how far it is between two places",
+      "synonyms": [
+        "span",
+        "range",
+        "remoteness"
+      ],
+      "de": "die Entfernung"
+    },
+    "earth": {
+      "lemma": "Earth",
+      "pos": "proper noun",
+      "definition": "the planet we live on",
+      "synonyms": [],
+      "de": "die Erde"
+    },
+    "employed": {
+      "lemma": "employ",
+      "pos": "verb",
+      "definition": "to pay someone to work for you",
+      "synonyms": [
+        "hire",
+        "engage",
+        "take on"
+      ],
+      "de": "beschäftigen, anstellen"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "galaxy": {
+      "lemma": "galaxy",
+      "pos": "noun",
+      "definition": "a huge system of millions or billions of stars",
+      "synonyms": [
+        "star system",
+        "nebula",
+        "island universe"
+      ],
+      "de": "die Galaxie"
+    },
+    "harvard": {
+      "lemma": "Harvard",
+      "pos": "proper noun",
+      "definition": "Harvard University, in Cambridge, Massachusetts",
+      "synonyms": [],
+      "de": "Harvard"
+    },
+    "henrietta": {
+      "lemma": "Henrietta",
+      "pos": "proper noun",
+      "definition": "first name of Henrietta Swan Leavitt (1868-1921), American astronomer",
+      "synonyms": [],
+      "de": "Henrietta"
+    },
+    "leavitt": {
+      "lemma": "Leavitt",
+      "pos": "proper noun",
+      "definition": "Henrietta Swan Leavitt, an American astronomer who found how a variable star's period relates to its brightness",
+      "synonyms": [],
+      "de": "Leavitt"
+    },
+    "lying": {
+      "lemma": "lie",
+      "pos": "verb",
+      "definition": "to be located in a place",
+      "synonyms": [
+        "be located",
+        "sit",
+        "be situated"
+      ],
+      "de": "liegen"
+    },
+    "magellanic": {
+      "lemma": "Magellanic",
+      "pos": "proper noun",
+      "definition": "named after the explorer Magellan (\"Magellanic Clouds\" = two small galaxies near the Milky Way)",
+      "synonyms": [],
+      "de": "Magellansch"
+    },
+    "measure": {
+      "lemma": "measure",
+      "pos": "verb",
+      "definition": "to find the size or amount of something",
+      "synonyms": [
+        "gauge",
+        "determine",
+        "calculate"
+      ],
+      "de": "messen"
+    },
+    "milky": {
+      "lemma": "Milky",
+      "pos": "proper noun",
+      "definition": "part of \"Milky Way\", the galaxy that contains our Sun",
+      "synonyms": [],
+      "de": "Milch- (in Milchstraße)"
+    },
+    "observatory": {
+      "lemma": "observatory",
+      "pos": "noun",
+      "definition": "a building with telescopes for studying the sky",
+      "synonyms": [
+        "station",
+        "planetarium",
+        "lookout"
+      ],
+      "de": "die Sternwarte"
+    },
+    "periods": {
+      "lemma": "period",
+      "pos": "noun",
+      "definition": "the time a regular cycle takes to repeat",
+      "synonyms": [
+        "cycle",
+        "interval",
+        "duration"
+      ],
+      "de": "die Periode"
+    },
+    "photographic": {
+      "lemma": "photographic",
+      "pos": "adjective",
+      "definition": "relating to photography",
+      "synonyms": [
+        "photo",
+        "camera",
+        "film"
+      ],
+      "de": "fotografisch"
+    },
+    "plates": {
+      "lemma": "plate",
+      "pos": "noun",
+      "definition": "a glass sheet coated with chemicals, used in early photography",
+      "synonyms": [
+        "glass negative",
+        "sheet",
+        "slide"
+      ],
+      "de": "die Fotoplatte"
+    },
+    "published": {
+      "lemma": "publish",
+      "pos": "verb",
+      "definition": "to print and make public",
+      "synonyms": [
+        "issue",
+        "release",
+        "print"
+      ],
+      "de": "veröffentlichen"
+    },
+    "pulsed": {
+      "lemma": "pulse",
+      "pos": "verb",
+      "definition": "to grow brighter and dimmer in a regular rhythm",
+      "synonyms": [
+        "throb",
+        "beat",
+        "flicker"
+      ],
+      "de": "pulsieren"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "about; not exactly",
+      "synonyms": [
+        "approximately",
+        "about",
+        "around"
+      ],
+      "de": "ungefähr"
+    },
+    "satellite": {
+      "lemma": "satellite",
+      "pos": "noun",
+      "definition": "something that moves around a larger body (\"satellite galaxy\" = a small galaxy orbiting a larger one)",
+      "synonyms": [
+        "companion",
+        "moon",
+        "orbiter"
+      ],
+      "de": "der Satellit, der Begleiter"
+    },
+    "slowly": {
+      "lemma": "slowly",
+      "pos": "adverb",
+      "definition": "at a low speed; taking a long time",
+      "synonyms": [
+        "gradually",
+        "leisurely",
+        "unhurriedly"
+      ],
+      "de": "langsam"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "minor",
+        "tiny"
+      ],
+      "de": "klein"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "stars": {
+      "lemma": "star",
+      "pos": "noun",
+      "definition": "a huge ball of burning gas in space",
+      "synonyms": [
+        "sun",
+        "celestial body",
+        "luminary"
+      ],
+      "de": "der Stern"
+    },
+    "swan": {
+      "lemma": "Swan",
+      "pos": "proper noun",
+      "definition": "middle name of Henrietta Swan Leavitt",
+      "synonyms": [],
+      "de": "Swan"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "variable": {
+      "lemma": "variable",
+      "pos": "adjective",
+      "definition": "changing; a \"variable star\" grows brighter and dimmer",
+      "synonyms": [
+        "changing",
+        "fluctuating",
+        "varying"
+      ],
+      "de": "veränderlich"
+    },
+    "way": {
+      "lemma": "Way",
+      "pos": "proper noun",
+      "definition": "part of \"Milky Way\", the galaxy that contains our Sun",
+      "synonyms": [],
+      "de": "-straße (in Milchstraße)"
+    },
+    "women": {
+      "lemma": "woman",
+      "pos": "noun",
+      "definition": "an adult female person",
+      "synonyms": [
+        "lady",
+        "female",
+        "adult female"
+      ],
+      "de": "die Frau"
+    }
+  }
+}

@@ -1,0 +1,781 @@
+{
+  "id": "q-surge-boreholes",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "A surge-type glacier alternates between long quiet phases and brief surges, during which it can flow 10 to 100 times faster than usual."
+    },
+    {
+      "kind": "note",
+      "text": "Glaciologists have long debated whether surges are triggered by meltwater building up beneath the ice."
+    },
+    {
+      "kind": "note",
+      "text": "In 2021, glaciologist Ingrid Haugland set out to determine whether a surge of a glacier on Svalbard, a Norwegian archipelago, began at the glacier's base."
+    },
+    {
+      "kind": "note",
+      "text": "Her team lowered pressure sensors through boreholes drilled to the glacier's bed at 12 sites."
+    },
+    {
+      "kind": "note",
+      "text": "The sensors recorded the water pressure at the bed every 15 minutes for three years."
+    },
+    {
+      "kind": "note",
+      "text": "Water pressure rose at all 12 sites about two months before the surge began."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to present the aim and methodology of Haugland's study. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Haugland's study of whether a surge of a glacier on Svalbard began at the glacier's base found that water pressure at the bed rose about two months before the surge.",
+    "B": "Using pressure sensors lowered through boreholes at 12 sites, Haugland's team found that water pressure at a Svalbard glacier's bed rose about two months before it surged.",
+    "C": "Seeking to determine whether a Svalbard glacier's surge began at its base, Haugland's team used sensors lowered through boreholes to record water pressure at the bed every 15 minutes for three years.",
+    "D": "Because glaciologists have long debated whether meltwater beneath the ice triggers surges, Haugland investigated whether a surge of a glacier on Svalbard began at the glacier's base."
+  },
+  "answer": "C",
+  "explanation": "Two things are needed: what the study tried to find out (its aim) and how it went about it (its methodology). Choice C opens with the aim (\"Seeking to determine whether a Svalbard glacier's surge began at its base\") and then gives the method: sensors lowered through boreholes, recording water pressure at the bed every 15 minutes for three years.",
+  "why": {
+    "A": "Gives the aim and then the result, but it says nothing about how the team gathered its data.",
+    "B": "The strongest trap. It describes the method and the result, but it never states what the study was trying to determine.",
+    "D": "Gives the background debate and the aim, but it leaves out the methodology entirely."
+  },
+  "glossary": {
+    "surge-type": {
+      "lemma": "surge-type",
+      "pos": "adjective",
+      "definition": "(of a glacier) that sometimes moves forward very fast for a short time",
+      "synonyms": [
+        "surging",
+        "pulsing"
+      ],
+      "de": "zu Ausbrüchen neigend, Surge-"
+    },
+    "glacier": {
+      "lemma": "glacier",
+      "pos": "noun",
+      "definition": "a large, slowly moving mass of ice on land",
+      "synonyms": [
+        "ice river",
+        "ice stream",
+        "ice mass"
+      ],
+      "de": "der Gletscher"
+    },
+    "alternates": {
+      "lemma": "alternate",
+      "pos": "verb",
+      "definition": "to change back and forth between two states",
+      "synonyms": [
+        "switches",
+        "oscillates",
+        "shifts"
+      ],
+      "de": "wechseln, abwechseln"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adjective",
+      "definition": "lasting a long time",
+      "synonyms": [
+        "lengthy",
+        "extended",
+        "prolonged"
+      ],
+      "de": "lang"
+    },
+    "quiet": {
+      "lemma": "quiet",
+      "pos": "adjective",
+      "definition": "calm, with little activity",
+      "synonyms": [
+        "calm",
+        "still",
+        "inactive"
+      ],
+      "de": "ruhig"
+    },
+    "phases": {
+      "lemma": "phase",
+      "pos": "noun",
+      "definition": "a stage or period in a process",
+      "synonyms": [
+        "stages",
+        "periods",
+        "spells"
+      ],
+      "de": "die Phase"
+    },
+    "brief": {
+      "lemma": "brief",
+      "pos": "adjective",
+      "definition": "lasting a short time",
+      "synonyms": [
+        "short",
+        "quick",
+        "fleeting"
+      ],
+      "de": "kurz"
+    },
+    "surges": {
+      "lemma": "surge",
+      "pos": "noun",
+      "definition": "a sudden, strong forward movement",
+      "synonyms": [
+        "rushes",
+        "bursts",
+        "advances"
+      ],
+      "de": "der Vorstoß, der Ausbruch"
+    },
+    "flow": {
+      "lemma": "flow",
+      "pos": "verb",
+      "definition": "to move steadily, like a liquid",
+      "synonyms": [
+        "move",
+        "stream",
+        "slide"
+      ],
+      "de": "fließen"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "used to multiply (\"10 times faster\")",
+      "synonyms": [
+        "-fold",
+        "multiples"
+      ],
+      "de": "-mal"
+    },
+    "faster": {
+      "lemma": "fast",
+      "pos": "adverb",
+      "definition": "quickly (faster = more quickly)",
+      "synonyms": [
+        "quickly",
+        "rapidly",
+        "swiftly"
+      ],
+      "de": "schnell (schneller)"
+    },
+    "usual": {
+      "lemma": "usual",
+      "pos": "adjective",
+      "definition": "normal; happening most often",
+      "synonyms": [
+        "normal",
+        "typical",
+        "ordinary"
+      ],
+      "de": "üblich, gewöhnlich"
+    },
+    "glaciologists": {
+      "lemma": "glaciologist",
+      "pos": "noun",
+      "definition": "a scientist who studies glaciers and ice",
+      "synonyms": [
+        "ice scientists",
+        "glacier experts"
+      ],
+      "de": "der Glaziologe"
+    },
+    "debated": {
+      "lemma": "debate",
+      "pos": "verb",
+      "definition": "to argue about a subject",
+      "synonyms": [
+        "argued",
+        "disputed",
+        "discussed"
+      ],
+      "de": "debattieren, streiten über"
+    },
+    "triggered": {
+      "lemma": "trigger",
+      "pos": "verb",
+      "definition": "to cause something to start",
+      "synonyms": [
+        "set off",
+        "started",
+        "caused"
+      ],
+      "de": "auslösen"
+    },
+    "meltwater": {
+      "lemma": "meltwater",
+      "pos": "noun",
+      "definition": "water from melting ice or snow",
+      "synonyms": [
+        "melt",
+        "runoff"
+      ],
+      "de": "das Schmelzwasser"
+    },
+    "building": {
+      "lemma": "build",
+      "pos": "verb",
+      "definition": "to increase gradually (\"building up\")",
+      "synonyms": [
+        "accumulating",
+        "collecting",
+        "gathering"
+      ],
+      "de": "sich ansammeln"
+    },
+    "beneath": {
+      "lemma": "beneath",
+      "pos": "preposition",
+      "definition": "under; below",
+      "synonyms": [
+        "under",
+        "below",
+        "underneath"
+      ],
+      "de": "unter, unterhalb"
+    },
+    "ice": {
+      "lemma": "ice",
+      "pos": "noun",
+      "definition": "water frozen into a solid",
+      "synonyms": [
+        "frozen water",
+        "frost"
+      ],
+      "de": "das Eis"
+    },
+    "glaciologist": {
+      "lemma": "glaciologist",
+      "pos": "noun",
+      "definition": "a scientist who studies glaciers and ice",
+      "synonyms": [
+        "ice scientist",
+        "glacier expert"
+      ],
+      "de": "der Glaziologe"
+    },
+    "ingrid": {
+      "lemma": "Ingrid",
+      "pos": "proper noun",
+      "definition": "first name of Ingrid Haugland, a glaciologist in the notes",
+      "synonyms": [],
+      "de": "Ingrid"
+    },
+    "haugland": {
+      "lemma": "Haugland",
+      "pos": "proper noun",
+      "definition": "family name of Ingrid Haugland, a glaciologist in the notes",
+      "synonyms": [],
+      "de": "Haugland"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "verb",
+      "definition": "to begin with a goal (\"set out to\")",
+      "synonyms": [
+        "started",
+        "began",
+        "aimed"
+      ],
+      "de": "sich vornehmen (\"set out to\")"
+    },
+    "determine": {
+      "lemma": "determine",
+      "pos": "verb",
+      "definition": "to find out for certain",
+      "synonyms": [
+        "establish",
+        "find out",
+        "ascertain"
+      ],
+      "de": "feststellen, ermitteln"
+    },
+    "surge": {
+      "lemma": "surge",
+      "pos": "noun",
+      "definition": "a sudden, strong forward movement of a glacier",
+      "synonyms": [
+        "rush",
+        "burst",
+        "advance"
+      ],
+      "de": "der Vorstoß, der Ausbruch"
+    },
+    "svalbard": {
+      "lemma": "Svalbard",
+      "pos": "proper noun",
+      "definition": "a group of Norwegian islands in the Arctic Ocean",
+      "synonyms": [],
+      "de": "Svalbard"
+    },
+    "norwegian": {
+      "lemma": "Norwegian",
+      "pos": "adjective",
+      "definition": "belonging to Norway",
+      "synonyms": [
+        "of Norway"
+      ],
+      "de": "norwegisch"
+    },
+    "archipelago": {
+      "lemma": "archipelago",
+      "pos": "noun",
+      "definition": "a group of islands",
+      "synonyms": [
+        "island group",
+        "island chain",
+        "islands"
+      ],
+      "de": "der Archipel, die Inselgruppe"
+    },
+    "began": {
+      "lemma": "begin",
+      "pos": "verb",
+      "definition": "to start doing something",
+      "synonyms": [
+        "start",
+        "commence",
+        "set out"
+      ],
+      "de": "beginnen, anfangen"
+    },
+    "base": {
+      "lemma": "base",
+      "pos": "noun",
+      "definition": "the lowest part, the bottom",
+      "synonyms": [
+        "bottom",
+        "bed",
+        "foot"
+      ],
+      "de": "die Basis, der Grund"
+    },
+    "team": {
+      "lemma": "team",
+      "pos": "noun",
+      "definition": "a group of people working together",
+      "synonyms": [
+        "group",
+        "crew",
+        "unit"
+      ],
+      "de": "das Team"
+    },
+    "lowered": {
+      "lemma": "lower",
+      "pos": "verb",
+      "definition": "to move something down",
+      "synonyms": [
+        "let down",
+        "dropped",
+        "sank"
+      ],
+      "de": "herablassen"
+    },
+    "pressure": {
+      "lemma": "pressure",
+      "pos": "noun",
+      "definition": "the force pressing on a surface",
+      "synonyms": [
+        "force",
+        "load",
+        "stress"
+      ],
+      "de": "der Druck"
+    },
+    "sensors": {
+      "lemma": "sensor",
+      "pos": "noun",
+      "definition": "a device that measures something",
+      "synonyms": [
+        "detectors",
+        "gauges",
+        "probes"
+      ],
+      "de": "der Sensor"
+    },
+    "boreholes": {
+      "lemma": "borehole",
+      "pos": "noun",
+      "definition": "a deep, narrow hole drilled into the ground or ice",
+      "synonyms": [
+        "drill holes",
+        "shafts",
+        "bores"
+      ],
+      "de": "das Bohrloch"
+    },
+    "drilled": {
+      "lemma": "drill",
+      "pos": "verb",
+      "definition": "to make a hole with a turning tool",
+      "synonyms": [
+        "bored",
+        "pierced",
+        "sunk"
+      ],
+      "de": "bohren"
+    },
+    "bed": {
+      "lemma": "bed",
+      "pos": "noun",
+      "definition": "the ground beneath a glacier",
+      "synonyms": [
+        "base",
+        "floor",
+        "bottom"
+      ],
+      "de": "das Gletscherbett, der Untergrund"
+    },
+    "sites": {
+      "lemma": "site",
+      "pos": "noun",
+      "definition": "a place where archaeologists dig, or a place where measurements are taken",
+      "synonyms": [
+        "places",
+        "locations",
+        "spots"
+      ],
+      "de": "die Stelle, die Fundstätte"
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "written down so that it can be kept",
+      "synonyms": [
+        "documented",
+        "written down",
+        "noted"
+      ],
+      "de": "aufgezeichnet, festgehalten"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid in seas, rivers and living bodies",
+      "synonyms": [
+        "H2O",
+        "liquid",
+        "fluid"
+      ],
+      "de": "das Wasser"
+    },
+    "minutes": {
+      "lemma": "minute",
+      "pos": "noun",
+      "definition": "a period of sixty seconds",
+      "synonyms": [
+        "moments"
+      ],
+      "de": "die Minuten"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "rose": {
+      "lemma": "rise",
+      "pos": "verb",
+      "definition": "to increase",
+      "synonyms": [
+        "increased",
+        "climbed",
+        "went up"
+      ],
+      "de": "steigen"
+    },
+    "months": {
+      "lemma": "month",
+      "pos": "noun",
+      "definition": "one of the twelve periods into which a year is divided",
+      "synonyms": [
+        "four weeks",
+        "calendar month"
+      ],
+      "de": "der Monat"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "written down",
+        "made",
+        "jotted down"
+      ],
+      "de": "(Notizen) machen, anfertigen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "short pieces of writing that help you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "present": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to introduce or show something to others",
+      "synonyms": [
+        "introduce",
+        "show",
+        "describe"
+      ],
+      "de": "vorstellen, präsentieren"
+    },
+    "aim": {
+      "lemma": "aim",
+      "pos": "noun",
+      "definition": "what someone is trying to achieve",
+      "synonyms": [
+        "purpose",
+        "goal",
+        "objective"
+      ],
+      "de": "das Ziel"
+    },
+    "methodology": {
+      "lemma": "methodology",
+      "pos": "noun",
+      "definition": "the methods used in a study",
+      "synonyms": [
+        "methods",
+        "approach",
+        "procedure"
+      ],
+      "de": "die Methodik"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a detailed piece of research on a subject",
+      "synonyms": [
+        "research",
+        "investigation",
+        "analysis"
+      ],
+      "de": "die Studie, die Untersuchung"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discovered",
+        "learned",
+        "determined"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "using": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "applying",
+        "employing",
+        "drawing on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "surged": {
+      "lemma": "surge",
+      "pos": "verb",
+      "definition": "to move forward suddenly and strongly",
+      "synonyms": [
+        "rushed",
+        "advanced",
+        "burst forward"
+      ],
+      "de": "vorstoßen"
+    },
+    "seeking": {
+      "lemma": "seek",
+      "pos": "verb",
+      "definition": "to try to do or find",
+      "synonyms": [
+        "trying",
+        "aiming",
+        "attempting"
+      ],
+      "de": "suchen, anstreben"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employed",
+        "utilized",
+        "applied"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "record": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to write down information so it can be used later",
+      "synonyms": [
+        "note",
+        "register",
+        "document"
+      ],
+      "de": "verzeichnen, festhalten"
+    },
+    "triggers": {
+      "lemma": "trigger",
+      "pos": "verb",
+      "definition": "to cause something to start",
+      "synonyms": [
+        "sets off",
+        "starts",
+        "causes"
+      ],
+      "de": "auslösen"
+    },
+    "investigated": {
+      "lemma": "investigate",
+      "pos": "verb",
+      "definition": "to study something carefully to find out the truth",
+      "synonyms": [
+        "examined",
+        "studied",
+        "researched"
+      ],
+      "de": "untersuchen"
+    }
+  }
+}

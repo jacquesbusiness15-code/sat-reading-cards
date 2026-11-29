@@ -1,0 +1,1206 @@
+{
+  "id": "q-pointed-firs-earnings",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "The following text is from Sarah Orne Jewett's 1896 novel The Country of the Pointed Firs. The narrator, a writer spending the summer in a coastal Maine village, has been helping her landlady, Mrs. Todd, sell herbal remedies.\n\n… I found the July days fly fast, and it was not until I felt myself confronted with too great pride and pleasure in the display, one night, of two dollars and twenty-seven cents which I had taken in during the day, that I remembered a long piece of writing, sadly belated now, which I was bound to do. To have been patted kindly on the shoulder and called “darlin',” … to have had all the glory of making two dollars and twenty-seven cents in a single day, and then to renounce it all and withdraw from these pleasant successes, needed much resolution. Literary employments are so vexed with uncertainties at best, and it was not until the voice of conscience sounded louder in my ears than the sea on the nearest pebble beach that I said unkind words of withdrawal to Mrs. Todd."
+    }
+  ],
+  "question": "Based on the text, what can most reasonably be inferred about the narrator?",
+  "choices": {
+    "A": "Part of the shop's hold on her was that its rewards, however modest, came at once, unlike those of her writing.",
+    "B": "She seems to have feared that her success as a seller had left Mrs. Todd unable to manage the business without her.",
+    "C": "She evidently regarded her writing as worthier than the shop work, even though the writing paid her less.",
+    "D": "Acting as Mrs. Todd's partner, however enjoyable, was probably also her way of putting off a long piece of writing she found difficult."
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "The narrator lists the \"pleasant successes\" of the shop (affection, \"all the glory\" of $2.27 in a single day) and says giving them up \"needed much resolution.\" The next sentence, easy to skim past, explains why: \"Literary employments are so vexed with uncertainties at best.\" Put together, the shop's appeal was that its rewards, however small, came at once and for sure, while writing promises nothing. A says this in new words.",
+  "why": {
+    "B": "True in the novel, perhaps, but not in this text. The excerpt never says Mrs. Todd depends on her; the only cost of leaving that it mentions is her own loss of \"pleasant successes.\"",
+    "C": "The strongest trap. Her conscience does pull her back to the writing, but that shows a sense of duty (\"which I was bound to do\"), not a judgment that writing is worthier; and the text never says what writing pays her.",
+    "D": "Unsupported motive. The text says the days flew and she forgot the writing until that night; it never says she took up the shop work to avoid writing or that she found the writing hard."
+  },
+  "glossary": {
+    "following": {
+      "lemma": "following",
+      "pos": "adjective",
+      "definition": "coming next; about to be given",
+      "synonyms": [
+        "next",
+        "subsequent",
+        "below"
+      ],
+      "de": "folgend"
+    },
+    "text": {
+      "de": "der Text",
+      "definition": "a piece of writing that you read",
+      "lemma": "text",
+      "pos": "noun",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ]
+    },
+    "novel": {
+      "de": "der Roman",
+      "definition": "a long written story about imaginary people and events",
+      "lemma": "novel",
+      "pos": "noun",
+      "synonyms": [
+        "fiction",
+        "story",
+        "narrative"
+      ]
+    },
+    "country": {
+      "lemma": "country",
+      "pos": "noun",
+      "definition": "an area of land away from cities; a region (\"the Country of the Pointed Firs\")",
+      "synonyms": [
+        "region",
+        "land",
+        "countryside"
+      ],
+      "de": "die Gegend, das Land"
+    },
+    "pointed": {
+      "lemma": "pointed",
+      "pos": "adjective",
+      "definition": "having a sharp tip",
+      "synonyms": [
+        "sharp",
+        "tapering",
+        "peaked"
+      ],
+      "de": "spitz"
+    },
+    "narrator": {
+      "de": "der Erzähler",
+      "definition": "the person or voice that tells a story",
+      "lemma": "narrator",
+      "pos": "noun",
+      "synonyms": [
+        "storyteller",
+        "teller",
+        "speaker"
+      ]
+    },
+    "writer": {
+      "de": "der Schriftsteller, die Schriftstellerin",
+      "definition": "a person who writes books or poems",
+      "lemma": "writer",
+      "pos": "noun",
+      "synonyms": [
+        "author",
+        "novelist",
+        "poet"
+      ]
+    },
+    "spending": {
+      "lemma": "spend",
+      "pos": "verb",
+      "definition": "to pass time in a place",
+      "synonyms": [
+        "pass",
+        "stay",
+        "while away"
+      ],
+      "de": "verbringen"
+    },
+    "summer": {
+      "de": "der Sommer",
+      "definition": "the warmest season of the year",
+      "lemma": "summer",
+      "pos": "noun",
+      "synonyms": [
+        "summertime",
+        "midyear"
+      ]
+    },
+    "coastal": {
+      "de": "Küsten-, an der Küste",
+      "definition": "on or near the coast",
+      "lemma": "coastal",
+      "pos": "adjective",
+      "synonyms": [
+        "seaside",
+        "shoreline",
+        "littoral"
+      ]
+    },
+    "village": {
+      "de": "das Dorf",
+      "definition": "a small group of houses in the countryside",
+      "lemma": "village",
+      "pos": "noun",
+      "synonyms": [
+        "hamlet",
+        "settlement",
+        "small town"
+      ]
+    },
+    "helping": {
+      "de": "helfen",
+      "definition": "to make something easier",
+      "lemma": "help",
+      "pos": "verb",
+      "synonyms": [
+        "assist",
+        "aid",
+        "support"
+      ]
+    },
+    "mrs": {
+      "lemma": "Mrs",
+      "pos": "noun",
+      "definition": "a title used before the family name of a married woman",
+      "synonyms": [
+        "madam",
+        "missus"
+      ],
+      "de": "Frau (Anrede)"
+    },
+    "sell": {
+      "de": "verkaufen",
+      "definition": "to give something to someone in exchange for money",
+      "lemma": "sell",
+      "pos": "verb",
+      "synonyms": [
+        "trade",
+        "dispose of",
+        "part with"
+      ]
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover by experience that something is so",
+      "synonyms": [
+        "discover",
+        "experience",
+        "notice"
+      ],
+      "de": "feststellen, finden"
+    },
+    "july": {
+      "de": "der Juli",
+      "definition": "the seventh month of the year",
+      "lemma": "July",
+      "pos": "proper noun",
+      "synonyms": []
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "the time when it is light; a period of 24 hours",
+      "synonyms": [
+        "daytime",
+        "date"
+      ],
+      "de": "der Tag"
+    },
+    "fast": {
+      "lemma": "fast",
+      "pos": "adverb",
+      "definition": "quickly",
+      "synonyms": [
+        "quickly",
+        "swiftly",
+        "rapidly"
+      ],
+      "de": "schnell"
+    },
+    "felt": {
+      "de": "fühlen, empfinden",
+      "definition": "to experience an emotion",
+      "lemma": "feel",
+      "pos": "verb",
+      "synonyms": [
+        "experience",
+        "sense",
+        "be moved"
+      ]
+    },
+    "confronted": {
+      "de": "konfrontieren, gegenüberstellen",
+      "definition": "to bring someone face to face with something",
+      "lemma": "confront",
+      "pos": "verb",
+      "synonyms": [
+        "face",
+        "present",
+        "bring face to face"
+      ]
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "definition": "large in degree (\"too great\" = too much)",
+      "synonyms": [
+        "large",
+        "considerable",
+        "excessive"
+      ],
+      "de": "groß"
+    },
+    "pride": {
+      "de": "der Stolz",
+      "definition": "pleasure in one's achievements or possessions",
+      "lemma": "pride",
+      "pos": "noun",
+      "synonyms": [
+        "satisfaction",
+        "self-respect",
+        "dignity"
+      ]
+    },
+    "display": {
+      "lemma": "display",
+      "pos": "noun",
+      "definition": "the act of showing something to others",
+      "synonyms": [
+        "show",
+        "showing",
+        "exhibition"
+      ],
+      "de": "das Vorzeigen, die Zurschaustellung"
+    },
+    "night": {
+      "de": "die Nacht",
+      "definition": "the time of darkness between evening and morning",
+      "lemma": "night",
+      "pos": "noun",
+      "synonyms": [
+        "nighttime",
+        "darkness"
+      ]
+    },
+    "cents": {
+      "de": "der Cent",
+      "definition": "one hundredth of a dollar",
+      "lemma": "cent",
+      "pos": "noun",
+      "synonyms": [
+        "pennies"
+      ]
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "\"take in\": to receive money in sales",
+      "synonyms": [
+        "earn",
+        "collect",
+        "receive"
+      ],
+      "de": "einnehmen"
+    },
+    "day": {
+      "de": "der Tag",
+      "definition": "a period of twenty-four hours, or the time when it is light",
+      "lemma": "day",
+      "pos": "noun",
+      "synonyms": [
+        "daytime",
+        "twenty-four hours"
+      ]
+    },
+    "remembered": {
+      "de": "sich erinnern, behalten",
+      "definition": "to keep something in the mind",
+      "lemma": "remember",
+      "pos": "verb",
+      "synonyms": [
+        "recalled",
+        "retained",
+        "recollected"
+      ]
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adjective",
+      "definition": "of great length; lengthy",
+      "synonyms": [
+        "lengthy",
+        "extended",
+        "extensive"
+      ],
+      "de": "lang"
+    },
+    "piece": {
+      "lemma": "piece",
+      "pos": "noun",
+      "definition": "a single work of writing",
+      "synonyms": [
+        "work",
+        "composition",
+        "item"
+      ],
+      "de": "das Stück, das Werk"
+    },
+    "writing": {
+      "lemma": "writing",
+      "pos": "noun",
+      "definition": "something written; a written work, or the activity of writing",
+      "synonyms": [
+        "work",
+        "text",
+        "composition"
+      ],
+      "de": "das Schreiben, die Schrift"
+    },
+    "belated": {
+      "de": "nachträglich, verspätet",
+      "definition": "coming later than might be expected",
+      "lemma": "belated",
+      "pos": "adjective",
+      "synonyms": [
+        "late",
+        "delayed",
+        "overdue"
+      ]
+    },
+    "bound": {
+      "lemma": "bound",
+      "pos": "adjective",
+      "definition": "obliged; having a duty to do something",
+      "synonyms": [
+        "obliged",
+        "committed",
+        "duty-bound"
+      ],
+      "de": "verpflichtet"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "definition": "to address someone by a certain name",
+      "synonyms": [
+        "name",
+        "address as",
+        "term"
+      ],
+      "de": "nennen"
+    },
+    "making": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to earn money",
+      "synonyms": [
+        "earn",
+        "gain",
+        "bring in"
+      ],
+      "de": "verdienen"
+    },
+    "single": {
+      "de": "einzig, einzeln",
+      "definition": "only one",
+      "lemma": "single",
+      "pos": "adjective",
+      "synonyms": [
+        "one",
+        "sole",
+        "lone",
+        "individual"
+      ]
+    },
+    "needed": {
+      "de": "brauchen, benötigen",
+      "definition": "to require something",
+      "lemma": "need",
+      "pos": "verb",
+      "synonyms": [
+        "require",
+        "must have",
+        "depend on"
+      ]
+    },
+    "literary": {
+      "de": "literarisch, Literatur-",
+      "definition": "relating to literature",
+      "lemma": "literary",
+      "pos": "adjective",
+      "synonyms": [
+        "bookish",
+        "written",
+        "textual"
+      ]
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "\"at best\": even in the most favourable case",
+      "synonyms": [
+        "at most",
+        "optimally",
+        "ideally"
+      ],
+      "de": "bestenfalls"
+    },
+    "voice": {
+      "lemma": "voice",
+      "pos": "noun",
+      "definition": "an inner urge felt as if it were a voice speaking",
+      "synonyms": [
+        "call",
+        "prompting",
+        "urging"
+      ],
+      "de": "die Stimme"
+    },
+    "conscience": {
+      "de": "das Gewissen",
+      "definition": "a person's inner sense of right and wrong",
+      "lemma": "conscience",
+      "pos": "noun",
+      "synonyms": [
+        "moral sense",
+        "inner voice",
+        "principles"
+      ]
+    },
+    "sea": {
+      "de": "das Meer, die See",
+      "definition": "the salt water that covers most of the earth",
+      "lemma": "sea",
+      "pos": "noun",
+      "synonyms": [
+        "ocean",
+        "the deep"
+      ]
+    },
+    "nearest": {
+      "lemma": "near",
+      "pos": "adjective",
+      "definition": "close in distance (nearest = closest)",
+      "synonyms": [
+        "closest",
+        "nighest",
+        "adjacent"
+      ],
+      "de": "nah (am nächsten)"
+    },
+    "beach": {
+      "lemma": "beach",
+      "pos": "noun",
+      "definition": "a shore of sand or small stones beside the sea",
+      "synonyms": [
+        "shore",
+        "strand",
+        "seashore"
+      ],
+      "de": "der Strand"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "definition": "to speak words",
+      "synonyms": [
+        "speak",
+        "utter",
+        "tell"
+      ],
+      "de": "sagen"
+    },
+    "words": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "something said; a remark",
+      "synonyms": [
+        "remark",
+        "statement",
+        "utterance"
+      ],
+      "de": "das Wort"
+    },
+    "based": {
+      "lemma": "base",
+      "pos": "verb",
+      "definition": "\"based on\": using something as the reason or starting point",
+      "synonyms": [
+        "ground",
+        "found",
+        "rest"
+      ],
+      "de": "stützen (\"basierend auf\")"
+    },
+    "reasonably": {
+      "de": "vernünftigerweise",
+      "definition": "in a way that is fair and sensible",
+      "lemma": "reasonably",
+      "pos": "adverb",
+      "synonyms": [
+        "sensibly",
+        "logically",
+        "justifiably"
+      ]
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "activity done as one's job or task",
+      "synonyms": [
+        "labor",
+        "occupation",
+        "employment"
+      ],
+      "de": "die Arbeit"
+    },
+    "seems": {
+      "de": "scheinen",
+      "definition": "to appear to be",
+      "lemma": "seem",
+      "pos": "verb",
+      "synonyms": [
+        "appear",
+        "look",
+        "come across as"
+      ]
+    },
+    "partner": {
+      "de": "der Partner",
+      "definition": "one of two who live or work together and share benefits",
+      "lemma": "partner",
+      "pos": "noun",
+      "synonyms": [
+        "ally",
+        "associate",
+        "companion"
+      ]
+    },
+    "probably": {
+      "de": "wahrscheinlich",
+      "definition": "very likely",
+      "lemma": "probably",
+      "pos": "adverb",
+      "synonyms": [
+        "likely",
+        "presumably",
+        "most likely"
+      ]
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "a method of doing something",
+      "synonyms": [
+        "means",
+        "method",
+        "manner"
+      ],
+      "de": "die Art, der Weg"
+    },
+    "difficult": {
+      "de": "schwierig",
+      "definition": "not easy",
+      "lemma": "difficult",
+      "pos": "adjective",
+      "synonyms": [
+        "hard",
+        "tough",
+        "challenging"
+      ]
+    },
+    "sarah": {
+      "lemma": "Sarah",
+      "pos": "proper noun",
+      "definition": "first name of Sarah Orne Jewett (1849–1909), American writer",
+      "synonyms": [],
+      "de": "Sarah (Vorname)"
+    },
+    "orne": {
+      "lemma": "Orne",
+      "pos": "proper noun",
+      "definition": "middle name of Sarah Orne Jewett",
+      "synonyms": [],
+      "de": "Orne (Name)"
+    },
+    "jewett": {
+      "lemma": "Jewett",
+      "pos": "proper noun",
+      "definition": "family name of Sarah Orne Jewett, American writer from Maine",
+      "synonyms": [],
+      "de": "Jewett (Familienname)"
+    },
+    "firs": {
+      "lemma": "fir",
+      "pos": "noun",
+      "definition": "an evergreen tree with needles and cones",
+      "synonyms": [
+        "evergreen",
+        "conifer",
+        "spruce"
+      ],
+      "de": "die Tanne"
+    },
+    "maine": {
+      "lemma": "Maine",
+      "pos": "proper noun",
+      "definition": "a state in the far northeast of the United States",
+      "synonyms": [],
+      "de": "Maine (US-Bundesstaat)"
+    },
+    "landlady": {
+      "lemma": "landlady",
+      "pos": "noun",
+      "definition": "a woman who rents rooms to lodgers",
+      "synonyms": [
+        "hostess",
+        "proprietress",
+        "owner"
+      ],
+      "de": "die Vermieterin, die Wirtin"
+    },
+    "todd": {
+      "lemma": "Todd",
+      "pos": "proper noun",
+      "definition": "family name of Mrs. Almira Todd, the narrator's landlady",
+      "synonyms": [],
+      "de": "Todd (Familienname)"
+    },
+    "herbal": {
+      "lemma": "herbal",
+      "pos": "adjective",
+      "definition": "made from plants used as medicine",
+      "synonyms": [
+        "botanical",
+        "plant-based",
+        "vegetable"
+      ],
+      "de": "pflanzlich, Kräuter-"
+    },
+    "remedies": {
+      "lemma": "remedy",
+      "pos": "noun",
+      "definition": "a medicine or treatment for an illness",
+      "synonyms": [
+        "cure",
+        "medicine",
+        "treatment"
+      ],
+      "de": "das Heilmittel"
+    },
+    "fly": {
+      "lemma": "fly",
+      "pos": "verb",
+      "definition": "to pass very quickly (of time)",
+      "synonyms": [
+        "race",
+        "rush",
+        "speed"
+      ],
+      "de": "verfliegen"
+    },
+    "pleasure": {
+      "lemma": "pleasure",
+      "pos": "noun",
+      "definition": "a feeling of happy satisfaction",
+      "synonyms": [
+        "delight",
+        "enjoyment",
+        "joy"
+      ],
+      "de": "die Freude, das Vergnügen"
+    },
+    "dollars": {
+      "lemma": "dollar",
+      "pos": "noun",
+      "definition": "the main unit of money in the United States",
+      "synonyms": [
+        "buck",
+        "greenback"
+      ],
+      "de": "der Dollar"
+    },
+    "twenty-seven": {
+      "lemma": "twenty-seven",
+      "pos": "number",
+      "definition": "the number 27",
+      "synonyms": [
+        "27",
+        "three times nine"
+      ],
+      "de": "siebenundzwanzig"
+    },
+    "sadly": {
+      "lemma": "sadly",
+      "pos": "adverb",
+      "definition": "unfortunately; regrettably",
+      "synonyms": [
+        "unfortunately",
+        "regrettably",
+        "lamentably"
+      ],
+      "de": "leider, bedauerlicherweise"
+    },
+    "patted": {
+      "lemma": "pat",
+      "pos": "verb",
+      "definition": "to touch someone gently with an open hand",
+      "synonyms": [
+        "tap",
+        "stroke",
+        "touch"
+      ],
+      "de": "tätscheln, klopfen"
+    },
+    "kindly": {
+      "lemma": "kindly",
+      "pos": "adverb",
+      "definition": "in a kind, friendly way",
+      "synonyms": [
+        "gently",
+        "warmly",
+        "affectionately"
+      ],
+      "de": "freundlich, gütig"
+    },
+    "shoulder": {
+      "lemma": "shoulder",
+      "pos": "noun",
+      "definition": "the part of the body between the neck and the arm",
+      "synonyms": [
+        "upper arm",
+        "back"
+      ],
+      "de": "die Schulter"
+    },
+    "darlin": {
+      "lemma": "darling",
+      "pos": "noun",
+      "definition": "a word for someone dear (here in local speech)",
+      "synonyms": [
+        "dear",
+        "sweetheart",
+        "love"
+      ],
+      "de": "Liebling, Schatz"
+    },
+    "glory": {
+      "lemma": "glory",
+      "pos": "noun",
+      "definition": "great honor and pride in an achievement",
+      "synonyms": [
+        "honor",
+        "triumph",
+        "splendor"
+      ],
+      "de": "der Ruhm, die Herrlichkeit"
+    },
+    "renounce": {
+      "lemma": "renounce",
+      "pos": "verb",
+      "definition": "to give up something one enjoys or has a right to",
+      "synonyms": [
+        "give up",
+        "forgo",
+        "relinquish",
+        "abandon"
+      ],
+      "de": "verzichten auf, entsagen"
+    },
+    "withdraw": {
+      "lemma": "withdraw",
+      "pos": "verb",
+      "definition": "to stop taking part in something",
+      "synonyms": [
+        "pull out",
+        "retire",
+        "retreat"
+      ],
+      "de": "sich zurückziehen"
+    },
+    "pleasant": {
+      "lemma": "pleasant",
+      "pos": "adjective",
+      "definition": "enjoyable; giving pleasure",
+      "synonyms": [
+        "agreeable",
+        "enjoyable",
+        "delightful"
+      ],
+      "de": "angenehm"
+    },
+    "successes": {
+      "lemma": "success",
+      "pos": "noun",
+      "definition": "something that turns out well; an achievement",
+      "synonyms": [
+        "achievement",
+        "triumph",
+        "accomplishment"
+      ],
+      "de": "der Erfolg"
+    },
+    "resolution": {
+      "lemma": "resolution",
+      "pos": "noun",
+      "definition": "firm determination to do something",
+      "synonyms": [
+        "determination",
+        "resolve",
+        "willpower"
+      ],
+      "de": "die Entschlossenheit"
+    },
+    "employments": {
+      "lemma": "employment",
+      "pos": "noun",
+      "definition": "an occupation or activity one spends time on",
+      "synonyms": [
+        "occupation",
+        "pursuit",
+        "work"
+      ],
+      "de": "die Beschäftigung"
+    },
+    "vexed": {
+      "lemma": "vex",
+      "pos": "verb",
+      "definition": "to trouble or burden (\"vexed with\")",
+      "synonyms": [
+        "troubled",
+        "beset",
+        "plagued",
+        "afflicted"
+      ],
+      "de": "plagen, belasten"
+    },
+    "uncertainties": {
+      "lemma": "uncertainty",
+      "pos": "noun",
+      "definition": "something that is not known or sure",
+      "synonyms": [
+        "doubt",
+        "unpredictability",
+        "insecurity"
+      ],
+      "de": "die Ungewissheit"
+    },
+    "sounded": {
+      "lemma": "sound",
+      "pos": "verb",
+      "definition": "to make a noise; to be heard",
+      "synonyms": [
+        "ring",
+        "resound",
+        "echo"
+      ],
+      "de": "ertönen, klingen"
+    },
+    "louder": {
+      "lemma": "loud",
+      "pos": "adjective",
+      "definition": "making a lot of noise (louder = more so)",
+      "synonyms": [
+        "noisier",
+        "stronger",
+        "more insistent"
+      ],
+      "de": "laut (lauter)"
+    },
+    "ears": {
+      "lemma": "ear",
+      "pos": "noun",
+      "definition": "the part of the body used for hearing",
+      "synonyms": [
+        "hearing",
+        "lug"
+      ],
+      "de": "das Ohr"
+    },
+    "pebble": {
+      "lemma": "pebble",
+      "pos": "noun",
+      "definition": "a small smooth stone (\"pebble beach\")",
+      "synonyms": [
+        "stone",
+        "shingle",
+        "cobble"
+      ],
+      "de": "der Kiesel"
+    },
+    "unkind": {
+      "lemma": "unkind",
+      "pos": "adjective",
+      "definition": "not kind; hurtful",
+      "synonyms": [
+        "hurtful",
+        "harsh",
+        "unfriendly"
+      ],
+      "de": "unfreundlich, hart"
+    },
+    "withdrawal": {
+      "lemma": "withdrawal",
+      "pos": "noun",
+      "definition": "the act of pulling out of something",
+      "synonyms": [
+        "departure",
+        "retreat",
+        "exit"
+      ],
+      "de": "der Rückzug"
+    },
+    "inferred": {
+      "lemma": "infer",
+      "pos": "verb",
+      "definition": "to conclude something from evidence",
+      "synonyms": [
+        "deduce",
+        "conclude",
+        "gather"
+      ],
+      "de": "folgern, schließen"
+    },
+    "rewards": {
+      "lemma": "reward",
+      "pos": "noun",
+      "definition": "something good received for one's effort",
+      "synonyms": [
+        "return",
+        "benefit",
+        "prize",
+        "payoff"
+      ],
+      "de": "der Lohn, die Belohnung"
+    },
+    "acting": {
+      "lemma": "act",
+      "pos": "verb",
+      "definition": "to serve in a certain role (\"act as\")",
+      "synonyms": [
+        "serve",
+        "function",
+        "work"
+      ],
+      "de": "fungieren, tätig sein"
+    },
+    "business": {
+      "lemma": "business",
+      "pos": "noun",
+      "definition": "buying and selling; trade (\"business partner\")",
+      "synonyms": [
+        "trade",
+        "commerce",
+        "enterprise"
+      ],
+      "de": "das Geschäft"
+    },
+    "putting": {
+      "lemma": "put",
+      "pos": "verb",
+      "definition": "\"put off\": to delay doing something",
+      "synonyms": [
+        "delay",
+        "postpone",
+        "defer"
+      ],
+      "de": "aufschieben (\"put off\")"
+    },
+    "part": {
+      "de": "der Teil; zum Teil",
+      "definition": "a portion of something; 'in part' means partly",
+      "lemma": "part",
+      "pos": "noun",
+      "synonyms": [
+        "portion",
+        "share",
+        "degree"
+      ]
+    },
+    "shop": {
+      "de": "das Geschäft, die Werkstatt",
+      "definition": "a business or workshop; 'set up shop' means start a business in a place",
+      "lemma": "shop",
+      "pos": "noun",
+      "synonyms": [
+        "business",
+        "workshop",
+        "store"
+      ]
+    },
+    "hold": {
+      "lemma": "hold",
+      "pos": "noun",
+      "definition": "power to attract and keep someone (\"hold on her\")",
+      "synonyms": [
+        "grip",
+        "pull",
+        "attraction",
+        "sway"
+      ],
+      "de": "der Reiz, die Anziehungskraft"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "to whatever degree; no matter how (\"however modest\")",
+      "synonyms": [
+        "no matter how",
+        "whatever",
+        "regardless how"
+      ],
+      "de": "wie ... auch immer"
+    },
+    "modest": {
+      "de": "bescheiden, gemäßigt",
+      "definition": "limited; not claiming too much",
+      "lemma": "modest",
+      "pos": "adjective",
+      "synonyms": [
+        "limited",
+        "moderate",
+        "restrained"
+      ]
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to arrive or happen",
+      "synonyms": [
+        "arrive",
+        "appear",
+        "happen"
+      ],
+      "de": "kommen"
+    },
+    "unlike": {
+      "de": "im Gegensatz zu, anders als",
+      "definition": "in contrast to; different from",
+      "lemma": "unlike",
+      "pos": "preposition",
+      "synonyms": [
+        "in contrast to",
+        "different from",
+        "as opposed to"
+      ]
+    },
+    "feared": {
+      "de": "befürchten, fürchten",
+      "definition": "to be worried that something bad may happen",
+      "lemma": "fear",
+      "pos": "verb",
+      "synonyms": [
+        "worry",
+        "dread",
+        "be afraid"
+      ]
+    },
+    "success": {
+      "de": "der Erfolg",
+      "definition": "achieving a desired result",
+      "lemma": "success",
+      "pos": "noun",
+      "synonyms": [
+        "achievement",
+        "effectiveness",
+        "triumph"
+      ]
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to cause someone to be in a certain state",
+      "synonyms": [
+        "make",
+        "render",
+        "cause"
+      ],
+      "de": "(in einem Zustand) zurücklassen"
+    },
+    "unable": {
+      "de": "unfähig, nicht in der Lage",
+      "definition": "not able to do something",
+      "lemma": "unable",
+      "pos": "adjective",
+      "synonyms": [
+        "incapable",
+        "powerless",
+        "not able"
+      ]
+    },
+    "manage": {
+      "lemma": "manage",
+      "pos": "verb",
+      "definition": "to run or be in charge of a business",
+      "synonyms": [
+        "run",
+        "operate",
+        "handle"
+      ],
+      "de": "führen, leiten"
+    },
+    "evidently": {
+      "de": "offensichtlich, offenbar",
+      "definition": "in a way that is clear from the evidence",
+      "lemma": "evidently",
+      "pos": "adverb",
+      "synonyms": [
+        "clearly",
+        "apparently",
+        "plainly"
+      ]
+    },
+    "regarded": {
+      "de": "betrachten, ansehen",
+      "definition": "to think of something in a particular way",
+      "lemma": "regard",
+      "pos": "verb",
+      "synonyms": [
+        "consider",
+        "view",
+        "see"
+      ]
+    },
+    "paid": {
+      "lemma": "pay",
+      "pos": "verb",
+      "definition": "to give someone money for work",
+      "synonyms": [
+        "earn",
+        "remunerate",
+        "reward"
+      ],
+      "de": "bezahlen, einbringen"
+    },
+    "seller": {
+      "lemma": "seller",
+      "pos": "noun",
+      "definition": "a person who sells things",
+      "synonyms": [
+        "vendor",
+        "salesperson",
+        "merchant"
+      ],
+      "de": "die Verkäuferin, der Verkäufer"
+    },
+    "worthier": {
+      "lemma": "worthy",
+      "pos": "adjective",
+      "definition": "deserving respect or effort (worthier = more so)",
+      "synonyms": [
+        "nobler",
+        "more valuable",
+        "more deserving"
+      ],
+      "de": "wertvoller, würdiger"
+    },
+    "enjoyable": {
+      "lemma": "enjoyable",
+      "pos": "adjective",
+      "definition": "giving pleasure",
+      "synonyms": [
+        "pleasant",
+        "agreeable",
+        "delightful"
+      ],
+      "de": "angenehm, erfreulich"
+    }
+  }
+}

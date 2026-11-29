@@ -1,0 +1,1083 @@
+{
+  "id": "q-melanosome-ratios",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "blocks": [
+    {
+      "text": "Microscopic pigment-bearing structures called melanosomes, preserved in some fossil feathers, have let paleontologists propose colors for extinct animals, since in living birds a melanosome's shape tracks its pigment: elongated ones mostly hold black or gray eumelanin, rounder ones reddish phaeomelanin. Critics have argued that burial shrinks melanosomes, pointing out that fossil ones are often markedly smaller than those of living birds. When paleontologist Kofi Asante-Breyer heated modern feathers under high pressure to mimic burial, the melanosomes did shrink, by up to a third, but in length and width alike, leaving the proportions that published color inferences rely on nearly unchanged—though experiments lasting days, he concedes, cannot reveal what slow chemical change over millions of years might do."
+    }
+  ],
+  "question": "Which choice best states the main purpose of the text?",
+  "choices": {
+    "A": "To report experimental evidence that, at least over the short term, burial shrinks melanosomes too little to affect the colors inferred from them.",
+    "B": "To caution that colors proposed for extinct animals may remain unreliable until the effects of slow chemical change on melanosomes are known.",
+    "C": "To explain why fossil melanosomes are often smaller than those of living birds and what that difference reveals about the colors of extinct animals.",
+    "D": "To argue that an alteration critics pointed to is real but leaves intact the feature on which color inferences depend."
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "Critics argue that burial shrinks melanosomes. Asante-Breyer's experiment confirms it (\"did shrink, by up to a third\") but finds that the shrinkage happened \"in length and width alike,\" so the proportions that color inferences use are \"nearly unchanged.\" The text grants the critics' point and argues that it does not touch what the method relies on. That is D. The closing concession about slow chemical change limits the argument but is not its purpose.",
+  "why": {
+    "A": "The strongest trap: cautious, and its \"short term\" matches the closing concession. But it gives the wrong reason the colors survive. The shrinkage was not small (\"by up to a third\"); the inferences hold because the melanosomes shrank \"in length and width alike,\" leaving their proportions unchanged.",
+    "B": "This is the conceded point, not the main one. The text mentions slow chemical change only in a \"though\" clause after arguing that the inferences survive the shrinkage.",
+    "C": "Half right: the experiment does suggest why fossil melanosomes are smaller. But the size difference reveals nothing about color; color is inferred from proportions, which the shrinkage left unchanged."
+  },
+  "glossary": {
+    "microscopic": {
+      "lemma": "microscopic",
+      "pos": "adjective",
+      "definition": "so small it can be seen only with a microscope",
+      "synonyms": [
+        "tiny",
+        "minute",
+        "infinitesimal"
+      ],
+      "de": "mikroskopisch klein"
+    },
+    "pigment-bearing": {
+      "lemma": "pigment-bearing",
+      "pos": "adjective",
+      "definition": "containing pigment, the substance that gives color",
+      "synonyms": [
+        "pigmented",
+        "color-carrying"
+      ],
+      "de": "pigmenthaltig"
+    },
+    "structures": {
+      "lemma": "structure",
+      "pos": "noun",
+      "definition": "a part of a living thing with a definite form",
+      "synonyms": [
+        "bodies",
+        "parts",
+        "units"
+      ],
+      "de": "die Struktur, das Gebilde"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "definition": "named; having a particular name",
+      "synonyms": [
+        "named",
+        "known as",
+        "termed"
+      ],
+      "de": "genannt"
+    },
+    "melanosomes": {
+      "lemma": "melanosome",
+      "pos": "noun",
+      "definition": "a tiny body inside a cell that contains melanin pigment",
+      "synonyms": [
+        "pigment granules",
+        "pigment bodies"
+      ],
+      "de": "das Melanosom"
+    },
+    "preserved": {
+      "lemma": "preserve",
+      "pos": "verb",
+      "definition": "to keep remains from decaying, as in fossils",
+      "synonyms": [
+        "kept",
+        "fossilized",
+        "conserved"
+      ],
+      "de": "erhalten"
+    },
+    "fossil": {
+      "lemma": "fossil",
+      "pos": "adjective",
+      "definition": "preserved in rock from an ancient time",
+      "synonyms": [
+        "fossilized",
+        "petrified",
+        "ancient"
+      ],
+      "de": "fossil"
+    },
+    "feathers": {
+      "lemma": "feather",
+      "pos": "noun",
+      "definition": "one of the light, soft growths that cover a bird's body",
+      "synonyms": [
+        "plume",
+        "quill"
+      ],
+      "de": "die Feder"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "definition": "to allow something to happen",
+      "synonyms": [
+        "allow",
+        "enable",
+        "permit"
+      ],
+      "de": "lassen, ermöglichen"
+    },
+    "paleontologists": {
+      "lemma": "paleontologist",
+      "pos": "noun",
+      "definition": "a scientist who studies fossils and ancient life",
+      "synonyms": [
+        "fossil scientists",
+        "palaeontologists"
+      ],
+      "de": "der Paläontologe, die Paläontologin"
+    },
+    "propose": {
+      "lemma": "propose",
+      "pos": "verb",
+      "definition": "to put forward an idea for others to consider",
+      "synonyms": [
+        "suggest",
+        "put forward",
+        "advance"
+      ],
+      "de": "vorschlagen"
+    },
+    "colors": {
+      "lemma": "color",
+      "pos": "noun",
+      "definition": "the look of a surface as red, black, brown and so on",
+      "synonyms": [
+        "hues",
+        "shades",
+        "tints"
+      ],
+      "de": "die Farbe"
+    },
+    "extinct": {
+      "lemma": "extinct",
+      "pos": "adjective",
+      "definition": "no longer existing; died out",
+      "synonyms": [
+        "vanished",
+        "died out",
+        "lost"
+      ],
+      "de": "ausgestorben"
+    },
+    "animals": {
+      "lemma": "animal",
+      "pos": "noun",
+      "definition": "a living creature that is not a plant or person",
+      "synonyms": [
+        "creatures",
+        "beasts",
+        "fauna"
+      ],
+      "de": "das Tier"
+    },
+    "living": {
+      "lemma": "living",
+      "pos": "adjective",
+      "definition": "alive now",
+      "synonyms": [
+        "live",
+        "existing",
+        "modern"
+      ],
+      "de": "lebend"
+    },
+    "birds": {
+      "lemma": "bird",
+      "pos": "noun",
+      "definition": "an animal with feathers and wings that lays eggs",
+      "synonyms": [
+        "fowl",
+        "avians",
+        "feathered creatures"
+      ],
+      "de": "der Vogel"
+    },
+    "melanosome": {
+      "lemma": "melanosome",
+      "pos": "noun",
+      "definition": "a tiny body inside a cell that contains melanin pigment",
+      "synonyms": [
+        "pigment granule",
+        "pigment body"
+      ],
+      "de": "das Melanosom"
+    },
+    "shape": {
+      "lemma": "shape",
+      "pos": "noun",
+      "definition": "the outline or form of something",
+      "synonyms": [
+        "form",
+        "outline",
+        "contour"
+      ],
+      "de": "die Form, die Gestalt"
+    },
+    "tracks": {
+      "lemma": "track",
+      "pos": "verb",
+      "definition": "to change in step with something; to follow closely",
+      "synonyms": [
+        "follows",
+        "matches",
+        "mirrors"
+      ],
+      "de": "entsprechen, folgen"
+    },
+    "pigment": {
+      "lemma": "pigment",
+      "pos": "noun",
+      "definition": "a natural substance that gives color to tissue",
+      "synonyms": [
+        "coloring",
+        "colorant",
+        "dye"
+      ],
+      "de": "das Pigment"
+    },
+    "elongated": {
+      "lemma": "elongated",
+      "pos": "adjective",
+      "definition": "long and thin",
+      "synonyms": [
+        "long",
+        "stretched",
+        "oblong"
+      ],
+      "de": "länglich"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used to avoid repeating a noun (here, melanosomes)",
+      "synonyms": [
+        "those",
+        "examples"
+      ],
+      "de": "welche, die"
+    },
+    "mostly": {
+      "lemma": "mostly",
+      "pos": "adverb",
+      "definition": "mainly; most of the time",
+      "synonyms": [
+        "mainly",
+        "largely",
+        "chiefly"
+      ],
+      "de": "hauptsächlich, meist"
+    },
+    "hold": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to contain",
+      "synonyms": [
+        "contain",
+        "carry",
+        "store"
+      ],
+      "de": "enthalten"
+    },
+    "black": {
+      "lemma": "black",
+      "pos": "adjective",
+      "definition": "of the darkest color",
+      "synonyms": [
+        "dark",
+        "jet",
+        "ebony"
+      ],
+      "de": "schwarz"
+    },
+    "gray": {
+      "lemma": "gray",
+      "pos": "adjective",
+      "definition": "of a color between black and white",
+      "synonyms": [
+        "grey",
+        "ashen",
+        "silvery"
+      ],
+      "de": "grau"
+    },
+    "eumelanin": {
+      "lemma": "eumelanin",
+      "pos": "noun",
+      "definition": "a dark pigment that gives black or brown color",
+      "synonyms": [
+        "dark melanin"
+      ],
+      "de": "das Eumelanin"
+    },
+    "rounder": {
+      "lemma": "round",
+      "pos": "adjective",
+      "definition": "shaped like a ball or circle (rounder = more round)",
+      "synonyms": [
+        "more circular",
+        "more spherical",
+        "plumper"
+      ],
+      "de": "rund (runder)"
+    },
+    "reddish": {
+      "lemma": "reddish",
+      "pos": "adjective",
+      "definition": "somewhat red",
+      "synonyms": [
+        "ruddy",
+        "rusty",
+        "reddish-brown"
+      ],
+      "de": "rötlich"
+    },
+    "phaeomelanin": {
+      "lemma": "phaeomelanin",
+      "pos": "noun",
+      "definition": "a pigment that gives reddish or yellowish color",
+      "synonyms": [
+        "red melanin"
+      ],
+      "de": "das Phäomelanin"
+    },
+    "critics": {
+      "lemma": "critic",
+      "pos": "noun",
+      "definition": "a person who finds fault with an idea or method",
+      "synonyms": [
+        "skeptics",
+        "detractors",
+        "opponents"
+      ],
+      "de": "der Kritiker"
+    },
+    "argued": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons for a view",
+      "synonyms": [
+        "contended",
+        "maintained",
+        "claimed"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "burial": {
+      "lemma": "burial",
+      "pos": "noun",
+      "definition": "in geology, being covered by more and more layers of rock or sediment",
+      "synonyms": [
+        "covering",
+        "entombment",
+        "submergence"
+      ],
+      "de": "die Versenkung, die Überdeckung"
+    },
+    "shrinks": {
+      "lemma": "shrink",
+      "pos": "verb",
+      "definition": "to make or become smaller",
+      "synonyms": [
+        "contracts",
+        "reduces",
+        "diminishes"
+      ],
+      "de": "schrumpfen lassen"
+    },
+    "pointing": {
+      "lemma": "point out",
+      "pos": "verb",
+      "definition": "to draw attention to something",
+      "synonyms": [
+        "noting",
+        "indicating",
+        "observing"
+      ],
+      "de": "hinweisen"
+    },
+    "markedly": {
+      "lemma": "markedly",
+      "pos": "adverb",
+      "definition": "clearly and noticeably",
+      "synonyms": [
+        "noticeably",
+        "distinctly",
+        "considerably"
+      ],
+      "de": "deutlich, merklich"
+    },
+    "smaller": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "less in size or amount",
+      "synonyms": [
+        "lesser",
+        "little",
+        "minor"
+      ],
+      "de": "klein (kleiner)"
+    },
+    "paleontologist": {
+      "lemma": "paleontologist",
+      "pos": "noun",
+      "definition": "a scientist who studies fossils and ancient life",
+      "synonyms": [
+        "fossil scientist",
+        "palaeontologist"
+      ],
+      "de": "der Paläontologe, die Paläontologin"
+    },
+    "kofi": {
+      "lemma": "Kofi Asante-Breyer",
+      "pos": "proper noun",
+      "definition": "first name of Kofi Asante-Breyer, a paleontologist in the text",
+      "synonyms": [],
+      "de": "Kofi (Vorname)"
+    },
+    "asante-breyer": {
+      "lemma": "Asante-Breyer",
+      "pos": "proper noun",
+      "definition": "family name of the paleontologist in the text",
+      "synonyms": [],
+      "de": "Asante-Breyer (Nachname)"
+    },
+    "heated": {
+      "lemma": "heat",
+      "pos": "verb",
+      "definition": "made hot",
+      "synonyms": [
+        "warmed",
+        "baked",
+        "fired"
+      ],
+      "de": "erhitzen"
+    },
+    "modern": {
+      "lemma": "modern",
+      "pos": "adjective",
+      "definition": "living or existing now, not long ago",
+      "synonyms": [
+        "present-day",
+        "contemporary",
+        "current"
+      ],
+      "de": "heutig, modern"
+    },
+    "high": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "great in amount or force",
+      "synonyms": [
+        "great",
+        "intense",
+        "strong"
+      ],
+      "de": "hoch"
+    },
+    "pressure": {
+      "lemma": "pressure",
+      "pos": "noun",
+      "definition": "a steady force pressing on something",
+      "synonyms": [
+        "force",
+        "compression",
+        "weight"
+      ],
+      "de": "der Druck"
+    },
+    "mimic": {
+      "lemma": "mimic",
+      "pos": "verb",
+      "definition": "to copy or imitate",
+      "synonyms": [
+        "imitate",
+        "simulate",
+        "reproduce"
+      ],
+      "de": "nachahmen, simulieren"
+    },
+    "shrink": {
+      "lemma": "shrink",
+      "pos": "verb",
+      "definition": "to become smaller",
+      "synonyms": [
+        "contract",
+        "dwindle",
+        "diminish"
+      ],
+      "de": "schrumpfen"
+    },
+    "length": {
+      "lemma": "length",
+      "pos": "noun",
+      "definition": "the measurement of something from end to end",
+      "synonyms": [
+        "extent",
+        "span",
+        "long side"
+      ],
+      "de": "die Länge"
+    },
+    "width": {
+      "lemma": "width",
+      "pos": "noun",
+      "definition": "how wide something is from side to side",
+      "synonyms": [
+        "breadth",
+        "broadness",
+        "span"
+      ],
+      "de": "die Breite"
+    },
+    "alike": {
+      "lemma": "alike",
+      "pos": "adverb",
+      "definition": "in the same way; equally",
+      "synonyms": [
+        "equally",
+        "similarly",
+        "uniformly"
+      ],
+      "de": "gleichermaßen"
+    },
+    "leaving": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to cause something to remain behind",
+      "synonyms": [
+        "producing",
+        "creating",
+        "depositing"
+      ],
+      "de": "hinterlassen"
+    },
+    "proportions": {
+      "lemma": "proportion",
+      "pos": "noun",
+      "definition": "the relation of one dimension to another, such as length to width",
+      "synonyms": [
+        "ratios",
+        "relations",
+        "dimensions"
+      ],
+      "de": "das Verhältnis, die Proportion"
+    },
+    "published": {
+      "lemma": "publish",
+      "pos": "verb",
+      "definition": "to print and make public",
+      "synonyms": [
+        "issue",
+        "release",
+        "print"
+      ],
+      "de": "veröffentlichen"
+    },
+    "color": {
+      "lemma": "color",
+      "pos": "noun",
+      "definition": "the look of a surface as red, green, brown and so on",
+      "synonyms": [
+        "hue",
+        "shade",
+        "tint"
+      ],
+      "de": "die Farbe"
+    },
+    "inferences": {
+      "lemma": "inference",
+      "pos": "noun",
+      "definition": "a conclusion reached from evidence",
+      "synonyms": [
+        "conclusions",
+        "deductions",
+        "reconstructions"
+      ],
+      "de": "die Schlussfolgerung"
+    },
+    "rely": {
+      "lemma": "rely",
+      "pos": "verb",
+      "definition": "to depend on something (\"rely on\")",
+      "synonyms": [
+        "depend",
+        "count",
+        "lean"
+      ],
+      "de": "sich verlassen (auf)"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost",
+      "synonyms": [
+        "almost",
+        "close to",
+        "practically"
+      ],
+      "de": "fast, beinahe"
+    },
+    "unchanged": {
+      "lemma": "unchanged",
+      "pos": "adjective",
+      "definition": "not different from before",
+      "synonyms": [
+        "unaltered",
+        "the same",
+        "steady"
+      ],
+      "de": "unverändert"
+    },
+    "experiments": {
+      "lemma": "experiment",
+      "pos": "noun",
+      "definition": "a scientific test done to find something out",
+      "synonyms": [
+        "tests",
+        "trials",
+        "studies"
+      ],
+      "de": "das Experiment, der Versuch"
+    },
+    "lasting": {
+      "lemma": "lasting",
+      "pos": "adjective",
+      "definition": "continuing for a long time",
+      "synonyms": [
+        "enduring",
+        "durable",
+        "long-term"
+      ],
+      "de": "dauerhaft"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period of 24 hours",
+      "synonyms": [
+        "24 hours",
+        "dates"
+      ],
+      "de": "der Tag"
+    },
+    "concedes": {
+      "de": "zugeben, einräumen",
+      "definition": "to admit that something is true",
+      "lemma": "concede",
+      "pos": "verb",
+      "synonyms": [
+        "admit",
+        "grant",
+        "acknowledge"
+      ]
+    },
+    "reveal": {
+      "lemma": "reveal",
+      "pos": "verb",
+      "definition": "to make known",
+      "synonyms": [
+        "show",
+        "disclose",
+        "expose"
+      ],
+      "de": "enthüllen, zeigen"
+    },
+    "slow": {
+      "lemma": "slow",
+      "pos": "adjective",
+      "definition": "taking a long time",
+      "synonyms": [
+        "delayed",
+        "tardy",
+        "sluggish"
+      ],
+      "de": "langsam"
+    },
+    "chemical": {
+      "de": "chemisch",
+      "definition": "relating to the substances things are made of and how they react",
+      "lemma": "chemical",
+      "pos": "adjective",
+      "synonyms": [
+        "molecular",
+        "compositional",
+        "analytical"
+      ]
+    },
+    "change": {
+      "lemma": "change",
+      "pos": "noun",
+      "definition": "the process of becoming different",
+      "synonyms": [
+        "alteration",
+        "transformation",
+        "modification"
+      ],
+      "de": "die Veränderung"
+    },
+    "millions": {
+      "lemma": "million",
+      "pos": "noun",
+      "definition": "the number 1,000,000 (in \"millions of\": a very large number)",
+      "synonyms": [
+        "masses",
+        "multitudes"
+      ],
+      "de": "die Million"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelvemonth",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to say or express clearly",
+      "synonyms": [
+        "expresses",
+        "declares",
+        "sets out"
+      ],
+      "de": "angeben, darlegen"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "purpose": {
+      "lemma": "purpose",
+      "pos": "noun",
+      "definition": "the reason something is done",
+      "synonyms": [
+        "aim",
+        "goal",
+        "function"
+      ],
+      "de": "der Zweck"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "report": {
+      "lemma": "report",
+      "pos": "verb",
+      "definition": "to tell others about something",
+      "synonyms": [
+        "tell",
+        "relate",
+        "describe"
+      ],
+      "de": "berichten"
+    },
+    "experimental": {
+      "lemma": "experimental",
+      "pos": "adjective",
+      "definition": "coming from scientific experiments",
+      "synonyms": [
+        "empirical",
+        "test-based",
+        "laboratory"
+      ],
+      "de": "experimentell"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show whether something is true",
+      "synonyms": [
+        "proof",
+        "data",
+        "support"
+      ],
+      "de": "der Beleg, die Evidenz"
+    },
+    "short": {
+      "lemma": "short",
+      "pos": "adjective",
+      "definition": "lasting a little time (\"short term\")",
+      "synonyms": [
+        "brief",
+        "near",
+        "limited"
+      ],
+      "de": "kurz"
+    },
+    "term": {
+      "lemma": "term",
+      "pos": "noun",
+      "definition": "a period of time (\"short term\")",
+      "synonyms": [
+        "period",
+        "span",
+        "run"
+      ],
+      "de": "der Zeitraum, die Frist"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adverb",
+      "definition": "to a small degree (\"too little\")",
+      "synonyms": [
+        "slightly",
+        "barely",
+        "scarcely"
+      ],
+      "de": "wenig"
+    },
+    "affect": {
+      "lemma": "affect",
+      "pos": "verb",
+      "definition": "to have an influence on something",
+      "synonyms": [
+        "alter",
+        "influence",
+        "change"
+      ],
+      "de": "beeinflussen"
+    },
+    "inferred": {
+      "lemma": "infer",
+      "pos": "verb",
+      "definition": "to conclude something from evidence",
+      "synonyms": [
+        "deduce",
+        "conclude",
+        "gather"
+      ],
+      "de": "folgern, schließen"
+    },
+    "caution": {
+      "lemma": "caution",
+      "pos": "verb",
+      "definition": "to warn someone to be careful about a conclusion",
+      "synonyms": [
+        "warn",
+        "advise",
+        "counsel"
+      ],
+      "de": "warnen, zur Vorsicht mahnen"
+    },
+    "proposed": {
+      "lemma": "propose",
+      "pos": "verb",
+      "definition": "to put forward an idea for others to consider",
+      "synonyms": [
+        "suggested",
+        "put forward",
+        "advanced"
+      ],
+      "de": "vorschlagen"
+    },
+    "remain": {
+      "lemma": "remain",
+      "pos": "verb",
+      "definition": "to continue to be",
+      "synonyms": [
+        "stay",
+        "continue",
+        "persist"
+      ],
+      "de": "bleiben"
+    },
+    "unreliable": {
+      "lemma": "unreliable",
+      "pos": "adjective",
+      "definition": "not able to be trusted",
+      "synonyms": [
+        "undependable",
+        "untrustworthy",
+        "doubtful"
+      ],
+      "de": "unzuverlässig"
+    },
+    "effects": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a change caused by something",
+      "synonyms": [
+        "result",
+        "influence",
+        "impact"
+      ],
+      "de": "die Wirkung"
+    },
+    "known": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "to have information about something",
+      "synonyms": [
+        "understood",
+        "established",
+        "determined"
+      ],
+      "de": "kennen, wissen"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give the reason for something",
+      "synonyms": [
+        "account for",
+        "clarify",
+        "make clear"
+      ],
+      "de": "erklären"
+    },
+    "difference": {
+      "lemma": "difference",
+      "pos": "noun",
+      "definition": "the way in which two things are not the same",
+      "synonyms": [
+        "gap",
+        "disparity",
+        "contrast"
+      ],
+      "de": "der Unterschied"
+    },
+    "reveals": {
+      "lemma": "reveal",
+      "pos": "verb",
+      "definition": "to show something that was not easy to see",
+      "synonyms": [
+        "shows",
+        "discloses",
+        "exposes"
+      ],
+      "de": "zeigen, enthüllen"
+    },
+    "argue": {
+      "de": "argumentieren, behaupten",
+      "definition": "to give reasons in support of a claim",
+      "lemma": "argue",
+      "pos": "verb",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ]
+    },
+    "alteration": {
+      "lemma": "alteration",
+      "pos": "noun",
+      "definition": "a change",
+      "synonyms": [
+        "change",
+        "modification",
+        "transformation"
+      ],
+      "de": "die Veränderung"
+    },
+    "pointed": {
+      "lemma": "point out",
+      "pos": "verb",
+      "definition": "to draw attention to something",
+      "synonyms": [
+        "noted",
+        "indicated",
+        "observed"
+      ],
+      "de": "hinweisen"
+    },
+    "real": {
+      "de": "wirklich, tatsächlich",
+      "definition": "actually existing, not imagined",
+      "lemma": "real",
+      "pos": "adjective",
+      "synonyms": [
+        "actual",
+        "genuine",
+        "true"
+      ]
+    },
+    "leaves": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to let something stay in a certain state",
+      "synonyms": [
+        "keeps",
+        "lets stay",
+        "allows to remain"
+      ],
+      "de": "lassen"
+    },
+    "intact": {
+      "lemma": "intact",
+      "pos": "adjective",
+      "definition": "not damaged or reduced",
+      "synonyms": [
+        "undamaged",
+        "whole",
+        "unharmed"
+      ],
+      "de": "unversehrt, intakt"
+    },
+    "feature": {
+      "lemma": "feature",
+      "pos": "noun",
+      "definition": "a distinctive property or part",
+      "synonyms": [
+        "trait",
+        "attribute",
+        "characteristic"
+      ],
+      "de": "das Merkmal"
+    },
+    "depend": {
+      "lemma": "depend",
+      "pos": "verb",
+      "definition": "\"depend on\" = to be caused or decided by something",
+      "synonyms": [
+        "rest",
+        "hinge",
+        "rely"
+      ],
+      "de": "abhängen (von)"
+    }
+  }
+}

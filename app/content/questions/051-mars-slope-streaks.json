@@ -1,0 +1,620 @@
+{
+  "id": "q-mars-slope-streaks",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "Recurring slope lineae—dark streaks that lengthen down steep Martian slopes in warm seasons and then fade—were first read as seeps of salty water. Later analyses found that the streaks end on slopes about as steep as those on which dry sand comes to rest, which favors flows of loose grains; yet hydrated salts have been reported along some of them. Planetary scientist Ilse Varga builds the granular-flow account into her models of slope activity while still checking each new salt detection against it, treating that account as ______."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "superseded",
+    "B": "provisional",
+    "C": "definitive",
+    "D": "conjectural"
+  },
+  "answer": "B",
+  "explanation": "Varga does two things at once: she \"builds the granular-flow account into her models\" (she accepts and uses it) and keeps \"checking each new salt detection against it\" (she is ready to revise it). An account accepted for now but open to revision is \"provisional.\"",
+  "why": {
+    "A": "Trap from \"later analyses.\" \"Superseded\" means replaced by something newer, but the granular-flow account is the newer one, and Varga is using it, not discarding it.",
+    "C": "Contradicts the second half of the sentence. If Varga regarded the account as definitive, she would not keep testing it against new salt detections.",
+    "D": "The strongest trap. \"Conjectural\" means based on guesswork, but the account rests on measured slope angles; Varga's doubt comes from conflicting evidence, not from a lack of evidence."
+  },
+  "glossary": {
+    "recurring": {
+      "lemma": "recurring",
+      "pos": "adjective",
+      "definition": "happening again and again",
+      "synonyms": [
+        "repeated",
+        "periodic",
+        "returning"
+      ],
+      "de": "wiederkehrend"
+    },
+    "slope": {
+      "lemma": "slope",
+      "pos": "noun",
+      "definition": "a surface that goes up or down at an angle; here part of a technical name",
+      "synonyms": [
+        "incline",
+        "hillside"
+      ],
+      "de": "der Hang"
+    },
+    "lineae": {
+      "lemma": "linea",
+      "pos": "noun",
+      "definition": "Latin for \"lines\"; in planetary science, long, narrow markings on a surface",
+      "synonyms": [
+        "lines",
+        "streaks",
+        "markings"
+      ],
+      "de": "die Linien (lateinisch)"
+    },
+    "dark": {
+      "lemma": "dark",
+      "pos": "adjective",
+      "definition": "having little light or a deep, blackish color",
+      "synonyms": [
+        "dim",
+        "black",
+        "shadowy"
+      ],
+      "de": "dunkel"
+    },
+    "streaks": {
+      "lemma": "streak",
+      "pos": "noun",
+      "definition": "a long, thin mark of a different color from its surroundings",
+      "synonyms": [
+        "stripe",
+        "line",
+        "band"
+      ],
+      "de": "der Streifen"
+    },
+    "lengthen": {
+      "lemma": "lengthen",
+      "pos": "verb",
+      "definition": "to become longer",
+      "synonyms": [
+        "extend",
+        "elongate",
+        "grow"
+      ],
+      "de": "sich verlängern"
+    },
+    "steep": {
+      "lemma": "steep",
+      "pos": "adjective",
+      "definition": "rising or falling sharply, not gradually",
+      "synonyms": [
+        "sheer",
+        "sharp",
+        "abrupt"
+      ],
+      "de": "steil"
+    },
+    "martian": {
+      "lemma": "Martian",
+      "pos": "adjective",
+      "definition": "of or on the planet Mars",
+      "synonyms": [
+        "of Mars",
+        "Mars-related"
+      ],
+      "de": "Mars-, marsianisch"
+    },
+    "slopes": {
+      "lemma": "slope",
+      "pos": "noun",
+      "definition": "a surface of land that goes up or down at an angle",
+      "synonyms": [
+        "incline",
+        "hillside",
+        "bank"
+      ],
+      "de": "der Hang, der Abhang"
+    },
+    "warm": {
+      "lemma": "warm",
+      "pos": "adjective",
+      "definition": "fairly hot; not cold",
+      "synonyms": [
+        "mild",
+        "balmy",
+        "temperate"
+      ],
+      "de": "warm"
+    },
+    "seasons": {
+      "lemma": "season",
+      "pos": "noun",
+      "definition": "one of the periods of the year, such as summer or winter",
+      "synonyms": [
+        "time of year",
+        "period"
+      ],
+      "de": "die Jahreszeit"
+    },
+    "fade": {
+      "lemma": "fade",
+      "pos": "verb",
+      "definition": "to gradually become less visible and disappear",
+      "synonyms": [
+        "vanish",
+        "dim",
+        "disappear"
+      ],
+      "de": "verblassen"
+    },
+    "read": {
+      "lemma": "read",
+      "pos": "verb",
+      "definition": "to understand or interpret something in a particular way",
+      "synonyms": [
+        "interpret",
+        "take",
+        "understand"
+      ],
+      "de": "deuten, auffassen"
+    },
+    "seeps": {
+      "lemma": "seep",
+      "pos": "noun",
+      "definition": "a place where liquid slowly oozes out of the ground",
+      "synonyms": [
+        "leak",
+        "ooze",
+        "trickle"
+      ],
+      "de": "die Sickerstelle"
+    },
+    "salty": {
+      "lemma": "salty",
+      "pos": "adjective",
+      "definition": "containing salt",
+      "synonyms": [
+        "saline",
+        "briny"
+      ],
+      "de": "salzig"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid that forms seas, lakes and rain",
+      "synonyms": [
+        "H2O",
+        "liquid"
+      ],
+      "de": "das Wasser"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adjective",
+      "definition": "coming after something else in time",
+      "synonyms": [
+        "subsequent",
+        "following",
+        "more recent"
+      ],
+      "de": "später"
+    },
+    "analyses": {
+      "lemma": "analysis",
+      "pos": "noun",
+      "definition": "a detailed study of something to understand it",
+      "synonyms": [
+        "study",
+        "examination",
+        "investigation"
+      ],
+      "de": "die Analyse, die Untersuchung"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research or study",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "end": {
+      "lemma": "end",
+      "pos": "verb",
+      "definition": "to stop at a certain point",
+      "synonyms": [
+        "stop",
+        "terminate",
+        "finish"
+      ],
+      "de": "enden"
+    },
+    "dry": {
+      "lemma": "dry",
+      "pos": "adjective",
+      "definition": "without water or moisture",
+      "synonyms": [
+        "arid",
+        "parched",
+        "waterless"
+      ],
+      "de": "trocken"
+    },
+    "sand": {
+      "lemma": "sand",
+      "pos": "noun",
+      "definition": "loose material made of tiny grains of rock",
+      "synonyms": [
+        "grit",
+        "fine gravel"
+      ],
+      "de": "der Sand"
+    },
+    "comes": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to reach a certain state; \"comes to rest\" means stops moving",
+      "synonyms": [
+        "arrive",
+        "reach",
+        "settle"
+      ],
+      "de": "kommen"
+    },
+    "rest": {
+      "lemma": "rest",
+      "pos": "noun",
+      "definition": "a state of not moving; \"come to rest\" means to stop moving",
+      "synonyms": [
+        "stillness",
+        "standstill",
+        "repose"
+      ],
+      "de": "die Ruhe, der Stillstand"
+    },
+    "favors": {
+      "lemma": "favor",
+      "pos": "verb",
+      "definition": "to support one explanation over another",
+      "synonyms": [
+        "supports",
+        "points to",
+        "backs"
+      ],
+      "de": "begünstigen, sprechen für"
+    },
+    "flows": {
+      "lemma": "flow",
+      "pos": "noun",
+      "definition": "a steady movement of material in one direction",
+      "synonyms": [
+        "stream",
+        "current",
+        "slide"
+      ],
+      "de": "der Fluss, die Strömung"
+    },
+    "loose": {
+      "lemma": "loose",
+      "pos": "adjective",
+      "definition": "not held together; free to move",
+      "synonyms": [
+        "unattached",
+        "free",
+        "unconsolidated"
+      ],
+      "de": "lose"
+    },
+    "grains": {
+      "lemma": "grain",
+      "pos": "noun",
+      "definition": "very small, hard pieces of a substance such as sand or dust",
+      "synonyms": [
+        "particles",
+        "granules",
+        "specks"
+      ],
+      "de": "das Korn, das Körnchen"
+    },
+    "hydrated": {
+      "lemma": "hydrated",
+      "pos": "adjective",
+      "definition": "containing water bound into its chemical structure",
+      "synonyms": [
+        "water-bearing",
+        "hydrous"
+      ],
+      "de": "hydratisiert, wasserhaltig"
+    },
+    "salts": {
+      "lemma": "salt",
+      "pos": "noun",
+      "definition": "a chemical compound formed from an acid and a base, such as common table salt",
+      "synonyms": [
+        "mineral",
+        "compound"
+      ],
+      "de": "das Salz"
+    },
+    "reported": {
+      "lemma": "report",
+      "pos": "verb",
+      "definition": "to tell people about something that happened",
+      "synonyms": [
+        "tell",
+        "describe",
+        "relate"
+      ],
+      "de": "berichten, schildern"
+    },
+    "planetary": {
+      "lemma": "planetary",
+      "pos": "adjective",
+      "definition": "having to do with planets",
+      "synonyms": [
+        "planet-related",
+        "astronomical"
+      ],
+      "de": "planetar, Planeten-"
+    },
+    "scientist": {
+      "lemma": "scientist",
+      "pos": "noun",
+      "definition": "a person who studies the natural world in a systematic way",
+      "synonyms": [
+        "researcher",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Wissenschaftler, die Wissenschaftlerin"
+    },
+    "ilse": {
+      "lemma": "Ilse",
+      "pos": "proper noun",
+      "definition": "first name of Ilse Varga, a scientist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Wissenschaftlerin"
+    },
+    "varga": {
+      "lemma": "Varga",
+      "pos": "proper noun",
+      "definition": "surname of Ilse Varga, a scientist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Wissenschaftlerin"
+    },
+    "builds": {
+      "lemma": "build",
+      "pos": "verb",
+      "definition": "\"build into\": to make something a part of a larger whole",
+      "synonyms": [
+        "incorporate",
+        "include",
+        "integrate"
+      ],
+      "de": "einbauen"
+    },
+    "granular-flow": {
+      "lemma": "granular-flow",
+      "pos": "adjective",
+      "definition": "relating to the downhill movement of loose grains such as sand",
+      "synonyms": [
+        "grain-flow",
+        "dry-flow"
+      ],
+      "de": "Kornstrom-"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "noun",
+      "definition": "an explanation of how or why something happened",
+      "synonyms": [
+        "explanation",
+        "version",
+        "interpretation"
+      ],
+      "de": "die Erklärung, die Darstellung"
+    },
+    "models": {
+      "lemma": "model",
+      "pos": "noun",
+      "definition": "a simplified description, often mathematical, used to explain or predict something",
+      "synonyms": [
+        "simulation",
+        "framework",
+        "representation"
+      ],
+      "de": "das Modell"
+    },
+    "activity": {
+      "lemma": "activity",
+      "pos": "noun",
+      "definition": "the process of things moving or changing",
+      "synonyms": [
+        "movement",
+        "action",
+        "change"
+      ],
+      "de": "die Aktivität"
+    },
+    "checking": {
+      "lemma": "check",
+      "pos": "verb",
+      "definition": "to compare something against a standard to see whether it fits",
+      "synonyms": [
+        "test",
+        "compare",
+        "verify"
+      ],
+      "de": "prüfen, abgleichen"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "not known or used before",
+      "synonyms": [
+        "novel",
+        "unfamiliar",
+        "fresh"
+      ],
+      "de": "neu"
+    },
+    "salt": {
+      "lemma": "salt",
+      "pos": "noun",
+      "definition": "a chemical compound formed from an acid and a base, such as common table salt",
+      "synonyms": [
+        "mineral",
+        "compound"
+      ],
+      "de": "das Salz"
+    },
+    "detection": {
+      "lemma": "detection",
+      "pos": "noun",
+      "definition": "the act of finding that something is present",
+      "synonyms": [
+        "discovery",
+        "identification",
+        "finding"
+      ],
+      "de": "der Nachweis"
+    },
+    "treating": {
+      "lemma": "treat",
+      "pos": "verb",
+      "definition": "to regard or deal with something in a particular way",
+      "synonyms": [
+        "regard",
+        "consider",
+        "handle"
+      ],
+      "de": "behandeln, betrachten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick from",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahlmöglichkeit, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "rational"
+      ],
+      "de": "logisch"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate in meaning",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "präzise, genau"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language that has a meaning",
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words that express one idea",
+      "synonyms": [
+        "expression",
+        "wording"
+      ],
+      "de": "die Wendung, der Ausdruck"
+    },
+    "superseded": {
+      "lemma": "superseded",
+      "pos": "adjective",
+      "definition": "replaced by something newer",
+      "synonyms": [
+        "replaced",
+        "outdated",
+        "supplanted"
+      ],
+      "de": "überholt, abgelöst"
+    },
+    "provisional": {
+      "lemma": "provisional",
+      "pos": "adjective",
+      "definition": "accepted for now but likely to be changed later",
+      "synonyms": [
+        "tentative",
+        "interim",
+        "temporary"
+      ],
+      "de": "vorläufig"
+    },
+    "definitive": {
+      "lemma": "definitive",
+      "pos": "adjective",
+      "definition": "final and settled; not open to change",
+      "synonyms": [
+        "conclusive",
+        "final",
+        "authoritative"
+      ],
+      "de": "endgültig"
+    },
+    "conjectural": {
+      "lemma": "conjectural",
+      "pos": "adjective",
+      "definition": "based on guesswork rather than certain knowledge",
+      "synonyms": [
+        "speculative",
+        "hypothetical",
+        "guessed"
+      ],
+      "de": "mutmaßlich, auf Vermutung beruhend"
+    }
+  }
+}

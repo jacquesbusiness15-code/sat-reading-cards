@@ -1,0 +1,804 @@
+{
+  "id": "q-carrington-storm",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "On September 1, 1859, British astronomer Richard Carrington saw a brilliant flash of white light on the surface of the Sun."
+    },
+    {
+      "kind": "note",
+      "text": "It is considered the first recorded observation of a solar flare."
+    },
+    {
+      "kind": "note",
+      "text": "Roughly 17 hours later, an intense geomagnetic storm struck Earth."
+    },
+    {
+      "kind": "note",
+      "text": "Auroras were seen as far south as the Caribbean."
+    },
+    {
+      "kind": "note",
+      "text": "Telegraph systems in Europe and North America failed, and some operators reported electric shocks."
+    },
+    {
+      "kind": "note",
+      "text": "A storm of similar strength today could damage power grids and satellites."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to present the 1859 storm as a warning for modern technology by pointing to its effect on the technology of its own time. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "If a storm as strong as the one that followed Carrington's 1859 sighting of a solar flare struck today, it could damage power grids and satellites.",
+    "B": "The 1859 storm produced auroras as far south as the Caribbean, and a storm of similar strength today could damage power grids and satellites.",
+    "C": "Telegraph operators in Europe and North America reported electric shocks during the 1859 storm, which struck roughly 17 hours after Carrington's observation.",
+    "D": "The 1859 storm knocked out telegraph systems in Europe and North America, a sign that a storm of similar strength today could damage power grids and satellites."
+  },
+  "answer": "D",
+  "explanation": "The goal has two linked parts: a warning for modern technology, supported by the storm's effect on the technology of 1859. D names that effect (telegraph systems knocked out) and presents it as \"a sign\" of what a similar storm could do to power grids and satellites today.",
+  "why": {
+    "A": "Gives the modern warning and mentions 1859, but it never says what the storm did to technology at the time, so the warning has no support.",
+    "B": "Has the right structure (an 1859 effect, then a modern warning), but auroras are a natural display, not an effect on technology.",
+    "C": "Describes an effect on 1859 technology, but it never turns that into a warning for modern technology."
+  },
+  "glossary": {
+    "september": {
+      "lemma": "September",
+      "pos": "proper noun",
+      "definition": "the ninth month of the year",
+      "synonyms": [],
+      "de": "der September"
+    },
+    "british": {
+      "lemma": "British",
+      "pos": "adjective",
+      "definition": "from Great Britain",
+      "synonyms": [
+        "English",
+        "UK"
+      ],
+      "de": "britisch"
+    },
+    "astronomer": {
+      "lemma": "astronomer",
+      "pos": "noun",
+      "definition": "a scientist who studies stars, planets and space",
+      "synonyms": [
+        "stargazer",
+        "space scientist"
+      ],
+      "de": "der Astronom, die Astronomin"
+    },
+    "richard": {
+      "lemma": "Richard",
+      "pos": "proper noun",
+      "definition": "first name of Richard Carrington (1826–1875), an English astronomer",
+      "synonyms": [],
+      "de": "Vorname eines englischen Astronomen"
+    },
+    "carrington": {
+      "lemma": "Carrington",
+      "pos": "proper noun",
+      "definition": "surname of Richard Carrington, an English astronomer who studied the Sun",
+      "synonyms": [],
+      "de": "Nachname eines englischen Astronomen"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "definition": "to notice with the eyes",
+      "synonyms": [
+        "observe",
+        "notice",
+        "witness"
+      ],
+      "de": "sehen"
+    },
+    "brilliant": {
+      "lemma": "brilliant",
+      "pos": "adjective",
+      "definition": "very bright",
+      "synonyms": [
+        "dazzling",
+        "radiant",
+        "blazing"
+      ],
+      "de": "strahlend, gleißend"
+    },
+    "flash": {
+      "lemma": "flash",
+      "pos": "noun",
+      "definition": "a sudden, brief burst of light",
+      "synonyms": [
+        "burst",
+        "blaze",
+        "flare"
+      ],
+      "de": "der Blitz, das Aufleuchten"
+    },
+    "white": {
+      "lemma": "white",
+      "pos": "adjective",
+      "definition": "having the color of snow",
+      "synonyms": [
+        "pale",
+        "bright"
+      ],
+      "de": "weiß"
+    },
+    "light": {
+      "lemma": "light",
+      "pos": "noun",
+      "definition": "the energy from the Sun or a lamp that makes things visible",
+      "synonyms": [
+        "brightness",
+        "illumination",
+        "radiance"
+      ],
+      "de": "das Licht"
+    },
+    "surface": {
+      "lemma": "surface",
+      "pos": "noun",
+      "definition": "the outside or top layer of something",
+      "synonyms": [
+        "exterior",
+        "face",
+        "outside"
+      ],
+      "de": "die Oberfläche"
+    },
+    "sun": {
+      "lemma": "Sun",
+      "pos": "proper noun",
+      "definition": "the star that Earth orbits",
+      "synonyms": [],
+      "de": "die Sonne"
+    },
+    "considered": {
+      "lemma": "consider",
+      "pos": "verb",
+      "definition": "to think of something in a certain way",
+      "synonyms": [
+        "regard",
+        "deem",
+        "judge"
+      ],
+      "de": "betrachten, gelten als"
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "written down so that it can be kept",
+      "synonyms": [
+        "documented",
+        "logged",
+        "noted"
+      ],
+      "de": "aufgezeichnet"
+    },
+    "observation": {
+      "lemma": "observation",
+      "pos": "noun",
+      "definition": "the act of watching something carefully to learn about it",
+      "synonyms": [
+        "sighting",
+        "viewing",
+        "watching"
+      ],
+      "de": "die Beobachtung"
+    },
+    "solar": {
+      "lemma": "solar",
+      "pos": "adjective",
+      "definition": "relating to the Sun",
+      "synonyms": [
+        "sun's",
+        "of the sun"
+      ],
+      "de": "Sonnen-, solar"
+    },
+    "flare": {
+      "lemma": "flare",
+      "pos": "noun",
+      "definition": "a sudden burst of energy and light from the surface of the Sun",
+      "synonyms": [
+        "eruption",
+        "outburst",
+        "flash"
+      ],
+      "de": "die Eruption (Sonneneruption)"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "approximately",
+      "synonyms": [
+        "about",
+        "approximately",
+        "around"
+      ],
+      "de": "ungefähr, etwa"
+    },
+    "hours": {
+      "lemma": "hour",
+      "pos": "noun",
+      "definition": "a period of sixty minutes",
+      "synonyms": [
+        "sixty minutes",
+        "sixty-minute period"
+      ],
+      "de": "die Stunde"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "at a time after the one just mentioned",
+      "synonyms": [
+        "afterward",
+        "subsequently"
+      ],
+      "de": "später"
+    },
+    "intense": {
+      "lemma": "intense",
+      "pos": "adjective",
+      "definition": "very strong",
+      "synonyms": [
+        "powerful",
+        "severe",
+        "fierce"
+      ],
+      "de": "heftig, stark"
+    },
+    "geomagnetic": {
+      "lemma": "geomagnetic",
+      "pos": "adjective",
+      "definition": "relating to Earth's magnetic field",
+      "synonyms": [
+        "magnetic",
+        "of Earth's magnetic field"
+      ],
+      "de": "geomagnetisch"
+    },
+    "storm": {
+      "lemma": "storm",
+      "pos": "noun",
+      "definition": "a violent disturbance; a \"geomagnetic storm\" is a sudden disturbance in Earth's magnetic field",
+      "synonyms": [
+        "disturbance",
+        "tempest",
+        "upheaval"
+      ],
+      "de": "der Sturm"
+    },
+    "struck": {
+      "lemma": "strike",
+      "pos": "verb",
+      "definition": "to hit or affect suddenly",
+      "synonyms": [
+        "hit",
+        "reach",
+        "affect"
+      ],
+      "de": "treffen"
+    },
+    "earth": {
+      "lemma": "Earth",
+      "pos": "proper noun",
+      "definition": "the planet we live on",
+      "synonyms": [
+        "the world",
+        "the globe"
+      ],
+      "de": "die Erde"
+    },
+    "auroras": {
+      "lemma": "aurora",
+      "pos": "noun",
+      "definition": "bands of colored light in the night sky, usually seen near the poles",
+      "synonyms": [
+        "northern lights",
+        "polar lights"
+      ],
+      "de": "das Polarlicht"
+    },
+    "seen": {
+      "lemma": "see",
+      "pos": "verb",
+      "definition": "to notice with the eyes",
+      "synonyms": [
+        "observed",
+        "spotted",
+        "witnessed"
+      ],
+      "de": "sehen"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "to or at a great distance; \"as far south as\" means reaching that far south",
+      "synonyms": [
+        "a long way",
+        "distantly"
+      ],
+      "de": "weit"
+    },
+    "south": {
+      "lemma": "south",
+      "pos": "adverb",
+      "definition": "toward the south",
+      "synonyms": [
+        "southward",
+        "southerly"
+      ],
+      "de": "südlich"
+    },
+    "caribbean": {
+      "lemma": "Caribbean",
+      "pos": "proper noun",
+      "definition": "the sea and islands southeast of North America",
+      "synonyms": [],
+      "de": "die Karibik"
+    },
+    "telegraph": {
+      "lemma": "telegraph",
+      "pos": "noun",
+      "definition": "a system for sending messages over wires using electric signals",
+      "synonyms": [
+        "wire service",
+        "cable"
+      ],
+      "de": "der Telegraf"
+    },
+    "systems": {
+      "lemma": "system",
+      "pos": "noun",
+      "definition": "a network of connected equipment that works together",
+      "synonyms": [
+        "network",
+        "setup",
+        "apparatus"
+      ],
+      "de": "das System"
+    },
+    "europe": {
+      "lemma": "Europe",
+      "pos": "proper noun",
+      "definition": "the continent that lies west of Asia",
+      "synonyms": [],
+      "de": "Europa"
+    },
+    "north": {
+      "lemma": "North",
+      "pos": "adjective",
+      "definition": "part of the name \"North America\"",
+      "synonyms": [
+        "northern",
+        "northerly"
+      ],
+      "de": "Nord-"
+    },
+    "america": {
+      "lemma": "America",
+      "pos": "proper noun",
+      "definition": "\"North America\": the continent that includes Canada, the United States and Mexico",
+      "synonyms": [],
+      "de": "Amerika"
+    },
+    "failed": {
+      "lemma": "fail",
+      "pos": "verb",
+      "definition": "to stop working",
+      "synonyms": [
+        "break down",
+        "malfunction",
+        "stop"
+      ],
+      "de": "ausfallen"
+    },
+    "operators": {
+      "lemma": "operator",
+      "pos": "noun",
+      "definition": "a person who runs a machine or system",
+      "synonyms": [
+        "controller",
+        "handler",
+        "technician"
+      ],
+      "de": "der Telegrafist, der Bediener"
+    },
+    "reported": {
+      "lemma": "report",
+      "pos": "verb",
+      "definition": "to tell people about something that happened",
+      "synonyms": [
+        "describe",
+        "state",
+        "announce"
+      ],
+      "de": "berichten"
+    },
+    "electric": {
+      "lemma": "electric",
+      "pos": "adjective",
+      "definition": "caused by electricity",
+      "synonyms": [
+        "electrical",
+        "power-related"
+      ],
+      "de": "elektrisch"
+    },
+    "shocks": {
+      "lemma": "shock",
+      "pos": "noun",
+      "definition": "a sudden painful feeling caused by electricity passing through the body",
+      "synonyms": [
+        "jolt",
+        "zap",
+        "jar"
+      ],
+      "de": "der Schlag, der Stromschlag"
+    },
+    "similar": {
+      "lemma": "similar",
+      "pos": "adjective",
+      "definition": "almost the same but not exactly",
+      "synonyms": [
+        "comparable",
+        "like",
+        "alike"
+      ],
+      "de": "ähnlich"
+    },
+    "strength": {
+      "lemma": "strength",
+      "pos": "noun",
+      "definition": "how powerful something is",
+      "synonyms": [
+        "power",
+        "force",
+        "intensity"
+      ],
+      "de": "die Stärke"
+    },
+    "today": {
+      "lemma": "today",
+      "pos": "adverb",
+      "definition": "in the present time",
+      "synonyms": [
+        "nowadays",
+        "now",
+        "currently"
+      ],
+      "de": "heute"
+    },
+    "damage": {
+      "lemma": "damage",
+      "pos": "verb",
+      "definition": "to harm or break something",
+      "synonyms": [
+        "harm",
+        "impair",
+        "wreck"
+      ],
+      "de": "beschädigen"
+    },
+    "power": {
+      "lemma": "power",
+      "pos": "noun",
+      "definition": "electricity supplied to homes and businesses",
+      "synonyms": [
+        "electricity",
+        "energy"
+      ],
+      "de": "der Strom, die Energie"
+    },
+    "grids": {
+      "lemma": "grid",
+      "pos": "noun",
+      "definition": "a network of wires that carries electricity over a large area",
+      "synonyms": [
+        "network",
+        "system"
+      ],
+      "de": "das Stromnetz"
+    },
+    "satellites": {
+      "lemma": "satellite",
+      "pos": "noun",
+      "definition": "a machine sent into space to orbit Earth",
+      "synonyms": [
+        "spacecraft",
+        "orbiter"
+      ],
+      "de": "der Satellit"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "study",
+        "investigate",
+        "explore"
+      ],
+      "de": "recherchieren"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or college",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, die Schülerin"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "\"take notes\": to write down information",
+      "synonyms": [
+        "write",
+        "jot",
+        "record"
+      ],
+      "de": "machen (Notizen)"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short written record of information",
+      "synonyms": [
+        "jotting",
+        "memo",
+        "record"
+      ],
+      "de": "die Notiz"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wish",
+        "desire",
+        "intend"
+      ],
+      "de": "wollen"
+    },
+    "present": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to show or describe something in a particular way",
+      "synonyms": [
+        "portray",
+        "depict",
+        "frame"
+      ],
+      "de": "darstellen"
+    },
+    "warning": {
+      "lemma": "warning",
+      "pos": "noun",
+      "definition": "something that tells of possible danger",
+      "synonyms": [
+        "caution",
+        "alert",
+        "signal"
+      ],
+      "de": "die Warnung"
+    },
+    "modern": {
+      "lemma": "modern",
+      "pos": "adjective",
+      "definition": "living or existing now, not long ago",
+      "synonyms": [
+        "present-day",
+        "contemporary",
+        "current"
+      ],
+      "de": "heutig, modern"
+    },
+    "technology": {
+      "lemma": "technology",
+      "pos": "noun",
+      "definition": "machines and equipment made using science",
+      "synonyms": [
+        "equipment",
+        "machinery",
+        "devices"
+      ],
+      "de": "die Technik, die Technologie"
+    },
+    "pointing": {
+      "lemma": "point",
+      "pos": "verb",
+      "definition": "to mention something as evidence (in \"pointing to\")",
+      "synonyms": [
+        "citing",
+        "referring",
+        "indicating"
+      ],
+      "de": "verweisen auf, hinweisen auf"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a change that something causes",
+      "synonyms": [
+        "impact",
+        "result",
+        "consequence"
+      ],
+      "de": "die Wirkung, die Auswirkung"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "a period or moment; \"at the time\" means then, in that period",
+      "synonyms": [
+        "period",
+        "moment",
+        "era"
+      ],
+      "de": "die Zeit"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick from",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahlmöglichkeit, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "efficiently",
+        "well"
+      ],
+      "de": "wirkungsvoll"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "utilize"
+      ],
+      "de": "verwenden"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "complete"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "strong": {
+      "lemma": "strong",
+      "pos": "adjective",
+      "definition": "powerful and intense",
+      "synonyms": [
+        "powerful",
+        "violent",
+        "fierce"
+      ],
+      "de": "stark, heftig"
+    },
+    "followed": {
+      "lemma": "follow",
+      "pos": "verb",
+      "definition": "to come after something in time",
+      "synonyms": [
+        "succeed",
+        "come after",
+        "ensue"
+      ],
+      "de": "folgen"
+    },
+    "sighting": {
+      "lemma": "sighting",
+      "pos": "noun",
+      "definition": "an occasion when something is seen",
+      "synonyms": [
+        "observation",
+        "spotting",
+        "glimpse"
+      ],
+      "de": "die Sichtung"
+    },
+    "produced": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to cause something to happen or appear",
+      "synonyms": [
+        "cause",
+        "create",
+        "generate"
+      ],
+      "de": "hervorrufen, erzeugen"
+    },
+    "knocked": {
+      "lemma": "knock",
+      "pos": "verb",
+      "definition": "\"knock out\": to stop something from working",
+      "synonyms": [
+        "disable",
+        "break",
+        "put out of action"
+      ],
+      "de": "außer Gefecht setzen"
+    },
+    "sign": {
+      "lemma": "sign",
+      "pos": "noun",
+      "definition": "something that shows what may be true or may happen",
+      "synonyms": [
+        "indication",
+        "signal",
+        "omen"
+      ],
+      "de": "das Zeichen, das Anzeichen"
+    }
+  }
+}

@@ -1,0 +1,662 @@
+{
+  "id": "q-neutral-tones",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "blocks": [
+    {
+      "text": "\"Neutral Tones\" is an 1898 poem by Thomas Hardy. In the poem, the speaker recalls a last meeting with a lover beside a pond on a winter day. One critic argues that the bleakness of the remembered scene should not be taken at face value: the speaker himself implies that its harshest features owe less to that day than to his own disillusionment with love."
+    }
+  ],
+  "question": "Which quotation from \"Neutral Tones\" most effectively illustrates the claim?",
+  "choices": {
+    "A": "\"And the sun was white, as though chidden of God, / And a few leaves lay on the starving sod,\"",
+    "B": "\"Since then, keen lessons that love deceives, / And wrings with wrong, have shaped to me / Your face, and the God-curst sun, and a tree\"",
+    "C": "\"And some words played between us to and fro— / On which lost the more by our love.\"",
+    "D": "\"The smile on your mouth was the deadest thing / Alive enough to have strength to die;\""
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "The claim has two parts: the scene's harshest features are the speaker's own coloring rather than a plain record of the day, and that coloring comes from his disillusionment with love. B joins them: the \"keen lessons that love deceives, / And wrings with wrong\" (disillusionment) \"have shaped to me\" (formed, in his mind) the face, the sun and the tree. The sun that was merely \"white\" in the first stanza is now \"God-curst\": the curse was added by what love taught him.",
+  "why": {
+    "A": "The strongest trap: \"as though chidden of God\" is the speaker's own grim coloring of the sun, so it fits the first half of the claim, but nothing in it ties that grimness to disillusionment with love.",
+    "C": "The other half only. The lovers are arguing about what love cost them, which shows disappointment in love, but the line says nothing about the bleak features of the scene.",
+    "D": "True of the poem but unresponsive. The dying smile is one of the grim details being remembered; the line presents it as a fact of that day, not as something the speaker's later feelings produced."
+  },
+  "glossary": {
+    "neutral": {
+      "lemma": "neutral",
+      "pos": "adjective",
+      "definition": "without strong color or feeling; dull and grayish",
+      "synonyms": [
+        "colorless",
+        "dull",
+        "muted"
+      ],
+      "de": "neutral, farblos"
+    },
+    "tones": {
+      "lemma": "tone",
+      "pos": "noun",
+      "definition": "shades of color",
+      "synonyms": [
+        "shades",
+        "hues",
+        "tints"
+      ],
+      "de": "die Töne, die Farbtöne"
+    },
+    "poem": {
+      "lemma": "poem",
+      "pos": "noun",
+      "definition": "a piece of writing in verse",
+      "synonyms": [
+        "verse",
+        "lyric",
+        "ode"
+      ],
+      "de": "das Gedicht"
+    },
+    "thomas": {
+      "lemma": "Thomas",
+      "pos": "proper noun",
+      "definition": "first name of Thomas Hardy, English novelist and poet (1840–1928)",
+      "synonyms": [],
+      "de": "Thomas (Vorname)"
+    },
+    "hardy": {
+      "lemma": "Hardy",
+      "pos": "proper noun",
+      "definition": "surname of Thomas Hardy, English novelist and poet (1840–1928)",
+      "synonyms": [],
+      "de": "Hardy (Nachname)"
+    },
+    "speaker": {
+      "lemma": "speaker",
+      "pos": "noun",
+      "definition": "the imagined person whose voice is heard in a poem",
+      "synonyms": [
+        "narrator",
+        "voice",
+        "persona"
+      ],
+      "de": "das lyrische Ich, der Sprecher"
+    },
+    "recalls": {
+      "lemma": "recall",
+      "pos": "verb",
+      "definition": "to remember",
+      "synonyms": [
+        "remembers",
+        "recollects",
+        "looks back on"
+      ],
+      "de": "sich erinnern an"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "adjective",
+      "definition": "final; coming at the end",
+      "synonyms": [
+        "final",
+        "closing",
+        "concluding"
+      ],
+      "de": "letzte(r)"
+    },
+    "meeting": {
+      "lemma": "meeting",
+      "pos": "noun",
+      "definition": "an occasion when people come together",
+      "synonyms": [
+        "encounter",
+        "rendezvous",
+        "get-together"
+      ],
+      "de": "das Treffen, die Begegnung"
+    },
+    "lover": {
+      "lemma": "lover",
+      "pos": "noun",
+      "definition": "a person someone is in a romantic relationship with",
+      "synonyms": [
+        "beloved",
+        "sweetheart",
+        "partner"
+      ],
+      "de": "der/die Geliebte"
+    },
+    "beside": {
+      "lemma": "beside",
+      "pos": "preposition",
+      "definition": "next to; at the side of",
+      "synonyms": [
+        "next to",
+        "alongside",
+        "by"
+      ],
+      "de": "neben"
+    },
+    "pond": {
+      "lemma": "pond",
+      "pos": "noun",
+      "definition": "a small area of still water",
+      "synonyms": [
+        "pool",
+        "tarn",
+        "mere"
+      ],
+      "de": "der Teich"
+    },
+    "winter": {
+      "lemma": "winter",
+      "pos": "noun",
+      "definition": "the coldest season of the year",
+      "synonyms": [
+        "wintertime",
+        "cold season"
+      ],
+      "de": "der Winter"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "the time when it is light, between sunrise and sunset",
+      "synonyms": [
+        "daytime",
+        "daylight"
+      ],
+      "de": "der Tag"
+    },
+    "critic": {
+      "lemma": "critic",
+      "pos": "noun",
+      "definition": "a person who judges and writes about works of art or literature",
+      "synonyms": [
+        "reviewer",
+        "commentator",
+        "judge"
+      ],
+      "de": "der Kritiker, die Kritikerin"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "remembered": {
+      "lemma": "remember",
+      "pos": "verb",
+      "definition": "to keep something in the mind",
+      "synonyms": [
+        "recalled",
+        "retained",
+        "recollected"
+      ],
+      "de": "sich erinnern, behalten"
+    },
+    "scene": {
+      "lemma": "scene",
+      "pos": "noun",
+      "definition": "a place and the events happening there, as someone sees or remembers it",
+      "synonyms": [
+        "setting",
+        "view",
+        "picture"
+      ],
+      "de": "die Szene, der Schauplatz"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "'take at face value' = to accept as it first appears",
+      "synonyms": [
+        "accepted",
+        "regarded",
+        "understood"
+      ],
+      "de": "nehmen ('für bare Münze nehmen')"
+    },
+    "face": {
+      "lemma": "face",
+      "pos": "noun",
+      "definition": "the outward appearance of something; also the front of the head",
+      "synonyms": [
+        "surface",
+        "appearance",
+        "countenance"
+      ],
+      "de": "das Gesicht; der Anschein"
+    },
+    "value": {
+      "lemma": "value",
+      "pos": "noun",
+      "definition": "'face value' = the apparent worth or meaning of something",
+      "synonyms": [
+        "worth",
+        "meaning",
+        "significance"
+      ],
+      "de": "der Wert ('Nennwert')"
+    },
+    "implies": {
+      "lemma": "imply",
+      "pos": "verb",
+      "definition": "to suggest something without stating it directly",
+      "synonyms": [
+        "suggest",
+        "indicate",
+        "point to"
+      ],
+      "de": "implizieren, nahelegen"
+    },
+    "features": {
+      "lemma": "feature",
+      "pos": "noun",
+      "definition": "a typical part or characteristic",
+      "synonyms": [
+        "characteristics",
+        "traits",
+        "elements"
+      ],
+      "de": "das Merkmal, die Eigenschaft"
+    },
+    "owe": {
+      "lemma": "owe",
+      "pos": "verb",
+      "definition": "to have something because of someone or something ('owe X to Y')",
+      "synonyms": [
+        "credit",
+        "be indebted for",
+        "attribute"
+      ],
+      "de": "verdanken"
+    },
+    "love": {
+      "lemma": "love",
+      "pos": "noun",
+      "definition": "a strong romantic feeling; a love affair",
+      "synonyms": [
+        "affection",
+        "romance",
+        "devotion"
+      ],
+      "de": "die Liebe"
+    },
+    "quotation": {
+      "lemma": "quotation",
+      "pos": "noun",
+      "definition": "words repeated exactly from a text",
+      "synonyms": [
+        "quote",
+        "excerpt",
+        "citation"
+      ],
+      "de": "das Zitat"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "illustrates": {
+      "lemma": "illustrate",
+      "pos": "verb",
+      "definition": "to explain or support something with an example",
+      "synonyms": [
+        "exemplifies",
+        "demonstrates",
+        "shows"
+      ],
+      "de": "veranschaulicht"
+    },
+    "claim": {
+      "lemma": "claim",
+      "pos": "noun",
+      "definition": "a statement that something is true",
+      "synonyms": [
+        "assertion",
+        "contention",
+        "argument"
+      ],
+      "de": "die Behauptung"
+    },
+    "sun": {
+      "lemma": "Sun",
+      "pos": "proper noun",
+      "definition": "the star that Earth orbits",
+      "synonyms": [],
+      "de": "die Sonne"
+    },
+    "white": {
+      "lemma": "white",
+      "pos": "adjective",
+      "definition": "having the color of snow",
+      "synonyms": [
+        "pale",
+        "bright"
+      ],
+      "de": "weiß"
+    },
+    "leaves": {
+      "lemma": "leaf",
+      "pos": "noun",
+      "definition": "one of the flat green parts growing from a plant stem",
+      "synonyms": [
+        "foliage",
+        "blade",
+        "frond"
+      ],
+      "de": "das Blatt"
+    },
+    "lay": {
+      "lemma": "lie",
+      "pos": "verb",
+      "definition": "to be in a flat position on a surface (past tense)",
+      "synonyms": [
+        "rested",
+        "were scattered",
+        "reposed"
+      ],
+      "de": "liegen (lag)"
+    },
+    "starving": {
+      "lemma": "starving",
+      "pos": "adjective",
+      "definition": "lacking nourishment; barren and lifeless",
+      "synonyms": [
+        "barren",
+        "famished",
+        "withered"
+      ],
+      "de": "ausgehungert, karg"
+    },
+    "keen": {
+      "lemma": "keen",
+      "pos": "adjective",
+      "definition": "sharp and painful",
+      "synonyms": [
+        "sharp",
+        "bitter",
+        "piercing"
+      ],
+      "de": "scharf, schneidend"
+    },
+    "lessons": {
+      "lemma": "lesson",
+      "pos": "noun",
+      "definition": "something that teaches",
+      "synonyms": [
+        "teachings",
+        "instructions",
+        "morals"
+      ],
+      "de": "die Lehre, die Lektion"
+    },
+    "deceives": {
+      "lemma": "deceive",
+      "pos": "verb",
+      "definition": "to make someone believe something false",
+      "synonyms": [
+        "misleads",
+        "tricks",
+        "betrays"
+      ],
+      "de": "täuschen, betrügen"
+    },
+    "wrings": {
+      "lemma": "wring",
+      "pos": "verb",
+      "definition": "to twist or squeeze painfully; to cause great pain",
+      "synonyms": [
+        "twists",
+        "torments",
+        "racks"
+      ],
+      "de": "quälen, auswringen"
+    },
+    "wrong": {
+      "lemma": "wrong",
+      "pos": "noun",
+      "definition": "an unfair or harmful act",
+      "synonyms": [
+        "injustice",
+        "injury",
+        "harm"
+      ],
+      "de": "das Unrecht"
+    },
+    "shaped": {
+      "lemma": "shape",
+      "pos": "verb",
+      "definition": "to influence the form of something",
+      "synonyms": [
+        "formed",
+        "molded",
+        "influenced"
+      ],
+      "de": "prägen, formen"
+    },
+    "tree": {
+      "lemma": "tree",
+      "pos": "noun",
+      "definition": "a tall plant with a wooden trunk and branches",
+      "synonyms": [
+        "timber",
+        "woody plant"
+      ],
+      "de": "der Baum"
+    },
+    "words": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a unit of language (in \"In other words\": said differently, to restate)",
+      "synonyms": [
+        "terms",
+        "expressions"
+      ],
+      "de": "das Wort (\"mit anderen Worten\")"
+    },
+    "played": {
+      "lemma": "play",
+      "pos": "verb",
+      "definition": "to move lightly and quickly back and forth",
+      "synonyms": [
+        "flitted",
+        "darted",
+        "passed"
+      ],
+      "de": "hin und her gehen, spielen"
+    },
+    "fro": {
+      "lemma": "fro",
+      "pos": "adverb",
+      "definition": "'to and fro' = backward and forward",
+      "synonyms": [
+        "back",
+        "away"
+      ],
+      "de": "her ('hin und her')"
+    },
+    "lost": {
+      "lemma": "lose",
+      "pos": "verb",
+      "definition": "to no longer have something",
+      "synonyms": [
+        "forfeit",
+        "be deprived of",
+        "miss"
+      ],
+      "de": "verlieren"
+    },
+    "smile": {
+      "lemma": "smile",
+      "pos": "noun",
+      "definition": "an expression in which the corners of the mouth turn up",
+      "synonyms": [
+        "grin",
+        "beam"
+      ],
+      "de": "das Lächeln"
+    },
+    "mouth": {
+      "lemma": "mouth",
+      "pos": "noun",
+      "definition": "the opening in the face used for eating and speaking",
+      "synonyms": [
+        "lips"
+      ],
+      "de": "der Mund"
+    },
+    "deadest": {
+      "lemma": "dead",
+      "pos": "adjective",
+      "definition": "most lifeless; least lively",
+      "synonyms": [
+        "most lifeless",
+        "bleakest",
+        "most lusterless"
+      ],
+      "de": "am leblosesten, totesten"
+    },
+    "thing": {
+      "lemma": "thing",
+      "pos": "noun",
+      "definition": "an object or feature",
+      "synonyms": [
+        "object",
+        "item",
+        "entity"
+      ],
+      "de": "das Ding, die Sache"
+    },
+    "alive": {
+      "lemma": "alive",
+      "pos": "adjective",
+      "definition": "living",
+      "synonyms": [
+        "living",
+        "animate",
+        "breathing"
+      ],
+      "de": "lebendig"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "adverb",
+      "definition": "to the degree that is needed",
+      "synonyms": [
+        "sufficiently",
+        "adequately",
+        "amply"
+      ],
+      "de": "genug, ausreichend"
+    },
+    "strength": {
+      "lemma": "strength",
+      "pos": "noun",
+      "definition": "how powerful something is",
+      "synonyms": [
+        "power",
+        "force",
+        "intensity"
+      ],
+      "de": "die Stärke"
+    },
+    "die": {
+      "lemma": "die",
+      "pos": "verb",
+      "definition": "to stop living",
+      "synonyms": [
+        "perish",
+        "expire",
+        "pass away"
+      ],
+      "de": "sterben"
+    },
+    "bleakness": {
+      "lemma": "bleakness",
+      "pos": "noun",
+      "definition": "the quality of being cold, bare and cheerless",
+      "synonyms": [
+        "dreariness",
+        "desolation",
+        "gloom"
+      ],
+      "de": "die Trostlosigkeit, die Öde"
+    },
+    "harshest": {
+      "lemma": "harsh",
+      "pos": "adjective",
+      "definition": "most severe or unpleasant",
+      "synonyms": [
+        "grimmest",
+        "bleakest",
+        "severest"
+      ],
+      "de": "am härtesten, rauesten"
+    },
+    "disillusionment": {
+      "lemma": "disillusionment",
+      "pos": "noun",
+      "definition": "disappointment that comes from finding out something is not as good as one believed",
+      "synonyms": [
+        "disenchantment",
+        "disappointment",
+        "bitterness"
+      ],
+      "de": "die Desillusionierung, die Ernüchterung"
+    },
+    "chidden": {
+      "lemma": "chide",
+      "pos": "verb",
+      "definition": "to scold or rebuke (old past participle)",
+      "synonyms": [
+        "scolded",
+        "rebuked",
+        "reproved"
+      ],
+      "de": "getadelt, gescholten"
+    },
+    "god": {
+      "lemma": "God",
+      "pos": "proper noun",
+      "definition": "the supreme being in Christianity and other religions",
+      "synonyms": [],
+      "de": "Gott"
+    },
+    "sod": {
+      "lemma": "sod",
+      "pos": "noun",
+      "definition": "the surface of the ground with grass growing on it",
+      "synonyms": [
+        "turf",
+        "ground",
+        "earth"
+      ],
+      "de": "die Grasnarbe, der Rasen"
+    },
+    "god-curst": {
+      "lemma": "God-cursed",
+      "pos": "adjective",
+      "definition": "cursed by God (old spelling of 'cursed')",
+      "synonyms": [
+        "damned",
+        "accursed",
+        "doomed"
+      ],
+      "de": "von Gott verflucht"
+    }
+  }
+}

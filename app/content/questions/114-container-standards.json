@@ -1,0 +1,882 @@
+{
+  "id": "q-container-standards",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "blocks": [
+    {
+      "text": "The steel shipping container is often described as a simple invention: a metal box that could be lifted from a ship onto a truck or train without its cargo being unloaded. Yet boxes for carrying freight had existed for decades before the middle of the twentieth century, and early ones did little to reduce shipping costs. Historian Ines Albuquerque points out that each railroad and shipping line built containers in its own dimensions, with its own corner fittings, so a box that fit one company's cranes and railcars often fit no one else's. Costs fell dramatically, she argues, only after international standards fixed the sizes and fittings of containers around 1970 and ports invested in cranes built to handle them."
+    }
+  ],
+  "question": "Which choice best states the main idea of the text?",
+  "choices": {
+    "A": "The steel shipping container lowered freight costs mainly because cargo packed inside it could move from ship to truck without being unloaded.",
+    "B": "Early freight boxes did little to cut shipping costs because they were too small to hold the cargo of an entire railcar.",
+    "C": "Railroads and shipping lines resisted shared container standards because they had already invested in their own cranes and railcars.",
+    "D": "The container's effect on shipping costs depended on agreed dimensions and compatible port equipment, not simply on the idea of a box."
+  },
+  "answer": "D",
+  "explanation": "The text sets up the popular view (\"a simple invention: a metal box\") and then corrects it: boxes existed for decades without cutting costs, because every company's boxes were different. Costs fell \"only after\" standards fixed sizes and fittings and ports bought matching cranes. The main idea is that the box alone was not enough.",
+  "why": {
+    "A": "Repeats the view the text corrects. Moving cargo without unloading is how the container is \"often described,\" but the text says early boxes that did this did little to reduce costs.",
+    "B": "Unsupported detail. The text blames incompatible dimensions and fittings, not boxes that were too small.",
+    "C": "Plausible in the world, not in the text. The text never says companies resisted standards or why; it only says each built its own design."
+  },
+  "glossary": {
+    "steel": {
+      "lemma": "steel",
+      "pos": "noun",
+      "definition": "a strong metal made of iron mixed with carbon; used before a noun",
+      "synonyms": [
+        "iron",
+        "metal"
+      ],
+      "de": "der Stahl, Stahl-"
+    },
+    "shipping": {
+      "lemma": "shipping",
+      "pos": "noun",
+      "definition": "the transport of goods, especially by sea",
+      "synonyms": [
+        "freight",
+        "transport",
+        "carriage"
+      ],
+      "de": "die Schifffahrt, der Versand"
+    },
+    "container": {
+      "lemma": "container",
+      "pos": "noun",
+      "definition": "a large standard metal box for carrying goods by ship, train or truck",
+      "synonyms": [
+        "box",
+        "crate",
+        "freight box"
+      ],
+      "de": "der Container"
+    },
+    "described": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portrayed",
+        "characterized",
+        "presented"
+      ],
+      "de": "beschrieben"
+    },
+    "simple": {
+      "lemma": "simple",
+      "pos": "adjective",
+      "definition": "easy to understand; not complicated",
+      "synonyms": [
+        "basic",
+        "plain",
+        "straightforward"
+      ],
+      "de": "einfach"
+    },
+    "invention": {
+      "lemma": "invention",
+      "pos": "noun",
+      "definition": "something new that someone has designed or made",
+      "synonyms": [
+        "creation",
+        "innovation",
+        "device"
+      ],
+      "de": "die Erfindung"
+    },
+    "metal": {
+      "lemma": "metal",
+      "pos": "noun",
+      "definition": "a hard material such as iron or steel; used before a noun",
+      "synonyms": [
+        "iron",
+        "steel"
+      ],
+      "de": "das Metall, Metall-"
+    },
+    "box": {
+      "lemma": "box",
+      "pos": "noun",
+      "definition": "a container with flat sides",
+      "synonyms": [
+        "crate",
+        "case",
+        "container"
+      ],
+      "de": "die Kiste, der Kasten"
+    },
+    "lifted": {
+      "lemma": "lift",
+      "pos": "verb",
+      "definition": "to raise something up and move it",
+      "synonyms": [
+        "hoisted",
+        "raised",
+        "moved"
+      ],
+      "de": "gehoben"
+    },
+    "ship": {
+      "lemma": "ship",
+      "pos": "noun",
+      "definition": "a large boat that carries goods or people by sea",
+      "synonyms": [
+        "vessel",
+        "freighter",
+        "boat"
+      ],
+      "de": "das Schiff"
+    },
+    "truck": {
+      "lemma": "truck",
+      "pos": "noun",
+      "definition": "a large road vehicle for carrying goods",
+      "synonyms": [
+        "lorry",
+        "van",
+        "hauler"
+      ],
+      "de": "der Lastwagen"
+    },
+    "train": {
+      "lemma": "train",
+      "pos": "noun",
+      "definition": "a line of railway cars pulled by an engine",
+      "synonyms": [
+        "railway",
+        "rail",
+        "locomotive"
+      ],
+      "de": "der Zug"
+    },
+    "cargo": {
+      "lemma": "cargo",
+      "pos": "noun",
+      "definition": "goods carried by a ship, train, truck or plane",
+      "synonyms": [
+        "freight",
+        "goods",
+        "load"
+      ],
+      "de": "die Fracht, die Ladung"
+    },
+    "unloaded": {
+      "lemma": "unload",
+      "pos": "verb",
+      "definition": "to take goods off a vehicle",
+      "synonyms": [
+        "unpacked",
+        "offloaded",
+        "emptied"
+      ],
+      "de": "entladen"
+    },
+    "boxes": {
+      "lemma": "box",
+      "pos": "noun",
+      "definition": "a container with flat sides",
+      "synonyms": [
+        "crates",
+        "cases",
+        "containers"
+      ],
+      "de": "die Kiste"
+    },
+    "carrying": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to move something from one place to another",
+      "synonyms": [
+        "conveying",
+        "transporting",
+        "bearing"
+      ],
+      "de": "tragend, führend"
+    },
+    "freight": {
+      "lemma": "freight",
+      "pos": "noun",
+      "definition": "goods carried in bulk by ship, train or truck",
+      "synonyms": [
+        "cargo",
+        "goods",
+        "shipments"
+      ],
+      "de": "die Fracht"
+    },
+    "existed": {
+      "lemma": "exist",
+      "pos": "verb",
+      "definition": "to be real; to be present",
+      "synonyms": [
+        "been around",
+        "been in use",
+        "been present"
+      ],
+      "de": "existierten"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten-year periods"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "middle": {
+      "lemma": "middle",
+      "pos": "noun",
+      "definition": "the central point of a period",
+      "synonyms": [
+        "midpoint",
+        "center",
+        "midst"
+      ],
+      "de": "die Mitte"
+    },
+    "twentieth": {
+      "lemma": "twentieth",
+      "pos": "adjective",
+      "definition": "number 20 in order (the twentieth century = the years 1901 to 2000)",
+      "synonyms": [
+        "20th"
+      ],
+      "de": "zwanzigste"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "era"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "happening near the beginning of a period",
+      "synonyms": [
+        "first",
+        "initial",
+        "pioneering"
+      ],
+      "de": "früh"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used instead of repeating a noun (\"early ones\" = early boxes)",
+      "synonyms": [
+        "examples",
+        "versions"
+      ],
+      "de": "die (Exemplare)"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "pronoun",
+      "definition": "not much (do little = have only a small effect)",
+      "synonyms": [
+        "not much",
+        "hardly anything"
+      ],
+      "de": "wenig"
+    },
+    "reduce": {
+      "lemma": "reduce",
+      "pos": "verb",
+      "definition": "to make smaller in amount",
+      "synonyms": [
+        "lower",
+        "cut",
+        "decrease"
+      ],
+      "de": "senken, verringern"
+    },
+    "costs": {
+      "lemma": "cost",
+      "pos": "noun",
+      "definition": "the amount of money needed to do something",
+      "synonyms": [
+        "expenses",
+        "prices",
+        "charges"
+      ],
+      "de": "die Kosten"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "ines": {
+      "lemma": "Ines",
+      "pos": "proper noun",
+      "definition": "first name of Ines Albuquerque, a historian in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Historikerin"
+    },
+    "albuquerque": {
+      "lemma": "Albuquerque",
+      "pos": "proper noun",
+      "definition": "surname of Ines Albuquerque, a historian in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Historikerin"
+    },
+    "points": {
+      "lemma": "point",
+      "pos": "verb",
+      "definition": "to direct attention to a fact (point out)",
+      "synonyms": [
+        "notes",
+        "observes",
+        "remarks"
+      ],
+      "de": "weist darauf hin"
+    },
+    "railroad": {
+      "lemma": "railroad",
+      "pos": "noun",
+      "definition": "a company that runs trains on railway tracks",
+      "synonyms": [
+        "railway",
+        "rail company"
+      ],
+      "de": "die Eisenbahngesellschaft"
+    },
+    "line": {
+      "lemma": "line",
+      "pos": "noun",
+      "definition": "a company that runs ships or vehicles on regular routes",
+      "synonyms": [
+        "company",
+        "carrier",
+        "operator"
+      ],
+      "de": "die Reederei, die Linie"
+    },
+    "built": {
+      "lemma": "build",
+      "pos": "verb",
+      "definition": "to make by putting parts together",
+      "synonyms": [
+        "constructed",
+        "made",
+        "manufactured"
+      ],
+      "de": "gebaut"
+    },
+    "containers": {
+      "lemma": "container",
+      "pos": "noun",
+      "definition": "a large standard metal box for carrying goods by ship, train or truck",
+      "synonyms": [
+        "boxes",
+        "crates",
+        "freight boxes"
+      ],
+      "de": "der Container"
+    },
+    "dimensions": {
+      "lemma": "dimension",
+      "pos": "noun",
+      "definition": "a measurement such as length, width or height",
+      "synonyms": [
+        "measurements",
+        "sizes",
+        "proportions"
+      ],
+      "de": "die Abmessung, das Maß"
+    },
+    "corner": {
+      "lemma": "corner",
+      "pos": "noun",
+      "definition": "the point where two edges meet; used before a noun",
+      "synonyms": [
+        "angle",
+        "edge"
+      ],
+      "de": "die Ecke, Eck-"
+    },
+    "fittings": {
+      "lemma": "fitting",
+      "pos": "noun",
+      "definition": "a small metal part that lets one piece connect to another",
+      "synonyms": [
+        "fixtures",
+        "attachments",
+        "connectors"
+      ],
+      "de": "das Beschlagteil, die Halterung"
+    },
+    "fit": {
+      "lemma": "fit",
+      "pos": "verb",
+      "definition": "to be the right size and shape for something",
+      "synonyms": [
+        "matched",
+        "suited",
+        "went with"
+      ],
+      "de": "passte"
+    },
+    "company": {
+      "lemma": "company",
+      "pos": "noun",
+      "definition": "a business",
+      "synonyms": [
+        "firm",
+        "business",
+        "enterprise"
+      ],
+      "de": "die Firma, das Unternehmen"
+    },
+    "cranes": {
+      "lemma": "crane",
+      "pos": "noun",
+      "definition": "a tall machine used for lifting heavy objects",
+      "synonyms": [
+        "hoists",
+        "derricks",
+        "lifts"
+      ],
+      "de": "der Kran"
+    },
+    "railcars": {
+      "lemma": "railcar",
+      "pos": "noun",
+      "definition": "a single vehicle in a train",
+      "synonyms": [
+        "rail cars",
+        "wagons",
+        "freight cars"
+      ],
+      "de": "der Eisenbahnwagen"
+    },
+    "else": {
+      "lemma": "else",
+      "pos": "adverb",
+      "definition": "other; different (no one else = no other person or company)",
+      "synonyms": [
+        "other",
+        "besides"
+      ],
+      "de": "sonst"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become less in amount",
+      "synonyms": [
+        "dropped",
+        "declined",
+        "decreased"
+      ],
+      "de": "fielen, sanken"
+    },
+    "dramatically": {
+      "lemma": "dramatically",
+      "pos": "adverb",
+      "definition": "by a very large amount",
+      "synonyms": [
+        "sharply",
+        "steeply",
+        "hugely"
+      ],
+      "de": "drastisch"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "contends",
+        "maintains",
+        "asserts"
+      ],
+      "de": "argumentiert, vertritt die Ansicht"
+    },
+    "international": {
+      "lemma": "international",
+      "pos": "adjective",
+      "definition": "agreed on by many countries",
+      "synonyms": [
+        "global",
+        "worldwide",
+        "multinational"
+      ],
+      "de": "international"
+    },
+    "standards": {
+      "lemma": "standard",
+      "pos": "noun",
+      "definition": "an agreed rule for the size or design of something",
+      "synonyms": [
+        "specifications",
+        "norms",
+        "benchmarks"
+      ],
+      "de": "die Norm, der Standard"
+    },
+    "fixed": {
+      "lemma": "fix",
+      "pos": "verb",
+      "definition": "to set or decide something so it does not change",
+      "synonyms": [
+        "set",
+        "settled",
+        "established"
+      ],
+      "de": "festgelegt"
+    },
+    "sizes": {
+      "lemma": "size",
+      "pos": "noun",
+      "definition": "how big something is",
+      "synonyms": [
+        "dimensions",
+        "measurements",
+        "proportions"
+      ],
+      "de": "die Größe"
+    },
+    "ports": {
+      "lemma": "port",
+      "pos": "noun",
+      "definition": "a town or place where ships load and unload",
+      "synonyms": [
+        "harbors",
+        "docks",
+        "seaports"
+      ],
+      "de": "der Hafen"
+    },
+    "invested": {
+      "lemma": "invest",
+      "pos": "verb",
+      "definition": "to spend money on something to gain a benefit later",
+      "synonyms": [
+        "spent",
+        "put money",
+        "funded"
+      ],
+      "de": "investiert"
+    },
+    "handle": {
+      "lemma": "handle",
+      "pos": "verb",
+      "definition": "to lift, move or deal with something",
+      "synonyms": [
+        "manage",
+        "move",
+        "process"
+      ],
+      "de": "umschlagen, handhaben"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most accurately or most suitably",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most suitably"
+      ],
+      "de": "am besten"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to say or express clearly",
+      "synonyms": [
+        "expresses",
+        "declares",
+        "sets out"
+      ],
+      "de": "gibt an, drückt aus"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or point",
+      "synonyms": [
+        "point",
+        "notion",
+        "concept"
+      ],
+      "de": "die Idee, der Gedanke"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "lowered": {
+      "lemma": "lower",
+      "pos": "verb",
+      "definition": "to make less",
+      "synonyms": [
+        "reduced",
+        "cut",
+        "decreased"
+      ],
+      "de": "senkte"
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "adverb",
+      "definition": "mostly; chiefly",
+      "synonyms": [
+        "chiefly",
+        "primarily",
+        "largely"
+      ],
+      "de": "hauptsächlich"
+    },
+    "packed": {
+      "lemma": "packed",
+      "pos": "adjective",
+      "definition": "put inside a container for transport",
+      "synonyms": [
+        "loaded",
+        "stowed",
+        "stored"
+      ],
+      "de": "verpackt"
+    },
+    "inside": {
+      "lemma": "inside",
+      "pos": "preposition",
+      "definition": "in; within",
+      "synonyms": [
+        "within",
+        "in"
+      ],
+      "de": "in, innerhalb"
+    },
+    "move": {
+      "lemma": "move",
+      "pos": "verb",
+      "definition": "to go or be carried from one place to another",
+      "synonyms": [
+        "travel",
+        "pass",
+        "transfer"
+      ],
+      "de": "bewegt werden, gelangen"
+    },
+    "cut": {
+      "lemma": "cut",
+      "pos": "verb",
+      "definition": "to reduce",
+      "synonyms": [
+        "reduce",
+        "lower",
+        "trim"
+      ],
+      "de": "senken"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "undersized",
+        "compact"
+      ],
+      "de": "klein"
+    },
+    "hold": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to have room for; to contain",
+      "synonyms": [
+        "contain",
+        "carry",
+        "accommodate"
+      ],
+      "de": "fassen, aufnehmen"
+    },
+    "entire": {
+      "lemma": "entire",
+      "pos": "adjective",
+      "definition": "whole; complete",
+      "synonyms": [
+        "whole",
+        "full",
+        "complete"
+      ],
+      "de": "ganz"
+    },
+    "railcar": {
+      "lemma": "railcar",
+      "pos": "noun",
+      "definition": "a single vehicle in a train",
+      "synonyms": [
+        "rail car",
+        "wagon",
+        "freight car"
+      ],
+      "de": "der Eisenbahnwagen"
+    },
+    "railroads": {
+      "lemma": "railroad",
+      "pos": "noun",
+      "definition": "a company that runs trains on railway tracks",
+      "synonyms": [
+        "railways",
+        "rail companies"
+      ],
+      "de": "die Eisenbahngesellschaft"
+    },
+    "lines": {
+      "lemma": "line",
+      "pos": "noun",
+      "definition": "a company that runs ships on regular routes (shipping line)",
+      "synonyms": [
+        "companies",
+        "carriers",
+        "operators"
+      ],
+      "de": "die Reederei"
+    },
+    "resisted": {
+      "lemma": "resist",
+      "pos": "verb",
+      "definition": "to oppose or refuse to accept something",
+      "synonyms": [
+        "opposed",
+        "fought",
+        "rejected"
+      ],
+      "de": "widersetzten sich"
+    },
+    "shared": {
+      "lemma": "shared",
+      "pos": "adjective",
+      "definition": "used by or common to many groups",
+      "synonyms": [
+        "common",
+        "joint",
+        "collective"
+      ],
+      "de": "gemeinsam"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a change caused by something",
+      "synonyms": [
+        "impact",
+        "influence",
+        "result"
+      ],
+      "de": "die Wirkung"
+    },
+    "depended": {
+      "lemma": "depend",
+      "pos": "verb",
+      "definition": "to be decided by something else (depend on)",
+      "synonyms": [
+        "relied",
+        "hinged",
+        "rested"
+      ],
+      "de": "hing ab"
+    },
+    "agreed": {
+      "lemma": "agreed",
+      "pos": "adjective",
+      "definition": "accepted by everyone involved",
+      "synonyms": [
+        "accepted",
+        "settled",
+        "common"
+      ],
+      "de": "vereinbart"
+    },
+    "compatible": {
+      "lemma": "compatible",
+      "pos": "adjective",
+      "definition": "able to work together with something else",
+      "synonyms": [
+        "matching",
+        "suitable",
+        "interchangeable"
+      ],
+      "de": "kompatibel, passend"
+    },
+    "port": {
+      "lemma": "port",
+      "pos": "noun",
+      "definition": "a place where ships load and unload; used before a noun",
+      "synonyms": [
+        "harbor",
+        "dock"
+      ],
+      "de": "der Hafen, Hafen-"
+    },
+    "equipment": {
+      "lemma": "equipment",
+      "pos": "noun",
+      "definition": "the machines and tools needed for a job",
+      "synonyms": [
+        "machinery",
+        "gear",
+        "apparatus"
+      ],
+      "de": "die Ausrüstung, die Anlagen"
+    },
+    "simply": {
+      "lemma": "simply",
+      "pos": "adverb",
+      "definition": "only; just",
+      "synonyms": [
+        "merely",
+        "only",
+        "just"
+      ],
+      "de": "einfach, bloß"
+    }
+  }
+}

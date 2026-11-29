@@ -1,0 +1,448 @@
+{
+  "id": "q-kakiemon-enamels",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "The first potter in Arita to master overglaze enamels—colors painted onto an already fired glaze and fixed in a second, cooler firing—was, according to a tradition preserved by his descendants, Sakaida Kakiemon, ______ some archaeologists, pointing to kiln-site shards that seem to predate his career, now suspect merely adopted the method from neighbors trained by Chinese craftsmen."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "whom",
+    "B": "who",
+    "C": "whose",
+    "D": "which"
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "Set aside the inserted words \"some archaeologists, pointing to ... shards ..., now suspect\": the relative clause is \"___ merely adopted the method.\" The pronoun is the subject of \"adopted\" (compare \"they suspect he adopted it\"), so the subject form \"who\" is needed.",
+  "why": {
+    "A": "\"Whom\" is an object form. It looks like the object of \"suspect,\" but the pronoun is really the subject of \"adopted\" (\"he adopted,\" not \"him adopted\").",
+    "C": "\"Whose\" shows possession and must be followed by a noun it owns; \"whose some archaeologists\" makes no sense and leaves \"adopted\" without a subject.",
+    "D": "\"Which\" refers to things, not people, and Kakiemon is a person."
+  },
+  "glossary": {
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "potter": {
+      "lemma": "potter",
+      "pos": "noun",
+      "definition": "a person who makes pots and other objects from clay",
+      "synonyms": [
+        "ceramicist",
+        "ceramist",
+        "clay worker"
+      ],
+      "de": "der Töpfer"
+    },
+    "arita": {
+      "lemma": "Arita",
+      "pos": "proper noun",
+      "definition": "a town in southern Japan famous for porcelain",
+      "synonyms": [],
+      "de": "Arita"
+    },
+    "master": {
+      "lemma": "master",
+      "pos": "verb",
+      "definition": "to learn to do something very well",
+      "synonyms": [
+        "learn",
+        "grasp",
+        "perfect"
+      ],
+      "de": "beherrschen, meistern"
+    },
+    "overglaze": {
+      "lemma": "overglaze",
+      "pos": "adjective",
+      "definition": "painted on top of a glaze that has already been fired",
+      "synonyms": [
+        "on-glaze",
+        "surface-painted"
+      ],
+      "de": "Aufglasur-"
+    },
+    "enamels": {
+      "lemma": "enamel",
+      "pos": "noun",
+      "definition": "a colored glassy paint fused onto pottery by heat",
+      "synonyms": [
+        "glaze",
+        "coating",
+        "vitreous paint"
+      ],
+      "de": "die Emailfarbe, die Schmelzfarbe"
+    },
+    "colors": {
+      "lemma": "color",
+      "pos": "noun",
+      "definition": "a paint or substance that gives something a hue",
+      "synonyms": [
+        "paint",
+        "pigment",
+        "dye"
+      ],
+      "de": "die Farbe"
+    },
+    "painted": {
+      "lemma": "paint",
+      "pos": "verb",
+      "definition": "to put color onto a surface with a brush",
+      "synonyms": [
+        "brush",
+        "coat",
+        "apply"
+      ],
+      "de": "malen, auftragen"
+    },
+    "fired": {
+      "lemma": "fire",
+      "pos": "verb",
+      "definition": "to bake pottery in a very hot oven to harden it",
+      "synonyms": [
+        "bake",
+        "kiln",
+        "heat"
+      ],
+      "de": "brennen"
+    },
+    "glaze": {
+      "lemma": "glaze",
+      "pos": "noun",
+      "definition": "a glassy coating fused onto pottery",
+      "synonyms": [
+        "coating",
+        "finish",
+        "glass layer"
+      ],
+      "de": "die Glasur"
+    },
+    "fixed": {
+      "lemma": "fix",
+      "pos": "verb",
+      "definition": "to make a color permanent",
+      "synonyms": [
+        "set",
+        "fuse",
+        "bond"
+      ],
+      "de": "fixieren, festbrennen"
+    },
+    "cooler": {
+      "lemma": "cool",
+      "pos": "adjective",
+      "definition": "less hot",
+      "synonyms": [
+        "lower-temperature",
+        "milder",
+        "less hot"
+      ],
+      "de": "kühler"
+    },
+    "firing": {
+      "lemma": "firing",
+      "pos": "noun",
+      "definition": "one baking of pottery in a kiln",
+      "synonyms": [
+        "baking",
+        "burning",
+        "kiln run"
+      ],
+      "de": "der Brand"
+    },
+    "according": {
+      "lemma": "according",
+      "pos": "preposition",
+      "definition": "(\"according to\") as stated by",
+      "synonyms": [
+        "as reported by",
+        "as told by",
+        "per"
+      ],
+      "de": "laut, gemäß"
+    },
+    "tradition": {
+      "lemma": "tradition",
+      "pos": "noun",
+      "definition": "a belief or story passed down from one generation to the next",
+      "synonyms": [
+        "lore",
+        "custom",
+        "legend"
+      ],
+      "de": "die Überlieferung, die Tradition"
+    },
+    "preserved": {
+      "lemma": "preserve",
+      "pos": "verb",
+      "definition": "to keep something so it does not get lost",
+      "synonyms": [
+        "keep",
+        "maintain",
+        "conserve"
+      ],
+      "de": "bewahren"
+    },
+    "descendants": {
+      "lemma": "descendant",
+      "pos": "noun",
+      "definition": "a person related to someone who lived long before",
+      "synonyms": [
+        "heir",
+        "offspring",
+        "successor"
+      ],
+      "de": "der Nachkomme"
+    },
+    "sakaida": {
+      "lemma": "Sakaida",
+      "pos": "proper noun",
+      "definition": "family name of Sakaida Kakiemon (1596–1666), Japanese potter",
+      "synonyms": [],
+      "de": "Sakaida"
+    },
+    "kakiemon": {
+      "lemma": "Kakiemon",
+      "pos": "proper noun",
+      "definition": "Sakaida Kakiemon, a Japanese potter of the 1600s",
+      "synonyms": [],
+      "de": "Kakiemon"
+    },
+    "archaeologists": {
+      "lemma": "archaeologist",
+      "pos": "noun",
+      "definition": "a scientist who studies the past by digging up old objects",
+      "synonyms": [
+        "excavator",
+        "antiquarian",
+        "prehistorian"
+      ],
+      "de": "der Archäologe"
+    },
+    "pointing": {
+      "lemma": "point",
+      "pos": "verb",
+      "definition": "(\"point to\") to mention something as evidence",
+      "synonyms": [
+        "cite",
+        "refer to",
+        "indicate"
+      ],
+      "de": "verweisen auf"
+    },
+    "kiln-site": {
+      "lemma": "kiln site",
+      "pos": "noun",
+      "definition": "the place where an old kiln (pottery oven) stood",
+      "synonyms": [
+        "kiln ruin",
+        "firing site",
+        "workshop site"
+      ],
+      "de": "die Brennofenstätte"
+    },
+    "shards": {
+      "lemma": "shard",
+      "pos": "noun",
+      "definition": "a broken piece of pottery",
+      "synonyms": [
+        "fragment",
+        "sherd",
+        "piece"
+      ],
+      "de": "die Scherbe"
+    },
+    "seem": {
+      "lemma": "seem",
+      "pos": "verb",
+      "definition": "to appear to be, judging from what is known",
+      "synonyms": [
+        "appear",
+        "look",
+        "come across as"
+      ],
+      "de": "scheinen"
+    },
+    "predate": {
+      "lemma": "predate",
+      "pos": "verb",
+      "definition": "to come from an earlier time than something else",
+      "synonyms": [
+        "precede",
+        "antedate",
+        "come before"
+      ],
+      "de": "älter sein als, vorausgehen"
+    },
+    "career": {
+      "lemma": "career",
+      "pos": "noun",
+      "definition": "the years of a person's working life",
+      "synonyms": [
+        "working life",
+        "profession",
+        "vocation"
+      ],
+      "de": "die Laufbahn"
+    },
+    "suspect": {
+      "lemma": "suspect",
+      "pos": "verb",
+      "definition": "to think something is probably true without being sure",
+      "synonyms": [
+        "believe",
+        "suppose",
+        "surmise"
+      ],
+      "de": "vermuten"
+    },
+    "merely": {
+      "lemma": "merely",
+      "pos": "adverb",
+      "definition": "only; nothing more than",
+      "synonyms": [
+        "only",
+        "simply",
+        "just"
+      ],
+      "de": "bloß, lediglich"
+    },
+    "adopted": {
+      "lemma": "adopt",
+      "pos": "verb",
+      "definition": "to take up and use something from someone else",
+      "synonyms": [
+        "take up",
+        "borrow",
+        "embrace"
+      ],
+      "de": "übernehmen"
+    },
+    "method": {
+      "lemma": "method",
+      "pos": "noun",
+      "definition": "a way of doing something",
+      "synonyms": [
+        "technique",
+        "procedure",
+        "process"
+      ],
+      "de": "die Methode, das Verfahren"
+    },
+    "neighbors": {
+      "lemma": "neighbor",
+      "pos": "noun",
+      "definition": "a person living or working nearby",
+      "synonyms": [
+        "local",
+        "fellow townsman",
+        "resident nearby"
+      ],
+      "de": "der Nachbar"
+    },
+    "trained": {
+      "lemma": "train",
+      "pos": "verb",
+      "definition": "to teach someone the skills of a job",
+      "synonyms": [
+        "teach",
+        "instruct",
+        "school"
+      ],
+      "de": "ausbilden"
+    },
+    "chinese": {
+      "lemma": "Chinese",
+      "pos": "proper noun",
+      "definition": "from China",
+      "synonyms": [],
+      "de": "chinesisch"
+    },
+    "craftsmen": {
+      "lemma": "craftsman",
+      "pos": "noun",
+      "definition": "a skilled worker who makes things by hand",
+      "synonyms": [
+        "artisan",
+        "craftsperson",
+        "maker"
+      ],
+      "de": "der Handwerker"
+    }
+  }
+}

@@ -1,0 +1,361 @@
+{
+  "id": "q-maillart-arch",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "Swiss engineer Robert Maillart's reputation rests largely on three bridges: the Tavanasa Bridge, which crossed the Rhine until a landslide destroyed it in 1927; the Salginatobel Bridge, completed in 1930 near the village of ______ and the Schwandbach Bridge, whose thin, curving deck carries a road across a ravine in the canton of Bern."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "Schiers,",
+    "B": "Schiers",
+    "C": "Schiers;",
+    "D": "Schiers—"
+  },
+  "answer": "C",
+  "explanation": "The colon introduces a list whose items already contain commas (\"the Tavanasa Bridge, which crossed…\"). In such a list, the items are separated by semicolons, and the first item already ends with one (\"in 1927;\"). The second item must end the same way, with a semicolon before \"and the Schwandbach Bridge.\"",
+  "why": {
+    "A": "The comma looks like a serial comma, but because the list items contain commas of their own, a comma here would blur where the second item ends. Items in such a list are separated by semicolons, as \"1927;\" shows.",
+    "B": "With no punctuation, \"Schiers and the Schwandbach Bridge\" runs the second and third items together, as if the Salginatobel Bridge were completed near both.",
+    "D": "A dash does not separate items in a list, and nothing here sets off an interruption that a dash could close."
+  },
+  "glossary": {
+    "swiss": {
+      "lemma": "Swiss",
+      "pos": "adjective",
+      "definition": "from Switzerland",
+      "synonyms": [
+        "Helvetian"
+      ],
+      "de": "schweizerisch"
+    },
+    "engineer": {
+      "lemma": "engineer",
+      "pos": "noun",
+      "definition": "a person who designs and builds structures or machines",
+      "synonyms": [
+        "designer",
+        "builder"
+      ],
+      "de": "der Ingenieur"
+    },
+    "robert": {
+      "lemma": "Robert",
+      "pos": "proper noun",
+      "definition": "first name of Robert Maillart, a Swiss bridge engineer",
+      "synonyms": [],
+      "de": "Robert (Vorname)"
+    },
+    "maillart": {
+      "lemma": "Maillart",
+      "pos": "proper noun",
+      "definition": "surname of Robert Maillart (1872–1940), a Swiss engineer known for concrete bridges",
+      "synonyms": [],
+      "de": "Maillart (Schweizer Bauingenieur)"
+    },
+    "reputation": {
+      "lemma": "reputation",
+      "pos": "noun",
+      "definition": "what people generally think of someone",
+      "synonyms": [
+        "standing",
+        "renown",
+        "fame"
+      ],
+      "de": "der Ruf, das Ansehen"
+    },
+    "rests": {
+      "lemma": "rest",
+      "pos": "verb",
+      "definition": "to be based on (rest on)",
+      "synonyms": [
+        "depends",
+        "relies",
+        "is based"
+      ],
+      "de": "beruht"
+    },
+    "largely": {
+      "lemma": "largely",
+      "pos": "adverb",
+      "definition": "mostly",
+      "synonyms": [
+        "mostly",
+        "mainly",
+        "chiefly"
+      ],
+      "de": "größtenteils"
+    },
+    "bridges": {
+      "lemma": "bridge",
+      "pos": "noun",
+      "definition": "a structure that carries a path or road over a river or valley",
+      "synonyms": [
+        "spans",
+        "crossings",
+        "viaducts"
+      ],
+      "de": "die Brücke"
+    },
+    "tavanasa": {
+      "lemma": "Tavanasa",
+      "pos": "proper noun",
+      "definition": "a village in eastern Switzerland where Maillart built an early bridge",
+      "synonyms": [],
+      "de": "Tavanasa (Dorf in Graubünden)"
+    },
+    "bridge": {
+      "lemma": "bridge",
+      "pos": "noun",
+      "definition": "a structure that carries a path or road over a river or valley",
+      "synonyms": [
+        "span",
+        "crossing",
+        "viaduct"
+      ],
+      "de": "die Brücke"
+    },
+    "crossed": {
+      "lemma": "cross",
+      "pos": "verb",
+      "definition": "to go or stretch from one side to the other",
+      "synonyms": [
+        "spanned",
+        "traversed",
+        "bridged"
+      ],
+      "de": "überquert"
+    },
+    "rhine": {
+      "lemma": "Rhine",
+      "pos": "proper noun",
+      "definition": "a major river of western Europe that rises in the Swiss Alps",
+      "synonyms": [],
+      "de": "der Rhein"
+    },
+    "landslide": {
+      "lemma": "landslide",
+      "pos": "noun",
+      "definition": "a mass of earth and rock sliding down a slope",
+      "synonyms": [
+        "landslip",
+        "rockslide",
+        "mudslide"
+      ],
+      "de": "der Erdrutsch"
+    },
+    "destroyed": {
+      "lemma": "destroy",
+      "pos": "verb",
+      "definition": "to damage something so badly that it no longer exists",
+      "synonyms": [
+        "wrecked",
+        "demolished",
+        "ruined"
+      ],
+      "de": "zerstörte"
+    },
+    "salginatobel": {
+      "lemma": "Salginatobel",
+      "pos": "proper noun",
+      "definition": "a gorge in eastern Switzerland crossed by a famous concrete bridge",
+      "synonyms": [],
+      "de": "Salginatobel (Schlucht in Graubünden)"
+    },
+    "completed": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to finish making or building",
+      "synonyms": [
+        "finished",
+        "built",
+        "concluded"
+      ],
+      "de": "fertiggestellt"
+    },
+    "village": {
+      "lemma": "village",
+      "pos": "noun",
+      "definition": "a small group of houses in the countryside",
+      "synonyms": [
+        "hamlet",
+        "settlement",
+        "community"
+      ],
+      "de": "das Dorf"
+    },
+    "schwandbach": {
+      "lemma": "Schwandbach",
+      "pos": "proper noun",
+      "definition": "a stream in the canton of Bern, Switzerland, crossed by a Maillart bridge",
+      "synonyms": [],
+      "de": "Schwandbach (Bach im Kanton Bern)"
+    },
+    "thin": {
+      "lemma": "thin",
+      "pos": "adjective",
+      "definition": "not thick",
+      "synonyms": [
+        "slender",
+        "slim",
+        "narrow"
+      ],
+      "de": "dünn"
+    },
+    "curving": {
+      "lemma": "curving",
+      "pos": "adjective",
+      "definition": "bending in a smooth line",
+      "synonyms": [
+        "bending",
+        "arcing",
+        "sweeping"
+      ],
+      "de": "geschwungen"
+    },
+    "deck": {
+      "lemma": "deck",
+      "pos": "noun",
+      "definition": "the flat surface of a bridge that carries the road",
+      "synonyms": [
+        "roadway",
+        "platform",
+        "floor"
+      ],
+      "de": "die Fahrbahnplatte"
+    },
+    "carries": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to support and move something from one place to another",
+      "synonyms": [
+        "bears",
+        "supports",
+        "conveys"
+      ],
+      "de": "trägt, führt"
+    },
+    "road": {
+      "lemma": "road",
+      "pos": "noun",
+      "definition": "a hard surface for vehicles to travel on",
+      "synonyms": [
+        "street",
+        "route",
+        "roadway"
+      ],
+      "de": "die Straße"
+    },
+    "ravine": {
+      "lemma": "ravine",
+      "pos": "noun",
+      "definition": "a deep, narrow valley",
+      "synonyms": [
+        "gorge",
+        "gully",
+        "canyon"
+      ],
+      "de": "die Schlucht"
+    },
+    "canton": {
+      "lemma": "canton",
+      "pos": "noun",
+      "definition": "one of the states that make up Switzerland",
+      "synonyms": [
+        "state",
+        "region",
+        "province"
+      ],
+      "de": "der Kanton"
+    },
+    "bern": {
+      "lemma": "Bern",
+      "pos": "proper noun",
+      "definition": "a canton (state) in central Switzerland and its capital city",
+      "synonyms": [],
+      "de": "Bern"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigt, ergänzt"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "complies",
+        "agrees",
+        "follows"
+      ],
+      "de": "entspricht"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something is done, here in writing",
+      "synonyms": [
+        "rules",
+        "norms",
+        "standards"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as correct and usual (Standard English)",
+      "synonyms": [
+        "accepted",
+        "formal",
+        "correct"
+      ],
+      "de": "Standard-, normgerecht"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch"
+    },
+    "schiers": {
+      "lemma": "Schiers",
+      "pos": "proper noun",
+      "definition": "a village in eastern Switzerland",
+      "synonyms": [],
+      "de": "Schiers (Dorf in Graubünden)"
+    }
+  }
+}

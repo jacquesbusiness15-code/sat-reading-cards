@@ -1,0 +1,945 @@
+{
+  "id": "q-superblock-traffic",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "blocks": [
+    {
+      "text": "In 2016, Barcelona began converting groups of nine city blocks into superblocks, closing the interior streets to through traffic and turning intersections into small plazas. Supporters predicted that the displaced traffic would largely disappear as drivers gave up their cars; critics warned that it would simply move, clogging the roads around each superblock. Analyzing traffic counts for the first five superblocks, urban planner Joana Prats found that neither prediction held fully. Traffic on the surrounding roads did rise, but by far less than the volume removed from the interior streets, so total vehicle counts across each district fell modestly. Prats cautions, though, that the early superblocks were built in neighborhoods with good public transit, and the pattern may not hold where residents have fewer alternatives to driving."
+    }
+  ],
+  "question": "Which choice best states the main idea of the text?",
+  "choices": {
+    "A": "The analysis by Prats indicates that Barcelona's first superblocks modestly reduced overall traffic, though the result may depend on local conditions.",
+    "B": "Critics of Barcelona's superblocks were right to warn that closing interior streets would push traffic onto surrounding roads.",
+    "C": "Superblocks are likely to reduce overall traffic only in neighborhoods whose residents have few alternatives to driving.",
+    "D": "Most drivers in the affected districts gave up their cars because of the superblocks, Prats concludes."
+  },
+  "answer": "A",
+  "explanation": "Prats finds that neither side was fully right: traffic around the edges rose, but less than was removed, so totals fell \"modestly\". The last sentence adds that this may not hold where transit is poor. A keeps the modest result and the caution.",
+  "why": {
+    "B": "Half right. Surrounding traffic did rise, but by far less than was removed, so the critics' prediction of simple displacement did not hold.",
+    "C": "Reverses the caution. The early superblocks were in well-served areas, and Prats doubts the pattern holds where residents lack alternatives.",
+    "D": "Overstates. Total counts fell only modestly, so the supporters' forecast that drivers would give up their cars did not fully come true."
+  },
+  "glossary": {
+    "began": {
+      "lemma": "begin",
+      "pos": "verb",
+      "definition": "to start doing something",
+      "synonyms": [
+        "start",
+        "commence",
+        "set out"
+      ],
+      "de": "beginnen, anfangen"
+    },
+    "converting": {
+      "lemma": "convert",
+      "pos": "verb",
+      "definition": "to change something into a different form",
+      "synonyms": [
+        "transforming",
+        "turning",
+        "changing"
+      ],
+      "de": "umwandeln"
+    },
+    "groups": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of things considered together",
+      "synonyms": [
+        "set",
+        "cluster",
+        "batch"
+      ],
+      "de": "die Gruppe"
+    },
+    "city": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large town",
+      "synonyms": [
+        "town",
+        "metropolis",
+        "municipality"
+      ],
+      "de": "die Stadt"
+    },
+    "blocks": {
+      "lemma": "block",
+      "pos": "noun",
+      "definition": "a group of buildings with streets on all sides",
+      "synonyms": [
+        "city block",
+        "square",
+        "quarter"
+      ],
+      "de": "der Häuserblock"
+    },
+    "interior": {
+      "lemma": "interior",
+      "pos": "adjective",
+      "definition": "on the inside",
+      "synonyms": [
+        "inner",
+        "internal",
+        "inside"
+      ],
+      "de": "innere, Innen-"
+    },
+    "turning": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "to change something into something else (\"turn into\")",
+      "synonyms": [
+        "convert",
+        "transform",
+        "make into"
+      ],
+      "de": "verwandeln, umgestalten"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "modest"
+      ],
+      "de": "klein"
+    },
+    "predicted": {
+      "lemma": "predicted",
+      "pos": "adjective",
+      "definition": "said in advance to be going to happen",
+      "synonyms": [
+        "expected",
+        "forecast",
+        "foreseen"
+      ],
+      "de": "vorhergesagt"
+    },
+    "largely": {
+      "lemma": "largely",
+      "pos": "adverb",
+      "definition": "for the main part",
+      "synonyms": [
+        "mostly",
+        "mainly",
+        "chiefly"
+      ],
+      "de": "weitgehend, größtenteils"
+    },
+    "gave": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to stop using (\"give up\")",
+      "synonyms": [
+        "abandon",
+        "quit",
+        "drop"
+      ],
+      "de": "aufgeben (\"give up\")"
+    },
+    "critics": {
+      "lemma": "critic",
+      "pos": "noun",
+      "definition": "a person who opposes or finds fault with a plan",
+      "synonyms": [
+        "opponent",
+        "detractor",
+        "skeptic"
+      ],
+      "de": "der Kritiker, die Kritikerin"
+    },
+    "simply": {
+      "lemma": "simply",
+      "pos": "adverb",
+      "definition": "only; just",
+      "synonyms": [
+        "merely",
+        "only",
+        "just"
+      ],
+      "de": "einfach, bloß"
+    },
+    "move": {
+      "lemma": "move",
+      "pos": "verb",
+      "definition": "to go from one place to another",
+      "synonyms": [
+        "shift",
+        "relocate",
+        "transfer"
+      ],
+      "de": "sich verlagern"
+    },
+    "roads": {
+      "lemma": "road",
+      "pos": "noun",
+      "definition": "a hard way built for vehicles",
+      "synonyms": [
+        "street",
+        "route",
+        "highway"
+      ],
+      "de": "die Straße"
+    },
+    "urban": {
+      "lemma": "urban",
+      "pos": "adjective",
+      "definition": "living in or connected with towns and cities",
+      "synonyms": [
+        "city",
+        "town",
+        "metropolitan"
+      ],
+      "de": "städtisch"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something by searching",
+      "synonyms": [
+        "discover",
+        "detect",
+        "locate"
+      ],
+      "de": "finden, entdecken"
+    },
+    "prediction": {
+      "lemma": "prediction",
+      "pos": "noun",
+      "definition": "a statement about what will happen",
+      "synonyms": [
+        "forecast",
+        "projection",
+        "expectation"
+      ],
+      "de": "die Vorhersage, die Prognose"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to prove true (\"hold\" = remain valid)",
+      "synonyms": [
+        "prove true",
+        "stand",
+        "apply"
+      ],
+      "de": "zutreffen, sich bewahrheiten"
+    },
+    "fully": {
+      "lemma": "fully",
+      "pos": "adverb",
+      "definition": "completely",
+      "synonyms": [
+        "completely",
+        "entirely",
+        "totally"
+      ],
+      "de": "vollständig, völlig"
+    },
+    "surrounding": {
+      "lemma": "surrounding",
+      "pos": "adjective",
+      "definition": "all around a place",
+      "synonyms": [
+        "nearby",
+        "neighboring",
+        "adjacent"
+      ],
+      "de": "umliegend, umgebend"
+    },
+    "rise": {
+      "lemma": "rise",
+      "pos": "verb",
+      "definition": "to increase in amount",
+      "synonyms": [
+        "increase",
+        "grow",
+        "climb"
+      ],
+      "de": "steigen, zunehmen"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "a great deal"
+      ],
+      "de": "weit, viel"
+    },
+    "volume": {
+      "lemma": "volume",
+      "pos": "noun",
+      "definition": "the amount of something, such as traffic",
+      "synonyms": [
+        "amount",
+        "quantity",
+        "level"
+      ],
+      "de": "die Menge, das Aufkommen"
+    },
+    "removed": {
+      "lemma": "remove",
+      "pos": "verb",
+      "definition": "to take something away",
+      "synonyms": [
+        "took away",
+        "eliminated",
+        "stripped"
+      ],
+      "de": "entfernen"
+    },
+    "total": {
+      "lemma": "total",
+      "pos": "adjective",
+      "definition": "complete; counting everything",
+      "synonyms": [
+        "overall",
+        "entire",
+        "whole"
+      ],
+      "de": "gesamt, Gesamt-"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become lower in amount",
+      "synonyms": [
+        "dropped",
+        "declined",
+        "decreased"
+      ],
+      "de": "fielen, sanken"
+    },
+    "cautions": {
+      "lemma": "caution",
+      "pos": "verb",
+      "definition": "to warn someone not to do something",
+      "synonyms": [
+        "warn",
+        "advise",
+        "counsel"
+      ],
+      "de": "warnen, zur Vorsicht mahnen"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adverb",
+      "definition": "near the beginning of a period of time",
+      "synonyms": [
+        "at the start",
+        "near the beginning",
+        "initially"
+      ],
+      "de": "früh, zu Beginn"
+    },
+    "built": {
+      "lemma": "build",
+      "pos": "verb",
+      "definition": "to make a building by putting materials together",
+      "synonyms": [
+        "construct",
+        "erect",
+        "put up"
+      ],
+      "de": "bauen, errichten"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "definition": "of high quality",
+      "synonyms": [
+        "fine",
+        "excellent",
+        "decent"
+      ],
+      "de": "gut"
+    },
+    "public": {
+      "lemma": "public",
+      "pos": "adjective",
+      "definition": "provided for everyone, usually by the government",
+      "synonyms": [
+        "communal",
+        "civic",
+        "state-run"
+      ],
+      "de": "öffentlich"
+    },
+    "transit": {
+      "lemma": "transit",
+      "pos": "noun",
+      "definition": "public transport such as buses and trains",
+      "synonyms": [
+        "transport",
+        "transportation"
+      ],
+      "de": "der Nahverkehr"
+    },
+    "pattern": {
+      "lemma": "pattern",
+      "pos": "noun",
+      "definition": "a regular way in which something happens or appears",
+      "synonyms": [
+        "trend",
+        "regularity",
+        "tendency"
+      ],
+      "de": "das Muster"
+    },
+    "hold": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to remain true or valid",
+      "synonyms": [
+        "apply",
+        "stand",
+        "remain valid"
+      ],
+      "de": "gelten, zutreffen"
+    },
+    "residents": {
+      "lemma": "resident",
+      "pos": "noun",
+      "definition": "a person who lives in a particular place",
+      "synonyms": [
+        "inhabitant",
+        "local",
+        "dweller"
+      ],
+      "de": "der Bewohner, die Einwohnerin"
+    },
+    "fewer": {
+      "lemma": "few",
+      "pos": "adjective",
+      "definition": "a smaller number of",
+      "synonyms": [
+        "less",
+        "not as many"
+      ],
+      "de": "weniger"
+    },
+    "alternatives": {
+      "lemma": "alternative",
+      "pos": "noun",
+      "definition": "another thing that could be chosen",
+      "synonyms": [
+        "option",
+        "substitute",
+        "other choice"
+      ],
+      "de": "die Alternative"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to express something clearly in words",
+      "synonyms": [
+        "express",
+        "declare",
+        "say"
+      ],
+      "de": "darlegen, angeben"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or point being expressed",
+      "synonyms": [
+        "point",
+        "concept",
+        "message"
+      ],
+      "de": "die Idee, der Gedanke"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "analysis": {
+      "lemma": "analysis",
+      "pos": "noun",
+      "definition": "a detailed study of something to understand it",
+      "synonyms": [
+        "study",
+        "examination",
+        "investigation"
+      ],
+      "de": "die Analyse, die Untersuchung"
+    },
+    "indicates": {
+      "lemma": "indicate",
+      "pos": "verb",
+      "definition": "to show or suggest something",
+      "synonyms": [
+        "shows",
+        "signals",
+        "suggests"
+      ],
+      "de": "anzeigen, darauf hindeuten"
+    },
+    "reduced": {
+      "lemma": "reduce",
+      "pos": "verb",
+      "definition": "to make something smaller in amount or degree",
+      "synonyms": [
+        "decrease",
+        "lessen",
+        "diminish"
+      ],
+      "de": "verringern, reduzieren"
+    },
+    "overall": {
+      "lemma": "overall",
+      "pos": "adjective",
+      "definition": "taking everything into account",
+      "synonyms": [
+        "general",
+        "total",
+        "complete"
+      ],
+      "de": "gesamt, insgesamt"
+    },
+    "result": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "something found or produced by a test or piece of reasoning",
+      "synonyms": [
+        "finding",
+        "outcome",
+        "conclusion"
+      ],
+      "de": "das Ergebnis, das Resultat"
+    },
+    "depend": {
+      "lemma": "depend",
+      "pos": "verb",
+      "definition": "to be caused or controlled by something (\"depend on\")",
+      "synonyms": [
+        "rely",
+        "rest",
+        "hinge"
+      ],
+      "de": "abhängen (von)"
+    },
+    "local": {
+      "lemma": "local",
+      "pos": "adjective",
+      "definition": "belonging to a particular place",
+      "synonyms": [
+        "regional",
+        "native",
+        "indigenous"
+      ],
+      "de": "örtlich, einheimisch"
+    },
+    "conditions": {
+      "lemma": "condition",
+      "pos": "noun",
+      "definition": "a situation or circumstance that affects how something happens",
+      "synonyms": [
+        "circumstances",
+        "situations",
+        "settings"
+      ],
+      "de": "die Bedingung"
+    },
+    "right": {
+      "lemma": "right",
+      "pos": "adjective",
+      "definition": "correct",
+      "synonyms": [
+        "correct",
+        "justified",
+        "accurate"
+      ],
+      "de": "richtig, im Recht"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "reduce": {
+      "lemma": "reduce",
+      "pos": "verb",
+      "definition": "to make something smaller in amount",
+      "synonyms": [
+        "lower",
+        "decrease",
+        "cut"
+      ],
+      "de": "verringern, senken"
+    },
+    "concludes": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "to decide something is true after thinking about the evidence",
+      "synonyms": [
+        "infer",
+        "deduce",
+        "determine"
+      ],
+      "de": "schlussfolgern, folgern"
+    },
+    "barcelona": {
+      "lemma": "Barcelona",
+      "pos": "proper noun",
+      "definition": "a large city in northeastern Spain",
+      "synonyms": [],
+      "de": "Barcelona (Stadt in Spanien)"
+    },
+    "superblocks": {
+      "lemma": "superblock",
+      "pos": "noun",
+      "definition": "a group of city blocks whose inner streets are closed to through traffic",
+      "synonyms": [
+        "car-free zone",
+        "pedestrian block"
+      ],
+      "de": "der Superblock"
+    },
+    "closing": {
+      "lemma": "close",
+      "pos": "verb",
+      "definition": "to stop people or vehicles from using something",
+      "synonyms": [
+        "shut",
+        "block off",
+        "seal"
+      ],
+      "de": "sperren"
+    },
+    "streets": {
+      "lemma": "street",
+      "pos": "noun",
+      "definition": "a public road in a town",
+      "synonyms": [
+        "road",
+        "avenue",
+        "lane"
+      ],
+      "de": "die Straße"
+    },
+    "traffic": {
+      "lemma": "traffic",
+      "pos": "noun",
+      "definition": "the vehicles, people or goods moving along a route",
+      "synonyms": [
+        "flow",
+        "movement",
+        "vehicles"
+      ],
+      "de": "der Verkehr"
+    },
+    "intersections": {
+      "lemma": "intersection",
+      "pos": "noun",
+      "definition": "a place where two or more roads cross",
+      "synonyms": [
+        "crossroads",
+        "junction",
+        "crossing"
+      ],
+      "de": "die Kreuzung"
+    },
+    "plazas": {
+      "lemma": "plaza",
+      "pos": "noun",
+      "definition": "an open public square in a town",
+      "synonyms": [
+        "square",
+        "piazza",
+        "open space"
+      ],
+      "de": "der Platz"
+    },
+    "supporters": {
+      "lemma": "supporter",
+      "pos": "noun",
+      "definition": "a person who is in favor of a plan or idea",
+      "synonyms": [
+        "advocate",
+        "backer",
+        "champion"
+      ],
+      "de": "der Befürworter, die Befürworterin"
+    },
+    "displaced": {
+      "lemma": "displace",
+      "pos": "verb",
+      "definition": "to force something out of its usual place",
+      "synonyms": [
+        "move",
+        "shift",
+        "push out"
+      ],
+      "de": "verdrängen"
+    },
+    "disappear": {
+      "lemma": "disappear",
+      "pos": "verb",
+      "definition": "to stop existing",
+      "synonyms": [
+        "vanish",
+        "fade away",
+        "cease"
+      ],
+      "de": "verschwinden"
+    },
+    "drivers": {
+      "lemma": "driver",
+      "pos": "noun",
+      "definition": "a person who drives a car",
+      "synonyms": [
+        "motorist",
+        "road user",
+        "chauffeur"
+      ],
+      "de": "der Autofahrer, die Autofahrerin"
+    },
+    "cars": {
+      "lemma": "car",
+      "pos": "noun",
+      "definition": "a road vehicle with an engine, for a few passengers",
+      "synonyms": [
+        "automobile",
+        "vehicle",
+        "motorcar"
+      ],
+      "de": "das Auto"
+    },
+    "warned": {
+      "lemma": "warn",
+      "pos": "verb",
+      "definition": "to tell someone about a possible danger or problem",
+      "synonyms": [
+        "caution",
+        "alert",
+        "advise"
+      ],
+      "de": "warnen"
+    },
+    "clogging": {
+      "lemma": "clog",
+      "pos": "verb",
+      "definition": "to block something so that things cannot move",
+      "synonyms": [
+        "block",
+        "choke",
+        "jam"
+      ],
+      "de": "verstopfen"
+    },
+    "superblock": {
+      "lemma": "superblock",
+      "pos": "noun",
+      "definition": "a group of city blocks whose inner streets are closed to through traffic",
+      "synonyms": [
+        "car-free zone",
+        "pedestrian block"
+      ],
+      "de": "der Superblock"
+    },
+    "analyzing": {
+      "lemma": "analyze",
+      "pos": "verb",
+      "definition": "to examine something in detail",
+      "synonyms": [
+        "examine",
+        "study",
+        "evaluate"
+      ],
+      "de": "analysieren"
+    },
+    "counts": {
+      "lemma": "count",
+      "pos": "noun",
+      "definition": "a number found by counting",
+      "synonyms": [
+        "tally",
+        "total",
+        "number"
+      ],
+      "de": "die Zählung"
+    },
+    "planner": {
+      "lemma": "planner",
+      "pos": "noun",
+      "definition": "a person who plans how towns and cities develop",
+      "synonyms": [
+        "designer",
+        "town planner",
+        "developer"
+      ],
+      "de": "der Planer, die Planerin"
+    },
+    "joana": {
+      "lemma": "Joana",
+      "pos": "proper noun",
+      "definition": "first name of Joana Prats, an urban planner in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Stadtplanerin"
+    },
+    "prats": {
+      "lemma": "Prats",
+      "pos": "proper noun",
+      "definition": "surname of Joana Prats, an urban planner in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Stadtplanerin"
+    },
+    "vehicle": {
+      "lemma": "vehicle",
+      "pos": "noun",
+      "definition": "a machine such as a car or bus used for transport",
+      "synonyms": [
+        "car",
+        "automobile",
+        "conveyance"
+      ],
+      "de": "das Fahrzeug"
+    },
+    "district": {
+      "lemma": "district",
+      "pos": "noun",
+      "definition": "an area of a city",
+      "synonyms": [
+        "neighborhood",
+        "quarter",
+        "zone"
+      ],
+      "de": "der Bezirk, das Viertel"
+    },
+    "modestly": {
+      "lemma": "modestly",
+      "pos": "adverb",
+      "definition": "by a small amount",
+      "synonyms": [
+        "slightly",
+        "moderately",
+        "a little"
+      ],
+      "de": "leicht, mäßig"
+    },
+    "neighborhoods": {
+      "lemma": "neighborhood",
+      "pos": "noun",
+      "definition": "an area of a town where people live",
+      "synonyms": [
+        "district",
+        "area",
+        "quarter"
+      ],
+      "de": "das Viertel, die Nachbarschaft"
+    },
+    "driving": {
+      "lemma": "driving",
+      "pos": "noun",
+      "definition": "travel by car",
+      "synonyms": [
+        "motoring",
+        "car travel",
+        "going by car"
+      ],
+      "de": "das Autofahren"
+    },
+    "warn": {
+      "lemma": "warn",
+      "pos": "verb",
+      "definition": "to tell someone about a possible danger or problem",
+      "synonyms": [
+        "caution",
+        "alert",
+        "advise"
+      ],
+      "de": "warnen"
+    },
+    "push": {
+      "lemma": "push",
+      "pos": "verb",
+      "definition": "to force something to go somewhere",
+      "synonyms": [
+        "force",
+        "drive",
+        "shove"
+      ],
+      "de": "drängen, verlagern"
+    },
+    "affected": {
+      "lemma": "affected",
+      "pos": "adjective",
+      "definition": "changed or influenced by something",
+      "synonyms": [
+        "involved",
+        "concerned",
+        "impacted"
+      ],
+      "de": "betroffen"
+    },
+    "districts": {
+      "lemma": "district",
+      "pos": "noun",
+      "definition": "an area of a city",
+      "synonyms": [
+        "neighborhood",
+        "quarter",
+        "zone"
+      ],
+      "de": "der Bezirk, das Viertel"
+    }
+  }
+}

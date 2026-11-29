@@ -1,0 +1,933 @@
+{
+  "id": "q-lydian-electrum-gold",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "The earliest known coins were struck in Lydia (in present-day Turkey) in the seventh century BCE from electrum, a natural alloy of gold and silver."
+    },
+    {
+      "kind": "note",
+      "text": "Natural electrum from Lydian rivers contains about 70 to 90 percent gold."
+    },
+    {
+      "kind": "note",
+      "text": "Historian Selin Arıkan analyzed 120 early Lydian coins and found that their gold content was consistently about 55 percent, with silver and some copper making up the rest."
+    },
+    {
+      "kind": "note",
+      "text": "The coins' weights, by contrast, closely matched a fixed standard, varying by less than 2 percent."
+    },
+    {
+      "kind": "note",
+      "text": "Arıkan argues that the Lydian mint deliberately added silver to natural electrum so that it could profit from coins valued as electrum but holding less gold."
+    },
+    {
+      "kind": "note",
+      "text": "A coin's gold content could not easily be judged by eye, so users likely accepted coins by their weight and stamp."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to present Arıkan's conclusion, along with the evidence that supports it, to an audience unfamiliar with electrum. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Electrum, a natural alloy of gold and silver, was used for the earliest coins, which the Lydian mint, Arıkan argues, mixed with extra silver to profit; their weights varied by less than 2 percent.",
+    "B": "Arıkan argues that the Lydian mint added silver to electrum for profit, since early Lydian coins hold only about 55 percent gold, against the 70 to 90 percent found in natural electrum.",
+    "C": "Because gold content was hard to judge by eye, users likely accepted coins by weight and stamp, which suited a mint that, Arıkan argues, added silver to electrum, a natural gold-silver alloy, for profit.",
+    "D": "In Lydian rivers, electrum, a natural alloy of gold and silver, is 70 to 90 percent gold, but early Lydian coins hold only about 55 percent, which leads Arıkan to conclude that the mint added silver for profit."
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "The goal has three requirements: Arıkan's conclusion, the evidence for it, and enough explanation for readers who do not know what electrum is. Choice D defines electrum (\"a natural alloy of gold and silver\"), gives the evidence (70 to 90 percent gold in natural electrum against about 55 percent in the coins) and states the conclusion drawn from it (the mint added silver for profit).",
+  "why": {
+    "A": "It defines electrum and states the conclusion, but the evidence it adds, the coins' steady weights, shows only that the mint kept a weight standard; it does not support the claim that silver was added.",
+    "B": "The strongest trap. It pairs the conclusion with exactly the right evidence, but it never says what electrum is, so readers unfamiliar with electrum cannot see why 55 percent gold is low or what adding silver to it means.",
+    "C": "It defines electrum and states the conclusion, but what it offers in support is why users would not notice the practice, not evidence that the mint added silver."
+  },
+  "glossary": {
+    "earliest": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "first in time (earliest = the very first)",
+      "synonyms": [
+        "first",
+        "initial",
+        "original"
+      ],
+      "de": "früheste(r)"
+    },
+    "known": {
+      "lemma": "known",
+      "pos": "adjective",
+      "definition": "recognized or familiar",
+      "synonyms": [
+        "recognized",
+        "established",
+        "familiar"
+      ],
+      "de": "bekannt"
+    },
+    "coins": {
+      "lemma": "coin",
+      "pos": "noun",
+      "definition": "a small flat piece of metal used as money",
+      "synonyms": [
+        "piece",
+        "specimen",
+        "token"
+      ],
+      "de": "die Münze"
+    },
+    "struck": {
+      "lemma": "strike",
+      "pos": "verb",
+      "definition": "to make a coin by stamping metal",
+      "synonyms": [
+        "mint",
+        "stamp",
+        "coin"
+      ],
+      "de": "prägen"
+    },
+    "lydia": {
+      "lemma": "Lydia",
+      "pos": "proper noun",
+      "definition": "an ancient kingdom in western Asia Minor",
+      "synonyms": [],
+      "de": "Lydien"
+    },
+    "present-day": {
+      "lemma": "present-day",
+      "pos": "adjective",
+      "definition": "existing now; modern",
+      "synonyms": [
+        "modern",
+        "current",
+        "contemporary"
+      ],
+      "de": "heutig"
+    },
+    "turkey": {
+      "lemma": "Turkey",
+      "pos": "proper noun",
+      "definition": "a country mostly in western Asia",
+      "synonyms": [],
+      "de": "die Türkei"
+    },
+    "seventh": {
+      "lemma": "seventh",
+      "pos": "adjective",
+      "definition": "coming after six others (\"seventh century BCE\" = the 600s BCE)",
+      "synonyms": [
+        "7th"
+      ],
+      "de": "siebte"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "age",
+        "era"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "bce": {
+      "lemma": "BCE",
+      "pos": "abbreviation",
+      "definition": "before the Common Era; used for years before year 1",
+      "synonyms": [
+        "BC",
+        "before Christ"
+      ],
+      "de": "v. u. Z. (vor unserer Zeitrechnung)"
+    },
+    "electrum": {
+      "lemma": "electrum",
+      "pos": "noun",
+      "definition": "a natural pale-yellow mixture of gold and silver",
+      "synonyms": [
+        "white gold",
+        "gold-silver alloy"
+      ],
+      "de": "das Elektron (Goldsilberlegierung)"
+    },
+    "natural": {
+      "lemma": "natural",
+      "pos": "adjective",
+      "definition": "made by nature, not by people",
+      "synonyms": [
+        "organic",
+        "biological",
+        "native"
+      ],
+      "de": "natürlich"
+    },
+    "alloy": {
+      "lemma": "alloy",
+      "pos": "noun",
+      "definition": "a mixture of two or more metals",
+      "synonyms": [
+        "blend",
+        "compound",
+        "amalgam"
+      ],
+      "de": "die Legierung"
+    },
+    "gold": {
+      "lemma": "gold",
+      "pos": "noun",
+      "definition": "a valuable yellow metal",
+      "synonyms": [
+        "precious metal",
+        "bullion"
+      ],
+      "de": "das Gold"
+    },
+    "silver": {
+      "lemma": "silver",
+      "pos": "noun",
+      "definition": "a valuable shiny gray-white metal",
+      "synonyms": [
+        "precious metal",
+        "sterling"
+      ],
+      "de": "das Silber"
+    },
+    "lydian": {
+      "lemma": "Lydian",
+      "pos": "adjective",
+      "definition": "from or of ancient Lydia",
+      "synonyms": [
+        "of Lydia"
+      ],
+      "de": "lydisch"
+    },
+    "rivers": {
+      "lemma": "river",
+      "pos": "noun",
+      "definition": "a large natural stream of water flowing to the sea",
+      "synonyms": [
+        "streams",
+        "waterways",
+        "watercourses"
+      ],
+      "de": "der Fluss"
+    },
+    "contains": {
+      "lemma": "contain",
+      "pos": "verb",
+      "definition": "to have something inside it or as a part of it",
+      "synonyms": [
+        "hold",
+        "include",
+        "have"
+      ],
+      "de": "enthalten, beherbergen"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "definition": "parts out of every hundred",
+      "synonyms": [
+        "per cent",
+        "percentage"
+      ],
+      "de": "das Prozent"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "selin": {
+      "lemma": "Selin",
+      "pos": "proper noun",
+      "definition": "first name of Selin Arıkan, an invented historian in the notes",
+      "synonyms": [],
+      "de": "Selin"
+    },
+    "arıkan": {
+      "lemma": "Arıkan",
+      "pos": "proper noun",
+      "definition": "family name of Selin Arıkan, an invented historian in the notes",
+      "synonyms": [],
+      "de": "Arıkan"
+    },
+    "analyzed": {
+      "lemma": "analyze",
+      "pos": "verb",
+      "definition": "to examine something in detail, for example to find what it is made of",
+      "synonyms": [
+        "examined",
+        "tested",
+        "assayed"
+      ],
+      "de": "analysieren"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "happening near the beginning of a period or development",
+      "synonyms": [
+        "first",
+        "initial",
+        "pioneering"
+      ],
+      "de": "früh"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "content": {
+      "lemma": "content",
+      "pos": "noun",
+      "definition": "the amount of a substance contained in something",
+      "synonyms": [
+        "amount",
+        "level",
+        "proportion"
+      ],
+      "de": "der Gehalt"
+    },
+    "consistently": {
+      "lemma": "consistently",
+      "pos": "adverb",
+      "definition": "always in the same way; regularly",
+      "synonyms": [
+        "regularly",
+        "uniformly",
+        "reliably",
+        "systematically"
+      ],
+      "de": "einheitlich, durchgängig"
+    },
+    "copper": {
+      "lemma": "copper",
+      "pos": "noun",
+      "definition": "a reddish-brown metal",
+      "synonyms": [
+        "Cu",
+        "red metal"
+      ],
+      "de": "das Kupfer"
+    },
+    "making": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or create something",
+      "synonyms": [
+        "produce",
+        "create",
+        "shoot"
+      ],
+      "de": "machen, drehen"
+    },
+    "rest": {
+      "lemma": "rest",
+      "pos": "noun",
+      "definition": "what is left over; the remainder",
+      "synonyms": [
+        "remainder",
+        "balance",
+        "remnant"
+      ],
+      "de": "der Rest"
+    },
+    "weights": {
+      "lemma": "weight",
+      "pos": "noun",
+      "definition": "how heavy something is",
+      "synonyms": [
+        "heaviness",
+        "mass",
+        "load"
+      ],
+      "de": "das Gewicht"
+    },
+    "contrast": {
+      "lemma": "contrast",
+      "pos": "noun",
+      "definition": "a clear difference between things; \"by contrast\" introduces an opposite point",
+      "synonyms": [
+        "difference",
+        "opposition",
+        "distinction"
+      ],
+      "de": "der Gegensatz; by contrast: im Gegensatz dazu"
+    },
+    "closely": {
+      "lemma": "closely",
+      "pos": "adverb",
+      "definition": "very nearly; with only small differences",
+      "synonyms": [
+        "nearly",
+        "precisely",
+        "tightly"
+      ],
+      "de": "genau, eng"
+    },
+    "matched": {
+      "lemma": "match",
+      "pos": "verb",
+      "definition": "to be the same as something else",
+      "synonyms": [
+        "correspond",
+        "agree",
+        "coincide"
+      ],
+      "de": "übereinstimmen"
+    },
+    "fixed": {
+      "lemma": "fixed",
+      "pos": "adjective",
+      "definition": "not changing",
+      "synonyms": [
+        "set",
+        "unchanging",
+        "permanent"
+      ],
+      "de": "fest, unveränderlich"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "noun",
+      "definition": "a fixed measure that things are made to match",
+      "synonyms": [
+        "norm",
+        "benchmark",
+        "measure"
+      ],
+      "de": "der Standard, die Norm"
+    },
+    "varying": {
+      "lemma": "vary",
+      "pos": "verb",
+      "definition": "to differ; to change",
+      "synonyms": [
+        "differing",
+        "ranging",
+        "fluctuating"
+      ],
+      "de": "schwanken, abweichen"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "mint": {
+      "lemma": "mint",
+      "pos": "noun",
+      "definition": "a place where coins are made",
+      "synonyms": [
+        "coin factory",
+        "moneyer's workshop"
+      ],
+      "de": "die Münzstätte"
+    },
+    "deliberately": {
+      "lemma": "deliberately",
+      "pos": "adverb",
+      "definition": "on purpose",
+      "synonyms": [
+        "intentionally",
+        "consciously",
+        "knowingly"
+      ],
+      "de": "absichtlich, bewusst"
+    },
+    "added": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to put something in as an extra part",
+      "synonyms": [
+        "mixed in",
+        "put in",
+        "included"
+      ],
+      "de": "hinzufügen"
+    },
+    "profit": {
+      "lemma": "profit",
+      "pos": "noun / verb",
+      "definition": "money gained; to gain money (\"in order to profit\")",
+      "synonyms": [
+        "gain",
+        "earn",
+        "benefit"
+      ],
+      "de": "der Gewinn; profitieren"
+    },
+    "valued": {
+      "lemma": "value",
+      "pos": "verb",
+      "definition": "to treat as worth a certain amount",
+      "synonyms": [
+        "rated",
+        "priced",
+        "appraised"
+      ],
+      "de": "bewerten"
+    },
+    "holding": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to contain",
+      "synonyms": [
+        "containing",
+        "carrying",
+        "having"
+      ],
+      "de": "enthalten"
+    },
+    "coin": {
+      "lemma": "coin",
+      "pos": "noun",
+      "definition": "a small flat piece of metal used as money",
+      "synonyms": [
+        "piece",
+        "token",
+        "specie"
+      ],
+      "de": "die Münze"
+    },
+    "easily": {
+      "lemma": "easily",
+      "pos": "adverb",
+      "definition": "without difficulty",
+      "synonyms": [
+        "readily",
+        "simply",
+        "effortlessly"
+      ],
+      "de": "leicht, mühelos"
+    },
+    "judged": {
+      "lemma": "judge",
+      "pos": "verb",
+      "definition": "to estimate or assess",
+      "synonyms": [
+        "assessed",
+        "gauged",
+        "estimated"
+      ],
+      "de": "beurteilen, einschätzen"
+    },
+    "eye": {
+      "lemma": "eye",
+      "pos": "noun",
+      "definition": "the organ of sight (\"by eye\" = just by looking)",
+      "synonyms": [
+        "sight",
+        "vision",
+        "glance"
+      ],
+      "de": "das Auge (\"mit bloßem Auge\")"
+    },
+    "users": {
+      "lemma": "user",
+      "pos": "noun",
+      "definition": "a person who uses a tool or device",
+      "synonyms": [
+        "operator",
+        "consumer",
+        "owner"
+      ],
+      "de": "der Nutzer, die Nutzerin"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "accepted": {
+      "lemma": "accept",
+      "pos": "verb",
+      "definition": "to agree to take something that is offered",
+      "synonyms": [
+        "take",
+        "receive",
+        "welcome"
+      ],
+      "de": "annehmen"
+    },
+    "weight": {
+      "lemma": "weight",
+      "pos": "noun",
+      "definition": "how heavy something is",
+      "synonyms": [
+        "heaviness",
+        "mass",
+        "load"
+      ],
+      "de": "das Gewicht"
+    },
+    "stamp": {
+      "lemma": "stamp",
+      "pos": "noun",
+      "definition": "a design pressed into a coin's metal",
+      "synonyms": [
+        "mark",
+        "impression",
+        "seal"
+      ],
+      "de": "die Prägung, der Stempel"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (\"take notes\")",
+      "synonyms": [
+        "written",
+        "jotted",
+        "made"
+      ],
+      "de": "(Notizen) machen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short written record of facts, made while studying",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "present": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to introduce or show something to others",
+      "synonyms": [
+        "introduce",
+        "show",
+        "describe"
+      ],
+      "de": "vorstellen, präsentieren"
+    },
+    "conclusion": {
+      "lemma": "conclusion",
+      "pos": "noun",
+      "definition": "a judgment reached by reasoning",
+      "synonyms": [
+        "judgment",
+        "inference",
+        "verdict"
+      ],
+      "de": "die Schlussfolgerung"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show whether something is true",
+      "synonyms": [
+        "proof",
+        "support",
+        "data"
+      ],
+      "de": "der Beweis, die Belege"
+    },
+    "supports": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to give evidence that helps show something is true",
+      "synonyms": [
+        "back up",
+        "confirm",
+        "bolster"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "audience": {
+      "lemma": "audience",
+      "pos": "noun",
+      "definition": "the people who read or listen to something",
+      "synonyms": [
+        "readers",
+        "listeners",
+        "public"
+      ],
+      "de": "das Publikum, die Leserschaft"
+    },
+    "unfamiliar": {
+      "lemma": "unfamiliar",
+      "pos": "adjective",
+      "definition": "not knowing about something",
+      "synonyms": [
+        "unacquainted",
+        "new to",
+        "unaware of"
+      ],
+      "de": "nicht vertraut, unbekannt"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employed",
+        "utilized",
+        "applied"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "mixed": {
+      "lemma": "mix",
+      "pos": "verb",
+      "definition": "to combine one substance with another",
+      "synonyms": [
+        "blended",
+        "combined",
+        "alloyed"
+      ],
+      "de": "mischen"
+    },
+    "extra": {
+      "lemma": "extra",
+      "pos": "adjective",
+      "definition": "more than usual",
+      "synonyms": [
+        "additional",
+        "added",
+        "further"
+      ],
+      "de": "zusätzlich"
+    },
+    "varied": {
+      "lemma": "vary",
+      "pos": "verb",
+      "definition": "to change or be different",
+      "synonyms": [
+        "fluctuated",
+        "changed",
+        "shifted"
+      ],
+      "de": "schwanken"
+    },
+    "hold": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to contain",
+      "synonyms": [
+        "contain",
+        "carry",
+        "have"
+      ],
+      "de": "enthalten"
+    },
+    "hard": {
+      "lemma": "hard",
+      "pos": "adjective",
+      "definition": "difficult",
+      "synonyms": [
+        "difficult",
+        "tough",
+        "tricky"
+      ],
+      "de": "schwer, schwierig"
+    },
+    "judge": {
+      "lemma": "judge",
+      "pos": "verb",
+      "definition": "to form an opinion about something's quality",
+      "synonyms": [
+        "assess",
+        "evaluate",
+        "rate"
+      ],
+      "de": "beurteilen"
+    },
+    "suited": {
+      "lemma": "suit",
+      "pos": "verb",
+      "definition": "to be convenient or useful for",
+      "synonyms": [
+        "served",
+        "fitted",
+        "favored"
+      ],
+      "de": "passen, gelegen kommen"
+    },
+    "gold-silver": {
+      "lemma": "gold-silver",
+      "pos": "adjective",
+      "definition": "made of gold and silver together",
+      "synonyms": [
+        "gold-and-silver",
+        "electrum"
+      ],
+      "de": "Gold-Silber-"
+    },
+    "leads": {
+      "lemma": "lead",
+      "pos": "verb",
+      "definition": "to cause someone to do something",
+      "synonyms": [
+        "causes",
+        "drives",
+        "prompts"
+      ],
+      "de": "verleitet, bringt dazu"
+    },
+    "conclude": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "to decide something is true after thinking about it",
+      "synonyms": [
+        "infer",
+        "deduce",
+        "determine"
+      ],
+      "de": "schließen, folgern"
+    }
+  }
+}

@@ -1,0 +1,949 @@
+{
+  "id": "q-ant-seed-carriers",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Many woodland herbs attach to each seed an elaiosome, a lipid-rich appendage that ants carry back to their nests, where the ants eat the appendage and discard the intact seed on a refuse pile. Ecologists have usually assumed that the plant's payoff is dispersal away from the parent. In a study of trilliums in Appalachian forests, however, ecologist Marisol Vantreese found that ants moved seeds an average of only 1.2 meters—less than some herbs without elaiosomes achieve by flinging their seeds—while seeds from refuse piles germinated nearly twice as often as seeds left beside the parent plant. In plots fenced to exclude seed-eating rodents, the two groups germinated at similar rates. Vantreese's findings therefore suggest that for trilliums, ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "nutrients in refuse piles, rather than distance from the parent, may account for the higher germination of seeds that ants have carried.",
+    "B": "seed-eating rodents, rather than ants, may do most of the work of dispersing trillium seeds in these forests.",
+    "C": "any germination advantage from ant dispersal could be an artifact that vanishes once seeds are exposed to natural forest conditions.",
+    "D": "the ants' chief service is likely to be shielding seeds from animals that would eat them, not moving the seeds far."
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "Two pieces have to be combined. First, distance cannot be the payoff: ants carry seeds only 1.2 meters, less than some herbs manage alone. Second, the buried last sentence: once rodents were fenced out, carried and uncarried seeds germinated equally, so the refuse-pile advantage exists only where seed-eating rodents are present. The benefit therefore seems to lie in protection from seed predators, not in distance, which is what D says in new words (\"shielding seeds from animals that would eat them\").",
+  "why": {
+    "A": "The strongest trap: it rightly sets distance aside but picks the wrong cause. If nutrients in refuse piles were responsible, carried seeds should still germinate better in the fenced plots; they did not, so the advantage depends on rodents, not on the nest material.",
+    "B": "True in some forests, perhaps, but not established here. The text describes rodents only as seed eaters whose absence erased the germination gap; nothing shows them carrying seeds anywhere.",
+    "C": "Reversed. The advantage vanished in the fenced plots, the artificial condition; it held where rodents roam freely, which is the natural forest condition."
+  },
+  "glossary": {
+    "woodland": {
+      "de": "der Wald",
+      "definition": "land covered with trees",
+      "lemma": "woodland",
+      "pos": "noun",
+      "synonyms": [
+        "forest",
+        "woods",
+        "grove"
+      ]
+    },
+    "seed": {
+      "de": "der Samen",
+      "definition": "the small part of a plant from which a new plant grows ('seed bank' = the store of seeds in the soil)",
+      "lemma": "seed",
+      "pos": "noun",
+      "synonyms": [
+        "grain",
+        "kernel"
+      ]
+    },
+    "ants": {
+      "de": "die Ameise",
+      "definition": "a small insect that lives in large organized groups",
+      "lemma": "ant",
+      "pos": "noun",
+      "synonyms": [
+        "emmet",
+        "insect",
+        "formicid"
+      ]
+    },
+    "carry": {
+      "de": "tragen, befördern",
+      "definition": "to take something from one place to another",
+      "lemma": "carry",
+      "pos": "verb",
+      "synonyms": [
+        "transport",
+        "bring",
+        "convey"
+      ]
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adverb",
+      "definition": "to the place where something came from",
+      "synonyms": [
+        "home",
+        "in return",
+        "homeward"
+      ],
+      "de": "zurück"
+    },
+    "eat": {
+      "de": "fressen, essen",
+      "definition": "to take in food",
+      "lemma": "eat",
+      "pos": "verb",
+      "synonyms": [
+        "consume",
+        "devour",
+        "feed on"
+      ]
+    },
+    "intact": {
+      "de": "unversehrt, unangetastet, intakt",
+      "definition": "whole and not damaged or changed",
+      "lemma": "intact",
+      "pos": "adjective",
+      "synonyms": [
+        "whole",
+        "undamaged",
+        "untouched"
+      ]
+    },
+    "ecologists": {
+      "de": "der Ökologe, die Ökologin",
+      "definition": "a scientist who studies how living things relate to each other and their environment",
+      "lemma": "ecologist",
+      "pos": "noun",
+      "synonyms": [
+        "environmental scientist",
+        "biologist",
+        "naturalist"
+      ]
+    },
+    "usually": {
+      "de": "gewöhnlich, meistens",
+      "definition": "in most cases",
+      "lemma": "usually",
+      "pos": "adverb",
+      "synonyms": [
+        "normally",
+        "generally",
+        "typically"
+      ]
+    },
+    "assumed": {
+      "de": "annehmen, voraussetzen",
+      "definition": "to believe something is true without proof",
+      "lemma": "assume",
+      "pos": "verb",
+      "synonyms": [
+        "suppose",
+        "presume",
+        "take for granted"
+      ]
+    },
+    "plant": {
+      "de": "die Pflanze",
+      "definition": "a living thing that grows in the ground, such as a flower or tree",
+      "lemma": "plant",
+      "pos": "noun",
+      "synonyms": [
+        "flora",
+        "vegetation",
+        "herb"
+      ]
+    },
+    "away": {
+      "de": "entfernt, weg",
+      "definition": "at a distance from a place",
+      "lemma": "away",
+      "pos": "adverb",
+      "synonyms": [
+        "distant",
+        "off",
+        "removed"
+      ]
+    },
+    "study": {
+      "de": "die Studie, die Untersuchung",
+      "definition": "a detailed piece of research on a subject",
+      "lemma": "study",
+      "pos": "noun",
+      "synonyms": [
+        "research",
+        "investigation",
+        "analysis"
+      ]
+    },
+    "forests": {
+      "lemma": "forest",
+      "pos": "noun",
+      "definition": "a large area covered with trees",
+      "synonyms": [
+        "woods",
+        "woodland",
+        "timberland"
+      ],
+      "de": "der Wald"
+    },
+    "however": {
+      "de": "jedoch, allerdings",
+      "definition": "used to introduce a contrasting statement",
+      "lemma": "however",
+      "pos": "adverb",
+      "synonyms": [
+        "but",
+        "nevertheless",
+        "yet"
+      ]
+    },
+    "ecologist": {
+      "de": "der Ökologe, die Ökologin",
+      "definition": "a scientist who studies how living things relate to each other and to their environment",
+      "lemma": "ecologist",
+      "pos": "noun",
+      "synonyms": [
+        "environmental scientist",
+        "biologist",
+        "naturalist"
+      ]
+    },
+    "marisol": {
+      "lemma": "Marisol",
+      "pos": "proper noun",
+      "definition": "first name of Marisol Vantreese, an ecologist mentioned in the text",
+      "synonyms": [],
+      "de": "Marisol (Vorname)"
+    },
+    "found": {
+      "de": "herausfinden, feststellen",
+      "definition": "to discover something through research",
+      "lemma": "find",
+      "pos": "verb",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ]
+    },
+    "moved": {
+      "lemma": "move",
+      "pos": "verb",
+      "definition": "to carry something from one place to another",
+      "synonyms": [
+        "carry",
+        "transport",
+        "shift"
+      ],
+      "de": "befördern, bewegen"
+    },
+    "seeds": {
+      "de": "der Samen",
+      "definition": "the small hard part of a plant from which a new plant grows",
+      "lemma": "seed",
+      "pos": "noun",
+      "synonyms": [
+        "grains",
+        "kernels",
+        "pips"
+      ]
+    },
+    "average": {
+      "de": "der Durchschnitt",
+      "definition": "the typical amount, found by adding numbers and dividing by how many there are",
+      "lemma": "average",
+      "pos": "noun",
+      "synonyms": [
+        "mean",
+        "norm",
+        "typical amount"
+      ]
+    },
+    "meters": {
+      "de": "der Meter",
+      "definition": "a unit of length equal to 100 centimeters",
+      "lemma": "meter",
+      "pos": "noun",
+      "synonyms": [
+        "metre",
+        "m"
+      ]
+    },
+    "achieve": {
+      "de": "erreichen, erzielen",
+      "definition": "to succeed in producing a result",
+      "lemma": "achieve",
+      "pos": "verb",
+      "synonyms": [
+        "attain",
+        "accomplish",
+        "reach"
+      ]
+    },
+    "germinated": {
+      "de": "keimen",
+      "definition": "(of a seed) to begin to grow",
+      "lemma": "germinate",
+      "pos": "verb",
+      "synonyms": [
+        "sprouted",
+        "budded",
+        "shot"
+      ]
+    },
+    "nearly": {
+      "de": "fast, beinahe",
+      "definition": "almost; not quite",
+      "lemma": "nearly",
+      "pos": "adverb",
+      "synonyms": [
+        "almost",
+        "practically",
+        "virtually"
+      ]
+    },
+    "twice": {
+      "de": "doppelt, zweimal",
+      "definition": "two times as much or as many",
+      "lemma": "twice",
+      "pos": "adverb",
+      "synonyms": [
+        "double",
+        "two times",
+        "doubly"
+      ]
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to let something stay where it is, not taken away",
+      "synonyms": [
+        "abandon",
+        "let lie",
+        "leave behind"
+      ],
+      "de": "liegen lassen, zurücklassen"
+    },
+    "beside": {
+      "de": "neben",
+      "definition": "next to; at the side of",
+      "lemma": "beside",
+      "pos": "preposition",
+      "synonyms": [
+        "next to",
+        "alongside",
+        "by"
+      ]
+    },
+    "plots": {
+      "de": "die Parzelle, das Beet",
+      "definition": "a small piece of land used for growing plants",
+      "lemma": "plot",
+      "pos": "noun",
+      "synonyms": [
+        "patch",
+        "bed",
+        "allotment"
+      ]
+    },
+    "groups": {
+      "de": "die Gruppe",
+      "definition": "a number of things considered together",
+      "lemma": "group",
+      "pos": "noun",
+      "synonyms": [
+        "set",
+        "cluster",
+        "batch"
+      ]
+    },
+    "similar": {
+      "de": "ähnlich",
+      "definition": "almost the same but not exactly",
+      "lemma": "similar",
+      "pos": "adjective",
+      "synonyms": [
+        "alike",
+        "comparable",
+        "close"
+      ]
+    },
+    "rates": {
+      "de": "die Raten",
+      "definition": "proportions measured against a total",
+      "lemma": "rate",
+      "pos": "noun",
+      "synonyms": [
+        "proportions",
+        "percentages",
+        "ratios"
+      ]
+    },
+    "findings": {
+      "de": "der Befund, das Ergebnis",
+      "definition": "something discovered as the result of research",
+      "lemma": "finding",
+      "pos": "noun",
+      "synonyms": [
+        "result",
+        "discovery",
+        "conclusion"
+      ]
+    },
+    "therefore": {
+      "de": "deshalb, daher",
+      "definition": "for that reason; as a result",
+      "lemma": "therefore",
+      "pos": "adverb",
+      "synonyms": [
+        "thus",
+        "consequently",
+        "hence"
+      ]
+    },
+    "suggest": {
+      "de": "nahelegen, darauf hindeuten",
+      "definition": "to show or point to something without proving it",
+      "lemma": "suggest",
+      "pos": "verb",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ]
+    },
+    "choice": {
+      "de": "die Auswahl, die Antwortmöglichkeit",
+      "definition": "one of the possible answers you can pick",
+      "lemma": "choice",
+      "pos": "noun",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ]
+    },
+    "logically": {
+      "de": "logisch, folgerichtig",
+      "definition": "in a way that follows reasonably from what came before",
+      "lemma": "logically",
+      "pos": "adverb",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ]
+    },
+    "completes": {
+      "de": "vervollständigen, ergänzen",
+      "definition": "to add the missing part so that something is whole",
+      "lemma": "complete",
+      "pos": "verb",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ]
+    },
+    "text": {
+      "de": "der Text",
+      "definition": "a piece of writing that you read",
+      "lemma": "text",
+      "pos": "noun",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ]
+    },
+    "conditions": {
+      "de": "die Bedingung",
+      "definition": "a situation or circumstance that affects how something happens",
+      "lemma": "condition",
+      "pos": "noun",
+      "synonyms": [
+        "circumstances",
+        "situations",
+        "settings"
+      ]
+    },
+    "likely": {
+      "de": "wahrscheinlich",
+      "definition": "probably",
+      "lemma": "likely",
+      "pos": "adverb",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ]
+    },
+    "advantage": {
+      "de": "der Vorteil",
+      "definition": "something that puts one in a better position than others",
+      "lemma": "advantage",
+      "pos": "noun",
+      "synonyms": [
+        "edge",
+        "benefit",
+        "superiority"
+      ]
+    },
+    "exposed": {
+      "de": "aussetzen",
+      "definition": "to put someone in a situation where something affects them",
+      "lemma": "expose",
+      "pos": "verb",
+      "synonyms": [
+        "subjected",
+        "submitted",
+        "left open"
+      ]
+    },
+    "natural": {
+      "de": "natürlich",
+      "definition": "made by nature, not by people",
+      "lemma": "natural",
+      "pos": "adjective",
+      "synonyms": [
+        "organic",
+        "biological",
+        "native"
+      ]
+    },
+    "forest": {
+      "de": "der Wald",
+      "definition": "a large area covered with trees",
+      "lemma": "forest",
+      "pos": "noun",
+      "synonyms": [
+        "woodland",
+        "woods",
+        "jungle"
+      ]
+    },
+    "animals": {
+      "de": "das Tier",
+      "definition": "a living creature that is not a plant or person",
+      "lemma": "animal",
+      "pos": "noun",
+      "synonyms": [
+        "creatures",
+        "beasts",
+        "fauna"
+      ]
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "over a long distance",
+      "synonyms": [
+        "a long way",
+        "a great distance",
+        "afar"
+      ],
+      "de": "weit"
+    },
+    "herbs": {
+      "lemma": "herb",
+      "pos": "noun",
+      "definition": "a small plant with a soft, not woody, stem",
+      "synonyms": [
+        "plant",
+        "forb",
+        "wildflower"
+      ],
+      "de": "das Kraut, die krautige Pflanze"
+    },
+    "attach": {
+      "lemma": "attach",
+      "pos": "verb",
+      "definition": "to fix or join one thing to another",
+      "synonyms": [
+        "fasten",
+        "fix",
+        "join",
+        "affix"
+      ],
+      "de": "anheften, befestigen"
+    },
+    "elaiosome": {
+      "lemma": "elaiosome",
+      "pos": "noun",
+      "definition": "a fatty growth on a seed that attracts ants, which carry the seed away",
+      "synonyms": [
+        "seed appendage",
+        "oil body"
+      ],
+      "de": "das Elaiosom (Ölkörperchen am Samen)"
+    },
+    "elaiosomes": {
+      "lemma": "elaiosome",
+      "pos": "noun",
+      "definition": "a fatty growth on a seed that attracts ants, which carry the seed away",
+      "synonyms": [
+        "seed appendage",
+        "oil body"
+      ],
+      "de": "das Elaiosom (Ölkörperchen am Samen)"
+    },
+    "lipid-rich": {
+      "lemma": "lipid-rich",
+      "pos": "adjective",
+      "definition": "containing a lot of fat or oil",
+      "synonyms": [
+        "fatty",
+        "oily",
+        "oil-rich"
+      ],
+      "de": "fettreich, lipidreich"
+    },
+    "appendage": {
+      "lemma": "appendage",
+      "pos": "noun",
+      "definition": "a smaller part attached to something larger",
+      "synonyms": [
+        "attachment",
+        "outgrowth",
+        "projection"
+      ],
+      "de": "das Anhängsel, der Anhang"
+    },
+    "nests": {
+      "lemma": "nest",
+      "pos": "noun",
+      "definition": "the place where a colony of ants lives",
+      "synonyms": [
+        "colony",
+        "burrow",
+        "den"
+      ],
+      "de": "das Nest, der Bau"
+    },
+    "discard": {
+      "lemma": "discard",
+      "pos": "verb",
+      "definition": "to throw something away as no longer wanted",
+      "synonyms": [
+        "throw away",
+        "dump",
+        "get rid of",
+        "reject"
+      ],
+      "de": "wegwerfen, entsorgen"
+    },
+    "refuse": {
+      "lemma": "refuse",
+      "pos": "noun",
+      "definition": "waste material; rubbish (\"refuse pile\")",
+      "synonyms": [
+        "waste",
+        "rubbish",
+        "garbage",
+        "trash"
+      ],
+      "de": "der Abfall, der Müll"
+    },
+    "pile": {
+      "lemma": "pile",
+      "pos": "noun",
+      "definition": "a heap of things lying on top of each other",
+      "synonyms": [
+        "heap",
+        "mound",
+        "stack"
+      ],
+      "de": "der Haufen"
+    },
+    "piles": {
+      "lemma": "pile",
+      "pos": "noun",
+      "definition": "a heap of things lying on top of each other",
+      "synonyms": [
+        "heap",
+        "mound",
+        "stack"
+      ],
+      "de": "der Haufen"
+    },
+    "payoff": {
+      "lemma": "payoff",
+      "pos": "noun",
+      "definition": "the benefit gained from doing something",
+      "synonyms": [
+        "reward",
+        "benefit",
+        "return",
+        "gain"
+      ],
+      "de": "der Nutzen, der Ertrag"
+    },
+    "dispersal": {
+      "lemma": "dispersal",
+      "pos": "noun",
+      "definition": "the spreading of seeds or animals over an area",
+      "synonyms": [
+        "spreading",
+        "scattering",
+        "distribution"
+      ],
+      "de": "die Ausbreitung, die Verbreitung"
+    },
+    "parent": {
+      "lemma": "parent",
+      "pos": "noun",
+      "definition": "the plant that produced a seed",
+      "synonyms": [
+        "mother plant",
+        "source",
+        "progenitor"
+      ],
+      "de": "die Mutterpflanze, das Elternteil"
+    },
+    "trilliums": {
+      "lemma": "trillium",
+      "pos": "noun",
+      "definition": "a woodland plant with three leaves and a three-petaled flower",
+      "synonyms": [
+        "wake-robin",
+        "birthroot"
+      ],
+      "de": "das Dreiblatt (Trillium)"
+    },
+    "appalachian": {
+      "lemma": "Appalachian",
+      "pos": "proper noun",
+      "definition": "of the Appalachian Mountains in the eastern United States",
+      "synonyms": [],
+      "de": "Appalachen- (Gebirge im Osten der USA)"
+    },
+    "vantreese": {
+      "lemma": "Vantreese",
+      "pos": "proper noun",
+      "definition": "family name of Marisol Vantreese, an ecologist mentioned in the text",
+      "synonyms": [],
+      "de": "Vantreese (Familienname)"
+    },
+    "flinging": {
+      "lemma": "fling",
+      "pos": "verb",
+      "definition": "to throw something with force",
+      "synonyms": [
+        "throw",
+        "hurl",
+        "toss",
+        "launch"
+      ],
+      "de": "schleudern, werfen"
+    },
+    "fenced": {
+      "lemma": "fence",
+      "pos": "verb",
+      "definition": "to surround an area with a fence",
+      "synonyms": [
+        "enclose",
+        "wall in",
+        "pen"
+      ],
+      "de": "einzäunen"
+    },
+    "exclude": {
+      "lemma": "exclude",
+      "pos": "verb",
+      "definition": "to keep someone or something out",
+      "synonyms": [
+        "keep out",
+        "shut out",
+        "bar"
+      ],
+      "de": "ausschließen, fernhalten"
+    },
+    "seed-eating": {
+      "lemma": "seed-eating",
+      "pos": "adjective",
+      "definition": "feeding on seeds",
+      "synonyms": [
+        "seed-feeding",
+        "granivorous",
+        "seed-devouring"
+      ],
+      "de": "samenfressend"
+    },
+    "rodents": {
+      "lemma": "rodent",
+      "pos": "noun",
+      "definition": "a small mammal with sharp front teeth, such as a mouse or squirrel",
+      "synonyms": [
+        "mouse",
+        "rat",
+        "gnawer"
+      ],
+      "de": "das Nagetier"
+    },
+    "germination": {
+      "lemma": "germination",
+      "pos": "noun",
+      "definition": "the start of growth from a seed",
+      "synonyms": [
+        "sprouting",
+        "budding",
+        "shooting"
+      ],
+      "de": "die Keimung"
+    },
+    "ant": {
+      "lemma": "ant",
+      "pos": "noun",
+      "definition": "a small insect that lives in large organized groups",
+      "synonyms": [
+        "emmet",
+        "pismire"
+      ],
+      "de": "die Ameise"
+    },
+    "artifact": {
+      "lemma": "artifact",
+      "pos": "noun",
+      "definition": "a false result produced by the way a study was done, not by the thing studied",
+      "synonyms": [
+        "distortion",
+        "false result",
+        "illusion"
+      ],
+      "de": "das Artefakt, das Scheinergebnis"
+    },
+    "distance": {
+      "de": "die Entfernung",
+      "definition": "how far one place is from another",
+      "lemma": "distance",
+      "pos": "noun",
+      "synonyms": [
+        "remoteness",
+        "space",
+        "separation"
+      ]
+    },
+    "account": {
+      "de": "erklären (account for)",
+      "definition": "to explain or be the reason for something (account for)",
+      "lemma": "account",
+      "pos": "verb",
+      "synonyms": [
+        "explain",
+        "justify",
+        "clarify"
+      ]
+    },
+    "higher": {
+      "de": "höher",
+      "definition": "greater in amount or strength",
+      "lemma": "high",
+      "pos": "adjective",
+      "synonyms": [
+        "greater",
+        "stronger",
+        "increased"
+      ]
+    },
+    "carried": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to take something from one place to another",
+      "synonyms": [
+        "transport",
+        "move",
+        "bear"
+      ],
+      "de": "tragen, befördern"
+    },
+    "vanishes": {
+      "de": "verschwinden",
+      "definition": "to disappear completely",
+      "lemma": "vanish",
+      "pos": "verb",
+      "synonyms": [
+        "disappears",
+        "fades",
+        "evaporates"
+      ]
+    },
+    "chief": {
+      "de": "Haupt-, wichtigste",
+      "definition": "most important; main",
+      "lemma": "chief",
+      "pos": "adjective",
+      "synonyms": [
+        "main",
+        "principal",
+        "primary"
+      ]
+    },
+    "service": {
+      "de": "der Dienst, die Funktion",
+      "definition": "the work that something does for a purpose",
+      "lemma": "service",
+      "pos": "noun",
+      "synonyms": [
+        "function",
+        "use",
+        "work"
+      ]
+    },
+    "moving": {
+      "lemma": "move",
+      "pos": "verb",
+      "definition": "to carry something from one place to another",
+      "synonyms": [
+        "carry",
+        "transport",
+        "shift"
+      ],
+      "de": "befördern, bewegen"
+    },
+    "nutrients": {
+      "lemma": "nutrient",
+      "pos": "noun",
+      "definition": "a substance that living things need to grow",
+      "synonyms": [
+        "nourishment",
+        "food",
+        "fertilizer"
+      ],
+      "de": "der Nährstoff"
+    },
+    "shielding": {
+      "lemma": "shield",
+      "pos": "verb",
+      "definition": "to protect from harm",
+      "synonyms": [
+        "protect",
+        "guard",
+        "screen",
+        "shelter"
+      ],
+      "de": "schützen, abschirmen"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "the task or job of doing something (\"do the work of\")",
+      "synonyms": [
+        "labor",
+        "job",
+        "task"
+      ],
+      "de": "die Arbeit"
+    },
+    "dispersing": {
+      "lemma": "disperse",
+      "pos": "verb",
+      "definition": "to spread seeds over an area",
+      "synonyms": [
+        "spread",
+        "scatter",
+        "distribute"
+      ],
+      "de": "verbreiten, ausbreiten"
+    },
+    "trillium": {
+      "lemma": "trillium",
+      "pos": "noun",
+      "definition": "a woodland plant with three leaves and a three-petaled flower",
+      "synonyms": [
+        "wake-robin",
+        "birthroot"
+      ],
+      "de": "das Dreiblatt (Trillium)"
+    }
+  }
+}

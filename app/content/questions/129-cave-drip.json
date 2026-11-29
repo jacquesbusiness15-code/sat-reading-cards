@@ -1,0 +1,825 @@
+{
+  "id": "q-cave-drip",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Stalagmites grow as dripping water deposits thin layers of calcite, and the ratio of oxygen isotopes in each layer is widely used to reconstruct past rainfall. In a cave in southern China, geochemist Mei Lin Zhao found that one stalagmite's record shows an abrupt isotopic shift about 4,200 years ago, a shift of the kind often read elsewhere as evidence of a sudden regional drought. A second stalagmite, in another chamber of the same cave and fed by a different drip path, shows no such shift. At the point of the shift, the first stalagmite's layers also contain traces of a mineral that typically forms when the water feeding a stalagmite pools in cracks in the rock above and partly evaporates. Zhao's findings suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "the shift in the first stalagmite may reflect a local change along its drip path rather than a regional drought.",
+    "B": "no drought affected southern China about 4,200 years ago, contrary to records from other regions.",
+    "C": "stalagmites fed by different drip paths will always record changes in rainfall in different ways.",
+    "D": "growth of the second stalagmite may have stopped about 4,200 years ago, so its layers could not record the shift."
+  },
+  "answer": "A",
+  "explanation": "A regional drought should appear in both stalagmites, but only one shows the shift, and that one also contains a mineral that forms when its own feed water pools and evaporates above it. Both details point to a change local to the first drip path. A says this with \"may\" and claims nothing about the region's climate as a whole.",
+  "why": {
+    "B": "Overreaches. The cave evidence questions one stalagmite's record; it cannot rule out a drought across southern China.",
+    "C": "Overgeneralizes. One pair of stalagmites cannot show what \"always\" happens, and the text gives a specific local cause instead.",
+    "D": "Unsupported. The text says the second stalagmite \"shows no such shift,\" not that it has a gap in its layers."
+  },
+  "glossary": {
+    "stalagmites": {
+      "lemma": "stalagmite",
+      "pos": "noun",
+      "definition": "a column of mineral that grows upward from a cave floor as water drips onto it",
+      "synonyms": [
+        "dripstone",
+        "cave column"
+      ],
+      "de": "der Stalagmit"
+    },
+    "grow": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to become larger over time",
+      "synonyms": [
+        "enlarge",
+        "build up",
+        "develop"
+      ],
+      "de": "wachsen"
+    },
+    "dripping": {
+      "lemma": "dripping",
+      "pos": "adjective",
+      "definition": "falling in drops",
+      "synonyms": [
+        "trickling",
+        "dribbling",
+        "seeping"
+      ],
+      "de": "tropfend"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid in seas, rivers and living bodies",
+      "synonyms": [
+        "H2O",
+        "liquid",
+        "fluid"
+      ],
+      "de": "das Wasser"
+    },
+    "deposits": {
+      "lemma": "deposit",
+      "pos": "verb",
+      "definition": "to leave a layer of material behind",
+      "synonyms": [
+        "lay down",
+        "leave",
+        "settle"
+      ],
+      "de": "ablagern"
+    },
+    "thin": {
+      "lemma": "thin",
+      "pos": "adjective",
+      "definition": "not thick",
+      "synonyms": [
+        "slender",
+        "slim",
+        "narrow"
+      ],
+      "de": "dünn"
+    },
+    "layers": {
+      "lemma": "layer",
+      "pos": "noun",
+      "definition": "a level of material lying over or under another",
+      "synonyms": [
+        "stratum",
+        "bed",
+        "level"
+      ],
+      "de": "die Schicht"
+    },
+    "calcite": {
+      "lemma": "calcite",
+      "pos": "noun",
+      "definition": "a common mineral made of calcium carbonate",
+      "synonyms": [
+        "calcium carbonate",
+        "limestone mineral"
+      ],
+      "de": "der Calcit, der Kalkspat"
+    },
+    "ratio": {
+      "lemma": "ratio",
+      "pos": "noun",
+      "definition": "the relation between two amounts, shown as how many times one contains the other",
+      "synonyms": [
+        "proportion",
+        "relation",
+        "quotient"
+      ],
+      "de": "das Verhältnis"
+    },
+    "oxygen": {
+      "lemma": "oxygen",
+      "pos": "noun",
+      "definition": "a chemical element; a gas that is part of air and water",
+      "synonyms": [
+        "O",
+        "gas"
+      ],
+      "de": "der Sauerstoff"
+    },
+    "isotopes": {
+      "lemma": "isotope",
+      "pos": "noun",
+      "definition": "a form of a chemical element with a different number of neutrons",
+      "synonyms": [
+        "variant",
+        "nuclide"
+      ],
+      "de": "das Isotop"
+    },
+    "layer": {
+      "lemma": "layer",
+      "pos": "noun",
+      "definition": "a level of material lying over or under another",
+      "synonyms": [
+        "stratum",
+        "bed",
+        "level"
+      ],
+      "de": "die Schicht"
+    },
+    "widely": {
+      "lemma": "widely",
+      "pos": "adverb",
+      "definition": "by many people; over a large area",
+      "synonyms": [
+        "broadly",
+        "extensively",
+        "commonly"
+      ],
+      "de": "weithin, vielfach"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employed",
+        "utilized",
+        "applied"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "reconstruct": {
+      "lemma": "reconstruct",
+      "pos": "verb",
+      "definition": "to work out what something was like from evidence",
+      "synonyms": [
+        "piece together",
+        "recreate",
+        "rebuild"
+      ],
+      "de": "rekonstruieren"
+    },
+    "past": {
+      "lemma": "past",
+      "pos": "noun",
+      "definition": "the time before the present",
+      "synonyms": [
+        "history",
+        "former times",
+        "bygone days"
+      ],
+      "de": "die Vergangenheit"
+    },
+    "rainfall": {
+      "lemma": "rainfall",
+      "pos": "noun",
+      "definition": "the amount of rain that falls",
+      "synonyms": [
+        "rain",
+        "precipitation",
+        "rains"
+      ],
+      "de": "der Niederschlag"
+    },
+    "cave": {
+      "lemma": "cave",
+      "pos": "noun",
+      "definition": "a natural hollow in a hill or cliff",
+      "synonyms": [
+        "cavern",
+        "grotto",
+        "hollow"
+      ],
+      "de": "die Höhle"
+    },
+    "southern": {
+      "lemma": "southern",
+      "pos": "adjective",
+      "definition": "in or from the south of a region",
+      "synonyms": [
+        "south",
+        "meridional"
+      ],
+      "de": "südlich, Süd-"
+    },
+    "china": {
+      "lemma": "China",
+      "pos": "proper noun",
+      "definition": "a large country in East Asia",
+      "synonyms": [],
+      "de": "China"
+    },
+    "geochemist": {
+      "lemma": "geochemist",
+      "pos": "noun",
+      "definition": "a scientist who studies the chemistry of rocks, water and the earth",
+      "synonyms": [
+        "earth chemist",
+        "geoscientist"
+      ],
+      "de": "der Geochemiker, die Geochemikerin"
+    },
+    "mei": {
+      "lemma": "Mei",
+      "pos": "proper noun",
+      "definition": "part of the name Mei Lin Zhao, the geochemist in the text",
+      "synonyms": [],
+      "de": "Mei (Vorname)"
+    },
+    "lin": {
+      "lemma": "Lin",
+      "pos": "proper noun",
+      "definition": "part of the name Mei Lin Zhao, the geochemist in the text",
+      "synonyms": [],
+      "de": "Lin (Vorname)"
+    },
+    "zhao": {
+      "lemma": "Zhao",
+      "pos": "proper noun",
+      "definition": "surname of Mei Lin Zhao, the geochemist in the text",
+      "synonyms": [],
+      "de": "Zhao (Nachname)"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "stalagmite": {
+      "lemma": "stalagmite",
+      "pos": "noun",
+      "definition": "a column of mineral that grows upward from a cave floor as water drips onto it",
+      "synonyms": [
+        "dripstone",
+        "cave column"
+      ],
+      "de": "der Stalagmit"
+    },
+    "record": {
+      "lemma": "record",
+      "pos": "noun, verb",
+      "definition": "a lasting account of past changes; to keep such an account",
+      "synonyms": [
+        "archive",
+        "register",
+        "chronicle"
+      ],
+      "de": "die Aufzeichnung; aufzeichnen"
+    },
+    "shows": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove or make clear",
+      "synonyms": [
+        "demonstrate",
+        "prove",
+        "reveal"
+      ],
+      "de": "zeigen, nachweisen"
+    },
+    "abrupt": {
+      "lemma": "abrupt",
+      "pos": "adjective",
+      "definition": "sudden and unexpected",
+      "synonyms": [
+        "sudden",
+        "sharp",
+        "swift"
+      ],
+      "de": "abrupt, plötzlich"
+    },
+    "isotopic": {
+      "lemma": "isotopic",
+      "pos": "adjective",
+      "definition": "relating to isotopes",
+      "synonyms": [
+        "isotope"
+      ],
+      "de": "Isotopen-"
+    },
+    "shift": {
+      "lemma": "shift",
+      "pos": "noun",
+      "definition": "a change in position or direction",
+      "synonyms": [
+        "change",
+        "move",
+        "switch"
+      ],
+      "de": "die Verschiebung, der Wechsel"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "ago": {
+      "lemma": "ago",
+      "pos": "adverb",
+      "definition": "before now",
+      "synonyms": [
+        "back",
+        "previously",
+        "since"
+      ],
+      "de": "vor (zeitlich)"
+    },
+    "kind": {
+      "lemma": "kind",
+      "pos": "noun",
+      "definition": "a type or sort",
+      "synonyms": [
+        "type",
+        "sort",
+        "variety"
+      ],
+      "de": "die Art"
+    },
+    "read": {
+      "lemma": "read",
+      "pos": "verb",
+      "definition": "to interpret in a particular way",
+      "synonyms": [
+        "interpret",
+        "understand",
+        "see"
+      ],
+      "de": "deuten, lesen"
+    },
+    "elsewhere": {
+      "lemma": "elsewhere",
+      "pos": "adverb",
+      "definition": "in another place",
+      "synonyms": [
+        "in other places",
+        "somewhere else",
+        "beyond"
+      ],
+      "de": "anderswo, woanders"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show whether something is true",
+      "synonyms": [
+        "proof",
+        "support",
+        "data"
+      ],
+      "de": "der Beweis, die Belege"
+    },
+    "sudden": {
+      "lemma": "sudden",
+      "pos": "adjective",
+      "definition": "happening quickly and without warning",
+      "synonyms": [
+        "abrupt",
+        "swift",
+        "unexpected"
+      ],
+      "de": "plötzlich"
+    },
+    "regional": {
+      "lemma": "regional",
+      "pos": "adjective",
+      "definition": "affecting a whole region",
+      "synonyms": [
+        "area-wide",
+        "widespread",
+        "territorial"
+      ],
+      "de": "regional"
+    },
+    "drought": {
+      "lemma": "drought",
+      "pos": "noun",
+      "definition": "a long period with little or no rain",
+      "synonyms": [
+        "dry spell",
+        "aridity",
+        "dryness"
+      ],
+      "de": "die Dürre, die Trockenheit"
+    },
+    "chamber": {
+      "lemma": "chamber",
+      "pos": "noun",
+      "definition": "a large room-like space in a cave",
+      "synonyms": [
+        "hall",
+        "cavern",
+        "room"
+      ],
+      "de": "die Kammer, die Halle"
+    },
+    "fed": {
+      "lemma": "feed",
+      "pos": "verb",
+      "definition": "to supply with water",
+      "synonyms": [
+        "supplied",
+        "watered",
+        "filled"
+      ],
+      "de": "gespeist"
+    },
+    "different": {
+      "lemma": "different",
+      "pos": "adjective",
+      "definition": "not the same as another",
+      "synonyms": [
+        "distinct",
+        "various",
+        "separate"
+      ],
+      "de": "verschieden, unterschiedlich"
+    },
+    "drip": {
+      "lemma": "drip",
+      "pos": "noun",
+      "definition": "water falling in drops; used before a noun",
+      "synonyms": [
+        "trickle",
+        "dribble",
+        "seep"
+      ],
+      "de": "die Tropf-, Tropfwasser-"
+    },
+    "path": {
+      "lemma": "path",
+      "pos": "noun",
+      "definition": "the route along which something moves",
+      "synonyms": [
+        "route",
+        "course",
+        "track"
+      ],
+      "de": "der Weg, die Bahn"
+    },
+    "point": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "a particular position or place",
+      "synonyms": [
+        "place",
+        "spot",
+        "position"
+      ],
+      "de": "die Stelle"
+    },
+    "contain": {
+      "lemma": "contain",
+      "pos": "verb",
+      "definition": "to have something inside",
+      "synonyms": [
+        "hold",
+        "include",
+        "enclose"
+      ],
+      "de": "enthalten"
+    },
+    "traces": {
+      "lemma": "trace",
+      "pos": "noun",
+      "definition": "a very small amount of something",
+      "synonyms": [
+        "hint",
+        "speck",
+        "residue"
+      ],
+      "de": "die Spur"
+    },
+    "mineral": {
+      "lemma": "mineral",
+      "pos": "noun",
+      "definition": "a natural solid substance, such as calcite or gypsum",
+      "synonyms": [
+        "crystal",
+        "ore",
+        "compound"
+      ],
+      "de": "das Mineral"
+    },
+    "typically": {
+      "lemma": "typically",
+      "pos": "adverb",
+      "definition": "usually; in most cases",
+      "synonyms": [
+        "usually",
+        "normally",
+        "generally"
+      ],
+      "de": "typischerweise, üblicherweise"
+    },
+    "forms": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come into being or develop; to make or produce",
+      "synonyms": [
+        "develop",
+        "arise",
+        "create"
+      ],
+      "de": "entstehen, bilden"
+    },
+    "feeding": {
+      "lemma": "feed",
+      "pos": "verb",
+      "definition": "to supply with water",
+      "synonyms": [
+        "supply",
+        "fill",
+        "water"
+      ],
+      "de": "speisen"
+    },
+    "pools": {
+      "lemma": "pool",
+      "pos": "verb",
+      "definition": "to collect in a small body of still water",
+      "synonyms": [
+        "collect",
+        "gather",
+        "accumulate"
+      ],
+      "de": "sich sammeln, stehen"
+    },
+    "cracks": {
+      "lemma": "crack",
+      "pos": "noun",
+      "definition": "a narrow opening in a hard surface",
+      "synonyms": [
+        "fissure",
+        "crevice",
+        "split"
+      ],
+      "de": "der Riss, die Spalte"
+    },
+    "rock": {
+      "lemma": "rock",
+      "pos": "noun",
+      "definition": "the hard solid material that forms the Earth's crust",
+      "synonyms": [
+        "stone",
+        "bedrock",
+        "mineral"
+      ],
+      "de": "das Gestein, der Fels"
+    },
+    "partly": {
+      "lemma": "partly",
+      "pos": "adverb",
+      "definition": "to some extent, not completely",
+      "synonyms": [
+        "partially",
+        "in part",
+        "somewhat"
+      ],
+      "de": "teilweise"
+    },
+    "evaporates": {
+      "lemma": "evaporate",
+      "pos": "verb",
+      "definition": "to turn from liquid into vapor",
+      "synonyms": [
+        "vaporize",
+        "dry up",
+        "dissipate"
+      ],
+      "de": "verdunsten"
+    },
+    "findings": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "result",
+        "discovery",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show or point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "a decision to pick one option; also one of the possible answers to a question",
+      "synonyms": [
+        "option",
+        "selection",
+        "alternative"
+      ],
+      "de": "die Wahl, die Antwortmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "reflect": {
+      "lemma": "reflect",
+      "pos": "verb",
+      "definition": "to show or be the result of something",
+      "synonyms": [
+        "indicate",
+        "reveal",
+        "stem from"
+      ],
+      "de": "widerspiegeln"
+    },
+    "local": {
+      "lemma": "local",
+      "pos": "adjective",
+      "definition": "belonging to a particular place",
+      "synonyms": [
+        "regional",
+        "native",
+        "indigenous"
+      ],
+      "de": "örtlich, einheimisch"
+    },
+    "change": {
+      "lemma": "change",
+      "pos": "noun",
+      "definition": "an alteration",
+      "synonyms": [
+        "alteration",
+        "modification",
+        "revision"
+      ],
+      "de": "die Änderung"
+    },
+    "affected": {
+      "lemma": "affect",
+      "pos": "verb",
+      "definition": "to have an effect on",
+      "synonyms": [
+        "hit",
+        "influence",
+        "strike"
+      ],
+      "de": "betreffen, heimsuchen"
+    },
+    "contrary": {
+      "lemma": "contrary",
+      "pos": "adjective",
+      "definition": "opposite (\"contrary to\" = in conflict with)",
+      "synonyms": [
+        "opposed",
+        "counter",
+        "conflicting"
+      ],
+      "de": "entgegen, im Gegensatz"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "an accurate account that preserves information about something",
+      "synonyms": [
+        "account",
+        "document",
+        "register"
+      ],
+      "de": "die Aufzeichnung, das Dokument"
+    },
+    "regions": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "an area of the world",
+      "synonyms": [
+        "area",
+        "zone",
+        "territory"
+      ],
+      "de": "die Region, das Gebiet"
+    },
+    "paths": {
+      "lemma": "path",
+      "pos": "noun",
+      "definition": "the route along which something moves",
+      "synonyms": [
+        "routes",
+        "channels",
+        "courses"
+      ],
+      "de": "der Weg"
+    },
+    "changes": {
+      "lemma": "change",
+      "pos": "noun",
+      "definition": "the act or result of becoming different",
+      "synonyms": [
+        "shift",
+        "alteration",
+        "variation"
+      ],
+      "de": "die Veränderung"
+    },
+    "ways": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "a manner or method",
+      "synonyms": [
+        "manner",
+        "fashion",
+        "mode"
+      ],
+      "de": "die Art, die Weise"
+    },
+    "growth": {
+      "lemma": "growth",
+      "pos": "noun",
+      "definition": "an increase in size or amount",
+      "synonyms": [
+        "expansion",
+        "increase",
+        "development"
+      ],
+      "de": "das Wachstum"
+    },
+    "stopped": {
+      "lemma": "stop",
+      "pos": "verb",
+      "definition": "to cease doing something",
+      "synonyms": [
+        "ceased",
+        "quit",
+        "halted"
+      ],
+      "de": "hörten auf"
+    }
+  }
+}

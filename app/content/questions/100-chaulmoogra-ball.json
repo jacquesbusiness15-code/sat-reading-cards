@@ -1,0 +1,836 @@
+{
+  "id": "q-chaulmoogra-ball",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "Oil from the seeds of the chaulmoogra tree had long been used to treat leprosy (Hansen's disease)."
+    },
+    {
+      "kind": "note",
+      "text": "Swallowed, the oil often caused nausea; injected, it was too thick to be absorbed and formed painful blisters under the skin."
+    },
+    {
+      "kind": "note",
+      "text": "In 1915, chemist Alice Ball, working at the College of Hawaii, isolated compounds from the oil that kept its healing properties but could be injected and absorbed by the body."
+    },
+    {
+      "kind": "note",
+      "text": "Her method remained the standard treatment for leprosy until sulfone drugs replaced it more than two decades later."
+    },
+    {
+      "kind": "note",
+      "text": "Ball died in 1916, at age 24, before she could publish her results."
+    },
+    {
+      "kind": "note",
+      "text": "She was the first woman and the first African American to earn a master's degree from the College of Hawaii."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to explain how Ball's work overcame a limitation of an existing treatment. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Injected chaulmoogra oil was too thick to be absorbed, yet Ball's method went on to serve as the standard treatment for leprosy for more than two decades.",
+    "B": "Whereas the thick oil formed blisters instead of being absorbed when injected, the compounds Ball isolated from it could be injected and absorbed without losing their healing properties.",
+    "C": "In 1915, Ball isolated compounds from chaulmoogra oil that kept its healing properties, a method that remained standard until sulfone drugs replaced it.",
+    "D": "Because chaulmoogra oil caused nausea when swallowed and blisters when injected, Ball sought a better leprosy treatment at the College of Hawaii in 1915."
+  },
+  "answer": "B",
+  "explanation": "The goal needs both the limitation and how Ball's work got around it. B names the limitation (injected oil \"formed blisters instead of being absorbed\") and explains how her compounds solved it: they \"could be injected and absorbed\" and still kept the healing properties.",
+  "why": {
+    "A": "Gives the limitation and Ball's success, but not how her work overcame the problem; \"yet\" just jumps to the method's later use.",
+    "C": "Describes what Ball did but leaves out the limitation, and never says the compounds could be injected and absorbed, which is the point of the fix.",
+    "D": "Gives the limitations and Ball's motive, but stops before saying what she achieved, so it never shows the limitation being overcome."
+  },
+  "glossary": {
+    "oil": {
+      "lemma": "oil",
+      "pos": "noun",
+      "definition": "a thick liquid made from plants or animals, used in food or medicine",
+      "synonyms": [
+        "fat",
+        "grease",
+        "lipid"
+      ],
+      "de": "das Öl"
+    },
+    "seeds": {
+      "lemma": "seed",
+      "pos": "noun",
+      "definition": "the small part of a plant from which a new plant grows",
+      "synonyms": [
+        "kernels",
+        "pips",
+        "grains"
+      ],
+      "de": "die Samen"
+    },
+    "chaulmoogra": {
+      "lemma": "chaulmoogra",
+      "pos": "noun",
+      "definition": "a tropical Asian tree whose seed oil was used as medicine",
+      "synonyms": [
+        "chaulmoogra tree"
+      ],
+      "de": "der Chaulmoograbaum"
+    },
+    "tree": {
+      "lemma": "tree",
+      "pos": "noun",
+      "definition": "a tall plant with a woody trunk",
+      "synonyms": [
+        "woody plant"
+      ],
+      "de": "der Baum"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "for ages",
+        "lengthily",
+        "for years"
+      ],
+      "de": "lange"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to put something into service for a purpose",
+      "synonyms": [
+        "employed",
+        "applied",
+        "utilized"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "treat": {
+      "lemma": "treat",
+      "pos": "verb",
+      "definition": "to give medical care to cure an illness",
+      "synonyms": [
+        "cure",
+        "heal",
+        "remedy"
+      ],
+      "de": "behandeln"
+    },
+    "leprosy": {
+      "lemma": "leprosy",
+      "pos": "noun",
+      "definition": "a long-lasting infectious disease that damages the skin and nerves",
+      "synonyms": [
+        "Hansen's disease"
+      ],
+      "de": "die Lepra"
+    },
+    "hansen": {
+      "lemma": "Hansen",
+      "pos": "proper noun",
+      "definition": "Gerhard Armauer Hansen, the Norwegian doctor who identified the bacterium that causes leprosy",
+      "synonyms": [],
+      "de": "Hansen (Hansen-Krankheit = Lepra)"
+    },
+    "disease": {
+      "lemma": "disease",
+      "pos": "noun",
+      "definition": "an illness of the body",
+      "synonyms": [
+        "illness",
+        "sickness",
+        "disorder"
+      ],
+      "de": "die Krankheit"
+    },
+    "swallowed": {
+      "lemma": "swallow",
+      "pos": "verb",
+      "definition": "to make food or drink go down the throat",
+      "synonyms": [
+        "ingested",
+        "taken by mouth",
+        "gulped"
+      ],
+      "de": "schlucken"
+    },
+    "caused": {
+      "lemma": "cause",
+      "pos": "verb",
+      "definition": "to make something happen",
+      "synonyms": [
+        "produced",
+        "brought on",
+        "triggered"
+      ],
+      "de": "verursachen"
+    },
+    "nausea": {
+      "lemma": "nausea",
+      "pos": "noun",
+      "definition": "a feeling of sickness with an urge to vomit",
+      "synonyms": [
+        "sickness",
+        "queasiness"
+      ],
+      "de": "die Übelkeit"
+    },
+    "injected": {
+      "lemma": "inject",
+      "pos": "verb",
+      "definition": "to put a liquid into the body with a needle",
+      "synonyms": [
+        "administered by needle",
+        "shot"
+      ],
+      "de": "injizieren, spritzen"
+    },
+    "thick": {
+      "lemma": "thick",
+      "pos": "adjective",
+      "definition": "not flowing easily",
+      "synonyms": [
+        "viscous",
+        "heavy",
+        "dense"
+      ],
+      "de": "dickflüssig, zäh"
+    },
+    "absorbed": {
+      "lemma": "absorb",
+      "pos": "verb",
+      "definition": "to take in a substance",
+      "synonyms": [
+        "taken up",
+        "soaked up",
+        "assimilated"
+      ],
+      "de": "aufnehmen, resorbieren"
+    },
+    "formed": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to make or create",
+      "synonyms": [
+        "created",
+        "produced",
+        "made"
+      ],
+      "de": "bilden"
+    },
+    "painful": {
+      "lemma": "painful",
+      "pos": "adjective",
+      "definition": "causing pain",
+      "synonyms": [
+        "sore",
+        "agonizing",
+        "hurtful"
+      ],
+      "de": "schmerzhaft"
+    },
+    "blisters": {
+      "lemma": "blister",
+      "pos": "noun",
+      "definition": "a small swelling on the skin filled with fluid",
+      "synonyms": [
+        "swellings",
+        "bubbles",
+        "sores"
+      ],
+      "de": "die Blasen"
+    },
+    "skin": {
+      "lemma": "skin",
+      "pos": "noun",
+      "definition": "the outer covering of the body",
+      "synonyms": [
+        "dermis",
+        "hide"
+      ],
+      "de": "die Haut"
+    },
+    "chemist": {
+      "lemma": "chemist",
+      "pos": "noun",
+      "definition": "a scientist who studies substances and how they react",
+      "synonyms": [
+        "chemical scientist",
+        "scientist"
+      ],
+      "de": "der Chemiker, die Chemikerin"
+    },
+    "alice": {
+      "lemma": "Alice",
+      "pos": "proper noun",
+      "definition": "first name of Alice Ball, an American chemist (1892–1916)",
+      "synonyms": [],
+      "de": "Vorname von Alice Ball"
+    },
+    "ball": {
+      "lemma": "Ball",
+      "pos": "proper noun",
+      "definition": "family name of Alice Ball, an American chemist (1892–1916)",
+      "synonyms": [],
+      "de": "Nachname von Alice Ball"
+    },
+    "working": {
+      "lemma": "work",
+      "pos": "verb",
+      "definition": "to have a job somewhere",
+      "synonyms": [
+        "employed",
+        "serving",
+        "based"
+      ],
+      "de": "arbeiten"
+    },
+    "college": {
+      "lemma": "college",
+      "pos": "noun",
+      "definition": "a school for higher education after high school",
+      "synonyms": [
+        "university",
+        "academy"
+      ],
+      "de": "das College, die Hochschule"
+    },
+    "hawaii": {
+      "lemma": "Hawaii",
+      "pos": "proper noun",
+      "definition": "a group of islands in the Pacific, now a U.S. state",
+      "synonyms": [],
+      "de": "Hawaii"
+    },
+    "isolated": {
+      "lemma": "isolate",
+      "pos": "verb",
+      "definition": "to separate one substance from a mixture",
+      "synonyms": [
+        "extracted",
+        "separated",
+        "purified"
+      ],
+      "de": "isolieren"
+    },
+    "compounds": {
+      "lemma": "compound",
+      "pos": "noun",
+      "definition": "a chemical substance made of two or more elements joined together",
+      "synonyms": [
+        "substances",
+        "chemicals",
+        "molecules"
+      ],
+      "de": "die Verbindungen"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to continue to have",
+      "synonyms": [
+        "retained",
+        "preserved",
+        "held"
+      ],
+      "de": "behalten"
+    },
+    "healing": {
+      "lemma": "healing",
+      "pos": "adjective",
+      "definition": "able to cure or make healthy",
+      "synonyms": [
+        "curative",
+        "therapeutic",
+        "medicinal"
+      ],
+      "de": "heilend, Heil-"
+    },
+    "properties": {
+      "lemma": "property",
+      "pos": "noun",
+      "definition": "a quality or effect that something has",
+      "synonyms": [
+        "qualities",
+        "characteristics",
+        "traits"
+      ],
+      "de": "die Eigenschaften"
+    },
+    "body": {
+      "lemma": "body",
+      "pos": "noun",
+      "definition": "the whole physical structure of a person",
+      "synonyms": [
+        "physique",
+        "organism",
+        "frame"
+      ],
+      "de": "der Körper"
+    },
+    "method": {
+      "lemma": "method",
+      "pos": "noun",
+      "definition": "a particular way of doing something",
+      "synonyms": [
+        "technique",
+        "procedure",
+        "approach"
+      ],
+      "de": "die Methode"
+    },
+    "remained": {
+      "lemma": "remain",
+      "pos": "verb",
+      "definition": "to continue to be",
+      "synonyms": [
+        "stayed",
+        "continued",
+        "persisted"
+      ],
+      "de": "bleiben"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "generally accepted and used as the norm",
+      "synonyms": [
+        "normal",
+        "accepted",
+        "usual"
+      ],
+      "de": "Standard-, üblich"
+    },
+    "treatment": {
+      "lemma": "treatment",
+      "pos": "noun",
+      "definition": "medical care given to cure an illness",
+      "synonyms": [
+        "therapy",
+        "remedy",
+        "cure"
+      ],
+      "de": "die Behandlung"
+    },
+    "sulfone": {
+      "lemma": "sulfone",
+      "pos": "noun",
+      "definition": "a group of sulfur-containing compounds; here used before \"drugs\"",
+      "synonyms": [
+        "sulfone compound"
+      ],
+      "de": "das Sulfon; Sulfon-"
+    },
+    "drugs": {
+      "lemma": "drug",
+      "pos": "noun",
+      "definition": "a medicine",
+      "synonyms": [
+        "medicines",
+        "medications",
+        "pharmaceuticals"
+      ],
+      "de": "die Medikamente"
+    },
+    "replaced": {
+      "lemma": "replace",
+      "pos": "verb",
+      "definition": "to take the place of",
+      "synonyms": [
+        "superseded",
+        "supplanted",
+        "succeeded"
+      ],
+      "de": "ersetzen"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten-year periods"
+      ],
+      "de": "die Jahrzehnte"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "at a time after the one mentioned",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "then"
+      ],
+      "de": "später"
+    },
+    "died": {
+      "lemma": "die",
+      "pos": "verb",
+      "definition": "to stop living",
+      "synonyms": [
+        "passed away",
+        "perished"
+      ],
+      "de": "sterben"
+    },
+    "age": {
+      "lemma": "age",
+      "pos": "noun",
+      "definition": "how old someone is",
+      "synonyms": [
+        "years"
+      ],
+      "de": "das Alter"
+    },
+    "publish": {
+      "lemma": "publish",
+      "pos": "verb",
+      "definition": "to make research available in print",
+      "synonyms": [
+        "print",
+        "release",
+        "issue"
+      ],
+      "de": "veröffentlichen"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "what a piece of research finds",
+      "synonyms": [
+        "findings",
+        "outcomes",
+        "data"
+      ],
+      "de": "die Ergebnisse"
+    },
+    "woman": {
+      "lemma": "woman",
+      "pos": "noun",
+      "definition": "an adult female person",
+      "synonyms": [
+        "lady",
+        "female"
+      ],
+      "de": "die Frau"
+    },
+    "african": {
+      "lemma": "African",
+      "pos": "proper noun",
+      "definition": "part of \"African American\": an American of Black African descent",
+      "synonyms": [],
+      "de": "afrikanisch (Afroamerikanerin)"
+    },
+    "american": {
+      "lemma": "American",
+      "pos": "proper noun",
+      "definition": "part of \"African American\"; a person from the United States",
+      "synonyms": [],
+      "de": "die Amerikanerin (Afroamerikanerin)"
+    },
+    "earn": {
+      "lemma": "earn",
+      "pos": "verb",
+      "definition": "to gain something through work",
+      "synonyms": [
+        "gain",
+        "obtain",
+        "receive"
+      ],
+      "de": "erwerben, verdienen"
+    },
+    "master": {
+      "lemma": "master",
+      "pos": "noun",
+      "definition": "\"master's degree\": a university degree above a bachelor's",
+      "synonyms": [
+        "graduate degree",
+        "master's degree"
+      ],
+      "de": "der Master"
+    },
+    "degree": {
+      "lemma": "degree",
+      "pos": "noun",
+      "definition": "a qualification given by a university",
+      "synonyms": [
+        "qualification",
+        "diploma",
+        "title"
+      ],
+      "de": "der Abschluss, der akademische Grad"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find information",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that is written or talked about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, die Schülerin"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "\"take notes\": to write down information",
+      "synonyms": [
+        "written",
+        "made",
+        "jotted"
+      ],
+      "de": "machen (Notizen)"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "short written records of facts to help you remember them",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notizen"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to make something clear by giving details or reasons",
+      "synonyms": [
+        "clarify",
+        "describe",
+        "account for"
+      ],
+      "de": "erklären"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "research or effort done to achieve something",
+      "synonyms": [
+        "research",
+        "efforts",
+        "labor"
+      ],
+      "de": "die Arbeit"
+    },
+    "overcame": {
+      "lemma": "overcome",
+      "pos": "verb",
+      "definition": "to succeed in dealing with a problem",
+      "synonyms": [
+        "solved",
+        "conquered",
+        "surmounted"
+      ],
+      "de": "überwinden"
+    },
+    "limitation": {
+      "lemma": "limitation",
+      "pos": "noun",
+      "definition": "a weakness or condition that limits usefulness",
+      "synonyms": [
+        "drawback",
+        "shortcoming",
+        "weakness"
+      ],
+      "de": "die Einschränkung, die Schwäche"
+    },
+    "existing": {
+      "lemma": "existing",
+      "pos": "adjective",
+      "definition": "already in use",
+      "synonyms": [
+        "current",
+        "present",
+        "established"
+      ],
+      "de": "bestehend, vorhanden"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employs",
+        "applies",
+        "draws on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the matter at hand",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, zutreffend"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "details",
+        "data"
+      ],
+      "de": "die Information(en)"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "carry out"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you are trying to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "definition": "\"go on to\": to do something later",
+      "synonyms": [
+        "proceeded",
+        "continued"
+      ],
+      "de": "(später) werden"
+    },
+    "serve": {
+      "lemma": "serve",
+      "pos": "verb",
+      "definition": "to function or act as something",
+      "synonyms": [
+        "act",
+        "function",
+        "work"
+      ],
+      "de": "dienen"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand",
+      "synonyms": [
+        "while",
+        "although",
+        "but"
+      ],
+      "de": "wohingegen, während"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "\"instead of\": in place of",
+      "synonyms": [
+        "rather than",
+        "in place of"
+      ],
+      "de": "statt, anstatt"
+    },
+    "losing": {
+      "lemma": "lose",
+      "pos": "verb",
+      "definition": "to stop having something",
+      "synonyms": [
+        "giving up",
+        "forfeiting",
+        "shedding"
+      ],
+      "de": "verlieren"
+    },
+    "sought": {
+      "lemma": "seek",
+      "pos": "verb",
+      "definition": "to try to find",
+      "synonyms": [
+        "looked for",
+        "searched for",
+        "pursued"
+      ],
+      "de": "suchen"
+    },
+    "better": {
+      "lemma": "good",
+      "pos": "adjective",
+      "definition": "of higher quality; more effective",
+      "synonyms": [
+        "superior",
+        "improved",
+        "more effective"
+      ],
+      "de": "besser"
+    }
+  }
+}

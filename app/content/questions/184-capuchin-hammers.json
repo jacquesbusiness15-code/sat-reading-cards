@@ -1,0 +1,671 @@
+{
+  "id": "q-capuchin-hammers",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Bearded capuchin monkeys in Brazil's Serra da Capivara National Park crack cashew nuts with stones, and excavations of their cracking sites show that the hammerstones they chose grew markedly heavier over the past 3,000 years. Primatologist Lena Okoro links the change to a shift in the local plants toward harder-shelled foods. ______ chimpanzees in the Taï Forest of Côte d'Ivoire, whose nut-cracking sites have likewise been excavated layer by layer and have yielded hammers as old as 4,300 years, left hammerstones whose weights fall within the same narrow range from the oldest layers to the most recent."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Similarly,",
+    "B": "Specifically,",
+    "C": "As a result,",
+    "D": "By contrast,"
+  },
+  "answer": "D",
+  "explanation": "Both cases are excavated records of primate hammerstones spanning thousands of years, but the outcomes differ: the capuchins' stones \"grew markedly heavier,\" while the chimpanzees' weights \"fall within the same narrow range from the oldest layers to the most recent,\" that is, they did not change. \"By contrast\" marks this difference.",
+  "why": {
+    "A": "The strongest trap: the second case echoes the first point by point (stone hammers, nut cracking, sites \"likewise\" excavated, thousands of years). But the result is opposite: the chimpanzee stones stayed in \"the same narrow range,\" while the capuchin stones grew heavier, so \"similarly\" misstates the relationship.",
+    "B": "\"Specifically\" introduces a more detailed account of the point just made. The chimpanzee record is not a detail of the capuchins' change or of Okoro's explanation; it is a separate case.",
+    "C": "\"As a result\" signals that the next sentence is caused by the previous one. A shift in Brazilian plants cannot cause anything about chimpanzee tools in West Africa."
+  },
+  "glossary": {
+    "bearded": {
+      "lemma": "bearded",
+      "pos": "adjective",
+      "definition": "having a beard (part of the name of a kind of capuchin monkey)",
+      "synonyms": [
+        "whiskered",
+        "hairy-faced"
+      ],
+      "de": "bärtig"
+    },
+    "capuchin": {
+      "lemma": "capuchin",
+      "pos": "noun",
+      "definition": "a small, clever South American monkey",
+      "synonyms": [
+        "capuchin monkey",
+        "cebus"
+      ],
+      "de": "der Kapuzineraffe"
+    },
+    "monkeys": {
+      "lemma": "monkey",
+      "pos": "noun",
+      "definition": "an animal with a long tail that lives in trees, related to apes",
+      "synonyms": [
+        "primates",
+        "simians"
+      ],
+      "de": "der Affe"
+    },
+    "brazil": {
+      "lemma": "Brazil",
+      "pos": "proper noun",
+      "definition": "the largest country in South America",
+      "synonyms": [],
+      "de": "Brasilien, Land in Südamerika"
+    },
+    "serra": {
+      "lemma": "Serra",
+      "pos": "proper noun",
+      "definition": "part of Serra da Capivara, a national park in northeastern Brazil",
+      "synonyms": [],
+      "de": "Serra"
+    },
+    "da": {
+      "lemma": "da",
+      "pos": "proper noun",
+      "definition": "part of the name Serra da Capivara (Portuguese \"of the\")",
+      "synonyms": [],
+      "de": "da"
+    },
+    "capivara": {
+      "lemma": "Capivara",
+      "pos": "proper noun",
+      "definition": "part of the name Serra da Capivara, a national park in Brazil",
+      "synonyms": [],
+      "de": "Capivara"
+    },
+    "national": {
+      "lemma": "national",
+      "pos": "adjective",
+      "definition": "relating to a whole country",
+      "synonyms": [
+        "central",
+        "federal",
+        "countrywide"
+      ],
+      "de": "national, Staats-"
+    },
+    "park": {
+      "lemma": "park",
+      "pos": "noun",
+      "definition": "a large protected area of land (\"national park\")",
+      "synonyms": [
+        "reserve",
+        "preserve",
+        "sanctuary"
+      ],
+      "de": "der Park"
+    },
+    "crack": {
+      "lemma": "crack",
+      "pos": "verb",
+      "definition": "to break something open",
+      "synonyms": [
+        "break open",
+        "split",
+        "smash"
+      ],
+      "de": "knacken"
+    },
+    "cashew": {
+      "lemma": "cashew",
+      "pos": "noun",
+      "definition": "a curved nut from a tropical tree",
+      "synonyms": [
+        "cashew nut"
+      ],
+      "de": "die Cashewnuss"
+    },
+    "nuts": {
+      "lemma": "nut",
+      "pos": "noun",
+      "definition": "a dry fruit with a hard shell",
+      "synonyms": [
+        "kernels",
+        "seeds"
+      ],
+      "de": "die Nuss"
+    },
+    "stones": {
+      "lemma": "stone",
+      "pos": "noun",
+      "definition": "a piece of rock, especially one shaped for building",
+      "synonyms": [
+        "rock",
+        "block",
+        "boulder"
+      ],
+      "de": "der Stein"
+    },
+    "excavations": {
+      "lemma": "excavation",
+      "pos": "noun",
+      "definition": "the careful digging up of a site to find old objects",
+      "synonyms": [
+        "digs",
+        "digging",
+        "unearthing"
+      ],
+      "de": "die Ausgrabung"
+    },
+    "cracking": {
+      "lemma": "cracking",
+      "pos": "noun",
+      "definition": "the breaking open of something (here, nuts)",
+      "synonyms": [
+        "breaking",
+        "splitting",
+        "smashing"
+      ],
+      "de": "das Knacken"
+    },
+    "sites": {
+      "lemma": "site",
+      "pos": "noun",
+      "definition": "a place where something happens or happened",
+      "synonyms": [
+        "locations",
+        "spots",
+        "places"
+      ],
+      "de": "die Stelle, der Platz"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to make clear by evidence",
+      "synonyms": [
+        "reveal",
+        "demonstrate",
+        "indicate"
+      ],
+      "de": "zeigen"
+    },
+    "hammerstones": {
+      "lemma": "hammerstone",
+      "pos": "noun",
+      "definition": "a stone used as a hammer",
+      "synonyms": [
+        "stone hammers",
+        "pounders"
+      ],
+      "de": "der Schlagstein"
+    },
+    "chose": {
+      "lemma": "choose",
+      "pos": "verb",
+      "definition": "to decide to do something",
+      "synonyms": [
+        "decided",
+        "elected",
+        "opted"
+      ],
+      "de": "entschieden sich"
+    },
+    "grew": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to become larger in size or population",
+      "synonyms": [
+        "expand",
+        "increase",
+        "develop"
+      ],
+      "de": "wachsen"
+    },
+    "markedly": {
+      "lemma": "markedly",
+      "pos": "adverb",
+      "definition": "in a clearly noticeable way",
+      "synonyms": [
+        "noticeably",
+        "considerably",
+        "distinctly"
+      ],
+      "de": "deutlich, merklich"
+    },
+    "heavier": {
+      "lemma": "heavy",
+      "pos": "adjective",
+      "definition": "weighing a lot (heavier = weighing more)",
+      "synonyms": [
+        "weightier",
+        "more massive",
+        "bulkier"
+      ],
+      "de": "schwer"
+    },
+    "past": {
+      "lemma": "past",
+      "pos": "noun",
+      "definition": "the time before the present",
+      "synonyms": [
+        "history",
+        "former times",
+        "bygone days"
+      ],
+      "de": "die Vergangenheit"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "primatologist": {
+      "lemma": "primatologist",
+      "pos": "noun",
+      "definition": "a scientist who studies monkeys and apes",
+      "synonyms": [
+        "primate researcher",
+        "zoologist"
+      ],
+      "de": "der Primatologe"
+    },
+    "lena": {
+      "lemma": "Lena",
+      "pos": "proper noun",
+      "definition": "first name of Lena Okoro, a primatologist mentioned in the text",
+      "synonyms": [],
+      "de": "Lena"
+    },
+    "okoro": {
+      "lemma": "Okoro",
+      "pos": "proper noun",
+      "definition": "family name of the primatologist Lena Okoro",
+      "synonyms": [],
+      "de": "Okoro"
+    },
+    "links": {
+      "lemma": "link",
+      "pos": "verb",
+      "definition": "to connect",
+      "synonyms": [
+        "connects",
+        "joins",
+        "unites"
+      ],
+      "de": "verbindet"
+    },
+    "change": {
+      "lemma": "change",
+      "pos": "noun",
+      "definition": "an alteration",
+      "synonyms": [
+        "alteration",
+        "modification",
+        "revision"
+      ],
+      "de": "die Änderung"
+    },
+    "shift": {
+      "lemma": "shift",
+      "pos": "noun",
+      "definition": "a change in position or direction",
+      "synonyms": [
+        "change",
+        "move",
+        "switch"
+      ],
+      "de": "die Verschiebung, der Wechsel"
+    },
+    "local": {
+      "lemma": "local",
+      "pos": "adjective",
+      "definition": "belonging to a particular place",
+      "synonyms": [
+        "regional",
+        "native",
+        "indigenous"
+      ],
+      "de": "örtlich, einheimisch"
+    },
+    "plants": {
+      "lemma": "plant",
+      "pos": "noun",
+      "definition": "a living thing that grows in the ground, such as a flower or tree",
+      "synonyms": [
+        "flora",
+        "vegetation",
+        "herb"
+      ],
+      "de": "die Pflanze"
+    },
+    "harder-shelled": {
+      "lemma": "harder-shelled",
+      "pos": "adjective",
+      "definition": "having a tougher outer shell",
+      "synonyms": [
+        "tougher-shelled",
+        "thicker-shelled"
+      ],
+      "de": "hartschaliger"
+    },
+    "foods": {
+      "lemma": "food",
+      "pos": "noun",
+      "definition": "things that animals or people eat",
+      "synonyms": [
+        "nourishment",
+        "provisions",
+        "fare"
+      ],
+      "de": "die Nahrung"
+    },
+    "chimpanzees": {
+      "lemma": "chimpanzee",
+      "pos": "noun",
+      "definition": "an African ape, one of the closest living relatives of humans",
+      "synonyms": [
+        "chimps",
+        "apes"
+      ],
+      "de": "der Schimpanse"
+    },
+    "taï": {
+      "lemma": "Taï",
+      "pos": "proper noun",
+      "definition": "a forest and national park in Côte d'Ivoire",
+      "synonyms": [],
+      "de": "Taï"
+    },
+    "forest": {
+      "lemma": "forest",
+      "pos": "noun",
+      "definition": "a large area covered with trees",
+      "synonyms": [
+        "woodland",
+        "woods",
+        "jungle"
+      ],
+      "de": "der Wald"
+    },
+    "côte": {
+      "lemma": "Côte",
+      "pos": "proper noun",
+      "definition": "part of Côte d'Ivoire, a country in West Africa (Ivory Coast)",
+      "synonyms": [],
+      "de": "Côte"
+    },
+    "d'ivoire": {
+      "lemma": "d'Ivoire",
+      "pos": "proper noun",
+      "definition": "part of Côte d'Ivoire, a country in West Africa (Ivory Coast)",
+      "synonyms": [],
+      "de": "d'Ivoire"
+    },
+    "nut-cracking": {
+      "lemma": "nut-cracking",
+      "pos": "adjective",
+      "definition": "used for breaking nuts open",
+      "synonyms": [
+        "nut-opening",
+        "nut-breaking"
+      ],
+      "de": "Nussknack-"
+    },
+    "likewise": {
+      "lemma": "likewise",
+      "pos": "adverb",
+      "definition": "in the same way",
+      "synonyms": [
+        "similarly",
+        "in the same way",
+        "also"
+      ],
+      "de": "ebenso, gleichermaßen"
+    },
+    "excavated": {
+      "lemma": "excavate",
+      "pos": "verb",
+      "definition": "to dig in the ground carefully to find ancient objects or remains",
+      "synonyms": [
+        "dig up",
+        "unearth",
+        "exhume"
+      ],
+      "de": "ausgraben"
+    },
+    "layer": {
+      "lemma": "layer",
+      "pos": "noun",
+      "definition": "a level of material lying over or under another",
+      "synonyms": [
+        "stratum",
+        "bed",
+        "level"
+      ],
+      "de": "die Schicht"
+    },
+    "yielded": {
+      "lemma": "yield",
+      "pos": "verb",
+      "definition": "to produce a result",
+      "synonyms": [
+        "produce",
+        "give",
+        "generate"
+      ],
+      "de": "ergeben, liefern"
+    },
+    "hammers": {
+      "lemma": "hammer",
+      "pos": "noun",
+      "definition": "a tool for hitting things",
+      "synonyms": [
+        "mallets",
+        "pounders",
+        "beaters"
+      ],
+      "de": "der Hammer"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "having existed for a certain time (\"as old as 4,300 years\")",
+      "synonyms": [
+        "aged",
+        "ancient",
+        "dating back"
+      ],
+      "de": "alt"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to let something remain behind",
+      "synonyms": [
+        "abandoned",
+        "deposited",
+        "dropped"
+      ],
+      "de": "hinterlassen"
+    },
+    "weights": {
+      "lemma": "weight",
+      "pos": "noun",
+      "definition": "a heavy object",
+      "synonyms": [
+        "masses",
+        "loads",
+        "ballast"
+      ],
+      "de": "das Gewicht"
+    },
+    "fall": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to be within (\"fall within a range\")",
+      "synonyms": [
+        "lie",
+        "sit",
+        "belong"
+      ],
+      "de": "liegen (innerhalb)"
+    },
+    "narrow": {
+      "lemma": "narrow",
+      "pos": "adjective",
+      "definition": "small in extent; limited",
+      "synonyms": [
+        "limited",
+        "tight",
+        "restricted"
+      ],
+      "de": "eng, schmal"
+    },
+    "range": {
+      "lemma": "range",
+      "pos": "noun",
+      "definition": "the area between an upper and a lower limit",
+      "synonyms": [
+        "span",
+        "spread",
+        "band"
+      ],
+      "de": "der Bereich, die Spanne"
+    },
+    "oldest": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "having existed a long time (oldest = more than any other)",
+      "synonyms": [
+        "earliest",
+        "most ancient",
+        "first"
+      ],
+      "de": "ältest"
+    },
+    "layers": {
+      "lemma": "layer",
+      "pos": "noun",
+      "definition": "a level of material lying over or under another",
+      "synonyms": [
+        "stratum",
+        "bed",
+        "level"
+      ],
+      "de": "die Schicht"
+    },
+    "recent": {
+      "lemma": "recent",
+      "pos": "adjective",
+      "definition": "happening a short time ago",
+      "synonyms": [
+        "new",
+        "latest",
+        "current"
+      ],
+      "de": "neu, jüngst"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "similarly": {
+      "lemma": "similarly",
+      "pos": "adverb",
+      "definition": "in a like way",
+      "synonyms": [
+        "likewise",
+        "in the same way",
+        "correspondingly"
+      ],
+      "de": "ähnlich, gleichermaßen"
+    },
+    "specifically": {
+      "lemma": "specifically",
+      "pos": "adverb",
+      "definition": "used to give a more exact detail of what was just said",
+      "synonyms": [
+        "in particular",
+        "namely",
+        "to be precise"
+      ],
+      "de": "genauer gesagt, konkret"
+    },
+    "result": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "something caused by something else (in \"As a result\": because of this)",
+      "synonyms": [
+        "consequence",
+        "outcome",
+        "effect"
+      ],
+      "de": "das Ergebnis, die Folge (\"infolgedessen\")"
+    },
+    "contrast": {
+      "lemma": "contrast",
+      "pos": "noun",
+      "definition": "a clear difference between things; \"by contrast\" introduces an opposite point",
+      "synonyms": [
+        "difference",
+        "opposition",
+        "distinction"
+      ],
+      "de": "der Gegensatz; by contrast: im Gegensatz dazu"
+    }
+  }
+}

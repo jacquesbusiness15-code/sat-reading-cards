@@ -1,0 +1,826 @@
+{
+  "id": "q-venice-colleganza",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Economic historians studying medieval Venice have long noted the importance of the colleganza, a contract in which a stay-at-home investor financed a traveling merchant's voyage in exchange for a share of the profits. For much of the thirteenth century, such contracts allowed merchants of modest means to accumulate wealth rapidly and win seats on the city's ruling Great Council. In 1297, however, the Council restricted membership to families that had served on it in the preceding four years, and records show that wealthy Council families subsequently began to confine colleganza partnerships to members of their own circle. Taken together, these developments suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "the 1297 restriction may have reduced the extent to which colleganza contracts enabled newcomers to rise into Venice's political elite.",
+    "B": "colleganza contracts were abolished soon after 1297 because they had allowed merchants of modest means to become wealthy.",
+    "C": "after 1297, merchants of modest means invested more heavily in colleganza partnerships than wealthy families did.",
+    "D": "the Great Council restricted its membership in 1297 primarily because colleganza contracts had become less profitable."
+  },
+  "answer": "A",
+  "explanation": "Before 1297 the colleganza was a ladder: modest merchants grew rich and won Council seats. After 1297 the Council was closed to new families and the wealthy kept the partnerships among themselves. Both routes up narrowed. The cautious \"may have reduced\" fits evidence that shows timing, not proof.",
+  "why": {
+    "B": "Overstates. The text says the partnerships were confined to an inner circle, not abolished, and gives no motive.",
+    "C": "Unsupported. Nothing in the text compares how much modest merchants and wealthy families invested after 1297.",
+    "D": "Invents a cause. The text gives no reason for the 1297 restriction, and nothing suggests the contracts became less profitable."
+  },
+  "glossary": {
+    "economic": {
+      "lemma": "economic",
+      "pos": "adjective",
+      "definition": "relating to trade, money and the economy",
+      "synonyms": [
+        "financial",
+        "commercial",
+        "fiscal"
+      ],
+      "de": "wirtschaftlich, Wirtschafts-"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "studying": {
+      "lemma": "study",
+      "pos": "verb",
+      "definition": "to examine something carefully in order to learn about it",
+      "synonyms": [
+        "investigate",
+        "examine",
+        "research"
+      ],
+      "de": "untersuchen, erforschen"
+    },
+    "medieval": {
+      "lemma": "medieval",
+      "pos": "adjective",
+      "definition": "belonging to the Middle Ages, roughly 500 to 1500 CE",
+      "synonyms": [
+        "of the Middle Ages",
+        "feudal"
+      ],
+      "de": "mittelalterlich"
+    },
+    "venice": {
+      "lemma": "Venice",
+      "pos": "proper noun",
+      "definition": "a city in northeastern Italy, in the Middle Ages a powerful independent trading republic",
+      "synonyms": [],
+      "de": "Venedig (Stadt in Italien, mittelalterliche Handelsrepublik)"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "for ages",
+        "for a long time",
+        "for years"
+      ],
+      "de": "seit Langem, lange"
+    },
+    "noted": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to mention or point out something important",
+      "synonyms": [
+        "point out",
+        "observe",
+        "remark",
+        "mention"
+      ],
+      "de": "hervorheben, feststellen"
+    },
+    "importance": {
+      "lemma": "importance",
+      "pos": "noun",
+      "definition": "the quality of being significant or having great effect",
+      "synonyms": [
+        "significance",
+        "weight",
+        "value"
+      ],
+      "de": "die Bedeutung, die Wichtigkeit"
+    },
+    "colleganza": {
+      "lemma": "colleganza",
+      "pos": "noun",
+      "definition": "a medieval Venetian trade contract in which an investor funded a merchant's voyage in return for part of the profit",
+      "synonyms": [
+        "commenda",
+        "trade partnership"
+      ],
+      "de": "die Colleganza (venezianischer Handelsvertrag)"
+    },
+    "contract": {
+      "lemma": "contract",
+      "pos": "noun",
+      "definition": "a formal legal agreement between two or more people",
+      "synonyms": [
+        "agreement",
+        "deal",
+        "compact"
+      ],
+      "de": "der Vertrag"
+    },
+    "stay-at-home": {
+      "lemma": "stay-at-home",
+      "pos": "adjective",
+      "definition": "remaining at home rather than traveling",
+      "synonyms": [
+        "home-based",
+        "sedentary",
+        "resident"
+      ],
+      "de": "daheimbleibend, zu Hause bleibend"
+    },
+    "investor": {
+      "lemma": "investor",
+      "pos": "noun",
+      "definition": "a person who puts money into something in order to make a profit",
+      "synonyms": [
+        "backer",
+        "financier",
+        "sponsor"
+      ],
+      "de": "der Investor, der Kapitalgeber"
+    },
+    "financed": {
+      "lemma": "finance",
+      "pos": "verb",
+      "definition": "to provide the money for something",
+      "synonyms": [
+        "fund",
+        "pay for",
+        "bankroll"
+      ],
+      "de": "finanzieren"
+    },
+    "traveling": {
+      "lemma": "traveling",
+      "pos": "adjective",
+      "definition": "going from place to place",
+      "synonyms": [
+        "itinerant",
+        "journeying",
+        "seafaring"
+      ],
+      "de": "reisend, Fahrend-"
+    },
+    "merchant": {
+      "lemma": "merchant",
+      "pos": "noun",
+      "definition": "a person who buys and sells goods, especially in trade with other countries",
+      "synonyms": [
+        "trader",
+        "dealer",
+        "tradesman"
+      ],
+      "de": "der Kaufmann, der Händler"
+    },
+    "voyage": {
+      "lemma": "voyage",
+      "pos": "noun",
+      "definition": "a long journey, especially by sea",
+      "synonyms": [
+        "journey",
+        "expedition",
+        "trip"
+      ],
+      "de": "die Seereise, die Fahrt"
+    },
+    "exchange": {
+      "lemma": "exchange",
+      "pos": "noun",
+      "definition": "the act of giving something and receiving something in return (\"in exchange for\")",
+      "synonyms": [
+        "return",
+        "trade",
+        "swap"
+      ],
+      "de": "der Austausch (\"im Austausch für\")"
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "noun",
+      "definition": "a part of something that is divided among several people",
+      "synonyms": [
+        "portion",
+        "part",
+        "cut"
+      ],
+      "de": "der Anteil"
+    },
+    "profits": {
+      "lemma": "profit",
+      "pos": "noun",
+      "definition": "money gained in business after costs are paid",
+      "synonyms": [
+        "gain",
+        "earnings",
+        "return"
+      ],
+      "de": "der Gewinn, der Profit"
+    },
+    "thirteenth": {
+      "lemma": "thirteenth",
+      "pos": "adjective",
+      "definition": "coming after twelve others in order; here, the 1200s",
+      "synonyms": [
+        "13th"
+      ],
+      "de": "dreizehnte"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "era",
+        "age"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "contracts": {
+      "lemma": "contract",
+      "pos": "noun",
+      "definition": "a formal legal agreement between two or more people",
+      "synonyms": [
+        "agreement",
+        "deal",
+        "compact"
+      ],
+      "de": "der Vertrag"
+    },
+    "allowed": {
+      "lemma": "allow",
+      "pos": "verb",
+      "definition": "to make it possible for someone to do something",
+      "synonyms": [
+        "enable",
+        "permit",
+        "let"
+      ],
+      "de": "ermöglichen, erlauben"
+    },
+    "merchants": {
+      "lemma": "merchant",
+      "pos": "noun",
+      "definition": "a person who buys and sells goods, especially in trade with other countries",
+      "synonyms": [
+        "trader",
+        "dealer",
+        "tradesman"
+      ],
+      "de": "der Kaufmann, der Händler"
+    },
+    "modest": {
+      "lemma": "modest",
+      "pos": "adjective",
+      "definition": "not large in amount; small",
+      "synonyms": [
+        "limited",
+        "small",
+        "moderate",
+        "humble"
+      ],
+      "de": "bescheiden, gering"
+    },
+    "means": {
+      "lemma": "means",
+      "pos": "noun",
+      "definition": "money or wealth that a person has (\"of modest means\" = not rich)",
+      "synonyms": [
+        "resources",
+        "wealth",
+        "income"
+      ],
+      "de": "die Mittel, das Vermögen"
+    },
+    "accumulate": {
+      "lemma": "accumulate",
+      "pos": "verb",
+      "definition": "to gradually collect more and more of something",
+      "synonyms": [
+        "amass",
+        "gather",
+        "build up"
+      ],
+      "de": "anhäufen, ansammeln"
+    },
+    "wealth": {
+      "lemma": "wealth",
+      "pos": "noun",
+      "definition": "a large amount of money and valuable possessions",
+      "synonyms": [
+        "riches",
+        "fortune",
+        "affluence"
+      ],
+      "de": "der Reichtum, das Vermögen"
+    },
+    "rapidly": {
+      "lemma": "rapidly",
+      "pos": "adverb",
+      "definition": "very quickly",
+      "synonyms": [
+        "quickly",
+        "swiftly",
+        "fast"
+      ],
+      "de": "rasch, schnell"
+    },
+    "win": {
+      "lemma": "win",
+      "pos": "verb",
+      "definition": "to gain something through effort or competition",
+      "synonyms": [
+        "gain",
+        "obtain",
+        "secure"
+      ],
+      "de": "gewinnen, erlangen"
+    },
+    "seats": {
+      "lemma": "seat",
+      "pos": "noun",
+      "definition": "a position as a member of a council or parliament",
+      "synonyms": [
+        "place",
+        "position",
+        "membership"
+      ],
+      "de": "der Sitz"
+    },
+    "city": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large town; here, Venice as a political community",
+      "synonyms": [
+        "town",
+        "municipality",
+        "metropolis"
+      ],
+      "de": "die Stadt"
+    },
+    "ruling": {
+      "lemma": "ruling",
+      "pos": "adjective",
+      "definition": "having power and control over a country or city",
+      "synonyms": [
+        "governing",
+        "controlling",
+        "dominant"
+      ],
+      "de": "herrschend, regierend"
+    },
+    "great": {
+      "lemma": "Great",
+      "pos": "proper noun",
+      "definition": "part of the name \"Great Council\", the main governing assembly of medieval Venice",
+      "synonyms": [],
+      "de": "Teil von \"Großer Rat\" (Maggior Consiglio)"
+    },
+    "council": {
+      "lemma": "Council",
+      "pos": "proper noun",
+      "definition": "the Great Council, the assembly of nobles that governed medieval Venice",
+      "synonyms": [],
+      "de": "der Große Rat (Regierungsversammlung Venedigs)"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a contrast with what was said before",
+      "synonyms": [
+        "but",
+        "nevertheless",
+        "yet"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "restricted": {
+      "lemma": "restrict",
+      "pos": "verb",
+      "definition": "to limit something to a certain group or amount",
+      "synonyms": [
+        "limit",
+        "confine",
+        "reserve"
+      ],
+      "de": "beschränken, einschränken"
+    },
+    "membership": {
+      "lemma": "membership",
+      "pos": "noun",
+      "definition": "the state of being a member of a group",
+      "synonyms": [
+        "belonging",
+        "enrollment",
+        "admission"
+      ],
+      "de": "die Mitgliedschaft"
+    },
+    "families": {
+      "lemma": "family",
+      "pos": "noun",
+      "definition": "a group of related people, often a powerful household",
+      "synonyms": [
+        "house",
+        "clan",
+        "lineage"
+      ],
+      "de": "die Familie"
+    },
+    "served": {
+      "lemma": "serve",
+      "pos": "verb",
+      "definition": "to hold a position or do a duty in an organization",
+      "synonyms": [
+        "sit",
+        "act",
+        "work"
+      ],
+      "de": "dienen, angehören"
+    },
+    "preceding": {
+      "lemma": "preceding",
+      "pos": "adjective",
+      "definition": "coming just before in time",
+      "synonyms": [
+        "previous",
+        "prior",
+        "foregoing"
+      ],
+      "de": "vorangehend, vorherig"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelvemonth",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "a written account of facts kept for future reference",
+      "synonyms": [
+        "document",
+        "archive",
+        "register"
+      ],
+      "de": "die Aufzeichnung, die Akte"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to make clear or prove something",
+      "synonyms": [
+        "reveal",
+        "demonstrate",
+        "indicate"
+      ],
+      "de": "zeigen, belegen"
+    },
+    "wealthy": {
+      "lemma": "wealthy",
+      "pos": "adjective",
+      "definition": "having a lot of money",
+      "synonyms": [
+        "rich",
+        "affluent",
+        "prosperous"
+      ],
+      "de": "wohlhabend, reich"
+    },
+    "subsequently": {
+      "lemma": "subsequently",
+      "pos": "adverb",
+      "definition": "after that; later",
+      "synonyms": [
+        "afterward",
+        "later",
+        "then"
+      ],
+      "de": "anschließend, später"
+    },
+    "began": {
+      "lemma": "begin",
+      "pos": "verb",
+      "definition": "to start doing something",
+      "synonyms": [
+        "start",
+        "commence",
+        "set out"
+      ],
+      "de": "beginnen, anfangen"
+    },
+    "confine": {
+      "lemma": "confine",
+      "pos": "verb",
+      "definition": "to keep something within certain limits",
+      "synonyms": [
+        "restrict",
+        "limit",
+        "reserve"
+      ],
+      "de": "beschränken"
+    },
+    "partnerships": {
+      "lemma": "partnership",
+      "pos": "noun",
+      "definition": "a business arrangement in which two or more people share risks and profits",
+      "synonyms": [
+        "alliance",
+        "association",
+        "collaboration"
+      ],
+      "de": "die Partnerschaft, die Geschäftsbeziehung"
+    },
+    "members": {
+      "lemma": "member",
+      "pos": "noun",
+      "definition": "a person who belongs to a group",
+      "synonyms": [
+        "insider",
+        "fellow",
+        "associate"
+      ],
+      "de": "das Mitglied"
+    },
+    "circle": {
+      "lemma": "circle",
+      "pos": "noun",
+      "definition": "a group of people who are closely connected",
+      "synonyms": [
+        "group",
+        "set",
+        "clique"
+      ],
+      "de": "der Kreis"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to consider (\"taken together\" = considered as a whole)",
+      "synonyms": [
+        "consider",
+        "regard",
+        "view"
+      ],
+      "de": "nehmen, betrachten (\"zusammengenommen\")"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "definition": "as a whole; in combination",
+      "synonyms": [
+        "combined",
+        "jointly",
+        "collectively"
+      ],
+      "de": "zusammen"
+    },
+    "developments": {
+      "lemma": "development",
+      "pos": "noun",
+      "definition": "a new event or change in a situation",
+      "synonyms": [
+        "change",
+        "event",
+        "occurrence"
+      ],
+      "de": "die Entwicklung"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show that something is probably true",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to finish something by adding what is missing",
+      "synonyms": [
+        "finish",
+        "conclude",
+        "fill in"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "restriction": {
+      "lemma": "restriction",
+      "pos": "noun",
+      "definition": "a rule that limits who can do something",
+      "synonyms": [
+        "limitation",
+        "constraint",
+        "curb"
+      ],
+      "de": "die Beschränkung, die Einschränkung"
+    },
+    "reduced": {
+      "lemma": "reduce",
+      "pos": "verb",
+      "definition": "to make something smaller in amount or degree",
+      "synonyms": [
+        "decrease",
+        "lessen",
+        "diminish"
+      ],
+      "de": "verringern, reduzieren"
+    },
+    "extent": {
+      "lemma": "extent",
+      "pos": "noun",
+      "definition": "the degree to which something happens (\"the extent to which\")",
+      "synonyms": [
+        "degree",
+        "scope",
+        "measure"
+      ],
+      "de": "das Ausmaß, der Umfang"
+    },
+    "enabled": {
+      "lemma": "enable",
+      "pos": "verb",
+      "definition": "to make it possible for someone to do something",
+      "synonyms": [
+        "allow",
+        "permit",
+        "empower"
+      ],
+      "de": "ermöglichen"
+    },
+    "newcomers": {
+      "lemma": "newcomer",
+      "pos": "noun",
+      "definition": "a person who has recently arrived in a place or group",
+      "synonyms": [
+        "outsider",
+        "new arrival",
+        "upstart"
+      ],
+      "de": "der Neuling, der Aufsteiger"
+    },
+    "rise": {
+      "lemma": "rise",
+      "pos": "verb",
+      "definition": "to move up to a higher social or political position",
+      "synonyms": [
+        "advance",
+        "climb",
+        "ascend"
+      ],
+      "de": "aufsteigen"
+    },
+    "political": {
+      "lemma": "political",
+      "pos": "adjective",
+      "definition": "relating to government and power",
+      "synonyms": [
+        "governmental",
+        "civic",
+        "state"
+      ],
+      "de": "politisch"
+    },
+    "elite": {
+      "lemma": "elite",
+      "pos": "noun",
+      "definition": "a small group with the most power, wealth or status in a society",
+      "synonyms": [
+        "upper class",
+        "aristocracy",
+        "establishment"
+      ],
+      "de": "die Elite, die Oberschicht"
+    },
+    "abolished": {
+      "lemma": "abolish",
+      "pos": "verb",
+      "definition": "to officially end a law, system or practice",
+      "synonyms": [
+        "eliminate",
+        "end",
+        "do away with",
+        "ban"
+      ],
+      "de": "abschaffen"
+    },
+    "soon": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "definition": "a short time after",
+      "synonyms": [
+        "shortly",
+        "quickly",
+        "before long"
+      ],
+      "de": "bald, kurz (danach)"
+    },
+    "become": {
+      "lemma": "become",
+      "pos": "verb",
+      "definition": "to begin to be something",
+      "synonyms": [
+        "grow",
+        "turn",
+        "get"
+      ],
+      "de": "werden"
+    },
+    "invested": {
+      "lemma": "invest",
+      "pos": "verb",
+      "definition": "to put money into a business in order to make a profit",
+      "synonyms": [
+        "put money into",
+        "fund",
+        "finance"
+      ],
+      "de": "investieren"
+    },
+    "heavily": {
+      "lemma": "heavily",
+      "pos": "adverb",
+      "definition": "to a great degree; in large amounts",
+      "synonyms": [
+        "substantially",
+        "greatly",
+        "extensively"
+      ],
+      "de": "stark, in großem Umfang"
+    },
+    "primarily": {
+      "lemma": "primarily",
+      "pos": "adverb",
+      "definition": "mainly; for the most important part",
+      "synonyms": [
+        "mainly",
+        "chiefly",
+        "mostly"
+      ],
+      "de": "hauptsächlich, vor allem"
+    },
+    "profitable": {
+      "lemma": "profitable",
+      "pos": "adjective",
+      "definition": "bringing in money; producing profit",
+      "synonyms": [
+        "lucrative",
+        "rewarding",
+        "moneymaking"
+      ],
+      "de": "profitabel, gewinnbringend"
+    }
+  }
+}

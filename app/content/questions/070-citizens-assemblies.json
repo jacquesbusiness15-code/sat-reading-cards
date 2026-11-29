@@ -1,0 +1,701 @@
+{
+  "id": "q-citizens-assemblies",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "A citizens' assembly is a group of randomly selected residents who study a public issue and make recommendations to officials."
+    },
+    {
+      "kind": "note",
+      "text": "Political scientist Hana Petrov compared assemblies held in two cities, Velden and Brask."
+    },
+    {
+      "kind": "note",
+      "text": "Before its assembly met, Velden's city council promised to hold a public vote on every recommendation."
+    },
+    {
+      "kind": "note",
+      "text": "Brask's city council made no such promise."
+    },
+    {
+      "kind": "note",
+      "text": "Velden's council adopted 9 of its assembly's 12 recommendations."
+    },
+    {
+      "kind": "note",
+      "text": "Brask's council adopted 2 of its assembly's 11 recommendations."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to emphasize a difference between the outcomes of the two assemblies and suggest a possible reason for that difference. Which choice most effectively uses relevant information from the notes to accomplish these goals?",
+  "choices": {
+    "A": "Petrov compared citizens' assemblies in Velden and Brask: Velden's council adopted 9 of 12 recommendations, while Brask's council adopted 2 of 11.",
+    "B": "Velden's council, which had promised beforehand to hold a public vote on every recommendation, went on to adopt 9 of its assembly's 12 recommendations.",
+    "C": "Velden's council adopted 9 of its assembly's 12 recommendations, while Brask's adopted just 2 of 11, a gap that may reflect Velden's earlier promise to vote publicly on each.",
+    "D": "Whereas Velden's council promised to vote publicly on every recommendation, Brask's council made no such promise, a difference Petrov examined in comparing the cities."
+  },
+  "answer": "C",
+  "explanation": "There are two goals: show the difference between the outcomes and suggest a reason for it. C contrasts the outcomes (9 of 12 versus 2 of 11) and then offers Velden's earlier promise, cautiously, as a possible cause of the gap.",
+  "why": {
+    "A": "Shows the difference in outcomes accurately but gives no reason for it, so it meets only one goal.",
+    "B": "Pairs the promise with an outcome, but only Velden's; without Brask's result there is no difference to emphasize.",
+    "D": "Compares the wrong things: it contrasts the councils' promises (the possible reason) but never states either outcome."
+  },
+  "glossary": {
+    "citizens": {
+      "lemma": "citizen",
+      "pos": "noun",
+      "definition": "a resident of a city or country; a \"citizens' assembly\" is made up of ordinary residents",
+      "synonyms": [
+        "resident",
+        "member of the public",
+        "inhabitant"
+      ],
+      "de": "der Bürger, die Bürgerin"
+    },
+    "assembly": {
+      "lemma": "assembly",
+      "pos": "noun",
+      "definition": "a group of people gathered to discuss and decide matters",
+      "synonyms": [
+        "gathering",
+        "council",
+        "body"
+      ],
+      "de": "die Versammlung"
+    },
+    "group": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of people who meet or act together",
+      "synonyms": [
+        "body",
+        "panel",
+        "set"
+      ],
+      "de": "die Gruppe"
+    },
+    "randomly": {
+      "lemma": "randomly",
+      "pos": "adverb",
+      "definition": "by chance, without any pattern or plan",
+      "synonyms": [
+        "by chance",
+        "by lot",
+        "arbitrarily"
+      ],
+      "de": "zufällig"
+    },
+    "selected": {
+      "lemma": "select",
+      "pos": "verb",
+      "definition": "to choose someone from a group",
+      "synonyms": [
+        "chosen",
+        "picked",
+        "drawn"
+      ],
+      "de": "auswählen"
+    },
+    "residents": {
+      "lemma": "resident",
+      "pos": "noun",
+      "definition": "a person who lives in a particular place",
+      "synonyms": [
+        "inhabitant",
+        "local",
+        "dweller"
+      ],
+      "de": "der Bewohner, die Einwohnerin"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a piece of research",
+      "synonyms": [
+        "research",
+        "investigation",
+        "inquiry"
+      ],
+      "de": "die Studie, die Untersuchung"
+    },
+    "public": {
+      "lemma": "public",
+      "pos": "adjective",
+      "definition": "relating to the whole community; open to all",
+      "synonyms": [
+        "civic",
+        "community",
+        "communal"
+      ],
+      "de": "öffentlich"
+    },
+    "issue": {
+      "lemma": "issue",
+      "pos": "noun",
+      "definition": "an important subject or problem that people discuss",
+      "synonyms": [
+        "question",
+        "problem",
+        "matter"
+      ],
+      "de": "das Thema, die Frage"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or give (\"make recommendations\")",
+      "synonyms": [
+        "give",
+        "offer",
+        "put forward"
+      ],
+      "de": "machen, abgeben"
+    },
+    "recommendations": {
+      "lemma": "recommendation",
+      "pos": "noun",
+      "definition": "a suggestion about what should be done",
+      "synonyms": [
+        "proposal",
+        "suggestion",
+        "advice"
+      ],
+      "de": "die Empfehlung"
+    },
+    "officials": {
+      "lemma": "official",
+      "pos": "noun",
+      "definition": "a person who holds a position of authority in government",
+      "synonyms": [
+        "officeholder",
+        "administrator",
+        "authority"
+      ],
+      "de": "der Amtsträger, die Amtsträgerin"
+    },
+    "political": {
+      "lemma": "political",
+      "pos": "adjective",
+      "definition": "relating to government, elections and power",
+      "synonyms": [
+        "governmental",
+        "civic",
+        "public"
+      ],
+      "de": "politisch"
+    },
+    "scientist": {
+      "lemma": "scientist",
+      "pos": "noun",
+      "definition": "a person who studies a subject in a systematic way; a \"political scientist\" studies government and politics",
+      "synonyms": [
+        "researcher",
+        "scholar",
+        "expert"
+      ],
+      "de": "der Wissenschaftler, die Wissenschaftlerin"
+    },
+    "hana": {
+      "lemma": "Hana",
+      "pos": "proper noun",
+      "definition": "first name of Hana Petrov, a political scientist mentioned in the notes",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Politikwissenschaftlerin"
+    },
+    "petrov": {
+      "lemma": "Petrov",
+      "pos": "proper noun",
+      "definition": "surname of Hana Petrov, a political scientist mentioned in the notes",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Politikwissenschaftlerin"
+    },
+    "compared": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to look at things to see how they are alike or different",
+      "synonyms": [
+        "contrasted",
+        "weighed",
+        "matched up"
+      ],
+      "de": "vergleichen"
+    },
+    "assemblies": {
+      "lemma": "assembly",
+      "pos": "noun",
+      "definition": "a group of people gathered to discuss and decide matters",
+      "synonyms": [
+        "gathering",
+        "council",
+        "body"
+      ],
+      "de": "die Versammlung"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to organize and run an event",
+      "synonyms": [
+        "convened",
+        "conducted",
+        "organized"
+      ],
+      "de": "abhalten, veranstalten"
+    },
+    "cities": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large and important town",
+      "synonyms": [
+        "town",
+        "metropolis",
+        "municipality"
+      ],
+      "de": "die Stadt"
+    },
+    "velden": {
+      "lemma": "Velden",
+      "pos": "proper noun",
+      "definition": "an invented city named in the notes",
+      "synonyms": [],
+      "de": "Velden (fiktive Stadt)"
+    },
+    "brask": {
+      "lemma": "Brask",
+      "pos": "proper noun",
+      "definition": "an invented city named in the notes",
+      "synonyms": [],
+      "de": "Brask (fiktive Stadt)"
+    },
+    "met": {
+      "lemma": "meet",
+      "pos": "verb",
+      "definition": "to come together for a meeting",
+      "synonyms": [
+        "gathered",
+        "assembled",
+        "convened"
+      ],
+      "de": "sich treffen, tagen"
+    },
+    "city": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large and important town",
+      "synonyms": [
+        "town",
+        "metropolis",
+        "municipality"
+      ],
+      "de": "die Stadt"
+    },
+    "council": {
+      "lemma": "council",
+      "pos": "noun",
+      "definition": "a group of elected people who govern a city",
+      "synonyms": [
+        "city government",
+        "board",
+        "assembly"
+      ],
+      "de": "der Stadtrat, der Rat"
+    },
+    "promised": {
+      "lemma": "promise",
+      "pos": "verb",
+      "definition": "to say that one will definitely do something",
+      "synonyms": [
+        "pledged",
+        "vowed",
+        "committed"
+      ],
+      "de": "versprechen"
+    },
+    "hold": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to organize and carry out an event (\"hold a vote\")",
+      "synonyms": [
+        "conduct",
+        "stage",
+        "run"
+      ],
+      "de": "abhalten, durchführen"
+    },
+    "vote": {
+      "lemma": "vote",
+      "pos": "noun",
+      "definition": "a formal decision made by voting",
+      "synonyms": [
+        "ballot",
+        "poll",
+        "decision"
+      ],
+      "de": "die Abstimmung"
+    },
+    "recommendation": {
+      "lemma": "recommendation",
+      "pos": "noun",
+      "definition": "a suggestion about what should be done",
+      "synonyms": [
+        "proposal",
+        "suggestion",
+        "advice"
+      ],
+      "de": "die Empfehlung"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to give or state (\"make a promise\")",
+      "synonyms": [
+        "gave",
+        "offered",
+        "issued"
+      ],
+      "de": "machen, abgeben"
+    },
+    "promise": {
+      "lemma": "promise",
+      "pos": "noun",
+      "definition": "a statement that one will definitely do something",
+      "synonyms": [
+        "pledge",
+        "vow",
+        "commitment"
+      ],
+      "de": "das Versprechen"
+    },
+    "adopted": {
+      "lemma": "adopt",
+      "pos": "verb",
+      "definition": "to formally accept and put into effect",
+      "synonyms": [
+        "approved",
+        "accepted",
+        "passed"
+      ],
+      "de": "annehmen, beschließen"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (\"take notes\")",
+      "synonyms": [
+        "written",
+        "made",
+        "jotted"
+      ],
+      "de": "(Notizen) machen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short piece of writing to help you remember something",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "intends",
+        "aims"
+      ],
+      "de": "wollen, möchten"
+    },
+    "emphasize": {
+      "lemma": "emphasize",
+      "pos": "verb",
+      "definition": "to give special importance to something",
+      "synonyms": [
+        "stress",
+        "highlight",
+        "underline"
+      ],
+      "de": "betonen, hervorheben"
+    },
+    "difference": {
+      "lemma": "difference",
+      "pos": "noun",
+      "definition": "a change in what happens; \"make no difference\" means have no effect",
+      "synonyms": [
+        "effect",
+        "change",
+        "impact"
+      ],
+      "de": "der Unterschied"
+    },
+    "outcomes": {
+      "lemma": "outcome",
+      "pos": "noun",
+      "definition": "the result of a process",
+      "synonyms": [
+        "result",
+        "consequence",
+        "effect"
+      ],
+      "de": "das Ergebnis"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to indicate that something is probably true",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "possible": {
+      "lemma": "possible",
+      "pos": "adjective",
+      "definition": "that might be true",
+      "synonyms": [
+        "potential",
+        "plausible",
+        "conceivable"
+      ],
+      "de": "möglich"
+    },
+    "reason": {
+      "lemma": "reason",
+      "pos": "noun",
+      "definition": "a cause that explains why something happened",
+      "synonyms": [
+        "cause",
+        "explanation",
+        "basis"
+      ],
+      "de": "der Grund"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that achieves the desired result well",
+      "synonyms": [
+        "successfully",
+        "well",
+        "efficiently"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to do something with a thing for a purpose",
+      "synonyms": [
+        "employs",
+        "applies",
+        "draws on"
+      ],
+      "de": "verwenden, nutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "related",
+        "applicable"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "details",
+        "data"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "complete"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goals": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "beforehand": {
+      "lemma": "beforehand",
+      "pos": "adverb",
+      "definition": "before a particular event",
+      "synonyms": [
+        "in advance",
+        "earlier",
+        "ahead of time"
+      ],
+      "de": "vorher, im Voraus"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "definition": "\"go on to\" means to do something next",
+      "synonyms": [
+        "proceeded",
+        "continued",
+        "moved on"
+      ],
+      "de": "weitergehen; went on to: danach (tun)"
+    },
+    "adopt": {
+      "lemma": "adopt",
+      "pos": "verb",
+      "definition": "to formally accept and put into effect",
+      "synonyms": [
+        "approve",
+        "accept",
+        "pass"
+      ],
+      "de": "annehmen, beschließen"
+    },
+    "gap": {
+      "lemma": "gap",
+      "pos": "noun",
+      "definition": "a large difference between two amounts",
+      "synonyms": [
+        "difference",
+        "disparity",
+        "divide"
+      ],
+      "de": "die Lücke, der Unterschied"
+    },
+    "reflect": {
+      "lemma": "reflect",
+      "pos": "verb",
+      "definition": "to be a result of something; to show its effect",
+      "synonyms": [
+        "result from",
+        "stem from",
+        "show"
+      ],
+      "de": "widerspiegeln, zurückgehen auf"
+    },
+    "earlier": {
+      "lemma": "earlier",
+      "pos": "adjective",
+      "definition": "from a previous time",
+      "synonyms": [
+        "previous",
+        "prior",
+        "former"
+      ],
+      "de": "früher, vorherig"
+    },
+    "publicly": {
+      "lemma": "publicly",
+      "pos": "adverb",
+      "definition": "in a way that everyone can see",
+      "synonyms": [
+        "openly",
+        "in public",
+        "on the record"
+      ],
+      "de": "öffentlich"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand (shows a contrast)",
+      "synonyms": [
+        "while",
+        "but",
+        "although"
+      ],
+      "de": "während, wohingegen"
+    },
+    "examined": {
+      "lemma": "examine",
+      "pos": "verb",
+      "definition": "to study something carefully",
+      "synonyms": [
+        "studied",
+        "investigated",
+        "inspected"
+      ],
+      "de": "untersuchen"
+    },
+    "comparing": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to show how things are alike or different",
+      "synonyms": [
+        "contrasting",
+        "measuring",
+        "setting against"
+      ],
+      "de": "vergleichen"
+    }
+  }
+}

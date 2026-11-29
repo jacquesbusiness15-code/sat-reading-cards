@@ -1,0 +1,657 @@
+{
+  "id": "q-bioluminescence",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "Bioluminescence is the production of light by living organisms."
+    },
+    {
+      "kind": "note",
+      "text": "Fireflies are beetles that produce light in specialized organs in their abdomens."
+    },
+    {
+      "kind": "note",
+      "text": "Fireflies flash in patterns specific to their species to attract mates."
+    },
+    {
+      "kind": "note",
+      "text": "Many dinoflagellates are single-celled plankton that live in the ocean."
+    },
+    {
+      "kind": "note",
+      "text": "These dinoflagellates flash when disturbed, for example by a copepod (a tiny crustacean) feeding on them."
+    },
+    {
+      "kind": "note",
+      "text": "The flashes may attract larger predators that eat the copepods."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to explain to an audience unfamiliar with dinoflagellates how their flashes might benefit them. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Dinoflagellates flash when a feeding copepod disturbs them, and the flashes may attract larger predators that eat the copepods.",
+    "B": "Dinoflagellates, single-celled ocean plankton, produce light just as fireflies, beetles that flash in species-specific patterns to attract mates, do.",
+    "C": "Dinoflagellates, single-celled plankton that live in the ocean, flash when grazed upon, possibly drawing larger predators that eat the tiny crustaceans feeding on them.",
+    "D": "Single-celled ocean plankton called dinoflagellates flash when disturbed, much as fireflies flash with specialized organs in their abdomens."
+  },
+  "answer": "C",
+  "explanation": "The goal has two parts: the audience doesn't know what dinoflagellates are, and the sentence must show how flashing could help them. Choice C says what they are (\"single-celled plankton that live in the ocean\") and spells out the benefit: the light may draw predators that eat the crustaceans feeding on them.",
+  "why": {
+    "A": "The strongest trap. It gives the benefit, but it never says what dinoflagellates (or copepods) are, which this audience needs.",
+    "B": "Introduces dinoflagellates but shifts the emphasis to fireflies' mating signals and says nothing about how flashing helps dinoflagellates.",
+    "D": "Introduces dinoflagellates but compares where the light is made instead of explaining any benefit."
+  },
+  "glossary": {
+    "bioluminescence": {
+      "lemma": "bioluminescence",
+      "pos": "noun",
+      "definition": "the production of light by living things",
+      "synonyms": [
+        "biological light",
+        "living light"
+      ],
+      "de": "die Biolumineszenz"
+    },
+    "production": {
+      "lemma": "production",
+      "pos": "noun",
+      "definition": "the act of making something",
+      "synonyms": [
+        "generation",
+        "creation",
+        "making"
+      ],
+      "de": "die Erzeugung, die Produktion"
+    },
+    "light": {
+      "lemma": "light",
+      "pos": "noun",
+      "definition": "the energy that makes things visible",
+      "synonyms": [
+        "illumination",
+        "radiance",
+        "glow"
+      ],
+      "de": "das Licht"
+    },
+    "living": {
+      "lemma": "live",
+      "pos": "verb",
+      "definition": "to be alive; to make a home somewhere",
+      "synonyms": [
+        "residing",
+        "dwelling",
+        "existing"
+      ],
+      "de": "leben, wohnen"
+    },
+    "organisms": {
+      "lemma": "organism",
+      "pos": "noun",
+      "definition": "a living thing",
+      "synonyms": [
+        "creatures",
+        "life forms",
+        "beings"
+      ],
+      "de": "der Organismus, das Lebewesen"
+    },
+    "fireflies": {
+      "lemma": "firefly",
+      "pos": "noun",
+      "definition": "a beetle that produces flashes of light",
+      "synonyms": [
+        "lightning bugs",
+        "glowworms"
+      ],
+      "de": "das Glühwürmchen, der Leuchtkäfer"
+    },
+    "beetles": {
+      "lemma": "beetle",
+      "pos": "noun",
+      "definition": "an insect with hard wing covers",
+      "synonyms": [
+        "insects",
+        "bugs"
+      ],
+      "de": "der Käfer"
+    },
+    "produce": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to make or create something",
+      "synonyms": [
+        "make",
+        "create",
+        "generate"
+      ],
+      "de": "erzeugen, hervorbringen"
+    },
+    "specialized": {
+      "lemma": "specialized",
+      "pos": "adjective",
+      "definition": "made for one particular purpose",
+      "synonyms": [
+        "dedicated",
+        "adapted",
+        "particular"
+      ],
+      "de": "spezialisiert"
+    },
+    "organs": {
+      "lemma": "organ",
+      "pos": "noun",
+      "definition": "a part of the body that has a particular job",
+      "synonyms": [
+        "body parts",
+        "structures"
+      ],
+      "de": "das Organ"
+    },
+    "abdomens": {
+      "lemma": "abdomen",
+      "pos": "noun",
+      "definition": "the rear part of an insect's body",
+      "synonyms": [
+        "bellies",
+        "hind bodies"
+      ],
+      "de": "der Hinterleib"
+    },
+    "flash": {
+      "lemma": "flash",
+      "pos": "verb",
+      "definition": "to give out a sudden, short burst of light",
+      "synonyms": [
+        "blink",
+        "flicker",
+        "glint"
+      ],
+      "de": "aufblitzen, blinken"
+    },
+    "patterns": {
+      "lemma": "pattern",
+      "pos": "noun",
+      "definition": "a regular, repeated arrangement",
+      "synonyms": [
+        "sequences",
+        "designs",
+        "rhythms"
+      ],
+      "de": "das Muster"
+    },
+    "specific": {
+      "lemma": "specific",
+      "pos": "adjective",
+      "definition": "belonging to one particular kind only",
+      "synonyms": [
+        "particular",
+        "unique",
+        "peculiar"
+      ],
+      "de": "spezifisch, eigen"
+    },
+    "species": {
+      "lemma": "species",
+      "pos": "noun",
+      "definition": "a group of living things of the same kind that can breed with each other",
+      "synonyms": [
+        "kind",
+        "type",
+        "variety"
+      ],
+      "de": "die Art, die Spezies"
+    },
+    "attract": {
+      "lemma": "attract",
+      "pos": "verb",
+      "definition": "to make something come near",
+      "synonyms": [
+        "draw",
+        "lure",
+        "pull in"
+      ],
+      "de": "anlocken, anziehen"
+    },
+    "mates": {
+      "lemma": "mate",
+      "pos": "noun",
+      "definition": "an animal's breeding partner",
+      "synonyms": [
+        "partners",
+        "spouses"
+      ],
+      "de": "der Partner (zur Paarung)"
+    },
+    "dinoflagellates": {
+      "lemma": "dinoflagellate",
+      "pos": "noun",
+      "definition": "a single-celled organism with two whiplike tails, common in ocean plankton",
+      "synonyms": [
+        "plankton",
+        "protists"
+      ],
+      "de": "der Dinoflagellat, der Panzergeißler"
+    },
+    "single-celled": {
+      "lemma": "single-celled",
+      "pos": "adjective",
+      "definition": "made up of only one cell",
+      "synonyms": [
+        "unicellular",
+        "one-celled"
+      ],
+      "de": "einzellig"
+    },
+    "plankton": {
+      "lemma": "plankton",
+      "pos": "noun",
+      "definition": "tiny living things that drift in water",
+      "synonyms": [
+        "drifters",
+        "microorganisms"
+      ],
+      "de": "das Plankton"
+    },
+    "live": {
+      "lemma": "live",
+      "pos": "verb",
+      "definition": "to have a home in a certain place",
+      "synonyms": [
+        "dwell",
+        "reside",
+        "inhabit"
+      ],
+      "de": "leben"
+    },
+    "ocean": {
+      "lemma": "ocean",
+      "pos": "noun",
+      "definition": "the large body of salt water covering most of the Earth",
+      "synonyms": [
+        "sea",
+        "deep"
+      ],
+      "de": "der Ozean, das Meer"
+    },
+    "disturbed": {
+      "lemma": "disturb",
+      "pos": "verb",
+      "definition": "to interrupt or upset by touching or moving",
+      "synonyms": [
+        "agitated",
+        "jostled",
+        "bothered"
+      ],
+      "de": "stören, aufschrecken"
+    },
+    "example": {
+      "lemma": "example",
+      "pos": "noun",
+      "definition": "something that shows what others of the same kind are like ('for example')",
+      "synonyms": [
+        "instance",
+        "case",
+        "illustration"
+      ],
+      "de": "das Beispiel"
+    },
+    "copepod": {
+      "lemma": "copepod",
+      "pos": "noun",
+      "definition": "a tiny shrimp-like crustacean that lives in water",
+      "synonyms": [
+        "water flea",
+        "zooplankter"
+      ],
+      "de": "der Ruderfußkrebs"
+    },
+    "tiny": {
+      "lemma": "tiny",
+      "pos": "adjective",
+      "definition": "very small",
+      "synonyms": [
+        "minute",
+        "minuscule",
+        "miniature"
+      ],
+      "de": "winzig"
+    },
+    "crustacean": {
+      "lemma": "crustacean",
+      "pos": "noun",
+      "definition": "an animal with a hard shell and jointed legs, such as a crab or shrimp",
+      "synonyms": [
+        "shellfish",
+        "arthropod"
+      ],
+      "de": "das Krebstier"
+    },
+    "feeding": {
+      "lemma": "feed",
+      "pos": "verb",
+      "definition": "to eat ('feeding on' = eating)",
+      "synonyms": [
+        "eating",
+        "preying",
+        "dining"
+      ],
+      "de": "fressen, sich ernähren"
+    },
+    "flashes": {
+      "lemma": "flash",
+      "pos": "noun",
+      "definition": "a sudden, short burst of light",
+      "synonyms": [
+        "blinks",
+        "flickers",
+        "bursts"
+      ],
+      "de": "der Lichtblitz"
+    },
+    "larger": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big (larger = bigger)",
+      "synonyms": [
+        "bigger",
+        "greater"
+      ],
+      "de": "groß (größer)"
+    },
+    "predators": {
+      "lemma": "predator",
+      "pos": "noun",
+      "definition": "an animal that kills and eats other animals",
+      "synonyms": [
+        "hunters",
+        "carnivores",
+        "killers"
+      ],
+      "de": "das Raubtier, der Fressfeind"
+    },
+    "eat": {
+      "lemma": "eat",
+      "pos": "verb",
+      "definition": "to take food into the mouth and swallow it",
+      "synonyms": [
+        "consume",
+        "devour",
+        "feed on"
+      ],
+      "de": "fressen, essen"
+    },
+    "copepods": {
+      "lemma": "copepod",
+      "pos": "noun",
+      "definition": "a tiny shrimp-like crustacean that lives in water",
+      "synonyms": [
+        "water fleas",
+        "zooplankters"
+      ],
+      "de": "der Ruderfußkrebs"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, die Schülerin"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in 'take notes')",
+      "synonyms": [
+        "written down",
+        "made",
+        "jotted down"
+      ],
+      "de": "(Notizen) machen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short piece of writing that helps you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to make something clear",
+      "synonyms": [
+        "clarify",
+        "describe",
+        "make clear"
+      ],
+      "de": "erklären"
+    },
+    "audience": {
+      "lemma": "audience",
+      "pos": "noun",
+      "definition": "the people who read or listen to something",
+      "synonyms": [
+        "readers",
+        "listeners",
+        "public"
+      ],
+      "de": "das Publikum, die Leserschaft"
+    },
+    "unfamiliar": {
+      "lemma": "unfamiliar",
+      "pos": "adjective",
+      "definition": "not known or recognized",
+      "synonyms": [
+        "unacquainted",
+        "new",
+        "strange"
+      ],
+      "de": "unvertraut, unbekannt"
+    },
+    "benefit": {
+      "lemma": "benefit",
+      "pos": "noun",
+      "definition": "an advantage or helpful effect",
+      "synonyms": [
+        "advantage",
+        "gain",
+        "good"
+      ],
+      "de": "der Nutzen, der Vorteil"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that achieves the desired result well",
+      "synonyms": [
+        "successfully",
+        "well",
+        "efficiently"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employs",
+        "applies",
+        "draws on"
+      ],
+      "de": "verwenden, nutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "disturbs": {
+      "lemma": "disturb",
+      "pos": "verb",
+      "definition": "to interrupt or upset by touching or moving",
+      "synonyms": [
+        "agitates",
+        "jostles",
+        "bothers"
+      ],
+      "de": "stören"
+    },
+    "species-specific": {
+      "lemma": "species-specific",
+      "pos": "adjective",
+      "definition": "belonging to one species only",
+      "synonyms": [
+        "unique to a species",
+        "species-particular"
+      ],
+      "de": "artspezifisch"
+    },
+    "grazed": {
+      "lemma": "graze",
+      "pos": "verb",
+      "definition": "to feed on small organisms or plants ('grazed upon' = fed on)",
+      "synonyms": [
+        "eaten",
+        "fed on",
+        "nibbled"
+      ],
+      "de": "abweiden, fressen"
+    },
+    "possibly": {
+      "lemma": "possibly",
+      "pos": "adverb",
+      "definition": "perhaps",
+      "synonyms": [
+        "perhaps",
+        "maybe",
+        "conceivably"
+      ],
+      "de": "möglicherweise"
+    },
+    "drawing": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "to attract",
+      "synonyms": [
+        "attracting",
+        "luring",
+        "pulling in"
+      ],
+      "de": "anlocken, anziehen"
+    },
+    "crustaceans": {
+      "lemma": "crustacean",
+      "pos": "noun",
+      "definition": "an animal with a hard shell and jointed legs, such as a crab or shrimp",
+      "synonyms": [
+        "shellfish",
+        "arthropods"
+      ],
+      "de": "das Krebstier"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "definition": "to give a name to something (X called Y = X named Y)",
+      "synonyms": [
+        "named",
+        "termed",
+        "known as"
+      ],
+      "de": "nennen, heißen"
+    }
+  }
+}

@@ -1,0 +1,1312 @@
+{
+  "id": "q-prediction-credit",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "blocks": [
+    {
+      "label": "Text 1",
+      "text": "When Dmitri Mendeleev's periodic table forecast the properties of then-unknown elements, and gallium and germanium were later found to match, chemists hailed the forecasts as a triumph. Philosopher Clara Weisz argues that such acclaim confuses biography with logic. Whether a body of evidence supports a theory, she contends, depends only on how well the theory and the evidence fit together, and that fit is the same whether the theorist learned of the evidence before proposing the theory or after; to credit a prediction more than an accommodation is to reward the theorist's timing rather than the theory."
+    },
+    {
+      "label": "Text 2",
+      "text": "Philosopher Arjun Mehta concedes that the calendar has no evidential force: a fact does not become better evidence by being discovered later. But a theorist who knows the data in advance can adjust a theory until it fits them, and an outsider usually cannot tell which features of the finished theory were added for that purpose. A theory that fits results no one had yet observed could not have been adjusted to them, so its success indicates that the fit flows from the theory's core assumptions rather than from tailoring, which is information the fit alone, judged after the fact, does not supply."
+    }
+  ],
+  "question": "Based on the texts, how would Mehta (Text 2) most likely respond to Weisz's claim that crediting a prediction more than an accommodation rewards \"the theorist's timing rather than the theory\"?",
+  "choices": {
+    "A": "Agreeing that a prediction's date cannot add to its evidential weight, he would maintain that predicted facts merit more credit because they are harder to obtain.",
+    "B": "He would say that the extra credit Weisz objects to can be earned by the theory itself, since an advance prediction excludes one way a fit can be produced.",
+    "C": "He would accept Weisz's view that only the fit matters, adding that outsiders are usually unable to judge how well a finished theory fits the data.",
+    "D": "Though accepting that judging a theory by its fit is sound in principle, he would warn that knowing the data in advance usually leads theorists to tailor their theories."
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "Weisz says extra credit for a prediction rewards \"the theorist's timing rather than the theory.\" Mehta grants that \"the calendar has no evidential force,\" but argues that a fit with results no one had yet observed \"could not have been adjusted to them,\" so the prediction's success shows the fit comes from the theory's core assumptions rather than from tailoring. The extra credit therefore reflects something about the theory: an advance prediction rules out tailoring as the source of the fit.",
+  "why": {
+    "A": "Has the right concession, but the wrong reason. Mehta never says predicted facts are harder to obtain; his reason is that a prediction could not have been tailored to its results.",
+    "C": "The strongest trap, because Text 2 does say outsiders \"usually cannot tell\" something. What they cannot tell is which features of the theory were added to fit the data, not how well the theory fits; and Mehta does not accept that only the fit matters.",
+    "D": "Overstates the scope. Mehta says a theorist who knows the data \"can\" adjust a theory and that outsiders cannot tell whether this happened; he never claims such theorists usually do it."
+  },
+  "glossary": {
+    "dmitri": {
+      "lemma": "Dmitri Mendeleev",
+      "pos": "proper noun",
+      "definition": "first name of Dmitri Mendeleev (1834–1907), Russian chemist",
+      "synonyms": [],
+      "de": "Dmitri (Vorname)"
+    },
+    "mendeleev": {
+      "lemma": "Mendeleev",
+      "pos": "proper noun",
+      "definition": "Dmitri Mendeleev (1834–1907), Russian chemist who devised the periodic table",
+      "synonyms": [],
+      "de": "Mendelejew"
+    },
+    "periodic": {
+      "lemma": "periodic",
+      "pos": "adjective",
+      "definition": "arranged by repeating patterns (in \"periodic table\", the chart of the chemical elements)",
+      "synonyms": [
+        "recurring",
+        "cyclic",
+        "repeating"
+      ],
+      "de": "periodisch (Periodensystem)"
+    },
+    "table": {
+      "lemma": "table",
+      "pos": "noun",
+      "definition": "a chart arranging facts in rows and columns (here the periodic table)",
+      "synonyms": [
+        "chart",
+        "grid",
+        "tabulation"
+      ],
+      "de": "die Tabelle, das System"
+    },
+    "forecast": {
+      "lemma": "forecast",
+      "pos": "verb",
+      "definition": "to say in advance what will happen or be found",
+      "synonyms": [
+        "predicted",
+        "foretold",
+        "anticipated"
+      ],
+      "de": "vorhersagen"
+    },
+    "properties": {
+      "lemma": "property",
+      "pos": "noun",
+      "definition": "a quality that a substance has",
+      "synonyms": [
+        "qualities",
+        "characteristics",
+        "traits"
+      ],
+      "de": "die Eigenschaft"
+    },
+    "then-unknown": {
+      "lemma": "then-unknown",
+      "pos": "adjective",
+      "definition": "not yet known at that time",
+      "synonyms": [
+        "undiscovered",
+        "unidentified",
+        "as-yet-unknown"
+      ],
+      "de": "damals unbekannt"
+    },
+    "elements": {
+      "lemma": "element",
+      "pos": "noun",
+      "definition": "a chemical substance that cannot be broken down, such as gold",
+      "synonyms": [
+        "substances",
+        "chemical elements"
+      ],
+      "de": "das Element"
+    },
+    "gallium": {
+      "lemma": "gallium",
+      "pos": "noun",
+      "definition": "a soft silvery metal, a chemical element discovered in 1875",
+      "synonyms": [
+        "element 31",
+        "Ga"
+      ],
+      "de": "das Gallium"
+    },
+    "germanium": {
+      "lemma": "germanium",
+      "pos": "noun",
+      "definition": "a grey-white chemical element discovered in 1886",
+      "synonyms": [
+        "element 32",
+        "Ge"
+      ],
+      "de": "das Germanium"
+    },
+    "later": {
+      "de": "später",
+      "definition": "coming at a time after something else",
+      "lemma": "later",
+      "pos": "adjective",
+      "synonyms": [
+        "subsequent",
+        "following",
+        "more recent"
+      ]
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover by examining",
+      "synonyms": [
+        "discovered",
+        "shown",
+        "determined"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "match": {
+      "lemma": "match",
+      "pos": "verb",
+      "definition": "to agree with or correspond to",
+      "synonyms": [
+        "correspond",
+        "agree",
+        "tally"
+      ],
+      "de": "übereinstimmen"
+    },
+    "chemists": {
+      "lemma": "chemist",
+      "pos": "noun",
+      "definition": "a scientist who studies chemistry",
+      "synonyms": [
+        "chemical scientists",
+        "researchers"
+      ],
+      "de": "der Chemiker"
+    },
+    "hailed": {
+      "de": "feiern, bejubeln",
+      "definition": "to praise someone or something publicly and enthusiastically",
+      "lemma": "hail",
+      "pos": "verb",
+      "synonyms": [
+        "acclaim",
+        "praise",
+        "celebrate"
+      ]
+    },
+    "forecasts": {
+      "lemma": "forecast",
+      "pos": "noun",
+      "definition": "a statement of what will happen or be found",
+      "synonyms": [
+        "predictions",
+        "projections",
+        "prophecies"
+      ],
+      "de": "die Vorhersage"
+    },
+    "triumph": {
+      "lemma": "triumph",
+      "pos": "noun",
+      "definition": "a great success",
+      "synonyms": [
+        "success",
+        "victory",
+        "achievement"
+      ],
+      "de": "der Triumph"
+    },
+    "philosopher": {
+      "de": "der Philosoph",
+      "definition": "a person who studies basic questions about knowledge, reality and ethics",
+      "lemma": "philosopher",
+      "pos": "noun",
+      "synonyms": [
+        "thinker",
+        "sage",
+        "theorist"
+      ]
+    },
+    "clara": {
+      "lemma": "Clara Weisz",
+      "pos": "proper noun",
+      "definition": "first name of Clara Weisz, a philosopher in the text",
+      "synonyms": [],
+      "de": "Clara (Vorname)"
+    },
+    "weisz": {
+      "lemma": "Weisz",
+      "pos": "proper noun",
+      "definition": "family name of the philosopher Clara Weisz in the text",
+      "synonyms": [],
+      "de": "Weisz (Nachname)"
+    },
+    "argues": {
+      "de": "argumentieren, behaupten",
+      "definition": "to give reasons in support of a claim",
+      "lemma": "argue",
+      "pos": "verb",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ]
+    },
+    "acclaim": {
+      "lemma": "acclaim",
+      "pos": "noun",
+      "definition": "enthusiastic public praise",
+      "synonyms": [
+        "praise",
+        "applause",
+        "celebration"
+      ],
+      "de": "der Beifall, das Lob"
+    },
+    "confuses": {
+      "de": "verwechseln, durcheinanderbringen",
+      "definition": "to mix up one thing with another",
+      "lemma": "confuse",
+      "pos": "verb",
+      "synonyms": [
+        "mixes up",
+        "muddles",
+        "mistakes"
+      ]
+    },
+    "biography": {
+      "lemma": "biography",
+      "pos": "noun",
+      "definition": "the story of a person's life; here, facts about the scientist rather than the theory",
+      "synonyms": [
+        "life story",
+        "personal history",
+        "life"
+      ],
+      "de": "die Biografie"
+    },
+    "logic": {
+      "de": "die Logik",
+      "definition": "the rules of correct reasoning",
+      "lemma": "logic",
+      "pos": "noun",
+      "synonyms": [
+        "reasoning",
+        "rational thought",
+        "rules of inference"
+      ]
+    },
+    "body": {
+      "lemma": "body",
+      "pos": "noun",
+      "definition": "a large amount or collection (in \"a body of evidence\")",
+      "synonyms": [
+        "collection",
+        "mass",
+        "set"
+      ],
+      "de": "die Gesamtheit, die Menge"
+    },
+    "evidence": {
+      "de": "der Beweis, die Belege",
+      "definition": "facts or signs that show whether something is true",
+      "lemma": "evidence",
+      "pos": "noun",
+      "synonyms": [
+        "proof",
+        "support",
+        "data"
+      ]
+    },
+    "supports": {
+      "de": "stützen, untermauern",
+      "definition": "to give evidence that helps show something is true",
+      "lemma": "support",
+      "pos": "verb",
+      "synonyms": [
+        "back up",
+        "confirm",
+        "bolster"
+      ]
+    },
+    "theory": {
+      "de": "die Theorie",
+      "definition": "a set of ideas meant to explain why something happens",
+      "lemma": "theory",
+      "pos": "noun",
+      "synonyms": [
+        "explanation",
+        "hypothesis",
+        "model"
+      ]
+    },
+    "contends": {
+      "de": "behaupten, die Ansicht vertreten",
+      "definition": "to argue that something is true",
+      "lemma": "contend",
+      "pos": "verb",
+      "synonyms": [
+        "argue",
+        "maintain",
+        "claim"
+      ]
+    },
+    "depends": {
+      "de": "abhängen",
+      "definition": "to be decided or affected by something else",
+      "lemma": "depend",
+      "pos": "verb",
+      "synonyms": [
+        "rely",
+        "hinge",
+        "be determined by"
+      ]
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "in a good way; closely (in \"how well\")",
+      "synonyms": [
+        "closely",
+        "nicely",
+        "properly"
+      ],
+      "de": "gut"
+    },
+    "fit": {
+      "lemma": "fit",
+      "pos": "noun",
+      "definition": "how closely two things agree",
+      "synonyms": [
+        "match",
+        "agreement",
+        "correspondence"
+      ],
+      "de": "die Übereinstimmung"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "definition": "with each other",
+      "synonyms": [
+        "jointly",
+        "mutually",
+        "with one another"
+      ],
+      "de": "zusammen"
+    },
+    "theorist": {
+      "de": "der Theoretiker",
+      "definition": "a person who develops general ideas about a subject",
+      "lemma": "theorist",
+      "pos": "noun",
+      "synonyms": [
+        "thinker",
+        "scholar",
+        "theoretician"
+      ]
+    },
+    "learned": {
+      "lemma": "learn",
+      "pos": "verb",
+      "definition": "to find out about something",
+      "synonyms": [
+        "found out",
+        "discovered",
+        "heard"
+      ],
+      "de": "erfahren"
+    },
+    "proposing": {
+      "de": "vorschlagen",
+      "definition": "to suggest an idea for others to consider",
+      "lemma": "propose",
+      "pos": "verb",
+      "synonyms": [
+        "suggesting",
+        "putting forward",
+        "recommending"
+      ]
+    },
+    "credit": {
+      "lemma": "credit",
+      "pos": "verb",
+      "definition": "to give praise or recognition to",
+      "synonyms": [
+        "praise",
+        "honor",
+        "acknowledge"
+      ],
+      "de": "anrechnen, würdigen"
+    },
+    "prediction": {
+      "de": "die Vorhersage, die Prognose",
+      "definition": "a statement about what will happen",
+      "lemma": "prediction",
+      "pos": "noun",
+      "synonyms": [
+        "forecast",
+        "projection",
+        "expectation"
+      ]
+    },
+    "accommodation": {
+      "lemma": "accommodation",
+      "pos": "noun",
+      "definition": "in science, building a theory so that it fits facts already known",
+      "synonyms": [
+        "adjustment",
+        "fitting",
+        "adaptation"
+      ],
+      "de": "die Anpassung (an bekannte Daten)"
+    },
+    "reward": {
+      "lemma": "reward",
+      "pos": "verb",
+      "definition": "to give praise or benefit for something",
+      "synonyms": [
+        "honor",
+        "credit",
+        "recompense"
+      ],
+      "de": "belohnen"
+    },
+    "timing": {
+      "lemma": "timing",
+      "pos": "noun",
+      "definition": "when something happens",
+      "synonyms": [
+        "schedule",
+        "moment",
+        "time"
+      ],
+      "de": "der Zeitpunkt"
+    },
+    "arjun": {
+      "lemma": "Arjun Mehta",
+      "pos": "proper noun",
+      "definition": "first name of Arjun Mehta, a philosopher in the text",
+      "synonyms": [],
+      "de": "Arjun (Vorname)"
+    },
+    "mehta": {
+      "lemma": "Mehta",
+      "pos": "proper noun",
+      "definition": "family name of the philosopher Arjun Mehta in the text",
+      "synonyms": [],
+      "de": "Mehta (Nachname)"
+    },
+    "concedes": {
+      "de": "zugeben, einräumen",
+      "definition": "to admit that something is true",
+      "lemma": "concede",
+      "pos": "verb",
+      "synonyms": [
+        "admit",
+        "grant",
+        "acknowledge"
+      ]
+    },
+    "calendar": {
+      "lemma": "calendar",
+      "pos": "noun",
+      "definition": "the date on which something happens",
+      "synonyms": [
+        "date",
+        "timing",
+        "chronology"
+      ],
+      "de": "der Kalender, das Datum"
+    },
+    "evidential": {
+      "lemma": "evidential",
+      "pos": "adjective",
+      "definition": "serving as evidence",
+      "synonyms": [
+        "probative",
+        "evidentiary",
+        "confirming"
+      ],
+      "de": "beweiskräftig, Beweis-"
+    },
+    "force": {
+      "lemma": "force",
+      "pos": "noun",
+      "definition": "power to have an effect",
+      "synonyms": [
+        "weight",
+        "power",
+        "strength"
+      ],
+      "de": "die Kraft, das Gewicht"
+    },
+    "fact": {
+      "de": "die Tatsache; tatsächlich (in fact)",
+      "definition": "something that is true; \"in fact\" means actually",
+      "lemma": "fact",
+      "pos": "noun",
+      "synonyms": [
+        "truth",
+        "reality",
+        "actuality"
+      ]
+    },
+    "become": {
+      "de": "werden",
+      "definition": "to begin to be something",
+      "lemma": "become",
+      "pos": "verb",
+      "synonyms": [
+        "grow",
+        "turn",
+        "get"
+      ]
+    },
+    "better": {
+      "lemma": "good",
+      "pos": "adjective",
+      "definition": "of higher quality (comparative of \"good\")",
+      "synonyms": [
+        "stronger",
+        "superior",
+        "finer"
+      ],
+      "de": "besser"
+    },
+    "discovered": {
+      "lemma": "discover",
+      "pos": "verb",
+      "definition": "to find out for the first time",
+      "synonyms": [
+        "found",
+        "uncovered",
+        "detected"
+      ],
+      "de": "entdecken"
+    },
+    "knows": {
+      "de": "wissen",
+      "definition": "to be aware of; to have information about",
+      "lemma": "know",
+      "pos": "verb",
+      "synonyms": [
+        "be aware",
+        "understand"
+      ]
+    },
+    "data": {
+      "de": "die Daten",
+      "definition": "facts and numbers collected for study",
+      "lemma": "data",
+      "pos": "noun",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ]
+    },
+    "advance": {
+      "lemma": "advance",
+      "pos": "noun",
+      "definition": "used in \"in advance\": beforehand",
+      "synonyms": [
+        "beforehand",
+        "ahead of time",
+        "early"
+      ],
+      "de": "im Voraus"
+    },
+    "adjust": {
+      "lemma": "adjust",
+      "pos": "verb",
+      "definition": "to change something slightly so that it fits",
+      "synonyms": [
+        "modify",
+        "adapt",
+        "tweak"
+      ],
+      "de": "anpassen"
+    },
+    "fits": {
+      "lemma": "fit",
+      "pos": "verb",
+      "definition": "to agree with or match",
+      "synonyms": [
+        "matches",
+        "suits",
+        "agrees with"
+      ],
+      "de": "passt (zu)"
+    },
+    "outsider": {
+      "lemma": "outsider",
+      "pos": "noun",
+      "definition": "a person not involved in the work",
+      "synonyms": [
+        "observer",
+        "bystander",
+        "onlooker"
+      ],
+      "de": "der Außenstehende"
+    },
+    "usually": {
+      "lemma": "usually",
+      "pos": "adverb",
+      "definition": "in most cases",
+      "synonyms": [
+        "normally",
+        "generally",
+        "typically"
+      ],
+      "de": "gewöhnlich, meistens"
+    },
+    "tell": {
+      "lemma": "tell",
+      "pos": "verb",
+      "definition": "to know or recognize with certainty",
+      "synonyms": [
+        "determine",
+        "distinguish",
+        "discern"
+      ],
+      "de": "erkennen, sagen"
+    },
+    "features": {
+      "lemma": "feature",
+      "pos": "noun",
+      "definition": "a part or characteristic of something",
+      "synonyms": [
+        "characteristics",
+        "elements",
+        "parts"
+      ],
+      "de": "das Merkmal"
+    },
+    "finished": {
+      "lemma": "finished",
+      "pos": "adjective",
+      "definition": "completed",
+      "synonyms": [
+        "completed",
+        "final",
+        "done"
+      ],
+      "de": "fertig, vollendet"
+    },
+    "added": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to put in as an extra part",
+      "synonyms": [
+        "inserted",
+        "included",
+        "attached"
+      ],
+      "de": "hinzufügen"
+    },
+    "purpose": {
+      "de": "der Zweck",
+      "definition": "the reason something is done",
+      "lemma": "purpose",
+      "pos": "noun",
+      "synonyms": [
+        "aim",
+        "goal",
+        "function"
+      ]
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "what is found in an experiment or observation",
+      "synonyms": [
+        "findings",
+        "outcomes",
+        "data"
+      ],
+      "de": "das Ergebnis"
+    },
+    "observed": {
+      "de": "beobachten",
+      "definition": "to see and notice something, especially in a study",
+      "lemma": "observe",
+      "pos": "verb",
+      "synonyms": [
+        "saw",
+        "noticed",
+        "recorded"
+      ]
+    },
+    "adjusted": {
+      "de": "anpassen",
+      "definition": "to change something slightly to make it fit",
+      "lemma": "adjust",
+      "pos": "verb",
+      "synonyms": [
+        "adapted",
+        "modified",
+        "tailored"
+      ]
+    },
+    "success": {
+      "de": "der Erfolg",
+      "definition": "achieving a desired result",
+      "lemma": "success",
+      "pos": "noun",
+      "synonyms": [
+        "achievement",
+        "effectiveness",
+        "triumph"
+      ]
+    },
+    "indicates": {
+      "de": "anzeigen, darauf hindeuten",
+      "definition": "to show or suggest something",
+      "lemma": "indicate",
+      "pos": "verb",
+      "synonyms": [
+        "shows",
+        "signals",
+        "suggests"
+      ]
+    },
+    "flows": {
+      "lemma": "flow",
+      "pos": "verb",
+      "definition": "to come from (in \"flows from\")",
+      "synonyms": [
+        "stems",
+        "comes",
+        "derives"
+      ],
+      "de": "ergibt sich (aus)"
+    },
+    "core": {
+      "lemma": "core",
+      "pos": "adjective",
+      "definition": "central and most important",
+      "synonyms": [
+        "central",
+        "basic",
+        "fundamental"
+      ],
+      "de": "Kern-, zentral"
+    },
+    "assumptions": {
+      "lemma": "assumption",
+      "pos": "noun",
+      "definition": "an idea a theory takes as its starting point",
+      "synonyms": [
+        "premises",
+        "suppositions",
+        "postulates"
+      ],
+      "de": "die Annahme"
+    },
+    "tailoring": {
+      "lemma": "tailoring",
+      "pos": "noun",
+      "definition": "the adjusting of something to fit a particular purpose",
+      "synonyms": [
+        "customizing",
+        "adapting",
+        "fitting"
+      ],
+      "de": "das Zuschneiden, die Anpassung"
+    },
+    "information": {
+      "de": "die Information, die Angaben",
+      "definition": "facts about something",
+      "lemma": "information",
+      "pos": "noun",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ]
+    },
+    "alone": {
+      "de": "allein",
+      "definition": "only; without anything else",
+      "lemma": "alone",
+      "pos": "adverb",
+      "synonyms": [
+        "only",
+        "solely",
+        "by itself"
+      ]
+    },
+    "judged": {
+      "lemma": "judge",
+      "pos": "verb",
+      "definition": "to assess",
+      "synonyms": [
+        "assessed",
+        "evaluated",
+        "weighed"
+      ],
+      "de": "beurteilt"
+    },
+    "supply": {
+      "de": "bereitstellen, liefern",
+      "definition": "to provide something that is needed",
+      "lemma": "supply",
+      "pos": "verb",
+      "synonyms": [
+        "provide",
+        "furnish",
+        "give"
+      ]
+    },
+    "based": {
+      "de": "basierend (auf), ausgehend (von)",
+      "definition": "used in \"based on\": using something as the reason or starting point",
+      "lemma": "base",
+      "pos": "verb",
+      "synonyms": [
+        "founded",
+        "grounded",
+        "relying"
+      ]
+    },
+    "texts": {
+      "de": "der Text",
+      "definition": "a written passage",
+      "lemma": "text",
+      "pos": "noun",
+      "synonyms": [
+        "passages",
+        "writings",
+        "excerpts"
+      ]
+    },
+    "text": {
+      "de": "der Text",
+      "definition": "a piece of writing that you read",
+      "lemma": "text",
+      "pos": "noun",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ]
+    },
+    "likely": {
+      "de": "wahrscheinlich",
+      "definition": "probably",
+      "lemma": "likely",
+      "pos": "adverb",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ]
+    },
+    "respond": {
+      "de": "reagieren, antworten",
+      "definition": "to react or reply to something",
+      "lemma": "respond",
+      "pos": "verb",
+      "synonyms": [
+        "reply",
+        "react",
+        "answer"
+      ]
+    },
+    "claim": {
+      "lemma": "claim",
+      "pos": "noun",
+      "definition": "a statement that something is true",
+      "synonyms": [
+        "assertion",
+        "contention",
+        "argument"
+      ],
+      "de": "die Behauptung"
+    },
+    "crediting": {
+      "de": "zuschreiben, anrechnen",
+      "definition": "to give someone recognition for causing or achieving something",
+      "lemma": "credit",
+      "pos": "verb",
+      "synonyms": [
+        "attributing to",
+        "recognizing",
+        "acknowledging"
+      ]
+    },
+    "rewards": {
+      "lemma": "reward",
+      "pos": "verb",
+      "definition": "to give praise or benefit for something",
+      "synonyms": [
+        "honors",
+        "credits",
+        "recompenses"
+      ],
+      "de": "belohnt"
+    },
+    "theorists": {
+      "lemma": "theorist",
+      "pos": "noun",
+      "definition": "a person who develops theories",
+      "synonyms": [
+        "thinkers",
+        "scholars",
+        "theoreticians"
+      ],
+      "de": "der Theoretiker"
+    },
+    "theories": {
+      "de": "die Theorie",
+      "definition": "a set of ideas meant to explain why something happens",
+      "lemma": "theory",
+      "pos": "noun",
+      "synonyms": [
+        "explanation",
+        "hypothesis",
+        "model"
+      ]
+    },
+    "accept": {
+      "de": "akzeptieren, annehmen",
+      "definition": "to agree that something is true or correct",
+      "lemma": "accept",
+      "pos": "verb",
+      "synonyms": [
+        "endorse",
+        "agree with",
+        "embrace"
+      ]
+    },
+    "matters": {
+      "de": "wichtig sein, zählen",
+      "definition": "to be important",
+      "lemma": "matter",
+      "pos": "verb",
+      "synonyms": [
+        "counts",
+        "signifies",
+        "is significant"
+      ]
+    },
+    "maintain": {
+      "lemma": "maintain",
+      "pos": "verb",
+      "definition": "to claim firmly that something is true",
+      "synonyms": [
+        "insist",
+        "contend",
+        "assert"
+      ],
+      "de": "behaupten"
+    },
+    "facts": {
+      "de": "die Tatsache, das Faktum",
+      "definition": "a thing that is known to be true",
+      "lemma": "fact",
+      "pos": "noun",
+      "synonyms": [
+        "truth",
+        "reality",
+        "detail"
+      ]
+    },
+    "date": {
+      "lemma": "date",
+      "pos": "noun",
+      "definition": "the time at which something happens",
+      "synonyms": [
+        "time",
+        "timing",
+        "moment"
+      ],
+      "de": "das Datum, der Zeitpunkt"
+    },
+    "add": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to increase (in \"add to\")",
+      "synonyms": [
+        "increase",
+        "augment",
+        "raise"
+      ],
+      "de": "(hinzu)fügen, erhöhen"
+    },
+    "weight": {
+      "lemma": "weight",
+      "pos": "noun",
+      "definition": "importance or force",
+      "synonyms": [
+        "importance",
+        "force",
+        "significance"
+      ],
+      "de": "das Gewicht"
+    },
+    "predicted": {
+      "lemma": "predicted",
+      "pos": "adjective",
+      "definition": "said in advance to be going to happen",
+      "synonyms": [
+        "forecast",
+        "foretold",
+        "anticipated"
+      ],
+      "de": "vorhergesagt"
+    },
+    "merit": {
+      "lemma": "merit",
+      "pos": "verb",
+      "definition": "to deserve",
+      "synonyms": [
+        "deserve",
+        "warrant",
+        "earn"
+      ],
+      "de": "verdienen"
+    },
+    "harder": {
+      "lemma": "hard",
+      "pos": "adjective",
+      "definition": "more difficult (comparative of \"hard\")",
+      "synonyms": [
+        "more difficult",
+        "tougher",
+        "more demanding"
+      ],
+      "de": "schwieriger"
+    },
+    "obtain": {
+      "lemma": "obtain",
+      "pos": "verb",
+      "definition": "to get",
+      "synonyms": [
+        "get",
+        "gain",
+        "acquire"
+      ],
+      "de": "erlangen, gewinnen"
+    },
+    "say": {
+      "lemma": "say",
+      "pos": "verb",
+      "definition": "to state an opinion",
+      "synonyms": [
+        "state",
+        "claim",
+        "declare"
+      ],
+      "de": "sagen"
+    },
+    "extra": {
+      "lemma": "extra",
+      "pos": "adjective",
+      "definition": "more than usual",
+      "synonyms": [
+        "additional",
+        "added",
+        "further"
+      ],
+      "de": "zusätzlich"
+    },
+    "objects": {
+      "lemma": "object",
+      "pos": "verb",
+      "definition": "to say that one disagrees (in \"objects to\")",
+      "synonyms": [
+        "protests",
+        "opposes",
+        "disputes"
+      ],
+      "de": "lehnt ab, wendet sich gegen"
+    },
+    "earned": {
+      "lemma": "earn",
+      "pos": "verb",
+      "definition": "to deserve because of what one has done",
+      "synonyms": [
+        "merited",
+        "deserved",
+        "won"
+      ],
+      "de": "verdient"
+    },
+    "excludes": {
+      "lemma": "exclude",
+      "pos": "verb",
+      "definition": "to rule out",
+      "synonyms": [
+        "rules out",
+        "eliminates",
+        "bars"
+      ],
+      "de": "schließt aus"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "a manner or means",
+      "synonyms": [
+        "means",
+        "manner",
+        "route"
+      ],
+      "de": "die Art, der Weg"
+    },
+    "produced": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to bring about",
+      "synonyms": [
+        "created",
+        "achieved",
+        "brought about"
+      ],
+      "de": "erzeugt, zustande gebracht"
+    },
+    "view": {
+      "lemma": "view",
+      "pos": "noun",
+      "definition": "an opinion",
+      "synonyms": [
+        "opinion",
+        "position",
+        "belief"
+      ],
+      "de": "die Ansicht"
+    },
+    "adding": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to say something more",
+      "synonyms": [
+        "further remarking",
+        "going on to say",
+        "appending"
+      ],
+      "de": "hinzufügend"
+    },
+    "outsiders": {
+      "lemma": "outsider",
+      "pos": "noun",
+      "definition": "a person not involved in the work",
+      "synonyms": [
+        "observers",
+        "bystanders",
+        "onlookers"
+      ],
+      "de": "der Außenstehende"
+    },
+    "unable": {
+      "lemma": "unable",
+      "pos": "adjective",
+      "definition": "not able",
+      "synonyms": [
+        "incapable",
+        "powerless",
+        "not in a position"
+      ],
+      "de": "unfähig, nicht in der Lage"
+    },
+    "judge": {
+      "lemma": "judge",
+      "pos": "verb",
+      "definition": "to assess",
+      "synonyms": [
+        "assess",
+        "evaluate",
+        "gauge"
+      ],
+      "de": "beurteilen"
+    },
+    "accepting": {
+      "lemma": "accept",
+      "pos": "verb",
+      "definition": "agreeing that something is true",
+      "synonyms": [
+        "granting",
+        "admitting",
+        "acknowledging"
+      ],
+      "de": "anerkennend"
+    },
+    "judging": {
+      "lemma": "judge",
+      "pos": "verb",
+      "definition": "assessing",
+      "synonyms": [
+        "assessing",
+        "evaluating",
+        "weighing"
+      ],
+      "de": "beurteilen"
+    },
+    "sound": {
+      "lemma": "sound",
+      "pos": "adjective",
+      "definition": "reasonable and correct",
+      "synonyms": [
+        "valid",
+        "reasonable",
+        "solid"
+      ],
+      "de": "vernünftig, stichhaltig"
+    },
+    "principle": {
+      "lemma": "principle",
+      "pos": "noun",
+      "definition": "a basic idea (in \"in principle\": in theory)",
+      "synonyms": [
+        "theory",
+        "concept",
+        "fundamentals"
+      ],
+      "de": "das Prinzip"
+    },
+    "warn": {
+      "lemma": "warn",
+      "pos": "verb",
+      "definition": "to tell someone of a possible danger",
+      "synonyms": [
+        "caution",
+        "alert",
+        "advise"
+      ],
+      "de": "warnen"
+    },
+    "knowing": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "having information about",
+      "synonyms": [
+        "being aware of",
+        "having",
+        "understanding"
+      ],
+      "de": "kennen, wissen"
+    },
+    "leads": {
+      "lemma": "lead",
+      "pos": "verb",
+      "definition": "to cause someone to do something",
+      "synonyms": [
+        "causes",
+        "drives",
+        "prompts"
+      ],
+      "de": "verleitet, bringt dazu"
+    },
+    "tailor": {
+      "lemma": "tailor",
+      "pos": "verb",
+      "definition": "to adjust to fit a particular purpose",
+      "synonyms": [
+        "adapt",
+        "customize",
+        "fit"
+      ],
+      "de": "zuschneiden, anpassen"
+    },
+    "agreeing": {
+      "lemma": "agree",
+      "pos": "verb",
+      "definition": "having the same opinion",
+      "synonyms": [
+        "concurring",
+        "accepting",
+        "going along"
+      ],
+      "de": "zustimmend"
+    }
+  }
+}

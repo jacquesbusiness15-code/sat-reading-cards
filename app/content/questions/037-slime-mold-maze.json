@@ -1,0 +1,525 @@
+{
+  "id": "q-slime-mold-maze",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "Researchers have documented several surprising abilities in Physarum polycephalum, a brainless, single-celled slime mold: it can find the shortest route through a maze, a task once thought to require a nervous system; it can anticipate repeated changes in its surroundings, slowing its movement just before an expected cold, dry ______ it can link scattered food sources with networks as efficient as some rail systems designed by engineers."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "pulse, and",
+    "B": "pulse: and",
+    "C": "pulse and",
+    "D": "pulse; and"
+  },
+  "answer": "D",
+  "explanation": "This is a list of three items after a colon, and each item contains its own commas (\"a maze, a task ...\", \"surroundings, slowing ...\"). When list items contain commas, semicolons separate the items. The first two items are already divided by a semicolon, so the last one must be introduced with \"; and\" too.",
+  "why": {
+    "A": "The strongest trap: a comma before \"and\" is normal in a simple list, but here the items contain commas, so a comma blurs where the second item ends. It also breaks the semicolon pattern set after \"system.\"",
+    "B": "A second colon inside the list is an error; the colon after \"slime mold\" already introduces the list, and a colon cannot separate list items.",
+    "C": "With no punctuation, the third item runs into the second and the series loses the separator the other items use."
+  },
+  "glossary": {
+    "researchers": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies a subject to discover new facts",
+      "synonyms": [
+        "scientists",
+        "investigators",
+        "scholars"
+      ],
+      "de": "der Forscher, die Forscherin"
+    },
+    "documented": {
+      "lemma": "document",
+      "pos": "verb",
+      "definition": "to record something in detail",
+      "synonyms": [
+        "recorded",
+        "described",
+        "reported"
+      ],
+      "de": "dokumentieren"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "surprising": {
+      "lemma": "surprising",
+      "pos": "adjective",
+      "definition": "unexpected",
+      "synonyms": [
+        "unexpected",
+        "astonishing",
+        "remarkable"
+      ],
+      "de": "überraschend"
+    },
+    "abilities": {
+      "lemma": "ability",
+      "pos": "noun",
+      "definition": "the power or skill to do something",
+      "synonyms": [
+        "capacities",
+        "skills",
+        "talents"
+      ],
+      "de": "die Fähigkeit"
+    },
+    "physarum": {
+      "lemma": "Physarum",
+      "pos": "proper noun",
+      "definition": "a genus of slime molds; first part of the scientific name Physarum polycephalum",
+      "synonyms": [],
+      "de": "Physarum (Schleimpilzgattung)"
+    },
+    "polycephalum": {
+      "lemma": "polycephalum",
+      "pos": "proper noun",
+      "definition": "second part of the scientific name Physarum polycephalum, a common slime mold",
+      "synonyms": [],
+      "de": "polycephalum (Artname eines Schleimpilzes)"
+    },
+    "brainless": {
+      "lemma": "brainless",
+      "pos": "adjective",
+      "definition": "having no brain",
+      "synonyms": [
+        "without a brain",
+        "lacking a brain"
+      ],
+      "de": "hirnlos, ohne Gehirn"
+    },
+    "single-celled": {
+      "lemma": "single-celled",
+      "pos": "adjective",
+      "definition": "made up of only one cell",
+      "synonyms": [
+        "unicellular",
+        "one-celled"
+      ],
+      "de": "einzellig"
+    },
+    "slime": {
+      "lemma": "slime",
+      "pos": "noun",
+      "definition": "a soft, sticky substance; 'slime mold' is a simple organism that creeps over decaying matter",
+      "synonyms": [
+        "ooze",
+        "goo"
+      ],
+      "de": "der Schleim"
+    },
+    "mold": {
+      "lemma": "mold",
+      "pos": "noun",
+      "definition": "a simple organism that grows on decaying matter ('slime mold')",
+      "synonyms": [
+        "fungus",
+        "mildew"
+      ],
+      "de": "der Schimmel, der Pilz (Schleimpilz)"
+    },
+    "find": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover by searching",
+      "synonyms": [
+        "locate",
+        "discover",
+        "identify"
+      ],
+      "de": "finden"
+    },
+    "shortest": {
+      "lemma": "short",
+      "pos": "adjective",
+      "definition": "small in length (shortest = least long)",
+      "synonyms": [
+        "briefest",
+        "most direct",
+        "quickest"
+      ],
+      "de": "kurz (kürzeste)"
+    },
+    "route": {
+      "lemma": "route",
+      "pos": "noun",
+      "definition": "a way from one place to another",
+      "synonyms": [
+        "path",
+        "way",
+        "course"
+      ],
+      "de": "die Route, der Weg"
+    },
+    "maze": {
+      "lemma": "maze",
+      "pos": "noun",
+      "definition": "a complicated network of paths in which it is hard to find the way",
+      "synonyms": [
+        "labyrinth",
+        "network"
+      ],
+      "de": "das Labyrinth"
+    },
+    "task": {
+      "lemma": "task",
+      "pos": "noun",
+      "definition": "a piece of work to be done",
+      "synonyms": [
+        "job",
+        "assignment",
+        "challenge"
+      ],
+      "de": "die Aufgabe"
+    },
+    "thought": {
+      "lemma": "think",
+      "pos": "verb",
+      "definition": "to believe ('once thought' = formerly believed)",
+      "synonyms": [
+        "believed",
+        "considered",
+        "assumed"
+      ],
+      "de": "denken, halten für"
+    },
+    "require": {
+      "lemma": "require",
+      "pos": "verb",
+      "definition": "to need",
+      "synonyms": [
+        "need",
+        "demand",
+        "call for"
+      ],
+      "de": "erfordern"
+    },
+    "nervous": {
+      "lemma": "nervous",
+      "pos": "adjective",
+      "definition": "relating to the nerves ('nervous system' = brain, spinal cord and nerves)",
+      "synonyms": [
+        "neural",
+        "neurological"
+      ],
+      "de": "Nerven-"
+    },
+    "system": {
+      "lemma": "system",
+      "pos": "noun",
+      "definition": "a set of connected parts that work together",
+      "synonyms": [
+        "network",
+        "structure",
+        "arrangement"
+      ],
+      "de": "das System"
+    },
+    "anticipate": {
+      "lemma": "anticipate",
+      "pos": "verb",
+      "definition": "to expect something and act before it happens",
+      "synonyms": [
+        "foresee",
+        "expect",
+        "predict"
+      ],
+      "de": "vorhersehen, vorwegnehmen"
+    },
+    "repeated": {
+      "lemma": "repeated",
+      "pos": "adjective",
+      "definition": "happening again and again",
+      "synonyms": [
+        "recurring",
+        "periodic",
+        "regular"
+      ],
+      "de": "wiederholt, wiederkehrend"
+    },
+    "changes": {
+      "lemma": "change",
+      "pos": "verb",
+      "definition": "to become different",
+      "synonyms": [
+        "alters",
+        "shifts",
+        "varies"
+      ],
+      "de": "sich ändern"
+    },
+    "surroundings": {
+      "lemma": "surroundings",
+      "pos": "noun",
+      "definition": "the conditions and things around a living thing",
+      "synonyms": [
+        "environment",
+        "setting",
+        "habitat"
+      ],
+      "de": "die Umgebung"
+    },
+    "slowing": {
+      "lemma": "slow",
+      "pos": "verb",
+      "definition": "to make or become slower",
+      "synonyms": [
+        "reducing",
+        "decelerating",
+        "easing"
+      ],
+      "de": "verlangsamen"
+    },
+    "movement": {
+      "lemma": "movement",
+      "pos": "noun",
+      "definition": "the act of moving",
+      "synonyms": [
+        "motion",
+        "progress",
+        "travel"
+      ],
+      "de": "die Bewegung"
+    },
+    "expected": {
+      "lemma": "expected",
+      "pos": "adjective",
+      "definition": "thought likely to happen",
+      "synonyms": [
+        "anticipated",
+        "predicted",
+        "awaited"
+      ],
+      "de": "erwartet"
+    },
+    "cold": {
+      "lemma": "cold",
+      "pos": "adjective",
+      "definition": "having a low temperature",
+      "synonyms": [
+        "chilly",
+        "cool",
+        "frosty"
+      ],
+      "de": "kalt"
+    },
+    "dry": {
+      "lemma": "dry",
+      "pos": "adjective",
+      "definition": "without water or moisture",
+      "synonyms": [
+        "arid",
+        "parched",
+        "dehydrated"
+      ],
+      "de": "trocken"
+    },
+    "link": {
+      "lemma": "link",
+      "pos": "verb",
+      "definition": "to connect",
+      "synonyms": [
+        "connect",
+        "join",
+        "tie"
+      ],
+      "de": "verbinden"
+    },
+    "scattered": {
+      "lemma": "scattered",
+      "pos": "adjective",
+      "definition": "spread far apart",
+      "synonyms": [
+        "dispersed",
+        "spread out",
+        "sparse"
+      ],
+      "de": "verstreut"
+    },
+    "food": {
+      "lemma": "food",
+      "pos": "noun",
+      "definition": "something that living things eat",
+      "synonyms": [
+        "nourishment",
+        "nutrition",
+        "fare"
+      ],
+      "de": "die Nahrung"
+    },
+    "sources": {
+      "lemma": "source",
+      "pos": "noun",
+      "definition": "a place or thing something comes from",
+      "synonyms": [
+        "origins",
+        "suppliers",
+        "roots"
+      ],
+      "de": "die Quelle, der Ursprung"
+    },
+    "networks": {
+      "lemma": "network",
+      "pos": "noun",
+      "definition": "a system of connected lines or paths",
+      "synonyms": [
+        "webs",
+        "grids",
+        "systems"
+      ],
+      "de": "das Netzwerk"
+    },
+    "efficient": {
+      "lemma": "efficient",
+      "pos": "adjective",
+      "definition": "working well without waste",
+      "synonyms": [
+        "economical",
+        "effective",
+        "streamlined"
+      ],
+      "de": "effizient"
+    },
+    "rail": {
+      "lemma": "rail",
+      "pos": "noun",
+      "definition": "railway; used before a noun ('rail system')",
+      "synonyms": [
+        "railway",
+        "railroad",
+        "train"
+      ],
+      "de": "die Bahn, Bahn-"
+    },
+    "systems": {
+      "lemma": "system",
+      "pos": "noun",
+      "definition": "a set of connected parts that work together",
+      "synonyms": [
+        "networks",
+        "structures",
+        "arrangements"
+      ],
+      "de": "das System"
+    },
+    "designed": {
+      "lemma": "design",
+      "pos": "verb",
+      "definition": "to plan and make something",
+      "synonyms": [
+        "planned",
+        "devised",
+        "created"
+      ],
+      "de": "entwerfen, planen"
+    },
+    "engineers": {
+      "lemma": "engineer",
+      "pos": "noun",
+      "definition": "a person who designs machines, roads or other structures",
+      "synonyms": [
+        "designers",
+        "planners",
+        "technicians"
+      ],
+      "de": "der Ingenieur, die Ingenieurin"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "complies",
+        "follows",
+        "agrees"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule of how something is done, such as in grammar",
+      "synonyms": [
+        "rules",
+        "norms",
+        "standards"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct ('Standard English' = the formal, correct form of English)",
+      "synonyms": [
+        "formal",
+        "accepted",
+        "conventional"
+      ],
+      "de": "Standard-, Hochsprache"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "das Englisch"
+    },
+    "pulse": {
+      "lemma": "pulse",
+      "pos": "noun",
+      "definition": "a short burst or spell of something",
+      "synonyms": [
+        "burst",
+        "spell",
+        "surge"
+      ],
+      "de": "der Impuls, der Stoß"
+    }
+  }
+}

@@ -1,0 +1,711 @@
+{
+  "id": "q-gibbon-duet-audience",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "Most mornings, a mated pair of gibbons performs a duet, an interlocking song in which each partner's phrases answer the other's, and primatologists long assumed that the singing worked chiefly on the singers themselves, much as grooming does among other primates. Recordings made by primatologist Lena Okoro in Thailand's Khao Yai forest complicate that view. A pair's coordination did not improve with its years together, as the older account predicts; instead, it sharpened in the days after Okoro broadcast a neighboring pair's song from a hidden speaker and slackened once the broadcasts stopped. The duet, she concludes, may do less to ______ the bond between partners than to display it to listeners beyond the pair."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "veil",
+    "B": "herald",
+    "C": "knit",
+    "D": "gauge"
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "The blank names the job the older account gave the duet, which Okoro's results call into doubt. That account said the singing \"worked chiefly on the singers themselves, much as grooming does,\" and grooming is what keeps a partnership close, so it predicted that coordination would grow \"with its years together.\" \"Knit,\" in its sense of joining closely, names that inward, bond-building job, and it contrasts with displaying the bond \"to listeners beyond the pair.\" To answer, the student has to tie the final sentence back to the grooming comparison in the first one.",
+  "why": {
+    "A": "The strongest trap on a quick read, because \"veil\" seems to set up a neat opposite to \"display.\" But no one claimed the duet hides the bond. The older view was that it worked on the partners themselves, like grooming, so the contrast is between strengthening the bond and showing it off, not between hiding it and showing it.",
+    "B": "\"Herald\" means announce, which is close to what the text says the duet actually does: display the bond to outsiders. Placed in the blank, it makes the two halves of the \"less to … than to\" contrast say almost the same thing.",
+    "D": "\"Gauge\" (measure) seems to fit because the study checked whether coordination tracked a pair's years together. But that test was a prediction of the older bonding account, not an account in which the duet measures the bond. Nothing in the text says the singing serves as a measurement for anyone."
+  },
+  "glossary": {
+    "mornings": {
+      "lemma": "morning",
+      "pos": "noun",
+      "definition": "the early part of the day",
+      "synonyms": [
+        "daybreaks",
+        "forenoons",
+        "dawns"
+      ],
+      "de": "der Morgen"
+    },
+    "mated": {
+      "lemma": "mated",
+      "pos": "adjective",
+      "definition": "joined as a breeding pair",
+      "synonyms": [
+        "paired",
+        "partnered",
+        "coupled"
+      ],
+      "de": "verpaart"
+    },
+    "pair": {
+      "lemma": "pair",
+      "pos": "noun",
+      "definition": "two animals that live and breed together",
+      "synonyms": [
+        "couple",
+        "twosome",
+        "duo"
+      ],
+      "de": "das Paar"
+    },
+    "gibbons": {
+      "lemma": "gibbon",
+      "pos": "noun",
+      "definition": "small, long-armed apes of Southeast Asian forests that swing through trees",
+      "synonyms": [
+        "lesser apes",
+        "apes",
+        "primates"
+      ],
+      "de": "der Gibbon"
+    },
+    "performs": {
+      "lemma": "perform",
+      "pos": "verb",
+      "definition": "carries out or sings for others to hear",
+      "synonyms": [
+        "sings",
+        "executes",
+        "presents"
+      ],
+      "de": "aufführen, vortragen"
+    },
+    "duet": {
+      "lemma": "duet",
+      "pos": "noun",
+      "definition": "a song performed by two singers together",
+      "synonyms": [
+        "two-part song",
+        "duo",
+        "joint song"
+      ],
+      "de": "das Duett"
+    },
+    "interlocking": {
+      "lemma": "interlocking",
+      "pos": "adjective",
+      "definition": "fitting closely together, each part filling the gaps of the other",
+      "synonyms": [
+        "meshing",
+        "interwoven",
+        "dovetailing"
+      ],
+      "de": "ineinandergreifend"
+    },
+    "song": {
+      "lemma": "song",
+      "pos": "noun",
+      "definition": "a series of musical sounds made by an animal",
+      "synonyms": [
+        "call",
+        "chorus",
+        "melody"
+      ],
+      "de": "der Gesang, das Lied"
+    },
+    "partner": {
+      "lemma": "partner",
+      "pos": "noun",
+      "definition": "one of the two members of a mated pair",
+      "synonyms": [
+        "mate",
+        "companion",
+        "consort"
+      ],
+      "de": "der Partner, die Partnerin"
+    },
+    "phrases": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "short units of a song, like sentences in music",
+      "synonyms": [
+        "passages",
+        "strains",
+        "segments"
+      ],
+      "de": "die Phrase"
+    },
+    "answer": {
+      "lemma": "answer",
+      "pos": "verb",
+      "definition": "respond to, coming right after as a reply",
+      "synonyms": [
+        "respond to",
+        "reply to",
+        "echo"
+      ],
+      "de": "antworten auf, erwidern"
+    },
+    "primatologists": {
+      "lemma": "primatologist",
+      "pos": "noun",
+      "definition": "scientists who study apes, monkeys and other primates",
+      "synonyms": [
+        "primate researchers",
+        "zoologists",
+        "ethologists"
+      ],
+      "de": "der Primatologe, die Primatologin"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "lengthily",
+        "for ages",
+        "extensively"
+      ],
+      "de": "lange"
+    },
+    "assumed": {
+      "lemma": "assume",
+      "pos": "verb",
+      "definition": "believed without proof",
+      "synonyms": [
+        "supposed",
+        "presumed",
+        "took for granted"
+      ],
+      "de": "angenommen"
+    },
+    "singing": {
+      "lemma": "singing",
+      "pos": "noun",
+      "definition": "the act of producing songs",
+      "synonyms": [
+        "song",
+        "vocalizing",
+        "chanting"
+      ],
+      "de": "das Singen"
+    },
+    "worked": {
+      "lemma": "work",
+      "pos": "verb",
+      "definition": "had an effect",
+      "synonyms": [
+        "acted",
+        "operated",
+        "functioned"
+      ],
+      "de": "wirkte"
+    },
+    "chiefly": {
+      "lemma": "chiefly",
+      "pos": "adverb",
+      "definition": "mainly, above all",
+      "synonyms": [
+        "mainly",
+        "mostly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "singers": {
+      "lemma": "singer",
+      "pos": "noun",
+      "definition": "those who sing; here, the two gibbons",
+      "synonyms": [
+        "vocalists",
+        "performers",
+        "songsters"
+      ],
+      "de": "der Sänger, die Sängerin"
+    },
+    "grooming": {
+      "lemma": "grooming",
+      "pos": "noun",
+      "definition": "cleaning and picking through another animal's fur, a social habit of primates",
+      "synonyms": [
+        "preening",
+        "fur-cleaning",
+        "allogrooming"
+      ],
+      "de": "die Fellpflege, das Grooming"
+    },
+    "primates": {
+      "lemma": "primate",
+      "pos": "noun",
+      "definition": "the group of mammals that includes monkeys, apes and humans",
+      "synonyms": [
+        "simians",
+        "apes",
+        "monkeys"
+      ],
+      "de": "der Primat"
+    },
+    "recordings": {
+      "lemma": "recording",
+      "pos": "noun",
+      "definition": "sounds captured with equipment so they can be studied later",
+      "synonyms": [
+        "tapes",
+        "audio files",
+        "records"
+      ],
+      "de": "die Aufnahme"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "produced",
+      "synonyms": [
+        "produced",
+        "created",
+        "captured"
+      ],
+      "de": "gemacht, angefertigt"
+    },
+    "primatologist": {
+      "lemma": "primatologist",
+      "pos": "noun",
+      "definition": "a scientist who studies apes, monkeys and other primates",
+      "synonyms": [
+        "primate researcher",
+        "zoologist",
+        "ethologist"
+      ],
+      "de": "der Primatologe, die Primatologin"
+    },
+    "lena": {
+      "lemma": "Lena Okoro",
+      "pos": "proper noun",
+      "definition": "first name of the invented primatologist Lena Okoro",
+      "synonyms": [],
+      "de": "Lena (Vorname)"
+    },
+    "okoro": {
+      "lemma": "Okoro",
+      "pos": "proper noun",
+      "definition": "Lena Okoro, an invented primatologist who recorded gibbons",
+      "synonyms": [],
+      "de": "Okoro (Nachname)"
+    },
+    "thailand": {
+      "lemma": "Thailand",
+      "pos": "proper noun",
+      "definition": "a country in Southeast Asia",
+      "synonyms": [],
+      "de": "Thailand"
+    },
+    "khao": {
+      "lemma": "Khao Yai",
+      "pos": "proper noun",
+      "definition": "first part of the name Khao Yai, a national park and forest in Thailand",
+      "synonyms": [],
+      "de": "Khao Yai"
+    },
+    "yai": {
+      "lemma": "Khao Yai",
+      "pos": "proper noun",
+      "definition": "second part of the name Khao Yai, a national park and forest in Thailand",
+      "synonyms": [],
+      "de": "Khao Yai"
+    },
+    "forest": {
+      "lemma": "forest",
+      "pos": "noun",
+      "definition": "a large area covered with trees",
+      "synonyms": [
+        "woodland",
+        "woods",
+        "jungle"
+      ],
+      "de": "der Wald"
+    },
+    "complicate": {
+      "lemma": "complicate",
+      "pos": "verb",
+      "definition": "make less simple or less certain",
+      "synonyms": [
+        "muddy",
+        "confuse",
+        "unsettle"
+      ],
+      "de": "verkomplizieren, in Frage stellen"
+    },
+    "view": {
+      "lemma": "view",
+      "pos": "noun",
+      "definition": "an opinion or way of understanding something",
+      "synonyms": [
+        "opinion",
+        "account",
+        "position"
+      ],
+      "de": "die Ansicht"
+    },
+    "coordination": {
+      "lemma": "coordination",
+      "pos": "noun",
+      "definition": "how well two parts fit together in timing",
+      "synonyms": [
+        "synchrony",
+        "harmony",
+        "matching"
+      ],
+      "de": "die Abstimmung, die Koordination"
+    },
+    "improve": {
+      "lemma": "improve",
+      "pos": "verb",
+      "definition": "get better",
+      "synonyms": [
+        "get better",
+        "advance",
+        "progress"
+      ],
+      "de": "sich verbessern"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "periods of twelve months",
+      "synonyms": [
+        "twelvemonths",
+        "seasons",
+        "annums"
+      ],
+      "de": "das Jahr"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "definition": "with each other, as a pair",
+      "synonyms": [
+        "jointly",
+        "side by side",
+        "in company"
+      ],
+      "de": "zusammen"
+    },
+    "older": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "earlier and more established",
+      "synonyms": [
+        "earlier",
+        "previous",
+        "traditional"
+      ],
+      "de": "älter, früher"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "noun",
+      "definition": "an explanation of how something works",
+      "synonyms": [
+        "explanation",
+        "theory",
+        "interpretation"
+      ],
+      "de": "die Erklärung, die Darstellung"
+    },
+    "predicts": {
+      "lemma": "predict",
+      "pos": "verb",
+      "definition": "says in advance what will happen",
+      "synonyms": [
+        "forecasts",
+        "foretells",
+        "expects"
+      ],
+      "de": "vorhersagen"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative, in place of that",
+      "synonyms": [
+        "rather",
+        "alternatively",
+        "in its place"
+      ],
+      "de": "stattdessen"
+    },
+    "sharpened": {
+      "lemma": "sharpen",
+      "pos": "verb",
+      "definition": "became more exact and precise",
+      "synonyms": [
+        "tightened",
+        "improved",
+        "intensified"
+      ],
+      "de": "sich schärfen, präziser werden"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "periods of twenty-four hours",
+      "synonyms": [
+        "dates",
+        "times",
+        "periods"
+      ],
+      "de": "der Tag"
+    },
+    "broadcast": {
+      "lemma": "broadcast",
+      "pos": "verb",
+      "definition": "played aloud so that others could hear",
+      "synonyms": [
+        "played",
+        "transmitted",
+        "aired"
+      ],
+      "de": "abspielen, ausstrahlen"
+    },
+    "neighboring": {
+      "lemma": "neighboring",
+      "pos": "adjective",
+      "definition": "living close by",
+      "synonyms": [
+        "nearby",
+        "adjacent",
+        "adjoining"
+      ],
+      "de": "benachbart"
+    },
+    "hidden": {
+      "lemma": "hidden",
+      "pos": "adjective",
+      "definition": "placed out of sight",
+      "synonyms": [
+        "concealed",
+        "secret",
+        "unseen"
+      ],
+      "de": "versteckt"
+    },
+    "speaker": {
+      "lemma": "speaker",
+      "pos": "noun",
+      "definition": "a device that plays sound aloud",
+      "synonyms": [
+        "loudspeaker",
+        "amplifier",
+        "sound box"
+      ],
+      "de": "der Lautsprecher"
+    },
+    "slackened": {
+      "lemma": "slacken",
+      "pos": "verb",
+      "definition": "became looser and less exact",
+      "synonyms": [
+        "loosened",
+        "weakened",
+        "eased"
+      ],
+      "de": "nachlassen, erschlaffen"
+    },
+    "broadcasts": {
+      "lemma": "broadcast",
+      "pos": "noun",
+      "definition": "sounds played aloud for others to hear",
+      "synonyms": [
+        "playbacks",
+        "transmissions",
+        "airings"
+      ],
+      "de": "die Übertragung, die Wiedergabe"
+    },
+    "stopped": {
+      "lemma": "stop",
+      "pos": "verb",
+      "definition": "came to an end",
+      "synonyms": [
+        "ceased",
+        "ended",
+        "halted"
+      ],
+      "de": "aufhörten"
+    },
+    "concludes": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "decides after thinking about the evidence",
+      "synonyms": [
+        "infers",
+        "deduces",
+        "judges"
+      ],
+      "de": "schlussfolgern"
+    },
+    "bond": {
+      "lemma": "bond",
+      "pos": "noun",
+      "definition": "a close relationship that ties two individuals together",
+      "synonyms": [
+        "tie",
+        "attachment",
+        "connection"
+      ],
+      "de": "die Bindung"
+    },
+    "partners": {
+      "lemma": "partner",
+      "pos": "noun",
+      "definition": "the two members of a mated pair",
+      "synonyms": [
+        "mates",
+        "companions",
+        "consorts"
+      ],
+      "de": "der Partner, die Partnerin"
+    },
+    "display": {
+      "lemma": "display",
+      "pos": "verb",
+      "definition": "show openly to others",
+      "synonyms": [
+        "show",
+        "exhibit",
+        "parade"
+      ],
+      "de": "zur Schau stellen"
+    },
+    "listeners": {
+      "lemma": "listener",
+      "pos": "noun",
+      "definition": "those who hear a sound",
+      "synonyms": [
+        "hearers",
+        "audience",
+        "auditors"
+      ],
+      "de": "der Zuhörer, die Zuhörerin"
+    },
+    "veil": {
+      "lemma": "veil",
+      "pos": "verb",
+      "definition": "hide or cover up",
+      "synonyms": [
+        "conceal",
+        "mask",
+        "cloak"
+      ],
+      "de": "verschleiern"
+    },
+    "herald": {
+      "lemma": "herald",
+      "pos": "verb",
+      "definition": "announce publicly",
+      "synonyms": [
+        "announce",
+        "proclaim",
+        "trumpet"
+      ],
+      "de": "verkünden, ankündigen"
+    },
+    "knit": {
+      "lemma": "knit",
+      "pos": "verb",
+      "definition": "join closely together; strengthen",
+      "synonyms": [
+        "bind",
+        "unite",
+        "cement"
+      ],
+      "de": "fest verbinden, zusammenschweißen"
+    },
+    "gauge": {
+      "lemma": "gauge",
+      "pos": "verb",
+      "definition": "measure or judge the size or strength of",
+      "synonyms": [
+        "measure",
+        "assess",
+        "evaluate"
+      ],
+      "de": "messen, abschätzen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "fills in the missing part so that it is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigt"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "genau, präzise"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language",
+      "synonyms": [
+        "term",
+        "expression",
+        "vocable"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words that belong together",
+      "synonyms": [
+        "expression",
+        "wording",
+        "locution"
+      ],
+      "de": "der Ausdruck, die Wendung"
+    }
+  }
+}

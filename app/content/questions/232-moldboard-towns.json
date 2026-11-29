@@ -1,0 +1,768 @@
+{
+  "id": "q-moldboard-towns",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "For decades, economic historians have credited the heavy moldboard plow (a wheeled implement able to turn the dense clay soils of northern Europe) with much of the region's medieval urban growth, estimating that it accounts for roughly half of the rise in town populations after 1000 CE. Reexamining tax and parish records from the Low Countries, historian Anouk Verhaegen confirmed that districts with clay soils grew faster than sandy ones once the plow spread. The gap she measured, however, was roughly a fifth of the size the earlier estimates implied, and it disappeared altogether in districts without navigable rivers. Verhaegen's findings thus ______ the traditional claim."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "corroborate",
+    "B": "undercut",
+    "C": "temper",
+    "D": "supplant"
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "Verhaegen's results cut both ways. She \"confirmed\" that clay districts grew faster once the plow spread, so the plow's effect is real and the claim survives. But the gap was \"roughly a fifth\" of what the earlier estimates implied, and it vanished in districts without navigable rivers, so the claim as stated (roughly half of all town growth) is too strong. To temper a claim is to moderate it: keep its core while reducing how much it asserts. Only \"temper\" weighs the confirmation against the much smaller, conditional effect.",
+  "why": {
+    "A": "Takes only the first finding. Verhaegen confirmed the direction of the effect, but a gap a fifth the expected size does not corroborate (confirm) a claim that the plow explains roughly half of town growth.",
+    "B": "The strongest trap: the effect shrank and \"disappeared altogether\" in some districts. But to undercut a claim is to undermine its basis, and Verhaegen confirmed the basic link between clay soils, the plow and faster growth; she reduced the claim rather than knocking out its foundation.",
+    "D": "To supplant is to replace. Rivers appear as a condition under which the plow's effect shows up, not as a new explanation that takes the plow's place."
+  },
+  "glossary": {
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "generation"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "economic": {
+      "lemma": "economic",
+      "pos": "adjective",
+      "definition": "relating to trade, money and the economy",
+      "synonyms": [
+        "financial",
+        "commercial",
+        "fiscal"
+      ],
+      "de": "wirtschaftlich, Wirtschafts-"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "credited": {
+      "lemma": "credit",
+      "pos": "verb",
+      "definition": "to say that something is responsible for a result",
+      "synonyms": [
+        "attribute",
+        "ascribe",
+        "assign"
+      ],
+      "de": "zuschreiben"
+    },
+    "heavy": {
+      "lemma": "heavy",
+      "pos": "adjective",
+      "definition": "large, strong and weighty",
+      "synonyms": [
+        "weighty",
+        "massive",
+        "sturdy"
+      ],
+      "de": "schwer"
+    },
+    "moldboard": {
+      "lemma": "moldboard",
+      "pos": "noun",
+      "definition": "the curved blade of a plow that lifts and turns the soil",
+      "synonyms": [
+        "plow blade",
+        "mouldboard"
+      ],
+      "de": "das Streichblech"
+    },
+    "plow": {
+      "lemma": "plow",
+      "pos": "noun",
+      "definition": "a farm tool pulled by animals or a tractor to dig and turn soil",
+      "synonyms": [
+        "plough",
+        "tiller"
+      ],
+      "de": "der Pflug"
+    },
+    "wheeled": {
+      "lemma": "wheeled",
+      "pos": "adjective",
+      "definition": "having wheels",
+      "synonyms": [
+        "on wheels",
+        "wheel-mounted"
+      ],
+      "de": "mit Rädern, Räder-"
+    },
+    "implement": {
+      "lemma": "implement",
+      "pos": "noun",
+      "definition": "a tool, especially one used in farming",
+      "synonyms": [
+        "tool",
+        "device",
+        "instrument"
+      ],
+      "de": "das Gerät"
+    },
+    "able": {
+      "lemma": "able",
+      "pos": "adjective",
+      "definition": "having the power to do something",
+      "synonyms": [
+        "capable",
+        "fit",
+        "equipped"
+      ],
+      "de": "fähig, in der Lage"
+    },
+    "turn": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "to dig up soil and flip it over",
+      "synonyms": [
+        "plow",
+        "till",
+        "overturn"
+      ],
+      "de": "umpflügen, wenden"
+    },
+    "dense": {
+      "lemma": "dense",
+      "pos": "adjective",
+      "definition": "thick, with parts very close together",
+      "synonyms": [
+        "thick",
+        "lush",
+        "crowded"
+      ],
+      "de": "dicht"
+    },
+    "clay": {
+      "lemma": "clay",
+      "pos": "noun",
+      "definition": "soft earth that can be shaped when wet and hardens when dried",
+      "synonyms": [
+        "earth",
+        "mud",
+        "loam"
+      ],
+      "de": "der Ton, der Lehm"
+    },
+    "soils": {
+      "lemma": "soil",
+      "pos": "noun",
+      "definition": "the top layer of the earth in which plants grow",
+      "synonyms": [
+        "earth",
+        "ground",
+        "dirt"
+      ],
+      "de": "der Boden, die Erde"
+    },
+    "northern": {
+      "lemma": "northern",
+      "pos": "adjective",
+      "definition": "in or of the north",
+      "synonyms": [
+        "north",
+        "northerly",
+        "boreal"
+      ],
+      "de": "nördlich, Nord-"
+    },
+    "europe": {
+      "lemma": "Europe",
+      "pos": "proper noun",
+      "definition": "the continent west of Asia and north of Africa",
+      "synonyms": [],
+      "de": "Europa"
+    },
+    "region": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "an area of land",
+      "synonyms": [
+        "area",
+        "territory",
+        "zone"
+      ],
+      "de": "die Region"
+    },
+    "medieval": {
+      "lemma": "medieval",
+      "pos": "adjective",
+      "definition": "belonging to the Middle Ages, roughly 500 to 1500 CE",
+      "synonyms": [
+        "of the Middle Ages",
+        "feudal"
+      ],
+      "de": "mittelalterlich"
+    },
+    "urban": {
+      "lemma": "urban",
+      "pos": "adjective",
+      "definition": "living in or connected with towns and cities",
+      "synonyms": [
+        "city",
+        "town",
+        "metropolitan"
+      ],
+      "de": "städtisch"
+    },
+    "growth": {
+      "lemma": "growth",
+      "pos": "noun",
+      "definition": "an increase in size or amount",
+      "synonyms": [
+        "expansion",
+        "increase",
+        "development"
+      ],
+      "de": "das Wachstum"
+    },
+    "estimating": {
+      "lemma": "estimate",
+      "pos": "verb",
+      "definition": "to judge an amount roughly",
+      "synonyms": [
+        "calculate",
+        "reckon",
+        "gauge"
+      ],
+      "de": "schätzen"
+    },
+    "accounts": {
+      "lemma": "account",
+      "pos": "verb",
+      "definition": "to be the cause of (account for)",
+      "synonyms": [
+        "explain",
+        "cause",
+        "make up"
+      ],
+      "de": "erklären, ausmachen (account for)"
+    },
+    "half": {
+      "lemma": "half",
+      "pos": "noun",
+      "definition": "one of two equal parts",
+      "synonyms": [
+        "fifty percent",
+        "fraction"
+      ],
+      "de": "die Hälfte"
+    },
+    "rise": {
+      "lemma": "rise",
+      "pos": "noun",
+      "definition": "an increase",
+      "synonyms": [
+        "increase",
+        "growth",
+        "climb"
+      ],
+      "de": "der Anstieg"
+    },
+    "town": {
+      "lemma": "town",
+      "pos": "noun",
+      "definition": "a settlement larger than a village",
+      "synonyms": [
+        "municipality",
+        "city",
+        "borough"
+      ],
+      "de": "die Stadt"
+    },
+    "populations": {
+      "lemma": "population",
+      "pos": "noun",
+      "definition": "the number of people living in a place",
+      "synonyms": [
+        "inhabitants",
+        "residents",
+        "people"
+      ],
+      "de": "die Bevölkerung"
+    },
+    "ce": {
+      "lemma": "CE",
+      "pos": "abbreviation",
+      "definition": "of the Common Era; used for years counted from year 1",
+      "synonyms": [
+        "AD",
+        "anno Domini"
+      ],
+      "de": "n. Chr., u. Z. (unserer Zeitrechnung)"
+    },
+    "reexamining": {
+      "lemma": "reexamine",
+      "pos": "verb",
+      "definition": "to study something again",
+      "synonyms": [
+        "revisit",
+        "review",
+        "reassess"
+      ],
+      "de": "erneut untersuchen"
+    },
+    "tax": {
+      "lemma": "tax",
+      "pos": "noun",
+      "definition": "money that people must pay to a government",
+      "synonyms": [
+        "levy",
+        "duty",
+        "tariff"
+      ],
+      "de": "die Steuer"
+    },
+    "parish": {
+      "lemma": "parish",
+      "pos": "noun",
+      "definition": "a church district; here used before a noun",
+      "synonyms": [
+        "church",
+        "congregation"
+      ],
+      "de": "die Pfarrei; Pfarr-"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "an accurate account that preserves information about something",
+      "synonyms": [
+        "account",
+        "document",
+        "register"
+      ],
+      "de": "die Aufzeichnung, das Dokument"
+    },
+    "low": {
+      "lemma": "Low",
+      "pos": "proper noun",
+      "definition": "part of the name Low Countries, the region of today's Belgium, the Netherlands and Luxembourg",
+      "synonyms": [],
+      "de": "Teil von „Low Countries“ (Niederlande, Benelux-Raum)"
+    },
+    "countries": {
+      "lemma": "Countries",
+      "pos": "proper noun",
+      "definition": "part of the name Low Countries",
+      "synonyms": [],
+      "de": "Teil von „Low Countries“ (Niederlande, Benelux-Raum)"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "anouk": {
+      "lemma": "Anouk",
+      "pos": "proper noun",
+      "definition": "first name of the historian in the text",
+      "synonyms": [],
+      "de": "Anouk (Vorname)"
+    },
+    "verhaegen": {
+      "lemma": "Verhaegen",
+      "pos": "proper noun",
+      "definition": "family name of the historian in the text",
+      "synonyms": [],
+      "de": "Verhaegen (Nachname)"
+    },
+    "confirmed": {
+      "lemma": "confirm",
+      "pos": "verb",
+      "definition": "to show that something is true",
+      "synonyms": [
+        "verified",
+        "corroborated",
+        "supported"
+      ],
+      "de": "bestätigen"
+    },
+    "districts": {
+      "lemma": "district",
+      "pos": "noun",
+      "definition": "an area of a country with its own administration",
+      "synonyms": [
+        "area",
+        "region",
+        "territory"
+      ],
+      "de": "der Bezirk"
+    },
+    "grew": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to become larger in size or population",
+      "synonyms": [
+        "expand",
+        "increase",
+        "develop"
+      ],
+      "de": "wachsen"
+    },
+    "faster": {
+      "lemma": "fast",
+      "pos": "adverb",
+      "definition": "quickly (faster = more quickly)",
+      "synonyms": [
+        "quickly",
+        "rapidly",
+        "swiftly"
+      ],
+      "de": "schnell (schneller)"
+    },
+    "sandy": {
+      "lemma": "sandy",
+      "pos": "adjective",
+      "definition": "made mostly of sand",
+      "synonyms": [
+        "gritty",
+        "sand-rich",
+        "loose"
+      ],
+      "de": "sandig"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used instead of repeating a noun (sandy ones = sandy districts)",
+      "synonyms": [
+        "those",
+        "such"
+      ],
+      "de": "einer, eine (statt Wiederholung)"
+    },
+    "spread": {
+      "lemma": "spread",
+      "pos": "verb",
+      "definition": "to come into use in more and more places",
+      "synonyms": [
+        "extend",
+        "diffuse",
+        "catch on"
+      ],
+      "de": "sich ausbreiten"
+    },
+    "gap": {
+      "lemma": "gap",
+      "pos": "noun",
+      "definition": "a large difference between two amounts",
+      "synonyms": [
+        "difference",
+        "disparity",
+        "divide"
+      ],
+      "de": "die Lücke, der Unterschied"
+    },
+    "measured": {
+      "lemma": "measure",
+      "pos": "verb",
+      "definition": "to find the exact size or amount of something",
+      "synonyms": [
+        "calculated",
+        "quantified",
+        "assessed"
+      ],
+      "de": "messen"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a contrasting statement",
+      "synonyms": [
+        "but",
+        "nevertheless",
+        "yet"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "approximately",
+      "synonyms": [
+        "about",
+        "approximately",
+        "around"
+      ],
+      "de": "ungefähr, etwa"
+    },
+    "fifth": {
+      "lemma": "fifth",
+      "pos": "noun",
+      "definition": "one of five equal parts",
+      "synonyms": [
+        "one-fifth",
+        "20 percent"
+      ],
+      "de": "das Fünftel"
+    },
+    "size": {
+      "lemma": "size",
+      "pos": "noun",
+      "definition": "how big something is",
+      "synonyms": [
+        "area",
+        "dimensions",
+        "extent"
+      ],
+      "de": "die Größe"
+    },
+    "earlier": {
+      "lemma": "earlier",
+      "pos": "adjective",
+      "definition": "happening before something else",
+      "synonyms": [
+        "previous",
+        "prior",
+        "former"
+      ],
+      "de": "früher"
+    },
+    "estimates": {
+      "lemma": "estimate",
+      "pos": "noun",
+      "definition": "a careful guess about an amount",
+      "synonyms": [
+        "calculations",
+        "approximations",
+        "assessments"
+      ],
+      "de": "die Schätzung"
+    },
+    "implied": {
+      "lemma": "imply",
+      "pos": "verb",
+      "definition": "to suggest or point to something without stating it",
+      "synonyms": [
+        "suggest",
+        "indicate",
+        "entail"
+      ],
+      "de": "implizieren, nahelegen"
+    },
+    "disappeared": {
+      "lemma": "disappear",
+      "pos": "verb",
+      "definition": "to stop existing or being noticeable",
+      "synonyms": [
+        "vanish",
+        "fade",
+        "go away"
+      ],
+      "de": "verschwinden"
+    },
+    "altogether": {
+      "lemma": "altogether",
+      "pos": "adverb",
+      "definition": "completely",
+      "synonyms": [
+        "entirely",
+        "completely",
+        "wholly"
+      ],
+      "de": "völlig, ganz"
+    },
+    "navigable": {
+      "lemma": "navigable",
+      "pos": "adjective",
+      "definition": "wide and deep enough for boats to travel on",
+      "synonyms": [
+        "passable",
+        "sailable",
+        "open to shipping"
+      ],
+      "de": "schiffbar"
+    },
+    "rivers": {
+      "lemma": "river",
+      "pos": "noun",
+      "definition": "a large natural stream of water flowing to the sea",
+      "synonyms": [
+        "streams",
+        "waterways",
+        "watercourses"
+      ],
+      "de": "der Fluss"
+    },
+    "findings": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "result",
+        "discovery",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "traditional": {
+      "lemma": "traditional",
+      "pos": "adjective",
+      "definition": "long held and widely accepted",
+      "synonyms": [
+        "long-standing",
+        "conventional",
+        "established"
+      ],
+      "de": "herkömmlich, traditionell"
+    },
+    "claim": {
+      "lemma": "claim",
+      "pos": "noun",
+      "definition": "a statement that something is true",
+      "synonyms": [
+        "assertion",
+        "contention",
+        "argument"
+      ],
+      "de": "die Behauptung"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate in meaning",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "präzise, genau"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language that has a meaning",
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words that express one idea",
+      "synonyms": [
+        "expression",
+        "wording",
+        "term"
+      ],
+      "de": "die Wendung, der Ausdruck"
+    },
+    "temper": {
+      "lemma": "temper",
+      "pos": "verb",
+      "definition": "to make something milder, weaker or less extreme",
+      "synonyms": [
+        "moderate",
+        "soften",
+        "tone down",
+        "qualify"
+      ],
+      "de": "mäßigen, abschwächen"
+    },
+    "supplant": {
+      "lemma": "supplant",
+      "pos": "verb",
+      "definition": "to take the place of something",
+      "synonyms": [
+        "replace",
+        "supersede",
+        "displace"
+      ],
+      "de": "ersetzen, verdrängen"
+    },
+    "corroborate": {
+      "lemma": "corroborate",
+      "pos": "verb",
+      "definition": "to confirm a claim with new evidence",
+      "synonyms": [
+        "confirm",
+        "support",
+        "bear out",
+        "substantiate"
+      ],
+      "de": "bestätigen, untermauern"
+    },
+    "undercut": {
+      "lemma": "undercut",
+      "pos": "verb",
+      "definition": "to weaken something by undermining its basis",
+      "synonyms": [
+        "undermine",
+        "weaken",
+        "subvert"
+      ],
+      "de": "untergraben, unterminieren"
+    }
+  }
+}

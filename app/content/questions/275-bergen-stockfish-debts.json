@@ -1,0 +1,1000 @@
+{
+  "id": "q-bergen-stockfish-debts",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "From about 1300, nearly all the stockfish (cod dried on open racks in northern Norway) that reached European markets passed through Bergen, where German merchants of the Hanseatic League traded grain for it. Because most fishing households ended each season owing their merchant for grain advanced on credit, historians have often described the trade as a form of debt bondage that let the merchants dictate terms. Historian Liv Austgard, working through the merchants' surviving account books, confirms that such debts were nearly universal. Yet the same books show merchants seldom pressing for repayment, often forgiving part of a debt after a poor season, and giving indebted households the same rate of grain for fish as those that owed nothing; and merchants' letters to one another repeatedly complain of fishermen who, once their debts were settled, took their next catch to a rival. Austgard's findings thus suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "a merchant had reason to leave a household's debt partly unpaid, since a settled account could cost him that household's fish.",
+    "B": "indebted fishermen may have been receiving worse terms from their own merchant than his rivals would have offered them.",
+    "C": "earlier historians may have overestimated how many fishing households were in debt to the merchants at Bergen.",
+    "D": "rival merchants may have tried to lure fishermen away by offering to pay off what they owed to another merchant."
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "Two findings have to be combined. Merchants rarely collected debts and even forgave part of them, which makes little sense if debt was only a tool for squeezing fishermen. The merchants' letters supply the reason: a fisherman whose debt was settled was free to take his catch \"to a rival.\" A household that still owed stayed tied to its merchant, so a merchant gained by keeping some debt on the books. A draws this conclusion in new words.",
+  "why": {
+    "B": "The strongest trap. It fits the last sentence (why else would freed fishermen leave?), but the account books show indebted households got \"the same rate of grain for fish as those that owed nothing,\" so their own merchant was not giving them worse terms because of the debt; the text gives no rival's rates at all.",
+    "C": "Reverses what Austgard says about the debts. She challenges what the debts meant, not how common they were: she \"confirms that such debts were nearly universal.\"",
+    "D": "Plausible, and it would fit the competition the letters show, but nothing in the text says rivals paid off fishermen's debts; the letters mention only fishermen whose debts were already settled."
+  },
+  "glossary": {
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost; not quite",
+      "synonyms": [
+        "almost",
+        "practically",
+        "virtually"
+      ],
+      "de": "fast, beinahe"
+    },
+    "stockfish": {
+      "lemma": "stockfish",
+      "pos": "noun",
+      "definition": "cod or similar fish dried hard in the open air without salt",
+      "synonyms": [
+        "dried cod",
+        "dried fish"
+      ],
+      "de": "der Stockfisch"
+    },
+    "cod": {
+      "lemma": "cod",
+      "pos": "noun",
+      "definition": "a large sea fish of the North Atlantic, used for food",
+      "synonyms": [
+        "codfish",
+        "whitefish"
+      ],
+      "de": "der Kabeljau, der Dorsch"
+    },
+    "dried": {
+      "lemma": "dried",
+      "pos": "adjective",
+      "definition": "with the water removed, so preserved",
+      "synonyms": [
+        "dehydrated",
+        "desiccated",
+        "preserved"
+      ],
+      "de": "getrocknet"
+    },
+    "open": {
+      "lemma": "open",
+      "pos": "adjective",
+      "definition": "not enclosed or covered",
+      "synonyms": [
+        "uncovered",
+        "clear",
+        "unenclosed"
+      ],
+      "de": "offen, frei"
+    },
+    "racks": {
+      "lemma": "rack",
+      "pos": "noun",
+      "definition": "a frame on which things are hung, here to dry",
+      "synonyms": [
+        "frame",
+        "stand",
+        "drying rack"
+      ],
+      "de": "das Gestell"
+    },
+    "northern": {
+      "lemma": "northern",
+      "pos": "adjective",
+      "definition": "in or of the north",
+      "synonyms": [
+        "north",
+        "northerly",
+        "boreal"
+      ],
+      "de": "nördlich, Nord-"
+    },
+    "norway": {
+      "lemma": "Norway",
+      "pos": "proper noun",
+      "definition": "a country in northern Europe",
+      "synonyms": [],
+      "de": "Norwegen"
+    },
+    "reached": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at a place",
+      "synonyms": [
+        "arrived at",
+        "got to",
+        "came to"
+      ],
+      "de": "erreichen, gelangen zu"
+    },
+    "european": {
+      "lemma": "European",
+      "pos": "adjective",
+      "definition": "from or relating to Europe",
+      "synonyms": [
+        "Continental",
+        "Western"
+      ],
+      "de": "europäisch"
+    },
+    "markets": {
+      "lemma": "market",
+      "pos": "noun",
+      "definition": "a place where people meet to buy and sell goods",
+      "synonyms": [
+        "marketplaces",
+        "bazaars",
+        "fairs"
+      ],
+      "de": "der Markt"
+    },
+    "passed": {
+      "lemma": "pass",
+      "pos": "verb",
+      "definition": "to go across or through something",
+      "synonyms": [
+        "went",
+        "moved",
+        "traveled"
+      ],
+      "de": "gingen hindurch"
+    },
+    "bergen": {
+      "lemma": "Bergen",
+      "pos": "proper noun",
+      "definition": "a port city on the west coast of Norway",
+      "synonyms": [],
+      "de": "Bergen"
+    },
+    "german": {
+      "lemma": "German",
+      "pos": "adjective",
+      "definition": "from Germany",
+      "synonyms": [
+        "of Germany",
+        "Teutonic"
+      ],
+      "de": "deutsch"
+    },
+    "merchants": {
+      "lemma": "merchant",
+      "pos": "noun",
+      "definition": "a person who buys and sells goods as a business",
+      "synonyms": [
+        "trader",
+        "dealer",
+        "businessman"
+      ],
+      "de": "der Kaufmann, der Händler"
+    },
+    "hanseatic": {
+      "lemma": "Hanseatic",
+      "pos": "adjective",
+      "definition": "of the Hanseatic League, an alliance of German and Baltic trading towns",
+      "synonyms": [
+        "Hanse"
+      ],
+      "de": "hanseatisch, Hanse-"
+    },
+    "league": {
+      "lemma": "League",
+      "pos": "proper noun",
+      "definition": "part of the name Hanseatic League, an alliance of trading towns",
+      "synonyms": [],
+      "de": "der Bund (die Hanse)"
+    },
+    "traded": {
+      "lemma": "trade",
+      "pos": "verb",
+      "definition": "to give one thing in exchange for another",
+      "synonyms": [
+        "exchanged",
+        "bartered",
+        "swapped"
+      ],
+      "de": "tauschen, handeln"
+    },
+    "grain": {
+      "lemma": "grain",
+      "pos": "noun",
+      "definition": "the seeds of a cereal crop such as rice",
+      "synonyms": [
+        "cereal",
+        "seed",
+        "crop"
+      ],
+      "de": "das Korn, das Getreide"
+    },
+    "fishing": {
+      "lemma": "fishing",
+      "pos": "adjective",
+      "definition": "living by catching fish",
+      "synonyms": [
+        "fisher",
+        "seafaring",
+        "maritime"
+      ],
+      "de": "Fischer-"
+    },
+    "households": {
+      "lemma": "household",
+      "pos": "noun",
+      "definition": "the people who live together in one home; the home itself",
+      "synonyms": [
+        "family",
+        "home",
+        "dwelling"
+      ],
+      "de": "der Haushalt"
+    },
+    "ended": {
+      "lemma": "end",
+      "pos": "verb",
+      "definition": "to come to a finish",
+      "synonyms": [
+        "finished",
+        "stopped",
+        "concluded"
+      ],
+      "de": "enden"
+    },
+    "season": {
+      "lemma": "season",
+      "pos": "noun",
+      "definition": "a part of the year, such as the growing or breeding season",
+      "synonyms": [
+        "period",
+        "time",
+        "spell"
+      ],
+      "de": "die Jahreszeit, die Saison"
+    },
+    "owing": {
+      "lemma": "owe",
+      "pos": "verb",
+      "definition": "to have to pay money to someone",
+      "synonyms": [
+        "indebted to",
+        "in debt to",
+        "obliged to pay"
+      ],
+      "de": "schulden"
+    },
+    "merchant": {
+      "lemma": "merchant",
+      "pos": "noun",
+      "definition": "a person who buys and sells goods as a business",
+      "synonyms": [
+        "trader",
+        "dealer",
+        "businessman"
+      ],
+      "de": "der Kaufmann, der Händler"
+    },
+    "advanced": {
+      "lemma": "advance",
+      "pos": "verb",
+      "definition": "to supply something before it is paid for",
+      "synonyms": [
+        "lent",
+        "supplied",
+        "provided"
+      ],
+      "de": "vorstrecken, vorschießen"
+    },
+    "credit": {
+      "lemma": "credit",
+      "pos": "noun",
+      "definition": "an arrangement that lets a buyer receive goods now and pay later",
+      "synonyms": [
+        "loan",
+        "deferred payment",
+        "financing"
+      ],
+      "de": "der Kredit"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "described": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "characterize",
+        "present"
+      ],
+      "de": "beschreiben"
+    },
+    "trade": {
+      "lemma": "trade",
+      "pos": "noun",
+      "definition": "the buying and selling of goods",
+      "synonyms": [
+        "commerce",
+        "business",
+        "exchange"
+      ],
+      "de": "der Handel"
+    },
+    "form": {
+      "lemma": "form",
+      "pos": "noun",
+      "definition": "a kind or type of something",
+      "synonyms": [
+        "kind",
+        "type",
+        "variety"
+      ],
+      "de": "die Form, die Art"
+    },
+    "debt": {
+      "lemma": "debt",
+      "pos": "noun",
+      "definition": "money that is owed to someone",
+      "synonyms": [
+        "obligation",
+        "liability",
+        "arrears"
+      ],
+      "de": "die Schuld"
+    },
+    "bondage": {
+      "lemma": "bondage",
+      "pos": "noun",
+      "definition": "a state of being bound to serve someone, like a slave ('debt bondage' = being held by a debt one can never pay off)",
+      "synonyms": [
+        "servitude",
+        "subjection",
+        "slavery"
+      ],
+      "de": "die Knechtschaft, die Schuldknechtschaft"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "definition": "to allow",
+      "synonyms": [
+        "allow",
+        "permit"
+      ],
+      "de": "lassen"
+    },
+    "dictate": {
+      "lemma": "dictate",
+      "pos": "verb",
+      "definition": "to decide something with authority, without negotiation",
+      "synonyms": [
+        "impose",
+        "set",
+        "lay down"
+      ],
+      "de": "diktieren, vorschreiben"
+    },
+    "terms": {
+      "lemma": "term",
+      "pos": "noun",
+      "definition": "the conditions of an agreement or deal",
+      "synonyms": [
+        "conditions",
+        "provisions",
+        "stipulations"
+      ],
+      "de": "die Bedingungen, die Konditionen"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "liv": {
+      "lemma": "Liv",
+      "pos": "proper noun",
+      "definition": "first name of Liv Austgard, a historian in the text",
+      "synonyms": [],
+      "de": "Liv"
+    },
+    "austgard": {
+      "lemma": "Austgard",
+      "pos": "proper noun",
+      "definition": "surname of Liv Austgard, a historian in the text",
+      "synonyms": [],
+      "de": "Austgard"
+    },
+    "working": {
+      "lemma": "work",
+      "pos": "verb",
+      "definition": "'work through' = to study something carefully from beginning to end",
+      "synonyms": [
+        "going through",
+        "examining",
+        "studying"
+      ],
+      "de": "durcharbeiten"
+    },
+    "surviving": {
+      "lemma": "surviving",
+      "pos": "adjective",
+      "definition": "still existing today",
+      "synonyms": [
+        "remaining",
+        "extant",
+        "existing"
+      ],
+      "de": "erhalten, überliefert"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "noun",
+      "definition": "a record of money owed and paid ('account book' = a ledger)",
+      "synonyms": [
+        "ledger",
+        "record",
+        "statement"
+      ],
+      "de": "das Konto ('Rechnungsbuch')"
+    },
+    "books": {
+      "lemma": "book",
+      "pos": "noun",
+      "definition": "bound volumes of records",
+      "synonyms": [
+        "ledgers",
+        "volumes",
+        "registers"
+      ],
+      "de": "das Buch"
+    },
+    "confirms": {
+      "lemma": "confirm",
+      "pos": "verb",
+      "definition": "to show that something is true",
+      "synonyms": [
+        "verifies",
+        "supports",
+        "proves"
+      ],
+      "de": "bestätigen"
+    },
+    "debts": {
+      "lemma": "debt",
+      "pos": "noun",
+      "definition": "something owed to someone",
+      "synonyms": [
+        "obligation",
+        "liability",
+        "dues"
+      ],
+      "de": "die Schuld"
+    },
+    "universal": {
+      "lemma": "universal",
+      "pos": "adjective",
+      "definition": "applying to every case without exception",
+      "synonyms": [
+        "general",
+        "all-embracing",
+        "blanket"
+      ],
+      "de": "allgemeingültig, universell"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to make clear by evidence",
+      "synonyms": [
+        "reveal",
+        "record",
+        "demonstrate"
+      ],
+      "de": "zeigen"
+    },
+    "seldom": {
+      "lemma": "seldom",
+      "pos": "adverb",
+      "definition": "rarely",
+      "synonyms": [
+        "rarely",
+        "hardly ever",
+        "infrequently"
+      ],
+      "de": "selten"
+    },
+    "pressing": {
+      "lemma": "press",
+      "pos": "verb",
+      "definition": "to demand something firmly ('press for repayment')",
+      "synonyms": [
+        "pushing",
+        "insisting",
+        "demanding"
+      ],
+      "de": "drängen, bestehen auf"
+    },
+    "repayment": {
+      "lemma": "repayment",
+      "pos": "noun",
+      "definition": "the paying back of money owed",
+      "synonyms": [
+        "reimbursement",
+        "settlement",
+        "paying back"
+      ],
+      "de": "die Rückzahlung"
+    },
+    "forgiving": {
+      "lemma": "forgive",
+      "pos": "verb",
+      "definition": "to cancel a debt so that it no longer has to be paid",
+      "synonyms": [
+        "canceling",
+        "writing off",
+        "remitting"
+      ],
+      "de": "erlassen"
+    },
+    "part": {
+      "lemma": "part",
+      "pos": "noun",
+      "definition": "a portion of something; 'in part' means partly",
+      "synonyms": [
+        "portion",
+        "share",
+        "degree"
+      ],
+      "de": "der Teil; zum Teil"
+    },
+    "poor": {
+      "lemma": "poor",
+      "pos": "adjective",
+      "definition": "small or bad in amount or quality ('a poor season' = a season with a small catch)",
+      "synonyms": [
+        "bad",
+        "meager",
+        "lean"
+      ],
+      "de": "schlecht, mager"
+    },
+    "giving": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to hand something to someone",
+      "synonyms": [
+        "providing",
+        "granting",
+        "allowing"
+      ],
+      "de": "geben"
+    },
+    "indebted": {
+      "lemma": "indebted",
+      "pos": "adjective",
+      "definition": "owing money",
+      "synonyms": [
+        "in debt",
+        "owing",
+        "in arrears"
+      ],
+      "de": "verschuldet"
+    },
+    "rate": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "the amount of one thing given in exchange for another",
+      "synonyms": [
+        "price",
+        "ratio",
+        "terms"
+      ],
+      "de": "der Kurs, der Satz"
+    },
+    "fish": {
+      "lemma": "fish",
+      "pos": "noun",
+      "definition": "an animal that lives in water and breathes through gills",
+      "synonyms": [
+        "sea creature",
+        "finfish"
+      ],
+      "de": "der Fisch"
+    },
+    "owed": {
+      "lemma": "owe",
+      "pos": "verb",
+      "definition": "to be indebted to someone for something",
+      "synonyms": [
+        "was indebted",
+        "was due",
+        "was thanks to"
+      ],
+      "de": "verdankten"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "definition": "not anything",
+      "synonyms": [
+        "not anything",
+        "none",
+        "zero"
+      ],
+      "de": "nichts"
+    },
+    "letters": {
+      "lemma": "letter",
+      "pos": "noun",
+      "definition": "a written message sent to someone",
+      "synonyms": [
+        "correspondence",
+        "messages",
+        "epistles"
+      ],
+      "de": "der Brief"
+    },
+    "repeatedly": {
+      "lemma": "repeatedly",
+      "pos": "adverb",
+      "definition": "many times",
+      "synonyms": [
+        "again and again",
+        "often",
+        "frequently"
+      ],
+      "de": "wiederholt, immer wieder"
+    },
+    "complain": {
+      "lemma": "complain",
+      "pos": "verb",
+      "definition": "to say that one is unhappy about something",
+      "synonyms": [
+        "protest",
+        "grumble",
+        "object"
+      ],
+      "de": "sich beschweren"
+    },
+    "fishermen": {
+      "lemma": "fisherman",
+      "pos": "noun",
+      "definition": "a person who catches fish for a living",
+      "synonyms": [
+        "fisher",
+        "angler",
+        "trawlerman"
+      ],
+      "de": "der Fischer"
+    },
+    "settled": {
+      "lemma": "settle",
+      "pos": "verb",
+      "definition": "to pay what is owed",
+      "synonyms": [
+        "paid",
+        "cleared",
+        "discharged"
+      ],
+      "de": "begleichen"
+    },
+    "took": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to carry something to a place",
+      "synonyms": [
+        "brought",
+        "carried",
+        "delivered"
+      ],
+      "de": "bringen"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "definition": "coming immediately after",
+      "synonyms": [
+        "following",
+        "subsequent",
+        "succeeding"
+      ],
+      "de": "nächste(r)"
+    },
+    "catch": {
+      "lemma": "catch",
+      "pos": "noun",
+      "definition": "the fish caught on a trip or over a period",
+      "synonyms": [
+        "haul",
+        "take",
+        "harvest"
+      ],
+      "de": "der Fang"
+    },
+    "rival": {
+      "lemma": "rival",
+      "pos": "noun",
+      "definition": "a person or group competing with another",
+      "synonyms": [
+        "competitor",
+        "opponent",
+        "adversary"
+      ],
+      "de": "der Rivale, der Konkurrent"
+    },
+    "findings": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "result",
+        "discovery",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show or point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "reason": {
+      "lemma": "reason",
+      "pos": "noun",
+      "definition": "a cause that explains why something happened",
+      "synonyms": [
+        "cause",
+        "explanation",
+        "basis"
+      ],
+      "de": "der Grund"
+    },
+    "leave": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to let something stay where it is or as it is",
+      "synonyms": [
+        "abandon",
+        "let remain",
+        "drop"
+      ],
+      "de": "(übrig) lassen"
+    },
+    "household": {
+      "lemma": "household",
+      "pos": "noun",
+      "definition": "the people who live together in one home; used here before a noun",
+      "synonyms": [
+        "domestic",
+        "family",
+        "home"
+      ],
+      "de": "Haushalts-"
+    },
+    "partly": {
+      "lemma": "partly",
+      "pos": "adverb",
+      "definition": "to some extent, not completely",
+      "synonyms": [
+        "partially",
+        "in part",
+        "somewhat"
+      ],
+      "de": "teilweise"
+    },
+    "unpaid": {
+      "lemma": "unpaid",
+      "pos": "adjective",
+      "definition": "without being paid",
+      "synonyms": [
+        "voluntary",
+        "unsalaried",
+        "honorary"
+      ],
+      "de": "unbezahlt, ehrenamtlich"
+    },
+    "cost": {
+      "lemma": "cost",
+      "pos": "verb",
+      "definition": "to cause someone to lose something",
+      "synonyms": [
+        "lose",
+        "deprive of",
+        "rob of"
+      ],
+      "de": "kosten (verlieren lassen)"
+    },
+    "receiving": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to be given something",
+      "synonyms": [
+        "getting",
+        "obtaining",
+        "being given"
+      ],
+      "de": "erhalten"
+    },
+    "worse": {
+      "lemma": "bad",
+      "pos": "adjective",
+      "definition": "less good (worse = less favorable)",
+      "synonyms": [
+        "poorer",
+        "less favorable",
+        "harsher"
+      ],
+      "de": "schlechter"
+    },
+    "rivals": {
+      "lemma": "rival",
+      "pos": "noun",
+      "definition": "a person or business competing with another",
+      "synonyms": [
+        "competitor",
+        "challenger",
+        "opponent"
+      ],
+      "de": "der Konkurrent"
+    },
+    "offered": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to say that you are willing to give something",
+      "synonyms": [
+        "proposed",
+        "extended",
+        "promised"
+      ],
+      "de": "anbieten"
+    },
+    "earlier": {
+      "lemma": "earlier",
+      "pos": "adjective",
+      "definition": "happening before something else",
+      "synonyms": [
+        "previous",
+        "prior",
+        "former"
+      ],
+      "de": "früher"
+    },
+    "overestimated": {
+      "lemma": "overestimate",
+      "pos": "verb",
+      "definition": "to think an amount is larger than it really is",
+      "synonyms": [
+        "exaggerated",
+        "overstated",
+        "overrated"
+      ],
+      "de": "überschätzen"
+    },
+    "tried": {
+      "lemma": "try",
+      "pos": "verb",
+      "definition": "to make an attempt",
+      "synonyms": [
+        "attempted",
+        "sought",
+        "endeavored"
+      ],
+      "de": "versuchen"
+    },
+    "lure": {
+      "lemma": "lure",
+      "pos": "verb",
+      "definition": "to tempt someone to come with an offer",
+      "synonyms": [
+        "entice",
+        "tempt",
+        "draw"
+      ],
+      "de": "locken"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "definition": "at a distance from a place",
+      "synonyms": [
+        "distant",
+        "off",
+        "removed"
+      ],
+      "de": "entfernt, weg"
+    },
+    "offering": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to say that you are willing to do or give something",
+      "synonyms": [
+        "proposing",
+        "promising",
+        "volunteering"
+      ],
+      "de": "anbieten"
+    },
+    "pay": {
+      "lemma": "pay",
+      "pos": "verb",
+      "definition": "to give money for goods or services",
+      "synonyms": [
+        "spend",
+        "hand over",
+        "remit"
+      ],
+      "de": "bezahlen, zahlen"
+    }
+  }
+}

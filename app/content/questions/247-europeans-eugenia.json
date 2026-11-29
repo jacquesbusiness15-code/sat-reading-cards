@@ -1,0 +1,742 @@
+{
+  "id": "q-europeans-eugenia",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "The following text is from Henry James's 1878 novel The Europeans. The Baroness Eugenia Münster has come from Europe to visit her American cousins near Boston."
+    },
+    {
+      "text": "As I have had the honor of intimating, she had come four thousand miles to seek her fortune; and it is not to be supposed that after this great effort she could neglect any apparent aid to advancement. It is my misfortune that in attempting to describe in a short ______ the deportment of this remarkable woman I am obliged to express things rather brutally. I feel this to be the case, for instance, when I say that she had primarily detected such an aid to advancement in the person of Robert Acton, but that she had afterwards remembered that a prudent archer has always a second bowstring. Eugenia was a woman of finely-mingled motive, and her intentions were never sensibly gross."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "temper",
+    "B": "acquaintance",
+    "C": "notice",
+    "D": "compass"
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "The narrator apologizes for expressing things \"rather brutally,\" and his example is a blunt one-line summary: Eugenia picked Robert Acton as a help to advancement, then remembered that a careful archer keeps \"a second bowstring.\" The last sentence says the truth is subtler: her motives were \"finely-mingled.\" So the bluntness comes from squeezing a subtle character into a brief account. \"Compass\" here means scope or space, so \"in a short compass\" means within a brief description.",
+  "why": {
+    "A": "The strongest trap: a short temper would explain why someone speaks brutally. But the narrator is apologizing for his bluntness and goes on to defend Eugenia's \"finely-mingled motive\"; nothing suggests irritation. The bluntness comes from brevity.",
+    "B": "A short acquaintance would mean the narrator hardly knows Eugenia, yet he speaks with confidence about her inner motives (\"her intentions were never sensibly gross\"). His problem is how little space he has, not how little he knows.",
+    "C": "Short notice means little warning in advance. Nothing in the text concerns a lack of time to prepare; the difficulty is fitting her subtle motives into a few blunt phrases."
+  },
+  "glossary": {
+    "following": {
+      "lemma": "following",
+      "pos": "adjective",
+      "definition": "coming next in time",
+      "synonyms": [
+        "next",
+        "subsequent",
+        "succeeding"
+      ],
+      "de": "folgend, nachfolgend"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "novel": {
+      "lemma": "novel",
+      "pos": "noun",
+      "definition": "a long written story about imaginary people and events",
+      "synonyms": [
+        "fiction",
+        "story",
+        "narrative"
+      ],
+      "de": "der Roman"
+    },
+    "europe": {
+      "lemma": "Europe",
+      "pos": "proper noun",
+      "definition": "the continent west of Asia and north of Africa",
+      "synonyms": [],
+      "de": "Europa"
+    },
+    "visit": {
+      "lemma": "visit",
+      "pos": "verb",
+      "definition": "to go to a place for a short time",
+      "synonyms": [
+        "go to",
+        "attend",
+        "stop by"
+      ],
+      "de": "besuchen, aufsuchen"
+    },
+    "boston": {
+      "lemma": "Boston",
+      "pos": "proper noun",
+      "definition": "a city in Massachusetts, USA",
+      "synonyms": [],
+      "de": "Stadt in Massachusetts, USA"
+    },
+    "thousand": {
+      "lemma": "thousand",
+      "pos": "number",
+      "definition": "the number 1,000",
+      "synonyms": [
+        "1,000",
+        "ten hundred",
+        "millennium"
+      ],
+      "de": "tausend"
+    },
+    "miles": {
+      "lemma": "mile",
+      "pos": "noun",
+      "definition": "a distance of about 1.6 kilometers",
+      "synonyms": [
+        "1.6 km",
+        "stretch",
+        "distance"
+      ],
+      "de": "die Meile"
+    },
+    "fortune": {
+      "lemma": "fortune",
+      "pos": "noun",
+      "definition": "a large amount of money",
+      "synonyms": [
+        "wealth",
+        "riches",
+        "money"
+      ],
+      "de": "das Vermögen"
+    },
+    "supposed": {
+      "lemma": "suppose",
+      "pos": "verb",
+      "definition": "to think that something is probably true",
+      "synonyms": [
+        "assumed",
+        "believed",
+        "thought"
+      ],
+      "de": "annehmen, vermuten"
+    },
+    "effort": {
+      "lemma": "effort",
+      "pos": "noun",
+      "definition": "the mental or physical work needed to do something",
+      "synonyms": [
+        "exertion",
+        "work",
+        "strain"
+      ],
+      "de": "die Anstrengung, die Mühe"
+    },
+    "apparent": {
+      "lemma": "apparent",
+      "pos": "adjective",
+      "definition": "seeming to be real or true",
+      "synonyms": [
+        "seeming",
+        "evident",
+        "visible"
+      ],
+      "de": "offensichtlich, scheinbar"
+    },
+    "aid": {
+      "lemma": "aid",
+      "pos": "noun",
+      "definition": "help",
+      "synonyms": [
+        "help",
+        "assistance",
+        "support"
+      ],
+      "de": "die Hilfe"
+    },
+    "describe": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say or write what something is like",
+      "synonyms": [
+        "depict",
+        "portray",
+        "characterize"
+      ],
+      "de": "beschreiben"
+    },
+    "short": {
+      "lemma": "short",
+      "pos": "adjective",
+      "definition": "not long",
+      "synonyms": [
+        "brief",
+        "compact",
+        "concise"
+      ],
+      "de": "kurz"
+    },
+    "remarkable": {
+      "lemma": "remarkable",
+      "pos": "adjective",
+      "definition": "unusual and worth noticing",
+      "synonyms": [
+        "notable",
+        "striking",
+        "extraordinary"
+      ],
+      "de": "bemerkenswert"
+    },
+    "woman": {
+      "lemma": "woman",
+      "pos": "noun",
+      "definition": "an adult female person",
+      "synonyms": [
+        "lady",
+        "female"
+      ],
+      "de": "die Frau"
+    },
+    "feel": {
+      "lemma": "feel",
+      "pos": "verb",
+      "definition": "to notice through the body",
+      "synonyms": [
+        "sense",
+        "perceive",
+        "notice"
+      ],
+      "de": "spüren"
+    },
+    "case": {
+      "lemma": "case",
+      "pos": "noun",
+      "definition": "an instance or example of something",
+      "synonyms": [
+        "instance",
+        "example",
+        "episode"
+      ],
+      "de": "der Fall"
+    },
+    "instance": {
+      "lemma": "instance",
+      "pos": "noun",
+      "definition": "an example (in \"For instance\": for example)",
+      "synonyms": [
+        "example",
+        "case",
+        "illustration"
+      ],
+      "de": "das Beispiel (\"zum Beispiel\")"
+    },
+    "afterwards": {
+      "lemma": "afterwards",
+      "pos": "adverb",
+      "definition": "at a later time",
+      "synonyms": [
+        "later",
+        "subsequently",
+        "then"
+      ],
+      "de": "danach, später"
+    },
+    "remembered": {
+      "lemma": "remember",
+      "pos": "verb",
+      "definition": "to keep something in the mind",
+      "synonyms": [
+        "recalled",
+        "retained",
+        "recollected"
+      ],
+      "de": "sich erinnern, behalten"
+    },
+    "prudent": {
+      "lemma": "prudent",
+      "pos": "adjective",
+      "definition": "careful and sensible in avoiding risk",
+      "synonyms": [
+        "cautious",
+        "careful",
+        "wise"
+      ],
+      "de": "vorsichtig, klug"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate in meaning",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "präzise, genau"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language that has a meaning",
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words that express one idea",
+      "synonyms": [
+        "expression",
+        "wording",
+        "term"
+      ],
+      "de": "die Wendung, der Ausdruck"
+    },
+    "henry": {
+      "lemma": "Henry James",
+      "pos": "proper noun",
+      "definition": "first name of Henry James (1843–1916), American-born novelist",
+      "synonyms": [],
+      "de": "Henry (Vorname)"
+    },
+    "james": {
+      "lemma": "James",
+      "pos": "proper noun",
+      "definition": "Henry James (1843–1916), American-born novelist who lived mostly in England",
+      "synonyms": [],
+      "de": "James (Nachname)"
+    },
+    "europeans": {
+      "lemma": "European",
+      "pos": "noun",
+      "definition": "people from Europe; here the title of James's novel",
+      "synonyms": [
+        "Continentals",
+        "foreigners"
+      ],
+      "de": "der Europäer, die Europäerin"
+    },
+    "baroness": {
+      "lemma": "baroness",
+      "pos": "noun",
+      "definition": "a woman with the noble rank of baron, or the wife of a baron",
+      "synonyms": [
+        "noblewoman",
+        "lady",
+        "aristocrat"
+      ],
+      "de": "die Baronin"
+    },
+    "eugenia": {
+      "lemma": "Eugenia",
+      "pos": "proper noun",
+      "definition": "first name of Eugenia Münster, a character in the novel",
+      "synonyms": [],
+      "de": "Eugenia (Vorname)"
+    },
+    "münster": {
+      "lemma": "Münster",
+      "pos": "proper noun",
+      "definition": "Eugenia's married name in the novel",
+      "synonyms": [],
+      "de": "Münster (Nachname)"
+    },
+    "come": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to travel to a place",
+      "synonyms": [
+        "traveled",
+        "journeyed",
+        "arrived"
+      ],
+      "de": "kommen"
+    },
+    "american": {
+      "lemma": "American",
+      "pos": "adjective",
+      "definition": "from the United States",
+      "synonyms": [
+        "US",
+        "Yankee"
+      ],
+      "de": "amerikanisch"
+    },
+    "cousins": {
+      "lemma": "cousin",
+      "pos": "noun",
+      "definition": "a child of one's uncle or aunt; here, more loosely, a relative",
+      "synonyms": [
+        "relatives",
+        "kin",
+        "relations"
+      ],
+      "de": "der Cousin, die Cousine"
+    },
+    "honor": {
+      "lemma": "honor",
+      "pos": "noun",
+      "definition": "a privilege; \"I have had the honor of\" is a polite way of saying \"I have\"",
+      "synonyms": [
+        "privilege",
+        "pleasure",
+        "distinction"
+      ],
+      "de": "die Ehre"
+    },
+    "intimating": {
+      "lemma": "intimate",
+      "pos": "verb",
+      "definition": "stating or making known indirectly",
+      "synonyms": [
+        "hinting",
+        "suggesting",
+        "implying"
+      ],
+      "de": "andeuten"
+    },
+    "seek": {
+      "lemma": "seek",
+      "pos": "verb",
+      "definition": "to try to find or get",
+      "synonyms": [
+        "pursue",
+        "look for",
+        "search for"
+      ],
+      "de": "suchen"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "definition": "very large or considerable",
+      "synonyms": [
+        "huge",
+        "considerable",
+        "immense"
+      ],
+      "de": "groß"
+    },
+    "neglect": {
+      "lemma": "neglect",
+      "pos": "verb",
+      "definition": "to fail to make use of or pay attention to",
+      "synonyms": [
+        "ignore",
+        "overlook",
+        "pass up"
+      ],
+      "de": "vernachlässigen, außer Acht lassen"
+    },
+    "advancement": {
+      "lemma": "advancement",
+      "pos": "noun",
+      "definition": "improvement in one's social position or fortune",
+      "synonyms": [
+        "progress",
+        "promotion",
+        "rise"
+      ],
+      "de": "der Aufstieg, das Vorankommen"
+    },
+    "misfortune": {
+      "lemma": "misfortune",
+      "pos": "noun",
+      "definition": "bad luck; an unlucky situation",
+      "synonyms": [
+        "bad luck",
+        "mishap",
+        "adversity"
+      ],
+      "de": "das Unglück, das Pech"
+    },
+    "attempting": {
+      "lemma": "attempt",
+      "pos": "verb",
+      "definition": "trying to do something",
+      "synonyms": [
+        "trying",
+        "endeavoring",
+        "seeking"
+      ],
+      "de": "versuchen"
+    },
+    "deportment": {
+      "lemma": "deportment",
+      "pos": "noun",
+      "definition": "the way a person behaves; conduct",
+      "synonyms": [
+        "conduct",
+        "behavior",
+        "bearing"
+      ],
+      "de": "das Benehmen, das Auftreten"
+    },
+    "obliged": {
+      "lemma": "oblige",
+      "pos": "verb",
+      "definition": "to force or compel someone",
+      "synonyms": [
+        "forced",
+        "compelled",
+        "bound"
+      ],
+      "de": "gezwungen sein, verpflichtet sein"
+    },
+    "express": {
+      "lemma": "express",
+      "pos": "verb",
+      "definition": "to put into words",
+      "synonyms": [
+        "state",
+        "put",
+        "phrase"
+      ],
+      "de": "ausdrücken"
+    },
+    "things": {
+      "lemma": "thing",
+      "pos": "noun",
+      "definition": "a matter or fact",
+      "synonyms": [
+        "matters",
+        "facts",
+        "points"
+      ],
+      "de": "die Sache, das Ding"
+    },
+    "brutally": {
+      "lemma": "brutally",
+      "pos": "adverb",
+      "definition": "in a crude, blunt way, without softening",
+      "synonyms": [
+        "bluntly",
+        "crudely",
+        "harshly"
+      ],
+      "de": "brutal, schonungslos"
+    },
+    "say": {
+      "lemma": "say",
+      "pos": "verb",
+      "definition": "to state in words",
+      "synonyms": [
+        "state",
+        "declare",
+        "write"
+      ],
+      "de": "sagen"
+    },
+    "primarily": {
+      "lemma": "primarily",
+      "pos": "adverb",
+      "definition": "at first; originally",
+      "synonyms": [
+        "originally",
+        "initially",
+        "first"
+      ],
+      "de": "zuerst, ursprünglich"
+    },
+    "detected": {
+      "lemma": "detect",
+      "pos": "verb",
+      "definition": "to notice or discover",
+      "synonyms": [
+        "discovered",
+        "spotted",
+        "noticed"
+      ],
+      "de": "entdecken, erkennen"
+    },
+    "person": {
+      "lemma": "person",
+      "pos": "noun",
+      "definition": "\"in the person of\": in the form of a particular individual",
+      "synonyms": [
+        "individual",
+        "figure",
+        "shape"
+      ],
+      "de": "die Person, die Gestalt"
+    },
+    "robert": {
+      "lemma": "Robert",
+      "pos": "proper noun",
+      "definition": "first name of Robert Acton, a character in the novel",
+      "synonyms": [],
+      "de": "Robert (Vorname)"
+    },
+    "acton": {
+      "lemma": "Acton",
+      "pos": "proper noun",
+      "definition": "Robert Acton, a wealthy American character in the novel",
+      "synonyms": [],
+      "de": "Acton (Nachname)"
+    },
+    "archer": {
+      "lemma": "archer",
+      "pos": "noun",
+      "definition": "a person who shoots with a bow and arrows",
+      "synonyms": [
+        "bowman",
+        "marksman",
+        "shooter"
+      ],
+      "de": "der Bogenschütze"
+    },
+    "bowstring": {
+      "lemma": "bowstring",
+      "pos": "noun",
+      "definition": "the string of a bow used to shoot arrows",
+      "synonyms": [
+        "string",
+        "cord"
+      ],
+      "de": "die Bogensehne"
+    },
+    "finely-mingled": {
+      "lemma": "finely-mingled",
+      "pos": "adjective",
+      "definition": "delicately mixed of many parts",
+      "synonyms": [
+        "subtly mixed",
+        "complex",
+        "intricate"
+      ],
+      "de": "fein gemischt, vielschichtig"
+    },
+    "motive": {
+      "lemma": "motive",
+      "pos": "noun",
+      "definition": "a reason for doing something",
+      "synonyms": [
+        "reason",
+        "purpose",
+        "incentive"
+      ],
+      "de": "das Motiv, der Beweggrund"
+    },
+    "intentions": {
+      "lemma": "intention",
+      "pos": "noun",
+      "definition": "what a person plans or means to do",
+      "synonyms": [
+        "aims",
+        "purposes",
+        "plans"
+      ],
+      "de": "die Absicht"
+    },
+    "sensibly": {
+      "lemma": "sensibly",
+      "pos": "adverb",
+      "definition": "(old sense, used here) noticeably, to a degree that can be perceived",
+      "synonyms": [
+        "noticeably",
+        "perceptibly",
+        "appreciably"
+      ],
+      "de": "merklich, spürbar"
+    },
+    "gross": {
+      "lemma": "gross",
+      "pos": "adjective",
+      "definition": "coarse and crude; obviously selfish",
+      "synonyms": [
+        "crude",
+        "coarse",
+        "vulgar"
+      ],
+      "de": "grob, plump"
+    },
+    "temper": {
+      "lemma": "temper",
+      "pos": "noun",
+      "definition": "a tendency to become angry; \"a short temper\" means one that is easily lost",
+      "synonyms": [
+        "irritability",
+        "anger",
+        "bad mood"
+      ],
+      "de": "das Temperament, die Reizbarkeit"
+    },
+    "acquaintance": {
+      "lemma": "acquaintance",
+      "pos": "noun",
+      "definition": "the state of knowing someone a little",
+      "synonyms": [
+        "familiarity",
+        "knowledge",
+        "association"
+      ],
+      "de": "die Bekanntschaft"
+    },
+    "notice": {
+      "lemma": "notice",
+      "pos": "noun",
+      "definition": "advance warning; \"short notice\" means little warning",
+      "synonyms": [
+        "warning",
+        "advance word",
+        "notification"
+      ],
+      "de": "die Vorankündigung, die Frist"
+    },
+    "compass": {
+      "lemma": "compass",
+      "pos": "noun",
+      "definition": "(sense used here) scope or space; \"in a short compass\" means in a brief space",
+      "synonyms": [
+        "scope",
+        "space",
+        "extent",
+        "range"
+      ],
+      "de": "der Umfang, der Rahmen"
+    }
+  }
+}

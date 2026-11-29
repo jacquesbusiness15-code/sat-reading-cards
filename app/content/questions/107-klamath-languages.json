@@ -1,0 +1,290 @@
+{
+  "id": "q-klamath-languages",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "Revitalization efforts in northwestern California have focused on several Indigenous languages, among them Karuk, traditionally spoken along the middle Klamath River; Yurok, spoken near the river's ______ and Hupa, spoken in the Hoopa Valley along the Trinity River."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "mouth,",
+    "B": "mouth;",
+    "C": "mouth—",
+    "D": "mouth"
+  },
+  "answer": "B",
+  "explanation": "This is a list whose items already contain commas (\"Karuk, traditionally spoken…\"). In such a series, the items are separated by semicolons, as the semicolon after \"Klamath River\" already shows. The item \"Yurok, spoken near the river's mouth\" must end with a semicolon too.",
+  "why": {
+    "A": "The tempting choice. A comma normally separates list items, but here the items contain internal commas, so a comma would blur where the Yurok item ends and the Hupa item begins; the series has already switched to semicolons.",
+    "C": "A dash has no role here. It would treat the Hupa item as an interruption or explanation of the Yurok item rather than as the next item in the series.",
+    "D": "No punctuation runs the Yurok item straight into the Hupa item (\"the river's mouth and Hupa\")."
+  },
+  "glossary": {
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Wahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part of something",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey"
+      ],
+      "de": "entsprechen, sich halten an"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule of how something is done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "generally accepted as normal or correct",
+      "synonyms": [
+        "accepted",
+        "established",
+        "conventional"
+      ],
+      "de": "Standard-, allgemein anerkannt"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "das Englisch"
+    },
+    "languages": {
+      "lemma": "language",
+      "pos": "noun",
+      "definition": "the system of words and grammar used by a people",
+      "synonyms": [
+        "tongue",
+        "speech",
+        "idiom"
+      ],
+      "de": "die Sprache"
+    },
+    "spoken": {
+      "lemma": "speak",
+      "pos": "verb",
+      "definition": "to use a language when talking",
+      "synonyms": [
+        "use",
+        "talk",
+        "utter"
+      ],
+      "de": "sprechen"
+    },
+    "middle": {
+      "lemma": "middle",
+      "pos": "adjective",
+      "definition": "in the central part",
+      "synonyms": [
+        "central",
+        "mid",
+        "inner"
+      ],
+      "de": "mittlere"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere"
+    },
+    "indigenous": {
+      "lemma": "Indigenous",
+      "pos": "adjective",
+      "definition": "belonging to the first peoples of a region",
+      "synonyms": [
+        "native",
+        "aboriginal",
+        "original"
+      ],
+      "de": "indigen, einheimisch"
+    },
+    "california": {
+      "lemma": "California",
+      "pos": "proper noun",
+      "definition": "a state on the west coast of the United States",
+      "synonyms": [],
+      "de": "Kalifornien"
+    },
+    "karuk": {
+      "lemma": "Karuk",
+      "pos": "proper noun",
+      "definition": "an Indigenous people and language of northwestern California",
+      "synonyms": [],
+      "de": "Karuk (Sprache)"
+    },
+    "yurok": {
+      "lemma": "Yurok",
+      "pos": "proper noun",
+      "definition": "an Indigenous people and language of northwestern California",
+      "synonyms": [],
+      "de": "Yurok (Sprache)"
+    },
+    "traditionally": {
+      "lemma": "traditionally",
+      "pos": "adverb",
+      "definition": "according to long-established custom",
+      "synonyms": [
+        "customarily",
+        "historically",
+        "by custom"
+      ],
+      "de": "traditionell"
+    },
+    "klamath": {
+      "lemma": "Klamath",
+      "pos": "proper noun",
+      "definition": "the Klamath River, which flows through southern Oregon and northern California",
+      "synonyms": [],
+      "de": "Klamath (Fluss)"
+    },
+    "river": {
+      "lemma": "river",
+      "pos": "noun",
+      "definition": "a large natural stream of water",
+      "synonyms": [
+        "stream",
+        "waterway",
+        "watercourse"
+      ],
+      "de": "der Fluss"
+    },
+    "revitalization": {
+      "lemma": "revitalization",
+      "pos": "noun",
+      "definition": "the effort to bring something back into active use",
+      "synonyms": [
+        "revival",
+        "renewal",
+        "restoration"
+      ],
+      "de": "die Wiederbelebung"
+    },
+    "efforts": {
+      "lemma": "effort",
+      "pos": "noun",
+      "definition": "an organized attempt to do something",
+      "synonyms": [
+        "campaign",
+        "attempt",
+        "initiative"
+      ],
+      "de": "die Bemühung"
+    },
+    "northwestern": {
+      "lemma": "northwestern",
+      "pos": "adjective",
+      "definition": "in the north-west part",
+      "synonyms": [
+        "north-west",
+        "northwest"
+      ],
+      "de": "nordwestlich"
+    },
+    "focused": {
+      "lemma": "focus",
+      "pos": "verb",
+      "definition": "to direct attention to",
+      "synonyms": [
+        "concentrate",
+        "center",
+        "zero in"
+      ],
+      "de": "sich konzentrieren"
+    },
+    "mouth": {
+      "lemma": "mouth",
+      "pos": "noun",
+      "definition": "the place where a river flows into the sea",
+      "synonyms": [
+        "estuary",
+        "outlet",
+        "outflow"
+      ],
+      "de": "die Mündung"
+    },
+    "hupa": {
+      "lemma": "Hupa",
+      "pos": "proper noun",
+      "definition": "an Indigenous people and language of northwestern California",
+      "synonyms": [],
+      "de": "Hupa (Sprache)"
+    },
+    "hoopa": {
+      "lemma": "Hoopa",
+      "pos": "proper noun",
+      "definition": "the Hoopa Valley in northwestern California",
+      "synonyms": [],
+      "de": "Hoopa (Tal)"
+    },
+    "valley": {
+      "lemma": "valley",
+      "pos": "noun",
+      "definition": "low land between hills, often with a river",
+      "synonyms": [
+        "vale",
+        "dale",
+        "basin"
+      ],
+      "de": "das Tal"
+    },
+    "trinity": {
+      "lemma": "Trinity",
+      "pos": "proper noun",
+      "definition": "the Trinity River, a tributary of the Klamath in California",
+      "synonyms": [],
+      "de": "Trinity (Fluss)"
+    }
+  }
+}

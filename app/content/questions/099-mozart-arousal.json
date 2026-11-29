@@ -1,0 +1,517 @@
+{
+  "id": "q-mozart-arousal",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "A 1993 study reported that college students who had just listened to a sonata by Mozart outperformed students who had sat in silence on a spatial reasoning task. Later researchers confirmed that such a boost can occur, but they also found that it faded within about fifteen minutes and appeared just as readily after students heard an upbeat story they enjoyed. ______ the popular claim that classical music makes listeners smarter rests on an effect that has little to do with classical music."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Thus,",
+    "B": "Nevertheless,",
+    "C": "By contrast,",
+    "D": "For instance,"
+  },
+  "answer": "A",
+  "explanation": "The last sentence is a conclusion drawn from the later findings: a boost that fades in minutes and appears just as readily after an enjoyable story has \"little to do with classical music.\" \"Thus\" signals that conclusion.",
+  "why": {
+    "B": "The tempting one, because the previous sentence turns on \"confirmed… but.\" \"Nevertheless\" would mean the last sentence holds despite the findings, when it actually follows from them.",
+    "C": "Signals a contrast between two things, but the last sentence doesn't set the popular claim against the story result; it uses that result to judge the claim.",
+    "D": "Signals an example, but the last sentence is a general conclusion, not an instance of the findings."
+  },
+  "glossary": {
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a piece of research",
+      "synonyms": [
+        "experiment",
+        "investigation",
+        "research"
+      ],
+      "de": "die Studie"
+    },
+    "reported": {
+      "lemma": "report",
+      "pos": "verb",
+      "definition": "to state the results of research",
+      "synonyms": [
+        "stated",
+        "announced",
+        "described"
+      ],
+      "de": "berichten"
+    },
+    "college": {
+      "lemma": "college",
+      "pos": "noun",
+      "definition": "a school for higher education after high school",
+      "synonyms": [
+        "university",
+        "academy"
+      ],
+      "de": "das College, die Hochschule"
+    },
+    "students": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying",
+      "synonyms": [
+        "pupils",
+        "learners"
+      ],
+      "de": "die Studierenden, die Schüler"
+    },
+    "listened": {
+      "lemma": "listen",
+      "pos": "verb",
+      "definition": "to pay attention to sound",
+      "synonyms": [
+        "heard",
+        "attended"
+      ],
+      "de": "zuhören, hören"
+    },
+    "sonata": {
+      "lemma": "sonata",
+      "pos": "noun",
+      "definition": "a piece of classical music for one or two instruments, usually in several parts",
+      "synonyms": [
+        "composition",
+        "piece"
+      ],
+      "de": "die Sonate"
+    },
+    "mozart": {
+      "lemma": "Mozart",
+      "pos": "proper noun",
+      "definition": "Wolfgang Amadeus Mozart, an Austrian composer of the eighteenth century",
+      "synonyms": [],
+      "de": "Mozart"
+    },
+    "outperformed": {
+      "lemma": "outperform",
+      "pos": "verb",
+      "definition": "to do better than",
+      "synonyms": [
+        "beat",
+        "outdid",
+        "surpassed"
+      ],
+      "de": "übertreffen"
+    },
+    "sat": {
+      "lemma": "sit",
+      "pos": "verb",
+      "definition": "to be seated",
+      "synonyms": [
+        "were seated",
+        "rested",
+        "waited"
+      ],
+      "de": "sitzen"
+    },
+    "silence": {
+      "lemma": "silence",
+      "pos": "noun",
+      "definition": "complete quiet",
+      "synonyms": [
+        "quiet",
+        "stillness",
+        "hush"
+      ],
+      "de": "die Stille"
+    },
+    "spatial": {
+      "lemma": "spatial",
+      "pos": "adjective",
+      "definition": "relating to space and the position of things",
+      "synonyms": [
+        "visuospatial",
+        "geometric",
+        "three-dimensional"
+      ],
+      "de": "räumlich"
+    },
+    "reasoning": {
+      "lemma": "reasoning",
+      "pos": "noun",
+      "definition": "the process of thinking logically",
+      "synonyms": [
+        "logic",
+        "thinking",
+        "problem solving"
+      ],
+      "de": "das Denken, das logische Schlussfolgern"
+    },
+    "task": {
+      "lemma": "task",
+      "pos": "noun",
+      "definition": "a piece of work to be done",
+      "synonyms": [
+        "exercise",
+        "test",
+        "assignment"
+      ],
+      "de": "die Aufgabe"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "at a time after the one mentioned",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "then"
+      ],
+      "de": "später"
+    },
+    "researchers": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies something to discover new facts",
+      "synonyms": [
+        "scientists",
+        "investigators",
+        "scholars"
+      ],
+      "de": "die Forschenden"
+    },
+    "confirmed": {
+      "lemma": "confirm",
+      "pos": "verb",
+      "definition": "to show that something is true",
+      "synonyms": [
+        "verified",
+        "established",
+        "corroborated"
+      ],
+      "de": "bestätigen"
+    },
+    "boost": {
+      "lemma": "boost",
+      "pos": "noun",
+      "definition": "an increase",
+      "synonyms": [
+        "rise",
+        "lift",
+        "improvement"
+      ],
+      "de": "der Schub, die Steigerung"
+    },
+    "occur": {
+      "lemma": "occur",
+      "pos": "verb",
+      "definition": "to happen",
+      "synonyms": [
+        "happen",
+        "take place",
+        "arise"
+      ],
+      "de": "auftreten, vorkommen"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discovered",
+        "determined",
+        "learned"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "faded": {
+      "lemma": "fade",
+      "pos": "verb",
+      "definition": "to slowly become weaker and disappear",
+      "synonyms": [
+        "weakened",
+        "died away",
+        "dwindled"
+      ],
+      "de": "abklingen, verblassen"
+    },
+    "fifteen": {
+      "lemma": "fifteen",
+      "pos": "number",
+      "definition": "the number 15",
+      "synonyms": [
+        "15"
+      ],
+      "de": "fünfzehn"
+    },
+    "minutes": {
+      "lemma": "minute",
+      "pos": "noun",
+      "definition": "a period of sixty seconds",
+      "synonyms": [
+        "moments"
+      ],
+      "de": "die Minuten"
+    },
+    "appeared": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to come into view or happen",
+      "synonyms": [
+        "showed up",
+        "emerged",
+        "occurred"
+      ],
+      "de": "auftreten, erscheinen"
+    },
+    "readily": {
+      "lemma": "readily",
+      "pos": "adverb",
+      "definition": "easily; without difficulty",
+      "synonyms": [
+        "easily",
+        "freely",
+        "quickly"
+      ],
+      "de": "bereitwillig, leicht"
+    },
+    "heard": {
+      "lemma": "hear",
+      "pos": "verb",
+      "definition": "to listen to",
+      "synonyms": [
+        "listened to",
+        "attended to"
+      ],
+      "de": "hören"
+    },
+    "upbeat": {
+      "lemma": "upbeat",
+      "pos": "adjective",
+      "definition": "cheerful and positive",
+      "synonyms": [
+        "cheerful",
+        "lively",
+        "positive"
+      ],
+      "de": "fröhlich, beschwingt"
+    },
+    "story": {
+      "lemma": "story",
+      "pos": "noun",
+      "definition": "a spoken or written account of events, here one read aloud",
+      "synonyms": [
+        "tale",
+        "narrative",
+        "audiobook"
+      ],
+      "de": "die Geschichte"
+    },
+    "enjoyed": {
+      "lemma": "enjoy",
+      "pos": "verb",
+      "definition": "to take pleasure in",
+      "synonyms": [
+        "liked",
+        "relished",
+        "appreciated"
+      ],
+      "de": "genießen, mögen"
+    },
+    "popular": {
+      "lemma": "popular",
+      "pos": "adjective",
+      "definition": "meant for or common among the general public",
+      "synonyms": [
+        "mainstream",
+        "public",
+        "general"
+      ],
+      "de": "populär, volkstümlich"
+    },
+    "claim": {
+      "lemma": "claim",
+      "pos": "noun",
+      "definition": "a statement that something is true",
+      "synonyms": [
+        "assertion",
+        "contention",
+        "idea"
+      ],
+      "de": "die Behauptung"
+    },
+    "classical": {
+      "lemma": "classical",
+      "pos": "adjective",
+      "definition": "describing serious, traditional Western music",
+      "synonyms": [
+        "orchestral",
+        "art"
+      ],
+      "de": "klassisch"
+    },
+    "music": {
+      "lemma": "music",
+      "pos": "noun",
+      "definition": "sounds arranged in a pleasing way",
+      "synonyms": [
+        "melody",
+        "tunes",
+        "harmony"
+      ],
+      "de": "die Musik"
+    },
+    "makes": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause to become",
+      "synonyms": [
+        "renders",
+        "turns",
+        "causes to be"
+      ],
+      "de": "machen"
+    },
+    "listeners": {
+      "lemma": "listener",
+      "pos": "noun",
+      "definition": "a person who listens",
+      "synonyms": [
+        "hearers",
+        "audience members"
+      ],
+      "de": "die Zuhörer"
+    },
+    "smarter": {
+      "lemma": "smart",
+      "pos": "adjective",
+      "definition": "intelligent",
+      "synonyms": [
+        "cleverer",
+        "brighter",
+        "more intelligent"
+      ],
+      "de": "klüger"
+    },
+    "rests": {
+      "lemma": "rest",
+      "pos": "verb",
+      "definition": "\"rest on\": to depend on or be based on",
+      "synonyms": [
+        "depends",
+        "relies",
+        "is based"
+      ],
+      "de": "beruhen"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a change caused by something",
+      "synonyms": [
+        "result",
+        "impact",
+        "outcome"
+      ],
+      "de": "die Wirkung, der Effekt"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "pronoun",
+      "definition": "\"little to do with\": almost no connection with",
+      "synonyms": [
+        "hardly anything",
+        "not much",
+        "scarcely anything"
+      ],
+      "de": "wenig"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing you read and answer questions about",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "following clearly and sensibly from what comes before",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that links one idea to the next",
+      "synonyms": [
+        "link",
+        "connective",
+        "bridge"
+      ],
+      "de": "der Übergang, das Bindewort"
+    },
+    "nevertheless": {
+      "lemma": "nevertheless",
+      "pos": "adverb",
+      "definition": "in spite of that",
+      "synonyms": [
+        "nonetheless",
+        "even so",
+        "still"
+      ],
+      "de": "dennoch, trotzdem"
+    },
+    "contrast": {
+      "lemma": "contrast",
+      "pos": "noun",
+      "definition": "\"by contrast\": showing a difference",
+      "synonyms": [
+        "comparison",
+        "opposition",
+        "difference"
+      ],
+      "de": "der Gegensatz"
+    },
+    "instance": {
+      "lemma": "instance",
+      "pos": "noun",
+      "definition": "\"for instance\": as an example",
+      "synonyms": [
+        "example",
+        "case",
+        "illustration"
+      ],
+      "de": "das Beispiel"
+    }
+  }
+}

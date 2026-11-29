@@ -1,0 +1,688 @@
+{
+  "id": "q-essay-scores",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "In many schools, teachers return graded essays with both a numerical score and written comments. Education researcher Lucía Ferraro returned one group of secondary students' essays with comments only and another group's with comments and a score. When asked to revise their essays a week later, students who had received comments only made substantially more changes in response to the comments. Ferraro also found that within the comments-and-score group, revisions came mostly from students whose scores had been low; students with high scores revised little, even though their essays had received about as many comments as the low scorers' essays had. These findings suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "numerical scores reduce students' motivation to improve their work in every subject they study.",
+    "B": "written comments are unlikely to prompt revision unless they are accompanied by a numerical score.",
+    "C": "adding a score to written comments may discourage revision especially among students whose scores signal that their work is already strong.",
+    "D": "students who receive low scores generally learn more from written comments than students who receive high scores do."
+  },
+  "answer": "C",
+  "explanation": "The comments-only group revised more, so adding a score went with less revision. The last sentence locates where that shortfall comes from: high scorers revised little \"even though their essays had received about as many comments\" as the low scorers'. So the score seems to have dampened revision mainly among students told their work was already good. \"May\" and \"especially\" keep the claim as cautious as one study allows.",
+  "why": {
+    "A": "Overgeneralizes. One essay-revision study says nothing about motivation \"in every subject\".",
+    "B": "Contradicted. The comments-only group made substantially more changes than the group that also got a score.",
+    "D": "Half right. Low scorers did revise more, but revising is not the same as learning, and the comparison holds only within the group that received scores."
+  },
+  "glossary": {
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Wahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part of something",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "sensibly",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "received": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to be given something",
+      "synonyms": [
+        "get",
+        "be given",
+        "obtain"
+      ],
+      "de": "erhalten, bekommen"
+    },
+    "revised": {
+      "lemma": "revise",
+      "pos": "verb",
+      "definition": "to change a piece of writing to improve it",
+      "synonyms": [
+        "rework",
+        "edit",
+        "amend"
+      ],
+      "de": "überarbeiten"
+    },
+    "students": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner",
+        "undergraduate"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "score": {
+      "lemma": "score",
+      "pos": "noun",
+      "definition": "the number of points or the mark given for work",
+      "synonyms": [
+        "mark",
+        "grade",
+        "result"
+      ],
+      "de": "die Punktzahl, die Note"
+    },
+    "education": {
+      "lemma": "education",
+      "pos": "noun",
+      "definition": "the process of teaching and learning; its study",
+      "synonyms": [
+        "teaching",
+        "schooling",
+        "pedagogy"
+      ],
+      "de": "die Bildung, die Erziehungswissenschaft"
+    },
+    "researcher": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies a subject in detail",
+      "synonyms": [
+        "scholar",
+        "investigator",
+        "scientist"
+      ],
+      "de": "der Forscher, die Forscherin"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a piece of research on a subject",
+      "synonyms": [
+        "research",
+        "investigation",
+        "experiment"
+      ],
+      "de": "die Studie"
+    },
+    "group": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of people treated together in a study",
+      "synonyms": [
+        "set",
+        "cohort",
+        "sample"
+      ],
+      "de": "die Gruppe"
+    },
+    "scores": {
+      "lemma": "score",
+      "pos": "noun",
+      "definition": "the number of points or the mark earned on a test",
+      "synonyms": [
+        "mark",
+        "grade",
+        "result"
+      ],
+      "de": "die Punktzahl, die Note"
+    },
+    "improve": {
+      "lemma": "improve",
+      "pos": "verb",
+      "definition": "to make or become better",
+      "synonyms": [
+        "enhance",
+        "boost",
+        "strengthen"
+      ],
+      "de": "verbessern"
+    },
+    "asked": {
+      "lemma": "ask",
+      "pos": "verb",
+      "definition": "to put a question to someone; to request",
+      "synonyms": [
+        "question",
+        "inquire of",
+        "request"
+      ],
+      "de": "fragen, bitten"
+    },
+    "schools": {
+      "lemma": "school",
+      "pos": "noun",
+      "definition": "a place where children are taught",
+      "synonyms": [
+        "academy",
+        "institution",
+        "college"
+      ],
+      "de": "die Schule"
+    },
+    "teachers": {
+      "lemma": "teacher",
+      "pos": "noun",
+      "definition": "a person who teaches in a school",
+      "synonyms": [
+        "instructor",
+        "educator",
+        "tutor"
+      ],
+      "de": "der Lehrer, die Lehrerin"
+    },
+    "return": {
+      "lemma": "return",
+      "pos": "verb",
+      "definition": "to give back",
+      "synonyms": [
+        "give back",
+        "hand back",
+        "send back"
+      ],
+      "de": "zurückgeben"
+    },
+    "returned": {
+      "lemma": "return",
+      "pos": "verb",
+      "definition": "to give back",
+      "synonyms": [
+        "give back",
+        "hand back",
+        "send back"
+      ],
+      "de": "zurückgeben"
+    },
+    "graded": {
+      "lemma": "graded",
+      "pos": "adjective",
+      "definition": "marked and given a result by a teacher",
+      "synonyms": [
+        "marked",
+        "assessed",
+        "scored"
+      ],
+      "de": "benotet"
+    },
+    "essays": {
+      "lemma": "essay",
+      "pos": "noun",
+      "definition": "a short piece of writing on one subject",
+      "synonyms": [
+        "composition",
+        "paper",
+        "piece"
+      ],
+      "de": "der Aufsatz"
+    },
+    "numerical": {
+      "lemma": "numerical",
+      "pos": "adjective",
+      "definition": "given as a number",
+      "synonyms": [
+        "numeric",
+        "number-based",
+        "quantitative"
+      ],
+      "de": "numerisch, in Zahlen"
+    },
+    "written": {
+      "lemma": "written",
+      "pos": "adjective",
+      "definition": "set down in writing",
+      "synonyms": [
+        "handwritten",
+        "recorded",
+        "noted"
+      ],
+      "de": "schriftlich"
+    },
+    "comments": {
+      "lemma": "comment",
+      "pos": "noun",
+      "definition": "a remark giving an opinion or advice",
+      "synonyms": [
+        "remark",
+        "note",
+        "feedback"
+      ],
+      "de": "der Kommentar, die Anmerkung"
+    },
+    "lucía": {
+      "lemma": "Lucía",
+      "pos": "proper noun",
+      "definition": "first name of Lucía Ferraro, an education researcher mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Bildungsforscherin"
+    },
+    "ferraro": {
+      "lemma": "Ferraro",
+      "pos": "proper noun",
+      "definition": "surname of Lucía Ferraro, an education researcher mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Bildungsforscherin"
+    },
+    "secondary": {
+      "lemma": "secondary",
+      "pos": "adjective",
+      "definition": "relating to schooling for students aged about 11 to 18",
+      "synonyms": [
+        "high-school",
+        "middle-level",
+        "upper"
+      ],
+      "de": "Sekundar- (weiterführende Schule)"
+    },
+    "revise": {
+      "lemma": "revise",
+      "pos": "verb",
+      "definition": "to change a piece of writing to improve it",
+      "synonyms": [
+        "rework",
+        "edit",
+        "amend"
+      ],
+      "de": "überarbeiten"
+    },
+    "week": {
+      "lemma": "week",
+      "pos": "noun",
+      "definition": "a period of seven days",
+      "synonyms": [
+        "seven days",
+        "sennight",
+        "weekly period"
+      ],
+      "de": "die Woche"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "after some time",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "then"
+      ],
+      "de": "später"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to carry out or produce",
+      "synonyms": [
+        "carry out",
+        "produce",
+        "do"
+      ],
+      "de": "machen, vornehmen"
+    },
+    "substantially": {
+      "lemma": "substantially",
+      "pos": "adverb",
+      "definition": "by a large amount",
+      "synonyms": [
+        "considerably",
+        "significantly",
+        "greatly"
+      ],
+      "de": "erheblich, wesentlich"
+    },
+    "changes": {
+      "lemma": "change",
+      "pos": "noun",
+      "definition": "an act of making something different",
+      "synonyms": [
+        "alteration",
+        "revision",
+        "modification"
+      ],
+      "de": "die Änderung"
+    },
+    "response": {
+      "lemma": "response",
+      "pos": "noun",
+      "definition": "a reaction to something ('in response to')",
+      "synonyms": [
+        "reaction",
+        "reply",
+        "answer"
+      ],
+      "de": "die Reaktion, die Antwort"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "comments-and-score": {
+      "lemma": "comments-and-score",
+      "pos": "adjective",
+      "definition": "that received both comments and a score",
+      "synonyms": [
+        "scored and commented",
+        "dual-feedback"
+      ],
+      "de": "mit Kommentaren und Note"
+    },
+    "revisions": {
+      "lemma": "revision",
+      "pos": "noun",
+      "definition": "a change made to improve a piece of writing",
+      "synonyms": [
+        "edit",
+        "alteration",
+        "correction"
+      ],
+      "de": "die Überarbeitung"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "'come from' = be produced by",
+      "synonyms": [
+        "originate",
+        "stem",
+        "arise"
+      ],
+      "de": "kommen (von)"
+    },
+    "mostly": {
+      "lemma": "mostly",
+      "pos": "adverb",
+      "definition": "mainly; for the most part",
+      "synonyms": [
+        "mainly",
+        "largely",
+        "chiefly"
+      ],
+      "de": "hauptsächlich, meistens"
+    },
+    "low": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "small in amount or value",
+      "synonyms": [
+        "poor",
+        "weak",
+        "modest"
+      ],
+      "de": "niedrig"
+    },
+    "high": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "large in amount or value",
+      "synonyms": [
+        "top",
+        "good",
+        "strong"
+      ],
+      "de": "hoch"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adverb",
+      "definition": "not much; only a small amount",
+      "synonyms": [
+        "hardly",
+        "barely",
+        "scarcely"
+      ],
+      "de": "wenig"
+    },
+    "scorers": {
+      "lemma": "scorer",
+      "pos": "noun",
+      "definition": "a person who gets a particular result ('low scorers' = those with low marks)",
+      "synonyms": [
+        "achiever",
+        "performer",
+        "student"
+      ],
+      "de": "der Schüler mit (niedriger/hoher) Punktzahl"
+    },
+    "findings": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "result",
+        "discovery",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to indicate that something is probably true",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "reduce": {
+      "lemma": "reduce",
+      "pos": "verb",
+      "definition": "to make smaller or less",
+      "synonyms": [
+        "lessen",
+        "decrease",
+        "diminish"
+      ],
+      "de": "verringern"
+    },
+    "motivation": {
+      "lemma": "motivation",
+      "pos": "noun",
+      "definition": "the desire to do something",
+      "synonyms": [
+        "drive",
+        "incentive",
+        "eagerness"
+      ],
+      "de": "die Motivation"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "something that a person has produced, such as schoolwork",
+      "synonyms": [
+        "output",
+        "writing",
+        "product"
+      ],
+      "de": "die Arbeit"
+    },
+    "subject": {
+      "lemma": "subject",
+      "pos": "noun",
+      "definition": "an area of knowledge studied at school",
+      "synonyms": [
+        "discipline",
+        "field",
+        "course"
+      ],
+      "de": "das Fach"
+    },
+    "unlikely": {
+      "lemma": "unlikely",
+      "pos": "adjective",
+      "definition": "not probable",
+      "synonyms": [
+        "improbable",
+        "doubtful",
+        "not expected"
+      ],
+      "de": "unwahrscheinlich"
+    },
+    "prompt": {
+      "lemma": "prompt",
+      "pos": "verb",
+      "definition": "to cause someone to do something",
+      "synonyms": [
+        "spur",
+        "trigger",
+        "encourage"
+      ],
+      "de": "veranlassen, auslösen"
+    },
+    "revision": {
+      "lemma": "revision",
+      "pos": "noun",
+      "definition": "the act of changing writing to improve it",
+      "synonyms": [
+        "reworking",
+        "editing",
+        "amendment"
+      ],
+      "de": "die Überarbeitung"
+    },
+    "accompanied": {
+      "lemma": "accompany",
+      "pos": "verb",
+      "definition": "to come together with",
+      "synonyms": [
+        "go with",
+        "come with",
+        "attend"
+      ],
+      "de": "begleiten"
+    },
+    "adding": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to put something with something else",
+      "synonyms": [
+        "include",
+        "attach",
+        "append"
+      ],
+      "de": "hinzufügen"
+    },
+    "discourage": {
+      "lemma": "discourage",
+      "pos": "verb",
+      "definition": "to make someone less likely to do something",
+      "synonyms": [
+        "deter",
+        "dampen",
+        "dissuade"
+      ],
+      "de": "entmutigen, abhalten"
+    },
+    "especially": {
+      "lemma": "especially",
+      "pos": "adverb",
+      "definition": "more than in other cases",
+      "synonyms": [
+        "particularly",
+        "chiefly",
+        "notably"
+      ],
+      "de": "besonders, vor allem"
+    },
+    "signal": {
+      "lemma": "signal",
+      "pos": "verb",
+      "definition": "to show or indicate",
+      "synonyms": [
+        "indicate",
+        "show",
+        "convey"
+      ],
+      "de": "signalisieren, anzeigen"
+    },
+    "strong": {
+      "lemma": "strong",
+      "pos": "adjective",
+      "definition": "of good quality",
+      "synonyms": [
+        "good",
+        "solid",
+        "capable"
+      ],
+      "de": "stark, gut"
+    },
+    "receive": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to be given something",
+      "synonyms": [
+        "get",
+        "be given",
+        "obtain"
+      ],
+      "de": "erhalten, bekommen"
+    },
+    "generally": {
+      "lemma": "generally",
+      "pos": "adverb",
+      "definition": "in most cases",
+      "synonyms": [
+        "usually",
+        "as a rule",
+        "mostly"
+      ],
+      "de": "im Allgemeinen"
+    },
+    "learn": {
+      "lemma": "learn",
+      "pos": "verb",
+      "definition": "to gain knowledge or skill",
+      "synonyms": [
+        "acquire",
+        "pick up",
+        "master"
+      ],
+      "de": "lernen"
+    }
+  }
+}

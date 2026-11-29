@@ -1,0 +1,467 @@
+{
+  "id": "q-kalevala-sources",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "Elias Lönnrot, a Finnish physician, did not simply transcribe the folk songs he recorded on his journeys through Karelia. For the 1849 edition of the Kalevala, he reordered episodes, merged variants collected from different singers, and composed linking lines of his own. Scholars now generally agree that the expanded epic, whose fifty cantos draw on the songs of many performers, owes much of ______ unity to these interventions."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "its",
+    "B": "their",
+    "C": "his",
+    "D": "it's"
+  },
+  "answer": "A",
+  "explanation": "The pronoun refers to the subject of the clause, \"the expanded epic\", which is singular and is a thing, so it takes \"its\". The plural nouns in between (\"cantos\", \"songs\", \"performers\") belong to the \"whose\" clause and are not the antecedent.",
+  "why": {
+    "B": "Plural pronoun. It agrees with \"cantos\" or \"performers\", the nearby plural nouns, instead of the singular subject \"the expanded epic\".",
+    "C": "Points to Lönnrot, but the sentence is about the epic's unity, not his; the antecedent is \"the expanded epic\".",
+    "D": "\"It's\" means \"it is\". The sentence needs the possessive \"its\"."
+  },
+  "glossary": {
+    "elias": {
+      "lemma": "Elias",
+      "pos": "proper noun",
+      "definition": "first name of Elias Lönnrot (1802–1884), compiler of the Kalevala",
+      "synonyms": [],
+      "de": "Vorname von Elias Lönnrot"
+    },
+    "lönnrot": {
+      "lemma": "Lönnrot",
+      "pos": "proper noun",
+      "definition": "Elias Lönnrot (1802–1884), the Finnish physician who compiled the Kalevala",
+      "synonyms": [],
+      "de": "Lönnrot, Herausgeber des Kalevala"
+    },
+    "finnish": {
+      "lemma": "Finnish",
+      "pos": "adjective",
+      "definition": "from or relating to Finland",
+      "synonyms": [
+        "of Finland",
+        "Finn"
+      ],
+      "de": "finnisch"
+    },
+    "physician": {
+      "lemma": "physician",
+      "pos": "noun",
+      "definition": "a medical doctor",
+      "synonyms": [
+        "doctor",
+        "medic",
+        "medical practitioner"
+      ],
+      "de": "der Arzt, die Ärztin"
+    },
+    "simply": {
+      "lemma": "simply",
+      "pos": "adverb",
+      "definition": "merely; only",
+      "synonyms": [
+        "merely",
+        "just",
+        "only"
+      ],
+      "de": "einfach, bloß"
+    },
+    "transcribe": {
+      "lemma": "transcribe",
+      "pos": "verb",
+      "definition": "to write down exactly what is spoken or sung",
+      "synonyms": [
+        "write down",
+        "record",
+        "copy"
+      ],
+      "de": "niederschreiben, transkribieren"
+    },
+    "folk": {
+      "lemma": "folk",
+      "pos": "adjective",
+      "definition": "traditional, passed down among ordinary people",
+      "synonyms": [
+        "traditional",
+        "popular",
+        "vernacular"
+      ],
+      "de": "Volks-"
+    },
+    "songs": {
+      "lemma": "song",
+      "pos": "noun",
+      "definition": "a short poem that is sung",
+      "synonyms": [
+        "lay",
+        "ballad",
+        "chant"
+      ],
+      "de": "das Lied"
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to write down so that it is kept",
+      "synonyms": [
+        "wrote down",
+        "transcribed",
+        "noted"
+      ],
+      "de": "aufzeichnen"
+    },
+    "journeys": {
+      "lemma": "journey",
+      "pos": "noun",
+      "definition": "a trip from one place to another",
+      "synonyms": [
+        "trip",
+        "voyage",
+        "expedition"
+      ],
+      "de": "die Reise"
+    },
+    "karelia": {
+      "lemma": "Karelia",
+      "pos": "proper noun",
+      "definition": "a region between Finland and Russia",
+      "synonyms": [],
+      "de": "Karelien"
+    },
+    "edition": {
+      "lemma": "edition",
+      "pos": "noun",
+      "definition": "a version of a book published at a particular time",
+      "synonyms": [
+        "version",
+        "printing",
+        "issue"
+      ],
+      "de": "die Ausgabe, die Auflage"
+    },
+    "kalevala": {
+      "lemma": "Kalevala",
+      "pos": "proper noun",
+      "definition": "the Finnish national epic, compiled from folk poetry",
+      "synonyms": [],
+      "de": "das Kalevala, das finnische Nationalepos"
+    },
+    "reordered": {
+      "lemma": "reorder",
+      "pos": "verb",
+      "definition": "to change the order of things",
+      "synonyms": [
+        "rearranged",
+        "reshuffled",
+        "resequenced"
+      ],
+      "de": "umordnen"
+    },
+    "episodes": {
+      "lemma": "episode",
+      "pos": "noun",
+      "definition": "one event or section in a longer story",
+      "synonyms": [
+        "scene",
+        "section",
+        "part"
+      ],
+      "de": "die Episode"
+    },
+    "merged": {
+      "lemma": "merge",
+      "pos": "verb",
+      "definition": "to combine into one",
+      "synonyms": [
+        "combined",
+        "fused",
+        "blended"
+      ],
+      "de": "zusammenführen, verschmelzen"
+    },
+    "variants": {
+      "lemma": "variant",
+      "pos": "noun",
+      "definition": "a version that differs slightly from others",
+      "synonyms": [
+        "version",
+        "variation",
+        "alternative"
+      ],
+      "de": "die Variante"
+    },
+    "collected": {
+      "lemma": "collect",
+      "pos": "verb",
+      "definition": "to gather things together",
+      "synonyms": [
+        "gathered",
+        "recorded",
+        "assembled"
+      ],
+      "de": "sammeln"
+    },
+    "different": {
+      "lemma": "different",
+      "pos": "adjective",
+      "definition": "not the same",
+      "synonyms": [
+        "various",
+        "distinct",
+        "separate"
+      ],
+      "de": "verschieden, unterschiedlich"
+    },
+    "singers": {
+      "lemma": "singer",
+      "pos": "noun",
+      "definition": "a person who sings, here traditional folk poetry",
+      "synonyms": [
+        "vocalist",
+        "chanter",
+        "performer"
+      ],
+      "de": "der Sänger, die Sängerin"
+    },
+    "composed": {
+      "lemma": "compose",
+      "pos": "verb",
+      "definition": "to write a poem or piece of music",
+      "synonyms": [
+        "wrote",
+        "created",
+        "penned"
+      ],
+      "de": "verfassen, dichten"
+    },
+    "linking": {
+      "lemma": "linking",
+      "pos": "adjective",
+      "definition": "connecting one part with another",
+      "synonyms": [
+        "connecting",
+        "joining",
+        "bridging"
+      ],
+      "de": "verbindend"
+    },
+    "lines": {
+      "lemma": "line",
+      "pos": "noun",
+      "definition": "a row of words in a poem",
+      "synonyms": [
+        "verse",
+        "row",
+        "stanza line"
+      ],
+      "de": "die Zeile, der Vers"
+    },
+    "scholars": {
+      "lemma": "scholar",
+      "pos": "noun",
+      "definition": "a person who studies a subject in depth",
+      "synonyms": [
+        "academic",
+        "expert",
+        "researcher"
+      ],
+      "de": "der Gelehrte, die Wissenschaftlerin"
+    },
+    "generally": {
+      "lemma": "generally",
+      "pos": "adverb",
+      "definition": "by most people; widely",
+      "synonyms": [
+        "widely",
+        "broadly",
+        "mostly"
+      ],
+      "de": "allgemein, weitgehend"
+    },
+    "agree": {
+      "lemma": "agree",
+      "pos": "verb",
+      "definition": "to have the same opinion",
+      "synonyms": [
+        "concur",
+        "accept",
+        "hold"
+      ],
+      "de": "übereinstimmen, sich einig sein"
+    },
+    "expanded": {
+      "lemma": "expanded",
+      "pos": "adjective",
+      "definition": "made larger",
+      "synonyms": [
+        "enlarged",
+        "extended",
+        "longer"
+      ],
+      "de": "erweitert"
+    },
+    "epic": {
+      "lemma": "epic",
+      "pos": "noun",
+      "definition": "a long poem about heroic deeds",
+      "synonyms": [
+        "saga",
+        "heroic poem",
+        "legend"
+      ],
+      "de": "das Epos"
+    },
+    "fifty": {
+      "lemma": "fifty",
+      "pos": "numeral",
+      "definition": "the number 50",
+      "synonyms": [
+        "50"
+      ],
+      "de": "fünfzig"
+    },
+    "cantos": {
+      "lemma": "canto",
+      "pos": "noun",
+      "definition": "one of the main sections of a long poem",
+      "synonyms": [
+        "section",
+        "book",
+        "part"
+      ],
+      "de": "der Gesang (Abschnitt eines Epos)"
+    },
+    "draw": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "to take from a source (draw on = use)",
+      "synonyms": [
+        "rely",
+        "build",
+        "take"
+      ],
+      "de": "schöpfen (aus)"
+    },
+    "performers": {
+      "lemma": "performer",
+      "pos": "noun",
+      "definition": "a person who sings or recites before an audience",
+      "synonyms": [
+        "singer",
+        "artist",
+        "reciter"
+      ],
+      "de": "der Vortragende, der Sänger"
+    },
+    "owes": {
+      "lemma": "owe",
+      "pos": "verb",
+      "definition": "to have something because of someone or something",
+      "synonyms": [
+        "has thanks to",
+        "credits",
+        "is indebted for"
+      ],
+      "de": "verdanken"
+    },
+    "unity": {
+      "lemma": "unity",
+      "pos": "noun",
+      "definition": "the state of forming one connected whole",
+      "synonyms": [
+        "coherence",
+        "wholeness",
+        "oneness"
+      ],
+      "de": "die Einheit, die Geschlossenheit"
+    },
+    "interventions": {
+      "lemma": "intervention",
+      "pos": "noun",
+      "definition": "an action taken to change something",
+      "synonyms": [
+        "change",
+        "alteration",
+        "involvement"
+      ],
+      "de": "der Eingriff"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "selection"
+      ],
+      "de": "die Auswahlmöglichkeit, die Antwortoption"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "complies",
+        "matches",
+        "follows"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule of how something is done, such as writing",
+      "synonyms": [
+        "rule",
+        "norm",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as the normal or correct form (Standard English)",
+      "synonyms": [
+        "accepted",
+        "correct",
+        "normal"
+      ],
+      "de": "Standard-, Hoch-"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [
+        "English language"
+      ],
+      "de": "Englisch"
+    }
+  }
+}

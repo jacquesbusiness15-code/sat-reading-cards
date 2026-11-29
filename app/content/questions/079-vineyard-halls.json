@@ -1,0 +1,538 @@
+{
+  "id": "q-vineyard-halls",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Shoebox concert halls, long narrow rectangles with parallel side walls, are prized by many acousticians because those walls deliver sound to listeners from the sides, which listeners experience as enveloping. Vineyard halls, which surround the stage with terraces of seating, have no side walls near most of their seats, and some early vineyard designs were criticized for sounding distant. ______ the low walls at the front of each terrace, acoustician Lena Moravec has shown, can send sound sideways onto the seats just below them, provided the walls are angled toward those seats, as they were not in the earliest halls."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Indeed,",
+    "B": "Even so,",
+    "C": "Likewise,",
+    "D": "For this reason,"
+  },
+  "answer": "B",
+  "explanation": "The second sentence suggests vineyard halls lose the benefit of side walls (no side walls, criticized for sounding distant). The last sentence says they can get that benefit anyway, from angled terrace walls. A point that holds despite what came before calls for a concession-contrast transition: \"Even so.\" The closing proviso only explains why the earliest halls sounded distant.",
+  "why": {
+    "A": "Plausible on a quick read, but \"indeed\" introduces a point that confirms or strengthens the previous one. Moravec's finding works against the idea that vineyard halls must sound distant.",
+    "C": "Tempting because terrace walls do work similar to side walls, but \"likewise\" needs the previous sentence to make a parallel point. It says vineyard halls lack such walls.",
+    "D": "Signals a result. Moravec's finding is not caused by the criticism of early halls; it qualifies it."
+  },
+  "glossary": {
+    "shoebox": {
+      "lemma": "shoebox",
+      "pos": "noun",
+      "definition": "a box for shoes; 'shoebox hall' = a long, narrow, rectangular concert hall",
+      "synonyms": [
+        "rectangular hall",
+        "box"
+      ],
+      "de": "der Schuhkarton ('shoebox hall' = der Schuhschachtel-Saal)"
+    },
+    "concert": {
+      "lemma": "concert",
+      "pos": "noun",
+      "definition": "a public performance of music",
+      "synonyms": [
+        "recital",
+        "performance",
+        "show"
+      ],
+      "de": "das Konzert"
+    },
+    "halls": {
+      "lemma": "hall",
+      "pos": "noun",
+      "definition": "a large room or building for concerts or meetings",
+      "synonyms": [
+        "auditorium",
+        "venue",
+        "chamber"
+      ],
+      "de": "der Saal"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adjective",
+      "definition": "lasting a great amount of time, or measuring a great distance from end to end",
+      "synonyms": [
+        "lengthy",
+        "extended",
+        "prolonged"
+      ],
+      "de": "lang"
+    },
+    "narrow": {
+      "lemma": "narrow",
+      "pos": "adjective",
+      "definition": "small in width",
+      "synonyms": [
+        "thin",
+        "slim",
+        "slender"
+      ],
+      "de": "schmal, eng"
+    },
+    "rectangles": {
+      "lemma": "rectangle",
+      "pos": "noun",
+      "definition": "a shape with four straight sides and four right angles",
+      "synonyms": [
+        "oblong",
+        "box shape"
+      ],
+      "de": "das Rechteck"
+    },
+    "parallel": {
+      "lemma": "parallel",
+      "pos": "adjective",
+      "definition": "side by side and the same distance apart along their length",
+      "synonyms": [
+        "side-by-side",
+        "equidistant",
+        "aligned"
+      ],
+      "de": "parallel"
+    },
+    "side": {
+      "lemma": "side",
+      "pos": "noun",
+      "definition": "the left or right part of something ('side walls' = the walls on the left and right)",
+      "synonyms": [
+        "flank",
+        "edge",
+        "lateral part"
+      ],
+      "de": "die Seite ('side walls' = die Seitenwände)"
+    },
+    "walls": {
+      "lemma": "wall",
+      "pos": "noun",
+      "definition": "a vertical structure that forms the side of a building",
+      "synonyms": [
+        "partition",
+        "barrier"
+      ],
+      "de": "die Wand, die Mauer"
+    },
+    "prized": {
+      "lemma": "prize",
+      "pos": "verb",
+      "definition": "to value something highly",
+      "synonyms": [
+        "value",
+        "treasure",
+        "esteem"
+      ],
+      "de": "schätzen"
+    },
+    "acousticians": {
+      "lemma": "acoustician",
+      "pos": "noun",
+      "definition": "an expert in how sound behaves in rooms",
+      "synonyms": [
+        "sound engineer",
+        "acoustics expert"
+      ],
+      "de": "der Akustiker, die Akustikerin"
+    },
+    "deliver": {
+      "lemma": "deliver",
+      "pos": "verb",
+      "definition": "to bring or send something to a place",
+      "synonyms": [
+        "send",
+        "carry",
+        "direct"
+      ],
+      "de": "liefern, zuführen"
+    },
+    "sound": {
+      "lemma": "sound",
+      "pos": "noun",
+      "definition": "something you hear; in film, the recorded voices, music and noises",
+      "synonyms": [
+        "audio",
+        "soundtrack",
+        "noise"
+      ],
+      "de": "der Ton, der Klang"
+    },
+    "listeners": {
+      "lemma": "listener",
+      "pos": "noun",
+      "definition": "a person who listens, as at a concert",
+      "synonyms": [
+        "audience member",
+        "hearer",
+        "concertgoer"
+      ],
+      "de": "der Zuhörer, die Zuhörerin"
+    },
+    "sides": {
+      "lemma": "side",
+      "pos": "noun",
+      "definition": "the left or right of something",
+      "synonyms": [
+        "flank",
+        "edge",
+        "lateral direction"
+      ],
+      "de": "die Seite"
+    },
+    "experience": {
+      "lemma": "experience",
+      "pos": "verb",
+      "definition": "to feel or perceive something in a certain way",
+      "synonyms": [
+        "perceive",
+        "feel",
+        "sense"
+      ],
+      "de": "erleben, empfinden"
+    },
+    "enveloping": {
+      "lemma": "enveloping",
+      "pos": "adjective",
+      "definition": "surrounding you completely",
+      "synonyms": [
+        "surrounding",
+        "immersive",
+        "encompassing"
+      ],
+      "de": "umhüllend, einhüllend"
+    },
+    "vineyard": {
+      "lemma": "vineyard",
+      "pos": "noun",
+      "definition": "a field of grapevines; 'vineyard hall' = a concert hall with terraced seating around the stage",
+      "synonyms": [
+        "terraced hall",
+        "vine field"
+      ],
+      "de": "der Weinberg ('vineyard hall' = der Weinberg-Saal)"
+    },
+    "surround": {
+      "lemma": "surround",
+      "pos": "verb",
+      "definition": "to be all around something",
+      "synonyms": [
+        "encircle",
+        "enclose",
+        "ring"
+      ],
+      "de": "umgeben"
+    },
+    "stage": {
+      "lemma": "stage",
+      "pos": "noun",
+      "definition": "the raised area where musicians or actors perform",
+      "synonyms": [
+        "platform",
+        "podium"
+      ],
+      "de": "die Bühne"
+    },
+    "terraces": {
+      "lemma": "terrace",
+      "pos": "noun",
+      "definition": "a raised, flat level, one of several rising like steps",
+      "synonyms": [
+        "tier",
+        "level",
+        "step"
+      ],
+      "de": "die Terrasse, der Rang"
+    },
+    "seating": {
+      "lemma": "seating",
+      "pos": "noun",
+      "definition": "the seats in a place, taken together",
+      "synonyms": [
+        "seats",
+        "chairs",
+        "places"
+      ],
+      "de": "die Bestuhlung, die Sitzplätze"
+    },
+    "seats": {
+      "lemma": "seat",
+      "pos": "noun",
+      "definition": "a place to sit, especially in a theater or hall",
+      "synonyms": [
+        "chair",
+        "place",
+        "spot"
+      ],
+      "de": "der Sitz, der Sitzplatz"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "happening near the beginning of a period or development",
+      "synonyms": [
+        "first",
+        "initial",
+        "pioneering"
+      ],
+      "de": "früh"
+    },
+    "designs": {
+      "lemma": "design",
+      "pos": "noun",
+      "definition": "a plan or form of a building or object",
+      "synonyms": [
+        "plan",
+        "layout",
+        "scheme"
+      ],
+      "de": "der Entwurf, die Bauart"
+    },
+    "criticized": {
+      "lemma": "criticize",
+      "pos": "verb",
+      "definition": "to say what is wrong with something",
+      "synonyms": [
+        "fault",
+        "censure",
+        "condemn"
+      ],
+      "de": "kritisieren"
+    },
+    "sounding": {
+      "lemma": "sound",
+      "pos": "verb",
+      "definition": "to seem when heard",
+      "synonyms": [
+        "seeming",
+        "coming across"
+      ],
+      "de": "klingen"
+    },
+    "distant": {
+      "lemma": "distant",
+      "pos": "adjective",
+      "definition": "far away",
+      "synonyms": [
+        "faraway",
+        "remote",
+        "far-off"
+      ],
+      "de": "fern, entfernt"
+    },
+    "low": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "not high or tall",
+      "synonyms": [
+        "short",
+        "squat",
+        "shallow"
+      ],
+      "de": "niedrig"
+    },
+    "front": {
+      "lemma": "front",
+      "pos": "adjective",
+      "definition": "at the front",
+      "synonyms": [
+        "forward",
+        "leading",
+        "foremost"
+      ],
+      "de": "vordere"
+    },
+    "terrace": {
+      "lemma": "terrace",
+      "pos": "noun",
+      "definition": "a raised, flat level, one of several rising like steps",
+      "synonyms": [
+        "tier",
+        "level",
+        "step"
+      ],
+      "de": "die Terrasse, der Rang"
+    },
+    "acoustician": {
+      "lemma": "acoustician",
+      "pos": "noun",
+      "definition": "an expert in how sound behaves in rooms",
+      "synonyms": [
+        "sound engineer",
+        "acoustics expert"
+      ],
+      "de": "der Akustiker, die Akustikerin"
+    },
+    "lena": {
+      "lemma": "Lena",
+      "pos": "proper noun",
+      "definition": "first name of Lena Moravec, an acoustician mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Akustikerin"
+    },
+    "moravec": {
+      "lemma": "Moravec",
+      "pos": "proper noun",
+      "definition": "surname of Lena Moravec, an acoustician mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Akustikerin"
+    },
+    "shown": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove or make clear",
+      "synonyms": [
+        "demonstrate",
+        "prove",
+        "reveal"
+      ],
+      "de": "zeigen, nachweisen"
+    },
+    "send": {
+      "lemma": "send",
+      "pos": "verb",
+      "definition": "to cause something to go in a certain direction",
+      "synonyms": [
+        "direct",
+        "project",
+        "throw"
+      ],
+      "de": "senden, lenken"
+    },
+    "sideways": {
+      "lemma": "sideways",
+      "pos": "adverb",
+      "definition": "toward the side",
+      "synonyms": [
+        "laterally",
+        "to the side",
+        "obliquely"
+      ],
+      "de": "seitwärts, seitlich"
+    },
+    "provided": {
+      "lemma": "provided",
+      "pos": "conjunction",
+      "definition": "on the condition that",
+      "synonyms": [
+        "if",
+        "as long as",
+        "on condition that"
+      ],
+      "de": "vorausgesetzt, dass"
+    },
+    "angled": {
+      "lemma": "angle",
+      "pos": "verb",
+      "definition": "to place something so it slants toward a direction",
+      "synonyms": [
+        "tilt",
+        "slant",
+        "aim"
+      ],
+      "de": "anwinkeln, ausrichten"
+    },
+    "earliest": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "first in time (earliest = the very first)",
+      "synonyms": [
+        "first",
+        "initial",
+        "original"
+      ],
+      "de": "früheste(r)"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "indeed": {
+      "lemma": "indeed",
+      "pos": "adverb",
+      "definition": "used to confirm and strengthen what was just said (\"in fact\")",
+      "synonyms": [
+        "in fact",
+        "certainly",
+        "truly"
+      ],
+      "de": "in der Tat, tatsächlich"
+    },
+    "likewise": {
+      "lemma": "likewise",
+      "pos": "adverb",
+      "definition": "in the same way",
+      "synonyms": [
+        "similarly",
+        "in the same way",
+        "equally"
+      ],
+      "de": "ebenso, gleichermaßen"
+    },
+    "reason": {
+      "lemma": "reason",
+      "pos": "noun",
+      "definition": "a cause that explains why something happened",
+      "synonyms": [
+        "cause",
+        "explanation",
+        "basis"
+      ],
+      "de": "der Grund"
+    }
+  }
+}

@@ -1,0 +1,699 @@
+{
+  "id": "q-forager-sharing",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "Among many foraging peoples, some foods are shared widely beyond the household while others are not. One explanation holds that foods are shared simply because they arrive in packages too large for a single household to eat. Anthropologist Tomás Ekwueme argues that package size is not the whole story: holding size constant, foods that foragers often fail to obtain, and that therefore bring lean days, are shared more widely than reliable ones."
+    }
+  ],
+  "table": {
+    "title": "Foods obtained by one forager community",
+    "columns": [
+      "Food",
+      "Average package size (kg)",
+      "Foraging days with no return (%)",
+      "Share given outside the household (%)"
+    ],
+    "rows": [
+      [
+        "Large game",
+        "40",
+        "80",
+        "85"
+      ],
+      [
+        "Honey",
+        "3",
+        "60",
+        "70"
+      ],
+      [
+        "Small game",
+        "2",
+        "45",
+        "40"
+      ],
+      [
+        "Baobab fruit",
+        "3",
+        "10",
+        "15"
+      ],
+      [
+        "Tubers",
+        "1",
+        "5",
+        "10"
+      ]
+    ]
+  },
+  "question": "Which choice most effectively uses data from the table to support Ekwueme's argument?",
+  "choices": {
+    "A": "Large game, which arrives in by far the largest packages, is also given outside the household more than any other food.",
+    "B": "Tubers, which foragers fail to obtain on only 5 percent of foraging days, are the food least often given outside the household.",
+    "C": "Small game goes unobtained on 45 percent of foraging days, but only 40 percent of it is given outside the household.",
+    "D": "Honey and baobab fruit both come in 3-kilogram packages, yet honey, often unobtained, is shared far more widely (70 percent versus 15)."
+  },
+  "answer": "D",
+  "explanation": "Ekwueme's point is that unpredictability matters \"holding size constant.\" Honey and baobab fruit are the only pair with the same package size (3 kg); the unreliable one (no return on 60% of days) is shared at 70%, the reliable one (10%) at 15%.",
+  "why": {
+    "A": "Fits the rival explanation. Large game has the biggest packages, so its wide sharing can be explained by size alone.",
+    "B": "Size not held constant. Tubers are reliable but also come in the smallest packages (1 kg), so size could explain their low sharing.",
+    "C": "Proves nothing about the comparison. A single food's numbers, set against each other, do not compare reliable with unreliable foods."
+  },
+  "glossary": {
+    "foraging": {
+      "lemma": "forage",
+      "pos": "verb",
+      "definition": "to search for wild food; here used as an adjective",
+      "synonyms": [
+        "gathering",
+        "hunting",
+        "food-seeking"
+      ],
+      "de": "Sammler-, auf Nahrungssuche"
+    },
+    "peoples": {
+      "lemma": "people",
+      "pos": "noun",
+      "definition": "communities or nations, each with its own culture",
+      "synonyms": [
+        "societies",
+        "groups",
+        "nations"
+      ],
+      "de": "die Völker"
+    },
+    "foods": {
+      "lemma": "food",
+      "pos": "noun",
+      "definition": "a kind of thing that people eat",
+      "synonyms": [
+        "foodstuffs",
+        "provisions",
+        "victuals"
+      ],
+      "de": "die Nahrungsmittel"
+    },
+    "shared": {
+      "lemma": "share",
+      "pos": "verb",
+      "definition": "to give part of something to others",
+      "synonyms": [
+        "divided",
+        "distributed",
+        "given out"
+      ],
+      "de": "teilen"
+    },
+    "widely": {
+      "lemma": "widely",
+      "pos": "adverb",
+      "definition": "by many people; over a large area",
+      "synonyms": [
+        "broadly",
+        "extensively",
+        "commonly"
+      ],
+      "de": "weithin, vielfach"
+    },
+    "household": {
+      "lemma": "household",
+      "pos": "noun",
+      "definition": "the people who live together in one home",
+      "synonyms": [
+        "family",
+        "home",
+        "family unit"
+      ],
+      "de": "der Haushalt"
+    },
+    "others": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "definition": "other foods (used to avoid repeating the noun)",
+      "synonyms": [
+        "the rest",
+        "the remainder"
+      ],
+      "de": "andere"
+    },
+    "explanation": {
+      "lemma": "explanation",
+      "pos": "noun",
+      "definition": "a reason or account that makes something clear",
+      "synonyms": [
+        "account",
+        "reason",
+        "interpretation"
+      ],
+      "de": "die Erklärung"
+    },
+    "holds": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to state or claim",
+      "synonyms": [
+        "maintains",
+        "states",
+        "claims"
+      ],
+      "de": "besagen"
+    },
+    "simply": {
+      "lemma": "simply",
+      "pos": "adverb",
+      "definition": "only; just",
+      "synonyms": [
+        "merely",
+        "only",
+        "just"
+      ],
+      "de": "einfach, bloß"
+    },
+    "arrive": {
+      "lemma": "arrive",
+      "pos": "verb",
+      "definition": "to reach a place",
+      "synonyms": [
+        "reach",
+        "get to",
+        "come"
+      ],
+      "de": "ankommen"
+    },
+    "packages": {
+      "lemma": "package",
+      "pos": "noun",
+      "definition": "a single unit in which food is obtained, such as one animal",
+      "synonyms": [
+        "units",
+        "parcels",
+        "portions"
+      ],
+      "de": "die Einheiten, die Pakete"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big in size or amount",
+      "synonyms": [
+        "big",
+        "great",
+        "considerable"
+      ],
+      "de": "groß"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "definition": "only one",
+      "synonyms": [
+        "one",
+        "sole",
+        "lone",
+        "individual"
+      ],
+      "de": "einzig, einzeln"
+    },
+    "eat": {
+      "lemma": "eat",
+      "pos": "verb",
+      "definition": "to take in food",
+      "synonyms": [
+        "consume",
+        "devour",
+        "feed on"
+      ],
+      "de": "fressen, essen"
+    },
+    "anthropologist": {
+      "lemma": "anthropologist",
+      "pos": "noun",
+      "definition": "a scientist who studies human societies and cultures",
+      "synonyms": [
+        "ethnographer",
+        "social scientist",
+        "ethnologist"
+      ],
+      "de": "der Anthropologe, die Anthropologin"
+    },
+    "tomás": {
+      "lemma": "Tomás",
+      "pos": "proper noun",
+      "definition": "first name of the anthropologist in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Anthropologen"
+    },
+    "ekwueme": {
+      "lemma": "Ekwueme",
+      "pos": "proper noun",
+      "definition": "family name of the anthropologist in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Anthropologen"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "package": {
+      "lemma": "package",
+      "pos": "noun",
+      "definition": "a single unit in which food is obtained, such as one animal",
+      "synonyms": [
+        "unit",
+        "parcel",
+        "portion"
+      ],
+      "de": "die Einheit, das Paket"
+    },
+    "size": {
+      "lemma": "size",
+      "pos": "noun",
+      "definition": "how big something is",
+      "synonyms": [
+        "area",
+        "dimensions",
+        "extent"
+      ],
+      "de": "die Größe"
+    },
+    "whole": {
+      "lemma": "whole",
+      "pos": "adjective",
+      "definition": "complete; full",
+      "synonyms": [
+        "complete",
+        "entire",
+        "full"
+      ],
+      "de": "ganz"
+    },
+    "story": {
+      "lemma": "story",
+      "pos": "noun",
+      "definition": "'the whole story' = the full explanation",
+      "synonyms": [
+        "explanation",
+        "account",
+        "picture"
+      ],
+      "de": "die ganze Geschichte"
+    },
+    "holding": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "'hold constant' = to keep unchanged in a comparison",
+      "synonyms": [
+        "keeping",
+        "fixing",
+        "controlling"
+      ],
+      "de": "konstant halten"
+    },
+    "constant": {
+      "lemma": "constant",
+      "pos": "adjective",
+      "definition": "not changing",
+      "synonyms": [
+        "unchanging",
+        "fixed",
+        "steady"
+      ],
+      "de": "konstant, gleichbleibend"
+    },
+    "foragers": {
+      "lemma": "forager",
+      "pos": "noun",
+      "definition": "a person who lives by gathering wild food and hunting",
+      "synonyms": [
+        "hunter-gatherers",
+        "gatherers"
+      ],
+      "de": "die Sammler, die Jäger und Sammler"
+    },
+    "fail": {
+      "lemma": "fail",
+      "pos": "verb",
+      "definition": "to not succeed in doing something",
+      "synonyms": [
+        "are unable",
+        "do not manage",
+        "miss"
+      ],
+      "de": "scheitern, nicht schaffen"
+    },
+    "obtain": {
+      "lemma": "obtain",
+      "pos": "verb",
+      "definition": "to get something, often with effort",
+      "synonyms": [
+        "acquire",
+        "get",
+        "secure"
+      ],
+      "de": "erhalten, beschaffen"
+    },
+    "therefore": {
+      "lemma": "therefore",
+      "pos": "adverb",
+      "definition": "for that reason; as a result",
+      "synonyms": [
+        "thus",
+        "consequently",
+        "hence"
+      ],
+      "de": "deshalb, daher"
+    },
+    "bring": {
+      "lemma": "bring",
+      "pos": "verb",
+      "definition": "to cause or lead to",
+      "synonyms": [
+        "cause",
+        "produce",
+        "lead to"
+      ],
+      "de": "mit sich bringen"
+    },
+    "lean": {
+      "lemma": "lean",
+      "pos": "adjective",
+      "definition": "with little food or money",
+      "synonyms": [
+        "poor",
+        "hungry",
+        "meager"
+      ],
+      "de": "mager, karg"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period of twenty-four hours",
+      "synonyms": [
+        "dates",
+        "24-hour periods"
+      ],
+      "de": "die Tage"
+    },
+    "reliable": {
+      "lemma": "reliable",
+      "pos": "adjective",
+      "definition": "able to be counted on; regularly obtained",
+      "synonyms": [
+        "dependable",
+        "steady",
+        "predictable"
+      ],
+      "de": "verlässlich"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used to avoid repeating a noun just mentioned",
+      "synonyms": [
+        "those",
+        "examples"
+      ],
+      "de": "die (jeweiligen)"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and numbers collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ],
+      "de": "die Daten"
+    },
+    "table": {
+      "lemma": "table",
+      "pos": "noun",
+      "definition": "a set of facts or numbers arranged in rows and columns",
+      "synonyms": [
+        "chart",
+        "grid",
+        "tabulation"
+      ],
+      "de": "die Tabelle"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to give evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim and the reasons given for believing it",
+      "synonyms": [
+        "case",
+        "claim",
+        "reasoning",
+        "thesis"
+      ],
+      "de": "das Argument, die These"
+    },
+    "game": {
+      "lemma": "game",
+      "pos": "noun",
+      "definition": "wild animals hunted for food",
+      "synonyms": [
+        "prey",
+        "quarry",
+        "wild animals"
+      ],
+      "de": "das Wild"
+    },
+    "arrives": {
+      "lemma": "arrive",
+      "pos": "verb",
+      "definition": "to reach a place",
+      "synonyms": [
+        "comes",
+        "gets there",
+        "pulls in"
+      ],
+      "de": "ankommt"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "a great deal"
+      ],
+      "de": "weit, viel"
+    },
+    "largest": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "biggest of all",
+      "synonyms": [
+        "biggest",
+        "greatest",
+        "most extensive"
+      ],
+      "de": "größte"
+    },
+    "given": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to hand over to someone",
+      "synonyms": [
+        "handed",
+        "passed",
+        "distributed"
+      ],
+      "de": "abgeben"
+    },
+    "outside": {
+      "lemma": "outside",
+      "pos": "preposition",
+      "definition": "beyond the limits of",
+      "synonyms": [
+        "beyond",
+        "out of",
+        "apart from"
+      ],
+      "de": "außerhalb"
+    },
+    "food": {
+      "lemma": "food",
+      "pos": "noun",
+      "definition": "something that living things eat",
+      "synonyms": [
+        "nourishment",
+        "nutrition",
+        "fare"
+      ],
+      "de": "die Nahrung"
+    },
+    "tubers": {
+      "lemma": "tuber",
+      "pos": "noun",
+      "definition": "a thick underground root, like a potato, that can be eaten",
+      "synonyms": [
+        "roots",
+        "root vegetables"
+      ],
+      "de": "die Knollen"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "definition": "parts out of every hundred",
+      "synonyms": [
+        "per cent",
+        "percentage"
+      ],
+      "de": "das Prozent"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "modest"
+      ],
+      "de": "klein"
+    },
+    "goes": {
+      "lemma": "go",
+      "pos": "verb",
+      "definition": "to be or remain in a particular state",
+      "synonyms": [
+        "remains",
+        "stays",
+        "is"
+      ],
+      "de": "bleiben"
+    },
+    "unobtained": {
+      "lemma": "unobtained",
+      "pos": "adjective",
+      "definition": "not got or collected",
+      "synonyms": [
+        "missed",
+        "uncollected",
+        "not caught"
+      ],
+      "de": "nicht erbeutet"
+    },
+    "honey": {
+      "lemma": "honey",
+      "pos": "noun",
+      "definition": "the sweet food made by bees",
+      "synonyms": [
+        "nectar",
+        "comb honey"
+      ],
+      "de": "der Honig"
+    },
+    "baobab": {
+      "lemma": "baobab",
+      "pos": "noun",
+      "definition": "an African tree with a thick trunk and large fruit; here used before a noun",
+      "synonyms": [
+        "monkey-bread tree"
+      ],
+      "de": "der Affenbrotbaum; Baobab-"
+    },
+    "fruit": {
+      "lemma": "fruit",
+      "pos": "noun",
+      "definition": "the part of a plant that holds seeds and can often be eaten",
+      "synonyms": [
+        "produce",
+        "crop"
+      ],
+      "de": "die Frucht"
+    },
+    "come": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to be obtained or supplied in a certain form",
+      "synonyms": [
+        "arrive",
+        "are found",
+        "appear"
+      ],
+      "de": "vorkommen, kommen"
+    },
+    "kilogram": {
+      "lemma": "kilogram",
+      "pos": "noun",
+      "definition": "a unit of weight of 1,000 grams; here used before a noun",
+      "synonyms": [
+        "kilo",
+        "kg"
+      ],
+      "de": "das Kilogramm; Kilogramm-"
+    },
+    "versus": {
+      "lemma": "versus",
+      "pos": "preposition",
+      "definition": "compared with",
+      "synonyms": [
+        "against",
+        "as opposed to",
+        "vs."
+      ],
+      "de": "gegenüber, im Vergleich zu"
+    }
+  }
+}

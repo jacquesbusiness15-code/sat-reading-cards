@@ -1,0 +1,702 @@
+{
+  "id": "q-guastavino-ledgers",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "The thin tile vaults that the Guastavino Company built across the United States around 1900, made of layers of flat clay tiles bonded with fast-setting mortar, were marketed above all as fireproof. Engineers today prize them for another reason: because each new tile grips its neighbors within seconds, the vaults could be raised with little or no centering, the temporary wooden frame that normally holds an arch up until it can stand on its own. The firm's printed catalogues mention this advantage only in passing. ______ the company's cost ledgers, studied by historian Teresa Albornoz, show that doing without centering saved more on a typical job than any other feature of the system."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Indeed,",
+    "B": "Similarly,",
+    "C": "However,",
+    "D": "Hence,"
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "The sentence before the blank says the catalogues treated building without centering as a minor point. The ledgers show the opposite: it was the biggest saving of all. \"However\" marks this contrast between how the firm advertised the advantage and how much it mattered.",
+  "why": {
+    "A": "The strongest trap. \"Indeed\" would fit right after the second sentence, since the ledgers confirm what engineers today value. But it must confirm the sentence just before the blank, and the ledgers do not confirm that the advantage was minor; they show it was the largest.",
+    "B": "\"Similarly\" introduces a parallel case. The ledgers are not like the catalogues; they tell a different story about the same advantage.",
+    "D": "\"Hence\" introduces a result. The catalogues' brief mention did not cause the savings that the ledgers record."
+  },
+  "glossary": {
+    "thin": {
+      "lemma": "thin",
+      "pos": "adjective",
+      "definition": "not thick; with little distance from one side to the other",
+      "synonyms": [
+        "slim",
+        "slender",
+        "narrow"
+      ],
+      "de": "dünn"
+    },
+    "tile": {
+      "lemma": "tile",
+      "pos": "noun",
+      "definition": "a flat piece of baked clay; here used before a noun",
+      "synonyms": [
+        "clay slab",
+        "brick",
+        "ceramic"
+      ],
+      "de": "die Fliese, die Ziegelplatte; Ziegel-"
+    },
+    "vaults": {
+      "lemma": "vault",
+      "pos": "noun",
+      "definition": "an arched ceiling or roof",
+      "synonyms": [
+        "arched ceilings",
+        "arches",
+        "domes"
+      ],
+      "de": "das Gewölbe"
+    },
+    "guastavino": {
+      "lemma": "Guastavino",
+      "pos": "proper noun",
+      "definition": "Rafael Guastavino, a Spanish-born builder whose company made tile vaults in the United States",
+      "synonyms": [],
+      "de": "Guastavino (spanisch-amerikanische Baufirma)"
+    },
+    "company": {
+      "lemma": "company",
+      "pos": "noun",
+      "definition": "a business",
+      "synonyms": [
+        "firm",
+        "business",
+        "enterprise"
+      ],
+      "de": "die Firma, das Unternehmen"
+    },
+    "built": {
+      "lemma": "build",
+      "pos": "verb",
+      "definition": "to make a structure by putting parts together",
+      "synonyms": [
+        "constructed",
+        "erected",
+        "raised"
+      ],
+      "de": "bauen"
+    },
+    "united": {
+      "lemma": "united",
+      "pos": "adjective",
+      "definition": "\"United States\" = the USA",
+      "synonyms": [
+        "joined",
+        "combined"
+      ],
+      "de": "vereinigt (\"United States\" = die Vereinigten Staaten)"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "noun",
+      "definition": "\"United States\" = the USA",
+      "synonyms": [
+        "regions",
+        "provinces"
+      ],
+      "de": "der Staat (\"United States\" = die Vereinigten Staaten)"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to build or form from materials",
+      "synonyms": [
+        "formed",
+        "constructed",
+        "composed"
+      ],
+      "de": "machen, herstellen"
+    },
+    "layers": {
+      "lemma": "layer",
+      "pos": "noun",
+      "definition": "a level of material lying over or under another",
+      "synonyms": [
+        "courses",
+        "sheets",
+        "levels"
+      ],
+      "de": "die Schicht, die Lage"
+    },
+    "flat": {
+      "lemma": "flat",
+      "pos": "adjective",
+      "definition": "smooth and level, not curved",
+      "synonyms": [
+        "level",
+        "even",
+        "plane"
+      ],
+      "de": "flach"
+    },
+    "clay": {
+      "lemma": "clay",
+      "pos": "noun",
+      "definition": "heavy earth that becomes hard when baked; here used before a noun",
+      "synonyms": [
+        "earthenware",
+        "terracotta",
+        "ceramic"
+      ],
+      "de": "der Ton; Ton-"
+    },
+    "tiles": {
+      "lemma": "tile",
+      "pos": "noun",
+      "definition": "a flat piece of baked clay",
+      "synonyms": [
+        "slabs",
+        "bricks",
+        "ceramics"
+      ],
+      "de": "die Fliese, die Ziegelplatte"
+    },
+    "bonded": {
+      "lemma": "bond",
+      "pos": "verb",
+      "definition": "to stick firmly together",
+      "synonyms": [
+        "joined",
+        "glued",
+        "fixed"
+      ],
+      "de": "verbinden, verkleben"
+    },
+    "fast-setting": {
+      "lemma": "fast-setting",
+      "pos": "adjective",
+      "definition": "becoming hard very quickly",
+      "synonyms": [
+        "quick-drying",
+        "rapid-hardening",
+        "quick-setting"
+      ],
+      "de": "schnell abbindend"
+    },
+    "mortar": {
+      "lemma": "mortar",
+      "pos": "noun",
+      "definition": "a paste that hardens and holds bricks or stones together",
+      "synonyms": [
+        "cement",
+        "plaster",
+        "binder"
+      ],
+      "de": "der Mörtel"
+    },
+    "marketed": {
+      "lemma": "market",
+      "pos": "verb",
+      "definition": "to advertise and sell",
+      "synonyms": [
+        "advertised",
+        "promoted",
+        "sold"
+      ],
+      "de": "vermarkten, bewerben"
+    },
+    "fireproof": {
+      "lemma": "fireproof",
+      "pos": "adjective",
+      "definition": "not able to burn or be damaged by fire",
+      "synonyms": [
+        "fire-resistant",
+        "nonflammable",
+        "incombustible"
+      ],
+      "de": "feuerfest"
+    },
+    "engineers": {
+      "lemma": "engineer",
+      "pos": "noun",
+      "definition": "a person who designs structures or machines",
+      "synonyms": [
+        "designers",
+        "builders",
+        "technologists"
+      ],
+      "de": "die Ingenieure"
+    },
+    "today": {
+      "lemma": "today",
+      "pos": "adverb",
+      "definition": "in the present time",
+      "synonyms": [
+        "nowadays",
+        "now",
+        "currently"
+      ],
+      "de": "heute"
+    },
+    "prize": {
+      "lemma": "prize",
+      "pos": "verb",
+      "definition": "to value highly",
+      "synonyms": [
+        "value",
+        "treasure",
+        "esteem"
+      ],
+      "de": "schätzen"
+    },
+    "reason": {
+      "lemma": "reason",
+      "pos": "noun",
+      "definition": "a cause or explanation",
+      "synonyms": [
+        "ground",
+        "cause",
+        "motive"
+      ],
+      "de": "der Grund"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "just added",
+      "synonyms": [
+        "fresh",
+        "next",
+        "additional"
+      ],
+      "de": "neu"
+    },
+    "grips": {
+      "lemma": "grip",
+      "pos": "verb",
+      "definition": "to hold tightly",
+      "synonyms": [
+        "holds",
+        "clings to",
+        "sticks to"
+      ],
+      "de": "festhalten, haften"
+    },
+    "neighbors": {
+      "lemma": "neighbor",
+      "pos": "noun",
+      "definition": "a thing next to another",
+      "synonyms": [
+        "adjacent tiles",
+        "next ones"
+      ],
+      "de": "der Nachbar"
+    },
+    "seconds": {
+      "lemma": "second",
+      "pos": "noun",
+      "definition": "a very short unit of time (1/60 of a minute)",
+      "synonyms": [
+        "moments",
+        "instants"
+      ],
+      "de": "die Sekunde"
+    },
+    "raised": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to build; to put up",
+      "synonyms": [
+        "built",
+        "erected",
+        "put up"
+      ],
+      "de": "errichten, hochziehen"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "definition": "not much",
+      "synonyms": [
+        "scant",
+        "minimal",
+        "hardly any"
+      ],
+      "de": "wenig"
+    },
+    "centering": {
+      "lemma": "centering",
+      "pos": "noun",
+      "definition": "a temporary wooden frame that supports an arch while it is built",
+      "synonyms": [
+        "formwork",
+        "falsework",
+        "support frame"
+      ],
+      "de": "das Lehrgerüst"
+    },
+    "temporary": {
+      "lemma": "temporary",
+      "pos": "adjective",
+      "definition": "lasting only a short time",
+      "synonyms": [
+        "short-term",
+        "provisional",
+        "interim"
+      ],
+      "de": "vorübergehend, provisorisch"
+    },
+    "wooden": {
+      "lemma": "wooden",
+      "pos": "adjective",
+      "definition": "made of wood",
+      "synonyms": [
+        "timber",
+        "wood"
+      ],
+      "de": "hölzern, aus Holz"
+    },
+    "frame": {
+      "lemma": "frame",
+      "pos": "noun",
+      "definition": "a structure that supports something",
+      "synonyms": [
+        "framework",
+        "support",
+        "scaffold"
+      ],
+      "de": "das Gerüst, der Rahmen"
+    },
+    "normally": {
+      "lemma": "normally",
+      "pos": "adverb",
+      "definition": "usually",
+      "synonyms": [
+        "usually",
+        "ordinarily",
+        "typically"
+      ],
+      "de": "normalerweise"
+    },
+    "holds": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "\"hold up\" = to support from below",
+      "synonyms": [
+        "supports",
+        "props up",
+        "bears"
+      ],
+      "de": "halten (\"hold up\" = stützen)"
+    },
+    "arch": {
+      "lemma": "arch",
+      "pos": "noun",
+      "definition": "a curved structure that spans an opening and holds weight",
+      "synonyms": [
+        "vault",
+        "curve",
+        "span"
+      ],
+      "de": "der Bogen"
+    },
+    "stand": {
+      "lemma": "stand",
+      "pos": "verb",
+      "definition": "\"stand on its own\" = stay up without help",
+      "synonyms": [
+        "stay up",
+        "hold",
+        "remain upright"
+      ],
+      "de": "stehen"
+    },
+    "firm": {
+      "lemma": "firm",
+      "pos": "noun",
+      "definition": "a business",
+      "synonyms": [
+        "company",
+        "business",
+        "enterprise"
+      ],
+      "de": "die Firma"
+    },
+    "printed": {
+      "lemma": "print",
+      "pos": "verb",
+      "definition": "to produce on paper with a press",
+      "synonyms": [
+        "published",
+        "issued"
+      ],
+      "de": "drucken"
+    },
+    "catalogues": {
+      "lemma": "catalogue",
+      "pos": "noun",
+      "definition": "a booklet that lists and advertises products",
+      "synonyms": [
+        "brochures",
+        "price lists",
+        "booklets"
+      ],
+      "de": "der Katalog"
+    },
+    "mention": {
+      "lemma": "mention",
+      "pos": "verb",
+      "definition": "to speak or write about briefly",
+      "synonyms": [
+        "refer to",
+        "note",
+        "touch on"
+      ],
+      "de": "erwähnen"
+    },
+    "advantage": {
+      "lemma": "advantage",
+      "pos": "noun",
+      "definition": "something that makes one thing better than others",
+      "synonyms": [
+        "benefit",
+        "strength",
+        "asset"
+      ],
+      "de": "der Vorteil"
+    },
+    "passing": {
+      "lemma": "passing",
+      "pos": "noun",
+      "definition": "\"in passing\" = briefly, as a side remark",
+      "synonyms": [
+        "briefly",
+        "incidentally",
+        "casually"
+      ],
+      "de": "\"in passing\" = beiläufig"
+    },
+    "cost": {
+      "lemma": "cost",
+      "pos": "noun",
+      "definition": "the money something takes; here used before a noun",
+      "synonyms": [
+        "expense",
+        "price",
+        "outlay"
+      ],
+      "de": "die Kosten; Kosten-"
+    },
+    "ledgers": {
+      "lemma": "ledger",
+      "pos": "noun",
+      "definition": "a book in which a business records money spent and received",
+      "synonyms": [
+        "account books",
+        "books",
+        "records"
+      ],
+      "de": "das Kassenbuch, das Hauptbuch"
+    },
+    "studied": {
+      "lemma": "study",
+      "pos": "verb",
+      "definition": "to examine carefully in order to learn",
+      "synonyms": [
+        "examined",
+        "researched",
+        "investigated"
+      ],
+      "de": "untersuchen"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "die Historikerin"
+    },
+    "teresa": {
+      "lemma": "Teresa",
+      "pos": "proper noun",
+      "definition": "first name of the historian in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Historikerin"
+    },
+    "albornoz": {
+      "lemma": "Albornoz",
+      "pos": "proper noun",
+      "definition": "family name of the historian in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Historikerin"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to make clear; to contain evidence of",
+      "synonyms": [
+        "reveal",
+        "indicate",
+        "demonstrate"
+      ],
+      "de": "zeigen, belegen"
+    },
+    "saved": {
+      "lemma": "save",
+      "pos": "verb",
+      "definition": "to spend less money; to avoid a cost",
+      "synonyms": [
+        "spared",
+        "cut costs",
+        "economized"
+      ],
+      "de": "sparen"
+    },
+    "typical": {
+      "lemma": "typical",
+      "pos": "adjective",
+      "definition": "usual; normal for its kind",
+      "synonyms": [
+        "usual",
+        "average",
+        "standard"
+      ],
+      "de": "typisch, durchschnittlich"
+    },
+    "job": {
+      "lemma": "job",
+      "pos": "noun",
+      "definition": "a single piece of building work",
+      "synonyms": [
+        "project",
+        "contract",
+        "commission"
+      ],
+      "de": "der Auftrag, das Bauprojekt"
+    },
+    "feature": {
+      "lemma": "feature",
+      "pos": "noun",
+      "definition": "a part or quality of something",
+      "synonyms": [
+        "aspect",
+        "trait",
+        "element"
+      ],
+      "de": "das Merkmal, die Eigenschaft"
+    },
+    "system": {
+      "lemma": "system",
+      "pos": "noun",
+      "definition": "a method of doing something, with set parts and steps",
+      "synonyms": [
+        "method",
+        "technique",
+        "process"
+      ],
+      "de": "das System, das Verfahren"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a contrast",
+      "synonyms": [
+        "but",
+        "yet",
+        "on the other hand"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "hence": {
+      "lemma": "hence",
+      "pos": "adverb",
+      "definition": "for this reason; as a result",
+      "synonyms": [
+        "therefore",
+        "thus",
+        "consequently"
+      ],
+      "de": "daher, folglich"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung"
+    },
+    "indeed": {
+      "lemma": "indeed",
+      "pos": "adverb",
+      "definition": "used to confirm and strengthen what was just said (\"in fact\")",
+      "synonyms": [
+        "in fact",
+        "certainly",
+        "truly"
+      ],
+      "de": "in der Tat, tatsächlich"
+    },
+    "similarly": {
+      "lemma": "similarly",
+      "pos": "adverb",
+      "definition": "in the same way; used to introduce a parallel case",
+      "synonyms": [
+        "likewise",
+        "in the same way",
+        "correspondingly"
+      ],
+      "de": "ebenso, in ähnlicher Weise"
+    }
+  }
+}

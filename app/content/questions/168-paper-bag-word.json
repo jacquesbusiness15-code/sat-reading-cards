@@ -1,0 +1,804 @@
+{
+  "id": "q-paper-bag-word",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "Older speakers often keep traditional words that younger speakers do not use, but such age differences do not by themselves show that a word is dying out: some words are age-graded, avoided in youth and taken up later in life, so each generation repeats the same pattern. Surveying speakers born between 1940 and 1999 in cities and in the surrounding countryside, dialectologist Owen Pryce asked what they call a paper bag. He argues that the traditional regional word is genuinely being lost in the cities, not merely age-graded, since age grading would affect rural speakers as well."
+    }
+  ],
+  "chart": {
+    "kind": "line",
+    "title": "Respondents who use the traditional word, by decade of birth",
+    "yLabel": "Respondents",
+    "unit": "%",
+    "categories": [
+      "1940–49",
+      "1950–59",
+      "1960–69",
+      "1970–79",
+      "1980–89",
+      "1990–99"
+    ],
+    "series": [
+      {
+        "name": "Urban",
+        "values": [
+          72,
+          64,
+          51,
+          40,
+          28,
+          19
+        ]
+      },
+      {
+        "name": "Rural",
+        "values": [
+          78,
+          77,
+          75,
+          74,
+          72,
+          71
+        ]
+      }
+    ]
+  },
+  "question": "Which choice most effectively uses data from the graph to support Pryce's argument?",
+  "choices": {
+    "A": "Among rural respondents, use of the word barely varied by decade of birth, from 78 to 71 percent, whereas among urban respondents it fell from 72 to 19 percent.",
+    "B": "Rural respondents used the traditional word more often than urban respondents did in every birth decade shown, by as many as 52 points.",
+    "C": "Only 19 percent of urban respondents born in 1990–99 used the traditional word, the lowest share for any group in the survey.",
+    "D": "Urban respondents showed their sharpest drop in use between those born in 1950–59 and those born in 1960–69, a decline of 13 points."
+  },
+  "answer": "A",
+  "explanation": "Pryce's reasoning is that age grading would produce the same age pattern everywhere. So the support he needs is a steep age pattern in the cities and no such pattern in the countryside. A gives both: urban use falls from 72 to 19 percent across birth decades, rural use only from 78 to 71.",
+  "why": {
+    "B": "True but beside the point. A gap between rural and urban speakers in every decade says nothing about whether the urban age pattern is missing in the countryside.",
+    "C": "True but one-sided. A low share among young urban speakers is exactly what age grading would also produce; without the rural comparison it cannot rule age grading out.",
+    "D": "True but irrelevant. Where the urban decline is steepest does not bear on whether it is genuine loss or age grading."
+  },
+  "glossary": {
+    "older": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "having lived for many years",
+      "synonyms": [
+        "elder",
+        "aged",
+        "senior"
+      ],
+      "de": "älter"
+    },
+    "speakers": {
+      "lemma": "speaker",
+      "pos": "noun",
+      "definition": "a person who speaks a particular language",
+      "synonyms": [
+        "user",
+        "talker"
+      ],
+      "de": "der Sprecher"
+    },
+    "keep": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to go on using or having something",
+      "synonyms": [
+        "retain",
+        "preserve",
+        "hold on to"
+      ],
+      "de": "behalten, bewahren"
+    },
+    "traditional": {
+      "lemma": "traditional",
+      "pos": "adjective",
+      "definition": "following customs passed down over generations",
+      "synonyms": [
+        "customary",
+        "conventional",
+        "time-honored"
+      ],
+      "de": "traditionell"
+    },
+    "words": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a unit of language that has a meaning",
+      "synonyms": [
+        "terms",
+        "expressions",
+        "vocables"
+      ],
+      "de": "das Wort"
+    },
+    "younger": {
+      "lemma": "young",
+      "pos": "adjective",
+      "definition": "having lived for fewer years",
+      "synonyms": [
+        "junior",
+        "more youthful"
+      ],
+      "de": "jünger"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "noun",
+      "definition": "the act of using something",
+      "synonyms": [
+        "employment",
+        "application",
+        "circulation"
+      ],
+      "de": "der Gebrauch, die Verwendung"
+    },
+    "age": {
+      "lemma": "age",
+      "pos": "noun",
+      "definition": "how old someone is",
+      "synonyms": [
+        "years"
+      ],
+      "de": "das Alter"
+    },
+    "differences": {
+      "lemma": "difference",
+      "pos": "noun",
+      "definition": "ways in which things are not the same",
+      "synonyms": [
+        "variations",
+        "disparities",
+        "gaps"
+      ],
+      "de": "der Unterschied"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to have a visible sign or feature",
+      "synonyms": [
+        "display",
+        "exhibit",
+        "reveal"
+      ],
+      "de": "zeigen, aufweisen"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language that has a meaning",
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "de": "das Wort"
+    },
+    "dying": {
+      "lemma": "die",
+      "pos": "verb",
+      "definition": "to come to an end; 'die out' = disappear completely",
+      "synonyms": [
+        "vanishing",
+        "disappearing",
+        "fading"
+      ],
+      "de": "aussterben (dying out)"
+    },
+    "age-graded": {
+      "lemma": "age-graded",
+      "pos": "adjective",
+      "definition": "used at some ages and not others, in a pattern each generation repeats",
+      "synonyms": [
+        "age-linked",
+        "life-stage-bound"
+      ],
+      "de": "altersgebunden"
+    },
+    "avoided": {
+      "lemma": "avoid",
+      "pos": "verb",
+      "definition": "to keep away from doing or using something",
+      "synonyms": [
+        "shunned",
+        "shied away from",
+        "eschewed"
+      ],
+      "de": "meiden, vermeiden"
+    },
+    "youth": {
+      "lemma": "youth",
+      "pos": "noun",
+      "definition": "the time of life when someone is young",
+      "synonyms": [
+        "youngness",
+        "adolescence",
+        "early years"
+      ],
+      "de": "die Jugend"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "'take up' = to begin using or doing something",
+      "synonyms": [
+        "adopted",
+        "started",
+        "picked up"
+      ],
+      "de": "aufgreifen, übernehmen"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "at a time after the one just mentioned",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "after that"
+      ],
+      "de": "später"
+    },
+    "life": {
+      "lemma": "life",
+      "pos": "noun",
+      "definition": "the period between a person's birth and death",
+      "synonyms": [
+        "lifetime",
+        "existence",
+        "lifespan"
+      ],
+      "de": "das Leben"
+    },
+    "generation": {
+      "lemma": "generation",
+      "pos": "noun",
+      "definition": "all the people born and living at about the same time",
+      "synonyms": [
+        "age group",
+        "cohort",
+        "peer group"
+      ],
+      "de": "die Generation"
+    },
+    "repeats": {
+      "lemma": "repeat",
+      "pos": "verb",
+      "definition": "to do or show the same thing again",
+      "synonyms": [
+        "reproduces",
+        "recreates",
+        "echoes"
+      ],
+      "de": "wiederholen"
+    },
+    "pattern": {
+      "lemma": "pattern",
+      "pos": "noun",
+      "definition": "a regular way in which something happens or appears",
+      "synonyms": [
+        "trend",
+        "regularity",
+        "tendency"
+      ],
+      "de": "das Muster"
+    },
+    "surveying": {
+      "lemma": "survey",
+      "pos": "verb",
+      "definition": "to ask many people the same questions in order to study them",
+      "synonyms": [
+        "polling",
+        "questioning",
+        "interviewing"
+      ],
+      "de": "befragen"
+    },
+    "born": {
+      "lemma": "born",
+      "pos": "adjective",
+      "definition": "having come into life (at a particular time)",
+      "synonyms": [
+        "delivered",
+        "brought into the world"
+      ],
+      "de": "geboren"
+    },
+    "cities": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large and important town",
+      "synonyms": [
+        "town",
+        "metropolis",
+        "municipality"
+      ],
+      "de": "die Stadt"
+    },
+    "surrounding": {
+      "lemma": "surrounding",
+      "pos": "adjective",
+      "definition": "all around a place",
+      "synonyms": [
+        "nearby",
+        "neighboring",
+        "adjacent"
+      ],
+      "de": "umliegend, umgebend"
+    },
+    "countryside": {
+      "lemma": "countryside",
+      "pos": "noun",
+      "definition": "land outside towns, with farms, fields and villages",
+      "synonyms": [
+        "rural land",
+        "country",
+        "landscape"
+      ],
+      "de": "die Landschaft, das Land"
+    },
+    "dialectologist": {
+      "lemma": "dialectologist",
+      "pos": "noun",
+      "definition": "a linguist who studies regional forms of a language",
+      "synonyms": [
+        "linguist",
+        "dialect scholar"
+      ],
+      "de": "der Dialektologe, die Dialektologin"
+    },
+    "owen": {
+      "lemma": "Owen",
+      "pos": "proper noun",
+      "definition": "first name of the dialectologist in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Dialektologen"
+    },
+    "pryce": {
+      "lemma": "Pryce",
+      "pos": "proper noun",
+      "definition": "family name of the dialectologist in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Dialektologen"
+    },
+    "asked": {
+      "lemma": "ask",
+      "pos": "verb",
+      "definition": "to put a question to someone",
+      "synonyms": [
+        "questioned",
+        "inquired",
+        "queried"
+      ],
+      "de": "fragen"
+    },
+    "call": {
+      "lemma": "call",
+      "pos": "verb",
+      "definition": "to give a particular name to something",
+      "synonyms": [
+        "name",
+        "term",
+        "label"
+      ],
+      "de": "nennen, bezeichnen"
+    },
+    "paper": {
+      "lemma": "paper",
+      "pos": "noun",
+      "definition": "thin material that people write on",
+      "synonyms": [
+        "writing material",
+        "stationery"
+      ],
+      "de": "das Papier"
+    },
+    "bag": {
+      "lemma": "bag",
+      "pos": "noun",
+      "definition": "a container made of paper, cloth or plastic",
+      "synonyms": [
+        "sack",
+        "pouch",
+        "carrier"
+      ],
+      "de": "die Tüte, der Beutel"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "regional": {
+      "lemma": "regional",
+      "pos": "adjective",
+      "definition": "relating to a particular area outside the main center",
+      "synonyms": [
+        "local",
+        "provincial",
+        "area"
+      ],
+      "de": "regional"
+    },
+    "genuinely": {
+      "lemma": "genuinely",
+      "pos": "adverb",
+      "definition": "truly; really",
+      "synonyms": [
+        "really",
+        "truly",
+        "actually"
+      ],
+      "de": "wirklich, tatsächlich"
+    },
+    "lost": {
+      "lemma": "lose",
+      "pos": "verb",
+      "definition": "to no longer have something",
+      "synonyms": [
+        "forfeit",
+        "be deprived of",
+        "miss"
+      ],
+      "de": "verlieren"
+    },
+    "merely": {
+      "lemma": "merely",
+      "pos": "adverb",
+      "definition": "only; nothing more than what is stated",
+      "synonyms": [
+        "only",
+        "just",
+        "simply"
+      ],
+      "de": "bloß, lediglich"
+    },
+    "grading": {
+      "lemma": "grading",
+      "pos": "noun",
+      "definition": "arrangement in steps; 'age grading' = using a word only at certain stages of life",
+      "synonyms": [
+        "ranking",
+        "sorting",
+        "staging"
+      ],
+      "de": "die Abstufung (Altersabstufung)"
+    },
+    "affect": {
+      "lemma": "affect",
+      "pos": "verb",
+      "definition": "to have an influence on",
+      "synonyms": [
+        "influence",
+        "act on",
+        "touch"
+      ],
+      "de": "betreffen, beeinflussen"
+    },
+    "rural": {
+      "lemma": "rural",
+      "pos": "adjective",
+      "definition": "relating to the countryside",
+      "synonyms": [
+        "country",
+        "agricultural",
+        "pastoral"
+      ],
+      "de": "ländlich"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "also (as well = too)",
+      "synonyms": [
+        "too",
+        "also",
+        "besides"
+      ],
+      "de": "ebenfalls"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and measurements collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "findings"
+      ],
+      "de": "die Daten"
+    },
+    "graph": {
+      "lemma": "graph",
+      "pos": "noun",
+      "definition": "a drawing that shows how numbers relate, using lines or bars",
+      "synonyms": [
+        "chart",
+        "diagram",
+        "plot"
+      ],
+      "de": "das Diagramm, die Grafik"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to provide evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim and the reasons given for believing it",
+      "synonyms": [
+        "case",
+        "claim",
+        "reasoning",
+        "thesis"
+      ],
+      "de": "das Argument, die These"
+    },
+    "respondents": {
+      "lemma": "respondent",
+      "pos": "noun",
+      "definition": "a person who answers a survey",
+      "synonyms": [
+        "participant",
+        "interviewee",
+        "answerer"
+      ],
+      "de": "der Befragte, die Befragte"
+    },
+    "barely": {
+      "lemma": "barely",
+      "pos": "adverb",
+      "definition": "only just; almost not",
+      "synonyms": [
+        "hardly",
+        "scarcely",
+        "only just"
+      ],
+      "de": "kaum"
+    },
+    "varied": {
+      "lemma": "vary",
+      "pos": "verb",
+      "definition": "to be different in different cases",
+      "synonyms": [
+        "differed",
+        "changed",
+        "fluctuated"
+      ],
+      "de": "sich unterscheiden, variieren"
+    },
+    "decade": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "decennium"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "birth": {
+      "lemma": "birth",
+      "pos": "noun",
+      "definition": "the act of being born ('birth rate' = number of births in a population)",
+      "synonyms": [
+        "childbirth",
+        "delivery",
+        "nativity"
+      ],
+      "de": "die Geburt; Geburten-"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "definition": "parts out of every hundred",
+      "synonyms": [
+        "per cent",
+        "percentage"
+      ],
+      "de": "das Prozent"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand (shows a contrast)",
+      "synonyms": [
+        "while",
+        "although",
+        "but"
+      ],
+      "de": "während, wohingegen"
+    },
+    "urban": {
+      "lemma": "urban",
+      "pos": "adjective",
+      "definition": "living in or connected with towns and cities",
+      "synonyms": [
+        "city",
+        "town",
+        "metropolitan"
+      ],
+      "de": "städtisch"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become lower in amount",
+      "synonyms": [
+        "dropped",
+        "declined",
+        "decreased"
+      ],
+      "de": "fielen, sanken"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employed",
+        "utilized",
+        "applied"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "shown": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to display, as in a graph",
+      "synonyms": [
+        "displayed",
+        "presented",
+        "depicted"
+      ],
+      "de": "zeigen, darstellen"
+    },
+    "points": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "a unit on a scale; here, one percentage point",
+      "synonyms": [
+        "percentage points",
+        "units"
+      ],
+      "de": "der Prozentpunkt"
+    },
+    "lowest": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "small in amount (lowest = smallest)",
+      "synonyms": [
+        "smallest",
+        "least",
+        "minimum"
+      ],
+      "de": "niedrig (am niedrigsten)"
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "noun",
+      "definition": "a part of something that is divided among several people",
+      "synonyms": [
+        "portion",
+        "part",
+        "cut"
+      ],
+      "de": "der Anteil"
+    },
+    "group": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of things considered together",
+      "synonyms": [
+        "set",
+        "cluster",
+        "batch"
+      ],
+      "de": "die Gruppe"
+    },
+    "survey": {
+      "lemma": "survey",
+      "pos": "noun",
+      "definition": "a study in which many people are asked the same questions",
+      "synonyms": [
+        "poll",
+        "questionnaire",
+        "study"
+      ],
+      "de": "die Umfrage"
+    },
+    "showed": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to have a visible sign of something",
+      "synonyms": [
+        "display",
+        "reveal",
+        "exhibit"
+      ],
+      "de": "zeigen, aufweisen"
+    },
+    "sharpest": {
+      "lemma": "sharp",
+      "pos": "adjective",
+      "definition": "sudden and large",
+      "synonyms": [
+        "steepest",
+        "biggest",
+        "most abrupt"
+      ],
+      "de": "am stärksten, schärfste(r)"
+    },
+    "drop": {
+      "lemma": "drop",
+      "pos": "noun",
+      "definition": "a fall to a lower level",
+      "synonyms": [
+        "decrease",
+        "decline",
+        "fall"
+      ],
+      "de": "der Rückgang, das Absinken"
+    },
+    "decline": {
+      "lemma": "decline",
+      "pos": "noun",
+      "definition": "a decrease in amount or quality",
+      "synonyms": [
+        "decrease",
+        "drop",
+        "fall"
+      ],
+      "de": "der Rückgang"
+    }
+  }
+}

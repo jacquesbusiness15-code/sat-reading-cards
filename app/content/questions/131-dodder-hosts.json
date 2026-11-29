@@ -1,0 +1,789 @@
+{
+  "id": "q-dodder-hosts",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Dodder (Cuscuta) is a parasitic vine that lacks functional roots and leaves, so a seedling must find a host plant within days of germinating or die. Seedlings are known to grow toward airborne chemicals released by tomato plants, on which dodder thrives. To learn how seedlings treat less suitable plants, botanist Ines Varga exposed them to the odor of wheat, a poor host. Seedlings offered wheat odor alone grew toward it about as often as they grew toward odor-free air. When wheat odor was added to tomato odor, however, markedly fewer seedlings grew toward the mixture than toward tomato odor alone. Varga's results therefore suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "dodder seedlings are drawn toward the odor of any plant, though more strongly toward the odors of plants on which they thrive.",
+    "B": "wheat odor, though it does not repel seedlings on its own, may contain compounds that interfere with their response to tomato odor.",
+    "C": "seedlings actively avoid compounds released by wheat, which explains why they seldom grow toward wheat plants in the wild.",
+    "D": "tomato plants growing beside wheat in a field are likely to be parasitized by dodder less often than tomato plants grown alone."
+  },
+  "answer": "B",
+  "explanation": "Two details work together. Alone, wheat odor attracted seedlings no more than clean air, so it neither draws nor repels them. Yet adding it to tomato odor cut the number of seedlings drawn to tomato. Something in wheat odor therefore weakens the response to tomato, and B says exactly that, with a cautious \"may\".",
+  "why": {
+    "A": "Contradicted. Wheat odor alone attracted seedlings only about as often as odor-free air, so seedlings are not drawn to any plant odor.",
+    "C": "Overstates. Seedlings grew toward wheat odor about as often as toward clean air, which shows no attraction but no avoidance either.",
+    "D": "Goes beyond the evidence. The study tested odors in a laboratory choice, not dodder infection rates of plants growing in fields."
+  },
+  "glossary": {
+    "lacks": {
+      "lemma": "lack",
+      "pos": "verb",
+      "definition": "to be without something",
+      "synonyms": [
+        "miss",
+        "want",
+        "be without"
+      ],
+      "de": "fehlen, entbehren"
+    },
+    "roots": {
+      "lemma": "root",
+      "pos": "noun",
+      "definition": "the part of a plant that grows underground",
+      "synonyms": [
+        "rootlet",
+        "tuber",
+        "rhizome"
+      ],
+      "de": "die Wurzel"
+    },
+    "leaves": {
+      "lemma": "leaf",
+      "pos": "noun",
+      "definition": "one of the flat green parts of a plant that grow from its stem",
+      "synonyms": [
+        "foliage",
+        "blade",
+        "frond"
+      ],
+      "de": "das Blatt"
+    },
+    "find": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover by searching",
+      "synonyms": [
+        "locate",
+        "discover",
+        "identify"
+      ],
+      "de": "finden"
+    },
+    "host": {
+      "lemma": "host",
+      "pos": "noun",
+      "definition": "a plant or animal on which a parasite lives and feeds",
+      "synonyms": [
+        "carrier",
+        "victim",
+        "provider"
+      ],
+      "de": "der Wirt, die Wirtspflanze"
+    },
+    "plant": {
+      "lemma": "plant",
+      "pos": "noun",
+      "definition": "a living thing that grows in the ground, such as a flower or tree",
+      "synonyms": [
+        "flora",
+        "vegetation",
+        "herb"
+      ],
+      "de": "die Pflanze"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period of twenty-four hours; here, the time Earth takes to turn once",
+      "synonyms": [
+        "twenty-four hours",
+        "daytime"
+      ],
+      "de": "der Tag"
+    },
+    "germinating": {
+      "lemma": "germinate",
+      "pos": "verb",
+      "definition": "(of a seed) to begin to grow",
+      "synonyms": [
+        "sprouting",
+        "budding",
+        "shooting"
+      ],
+      "de": "keimen lassen"
+    },
+    "die": {
+      "lemma": "die",
+      "pos": "verb",
+      "definition": "to stop living",
+      "synonyms": [
+        "perish",
+        "expire",
+        "pass away"
+      ],
+      "de": "sterben"
+    },
+    "known": {
+      "lemma": "known",
+      "pos": "adjective",
+      "definition": "recognized or familiar",
+      "synonyms": [
+        "recognized",
+        "established",
+        "familiar"
+      ],
+      "de": "bekannt"
+    },
+    "grow": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to live and develop in a particular place",
+      "synonyms": [
+        "thrive",
+        "develop",
+        "flourish"
+      ],
+      "de": "wachsen"
+    },
+    "airborne": {
+      "lemma": "airborne",
+      "pos": "adjective",
+      "definition": "carried through the air",
+      "synonyms": [
+        "in the air",
+        "floating",
+        "wind-borne"
+      ],
+      "de": "in der Luft befindlich, über die Luft verbreitet"
+    },
+    "chemicals": {
+      "lemma": "chemical",
+      "pos": "noun",
+      "definition": "a substance produced by or used in chemistry",
+      "synonyms": [
+        "substance",
+        "compound",
+        "agent"
+      ],
+      "de": "die Chemikalie, der chemische Stoff"
+    },
+    "released": {
+      "lemma": "release",
+      "pos": "verb",
+      "definition": "to let a substance escape into the air or surroundings",
+      "synonyms": [
+        "emit",
+        "give off",
+        "discharge"
+      ],
+      "de": "freisetzen, abgeben"
+    },
+    "plants": {
+      "lemma": "plant",
+      "pos": "noun",
+      "definition": "a living thing that grows in the ground, such as a flower or tree",
+      "synonyms": [
+        "flora",
+        "vegetation",
+        "herb"
+      ],
+      "de": "die Pflanze"
+    },
+    "learn": {
+      "lemma": "learn",
+      "pos": "verb",
+      "definition": "to gain knowledge or skill by study or experience",
+      "synonyms": [
+        "pick up",
+        "acquire",
+        "master"
+      ],
+      "de": "lernen"
+    },
+    "treat": {
+      "lemma": "treat",
+      "pos": "verb",
+      "definition": "to regard or consider in a certain way",
+      "synonyms": [
+        "regard",
+        "consider",
+        "handle"
+      ],
+      "de": "behandeln, betrachten"
+    },
+    "botanist": {
+      "lemma": "botanist",
+      "pos": "noun",
+      "definition": "a scientist who studies plants",
+      "synonyms": [
+        "plant scientist",
+        "plant biologist"
+      ],
+      "de": "der Botaniker, die Botanikerin"
+    },
+    "ines": {
+      "lemma": "Ines",
+      "pos": "proper noun",
+      "definition": "first name of Ines Varga, a botanist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Botanikerin"
+    },
+    "varga": {
+      "lemma": "Varga",
+      "pos": "proper noun",
+      "definition": "surname of Ines Varga, a botanist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Botanikerin"
+    },
+    "exposed": {
+      "lemma": "expose",
+      "pos": "verb",
+      "definition": "to put someone in a situation where something affects them",
+      "synonyms": [
+        "subjected",
+        "submitted",
+        "left open"
+      ],
+      "de": "aussetzen"
+    },
+    "offered": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to present something so that someone can take or respond to it",
+      "synonyms": [
+        "present",
+        "give",
+        "provide"
+      ],
+      "de": "anbieten, darbieten"
+    },
+    "alone": {
+      "lemma": "alone",
+      "pos": "adverb",
+      "definition": "and nothing else",
+      "synonyms": [
+        "only",
+        "solely",
+        "merely"
+      ],
+      "de": "allein, nur"
+    },
+    "grew": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to become larger in size or population",
+      "synonyms": [
+        "expand",
+        "increase",
+        "develop"
+      ],
+      "de": "wachsen"
+    },
+    "air": {
+      "lemma": "air",
+      "pos": "noun",
+      "definition": "the mixture of gases around the earth that we breathe",
+      "synonyms": [
+        "atmosphere"
+      ],
+      "de": "die Luft"
+    },
+    "added": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to put something together with something else",
+      "synonyms": [
+        "mix in",
+        "combine",
+        "include"
+      ],
+      "de": "hinzufügen, beimischen"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a contrast with what was said before",
+      "synonyms": [
+        "but",
+        "yet",
+        "nevertheless"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "markedly": {
+      "lemma": "markedly",
+      "pos": "adverb",
+      "definition": "in a clearly noticeable way",
+      "synonyms": [
+        "noticeably",
+        "considerably",
+        "distinctly"
+      ],
+      "de": "deutlich, merklich"
+    },
+    "fewer": {
+      "lemma": "few",
+      "pos": "adjective",
+      "definition": "a smaller number of",
+      "synonyms": [
+        "less",
+        "not as many"
+      ],
+      "de": "weniger"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "what is found at the end of an experiment or study",
+      "synonyms": [
+        "findings",
+        "outcomes",
+        "data"
+      ],
+      "de": "das Ergebnis"
+    },
+    "therefore": {
+      "lemma": "therefore",
+      "pos": "adverb",
+      "definition": "for that reason; as a result of this",
+      "synonyms": [
+        "so",
+        "thus",
+        "consequently"
+      ],
+      "de": "daher, deshalb, folglich"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show or point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "drawn": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "to attract; to cause to move toward",
+      "synonyms": [
+        "attract",
+        "pull",
+        "lure"
+      ],
+      "de": "anziehen, anlocken"
+    },
+    "strongly": {
+      "lemma": "strongly",
+      "pos": "adverb",
+      "definition": "with great force or intensity",
+      "synonyms": [
+        "powerfully",
+        "intensely",
+        "forcefully"
+      ],
+      "de": "stark"
+    },
+    "thrive": {
+      "lemma": "thrive",
+      "pos": "verb",
+      "definition": "to grow and do well",
+      "synonyms": [
+        "flourish",
+        "prosper",
+        "grow"
+      ],
+      "de": "gedeihen"
+    },
+    "contain": {
+      "lemma": "contain",
+      "pos": "verb",
+      "definition": "to have something inside",
+      "synonyms": [
+        "hold",
+        "include",
+        "enclose"
+      ],
+      "de": "enthalten"
+    },
+    "compounds": {
+      "lemma": "compound",
+      "pos": "noun",
+      "definition": "a chemical substance made of two or more elements",
+      "synonyms": [
+        "chemical",
+        "substance",
+        "molecule"
+      ],
+      "de": "die Verbindung (chemisch)"
+    },
+    "interfere": {
+      "lemma": "interfere",
+      "pos": "verb",
+      "definition": "to disturb or get in the way of something (\"interfere with\")",
+      "synonyms": [
+        "disrupt",
+        "hinder",
+        "disturb"
+      ],
+      "de": "stören, beeinträchtigen"
+    },
+    "response": {
+      "lemma": "response",
+      "pos": "noun",
+      "definition": "a reaction to something",
+      "synonyms": [
+        "reaction",
+        "answer",
+        "reply"
+      ],
+      "de": "die Reaktion, die Antwort"
+    },
+    "avoid": {
+      "lemma": "avoid",
+      "pos": "verb",
+      "definition": "to stay away from something",
+      "synonyms": [
+        "evade",
+        "escape",
+        "steer clear of"
+      ],
+      "de": "vermeiden, meiden"
+    },
+    "explains": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give a reason for something",
+      "synonyms": [
+        "clarify",
+        "account for",
+        "illustrate"
+      ],
+      "de": "erklären"
+    },
+    "seldom": {
+      "lemma": "seldom",
+      "pos": "adverb",
+      "definition": "not often; only once in a long while",
+      "synonyms": [
+        "rarely",
+        "hardly ever",
+        "infrequently"
+      ],
+      "de": "selten"
+    },
+    "wild": {
+      "lemma": "wild",
+      "pos": "adjective",
+      "definition": "living in nature, not kept or raised by people",
+      "synonyms": [
+        "untamed",
+        "undomesticated",
+        "native"
+      ],
+      "de": "wild, wild lebend"
+    },
+    "growing": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "(of a plant) to live and develop in a place",
+      "synonyms": [
+        "live",
+        "develop",
+        "flourish"
+      ],
+      "de": "wachsen"
+    },
+    "beside": {
+      "lemma": "beside",
+      "pos": "preposition",
+      "definition": "next to; at the side of",
+      "synonyms": [
+        "next to",
+        "alongside",
+        "by"
+      ],
+      "de": "neben"
+    },
+    "field": {
+      "lemma": "field",
+      "pos": "noun",
+      "definition": "an area of open land where crops are grown",
+      "synonyms": [
+        "farmland",
+        "plot",
+        "acreage"
+      ],
+      "de": "das Feld, der Acker"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "grown": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to raise a plant; (of a plant) to live and develop",
+      "synonyms": [
+        "raise",
+        "cultivate",
+        "rear"
+      ],
+      "de": "anbauen, wachsen"
+    },
+    "dodder": {
+      "lemma": "dodder",
+      "pos": "noun",
+      "definition": "a leafless, rootless vine that lives by attaching itself to other plants",
+      "synonyms": [
+        "Cuscuta",
+        "strangleweed",
+        "parasitic vine"
+      ],
+      "de": "die Seide (Schmarotzerpflanze)"
+    },
+    "cuscuta": {
+      "lemma": "Cuscuta",
+      "pos": "proper noun",
+      "definition": "the scientific name of the dodder group of plants",
+      "synonyms": [],
+      "de": "Cuscuta (Seide, Pflanzengattung)"
+    },
+    "parasitic": {
+      "lemma": "parasitic",
+      "pos": "adjective",
+      "definition": "living on another plant or animal and taking food from it",
+      "synonyms": [
+        "parasitical",
+        "sponging",
+        "freeloading"
+      ],
+      "de": "parasitisch, schmarotzend"
+    },
+    "vine": {
+      "lemma": "vine",
+      "pos": "noun",
+      "definition": "a plant with long thin stems that climbs or winds around other things",
+      "synonyms": [
+        "creeper",
+        "climber",
+        "liana"
+      ],
+      "de": "die Ranke, die Kletterpflanze"
+    },
+    "functional": {
+      "lemma": "functional",
+      "pos": "adjective",
+      "definition": "able to work and do its normal job",
+      "synonyms": [
+        "working",
+        "operational",
+        "usable"
+      ],
+      "de": "funktionsfähig"
+    },
+    "seedling": {
+      "lemma": "seedling",
+      "pos": "noun",
+      "definition": "a very young plant that has just grown from a seed",
+      "synonyms": [
+        "sprout",
+        "young plant",
+        "shoot"
+      ],
+      "de": "der Keimling, der Sämling"
+    },
+    "seedlings": {
+      "lemma": "seedling",
+      "pos": "noun",
+      "definition": "a very young plant that has just grown from a seed",
+      "synonyms": [
+        "sprout",
+        "young plant",
+        "shoot"
+      ],
+      "de": "der Keimling, der Sämling"
+    },
+    "tomato": {
+      "lemma": "tomato",
+      "pos": "noun",
+      "definition": "a plant that produces a soft red fruit eaten as a vegetable",
+      "synonyms": [
+        "tomato plant",
+        "love apple"
+      ],
+      "de": "die Tomate, die Tomatenpflanze"
+    },
+    "thrives": {
+      "lemma": "thrive",
+      "pos": "verb",
+      "definition": "to grow strongly and healthily",
+      "synonyms": [
+        "flourish",
+        "prosper",
+        "do well"
+      ],
+      "de": "gedeihen"
+    },
+    "suitable": {
+      "lemma": "suitable",
+      "pos": "adjective",
+      "definition": "right or appropriate for a purpose",
+      "synonyms": [
+        "appropriate",
+        "fitting",
+        "apt"
+      ],
+      "de": "geeignet"
+    },
+    "odor": {
+      "lemma": "odor",
+      "pos": "noun",
+      "definition": "a smell",
+      "synonyms": [
+        "smell",
+        "scent",
+        "aroma"
+      ],
+      "de": "der Geruch, der Duft"
+    },
+    "wheat": {
+      "lemma": "wheat",
+      "pos": "noun",
+      "definition": "a cereal grass grown for its grain, which is made into flour",
+      "synonyms": [
+        "grain",
+        "cereal",
+        "corn"
+      ],
+      "de": "der Weizen"
+    },
+    "poor": {
+      "lemma": "poor",
+      "pos": "adjective",
+      "definition": "of low quality; not good for a purpose",
+      "synonyms": [
+        "inferior",
+        "unsuitable",
+        "bad"
+      ],
+      "de": "schlecht, ungeeignet"
+    },
+    "odor-free": {
+      "lemma": "odor-free",
+      "pos": "adjective",
+      "definition": "having no smell at all",
+      "synonyms": [
+        "odorless",
+        "scentless",
+        "unscented"
+      ],
+      "de": "geruchlos"
+    },
+    "mixture": {
+      "lemma": "mixture",
+      "pos": "noun",
+      "definition": "a combination of different things mixed together",
+      "synonyms": [
+        "blend",
+        "mix",
+        "combination"
+      ],
+      "de": "die Mischung"
+    },
+    "odors": {
+      "lemma": "odor",
+      "pos": "noun",
+      "definition": "a smell",
+      "synonyms": [
+        "smell",
+        "scent",
+        "aroma"
+      ],
+      "de": "der Geruch, der Duft"
+    },
+    "repel": {
+      "lemma": "repel",
+      "pos": "verb",
+      "definition": "to drive something away; to make it move away",
+      "synonyms": [
+        "drive away",
+        "ward off",
+        "push away"
+      ],
+      "de": "abstoßen, abwehren"
+    },
+    "actively": {
+      "lemma": "actively",
+      "pos": "adverb",
+      "definition": "in a deliberate way, by doing something",
+      "synonyms": [
+        "deliberately",
+        "purposely",
+        "energetically"
+      ],
+      "de": "aktiv, gezielt"
+    },
+    "parasitized": {
+      "lemma": "parasitize",
+      "pos": "verb",
+      "definition": "to live on another organism as a parasite",
+      "synonyms": [
+        "infest",
+        "feed on",
+        "prey on"
+      ],
+      "de": "befallen, parasitieren"
+    }
+  }
+}

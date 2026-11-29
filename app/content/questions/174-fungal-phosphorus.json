@@ -1,0 +1,588 @@
+{
+  "id": "q-fungal-phosphorus",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Mycorrhizal fungi, which grow around or into plant roots and trade minerals from the soil for sugars the plants produce, are often described as reliable partners. Yet when soil conditions change, some of these fungi keep collecting sugar from their hosts while giving back little or nothing. ______ in a 2020 greenhouse study, mycologist Esther Valdano found that once phosphorus was added to the soil, one common fungal species went on drawing sugar from its host plants while delivering almost no phosphorus in return; those plants also grew about 15 percent less than plants with no fungal partner at all."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Moreover,",
+    "B": "In other words,",
+    "C": "As a result,",
+    "D": "For example,"
+  },
+  "answer": "D",
+  "explanation": "The sentence before the blank makes a general claim about \"some of these fungi\" when \"soil conditions change.\" Valdano's study is one specific case of it: a particular species, in a particular experiment, kept taking sugar after phosphorus was added while giving almost nothing back. A specific, dated study that instantiates a general claim is introduced by \"For example.\" The extra detail about plant growth does not change what the sentence mainly does.",
+  "why": {
+    "A": "The strongest trap. The final clause (the plants grew 15 percent less) does add new information, which makes the sentence look like a further point. But its main finding, a fungus taking sugar while giving almost no phosphorus, is the very behavior the previous sentence described, so the sentence illustrates that claim rather than adding a separate one.",
+    "B": "\"In other words\" introduces a rephrasing of the same idea. The study is not the general claim said again more plainly; it is one named researcher's experiment with one species, and it adds the growth result.",
+    "C": "\"As a result\" would make Valdano's finding an effect of the fungi's behavior. The study is evidence of that behavior, not something the behavior caused."
+  },
+  "glossary": {
+    "grow": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to live and develop",
+      "synonyms": [
+        "develop",
+        "spread",
+        "sprout"
+      ],
+      "de": "wachsen"
+    },
+    "plant": {
+      "lemma": "plant",
+      "pos": "noun",
+      "definition": "a living thing that grows in the ground, such as a flower or tree",
+      "synonyms": [
+        "flora",
+        "vegetation",
+        "herb"
+      ],
+      "de": "die Pflanze"
+    },
+    "roots": {
+      "lemma": "root",
+      "pos": "noun",
+      "definition": "the part of a plant that grows underground",
+      "synonyms": [
+        "rootlet",
+        "tuber",
+        "rhizome"
+      ],
+      "de": "die Wurzel"
+    },
+    "trade": {
+      "lemma": "trade",
+      "pos": "verb",
+      "definition": "to give something in exchange for something else",
+      "synonyms": [
+        "exchange",
+        "swap",
+        "barter"
+      ],
+      "de": "tauschen"
+    },
+    "soil": {
+      "lemma": "soil",
+      "pos": "noun",
+      "definition": "the top layer of earth in which plants grow",
+      "synonyms": [
+        "earth",
+        "ground",
+        "dirt"
+      ],
+      "de": "der Boden, die Erde"
+    },
+    "plants": {
+      "lemma": "plant",
+      "pos": "noun",
+      "definition": "a living thing that grows in the ground, such as a flower or tree",
+      "synonyms": [
+        "flora",
+        "vegetation",
+        "herb"
+      ],
+      "de": "die Pflanze"
+    },
+    "produce": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to make or create something",
+      "synonyms": [
+        "make",
+        "create",
+        "generate"
+      ],
+      "de": "erzeugen, hervorbringen"
+    },
+    "described": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "characterize",
+        "present"
+      ],
+      "de": "beschreiben"
+    },
+    "reliable": {
+      "lemma": "reliable",
+      "pos": "adjective",
+      "definition": "able to be trusted to behave well consistently",
+      "synonyms": [
+        "dependable",
+        "trustworthy",
+        "steady"
+      ],
+      "de": "zuverlässig"
+    },
+    "conditions": {
+      "lemma": "condition",
+      "pos": "noun",
+      "definition": "a situation or circumstance that affects how something happens",
+      "synonyms": [
+        "circumstances",
+        "situations",
+        "settings"
+      ],
+      "de": "die Bedingung"
+    },
+    "change": {
+      "lemma": "change",
+      "pos": "verb",
+      "definition": "to become different",
+      "synonyms": [
+        "alter",
+        "vary",
+        "shift"
+      ],
+      "de": "sich ändern"
+    },
+    "greenhouse": {
+      "lemma": "greenhouse",
+      "pos": "noun",
+      "definition": "a glass building for plants; a greenhouse gas traps heat in the atmosphere",
+      "synonyms": [
+        "glasshouse",
+        "hothouse"
+      ],
+      "de": "das Treibhaus"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a detailed piece of research on a subject",
+      "synonyms": [
+        "research",
+        "investigation",
+        "analysis"
+      ],
+      "de": "die Studie, die Untersuchung"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "added": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to put something into a mixture",
+      "synonyms": [
+        "put in",
+        "include",
+        "supply"
+      ],
+      "de": "hinzufügen, zugeben"
+    },
+    "common": {
+      "lemma": "common",
+      "pos": "adjective",
+      "definition": "widely shared or used",
+      "synonyms": [
+        "widespread",
+        "usual",
+        "popular"
+      ],
+      "de": "verbreitet, üblich"
+    },
+    "species": {
+      "lemma": "species",
+      "pos": "noun",
+      "definition": "a group of plants or animals of the same kind",
+      "synonyms": [
+        "kind",
+        "type",
+        "variety"
+      ],
+      "de": "die Art, die Spezies"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "definition": "\"go on doing\": to continue doing something",
+      "synonyms": [
+        "continue",
+        "keep",
+        "carry on"
+      ],
+      "de": "weitermachen (go on)"
+    },
+    "drawing": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "to take or pull something in from a source",
+      "synonyms": [
+        "take in",
+        "extract",
+        "absorb",
+        "pull"
+      ],
+      "de": "beziehen, aufnehmen"
+    },
+    "sugar": {
+      "lemma": "sugar",
+      "pos": "noun",
+      "definition": "a sweet substance; here, the sugar a plant makes from sunlight",
+      "synonyms": [
+        "sucrose",
+        "carbohydrate",
+        "glucose"
+      ],
+      "de": "der Zucker"
+    },
+    "host": {
+      "lemma": "host",
+      "pos": "noun",
+      "definition": "a plant or animal that another organism lives on or in (used before a noun)",
+      "synonyms": [
+        "carrier",
+        "supporter",
+        "base organism"
+      ],
+      "de": "der Wirt"
+    },
+    "return": {
+      "lemma": "return",
+      "pos": "noun",
+      "definition": "\"in return\": as payment or exchange for something received",
+      "synonyms": [
+        "exchange",
+        "repayment",
+        "reciprocation"
+      ],
+      "de": "im Gegenzug (in return)"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "moreover": {
+      "lemma": "moreover",
+      "pos": "adverb",
+      "definition": "in addition; used to add a further point",
+      "synonyms": [
+        "furthermore",
+        "besides",
+        "in addition"
+      ],
+      "de": "außerdem, zudem"
+    },
+    "example": {
+      "lemma": "example",
+      "pos": "noun",
+      "definition": "something that shows what others of the same kind are like ('for example')",
+      "synonyms": [
+        "instance",
+        "case",
+        "illustration"
+      ],
+      "de": "das Beispiel"
+    },
+    "mycorrhizal": {
+      "lemma": "mycorrhizal",
+      "pos": "adjective",
+      "definition": "living in partnership with plant roots (said of fungi)",
+      "synonyms": [
+        "root-associated",
+        "symbiotic",
+        "root-fungal"
+      ],
+      "de": "Mykorrhiza-"
+    },
+    "fungi": {
+      "lemma": "fungus",
+      "pos": "noun",
+      "definition": "a living thing such as a mushroom or mold that feeds on other matter",
+      "synonyms": [
+        "mushroom",
+        "mold",
+        "mycete"
+      ],
+      "de": "der Pilz"
+    },
+    "minerals": {
+      "lemma": "mineral",
+      "pos": "noun",
+      "definition": "a natural substance in the soil, such as phosphorus or iron, that living things need",
+      "synonyms": [
+        "nutrient",
+        "element",
+        "inorganic substance"
+      ],
+      "de": "der Mineralstoff"
+    },
+    "sugars": {
+      "lemma": "sugar",
+      "pos": "noun",
+      "definition": "a sweet substance; here, the sugars a plant makes from sunlight",
+      "synonyms": [
+        "carbohydrate",
+        "sucrose",
+        "glucose"
+      ],
+      "de": "der Zucker"
+    },
+    "partners": {
+      "lemma": "partner",
+      "pos": "noun",
+      "definition": "one of two who work together and share benefits",
+      "synonyms": [
+        "ally",
+        "associate",
+        "collaborator"
+      ],
+      "de": "der Partner"
+    },
+    "mycologist": {
+      "lemma": "mycologist",
+      "pos": "noun",
+      "definition": "a scientist who studies fungi",
+      "synonyms": [
+        "fungus scientist",
+        "fungal biologist",
+        "botanist"
+      ],
+      "de": "der Mykologe"
+    },
+    "esther": {
+      "lemma": "Esther",
+      "pos": "proper noun",
+      "definition": "first name of Esther Valdano, the mycologist in the text",
+      "synonyms": [],
+      "de": "Esther"
+    },
+    "valdano": {
+      "lemma": "Valdano",
+      "pos": "proper noun",
+      "definition": "family name of Esther Valdano, the mycologist in the text",
+      "synonyms": [],
+      "de": "Valdano"
+    },
+    "phosphorus": {
+      "lemma": "phosphorus",
+      "pos": "noun",
+      "definition": "a chemical element plants need to grow, found in soil",
+      "synonyms": [
+        "phosphate",
+        "mineral nutrient",
+        "fertilizer element"
+      ],
+      "de": "der Phosphor"
+    },
+    "fungal": {
+      "lemma": "fungal",
+      "pos": "adjective",
+      "definition": "relating to fungi",
+      "synonyms": [
+        "fungous",
+        "mycotic",
+        "mushroom"
+      ],
+      "de": "Pilz-"
+    },
+    "delivering": {
+      "lemma": "deliver",
+      "pos": "verb",
+      "definition": "to bring or hand over something to someone",
+      "synonyms": [
+        "supply",
+        "provide",
+        "hand over"
+      ],
+      "de": "liefern"
+    },
+    "keep": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to continue doing something",
+      "synonyms": [
+        "continue",
+        "go on",
+        "carry on"
+      ],
+      "de": "weiterhin tun, fortfahren"
+    },
+    "collecting": {
+      "lemma": "collect",
+      "pos": "verb",
+      "definition": "to take or gather something from a source",
+      "synonyms": [
+        "gather",
+        "take",
+        "draw"
+      ],
+      "de": "sammeln, einziehen"
+    },
+    "hosts": {
+      "lemma": "host",
+      "pos": "noun",
+      "definition": "a plant or animal that another organism lives on or in",
+      "synonyms": [
+        "carrier",
+        "partner plant",
+        "supporter"
+      ],
+      "de": "der Wirt"
+    },
+    "giving": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "\"give back\": to return something in exchange",
+      "synonyms": [
+        "return",
+        "repay",
+        "hand back"
+      ],
+      "de": "zurückgeben (give back)"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adverb",
+      "definition": "in return (in \"give back\")",
+      "synonyms": [
+        "in return",
+        "in exchange"
+      ],
+      "de": "zurück"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "pronoun",
+      "definition": "only a small amount",
+      "synonyms": [
+        "not much",
+        "a bit",
+        "hardly anything"
+      ],
+      "de": "wenig"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "definition": "not anything",
+      "synonyms": [
+        "none",
+        "zero",
+        "nil"
+      ],
+      "de": "nichts"
+    },
+    "grew": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to increase in size as a living thing develops",
+      "synonyms": [
+        "develop",
+        "enlarge",
+        "thrive"
+      ],
+      "de": "wachsen"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "definition": "a part of each hundred (15 percent = 15 out of 100)",
+      "synonyms": [
+        "per cent",
+        "percentage",
+        "part in a hundred"
+      ],
+      "de": "das Prozent"
+    },
+    "partner": {
+      "lemma": "partner",
+      "pos": "noun",
+      "definition": "one of two who live or work together and share benefits",
+      "synonyms": [
+        "ally",
+        "associate",
+        "companion"
+      ],
+      "de": "der Partner"
+    },
+    "words": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a unit of language (in \"In other words\": said differently, to restate)",
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "de": "das Wort (mit anderen Worten)"
+    },
+    "result": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "something caused by something else (in \"As a result\": because of this)",
+      "synonyms": [
+        "outcome",
+        "consequence",
+        "effect"
+      ],
+      "de": "das Ergebnis (infolgedessen)"
+    }
+  }
+}

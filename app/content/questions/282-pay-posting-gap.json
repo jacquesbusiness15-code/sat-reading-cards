@@ -1,0 +1,855 @@
+{
+  "id": "q-pay-posting-gap",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "Pay-transparency laws, which require employers to state a salary range in every job listing, are often credited with narrowing gender pay gaps. Skeptics grant that women's pay may get a modest lift, but they contend that most of the narrowing comes from holding back men's pay, since employers who must defend every offer have less room for the individually negotiated raises that men more often receive. Economist Johanna Lindqvist-Obi, studying one country's 2019 law (which exempted firms with fewer than 50 employees), compared pay growth over the next four years and argues that her results bear out the skeptics' account."
+    }
+  ],
+  "chart": {
+    "kind": "bar",
+    "title": "Growth in average pay, 2019–2023",
+    "yLabel": "Increase in average pay",
+    "unit": "%",
+    "categories": [
+      "Covered firms (50+ employees)",
+      "Exempt firms (under 50 employees)"
+    ],
+    "series": [
+      {
+        "name": "Men",
+        "values": [
+          6,
+          12
+        ]
+      },
+      {
+        "name": "Women",
+        "values": [
+          12,
+          11.5
+        ]
+      }
+    ]
+  },
+  "question": "Which choice most effectively uses data from the graph to support Lindqvist-Obi's argument?",
+  "choices": {
+    "A": "Men at covered firms saw their pay rise 6 points less than men at exempt firms, a shortfall many times larger than women's gain from coverage.",
+    "B": "At covered firms, men's pay grew only half as much as women's pay did over the four years, 6 percent compared with 12 percent.",
+    "C": "Women at covered firms gained half a point more in pay growth than women at exempt firms did, 12 percent against 11.5 percent.",
+    "D": "Without the law, the gap would not have narrowed: at exempt firms, men's pay outgrew women's by half a point over the same years."
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "The skeptics' account is about where the narrowing comes from: mostly from holding back men's pay, with at most a modest lift for women. Exempt firms (fewer than 50 employees, named only in the parenthesis) show how pay grew without the law. Men's pay grew 12 − 6 = 6 points less at covered firms; women's grew 12 − 11.5 = 0.5 points more. The men's shortfall is twelve times the women's gain, which is what A says.",
+  "why": {
+    "B": "The strongest trap: \"only half as much\" sounds like men's pay being held back, but it compares men with women at the same firms. That shows the gap narrowing, not why; men's pay could have grown normally while women's jumped. Exempt firms are needed to show whose pay departed from its usual path.",
+    "C": "True, but it is the point the skeptics concede (\"a modest lift\") rather than their claim that most of the narrowing comes from men's pay.",
+    "D": "The right finding, the wrong conclusion. Exempt firms do show that the law narrowed the gap, which is what supporters of the law claim; the choice says nothing about whether men's or women's pay did the narrowing."
+  },
+  "glossary": {
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employs",
+        "applies",
+        "draws on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and numbers collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ],
+      "de": "die Daten"
+    },
+    "graph": {
+      "lemma": "graph",
+      "pos": "noun",
+      "definition": "a drawing that shows numbers as bars or lines",
+      "synonyms": [
+        "chart",
+        "diagram",
+        "plot"
+      ],
+      "de": "das Diagramm"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to give evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim backed by reasons",
+      "synonyms": [
+        "case",
+        "contention",
+        "position"
+      ],
+      "de": "das Argument, die These"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to claim and give reasons for",
+      "synonyms": [
+        "contends",
+        "maintains",
+        "claims"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "economist": {
+      "lemma": "economist",
+      "pos": "noun",
+      "definition": "an expert who studies how money, goods and work are produced and shared",
+      "synonyms": [
+        "financial analyst",
+        "political economist"
+      ],
+      "de": "der Ökonom, die Ökonomin"
+    },
+    "compared": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to set side by side to see differences ('compared with' = measured against)",
+      "synonyms": [
+        "measured against",
+        "set against",
+        "contrasted"
+      ],
+      "de": "verglichen (mit)"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "definition": "parts out of every hundred",
+      "synonyms": [
+        "per cent",
+        "percentage"
+      ],
+      "de": "das Prozent"
+    },
+    "pay-transparency": {
+      "lemma": "pay transparency",
+      "pos": "noun",
+      "definition": "openness about how much jobs pay; here used before a noun",
+      "synonyms": [
+        "salary openness",
+        "wage disclosure",
+        "pay openness"
+      ],
+      "de": "die Lohntransparenz; Lohntransparenz-"
+    },
+    "laws": {
+      "lemma": "law",
+      "pos": "noun",
+      "definition": "rules made by a government",
+      "synonyms": [
+        "statutes",
+        "acts",
+        "regulations"
+      ],
+      "de": "die Gesetze"
+    },
+    "require": {
+      "lemma": "require",
+      "pos": "verb",
+      "definition": "to make something necessary by rule",
+      "synonyms": [
+        "oblige",
+        "compel",
+        "demand"
+      ],
+      "de": "verlangen, vorschreiben"
+    },
+    "employers": {
+      "lemma": "employer",
+      "pos": "noun",
+      "definition": "a person or company that pays people to work",
+      "synonyms": [
+        "companies",
+        "firms",
+        "bosses"
+      ],
+      "de": "die Arbeitgeber"
+    },
+    "state": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to say or write clearly",
+      "synonyms": [
+        "give",
+        "declare",
+        "specify"
+      ],
+      "de": "angeben"
+    },
+    "salary": {
+      "lemma": "salary",
+      "pos": "noun",
+      "definition": "fixed pay for a job; here used before a noun",
+      "synonyms": [
+        "pay",
+        "wage",
+        "earnings"
+      ],
+      "de": "das Gehalt; Gehalts-"
+    },
+    "range": {
+      "lemma": "range",
+      "pos": "noun",
+      "definition": "the span between a lowest and a highest amount",
+      "synonyms": [
+        "band",
+        "span",
+        "bracket"
+      ],
+      "de": "die Spanne"
+    },
+    "job": {
+      "lemma": "job",
+      "pos": "noun",
+      "definition": "paid work; here used before a noun",
+      "synonyms": [
+        "position",
+        "post",
+        "role"
+      ],
+      "de": "die Stelle; Stellen-"
+    },
+    "listing": {
+      "lemma": "listing",
+      "pos": "noun",
+      "definition": "a published notice, such as a job advertisement",
+      "synonyms": [
+        "posting",
+        "advertisement",
+        "notice"
+      ],
+      "de": "die Anzeige, die Ausschreibung"
+    },
+    "credited": {
+      "lemma": "credit",
+      "pos": "verb",
+      "definition": "to say that something caused a good result",
+      "synonyms": [
+        "praised",
+        "acknowledged",
+        "recognized"
+      ],
+      "de": "zugeschrieben (werden)"
+    },
+    "narrowing": {
+      "lemma": "narrow",
+      "pos": "verb",
+      "definition": "to make a difference smaller",
+      "synonyms": [
+        "closing",
+        "reducing",
+        "shrinking"
+      ],
+      "de": "verringern, verkleinern"
+    },
+    "gender": {
+      "lemma": "gender",
+      "pos": "noun",
+      "definition": "being male or female; here used before a noun",
+      "synonyms": [
+        "sex"
+      ],
+      "de": "das Geschlecht; geschlechtsspezifisch"
+    },
+    "pay": {
+      "lemma": "pay",
+      "pos": "noun",
+      "definition": "money received for work",
+      "synonyms": [
+        "wages",
+        "earnings",
+        "salary"
+      ],
+      "de": "der Lohn, die Bezahlung"
+    },
+    "gaps": {
+      "lemma": "gap",
+      "pos": "noun",
+      "definition": "differences between two groups' amounts",
+      "synonyms": [
+        "differences",
+        "disparities",
+        "divides"
+      ],
+      "de": "die Lücken, die Unterschiede"
+    },
+    "skeptics": {
+      "lemma": "skeptic",
+      "pos": "noun",
+      "definition": "a person who doubts a common claim",
+      "synonyms": [
+        "doubters",
+        "critics",
+        "cynics"
+      ],
+      "de": "die Skeptiker"
+    },
+    "gap": {
+      "lemma": "gap",
+      "pos": "noun",
+      "definition": "a difference between two groups' amounts",
+      "synonyms": [
+        "difference",
+        "disparity",
+        "divide"
+      ],
+      "de": "die Lücke, der Unterschied"
+    },
+    "women": {
+      "lemma": "woman",
+      "pos": "noun",
+      "definition": "adult female people",
+      "synonyms": [
+        "females",
+        "ladies"
+      ],
+      "de": "die Frauen"
+    },
+    "holding": {
+      "lemma": "hold back",
+      "pos": "phrasal verb",
+      "definition": "'holding back' = keeping from rising",
+      "synonyms": [
+        "restraining",
+        "curbing",
+        "checking"
+      ],
+      "de": "zurückhalten, bremsen"
+    },
+    "back": {
+      "lemma": "hold back",
+      "pos": "phrasal verb",
+      "definition": "part of 'holding back': keeping from rising",
+      "synonyms": [
+        "restraining",
+        "curbing"
+      ],
+      "de": "zurück (zurückhalten)"
+    },
+    "men": {
+      "lemma": "man",
+      "pos": "noun",
+      "definition": "adult male people",
+      "synonyms": [
+        "males",
+        "gentlemen"
+      ],
+      "de": "die Männer"
+    },
+    "defend": {
+      "lemma": "defend",
+      "pos": "verb",
+      "definition": "to justify something against criticism",
+      "synonyms": [
+        "justify",
+        "explain",
+        "vindicate"
+      ],
+      "de": "rechtfertigen, verteidigen"
+    },
+    "offer": {
+      "lemma": "offer",
+      "pos": "noun",
+      "definition": "a proposed salary for a job",
+      "synonyms": [
+        "proposal",
+        "bid",
+        "deal"
+      ],
+      "de": "das Angebot"
+    },
+    "room": {
+      "lemma": "room",
+      "pos": "noun",
+      "definition": "freedom or opportunity to act",
+      "synonyms": [
+        "leeway",
+        "scope",
+        "latitude"
+      ],
+      "de": "der Spielraum"
+    },
+    "individually": {
+      "lemma": "individually",
+      "pos": "adverb",
+      "definition": "one person at a time, separately",
+      "synonyms": [
+        "separately",
+        "personally",
+        "singly"
+      ],
+      "de": "einzeln, individuell"
+    },
+    "negotiated": {
+      "lemma": "negotiate",
+      "pos": "verb",
+      "definition": "to reach by bargaining",
+      "synonyms": [
+        "bargained",
+        "arranged",
+        "worked out"
+      ],
+      "de": "ausgehandelt"
+    },
+    "raises": {
+      "lemma": "raise",
+      "pos": "noun",
+      "definition": "increases in pay",
+      "synonyms": [
+        "pay rises",
+        "increases",
+        "increments"
+      ],
+      "de": "die Gehaltserhöhungen"
+    },
+    "receive": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to get",
+      "synonyms": [
+        "get",
+        "obtain",
+        "gain"
+      ],
+      "de": "erhalten"
+    },
+    "country": {
+      "lemma": "country",
+      "pos": "noun",
+      "definition": "a nation",
+      "synonyms": [
+        "nation",
+        "state",
+        "land"
+      ],
+      "de": "das Land"
+    },
+    "law": {
+      "lemma": "law",
+      "pos": "noun",
+      "definition": "a rule made by a government",
+      "synonyms": [
+        "statute",
+        "act",
+        "regulation"
+      ],
+      "de": "das Gesetz"
+    },
+    "firms": {
+      "lemma": "firm",
+      "pos": "noun",
+      "definition": "businesses or companies",
+      "synonyms": [
+        "companies",
+        "businesses",
+        "employers"
+      ],
+      "de": "die Firmen, die Unternehmen"
+    },
+    "employees": {
+      "lemma": "employee",
+      "pos": "noun",
+      "definition": "people paid to work for a company",
+      "synonyms": [
+        "workers",
+        "staff",
+        "personnel"
+      ],
+      "de": "die Beschäftigten"
+    },
+    "johanna": {
+      "lemma": "Johanna",
+      "pos": "proper noun",
+      "definition": "first name of the economist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Ökonomin"
+    },
+    "lindqvist-obi": {
+      "lemma": "Lindqvist-Obi",
+      "pos": "proper noun",
+      "definition": "family name of the economist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Ökonomin"
+    },
+    "growth": {
+      "lemma": "growth",
+      "pos": "noun",
+      "definition": "an increase in amount",
+      "synonyms": [
+        "increase",
+        "rise",
+        "gain"
+      ],
+      "de": "das Wachstum, der Anstieg"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "definition": "coming right after",
+      "synonyms": [
+        "following",
+        "subsequent",
+        "ensuing"
+      ],
+      "de": "nächste, folgende"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "periods of twelve months",
+      "synonyms": [
+        "twelve-month periods"
+      ],
+      "de": "die Jahre"
+    },
+    "covered": {
+      "lemma": "covered",
+      "pos": "adjective",
+      "definition": "included under a law",
+      "synonyms": [
+        "included",
+        "subject to the law",
+        "affected"
+      ],
+      "de": "erfasst, betroffen"
+    },
+    "exempt": {
+      "lemma": "exempt",
+      "pos": "adjective",
+      "definition": "freed from a rule that applies to others",
+      "synonyms": [
+        "excused",
+        "excluded",
+        "spared"
+      ],
+      "de": "ausgenommen, befreit"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "findings of a study",
+      "synonyms": [
+        "findings",
+        "outcomes",
+        "data"
+      ],
+      "de": "die Ergebnisse"
+    },
+    "bear": {
+      "lemma": "bear out",
+      "pos": "phrasal verb",
+      "definition": "'bear out' = to confirm or support",
+      "synonyms": [
+        "confirm",
+        "support",
+        "vindicate"
+      ],
+      "de": "bestätigen"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "noun",
+      "definition": "an explanation of how something happens",
+      "synonyms": [
+        "explanation",
+        "version",
+        "theory"
+      ],
+      "de": "die Erklärung, die Darstellung"
+    },
+    "grew": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to increase",
+      "synonyms": [
+        "increased",
+        "rose",
+        "climbed"
+      ],
+      "de": "wuchs, stieg"
+    },
+    "half": {
+      "lemma": "half",
+      "pos": "noun",
+      "definition": "one of two equal parts ('half as much')",
+      "synonyms": [
+        "fifty percent",
+        "one-half"
+      ],
+      "de": "die Hälfte (halb so viel)"
+    },
+    "grant": {
+      "lemma": "grant",
+      "pos": "verb",
+      "definition": "to admit that something is true",
+      "synonyms": [
+        "concede",
+        "admit",
+        "allow"
+      ],
+      "de": "zugestehen, einräumen"
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "definition": "to receive",
+      "synonyms": [
+        "receive",
+        "obtain",
+        "gain"
+      ],
+      "de": "bekommen"
+    },
+    "modest": {
+      "lemma": "modest",
+      "pos": "adjective",
+      "definition": "fairly small",
+      "synonyms": [
+        "small",
+        "slight",
+        "moderate"
+      ],
+      "de": "bescheiden, gering"
+    },
+    "lift": {
+      "lemma": "lift",
+      "pos": "noun",
+      "definition": "an increase",
+      "synonyms": [
+        "boost",
+        "rise",
+        "increase"
+      ],
+      "de": "der Anstieg, der Schub"
+    },
+    "contend": {
+      "lemma": "contend",
+      "pos": "verb",
+      "definition": "to argue that something is true",
+      "synonyms": [
+        "argue",
+        "maintain",
+        "claim"
+      ],
+      "de": "behaupten"
+    },
+    "comes": {
+      "lemma": "come from",
+      "pos": "phrasal verb",
+      "definition": "'comes from' = has its source in",
+      "synonyms": [
+        "results from",
+        "stems from",
+        "arises from"
+      ],
+      "de": "stammt von, rührt her von"
+    },
+    "studying": {
+      "lemma": "study",
+      "pos": "verb",
+      "definition": "to examine carefully",
+      "synonyms": [
+        "examining",
+        "investigating",
+        "analyzing"
+      ],
+      "de": "untersuchen"
+    },
+    "exempted": {
+      "lemma": "exempt",
+      "pos": "verb",
+      "definition": "to free from a rule",
+      "synonyms": [
+        "excused",
+        "excluded",
+        "spared"
+      ],
+      "de": "ausgenommen, befreit"
+    },
+    "fewer": {
+      "lemma": "few",
+      "pos": "adjective",
+      "definition": "a smaller number of",
+      "synonyms": [
+        "less",
+        "a smaller number of"
+      ],
+      "de": "weniger"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "definition": "to experience",
+      "synonyms": [
+        "experienced",
+        "had",
+        "underwent"
+      ],
+      "de": "erlebten, verzeichneten"
+    },
+    "rise": {
+      "lemma": "rise",
+      "pos": "verb",
+      "definition": "to go up",
+      "synonyms": [
+        "increase",
+        "climb",
+        "grow"
+      ],
+      "de": "steigen"
+    },
+    "points": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "percentage points; units on a scale",
+      "synonyms": [
+        "percentage points",
+        "units"
+      ],
+      "de": "die Prozentpunkte"
+    },
+    "shortfall": {
+      "lemma": "shortfall",
+      "pos": "noun",
+      "definition": "an amount by which something falls short",
+      "synonyms": [
+        "deficit",
+        "gap",
+        "shortage"
+      ],
+      "de": "der Rückstand, das Defizit"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "'many times larger' = multiplied many times",
+      "synonyms": [
+        "fold",
+        "multiples"
+      ],
+      "de": "-mal (vielmals)"
+    },
+    "larger": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "bigger",
+      "synonyms": [
+        "bigger",
+        "greater"
+      ],
+      "de": "größer"
+    },
+    "gain": {
+      "lemma": "gain",
+      "pos": "noun",
+      "definition": "an increase or benefit",
+      "synonyms": [
+        "increase",
+        "boost",
+        "rise"
+      ],
+      "de": "der Zugewinn"
+    },
+    "coverage": {
+      "lemma": "coverage",
+      "pos": "noun",
+      "definition": "being included under a law",
+      "synonyms": [
+        "inclusion",
+        "being covered",
+        "protection"
+      ],
+      "de": "die Erfassung (durch ein Gesetz)"
+    },
+    "gained": {
+      "lemma": "gain",
+      "pos": "verb",
+      "definition": "to get more of something",
+      "synonyms": [
+        "obtained",
+        "won",
+        "picked up"
+      ],
+      "de": "gewannen, legten zu"
+    },
+    "point": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "a percentage point ('half a point')",
+      "synonyms": [
+        "percentage point",
+        "unit"
+      ],
+      "de": "der Prozentpunkt"
+    },
+    "narrowed": {
+      "lemma": "narrow",
+      "pos": "verb",
+      "definition": "to become smaller (of a difference)",
+      "synonyms": [
+        "shrunk",
+        "closed",
+        "lessened"
+      ],
+      "de": "sich verringert"
+    },
+    "outgrew": {
+      "lemma": "outgrow",
+      "pos": "verb",
+      "definition": "to grow faster than",
+      "synonyms": [
+        "outpaced",
+        "grew faster than",
+        "exceeded"
+      ],
+      "de": "wuchs stärker als"
+    }
+  }
+}

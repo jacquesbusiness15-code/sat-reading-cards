@@ -1,0 +1,697 @@
+{
+  "id": "q-spondylus-rank",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "blocks": [
+    {
+      "text": "Neolithic burials in the Danube basin sometimes contain necklaces made from Spondylus shells, which came from the Aegean Sea hundreds of kilometers away. Some archaeologists argue that these necklaces signaled inherited rank—status a person held by birth—rather than status a person earned through accomplishments during life."
+    }
+  ],
+  "question": "Which finding, if true, would most directly support the archaeologists' argument?",
+  "choices": {
+    "A": "Spondylus necklaces have been found in burials at nearly every excavated Neolithic site in the Danube basin.",
+    "B": "Spondylus necklaces appear in the graves of some infants and young children at the sites, often alongside other rare objects.",
+    "C": "Broken Spondylus ornaments were frequently reworked into new ornaments rather than discarded.",
+    "D": "Adults buried with Spondylus necklaces tend to show fewer skeletal signs of strenuous physical labor than other adults do."
+  },
+  "answer": "B",
+  "explanation": "The argument separates status by birth from status earned in life. Infants and young children are too young to have earned anything. Prestige objects in their graves point to status they were born into.",
+  "why": {
+    "A": "Irrelevant to the distinction. How widespread the necklaces were says nothing about whether status was inherited or earned.",
+    "C": "Shows the shells were valued, but says nothing about how a wearer got their status.",
+    "D": "The strongest trap. It shows necklace wearers were privileged, but privilege fits earned status just as well as inherited status, so it cannot separate the two."
+  },
+  "glossary": {
+    "neolithic": {
+      "lemma": "Neolithic",
+      "pos": "adjective",
+      "definition": "belonging to the New Stone Age, when people began farming and making polished stone tools",
+      "synonyms": [
+        "New Stone Age",
+        "prehistoric"
+      ],
+      "de": "jungsteinzeitlich, neolithisch"
+    },
+    "burials": {
+      "lemma": "burial",
+      "pos": "noun",
+      "definition": "a grave in which a dead person has been placed, studied by archaeologists",
+      "synonyms": [
+        "grave",
+        "interment",
+        "tomb"
+      ],
+      "de": "die Bestattung, das Grab"
+    },
+    "danube": {
+      "lemma": "Danube",
+      "pos": "proper noun",
+      "definition": "a large river that flows through central and eastern Europe into the Black Sea",
+      "synonyms": [],
+      "de": "die Donau (Fluss in Mittel- und Osteuropa)"
+    },
+    "basin": {
+      "lemma": "basin",
+      "pos": "noun",
+      "definition": "the whole area of land drained by a river and its smaller streams",
+      "synonyms": [
+        "drainage area",
+        "watershed",
+        "catchment"
+      ],
+      "de": "das Becken, das Einzugsgebiet"
+    },
+    "sometimes": {
+      "lemma": "sometimes",
+      "pos": "adverb",
+      "definition": "on some occasions but not always",
+      "synonyms": [
+        "occasionally",
+        "at times",
+        "now and then"
+      ],
+      "de": "manchmal"
+    },
+    "contain": {
+      "lemma": "contain",
+      "pos": "verb",
+      "definition": "to have something inside",
+      "synonyms": [
+        "hold",
+        "include",
+        "enclose"
+      ],
+      "de": "enthalten"
+    },
+    "necklaces": {
+      "lemma": "necklace",
+      "pos": "noun",
+      "definition": "a piece of jewelry worn around the neck",
+      "synonyms": [
+        "chain",
+        "pendant",
+        "string of beads"
+      ],
+      "de": "die Halskette"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or create something from a material",
+      "synonyms": [
+        "produce",
+        "create",
+        "fashion"
+      ],
+      "de": "herstellen, machen"
+    },
+    "spondylus": {
+      "lemma": "Spondylus",
+      "pos": "proper noun",
+      "definition": "a kind of spiny oyster from the Mediterranean whose colorful shells were valued in prehistory",
+      "synonyms": [],
+      "de": "Stachelauster (Muschelgattung, deren Schalen als Schmuck dienten)"
+    },
+    "shells": {
+      "lemma": "shell",
+      "pos": "noun",
+      "definition": "the hard outer covering of a sea animal such as an oyster or mussel",
+      "synonyms": [
+        "seashell",
+        "casing",
+        "husk"
+      ],
+      "de": "die Muschelschale, die Muschel"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to have its origin in a particular place",
+      "synonyms": [
+        "originate",
+        "derive",
+        "stem"
+      ],
+      "de": "stammen, herkommen"
+    },
+    "aegean": {
+      "lemma": "Aegean",
+      "pos": "proper noun",
+      "definition": "the Aegean Sea, the part of the Mediterranean between Greece and Turkey",
+      "synonyms": [],
+      "de": "die Ägäis (Meer zwischen Griechenland und der Türkei)"
+    },
+    "sea": {
+      "lemma": "sea",
+      "pos": "noun",
+      "definition": "a large area of salt water, smaller than an ocean",
+      "synonyms": [
+        "ocean",
+        "waters",
+        "the deep"
+      ],
+      "de": "das Meer, die See"
+    },
+    "hundreds": {
+      "lemma": "hundred",
+      "pos": "noun",
+      "definition": "a group of a hundred; used in the plural for a large but unspecified number",
+      "synonyms": [
+        "many",
+        "scores"
+      ],
+      "de": "Hunderte"
+    },
+    "kilometers": {
+      "lemma": "kilometer",
+      "pos": "noun",
+      "definition": "a unit of distance equal to 1,000 meters",
+      "synonyms": [
+        "km"
+      ],
+      "de": "der Kilometer"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "definition": "at a distance from a place",
+      "synonyms": [
+        "distant",
+        "off",
+        "removed"
+      ],
+      "de": "entfernt, weg"
+    },
+    "archaeologists": {
+      "lemma": "archaeologist",
+      "pos": "noun",
+      "definition": "a scientist who studies past human societies by digging up and examining their remains",
+      "synonyms": [
+        "excavator",
+        "prehistorian",
+        "antiquarian"
+      ],
+      "de": "der Archäologe, die Archäologin"
+    },
+    "argue": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in order to show that something is true",
+      "synonyms": [
+        "contend",
+        "claim",
+        "maintain",
+        "assert"
+      ],
+      "de": "argumentieren, die These vertreten"
+    },
+    "signaled": {
+      "lemma": "signal",
+      "pos": "verb",
+      "definition": "to show or indicate something, especially without words",
+      "synonyms": [
+        "indicate",
+        "mark",
+        "show",
+        "denote"
+      ],
+      "de": "anzeigen, signalisieren"
+    },
+    "inherited": {
+      "lemma": "inherited",
+      "pos": "adjective",
+      "definition": "received from parents or ancestors rather than gained by one's own effort",
+      "synonyms": [
+        "hereditary",
+        "ancestral",
+        "passed down"
+      ],
+      "de": "ererbt, vererbt"
+    },
+    "rank": {
+      "lemma": "rank",
+      "pos": "noun",
+      "definition": "a person's position or level in a social hierarchy",
+      "synonyms": [
+        "status",
+        "standing",
+        "position",
+        "station"
+      ],
+      "de": "der Rang, der Stand"
+    },
+    "status": {
+      "lemma": "status",
+      "pos": "noun",
+      "definition": "a person's social position compared with others",
+      "synonyms": [
+        "standing",
+        "rank",
+        "prestige"
+      ],
+      "de": "der Status, das Ansehen"
+    },
+    "person": {
+      "lemma": "person",
+      "pos": "noun",
+      "definition": "a human being; an individual",
+      "synonyms": [
+        "individual",
+        "human",
+        "someone"
+      ],
+      "de": "die Person, der Mensch"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to have or occupy a position or rank",
+      "synonyms": [
+        "occupy",
+        "have",
+        "possess"
+      ],
+      "de": "innehaben, besitzen"
+    },
+    "birth": {
+      "lemma": "birth",
+      "pos": "noun",
+      "definition": "the beginning of life; here, the family a person is born into",
+      "synonyms": [
+        "descent",
+        "lineage",
+        "origin"
+      ],
+      "de": "die Geburt, die Herkunft"
+    },
+    "earned": {
+      "lemma": "earn",
+      "pos": "verb",
+      "definition": "to gain something because of what one has done",
+      "synonyms": [
+        "gain",
+        "achieve",
+        "win",
+        "merit"
+      ],
+      "de": "sich verdienen, erwerben"
+    },
+    "accomplishments": {
+      "lemma": "accomplishment",
+      "pos": "noun",
+      "definition": "something successfully achieved through effort or skill",
+      "synonyms": [
+        "achievement",
+        "feat",
+        "success"
+      ],
+      "de": "die Leistung, die Errungenschaft"
+    },
+    "life": {
+      "lemma": "life",
+      "pos": "noun",
+      "definition": "the period between a person's birth and death",
+      "synonyms": [
+        "lifetime",
+        "existence",
+        "lifespan"
+      ],
+      "de": "das Leben"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "a fact or result discovered through research",
+      "synonyms": [
+        "discovery",
+        "result",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "definition": "in accordance with fact; correct",
+      "synonyms": [
+        "accurate",
+        "correct",
+        "factual"
+      ],
+      "de": "wahr, zutreffend"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "in a clear, immediate way, without anything in between",
+      "synonyms": [
+        "straightforwardly",
+        "immediately",
+        "plainly"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to provide evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "confirm",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim and the reasons given for believing it",
+      "synonyms": [
+        "case",
+        "claim",
+        "reasoning",
+        "thesis"
+      ],
+      "de": "das Argument, die These"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something, especially by searching",
+      "synonyms": [
+        "discover",
+        "uncover",
+        "locate"
+      ],
+      "de": "finden, entdecken"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "very close to; almost",
+      "synonyms": [
+        "almost",
+        "practically",
+        "virtually"
+      ],
+      "de": "fast, beinahe"
+    },
+    "excavated": {
+      "lemma": "excavate",
+      "pos": "verb",
+      "definition": "to dig in the ground carefully to find ancient objects or remains",
+      "synonyms": [
+        "dig up",
+        "unearth",
+        "exhume"
+      ],
+      "de": "ausgraben"
+    },
+    "site": {
+      "lemma": "site",
+      "pos": "noun",
+      "definition": "a place where something was or where archaeologists dig",
+      "synonyms": [
+        "location",
+        "place",
+        "spot"
+      ],
+      "de": "die Fundstätte, der Fundort"
+    },
+    "appear": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to be present or be found in a place",
+      "synonyms": [
+        "occur",
+        "turn up",
+        "be found"
+      ],
+      "de": "vorkommen, auftauchen"
+    },
+    "graves": {
+      "lemma": "grave",
+      "pos": "noun",
+      "definition": "a place in the ground where a dead body is buried",
+      "synonyms": [
+        "tomb",
+        "burial",
+        "sepulcher"
+      ],
+      "de": "das Grab"
+    },
+    "infants": {
+      "lemma": "infant",
+      "pos": "noun",
+      "definition": "a very young child or baby",
+      "synonyms": [
+        "baby",
+        "newborn",
+        "toddler"
+      ],
+      "de": "der Säugling, das Kleinkind"
+    },
+    "young": {
+      "lemma": "young",
+      "pos": "adjective",
+      "definition": "having lived for only a short time",
+      "synonyms": [
+        "little",
+        "juvenile",
+        "youthful"
+      ],
+      "de": "jung, klein"
+    },
+    "children": {
+      "lemma": "child",
+      "pos": "noun",
+      "definition": "a young human being below the age of full development",
+      "synonyms": [
+        "kid",
+        "youngster",
+        "minor"
+      ],
+      "de": "das Kind"
+    },
+    "sites": {
+      "lemma": "site",
+      "pos": "noun",
+      "definition": "a place where archaeologists dig and find remains",
+      "synonyms": [
+        "location",
+        "place",
+        "excavation"
+      ],
+      "de": "die Fundstätte, der Fundort"
+    },
+    "alongside": {
+      "lemma": "alongside",
+      "pos": "preposition",
+      "definition": "together with; next to",
+      "synonyms": [
+        "together with",
+        "beside",
+        "along with"
+      ],
+      "de": "neben, zusammen mit"
+    },
+    "rare": {
+      "lemma": "rare",
+      "pos": "adjective",
+      "definition": "not found very often and therefore valuable",
+      "synonyms": [
+        "scarce",
+        "uncommon",
+        "unusual"
+      ],
+      "de": "selten, rar"
+    },
+    "objects": {
+      "lemma": "object",
+      "pos": "noun",
+      "definition": "a thing that can be seen and touched",
+      "synonyms": [
+        "item",
+        "article",
+        "artifact"
+      ],
+      "de": "der Gegenstand, das Objekt"
+    },
+    "broken": {
+      "lemma": "broken",
+      "pos": "adjective",
+      "definition": "damaged and in pieces",
+      "synonyms": [
+        "damaged",
+        "shattered",
+        "cracked"
+      ],
+      "de": "zerbrochen, kaputt"
+    },
+    "ornaments": {
+      "lemma": "ornament",
+      "pos": "noun",
+      "definition": "a small object worn or used for decoration",
+      "synonyms": [
+        "decoration",
+        "adornment",
+        "trinket"
+      ],
+      "de": "der Schmuck, das Schmuckstück"
+    },
+    "frequently": {
+      "lemma": "frequently",
+      "pos": "adverb",
+      "definition": "often; many times",
+      "synonyms": [
+        "often",
+        "regularly",
+        "commonly"
+      ],
+      "de": "häufig, oft"
+    },
+    "reworked": {
+      "lemma": "rework",
+      "pos": "verb",
+      "definition": "to make something again into a new form",
+      "synonyms": [
+        "remake",
+        "refashion",
+        "reshape"
+      ],
+      "de": "umarbeiten, neu bearbeiten"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "recently made; not existing before",
+      "synonyms": [
+        "fresh",
+        "novel",
+        "recent"
+      ],
+      "de": "neu"
+    },
+    "discarded": {
+      "lemma": "discard",
+      "pos": "verb",
+      "definition": "to throw something away because it is no longer wanted",
+      "synonyms": [
+        "throw away",
+        "dispose of",
+        "scrap"
+      ],
+      "de": "wegwerfen, verwerfen"
+    },
+    "adults": {
+      "lemma": "adult",
+      "pos": "noun",
+      "definition": "a fully grown person",
+      "synonyms": [
+        "grown-up",
+        "mature person"
+      ],
+      "de": "der/die Erwachsene"
+    },
+    "buried": {
+      "lemma": "bury",
+      "pos": "verb",
+      "definition": "to put a dead body in the ground",
+      "synonyms": [
+        "inter",
+        "entomb",
+        "lay to rest"
+      ],
+      "de": "begraben, bestatten"
+    },
+    "tend": {
+      "lemma": "tend",
+      "pos": "verb",
+      "definition": "to be likely to behave or be a certain way",
+      "synonyms": [
+        "be inclined",
+        "be apt",
+        "be likely"
+      ],
+      "de": "dazu neigen, tendieren"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to have a visible sign or feature",
+      "synonyms": [
+        "display",
+        "exhibit",
+        "reveal"
+      ],
+      "de": "zeigen, aufweisen"
+    },
+    "fewer": {
+      "lemma": "few",
+      "pos": "adjective",
+      "definition": "a smaller number of",
+      "synonyms": [
+        "less",
+        "not as many"
+      ],
+      "de": "weniger"
+    },
+    "skeletal": {
+      "lemma": "skeletal",
+      "pos": "adjective",
+      "definition": "relating to the bones of the body",
+      "synonyms": [
+        "bony",
+        "osteological"
+      ],
+      "de": "Skelett-, skelettal"
+    },
+    "signs": {
+      "lemma": "sign",
+      "pos": "noun",
+      "definition": "a mark or feature that shows something has happened",
+      "synonyms": [
+        "indication",
+        "evidence",
+        "trace",
+        "mark"
+      ],
+      "de": "das Anzeichen, die Spur"
+    },
+    "strenuous": {
+      "lemma": "strenuous",
+      "pos": "adjective",
+      "definition": "needing a lot of physical effort",
+      "synonyms": [
+        "arduous",
+        "exhausting",
+        "demanding",
+        "grueling"
+      ],
+      "de": "anstrengend, mühsam"
+    },
+    "physical": {
+      "lemma": "physical",
+      "pos": "adjective",
+      "definition": "relating to the body",
+      "synonyms": [
+        "bodily",
+        "manual",
+        "corporeal"
+      ],
+      "de": "körperlich"
+    },
+    "labor": {
+      "lemma": "labor",
+      "pos": "noun",
+      "definition": "hard physical work",
+      "synonyms": [
+        "work",
+        "toil",
+        "exertion"
+      ],
+      "de": "die Arbeit, die Schwerarbeit"
+    }
+  }
+}

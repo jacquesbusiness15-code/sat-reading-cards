@@ -1,0 +1,657 @@
+{
+  "id": "q-web-decorations",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Many orb-weaving spiders add conspicuous zigzag bands of silk, called stabilimenta, to their webs. A long-standing hypothesis holds that the bands, which reflect ultraviolet light, lure insect prey. In a field study in Queensland, arachnologist Imogen Pryce removed the bands from half the webs of the spider Argiope keyserlingi. Webs she left decorated drew about a third more flying insects, a total that included more than twice as many visits from the wasps that hunt these spiders. These results suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "spiders on decorated webs capture fewer edible insects than spiders on undecorated webs do.",
+    "B": "the ultraviolet light reflected by the bands is visible to wasps but not to most other insects.",
+    "C": "the long-standing hypothesis about the function of the bands should be abandoned.",
+    "D": "the bands' greater success at drawing insects may not translate entirely into a benefit for the spiders."
+  },
+  "answer": "D",
+  "explanation": "The key detail is tucked into the last sentence: the extra insects drawn to decorated webs \"included\" the spiders' own predators, at more than twice the rate. Part of what looks like better prey luring is therefore a risk to the spider, so the raw gain in insects overstates the benefit. Choice D says this cautiously (\"may not ... entirely\").",
+  "why": {
+    "A": "Misreads the numbers. Decorated webs drew a third more insects in total; even after counting the extra wasps, nothing shows they caught fewer edible insects.",
+    "B": "Not established. The study recorded which webs insects visited, not what any insect can see.",
+    "C": "Overreaches. Decorated webs did draw more insects, which fits the hypothesis; the wasp data add a cost but do not show the hypothesis is wrong."
+  },
+  "glossary": {
+    "orb-weaving": {
+      "lemma": "orb-weaving",
+      "pos": "adjective",
+      "definition": "(of a spider) building round, wheel-shaped webs",
+      "synonyms": [
+        "orb-web-building",
+        "wheel-web"
+      ],
+      "de": "Radnetz-, radnetzbauend"
+    },
+    "spiders": {
+      "lemma": "spider",
+      "pos": "noun",
+      "definition": "a small animal with eight legs that often spins webs",
+      "synonyms": [
+        "arachnids"
+      ],
+      "de": "die Spinne"
+    },
+    "add": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to put something with something else",
+      "synonyms": [
+        "attach",
+        "include",
+        "append"
+      ],
+      "de": "hinzufügen"
+    },
+    "conspicuous": {
+      "lemma": "conspicuous",
+      "pos": "adjective",
+      "definition": "very easy to see or notice",
+      "synonyms": [
+        "noticeable",
+        "prominent",
+        "striking"
+      ],
+      "de": "auffällig"
+    },
+    "zigzag": {
+      "lemma": "zigzag",
+      "pos": "adjective",
+      "definition": "having a line of sharp turns from side to side",
+      "synonyms": [
+        "jagged",
+        "crooked",
+        "serpentine"
+      ],
+      "de": "zickzackförmig"
+    },
+    "bands": {
+      "lemma": "band",
+      "pos": "noun",
+      "definition": "a strip or stripe of material",
+      "synonyms": [
+        "strips",
+        "stripes",
+        "ribbons"
+      ],
+      "de": "das Band, der Streifen"
+    },
+    "silk": {
+      "lemma": "silk",
+      "pos": "noun",
+      "definition": "the fine thread that spiders produce to make webs",
+      "synonyms": [
+        "thread",
+        "gossamer",
+        "fiber"
+      ],
+      "de": "die Seide, der Spinnfaden"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "definition": "to give a name to something (X called Y = X named Y)",
+      "synonyms": [
+        "named",
+        "termed",
+        "known as"
+      ],
+      "de": "nennen, heißen"
+    },
+    "stabilimenta": {
+      "lemma": "stabilimentum",
+      "pos": "noun",
+      "definition": "(plural) visible silk decorations that some spiders add to their webs",
+      "synonyms": [
+        "web decorations"
+      ],
+      "de": "das Stabilimentum (Netzverzierung)"
+    },
+    "webs": {
+      "lemma": "web",
+      "pos": "noun",
+      "definition": "a net of silk threads made by a spider to catch prey",
+      "synonyms": [
+        "nets",
+        "cobwebs"
+      ],
+      "de": "das Netz, das Spinnennetz"
+    },
+    "long-standing": {
+      "lemma": "long-standing",
+      "pos": "adjective",
+      "definition": "having existed for a long time",
+      "synonyms": [
+        "established",
+        "long-held",
+        "enduring"
+      ],
+      "de": "seit Langem bestehend"
+    },
+    "hypothesis": {
+      "lemma": "hypothesis",
+      "pos": "noun",
+      "definition": "an idea or explanation that has not yet been proven and can be tested",
+      "synonyms": [
+        "theory",
+        "proposition",
+        "supposition"
+      ],
+      "de": "die Hypothese, die Annahme"
+    },
+    "holds": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to claim or maintain that something is true",
+      "synonyms": [
+        "maintains",
+        "claims",
+        "asserts"
+      ],
+      "de": "behaupten, besagen"
+    },
+    "reflect": {
+      "lemma": "reflect",
+      "pos": "verb",
+      "definition": "to throw back light from a surface",
+      "synonyms": [
+        "bounce back",
+        "mirror",
+        "return"
+      ],
+      "de": "reflektieren"
+    },
+    "ultraviolet": {
+      "lemma": "ultraviolet",
+      "pos": "adjective",
+      "definition": "(of light) with a wavelength too short for humans to see",
+      "synonyms": [
+        "UV"
+      ],
+      "de": "ultraviolett"
+    },
+    "light": {
+      "lemma": "light",
+      "pos": "noun",
+      "definition": "the energy that makes things visible",
+      "synonyms": [
+        "illumination",
+        "radiance",
+        "glow"
+      ],
+      "de": "das Licht"
+    },
+    "lure": {
+      "lemma": "lure",
+      "pos": "verb",
+      "definition": "to attract an animal, often into a trap",
+      "synonyms": [
+        "attract",
+        "entice",
+        "draw"
+      ],
+      "de": "anlocken"
+    },
+    "insect": {
+      "lemma": "insect",
+      "pos": "noun",
+      "definition": "a small animal with six legs and often wings; used before a noun ('insect prey')",
+      "synonyms": [
+        "bug"
+      ],
+      "de": "das Insekt, Insekten-"
+    },
+    "prey": {
+      "lemma": "prey",
+      "pos": "noun",
+      "definition": "an animal that is hunted and eaten by another",
+      "synonyms": [
+        "quarry",
+        "victims",
+        "food"
+      ],
+      "de": "die Beute"
+    },
+    "field": {
+      "lemma": "field",
+      "pos": "noun",
+      "definition": "the natural environment, outside the laboratory; used before a noun ('field study')",
+      "synonyms": [
+        "outdoor",
+        "in situ"
+      ],
+      "de": "das Feld, Feld-, Freiland-"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a piece of scientific research",
+      "synonyms": [
+        "investigation",
+        "research project",
+        "experiment"
+      ],
+      "de": "die Studie"
+    },
+    "queensland": {
+      "lemma": "Queensland",
+      "pos": "proper noun",
+      "definition": "a state in northeastern Australia",
+      "synonyms": [],
+      "de": "Queensland (australischer Bundesstaat)"
+    },
+    "arachnologist": {
+      "lemma": "arachnologist",
+      "pos": "noun",
+      "definition": "a scientist who studies spiders and their relatives",
+      "synonyms": [
+        "spider expert",
+        "spider biologist"
+      ],
+      "de": "der Arachnologe, die Arachnologin"
+    },
+    "imogen": {
+      "lemma": "Imogen",
+      "pos": "proper noun",
+      "definition": "first name of Imogen Pryce, an arachnologist mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Arachnologin"
+    },
+    "pryce": {
+      "lemma": "Pryce",
+      "pos": "proper noun",
+      "definition": "surname of Imogen Pryce, an arachnologist mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Arachnologin"
+    },
+    "removed": {
+      "lemma": "remove",
+      "pos": "verb",
+      "definition": "to take something away",
+      "synonyms": [
+        "took away",
+        "eliminated",
+        "stripped"
+      ],
+      "de": "entfernen"
+    },
+    "half": {
+      "lemma": "half",
+      "pos": "noun",
+      "definition": "one of two equal parts",
+      "synonyms": [
+        "fifty percent",
+        "one of two parts"
+      ],
+      "de": "die Hälfte"
+    },
+    "spider": {
+      "lemma": "spider",
+      "pos": "noun",
+      "definition": "a small animal with eight legs that often spins webs",
+      "synonyms": [
+        "arachnid"
+      ],
+      "de": "die Spinne"
+    },
+    "argiope": {
+      "lemma": "Argiope",
+      "pos": "proper noun",
+      "definition": "a genus of orb-weaving spiders; first part of the scientific name Argiope keyserlingi",
+      "synonyms": [],
+      "de": "Argiope (Spinnengattung)"
+    },
+    "keyserlingi": {
+      "lemma": "keyserlingi",
+      "pos": "proper noun",
+      "definition": "second part of the scientific name Argiope keyserlingi, an Australian orb-weaving spider",
+      "synonyms": [],
+      "de": "keyserlingi (Artname einer Spinne)"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to let something stay as it is",
+      "synonyms": [
+        "kept",
+        "allowed to remain",
+        "retained"
+      ],
+      "de": "(so) lassen"
+    },
+    "decorated": {
+      "lemma": "decorated",
+      "pos": "adjective",
+      "definition": "having decorations added",
+      "synonyms": [
+        "adorned",
+        "ornamented",
+        "embellished"
+      ],
+      "de": "verziert"
+    },
+    "drew": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "to attract",
+      "synonyms": [
+        "attracted",
+        "lured",
+        "pulled in"
+      ],
+      "de": "anlocken, anziehen"
+    },
+    "flying": {
+      "lemma": "flying",
+      "pos": "adjective",
+      "definition": "able to fly; moving through the air",
+      "synonyms": [
+        "airborne",
+        "winged"
+      ],
+      "de": "fliegend"
+    },
+    "insects": {
+      "lemma": "insect",
+      "pos": "noun",
+      "definition": "a small animal with six legs and often wings",
+      "synonyms": [
+        "bugs"
+      ],
+      "de": "das Insekt"
+    },
+    "total": {
+      "lemma": "total",
+      "pos": "adjective",
+      "definition": "complete; counting everything",
+      "synonyms": [
+        "overall",
+        "entire",
+        "whole"
+      ],
+      "de": "gesamt, Gesamt-"
+    },
+    "included": {
+      "lemma": "include",
+      "pos": "verb",
+      "definition": "to contain as part of a whole",
+      "synonyms": [
+        "contained",
+        "comprised",
+        "covered"
+      ],
+      "de": "einschließen, enthalten"
+    },
+    "twice": {
+      "lemma": "twice",
+      "pos": "adverb",
+      "definition": "two times as much or as many",
+      "synonyms": [
+        "double",
+        "two times",
+        "doubly"
+      ],
+      "de": "doppelt, zweimal"
+    },
+    "visits": {
+      "lemma": "visit",
+      "pos": "noun",
+      "definition": "an occasion of going to a place",
+      "synonyms": [
+        "calls",
+        "trips",
+        "approaches"
+      ],
+      "de": "der Besuch"
+    },
+    "wasps": {
+      "lemma": "wasp",
+      "pos": "noun",
+      "definition": "a flying insect with a narrow waist and a sting",
+      "synonyms": [
+        "hornets",
+        "yellow jackets"
+      ],
+      "de": "die Wespe"
+    },
+    "hunt": {
+      "lemma": "hunt",
+      "pos": "verb",
+      "definition": "to chase and kill animals for food",
+      "synonyms": [
+        "prey on",
+        "stalk",
+        "pursue"
+      ],
+      "de": "jagen"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "the outcome of a study",
+      "synonyms": [
+        "findings",
+        "outcomes",
+        "data"
+      ],
+      "de": "das Ergebnis"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show or indicate that something is likely",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows sensibly from the facts given",
+      "synonyms": [
+        "reasonably",
+        "sensibly",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "capture": {
+      "lemma": "capture",
+      "pos": "verb",
+      "definition": "to catch an animal",
+      "synonyms": [
+        "catch",
+        "seize",
+        "trap"
+      ],
+      "de": "fangen"
+    },
+    "fewer": {
+      "lemma": "few",
+      "pos": "adjective",
+      "definition": "a smaller number of",
+      "synonyms": [
+        "less",
+        "not as many"
+      ],
+      "de": "weniger"
+    },
+    "edible": {
+      "lemma": "edible",
+      "pos": "adjective",
+      "definition": "fit to be eaten",
+      "synonyms": [
+        "eatable",
+        "consumable",
+        "palatable"
+      ],
+      "de": "essbar, genießbar"
+    },
+    "undecorated": {
+      "lemma": "undecorated",
+      "pos": "adjective",
+      "definition": "without decorations",
+      "synonyms": [
+        "plain",
+        "unadorned",
+        "bare"
+      ],
+      "de": "unverziert"
+    },
+    "reflected": {
+      "lemma": "reflect",
+      "pos": "verb",
+      "definition": "to throw back light from a surface",
+      "synonyms": [
+        "bounced back",
+        "mirrored",
+        "returned"
+      ],
+      "de": "reflektieren"
+    },
+    "visible": {
+      "lemma": "visible",
+      "pos": "adjective",
+      "definition": "able to be seen",
+      "synonyms": [
+        "perceptible",
+        "detectable",
+        "discernible"
+      ],
+      "de": "sichtbar"
+    },
+    "function": {
+      "lemma": "function",
+      "pos": "noun",
+      "definition": "the job or role something has",
+      "synonyms": [
+        "role",
+        "purpose",
+        "job"
+      ],
+      "de": "die Funktion, die Aufgabe"
+    },
+    "abandoned": {
+      "lemma": "abandon",
+      "pos": "verb",
+      "definition": "to give up completely",
+      "synonyms": [
+        "dropped",
+        "discarded",
+        "given up"
+      ],
+      "de": "aufgeben, verwerfen"
+    },
+    "greater": {
+      "lemma": "great",
+      "pos": "adjective",
+      "definition": "large in amount or degree (greater = larger)",
+      "synonyms": [
+        "larger",
+        "bigger",
+        "higher"
+      ],
+      "de": "groß (größer)"
+    },
+    "success": {
+      "lemma": "success",
+      "pos": "noun",
+      "definition": "achieving a desired result",
+      "synonyms": [
+        "achievement",
+        "effectiveness",
+        "triumph"
+      ],
+      "de": "der Erfolg"
+    },
+    "drawing": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "to attract",
+      "synonyms": [
+        "attracting",
+        "luring",
+        "pulling in"
+      ],
+      "de": "anlocken, anziehen"
+    },
+    "translate": {
+      "lemma": "translate",
+      "pos": "verb",
+      "definition": "to turn into or result in something else",
+      "synonyms": [
+        "convert",
+        "turn",
+        "lead"
+      ],
+      "de": "sich umsetzen, sich niederschlagen"
+    },
+    "entirely": {
+      "lemma": "entirely",
+      "pos": "adverb",
+      "definition": "completely",
+      "synonyms": [
+        "completely",
+        "wholly",
+        "fully"
+      ],
+      "de": "vollständig, ganz"
+    },
+    "benefit": {
+      "lemma": "benefit",
+      "pos": "noun",
+      "definition": "an advantage or helpful effect",
+      "synonyms": [
+        "advantage",
+        "gain",
+        "good"
+      ],
+      "de": "der Nutzen, der Vorteil"
+    }
+  }
+}

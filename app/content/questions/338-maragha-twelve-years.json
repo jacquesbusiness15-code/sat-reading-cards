@@ -1,0 +1,526 @@
+{
+  "id": "q-maragha-twelve-years",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "According to a story told by later chroniclers, the astronomer Nasir al-Din al-Tusi warned Hulagu Khan that tables compiled at the new observatory in Maragha would be trustworthy only if the planets were followed for thirty years, the time Saturn takes to circle the sky; the khan, unwilling to wait so long, made it his one demand of the astronomer—who had already been promised the revenues of endowed lands across the province—that the observing, along with the long reckoning of the tables, ______ within twelve."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "be completed",
+    "B": "were completed",
+    "C": "had been completed",
+    "D": "was completed"
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "The blank sits in a \"that\" clause spelling out the khan's \"demand\" (\"made it his one demand ... that ...\"). A clause stating a demand takes the subjunctive, the plain base form \"be completed,\" whatever the tense of the main verb and whatever the number of the subject. The dash interrupter (\"who had already been promised ...\") and \"along with the long reckoning of the tables\" sit between the trigger word and the blank but do not change this.",
+  "why": {
+    "B": "Treats \"the observing, along with the long reckoning\" as a plural subject and backshifts to the past, but \"along with\" does not make a subject plural, and a clause stating a demand needs the subjunctive \"be completed.\"",
+    "C": "Copies the past perfect of the interrupter (\"had already been promised\"), but the demand concerns work still to be done, and a clause after \"demand ... that\" takes the subjunctive \"be completed.\"",
+    "D": "Singular agrees correctly with \"the observing\" (\"along with\" adds nothing to the subject), but it is indicative; the clause states the khan's demand, so the subjunctive \"be completed\" is required."
+  },
+  "glossary": {
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "according": {
+      "lemma": "according",
+      "pos": "preposition",
+      "definition": "(\"according to\") as stated by",
+      "synonyms": [
+        "as reported by",
+        "as told by",
+        "per"
+      ],
+      "de": "laut, gemäß"
+    },
+    "story": {
+      "lemma": "story",
+      "pos": "noun",
+      "definition": "an account of past events, which may or may not be true",
+      "synonyms": [
+        "tale",
+        "account",
+        "anecdote"
+      ],
+      "de": "die Geschichte, die Erzählung"
+    },
+    "told": {
+      "lemma": "tell",
+      "pos": "verb",
+      "definition": "to give an account of something",
+      "synonyms": [
+        "relate",
+        "recount",
+        "narrate"
+      ],
+      "de": "erzählen"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adjective",
+      "definition": "living or happening at a time after the events",
+      "synonyms": [
+        "subsequent",
+        "following",
+        "succeeding"
+      ],
+      "de": "später"
+    },
+    "chroniclers": {
+      "lemma": "chronicler",
+      "pos": "noun",
+      "definition": "a person who writes a record of historical events",
+      "synonyms": [
+        "historian",
+        "annalist",
+        "recorder"
+      ],
+      "de": "der Chronist"
+    },
+    "astronomer": {
+      "lemma": "astronomer",
+      "pos": "noun",
+      "definition": "a scientist who studies the stars and planets",
+      "synonyms": [
+        "stargazer",
+        "sky-watcher",
+        "cosmologist"
+      ],
+      "de": "der Astronom"
+    },
+    "nasir": {
+      "lemma": "Nasir",
+      "pos": "proper noun",
+      "definition": "part of the name Nasir al-Din al-Tusi, a Persian scholar of the 1200s",
+      "synonyms": [],
+      "de": "Nasir"
+    },
+    "al-din": {
+      "lemma": "al-Din",
+      "pos": "proper noun",
+      "definition": "part of the name Nasir al-Din al-Tusi",
+      "synonyms": [],
+      "de": "al-Din"
+    },
+    "al-tusi": {
+      "lemma": "al-Tusi",
+      "pos": "proper noun",
+      "definition": "Nasir al-Din al-Tusi (1201–1274), Persian astronomer who led the observatory at Maragha",
+      "synonyms": [],
+      "de": "al-Tusi"
+    },
+    "warned": {
+      "lemma": "warn",
+      "pos": "verb",
+      "definition": "to tell someone about a possible problem in advance",
+      "synonyms": [
+        "caution",
+        "alert",
+        "advise"
+      ],
+      "de": "warnen"
+    },
+    "hulagu": {
+      "lemma": "Hulagu",
+      "pos": "proper noun",
+      "definition": "Hulagu Khan (c. 1217–1265), Mongol ruler of Persia",
+      "synonyms": [],
+      "de": "Hülegü"
+    },
+    "khan": {
+      "lemma": "khan",
+      "pos": "noun",
+      "definition": "a title for a Mongol ruler",
+      "synonyms": [
+        "ruler",
+        "sovereign",
+        "monarch"
+      ],
+      "de": "der Khan"
+    },
+    "tables": {
+      "lemma": "table",
+      "pos": "noun",
+      "definition": "a set of numbers arranged in columns, here giving the positions of planets",
+      "synonyms": [
+        "chart",
+        "list",
+        "ephemeris"
+      ],
+      "de": "die Tafel, die Tabelle"
+    },
+    "compiled": {
+      "lemma": "compile",
+      "pos": "verb",
+      "definition": "to collect information and arrange it into a list or book",
+      "synonyms": [
+        "assemble",
+        "gather",
+        "put together"
+      ],
+      "de": "zusammenstellen"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "recently built",
+      "synonyms": [
+        "recent",
+        "fresh",
+        "newly built"
+      ],
+      "de": "neu"
+    },
+    "observatory": {
+      "lemma": "observatory",
+      "pos": "noun",
+      "definition": "a building with instruments for studying the sky",
+      "synonyms": [
+        "star tower",
+        "station",
+        "viewing station"
+      ],
+      "de": "die Sternwarte"
+    },
+    "maragha": {
+      "lemma": "Maragha",
+      "pos": "proper noun",
+      "definition": "a city in northwestern Iran, site of a famous observatory founded in 1259",
+      "synonyms": [],
+      "de": "Maragha"
+    },
+    "trustworthy": {
+      "lemma": "trustworthy",
+      "pos": "adjective",
+      "definition": "able to be relied on as accurate",
+      "synonyms": [
+        "reliable",
+        "dependable",
+        "sound"
+      ],
+      "de": "zuverlässig, vertrauenswürdig"
+    },
+    "planets": {
+      "lemma": "planet",
+      "pos": "noun",
+      "definition": "a large body that moves around the sun, such as Saturn or Mars",
+      "synonyms": [
+        "world",
+        "wanderer",
+        "celestial body"
+      ],
+      "de": "der Planet"
+    },
+    "followed": {
+      "lemma": "follow",
+      "pos": "verb",
+      "definition": "to watch the movement of something over time",
+      "synonyms": [
+        "track",
+        "trace",
+        "observe"
+      ],
+      "de": "verfolgen"
+    },
+    "thirty": {
+      "lemma": "thirty",
+      "pos": "number",
+      "definition": "the number 30",
+      "synonyms": [
+        "three decades",
+        "30"
+      ],
+      "de": "dreißig"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelvemonth",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "the length of a period in which something happens",
+      "synonyms": [
+        "period",
+        "span",
+        "duration"
+      ],
+      "de": "die Zeit, die Dauer"
+    },
+    "saturn": {
+      "lemma": "Saturn",
+      "pos": "proper noun",
+      "definition": "the sixth planet from the sun, which takes about 29.5 years to circle it",
+      "synonyms": [],
+      "de": "der Saturn"
+    },
+    "takes": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to need a certain amount of time",
+      "synonyms": [
+        "require",
+        "need",
+        "last"
+      ],
+      "de": "brauchen, dauern"
+    },
+    "circle": {
+      "lemma": "circle",
+      "pos": "verb",
+      "definition": "to move all the way around",
+      "synonyms": [
+        "go around",
+        "orbit",
+        "circuit"
+      ],
+      "de": "umkreisen, umlaufen"
+    },
+    "sky": {
+      "lemma": "sky",
+      "pos": "noun",
+      "definition": "the space above the earth where the sun, moon and stars are seen",
+      "synonyms": [
+        "heavens",
+        "firmament",
+        "skies"
+      ],
+      "de": "der Himmel"
+    },
+    "unwilling": {
+      "lemma": "unwilling",
+      "pos": "adjective",
+      "definition": "not wanting to do something",
+      "synonyms": [
+        "reluctant",
+        "disinclined",
+        "loath"
+      ],
+      "de": "nicht bereit, unwillig"
+    },
+    "wait": {
+      "lemma": "wait",
+      "pos": "verb",
+      "definition": "to stay until something happens",
+      "synonyms": [
+        "hold on",
+        "remain",
+        "bide"
+      ],
+      "de": "warten"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a great amount of time",
+      "synonyms": [
+        "lengthily",
+        "for ages",
+        "protractedly"
+      ],
+      "de": "lange"
+    },
+    "twelve": {
+      "lemma": "twelve",
+      "pos": "number",
+      "definition": "the number 12",
+      "synonyms": [
+        "a dozen",
+        "12"
+      ],
+      "de": "zwölf"
+    },
+    "completed": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to finish",
+      "synonyms": [
+        "finish",
+        "conclude",
+        "accomplish"
+      ],
+      "de": "abschließen, fertigstellen"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "(\"make it one's demand that\") to state as what one requires",
+      "synonyms": [
+        "set",
+        "lay down",
+        "declare"
+      ],
+      "de": "machen (zur Forderung machen)"
+    },
+    "demand": {
+      "lemma": "demand",
+      "pos": "noun",
+      "definition": "a firm request that must be met",
+      "synonyms": [
+        "requirement",
+        "condition",
+        "stipulation"
+      ],
+      "de": "die Forderung"
+    },
+    "promised": {
+      "lemma": "promise",
+      "pos": "verb",
+      "definition": "to say that someone will certainly be given something",
+      "synonyms": [
+        "pledge",
+        "guarantee",
+        "assure"
+      ],
+      "de": "versprechen, zusagen"
+    },
+    "revenues": {
+      "lemma": "revenue",
+      "pos": "noun",
+      "definition": "income, here money from rents and harvests",
+      "synonyms": [
+        "income",
+        "proceeds",
+        "earnings"
+      ],
+      "de": "die Einkünfte"
+    },
+    "endowed": {
+      "lemma": "endowed",
+      "pos": "adjective",
+      "definition": "given permanently to support an institution, here the observatory",
+      "synonyms": [
+        "donated",
+        "bestowed",
+        "granted"
+      ],
+      "de": "gestiftet"
+    },
+    "lands": {
+      "lemma": "land",
+      "pos": "noun",
+      "definition": "an area of ground owned by someone",
+      "synonyms": [
+        "estate",
+        "property",
+        "holding"
+      ],
+      "de": "das Land, die Ländereien"
+    },
+    "province": {
+      "lemma": "province",
+      "pos": "noun",
+      "definition": "a large region of a country or empire",
+      "synonyms": [
+        "region",
+        "territory",
+        "district"
+      ],
+      "de": "die Provinz"
+    },
+    "observing": {
+      "lemma": "observing",
+      "pos": "noun",
+      "definition": "the act of watching the sky and recording what is seen",
+      "synonyms": [
+        "observation",
+        "watching",
+        "sky-watching"
+      ],
+      "de": "das Beobachten"
+    },
+    "reckoning": {
+      "lemma": "reckoning",
+      "pos": "noun",
+      "definition": "the work of calculating",
+      "synonyms": [
+        "calculation",
+        "computation",
+        "working out"
+      ],
+      "de": "die Berechnung"
+    }
+  }
+}

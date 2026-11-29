@@ -1,0 +1,1334 @@
+{
+  "id": "q-wollstonecraft-exercise",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "blocks": [
+    {
+      "label": "Text 1",
+      "text": "The following text is from Mary Wollstonecraft's 1792 book A Vindication of the Rights of Woman.\n\nMen have superiour strength of body; but were it not for mistaken notions of beauty, women would acquire sufficient to enable them to earn their own subsistence, the true definition of independence; and to bear those bodily inconveniences and exertions that are requisite to strengthen the mind. Let us then, by being allowed to take the same exercise as boys, not only during infancy, but youth, arrive at perfection of body, that we may know how far the natural superiority of man extends."
+    },
+    {
+      "label": "Text 2",
+      "text": "For much of the twentieth century, the gap between men's and women's world records in running events narrowed steadily as more women took up serious training, until by 1985 it stood at roughly 10 percent. Sports physiologist Maren Holt notes that the gap has scarcely moved since, even as women's participation and the money spent on their training have continued to grow. The remaining difference, she argues, arises at puberty, when testosterone begins to enlarge the hearts, lungs, and muscles of boys, and it is unlikely to close through training alone."
+    }
+  ],
+  "question": "Based on the texts, how would Holt (Text 2) most likely respond to Wollstonecraft's proposal in Text 1?",
+  "choices": {
+    "A": "She would regard the comparison Wollstonecraft hoped for as largely made, and as showing that much of the old gap was acquired while part of it is innate.",
+    "B": "Recent decades, she would stress, have brought continued growth in women's participation in running and in the money spent on their training.",
+    "C": "Granting that unequal training once widened the gap, she would object that Wollstonecraft denied any natural difference in strength between the sexes.",
+    "D": "Though crediting exercise with some gains, she would hold that the gap in Wollstonecraft's own day already reflected mainly the changes that begin at puberty."
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "Wollstonecraft proposes that girls take \"the same exercise as boys\" so that \"we may know how far the natural superiority of man extends\"; she already grants that men have \"superiour strength of body.\" Text 2 describes, in effect, that test: as women trained seriously, the record gap shrank, which shows that much of it came from lack of training; then it stopped at about 10 percent despite ever more training, a remainder Holt traces to puberty. So Holt would see the proposal as largely carried out, with a result that partly confirms Wollstonecraft and also locates the limit she wanted to find.",
+  "why": {
+    "B": "Text 2 does say this, but it is a supporting fact about recent decades, not a response to Wollstonecraft's proposal. It says nothing about what the comparison has shown.",
+    "C": "The strongest trap: the first half fits Text 2. But Wollstonecraft opens by conceding \"Men have superiour strength of body\" and asks only how far the natural superiority \"extends,\" so she denies no natural difference.",
+    "D": "Half right. Text 2 credits training with narrowing the gap, but that is exactly why the gap of Wollstonecraft's day, when few women trained, cannot have been mainly the puberty-based difference: the gap was much larger then and shrank as training spread."
+  },
+  "glossary": {
+    "following": {
+      "de": "folgend, nachfolgend",
+      "definition": "coming next in time",
+      "lemma": "following",
+      "pos": "adjective",
+      "synonyms": [
+        "next",
+        "subsequent",
+        "succeeding"
+      ]
+    },
+    "text": {
+      "de": "der Text",
+      "definition": "a piece of writing that you read",
+      "lemma": "text",
+      "pos": "noun",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ]
+    },
+    "mary": {
+      "lemma": "Mary Wollstonecraft",
+      "pos": "proper noun",
+      "definition": "first name of Mary Wollstonecraft (1759–1797), English writer",
+      "synonyms": [],
+      "de": "Mary (Vorname)"
+    },
+    "wollstonecraft": {
+      "lemma": "Wollstonecraft",
+      "pos": "proper noun",
+      "definition": "Mary Wollstonecraft (1759–1797), English writer who argued for women's rights",
+      "synonyms": [],
+      "de": "Wollstonecraft (Nachname)"
+    },
+    "book": {
+      "de": "das Buch",
+      "definition": "a written work printed on pages bound together",
+      "lemma": "book",
+      "pos": "noun",
+      "synonyms": [
+        "volume",
+        "work",
+        "publication"
+      ]
+    },
+    "vindication": {
+      "lemma": "vindication",
+      "pos": "noun",
+      "definition": "a defense showing that something is right or justified",
+      "synonyms": [
+        "defense",
+        "justification",
+        "case for"
+      ],
+      "de": "die Verteidigung, die Rechtfertigung"
+    },
+    "rights": {
+      "lemma": "right",
+      "pos": "noun",
+      "definition": "something a person is morally or legally entitled to",
+      "synonyms": [
+        "entitlements",
+        "freedoms",
+        "claims"
+      ],
+      "de": "das Recht"
+    },
+    "woman": {
+      "de": "die Frau",
+      "definition": "an adult female person",
+      "lemma": "woman",
+      "pos": "noun",
+      "synonyms": [
+        "lady",
+        "female"
+      ]
+    },
+    "men": {
+      "lemma": "man",
+      "pos": "noun",
+      "definition": "adult male people",
+      "synonyms": [
+        "males",
+        "gentlemen"
+      ],
+      "de": "der Mann"
+    },
+    "superiour": {
+      "lemma": "superior",
+      "pos": "adjective",
+      "definition": "old spelling of \"superior\": greater or better",
+      "synonyms": [
+        "greater",
+        "higher",
+        "better"
+      ],
+      "de": "überlegen, größer"
+    },
+    "strength": {
+      "lemma": "strength",
+      "pos": "noun",
+      "definition": "physical power",
+      "synonyms": [
+        "power",
+        "might",
+        "force"
+      ],
+      "de": "die Kraft, die Stärke"
+    },
+    "body": {
+      "lemma": "body",
+      "pos": "noun",
+      "definition": "the physical structure of a person",
+      "synonyms": [
+        "physique",
+        "frame",
+        "build"
+      ],
+      "de": "der Körper"
+    },
+    "mistaken": {
+      "lemma": "mistaken",
+      "pos": "adjective",
+      "definition": "wrong; based on a false idea",
+      "synonyms": [
+        "wrong",
+        "false",
+        "erroneous"
+      ],
+      "de": "falsch, irrig"
+    },
+    "notions": {
+      "lemma": "notion",
+      "pos": "noun",
+      "definition": "an idea or belief",
+      "synonyms": [
+        "ideas",
+        "beliefs",
+        "conceptions"
+      ],
+      "de": "die Vorstellung"
+    },
+    "beauty": {
+      "lemma": "beauty",
+      "pos": "noun",
+      "definition": "the quality of being pleasing to look at",
+      "synonyms": [
+        "attractiveness",
+        "loveliness",
+        "prettiness"
+      ],
+      "de": "die Schönheit"
+    },
+    "women": {
+      "de": "die Frauen",
+      "definition": "adult female people",
+      "lemma": "woman",
+      "pos": "noun",
+      "synonyms": [
+        "ladies",
+        "females"
+      ]
+    },
+    "acquire": {
+      "lemma": "acquire",
+      "pos": "verb",
+      "definition": "to gain or develop",
+      "synonyms": [
+        "gain",
+        "obtain",
+        "develop"
+      ],
+      "de": "erlangen, erwerben"
+    },
+    "sufficient": {
+      "lemma": "sufficient",
+      "pos": "adjective",
+      "definition": "enough (here used as a noun: enough strength)",
+      "synonyms": [
+        "enough",
+        "adequate",
+        "ample"
+      ],
+      "de": "genug, ausreichend"
+    },
+    "enable": {
+      "lemma": "enable",
+      "pos": "verb",
+      "definition": "to make someone able to do something",
+      "synonyms": [
+        "allow",
+        "permit",
+        "equip"
+      ],
+      "de": "befähigen, ermöglichen"
+    },
+    "earn": {
+      "lemma": "earn",
+      "pos": "verb",
+      "definition": "to get money by working",
+      "synonyms": [
+        "make",
+        "gain",
+        "win"
+      ],
+      "de": "verdienen"
+    },
+    "subsistence": {
+      "lemma": "subsistence",
+      "pos": "noun",
+      "definition": "the means of staying alive; one's living",
+      "synonyms": [
+        "living",
+        "livelihood",
+        "keep"
+      ],
+      "de": "der Lebensunterhalt"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "definition": "real; genuine",
+      "synonyms": [
+        "real",
+        "genuine",
+        "proper"
+      ],
+      "de": "wahr, echt"
+    },
+    "definition": {
+      "lemma": "definition",
+      "pos": "noun",
+      "definition": "a statement of what a word means",
+      "synonyms": [
+        "meaning",
+        "explanation",
+        "sense"
+      ],
+      "de": "die Definition"
+    },
+    "independence": {
+      "lemma": "independence",
+      "pos": "noun",
+      "definition": "not needing support from other people",
+      "synonyms": [
+        "self-reliance",
+        "autonomy",
+        "self-sufficiency"
+      ],
+      "de": "die Unabhängigkeit"
+    },
+    "bear": {
+      "lemma": "bear",
+      "pos": "verb",
+      "definition": "to put up with something difficult",
+      "synonyms": [
+        "endure",
+        "withstand",
+        "tolerate"
+      ],
+      "de": "ertragen, aushalten"
+    },
+    "bodily": {
+      "lemma": "bodily",
+      "pos": "adjective",
+      "definition": "of the body",
+      "synonyms": [
+        "physical",
+        "corporeal",
+        "fleshly"
+      ],
+      "de": "körperlich"
+    },
+    "inconveniences": {
+      "lemma": "inconvenience",
+      "pos": "noun",
+      "definition": "a discomfort or difficulty",
+      "synonyms": [
+        "discomforts",
+        "hardships",
+        "troubles"
+      ],
+      "de": "die Unannehmlichkeit, die Beschwerde"
+    },
+    "exertions": {
+      "lemma": "exertion",
+      "pos": "noun",
+      "definition": "hard physical effort",
+      "synonyms": [
+        "efforts",
+        "strains",
+        "labors"
+      ],
+      "de": "die Anstrengung"
+    },
+    "requisite": {
+      "lemma": "requisite",
+      "pos": "adjective",
+      "definition": "needed for a purpose",
+      "synonyms": [
+        "necessary",
+        "required",
+        "needed"
+      ],
+      "de": "erforderlich, notwendig"
+    },
+    "strengthen": {
+      "lemma": "strengthen",
+      "pos": "verb",
+      "definition": "to make stronger",
+      "synonyms": [
+        "fortify",
+        "reinforce",
+        "toughen"
+      ],
+      "de": "stärken"
+    },
+    "mind": {
+      "lemma": "mind",
+      "pos": "noun",
+      "definition": "the part of a person that thinks and reasons",
+      "synonyms": [
+        "intellect",
+        "reason",
+        "understanding"
+      ],
+      "de": "der Geist, der Verstand"
+    },
+    "let": {
+      "de": "lassen",
+      "definition": "to allow",
+      "lemma": "let",
+      "pos": "verb",
+      "synonyms": [
+        "allow",
+        "permit"
+      ]
+    },
+    "allowed": {
+      "lemma": "allow",
+      "pos": "verb",
+      "definition": "to permit someone to do something",
+      "synonyms": [
+        "permitted",
+        "let",
+        "authorized"
+      ],
+      "de": "erlauben, lassen"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to do or perform (in \"take exercise\")",
+      "synonyms": [
+        "do",
+        "perform",
+        "get"
+      ],
+      "de": "(Bewegung) machen"
+    },
+    "exercise": {
+      "lemma": "exercise",
+      "pos": "noun",
+      "definition": "physical activity done to stay fit and healthy",
+      "synonyms": [
+        "physical activity",
+        "workout",
+        "training"
+      ],
+      "de": "die Bewegung, die körperliche Übung"
+    },
+    "boys": {
+      "de": "die Jungen",
+      "definition": "male children",
+      "lemma": "boy",
+      "pos": "noun",
+      "synonyms": [
+        "lads",
+        "youths",
+        "male children"
+      ]
+    },
+    "infancy": {
+      "lemma": "infancy",
+      "pos": "noun",
+      "definition": "the time when a person is a baby or very young child",
+      "synonyms": [
+        "babyhood",
+        "early childhood",
+        "childhood"
+      ],
+      "de": "die frühe Kindheit"
+    },
+    "youth": {
+      "de": "die Jugend",
+      "definition": "the time of life when someone is young",
+      "lemma": "youth",
+      "pos": "noun",
+      "synonyms": [
+        "youngness",
+        "adolescence",
+        "early years"
+      ]
+    },
+    "arrive": {
+      "lemma": "arrive",
+      "pos": "verb",
+      "definition": "to reach a state (in \"arrive at\")",
+      "synonyms": [
+        "reach",
+        "attain",
+        "come to"
+      ],
+      "de": "gelangen (zu)"
+    },
+    "perfection": {
+      "lemma": "perfection",
+      "pos": "noun",
+      "definition": "the fullest possible development",
+      "synonyms": [
+        "completeness",
+        "full development",
+        "excellence"
+      ],
+      "de": "die Vollkommenheit"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "to find out; to be sure of",
+      "synonyms": [
+        "learn",
+        "discover",
+        "determine"
+      ],
+      "de": "wissen, erfahren"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "to what extent (in \"how far\")",
+      "synonyms": [
+        "to what extent",
+        "to what degree",
+        "how much"
+      ],
+      "de": "wie weit"
+    },
+    "natural": {
+      "lemma": "natural",
+      "pos": "adjective",
+      "definition": "present from birth, not caused by upbringing",
+      "synonyms": [
+        "inborn",
+        "innate",
+        "inherent"
+      ],
+      "de": "natürlich, angeboren"
+    },
+    "superiority": {
+      "lemma": "superiority",
+      "pos": "noun",
+      "definition": "the state of being stronger or better",
+      "synonyms": [
+        "advantage",
+        "supremacy",
+        "edge"
+      ],
+      "de": "die Überlegenheit"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "definition": "men in general; the male sex",
+      "synonyms": [
+        "men",
+        "males",
+        "mankind"
+      ],
+      "de": "der Mann"
+    },
+    "extends": {
+      "lemma": "extend",
+      "pos": "verb",
+      "definition": "to reach as far as a certain point",
+      "synonyms": [
+        "reaches",
+        "stretches",
+        "goes"
+      ],
+      "de": "reicht, erstreckt sich"
+    },
+    "twentieth": {
+      "de": "zwanzigste",
+      "definition": "number 20 in order (the twentieth century = the years 1901 to 2000)",
+      "lemma": "twentieth",
+      "pos": "adjective",
+      "synonyms": [
+        "20th"
+      ]
+    },
+    "century": {
+      "de": "das Jahrhundert",
+      "definition": "a period of one hundred years",
+      "lemma": "century",
+      "pos": "noun",
+      "synonyms": [
+        "hundred years",
+        "age",
+        "era"
+      ]
+    },
+    "gap": {
+      "de": "die Lücke, der Unterschied",
+      "definition": "a large difference between two amounts",
+      "lemma": "gap",
+      "pos": "noun",
+      "synonyms": [
+        "difference",
+        "disparity",
+        "divide"
+      ]
+    },
+    "world": {
+      "de": "die Welt",
+      "definition": "the earth and all the people and places on it",
+      "lemma": "world",
+      "pos": "noun",
+      "synonyms": [
+        "globe",
+        "earth",
+        "planet"
+      ]
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "the best performance ever officially measured",
+      "synonyms": [
+        "best marks",
+        "bests",
+        "top performances"
+      ],
+      "de": "der Rekord"
+    },
+    "running": {
+      "lemma": "running",
+      "pos": "noun",
+      "definition": "the sport of racing on foot",
+      "synonyms": [
+        "racing",
+        "track",
+        "athletics"
+      ],
+      "de": "der Lauf, das Laufen"
+    },
+    "events": {
+      "lemma": "event",
+      "pos": "noun",
+      "definition": "one race or contest in a sports program",
+      "synonyms": [
+        "races",
+        "contests",
+        "competitions"
+      ],
+      "de": "die Disziplin, der Wettbewerb"
+    },
+    "narrowed": {
+      "de": "sich verringern",
+      "definition": "to become smaller in difference or width",
+      "lemma": "narrow",
+      "pos": "verb",
+      "synonyms": [
+        "shrink",
+        "close",
+        "lessen"
+      ]
+    },
+    "steadily": {
+      "de": "stetig",
+      "definition": "gradually and continuously",
+      "lemma": "steadily",
+      "pos": "adverb",
+      "synonyms": [
+        "continuously",
+        "gradually",
+        "constantly"
+      ]
+    },
+    "took": {
+      "lemma": "take up",
+      "pos": "verb",
+      "definition": "to start doing an activity (in \"took up\")",
+      "synonyms": [
+        "began",
+        "started",
+        "adopted"
+      ],
+      "de": "aufnehmen, anfangen"
+    },
+    "serious": {
+      "lemma": "serious",
+      "pos": "adjective",
+      "definition": "done with great effort and commitment",
+      "synonyms": [
+        "earnest",
+        "committed",
+        "dedicated"
+      ],
+      "de": "ernsthaft"
+    },
+    "training": {
+      "lemma": "training",
+      "pos": "noun",
+      "definition": "regular practice and exercise to improve at a sport",
+      "synonyms": [
+        "practice",
+        "conditioning",
+        "exercise"
+      ],
+      "de": "das Training"
+    },
+    "stood": {
+      "lemma": "stand",
+      "pos": "verb",
+      "definition": "to be at a certain level (in \"stood at\")",
+      "synonyms": [
+        "was",
+        "measured",
+        "amounted"
+      ],
+      "de": "lag (bei), betrug"
+    },
+    "roughly": {
+      "de": "ungefähr, etwa",
+      "definition": "approximately",
+      "lemma": "roughly",
+      "pos": "adverb",
+      "synonyms": [
+        "about",
+        "approximately",
+        "around"
+      ]
+    },
+    "percent": {
+      "de": "das Prozent",
+      "definition": "parts out of every hundred",
+      "lemma": "percent",
+      "pos": "noun",
+      "synonyms": [
+        "per cent",
+        "percentage"
+      ]
+    },
+    "sports": {
+      "lemma": "sport",
+      "pos": "noun",
+      "definition": "physical games and contests (in \"sports physiologist\")",
+      "synonyms": [
+        "athletics",
+        "games",
+        "physical activity"
+      ],
+      "de": "der Sport"
+    },
+    "physiologist": {
+      "de": "der Physiologe, die Physiologin",
+      "definition": "a scientist who studies how the bodies of living things work",
+      "lemma": "physiologist",
+      "pos": "noun",
+      "synonyms": [
+        "biologist",
+        "life scientist"
+      ]
+    },
+    "maren": {
+      "lemma": "Maren Holt",
+      "pos": "proper noun",
+      "definition": "first name of Maren Holt, a sports physiologist in the text",
+      "synonyms": [],
+      "de": "Maren (Vorname)"
+    },
+    "holt": {
+      "lemma": "Holt",
+      "pos": "proper noun",
+      "definition": "family name of the sports physiologist Maren Holt in the text",
+      "synonyms": [],
+      "de": "Holt (Nachname)"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to point out",
+      "synonyms": [
+        "observes",
+        "remarks",
+        "points out"
+      ],
+      "de": "stellt fest, merkt an"
+    },
+    "scarcely": {
+      "de": "kaum",
+      "definition": "almost not",
+      "lemma": "scarcely",
+      "pos": "adverb",
+      "synonyms": [
+        "barely",
+        "hardly"
+      ]
+    },
+    "moved": {
+      "lemma": "move",
+      "pos": "verb",
+      "definition": "to change position or amount",
+      "synonyms": [
+        "shifted",
+        "changed",
+        "budged"
+      ],
+      "de": "sich bewegen, sich verändern"
+    },
+    "participation": {
+      "de": "die Teilnahme",
+      "definition": "the act of taking part in something",
+      "lemma": "participation",
+      "pos": "noun",
+      "synonyms": [
+        "involvement",
+        "membership",
+        "enrollment"
+      ]
+    },
+    "money": {
+      "de": "das Geld",
+      "definition": "coins, notes or funds used to buy things",
+      "lemma": "money",
+      "pos": "noun",
+      "synonyms": [
+        "cash",
+        "funds",
+        "finances"
+      ]
+    },
+    "spent": {
+      "lemma": "spend",
+      "pos": "verb",
+      "definition": "to use money on something",
+      "synonyms": [
+        "paid out",
+        "invested",
+        "laid out"
+      ],
+      "de": "ausgeben"
+    },
+    "continued": {
+      "lemma": "continue",
+      "pos": "verb",
+      "definition": "to keep going without stopping",
+      "synonyms": [
+        "kept on",
+        "persisted",
+        "went on"
+      ],
+      "de": "weitergehen, fortfahren"
+    },
+    "grow": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to become larger",
+      "synonyms": [
+        "increase",
+        "rise",
+        "expand"
+      ],
+      "de": "wachsen, zunehmen"
+    },
+    "remaining": {
+      "lemma": "remaining",
+      "pos": "adjective",
+      "definition": "still left over",
+      "synonyms": [
+        "leftover",
+        "residual",
+        "lingering"
+      ],
+      "de": "verbleibend, übrig"
+    },
+    "difference": {
+      "de": "der Unterschied",
+      "definition": "the way in which two things are not the same",
+      "lemma": "difference",
+      "pos": "noun",
+      "synonyms": [
+        "gap",
+        "disparity",
+        "contrast"
+      ]
+    },
+    "argues": {
+      "de": "argumentieren, behaupten",
+      "definition": "to give reasons in support of a claim",
+      "lemma": "argue",
+      "pos": "verb",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ]
+    },
+    "arises": {
+      "lemma": "arise",
+      "pos": "verb",
+      "definition": "to come into being",
+      "synonyms": [
+        "emerges",
+        "appears",
+        "originates"
+      ],
+      "de": "entsteht"
+    },
+    "puberty": {
+      "lemma": "puberty",
+      "pos": "noun",
+      "definition": "the stage of life when a child's body becomes adult",
+      "synonyms": [
+        "adolescence",
+        "sexual maturation",
+        "growing up"
+      ],
+      "de": "die Pubertät"
+    },
+    "testosterone": {
+      "lemma": "testosterone",
+      "pos": "noun",
+      "definition": "a hormone, made mainly in males, that builds muscle and bone",
+      "synonyms": [
+        "male hormone",
+        "androgen"
+      ],
+      "de": "das Testosteron"
+    },
+    "begins": {
+      "lemma": "begin",
+      "pos": "verb",
+      "definition": "to start",
+      "synonyms": [
+        "starts",
+        "commences",
+        "sets out"
+      ],
+      "de": "beginnt"
+    },
+    "enlarge": {
+      "lemma": "enlarge",
+      "pos": "verb",
+      "definition": "to make bigger",
+      "synonyms": [
+        "expand",
+        "increase",
+        "magnify"
+      ],
+      "de": "vergrößern"
+    },
+    "hearts": {
+      "lemma": "heart",
+      "pos": "noun",
+      "definition": "the organ that pumps blood through the body",
+      "synonyms": [
+        "cardiac organs",
+        "tickers"
+      ],
+      "de": "das Herz"
+    },
+    "lungs": {
+      "lemma": "lung",
+      "pos": "noun",
+      "definition": "one of the two organs used for breathing",
+      "synonyms": [
+        "breathing organs",
+        "respiratory organs"
+      ],
+      "de": "die Lunge"
+    },
+    "muscles": {
+      "de": "der Muskel",
+      "definition": "the body tissue that tightens and relaxes to make the body move",
+      "lemma": "muscle",
+      "pos": "noun",
+      "synonyms": [
+        "muscle tissue",
+        "sinews",
+        "flesh"
+      ]
+    },
+    "unlikely": {
+      "lemma": "unlikely",
+      "pos": "adjective",
+      "definition": "not probable",
+      "synonyms": [
+        "improbable",
+        "doubtful",
+        "not expected"
+      ],
+      "de": "unwahrscheinlich"
+    },
+    "close": {
+      "lemma": "close",
+      "pos": "verb",
+      "definition": "to become smaller until it disappears",
+      "synonyms": [
+        "shrink",
+        "narrow",
+        "disappear"
+      ],
+      "de": "sich schließen"
+    },
+    "alone": {
+      "de": "allein",
+      "definition": "only; without anything else",
+      "lemma": "alone",
+      "pos": "adverb",
+      "synonyms": [
+        "only",
+        "solely",
+        "by itself"
+      ]
+    },
+    "based": {
+      "de": "basierend (auf), ausgehend (von)",
+      "definition": "used in \"based on\": using something as the reason or starting point",
+      "lemma": "base",
+      "pos": "verb",
+      "synonyms": [
+        "founded",
+        "grounded",
+        "relying"
+      ]
+    },
+    "texts": {
+      "de": "der Text",
+      "definition": "a written passage",
+      "lemma": "text",
+      "pos": "noun",
+      "synonyms": [
+        "passages",
+        "writings",
+        "excerpts"
+      ]
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably (in \"most likely\")",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "respond": {
+      "de": "reagieren, antworten",
+      "definition": "to react or reply to something",
+      "lemma": "respond",
+      "pos": "verb",
+      "synonyms": [
+        "reply",
+        "react",
+        "answer"
+      ]
+    },
+    "proposal": {
+      "de": "der Vorschlag, die These",
+      "definition": "an idea or explanation offered for consideration",
+      "lemma": "proposal",
+      "pos": "noun",
+      "synonyms": [
+        "suggestion",
+        "hypothesis",
+        "proposition"
+      ]
+    },
+    "regard": {
+      "de": "betrachten, ansehen (als)",
+      "definition": "to think about something in a particular way (\"regard as\")",
+      "lemma": "regard",
+      "pos": "verb",
+      "synonyms": [
+        "consider",
+        "view",
+        "see"
+      ]
+    },
+    "comparison": {
+      "de": "der Vergleich",
+      "definition": "the act of examining how two things are alike or different",
+      "lemma": "comparison",
+      "pos": "noun",
+      "synonyms": [
+        "contrast",
+        "juxtaposition",
+        "matching"
+      ]
+    },
+    "hoped": {
+      "lemma": "hope",
+      "pos": "verb",
+      "definition": "to want something to happen",
+      "synonyms": [
+        "wished",
+        "longed",
+        "wanted"
+      ],
+      "de": "hoffen, sich wünschen"
+    },
+    "largely": {
+      "de": "weitgehend, größtenteils",
+      "definition": "mostly; to a great extent",
+      "lemma": "largely",
+      "pos": "adverb",
+      "synonyms": [
+        "mostly",
+        "mainly",
+        "for the most part"
+      ]
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to carry out (in \"the comparison … largely made\")",
+      "synonyms": [
+        "carried out",
+        "conducted",
+        "performed"
+      ],
+      "de": "durchführen, anstellen"
+    },
+    "showing": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove or make clear",
+      "synonyms": [
+        "demonstrating",
+        "proving",
+        "revealing"
+      ],
+      "de": "zeigen, nachweisen"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "former; from an earlier time",
+      "synonyms": [
+        "former",
+        "earlier",
+        "past"
+      ],
+      "de": "früher, alt"
+    },
+    "acquired": {
+      "de": "erwerben, sich aneignen",
+      "definition": "to gain a skill or quality",
+      "lemma": "acquire",
+      "pos": "verb",
+      "synonyms": [
+        "gain",
+        "develop",
+        "obtain"
+      ]
+    },
+    "part": {
+      "lemma": "part",
+      "pos": "noun",
+      "definition": "a portion of something",
+      "synonyms": [
+        "portion",
+        "share",
+        "piece"
+      ],
+      "de": "der Teil"
+    },
+    "innate": {
+      "lemma": "innate",
+      "pos": "adjective",
+      "definition": "present from birth",
+      "synonyms": [
+        "inborn",
+        "natural",
+        "inherent"
+      ],
+      "de": "angeboren"
+    },
+    "stress": {
+      "lemma": "stress",
+      "pos": "verb",
+      "definition": "to give special importance to",
+      "synonyms": [
+        "emphasize",
+        "underline",
+        "insist"
+      ],
+      "de": "betonen, hervorheben"
+    },
+    "granting": {
+      "de": "zugestehen, einräumen",
+      "definition": "to admit that something is true",
+      "lemma": "grant",
+      "pos": "verb",
+      "synonyms": [
+        "conceding",
+        "admitting",
+        "acknowledging"
+      ]
+    },
+    "unequal": {
+      "lemma": "unequal",
+      "pos": "adjective",
+      "definition": "not the same in amount or quality",
+      "synonyms": [
+        "uneven",
+        "unbalanced",
+        "disparate"
+      ],
+      "de": "ungleich"
+    },
+    "widened": {
+      "lemma": "widen",
+      "pos": "verb",
+      "definition": "to make larger",
+      "synonyms": [
+        "enlarged",
+        "increased",
+        "broadened"
+      ],
+      "de": "vergrößerte, erweiterte"
+    },
+    "object": {
+      "lemma": "object",
+      "pos": "verb",
+      "definition": "to say that one disagrees",
+      "synonyms": [
+        "protest",
+        "complain",
+        "argue"
+      ],
+      "de": "einwenden"
+    },
+    "denied": {
+      "lemma": "deny",
+      "pos": "verb",
+      "definition": "to say that something is not true or does not exist",
+      "synonyms": [
+        "rejected",
+        "disputed",
+        "contradicted"
+      ],
+      "de": "bestritt, leugnete"
+    },
+    "sexes": {
+      "lemma": "sex",
+      "pos": "noun",
+      "definition": "either of the two groups, male and female",
+      "synonyms": [
+        "genders",
+        "males and females"
+      ],
+      "de": "das Geschlecht"
+    },
+    "crediting": {
+      "lemma": "credit",
+      "pos": "verb",
+      "definition": "to give something recognition for causing a result",
+      "synonyms": [
+        "acknowledging",
+        "recognizing",
+        "attributing"
+      ],
+      "de": "zuschreiben, anrechnen"
+    },
+    "gains": {
+      "de": "der Gewinn, der Zuwachs",
+      "definition": "an increase or benefit",
+      "lemma": "gain",
+      "pos": "noun",
+      "synonyms": [
+        "benefits",
+        "profits",
+        "advantages"
+      ]
+    },
+    "hold": {
+      "de": "die Ansicht vertreten, behaupten",
+      "definition": "to believe or claim that something is true",
+      "lemma": "hold",
+      "pos": "verb",
+      "synonyms": [
+        "believe",
+        "maintain",
+        "claim",
+        "contend"
+      ]
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period or era (in \"in her own day\")",
+      "synonyms": [
+        "time",
+        "era",
+        "age"
+      ],
+      "de": "die Zeit"
+    },
+    "reflected": {
+      "lemma": "reflect",
+      "pos": "verb",
+      "definition": "to be the result of",
+      "synonyms": [
+        "mirrored",
+        "expressed",
+        "resulted from"
+      ],
+      "de": "widerspiegeln, beruhen auf"
+    },
+    "mainly": {
+      "de": "hauptsächlich",
+      "definition": "mostly; more than anything else",
+      "lemma": "mainly",
+      "pos": "adverb",
+      "synonyms": [
+        "mostly",
+        "chiefly",
+        "primarily"
+      ]
+    },
+    "changes": {
+      "lemma": "change",
+      "pos": "noun",
+      "definition": "the act or result of becoming different",
+      "synonyms": [
+        "shifts",
+        "alterations",
+        "developments"
+      ],
+      "de": "die Veränderung"
+    },
+    "begin": {
+      "lemma": "begin",
+      "pos": "verb",
+      "definition": "to start",
+      "synonyms": [
+        "start",
+        "commence",
+        "set in"
+      ],
+      "de": "beginnen"
+    },
+    "recent": {
+      "lemma": "recent",
+      "pos": "adjective",
+      "definition": "happening a short time ago",
+      "synonyms": [
+        "latest",
+        "late",
+        "modern"
+      ],
+      "de": "jüngst, letzt"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten-year periods",
+        "ten years"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "brought": {
+      "lemma": "bring",
+      "pos": "verb",
+      "definition": "to cause or produce",
+      "synonyms": [
+        "produced",
+        "yielded",
+        "seen"
+      ],
+      "de": "bringen, mit sich bringen"
+    },
+    "growth": {
+      "lemma": "growth",
+      "pos": "noun",
+      "definition": "an increase in size or amount",
+      "synonyms": [
+        "increase",
+        "rise",
+        "expansion"
+      ],
+      "de": "das Wachstum, die Zunahme"
+    }
+  }
+}

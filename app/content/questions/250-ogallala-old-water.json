@@ -1,0 +1,839 @@
+{
+  "id": "q-ogallala-old-water",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "Across much of the northern High Plains of the United States, rain and snowmelt seeping through sandy soils return water to the Ogallala aquifer (the saturated sand and gravel beneath the region) about as fast as wells withdraw it, so that irrigators there draw on something like a bank account that is refilled each year. Farther south, clay-rich soils and high evaporation intervene: little of the water spread on fields there makes its way back down, and isotopic dating by hydrologist Renata Ocampo indicates that much of what is pumped entered the aquifer more than ten thousand years ago, in a wetter climate, with present-day recharge replacing under two percent of annual withdrawals. Some southern districts now cap each well's yield. Even in those districts, Ocampo argues, irrigators are instead ______ water from the aquifer."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "mining",
+    "B": "rationing",
+    "C": "borrowing",
+    "D": "recycling"
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "\"Instead\" sets the southern irrigators against the northern ones, whose account is \"refilled each year.\" In the south the water arrived more than ten thousand years ago and recharge replaces \"under two percent\" of what is withdrawn, so the water taken out is, in practice, never put back. \"Even in those districts\" adds that the caps do not change this. Extracting a store that is not replaced is what a mine does to ore; hydrologists call it groundwater mining.",
+  "why": {
+    "B": "The strongest trap, since the sentence just before says districts \"cap each well's yield,\" which is rationing. But \"Even in those districts\" and \"instead\" set the blank against both the caps and the northern refill: the point is what happens to the water despite the caps, namely that it is used up.",
+    "C": "The bank-account comparison makes borrowing tempting, and some recharge does occur. But borrowing implies paying back, and recharge replaces under two percent of withdrawals of water laid down in a wetter climate long ago; nothing is being repaid.",
+    "D": "Recycling would require used water to return to the aquifer, but the text says that in the south \"little of the water spread on fields there makes its way back down.\""
+  },
+  "glossary": {
+    "northern": {
+      "lemma": "northern",
+      "pos": "adjective",
+      "definition": "in or of the north",
+      "synonyms": [
+        "north",
+        "northerly",
+        "boreal"
+      ],
+      "de": "nördlich, Nord-"
+    },
+    "rain": {
+      "lemma": "rain",
+      "pos": "noun",
+      "definition": "water that falls from clouds in drops",
+      "synonyms": [
+        "rainfall",
+        "precipitation",
+        "showers"
+      ],
+      "de": "der Regen"
+    },
+    "sandy": {
+      "lemma": "sandy",
+      "pos": "adjective",
+      "definition": "made mostly of sand",
+      "synonyms": [
+        "gritty",
+        "sand-rich",
+        "loose"
+      ],
+      "de": "sandig"
+    },
+    "soils": {
+      "lemma": "soil",
+      "pos": "noun",
+      "definition": "the top layer of the earth in which plants grow",
+      "synonyms": [
+        "earth",
+        "ground",
+        "dirt"
+      ],
+      "de": "der Boden, die Erde"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid in seas, rivers and living bodies",
+      "synonyms": [
+        "H2O",
+        "liquid",
+        "fluid"
+      ],
+      "de": "das Wasser"
+    },
+    "sand": {
+      "lemma": "sand",
+      "pos": "noun",
+      "definition": "loose material made of tiny grains of rock",
+      "synonyms": [
+        "grit",
+        "fine gravel"
+      ],
+      "de": "der Sand"
+    },
+    "beneath": {
+      "lemma": "beneath",
+      "pos": "preposition",
+      "definition": "under; below",
+      "synonyms": [
+        "under",
+        "below",
+        "underneath"
+      ],
+      "de": "unter, unterhalb"
+    },
+    "region": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "an area of land",
+      "synonyms": [
+        "area",
+        "territory",
+        "zone"
+      ],
+      "de": "die Region"
+    },
+    "farther": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "at a greater distance (farther = more far)",
+      "synonyms": [
+        "further",
+        "more distant"
+      ],
+      "de": "weiter"
+    },
+    "south": {
+      "lemma": "south",
+      "pos": "adverb",
+      "definition": "toward the south",
+      "synonyms": [
+        "southward",
+        "southerly"
+      ],
+      "de": "südlich"
+    },
+    "evaporation": {
+      "lemma": "evaporation",
+      "pos": "noun",
+      "definition": "the process of water turning into vapor and rising into the air",
+      "synonyms": [
+        "vaporization",
+        "drying"
+      ],
+      "de": "die Verdunstung"
+    },
+    "isotopic": {
+      "lemma": "isotopic",
+      "pos": "adjective",
+      "definition": "relating to isotopes",
+      "synonyms": [
+        "isotope"
+      ],
+      "de": "Isotopen-"
+    },
+    "hydrologist": {
+      "lemma": "hydrologist",
+      "pos": "noun",
+      "definition": "a scientist who studies water in rivers, lakes, soil and the atmosphere",
+      "synonyms": [
+        "water scientist",
+        "hydrology expert"
+      ],
+      "de": "der Hydrologe, die Hydrologin"
+    },
+    "indicates": {
+      "lemma": "indicate",
+      "pos": "verb",
+      "definition": "to show or suggest something",
+      "synonyms": [
+        "shows",
+        "signals",
+        "suggests"
+      ],
+      "de": "anzeigen, darauf hindeuten"
+    },
+    "thousand": {
+      "lemma": "thousand",
+      "pos": "number",
+      "definition": "the number 1,000",
+      "synonyms": [
+        "1,000",
+        "ten hundred",
+        "millennium"
+      ],
+      "de": "tausend"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "ago": {
+      "lemma": "ago",
+      "pos": "adverb",
+      "definition": "before now",
+      "synonyms": [
+        "back",
+        "previously",
+        "since"
+      ],
+      "de": "vor (zeitlich)"
+    },
+    "climate": {
+      "lemma": "climate",
+      "pos": "noun",
+      "definition": "the usual weather conditions of a region over a long period",
+      "synonyms": [
+        "weather",
+        "conditions",
+        "environment"
+      ],
+      "de": "das Klima"
+    },
+    "present-day": {
+      "lemma": "present-day",
+      "pos": "adjective",
+      "definition": "existing now; modern",
+      "synonyms": [
+        "modern",
+        "current",
+        "contemporary"
+      ],
+      "de": "heutig"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "definition": "parts out of every hundred",
+      "synonyms": [
+        "per cent",
+        "percentage"
+      ],
+      "de": "das Prozent"
+    },
+    "withdrawals": {
+      "lemma": "withdrawal",
+      "pos": "noun",
+      "definition": "the taking of water out of a river or other source",
+      "synonyms": [
+        "extractions",
+        "removals",
+        "abstractions"
+      ],
+      "de": "die Entnahme"
+    },
+    "southern": {
+      "lemma": "southern",
+      "pos": "adjective",
+      "definition": "in or from the south of a region",
+      "synonyms": [
+        "south",
+        "meridional"
+      ],
+      "de": "südlich, Süd-"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate in meaning",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "präzise, genau"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language that has a meaning",
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words that express one idea",
+      "synonyms": [
+        "expression",
+        "wording",
+        "term"
+      ],
+      "de": "die Wendung, der Ausdruck"
+    },
+    "high": {
+      "lemma": "High",
+      "pos": "proper noun",
+      "definition": "part of the name High Plains",
+      "synonyms": [],
+      "de": "High (Teil des Namens High Plains)"
+    },
+    "plains": {
+      "lemma": "Plains",
+      "pos": "proper noun",
+      "definition": "the High Plains, a dry, flat region of the central United States",
+      "synonyms": [],
+      "de": "die High Plains (Hochebenen)"
+    },
+    "united": {
+      "lemma": "United",
+      "pos": "proper noun",
+      "definition": "part of the name United States",
+      "synonyms": [],
+      "de": "Vereinigte"
+    },
+    "states": {
+      "lemma": "States",
+      "pos": "proper noun",
+      "definition": "part of the name United States",
+      "synonyms": [],
+      "de": "Staaten"
+    },
+    "snowmelt": {
+      "lemma": "snowmelt",
+      "pos": "noun",
+      "definition": "water from melting snow",
+      "synonyms": [
+        "meltwater",
+        "runoff",
+        "thaw"
+      ],
+      "de": "das Schmelzwasser"
+    },
+    "seeping": {
+      "lemma": "seep",
+      "pos": "verb",
+      "definition": "flowing slowly through small openings",
+      "synonyms": [
+        "trickling",
+        "soaking",
+        "percolating"
+      ],
+      "de": "sickern"
+    },
+    "return": {
+      "lemma": "return",
+      "pos": "verb",
+      "definition": "to put back",
+      "synonyms": [
+        "restore",
+        "put back",
+        "give back"
+      ],
+      "de": "zurückführen, zurückgeben"
+    },
+    "ogallala": {
+      "lemma": "Ogallala",
+      "pos": "proper noun",
+      "definition": "the Ogallala aquifer, a huge underground store of water beneath the High Plains",
+      "synonyms": [],
+      "de": "Ogallala (Grundwasserleiter)"
+    },
+    "aquifer": {
+      "lemma": "aquifer",
+      "pos": "noun",
+      "definition": "a layer of rock, sand or gravel underground that holds water",
+      "synonyms": [
+        "groundwater store",
+        "water-bearing layer",
+        "reservoir"
+      ],
+      "de": "der Grundwasserleiter"
+    },
+    "saturated": {
+      "lemma": "saturated",
+      "pos": "adjective",
+      "definition": "completely filled with water",
+      "synonyms": [
+        "soaked",
+        "waterlogged",
+        "drenched"
+      ],
+      "de": "wassergesättigt"
+    },
+    "gravel": {
+      "lemma": "gravel",
+      "pos": "noun",
+      "definition": "small loose stones",
+      "synonyms": [
+        "pebbles",
+        "shingle",
+        "grit"
+      ],
+      "de": "der Kies"
+    },
+    "fast": {
+      "lemma": "fast",
+      "pos": "adverb",
+      "definition": "quickly",
+      "synonyms": [
+        "quickly",
+        "rapidly",
+        "swiftly"
+      ],
+      "de": "schnell"
+    },
+    "wells": {
+      "lemma": "well",
+      "pos": "noun",
+      "definition": "a deep hole dug to bring up water from underground",
+      "synonyms": [
+        "boreholes",
+        "shafts",
+        "bores"
+      ],
+      "de": "der Brunnen"
+    },
+    "withdraw": {
+      "lemma": "withdraw",
+      "pos": "verb",
+      "definition": "to take out",
+      "synonyms": [
+        "remove",
+        "extract",
+        "draw off"
+      ],
+      "de": "entnehmen"
+    },
+    "clay-rich": {
+      "lemma": "clay-rich",
+      "pos": "adjective",
+      "definition": "containing a lot of clay, a fine sticky earth that water passes through slowly",
+      "synonyms": [
+        "clayey",
+        "heavy"
+      ],
+      "de": "tonreich"
+    },
+    "intervene": {
+      "lemma": "intervene",
+      "pos": "verb",
+      "definition": "to come between two things, here between the surface and the aquifer",
+      "synonyms": [
+        "interpose",
+        "come between",
+        "obstruct"
+      ],
+      "de": "dazwischenliegen"
+    },
+    "dating": {
+      "lemma": "dating",
+      "pos": "noun",
+      "definition": "finding out how old something is",
+      "synonyms": [
+        "age-finding",
+        "age measurement"
+      ],
+      "de": "die Datierung"
+    },
+    "renata": {
+      "lemma": "Renata",
+      "pos": "proper noun",
+      "definition": "first name of Renata Ocampo, a hydrologist in the text",
+      "synonyms": [],
+      "de": "Renata (Vorname)"
+    },
+    "ocampo": {
+      "lemma": "Ocampo",
+      "pos": "proper noun",
+      "definition": "Renata Ocampo, a hydrologist in the text",
+      "synonyms": [],
+      "de": "Ocampo (Nachname)"
+    },
+    "pumped": {
+      "lemma": "pump",
+      "pos": "verb",
+      "definition": "drawn up by a pump",
+      "synonyms": [
+        "drawn",
+        "extracted",
+        "raised"
+      ],
+      "de": "pumpen, fördern"
+    },
+    "entered": {
+      "lemma": "enter",
+      "pos": "verb",
+      "definition": "to go into",
+      "synonyms": [
+        "went into",
+        "reached",
+        "seeped into"
+      ],
+      "de": "eindringen, gelangen in"
+    },
+    "wetter": {
+      "lemma": "wet",
+      "pos": "adjective",
+      "definition": "with more rain",
+      "synonyms": [
+        "rainier",
+        "damper",
+        "moister"
+      ],
+      "de": "feuchter, regenreicher"
+    },
+    "recharge": {
+      "lemma": "recharge",
+      "pos": "noun",
+      "definition": "water that refills an aquifer from the surface",
+      "synonyms": [
+        "refilling",
+        "replenishment",
+        "inflow"
+      ],
+      "de": "die Grundwasserneubildung"
+    },
+    "annual": {
+      "lemma": "annual",
+      "pos": "adjective",
+      "definition": "happening every year; for one year",
+      "synonyms": [
+        "yearly",
+        "per year"
+      ],
+      "de": "jährlich"
+    },
+    "districts": {
+      "lemma": "district",
+      "pos": "noun",
+      "definition": "an area with its own local government, here for managing water",
+      "synonyms": [
+        "areas",
+        "zones",
+        "authorities"
+      ],
+      "de": "der Bezirk"
+    },
+    "cap": {
+      "lemma": "cap",
+      "pos": "verb",
+      "definition": "to set an upper limit on",
+      "synonyms": [
+        "limit",
+        "restrict",
+        "ceiling"
+      ],
+      "de": "begrenzen, deckeln"
+    },
+    "irrigators": {
+      "lemma": "irrigator",
+      "pos": "noun",
+      "definition": "a farmer who waters crops by irrigation",
+      "synonyms": [
+        "farmers",
+        "growers",
+        "water users"
+      ],
+      "de": "der Bewässerer, der bewässernde Landwirt"
+    },
+    "mining": {
+      "lemma": "mine",
+      "pos": "verb",
+      "definition": "(sense used here) taking out a resource faster than it is replaced, until it runs out",
+      "synonyms": [
+        "depleting",
+        "extracting",
+        "exhausting"
+      ],
+      "de": "abbauen, ausbeuten"
+    },
+    "rationing": {
+      "lemma": "ration",
+      "pos": "verb",
+      "definition": "allowing each user only a fixed amount",
+      "synonyms": [
+        "limiting",
+        "restricting",
+        "apportioning"
+      ],
+      "de": "rationieren"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "noun",
+      "definition": "a deep hole dug to bring up water from underground",
+      "synonyms": [
+        "borehole",
+        "shaft",
+        "bore"
+      ],
+      "de": "der Brunnen"
+    },
+    "bank": {
+      "lemma": "bank",
+      "pos": "noun",
+      "definition": "a business that keeps people's money; \"bank account\" is money kept there",
+      "synonyms": [
+        "savings bank",
+        "lender"
+      ],
+      "de": "die Bank"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "noun",
+      "definition": "an arrangement to keep money at a bank",
+      "synonyms": [
+        "deposit",
+        "balance",
+        "fund"
+      ],
+      "de": "das Konto"
+    },
+    "refilled": {
+      "lemma": "refill",
+      "pos": "verb",
+      "definition": "filled again",
+      "synonyms": [
+        "replenished",
+        "restocked",
+        "topped up"
+      ],
+      "de": "wieder auffüllen"
+    },
+    "spread": {
+      "lemma": "spread",
+      "pos": "verb",
+      "definition": "put over a wide area",
+      "synonyms": [
+        "applied",
+        "distributed",
+        "sprayed"
+      ],
+      "de": "verteilen, ausbringen"
+    },
+    "fields": {
+      "lemma": "field",
+      "pos": "noun",
+      "definition": "an area of farmland",
+      "synonyms": [
+        "farmland",
+        "plots",
+        "acres"
+      ],
+      "de": "das Feld"
+    },
+    "makes": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "\"makes its way\": goes or travels",
+      "synonyms": [
+        "finds",
+        "works",
+        "travels"
+      ],
+      "de": "sich bahnen"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "a route or path",
+      "synonyms": [
+        "route",
+        "path",
+        "course"
+      ],
+      "de": "der Weg"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adverb",
+      "definition": "to the place where something came from",
+      "synonyms": [
+        "home",
+        "in return"
+      ],
+      "de": "zurück"
+    },
+    "replacing": {
+      "lemma": "replace",
+      "pos": "verb",
+      "definition": "putting back what was taken",
+      "synonyms": [
+        "restoring",
+        "replenishing",
+        "making up"
+      ],
+      "de": "ersetzen"
+    },
+    "yield": {
+      "lemma": "yield",
+      "pos": "noun",
+      "definition": "the amount produced, here the water a well delivers",
+      "synonyms": [
+        "output",
+        "production",
+        "flow"
+      ],
+      "de": "die Fördermenge, der Ertrag"
+    },
+    "borrowing": {
+      "lemma": "borrow",
+      "pos": "verb",
+      "definition": "taking something for a time with the plan to give it back",
+      "synonyms": [
+        "taking on loan",
+        "drawing on credit"
+      ],
+      "de": "leihen, borgen"
+    },
+    "recycling": {
+      "lemma": "recycle",
+      "pos": "verb",
+      "definition": "using something again after it has returned for reuse",
+      "synonyms": [
+        "reusing",
+        "reclaiming",
+        "reprocessing"
+      ],
+      "de": "wiederverwerten"
+    },
+    "draw": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "to take from a source (draw on = use)",
+      "synonyms": [
+        "rely",
+        "build",
+        "take"
+      ],
+      "de": "schöpfen (aus)"
+    },
+    "something": {
+      "lemma": "something",
+      "pos": "pronoun",
+      "definition": "a thing that is not named",
+      "synonyms": [
+        "a thing",
+        "a factor",
+        "anything"
+      ],
+      "de": "etwas"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "definition": "similar to",
+      "synonyms": [
+        "similar to",
+        "resembling",
+        "akin to"
+      ],
+      "de": "ähnlich, wie"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "definition": "not much; only a small amount of",
+      "synonyms": [
+        "scant",
+        "small",
+        "slight"
+      ],
+      "de": "wenig, gering"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "in contrast; doing something different from those just mentioned",
+      "synonyms": [
+        "rather",
+        "by contrast",
+        "alternatively"
+      ],
+      "de": "stattdessen, dagegen"
+    }
+  }
+}

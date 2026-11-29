@@ -1,0 +1,702 @@
+{
+  "id": "q-chaco-timbers",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "Chaco Canyon, in present-day New Mexico, was a major center of Ancestral Puebloan culture."
+    },
+    {
+      "kind": "note",
+      "text": "Between about 850 and 1150 CE, its inhabitants built large multistory structures known as great houses."
+    },
+    {
+      "kind": "note",
+      "text": "Pueblo Bonito, the largest great house, contained more than 600 rooms."
+    },
+    {
+      "kind": "note",
+      "text": "The great houses required tens of thousands of wooden beams for their roofs and floors."
+    },
+    {
+      "kind": "note",
+      "text": "The canyon itself has very few large trees."
+    },
+    {
+      "kind": "note",
+      "text": "Chemical analysis of the wood shows that many beams came from mountains as far as 75 kilometers away."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to explain why Chaco Canyon's builders needed wood from outside the canyon. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Chemical analysis shows that many of the beams in Chaco Canyon's great houses came from mountains as far as 75 kilometers away.",
+    "B": "Because the great houses required tens of thousands of beams and the canyon itself has very few large trees, Chaco's builders had to look elsewhere for wood.",
+    "C": "Chaco's builders obtained many of the tens of thousands of beams for their great houses from mountains as far as 75 kilometers away.",
+    "D": "Pueblo Bonito, the largest great house in a canyon with very few large trees, contained more than 600 rooms."
+  },
+  "answer": "B",
+  "explanation": "Explaining why outside wood was needed takes two facts together: the great houses needed a huge number of beams (\"tens of thousands\"), and the canyon has \"very few large trees.\" B links them as cause and result.",
+  "why": {
+    "A": "Echo trap. It repeats the note that shows the wood did come from far away, but it gives where the wood came from, not why it had to.",
+    "C": "Strongest trap. It uses the scale and the distance, which suggests effort, but it leaves out the scarcity of trees, so it never says why local wood would not do.",
+    "D": "Puts the scarcity of trees and the size of Pueblo Bonito side by side but never connects them to a need for beams or for outside wood."
+  },
+  "glossary": {
+    "chaco": {
+      "lemma": "Chaco",
+      "pos": "proper noun",
+      "definition": "part of the name \"Chaco Canyon,\" an archaeological site in New Mexico",
+      "synonyms": [],
+      "de": "Chaco"
+    },
+    "canyon": {
+      "lemma": "canyon",
+      "pos": "noun",
+      "definition": "a deep valley with steep sides",
+      "synonyms": [
+        "gorge",
+        "ravine",
+        "valley"
+      ],
+      "de": "die Schlucht, der Canyon"
+    },
+    "present-day": {
+      "lemma": "present-day",
+      "pos": "adjective",
+      "definition": "existing now; modern",
+      "synonyms": [
+        "modern",
+        "current",
+        "contemporary"
+      ],
+      "de": "heutig"
+    },
+    "new": {
+      "lemma": "New",
+      "pos": "proper noun",
+      "definition": "part of the name \"New Mexico,\" a state in the southwestern United States",
+      "synonyms": [],
+      "de": "Neu- (New Mexico)"
+    },
+    "mexico": {
+      "lemma": "Mexico",
+      "pos": "proper noun",
+      "definition": "part of the name \"New Mexico,\" a state in the southwestern United States",
+      "synonyms": [],
+      "de": "Mexiko (New Mexico)"
+    },
+    "major": {
+      "lemma": "major",
+      "pos": "adjective",
+      "definition": "very important; large",
+      "synonyms": [
+        "leading",
+        "chief",
+        "principal"
+      ],
+      "de": "bedeutend, wichtig"
+    },
+    "center": {
+      "lemma": "center",
+      "pos": "noun",
+      "definition": "a place where an activity is concentrated",
+      "synonyms": [
+        "hub",
+        "heart",
+        "focus"
+      ],
+      "de": "das Zentrum"
+    },
+    "ancestral": {
+      "lemma": "Ancestral",
+      "pos": "adjective",
+      "definition": "part of \"Ancestral Puebloan,\" the ancient ancestors of today's Pueblo peoples",
+      "synonyms": [
+        "ancient",
+        "forebear",
+        "earlier"
+      ],
+      "de": "angestammt, Vorfahren-"
+    },
+    "puebloan": {
+      "lemma": "Puebloan",
+      "pos": "adjective",
+      "definition": "relating to the Pueblo peoples of the American Southwest and their ancestors",
+      "synonyms": [
+        "Pueblo",
+        "Anasazi"
+      ],
+      "de": "Pueblo-"
+    },
+    "culture": {
+      "lemma": "culture",
+      "pos": "noun",
+      "definition": "the way of life, customs and beliefs of a group of people",
+      "synonyms": [
+        "civilization",
+        "society",
+        "way of life"
+      ],
+      "de": "die Kultur"
+    },
+    "ce": {
+      "lemma": "CE",
+      "pos": "abbreviation",
+      "definition": "of the Common Era; used for years counted from year 1",
+      "synonyms": [
+        "AD",
+        "anno Domini"
+      ],
+      "de": "n. Chr., u. Z. (unserer Zeitrechnung)"
+    },
+    "inhabitants": {
+      "lemma": "inhabitant",
+      "pos": "noun",
+      "definition": "a person who lives in a place",
+      "synonyms": [
+        "resident",
+        "dweller",
+        "occupant"
+      ],
+      "de": "der Bewohner"
+    },
+    "built": {
+      "lemma": "build",
+      "pos": "verb",
+      "definition": "to make a building by putting materials together",
+      "synonyms": [
+        "construct",
+        "erect",
+        "put up"
+      ],
+      "de": "bauen, errichten"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big in size or amount",
+      "synonyms": [
+        "big",
+        "great",
+        "considerable"
+      ],
+      "de": "groß"
+    },
+    "multistory": {
+      "lemma": "multistory",
+      "pos": "adjective",
+      "definition": "having several floors",
+      "synonyms": [
+        "multilevel",
+        "many-storied",
+        "tall"
+      ],
+      "de": "mehrstöckig"
+    },
+    "structures": {
+      "lemma": "structure",
+      "pos": "noun",
+      "definition": "a building or other thing that has been built",
+      "synonyms": [
+        "building",
+        "construction",
+        "edifice"
+      ],
+      "de": "das Bauwerk, die Struktur"
+    },
+    "known": {
+      "lemma": "known",
+      "pos": "adjective",
+      "definition": "called or named (\"known as\")",
+      "synonyms": [
+        "called",
+        "named",
+        "termed"
+      ],
+      "de": "bekannt (als)"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "definition": "very large and important",
+      "synonyms": [
+        "large",
+        "grand",
+        "monumental"
+      ],
+      "de": "groß"
+    },
+    "houses": {
+      "lemma": "house",
+      "pos": "noun",
+      "definition": "a building where people live; here, a large communal building",
+      "synonyms": [
+        "dwelling",
+        "building",
+        "residence"
+      ],
+      "de": "das Haus"
+    },
+    "pueblo": {
+      "lemma": "Pueblo",
+      "pos": "proper noun",
+      "definition": "part of the name \"Pueblo Bonito,\" the largest great house at Chaco Canyon",
+      "synonyms": [],
+      "de": "Pueblo (Bonito)"
+    },
+    "bonito": {
+      "lemma": "Bonito",
+      "pos": "proper noun",
+      "definition": "part of the name \"Pueblo Bonito\" (Spanish for \"beautiful town\")",
+      "synonyms": [],
+      "de": "(Pueblo) Bonito"
+    },
+    "largest": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "biggest of all",
+      "synonyms": [
+        "biggest",
+        "greatest",
+        "most extensive"
+      ],
+      "de": "größte"
+    },
+    "house": {
+      "lemma": "house",
+      "pos": "noun",
+      "definition": "a building; here, a large communal building",
+      "synonyms": [
+        "dwelling",
+        "building",
+        "residence"
+      ],
+      "de": "das Haus"
+    },
+    "contained": {
+      "lemma": "contain",
+      "pos": "verb",
+      "definition": "to have something inside it or as a part of it",
+      "synonyms": [
+        "hold",
+        "include",
+        "have"
+      ],
+      "de": "enthalten, umfassen"
+    },
+    "rooms": {
+      "lemma": "room",
+      "pos": "noun",
+      "definition": "a space in a building separated by walls",
+      "synonyms": [
+        "chamber",
+        "space",
+        "compartment"
+      ],
+      "de": "der Raum, das Zimmer"
+    },
+    "required": {
+      "lemma": "require",
+      "pos": "verb",
+      "definition": "to need something",
+      "synonyms": [
+        "need",
+        "demand",
+        "call for"
+      ],
+      "de": "erfordern, benötigen"
+    },
+    "tens": {
+      "lemma": "ten",
+      "pos": "noun",
+      "definition": "groups of ten; \"tens of thousands\" means many thousands",
+      "synonyms": [
+        "dozens",
+        "scores"
+      ],
+      "de": "Zehn; Zehntausende (tens of thousands)"
+    },
+    "thousands": {
+      "lemma": "thousand",
+      "pos": "noun",
+      "definition": "the number 1,000; \"thousands\" means a very large number",
+      "synonyms": [
+        "many",
+        "scores",
+        "multitudes"
+      ],
+      "de": "das Tausend; Tausende"
+    },
+    "wooden": {
+      "lemma": "wooden",
+      "pos": "adjective",
+      "definition": "made of wood",
+      "synonyms": [
+        "timber",
+        "wood",
+        "log"
+      ],
+      "de": "hölzern, Holz-"
+    },
+    "beams": {
+      "lemma": "beam",
+      "pos": "noun",
+      "definition": "a long, thick piece of wood used to support a roof or floor",
+      "synonyms": [
+        "timber",
+        "rafter",
+        "joist"
+      ],
+      "de": "der Balken"
+    },
+    "roofs": {
+      "lemma": "roof",
+      "pos": "noun",
+      "definition": "the covering on top of a building",
+      "synonyms": [
+        "covering",
+        "ceiling",
+        "top"
+      ],
+      "de": "das Dach"
+    },
+    "floors": {
+      "lemma": "floor",
+      "pos": "noun",
+      "definition": "the flat surface you walk on in a room, or one level of a building",
+      "synonyms": [
+        "story",
+        "level",
+        "deck"
+      ],
+      "de": "der Boden, das Stockwerk"
+    },
+    "trees": {
+      "lemma": "tree",
+      "pos": "noun",
+      "definition": "a tall plant with a wooden trunk and branches",
+      "synonyms": [
+        "timber",
+        "woody plants"
+      ],
+      "de": "der Baum"
+    },
+    "chemical": {
+      "lemma": "chemical",
+      "pos": "adjective",
+      "definition": "relating to the substances things are made of and how they react",
+      "synonyms": [
+        "molecular",
+        "compositional",
+        "analytical"
+      ],
+      "de": "chemisch"
+    },
+    "analysis": {
+      "lemma": "analysis",
+      "pos": "noun",
+      "definition": "a detailed study of something to understand it",
+      "synonyms": [
+        "study",
+        "examination",
+        "investigation"
+      ],
+      "de": "die Analyse, die Untersuchung"
+    },
+    "wood": {
+      "lemma": "wood",
+      "pos": "noun",
+      "definition": "the hard material that trees are made of",
+      "synonyms": [
+        "timber",
+        "lumber",
+        "logs"
+      ],
+      "de": "das Holz"
+    },
+    "shows": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove or make clear",
+      "synonyms": [
+        "demonstrate",
+        "prove",
+        "reveal"
+      ],
+      "de": "zeigen, nachweisen"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to have its origin in a particular place",
+      "synonyms": [
+        "originate",
+        "derive",
+        "stem"
+      ],
+      "de": "stammen, herkommen"
+    },
+    "mountains": {
+      "lemma": "mountain",
+      "pos": "noun",
+      "definition": "a very high hill",
+      "synonyms": [
+        "peak",
+        "range",
+        "highland"
+      ],
+      "de": "der Berg, das Gebirge"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "at a great distance (\"as far as\" = up to a distance of)",
+      "synonyms": [
+        "distant",
+        "a long way",
+        "remote"
+      ],
+      "de": "weit"
+    },
+    "kilometers": {
+      "lemma": "kilometer",
+      "pos": "noun",
+      "definition": "a unit of distance equal to 1,000 meters",
+      "synonyms": [
+        "km"
+      ],
+      "de": "der Kilometer"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "definition": "at a distance from a place",
+      "synonyms": [
+        "distant",
+        "off",
+        "removed"
+      ],
+      "de": "entfernt, weg"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigate",
+        "study",
+        "look into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "write down",
+        "make",
+        "jot down"
+      ],
+      "de": "(Notizen) machen, anfertigen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short piece of writing that helps you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wish",
+        "aim",
+        "intend"
+      ],
+      "de": "wollen, möchten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "builders": {
+      "lemma": "builder",
+      "pos": "noun",
+      "definition": "a person who constructs buildings",
+      "synonyms": [
+        "constructor",
+        "mason",
+        "craftsman"
+      ],
+      "de": "der Erbauer, der Baumeister"
+    },
+    "obtained": {
+      "lemma": "obtain",
+      "pos": "verb",
+      "definition": "to get something, often with effort",
+      "synonyms": [
+        "acquired",
+        "got",
+        "secured"
+      ],
+      "de": "beschaffen, erhalten"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give the reason for something",
+      "synonyms": [
+        "account for",
+        "clarify",
+        "make clear"
+      ],
+      "de": "erklären"
+    },
+    "needed": {
+      "lemma": "need",
+      "pos": "verb",
+      "definition": "to require something",
+      "synonyms": [
+        "require",
+        "must have",
+        "depend on"
+      ],
+      "de": "brauchen, benötigen"
+    },
+    "outside": {
+      "lemma": "outside",
+      "pos": "preposition",
+      "definition": "beyond the limits of a place",
+      "synonyms": [
+        "beyond",
+        "out of",
+        "away from"
+      ],
+      "de": "außerhalb"
+    },
+    "look": {
+      "lemma": "look",
+      "pos": "verb",
+      "definition": "to search for something (\"look elsewhere\")",
+      "synonyms": [
+        "search",
+        "seek",
+        "hunt"
+      ],
+      "de": "suchen, schauen"
+    },
+    "elsewhere": {
+      "lemma": "elsewhere",
+      "pos": "adverb",
+      "definition": "in or to another place",
+      "synonyms": [
+        "somewhere else",
+        "in other places",
+        "afar"
+      ],
+      "de": "anderswo, woanders"
+    }
+  }
+}

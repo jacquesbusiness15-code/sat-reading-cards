@@ -1,0 +1,318 @@
+{
+  "id": "q-savings-circles",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "To learn how haggling customs differ across markets, economist Tomás Ibarra spent two years observing vendors in three cities—Oaxaca, Mexico______Fez, Morocco; and Hanoi, Vietnam—and recorded how often a first price was accepted without a counteroffer."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "Mexico;",
+    "B": "Mexico,",
+    "C": "Mexico:",
+    "D": "Mexico—"
+  },
+  "answer": "A",
+  "explanation": "The list of cities is a series whose items already contain commas (\"Oaxaca, Mexico\"). Such items must be separated by semicolons, as the text already does before \"and Hanoi, Vietnam,\" so a semicolon belongs after \"Mexico.\"",
+  "why": {
+    "B": "A comma makes the series ambiguous (Oaxaca, Mexico, Fez and Morocco could read as four places) and clashes with the semicolon already used before \"and Hanoi.\"",
+    "C": "A colon introduces an explanation or list; it cannot separate two items within a series.",
+    "D": "A dash here would close the supplement opened after \"cities\" too early, leaving \"Fez, Morocco; and Hanoi, Vietnam\" stranded outside it."
+  },
+  "glossary": {
+    "learn": {
+      "lemma": "learn",
+      "pos": "verb",
+      "definition": "to find out a piece of information",
+      "synonyms": [
+        "discover",
+        "find out",
+        "be told"
+      ],
+      "de": "erfahren"
+    },
+    "haggling": {
+      "lemma": "haggling",
+      "pos": "noun",
+      "definition": "arguing about the price of something before buying",
+      "synonyms": [
+        "bargaining",
+        "dickering",
+        "negotiating"
+      ],
+      "de": "das Feilschen"
+    },
+    "customs": {
+      "lemma": "custom",
+      "pos": "noun",
+      "definition": "a usual way of behaving in a society or place",
+      "synonyms": [
+        "practice",
+        "tradition",
+        "habit"
+      ],
+      "de": "der Brauch, die Gepflogenheit"
+    },
+    "differ": {
+      "lemma": "differ",
+      "pos": "verb",
+      "definition": "to be not the same",
+      "synonyms": [
+        "vary",
+        "diverge",
+        "contrast"
+      ],
+      "de": "sich unterscheiden"
+    },
+    "markets": {
+      "lemma": "market",
+      "pos": "noun",
+      "definition": "a place where people buy and sell goods",
+      "synonyms": [
+        "marketplace",
+        "bazaar",
+        "fair"
+      ],
+      "de": "der Markt"
+    },
+    "economist": {
+      "lemma": "economist",
+      "pos": "noun",
+      "definition": "an expert who studies how money, trade and markets work",
+      "synonyms": [
+        "economic scholar",
+        "financial analyst"
+      ],
+      "de": "der Ökonom, die Ökonomin"
+    },
+    "tomás": {
+      "lemma": "Tomás",
+      "pos": "proper noun",
+      "definition": "first name of Tomás Ibarra, an economist mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Ökonomen"
+    },
+    "ibarra": {
+      "lemma": "Ibarra",
+      "pos": "proper noun",
+      "definition": "surname of Tomás Ibarra, an economist mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Ökonomen"
+    },
+    "spent": {
+      "lemma": "spend",
+      "pos": "verb",
+      "definition": "to use time doing something",
+      "synonyms": [
+        "passed",
+        "devoted",
+        "used"
+      ],
+      "de": "verbringen"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "observing": {
+      "lemma": "observe",
+      "pos": "verb",
+      "definition": "to watch carefully, especially for research",
+      "synonyms": [
+        "watching",
+        "studying",
+        "monitoring"
+      ],
+      "de": "beobachten"
+    },
+    "vendors": {
+      "lemma": "vendor",
+      "pos": "noun",
+      "definition": "a person who sells things, especially in a market",
+      "synonyms": [
+        "seller",
+        "trader",
+        "merchant"
+      ],
+      "de": "der Verkäufer, der Händler"
+    },
+    "cities": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large and important town",
+      "synonyms": [
+        "town",
+        "metropolis",
+        "municipality"
+      ],
+      "de": "die Stadt"
+    },
+    "oaxaca": {
+      "lemma": "Oaxaca",
+      "pos": "proper noun",
+      "definition": "a city in southern Mexico",
+      "synonyms": [],
+      "de": "Oaxaca (Stadt in Mexiko)"
+    },
+    "mexico": {
+      "lemma": "Mexico",
+      "pos": "proper noun",
+      "definition": "a country in North America, south of the United States",
+      "synonyms": [],
+      "de": "Mexiko"
+    },
+    "fez": {
+      "lemma": "Fez",
+      "pos": "proper noun",
+      "definition": "a city in northern Morocco",
+      "synonyms": [],
+      "de": "Fes (Stadt in Marokko)"
+    },
+    "morocco": {
+      "lemma": "Morocco",
+      "pos": "proper noun",
+      "definition": "a country in North Africa",
+      "synonyms": [],
+      "de": "Marokko"
+    },
+    "hanoi": {
+      "lemma": "Hanoi",
+      "pos": "proper noun",
+      "definition": "the capital city of Vietnam",
+      "synonyms": [],
+      "de": "Hanoi"
+    },
+    "vietnam": {
+      "lemma": "Vietnam",
+      "pos": "proper noun",
+      "definition": "a country in Southeast Asia",
+      "synonyms": [],
+      "de": "Vietnam"
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to write down information so it can be used later",
+      "synonyms": [
+        "noted",
+        "logged",
+        "documented"
+      ],
+      "de": "aufzeichnen, festhalten"
+    },
+    "price": {
+      "lemma": "price",
+      "pos": "noun",
+      "definition": "the amount of money asked for something",
+      "synonyms": [
+        "cost",
+        "charge",
+        "asking amount"
+      ],
+      "de": "der Preis"
+    },
+    "accepted": {
+      "lemma": "accept",
+      "pos": "verb",
+      "definition": "to agree to take something that is offered",
+      "synonyms": [
+        "take",
+        "receive",
+        "welcome"
+      ],
+      "de": "annehmen"
+    },
+    "counteroffer": {
+      "lemma": "counteroffer",
+      "pos": "noun",
+      "definition": "an offer made in reply to another offer, such as a lower price",
+      "synonyms": [
+        "counterbid",
+        "counterproposal",
+        "bid"
+      ],
+      "de": "das Gegenangebot"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to finish something by adding what is missing",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing",
+      "synonyms": [
+        "passage",
+        "writing",
+        "piece"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "match"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "correct",
+        "accepted",
+        "formal"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    }
+  }
+}

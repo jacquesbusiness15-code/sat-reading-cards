@@ -1,0 +1,895 @@
+{
+  "id": "q-coral-day-length",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "blocks": [
+    {
+      "text": "Because tidal friction gradually slows Earth's rotation, a year in the distant past contained more days, each of them shorter. Astronomical calculations can project how much faster Earth once spun, but they rest on assumptions about ancient tides that are difficult to check. [[Certain fossil corals sidestep that difficulty: they laid down a fine growth ridge each day and a thicker band each year.]] Counting the daily ridges within single yearly bands of corals roughly 380 million years old, researchers estimated that a year then held about 400 days, a figure close to what the calculations had projected."
+    }
+  ],
+  "question": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+  "choices": {
+    "A": "It explains why the astronomical calculations mentioned earlier had overstated how quickly Earth once rotated.",
+    "B": "It reports a finding that confirms the assumptions about ancient tides on which the calculations depend.",
+    "C": "It introduces a kind of evidence whose usefulness does not hinge on the assumptions behind the calculations.",
+    "D": "It describes a limitation of the coral record that the final sentence then shows to be less serious than expected."
+  },
+  "answer": "C",
+  "explanation": "The previous sentence says the calculations \"rest on assumptions about ancient tides that are difficult to check.\" The underlined sentence says the corals \"sidestep that difficulty\" because they record days and years directly. So it introduces an independent kind of evidence, which the final sentence then uses.",
+  "why": {
+    "A": "Contradicts the text. The coral estimate turned out \"close to what the calculations had projected,\" so nothing shows the calculations overstated anything.",
+    "B": "The strongest trap. The underlined sentence describes how the corals grew; it reports no finding. And agreement between the two estimates (in the final sentence) is not said to confirm the tidal assumptions themselves.",
+    "D": "Misreads \"sidestep that difficulty.\" The sentence presents the corals' strength, not a limitation."
+  },
+  "glossary": {
+    "tidal": {
+      "lemma": "tidal",
+      "pos": "adjective",
+      "definition": "caused by or relating to the tides, the rise and fall of the sea",
+      "synonyms": [
+        "tide-related",
+        "tide-driven"
+      ],
+      "de": "Gezeiten-"
+    },
+    "friction": {
+      "lemma": "friction",
+      "pos": "noun",
+      "definition": "the force that resists movement when one surface rubs against another",
+      "synonyms": [
+        "resistance",
+        "drag",
+        "rubbing"
+      ],
+      "de": "die Reibung"
+    },
+    "gradually": {
+      "lemma": "gradually",
+      "pos": "adverb",
+      "definition": "slowly, a little at a time",
+      "synonyms": [
+        "slowly",
+        "steadily",
+        "progressively"
+      ],
+      "de": "allmählich"
+    },
+    "slows": {
+      "lemma": "slow",
+      "pos": "verb",
+      "definition": "to make something move or happen more slowly",
+      "synonyms": [
+        "decelerate",
+        "retard",
+        "brake"
+      ],
+      "de": "verlangsamen, bremsen"
+    },
+    "earth": {
+      "lemma": "Earth",
+      "pos": "proper noun",
+      "definition": "the planet we live on",
+      "synonyms": [
+        "the world",
+        "the globe"
+      ],
+      "de": "die Erde"
+    },
+    "rotation": {
+      "lemma": "rotation",
+      "pos": "noun",
+      "definition": "the act of turning around a center or axis",
+      "synonyms": [
+        "spin",
+        "turning",
+        "revolution"
+      ],
+      "de": "die Rotation, die Drehung"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "the time Earth takes to go once around the Sun",
+      "synonyms": [
+        "twelve months",
+        "calendar year"
+      ],
+      "de": "das Jahr"
+    },
+    "distant": {
+      "lemma": "distant",
+      "pos": "adjective",
+      "definition": "far away in time",
+      "synonyms": [
+        "remote",
+        "far-off",
+        "long-ago"
+      ],
+      "de": "fern, weit zurückliegend"
+    },
+    "past": {
+      "lemma": "past",
+      "pos": "noun",
+      "definition": "the time before the present",
+      "synonyms": [
+        "history",
+        "former times",
+        "bygone days"
+      ],
+      "de": "die Vergangenheit"
+    },
+    "contained": {
+      "lemma": "contain",
+      "pos": "verb",
+      "definition": "to have something inside it or as a part of it",
+      "synonyms": [
+        "include",
+        "hold",
+        "comprise"
+      ],
+      "de": "enthalten"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period of twenty-four hours; here, the time Earth takes to turn once",
+      "synonyms": [
+        "twenty-four hours",
+        "daytime"
+      ],
+      "de": "der Tag"
+    },
+    "shorter": {
+      "lemma": "short",
+      "pos": "adjective",
+      "definition": "lasting a small amount of time",
+      "synonyms": [
+        "brief",
+        "quick"
+      ],
+      "de": "kurz"
+    },
+    "astronomical": {
+      "lemma": "astronomical",
+      "pos": "adjective",
+      "definition": "relating to the study of stars, planets and space",
+      "synonyms": [
+        "celestial",
+        "astronomic"
+      ],
+      "de": "astronomisch"
+    },
+    "calculations": {
+      "lemma": "calculation",
+      "pos": "noun",
+      "definition": "the use of mathematics to find an answer",
+      "synonyms": [
+        "computation",
+        "estimate",
+        "reckoning"
+      ],
+      "de": "die Berechnung"
+    },
+    "project": {
+      "lemma": "project",
+      "pos": "verb",
+      "definition": "to estimate something by calculating from present information",
+      "synonyms": [
+        "estimate",
+        "predict",
+        "extrapolate"
+      ],
+      "de": "hochrechnen, voraussagen"
+    },
+    "faster": {
+      "lemma": "fast",
+      "pos": "adverb",
+      "definition": "quickly (faster = more quickly)",
+      "synonyms": [
+        "quickly",
+        "rapidly",
+        "swiftly"
+      ],
+      "de": "schnell (schneller)"
+    },
+    "spun": {
+      "lemma": "spin",
+      "pos": "verb",
+      "definition": "to turn around quickly",
+      "synonyms": [
+        "rotate",
+        "turn",
+        "revolve"
+      ],
+      "de": "sich drehen"
+    },
+    "rest": {
+      "lemma": "rest",
+      "pos": "verb",
+      "definition": "\"rest on\": to depend on or be based on",
+      "synonyms": [
+        "depend",
+        "rely",
+        "hinge"
+      ],
+      "de": "beruhen"
+    },
+    "assumptions": {
+      "lemma": "assumption",
+      "pos": "noun",
+      "definition": "something taken as true without proof",
+      "synonyms": [
+        "supposition",
+        "premise",
+        "presumption"
+      ],
+      "de": "die Annahme, die Voraussetzung"
+    },
+    "ancient": {
+      "lemma": "ancient",
+      "pos": "adjective",
+      "definition": "belonging to the very distant past",
+      "synonyms": [
+        "prehistoric",
+        "primeval",
+        "archaic"
+      ],
+      "de": "uralt, urzeitlich"
+    },
+    "tides": {
+      "lemma": "tide",
+      "pos": "noun",
+      "definition": "the regular rise and fall of the sea caused by the Moon and Sun",
+      "synonyms": [
+        "ebb and flow",
+        "tidal movement"
+      ],
+      "de": "die Gezeiten"
+    },
+    "difficult": {
+      "lemma": "difficult",
+      "pos": "adjective",
+      "definition": "not easy",
+      "synonyms": [
+        "hard",
+        "tough",
+        "challenging"
+      ],
+      "de": "schwierig"
+    },
+    "check": {
+      "lemma": "check",
+      "pos": "verb",
+      "definition": "to find out whether something is correct",
+      "synonyms": [
+        "verify",
+        "test",
+        "confirm"
+      ],
+      "de": "überprüfen"
+    },
+    "certain": {
+      "lemma": "certain",
+      "pos": "determiner",
+      "definition": "particular, specific (but not named)",
+      "synonyms": [
+        "particular",
+        "specific",
+        "some"
+      ],
+      "de": "bestimmt, gewiss"
+    },
+    "fossil": {
+      "lemma": "fossil",
+      "pos": "adjective",
+      "definition": "preserved in rock from an ancient time",
+      "synonyms": [
+        "petrified",
+        "ancient",
+        "fossilized"
+      ],
+      "de": "fossil, versteinert"
+    },
+    "corals": {
+      "lemma": "coral",
+      "pos": "noun",
+      "definition": "a small sea animal that builds a hard skeleton, often forming reefs",
+      "synonyms": [
+        "reef-builder",
+        "polyp"
+      ],
+      "de": "die Koralle"
+    },
+    "sidestep": {
+      "lemma": "sidestep",
+      "pos": "verb",
+      "definition": "to avoid a problem rather than dealing with it directly",
+      "synonyms": [
+        "avoid",
+        "bypass",
+        "circumvent"
+      ],
+      "de": "umgehen"
+    },
+    "difficulty": {
+      "lemma": "difficulty",
+      "pos": "noun",
+      "definition": "a problem; something that is hard to deal with",
+      "synonyms": [
+        "problem",
+        "obstacle",
+        "trouble"
+      ],
+      "de": "die Schwierigkeit, das Problem"
+    },
+    "laid": {
+      "lemma": "lay",
+      "pos": "verb",
+      "definition": "\"lay down\": to build up or form a layer",
+      "synonyms": [
+        "deposit",
+        "form",
+        "build"
+      ],
+      "de": "ablegen, anlegen"
+    },
+    "fine": {
+      "lemma": "fine",
+      "pos": "adjective",
+      "definition": "very thin or narrow",
+      "synonyms": [
+        "thin",
+        "slender",
+        "delicate"
+      ],
+      "de": "fein"
+    },
+    "growth": {
+      "lemma": "growth",
+      "pos": "noun",
+      "definition": "an increase in size",
+      "synonyms": [
+        "development",
+        "enlargement"
+      ],
+      "de": "das Wachstum"
+    },
+    "ridge": {
+      "lemma": "ridge",
+      "pos": "noun",
+      "definition": "a long, narrow raised line on a surface",
+      "synonyms": [
+        "crest",
+        "rib",
+        "line"
+      ],
+      "de": "der Grat, die Rille"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period of twenty-four hours",
+      "synonyms": [
+        "twenty-four hours",
+        "solar day"
+      ],
+      "de": "der Tag"
+    },
+    "thicker": {
+      "lemma": "thick",
+      "pos": "adjective",
+      "definition": "wide from one side to the other",
+      "synonyms": [
+        "wider",
+        "broader",
+        "heavier"
+      ],
+      "de": "dick"
+    },
+    "band": {
+      "lemma": "band",
+      "pos": "noun",
+      "definition": "a stripe or strip that is different from what surrounds it",
+      "synonyms": [
+        "stripe",
+        "strip",
+        "layer"
+      ],
+      "de": "das Band, der Streifen"
+    },
+    "counting": {
+      "lemma": "count",
+      "pos": "verb",
+      "definition": "to find the total number of something",
+      "synonyms": [
+        "tally",
+        "number",
+        "add up"
+      ],
+      "de": "zählen"
+    },
+    "daily": {
+      "lemma": "daily",
+      "pos": "adjective",
+      "definition": "happening every day",
+      "synonyms": [
+        "everyday",
+        "diurnal"
+      ],
+      "de": "täglich"
+    },
+    "ridges": {
+      "lemma": "ridge",
+      "pos": "noun",
+      "definition": "a long, narrow raised line on a surface",
+      "synonyms": [
+        "crest",
+        "rib",
+        "line"
+      ],
+      "de": "der Grat, die Rille"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "definition": "just one",
+      "synonyms": [
+        "sole",
+        "lone",
+        "individual"
+      ],
+      "de": "einzeln, einzig"
+    },
+    "yearly": {
+      "lemma": "yearly",
+      "pos": "adjective",
+      "definition": "happening once every year",
+      "synonyms": [
+        "annual",
+        "once-a-year"
+      ],
+      "de": "jährlich"
+    },
+    "bands": {
+      "lemma": "band",
+      "pos": "noun",
+      "definition": "a stripe or strip that is different from what surrounds it",
+      "synonyms": [
+        "stripe",
+        "strip",
+        "layer"
+      ],
+      "de": "das Band, der Streifen"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "approximately",
+      "synonyms": [
+        "approximately",
+        "about",
+        "around"
+      ],
+      "de": "ungefähr, etwa"
+    },
+    "million": {
+      "lemma": "million",
+      "pos": "number",
+      "definition": "the number 1,000,000",
+      "synonyms": [
+        "thousand thousand",
+        "1,000,000"
+      ],
+      "de": "die Million"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "of a certain age",
+      "synonyms": [
+        "aged",
+        "of age"
+      ],
+      "de": "alt"
+    },
+    "researchers": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies something in a careful, scientific way",
+      "synonyms": [
+        "scientist",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Forscher, die Forscherin"
+    },
+    "estimated": {
+      "lemma": "estimate",
+      "pos": "verb",
+      "definition": "to calculate an amount approximately",
+      "synonyms": [
+        "calculate",
+        "gauge",
+        "reckon"
+      ],
+      "de": "schätzen"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to contain or include",
+      "synonyms": [
+        "contain",
+        "include",
+        "comprise"
+      ],
+      "de": "enthalten, umfassen"
+    },
+    "figure": {
+      "lemma": "figure",
+      "pos": "noun",
+      "definition": "a number",
+      "synonyms": [
+        "number",
+        "value",
+        "amount"
+      ],
+      "de": "die Zahl"
+    },
+    "close": {
+      "lemma": "close",
+      "pos": "adjective",
+      "definition": "near in amount",
+      "synonyms": [
+        "near",
+        "similar",
+        "comparable"
+      ],
+      "de": "nahe"
+    },
+    "projected": {
+      "lemma": "project",
+      "pos": "verb",
+      "definition": "to estimate something by calculating from present information",
+      "synonyms": [
+        "estimate",
+        "predict",
+        "forecast"
+      ],
+      "de": "hochrechnen, voraussagen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick from",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahlmöglichkeit, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly"
+      ],
+      "de": "am besten"
+    },
+    "describes": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "characterize",
+        "explain"
+      ],
+      "de": "beschreiben"
+    },
+    "function": {
+      "lemma": "function",
+      "pos": "noun",
+      "definition": "the job that something does",
+      "synonyms": [
+        "role",
+        "purpose",
+        "job"
+      ],
+      "de": "die Funktion"
+    },
+    "underlined": {
+      "lemma": "underlined",
+      "pos": "adjective",
+      "definition": "with a line drawn under it",
+      "synonyms": [
+        "underscored",
+        "marked"
+      ],
+      "de": "unterstrichen"
+    },
+    "sentence": {
+      "lemma": "sentence",
+      "pos": "noun",
+      "definition": "a group of words that expresses a complete thought",
+      "synonyms": [
+        "statement",
+        "clause"
+      ],
+      "de": "der Satz"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing"
+      ],
+      "de": "der Text"
+    },
+    "whole": {
+      "lemma": "whole",
+      "pos": "noun",
+      "definition": "the complete thing; \"as a whole\" means considered all together",
+      "synonyms": [
+        "entirety",
+        "totality"
+      ],
+      "de": "das Ganze"
+    },
+    "explains": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give a reason for something",
+      "synonyms": [
+        "clarify",
+        "account for"
+      ],
+      "de": "erklären"
+    },
+    "mentioned": {
+      "lemma": "mention",
+      "pos": "verb",
+      "definition": "to speak or write about something briefly",
+      "synonyms": [
+        "refer to",
+        "cite",
+        "note"
+      ],
+      "de": "erwähnen"
+    },
+    "earlier": {
+      "lemma": "earlier",
+      "pos": "adjective",
+      "definition": "happening before something else",
+      "synonyms": [
+        "previous",
+        "prior",
+        "former"
+      ],
+      "de": "früher"
+    },
+    "overstated": {
+      "lemma": "overstate",
+      "pos": "verb",
+      "definition": "to say something is larger or greater than it is",
+      "synonyms": [
+        "exaggerate",
+        "overestimate",
+        "inflate"
+      ],
+      "de": "übertreiben, überschätzen"
+    },
+    "quickly": {
+      "lemma": "quickly",
+      "pos": "adverb",
+      "definition": "fast; at high speed",
+      "synonyms": [
+        "fast",
+        "rapidly",
+        "swiftly"
+      ],
+      "de": "schnell"
+    },
+    "rotated": {
+      "lemma": "rotate",
+      "pos": "verb",
+      "definition": "to turn around a center or axis",
+      "synonyms": [
+        "spin",
+        "turn",
+        "revolve"
+      ],
+      "de": "rotieren, sich drehen"
+    },
+    "reports": {
+      "lemma": "report",
+      "pos": "verb",
+      "definition": "to give an account of something found or observed",
+      "synonyms": [
+        "describe",
+        "state",
+        "present"
+      ],
+      "de": "berichten"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "discovery",
+        "result",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "confirms": {
+      "lemma": "confirm",
+      "pos": "verb",
+      "definition": "to show that something is true",
+      "synonyms": [
+        "verify",
+        "support",
+        "bear out"
+      ],
+      "de": "bestätigen"
+    },
+    "depend": {
+      "lemma": "depend",
+      "pos": "verb",
+      "definition": "to be caused or controlled by something (\"depend on\")",
+      "synonyms": [
+        "rely",
+        "rest",
+        "hinge"
+      ],
+      "de": "abhängen (von)"
+    },
+    "introduces": {
+      "lemma": "introduce",
+      "pos": "verb",
+      "definition": "to bring something up for the first time",
+      "synonyms": [
+        "present",
+        "bring in",
+        "raise"
+      ],
+      "de": "einführen, vorbringen"
+    },
+    "kind": {
+      "lemma": "kind",
+      "pos": "noun",
+      "definition": "a type or sort",
+      "synonyms": [
+        "type",
+        "sort",
+        "variety"
+      ],
+      "de": "die Art"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show whether something is true",
+      "synonyms": [
+        "proof",
+        "data",
+        "support"
+      ],
+      "de": "der Beleg, der Beweis"
+    },
+    "usefulness": {
+      "lemma": "usefulness",
+      "pos": "noun",
+      "definition": "the quality of serving a practical purpose well",
+      "synonyms": [
+        "utility",
+        "value",
+        "benefit"
+      ],
+      "de": "die Nützlichkeit, der Nutzen"
+    },
+    "hinge": {
+      "lemma": "hinge",
+      "pos": "verb",
+      "definition": "\"hinge on\": to depend entirely on",
+      "synonyms": [
+        "depend",
+        "rest",
+        "turn"
+      ],
+      "de": "abhängen"
+    },
+    "limitation": {
+      "lemma": "limitation",
+      "pos": "noun",
+      "definition": "a weakness or limit on what something can do",
+      "synonyms": [
+        "drawback",
+        "shortcoming",
+        "restriction"
+      ],
+      "de": "die Einschränkung"
+    },
+    "coral": {
+      "lemma": "coral",
+      "pos": "noun",
+      "definition": "a small sea animal that builds a hard skeleton, often forming reefs",
+      "synonyms": [
+        "reef-builder",
+        "polyp"
+      ],
+      "de": "die Koralle"
+    },
+    "record": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "something that preserves information about the past",
+      "synonyms": [
+        "archive",
+        "account",
+        "register"
+      ],
+      "de": "die Aufzeichnung, das Archiv"
+    },
+    "final": {
+      "lemma": "final",
+      "pos": "adjective",
+      "definition": "coming at the end; last",
+      "synonyms": [
+        "last",
+        "closing",
+        "concluding"
+      ],
+      "de": "letzte, abschließend"
+    },
+    "shows": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove or make clear",
+      "synonyms": [
+        "demonstrate",
+        "reveal",
+        "establish"
+      ],
+      "de": "zeigen"
+    },
+    "serious": {
+      "lemma": "serious",
+      "pos": "adjective",
+      "definition": "important and likely to cause problems",
+      "synonyms": [
+        "grave",
+        "significant",
+        "severe"
+      ],
+      "de": "ernst, gravierend"
+    },
+    "expected": {
+      "lemma": "expect",
+      "pos": "verb",
+      "definition": "to think that something will or should happen",
+      "synonyms": [
+        "anticipate",
+        "await",
+        "count on"
+      ],
+      "de": "erwarten"
+    }
+  }
+}

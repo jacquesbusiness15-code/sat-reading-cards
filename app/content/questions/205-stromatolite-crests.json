@@ -1,0 +1,872 @@
+{
+  "id": "q-stromatolite-crests",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Layered rock mounds called stromatolites are among the oldest proposed evidence of life on Earth, since similar mounds form today when mats of microbes trap sediment. A telling feature of such mats is that their laminae, or thin layers, thicken over the crest of a dome, because the microbes grow toward light. Chemical precipitation can also produce crest-thickened laminae, but only from water so rich in dissolved carbonate that it leaves behind fans of needle-like crystals. Examining 3.4-billion-year-old mounds from Western Australia, geochemist Anouk Verhaegen found crest-thickened laminae from base to top, while crystal fans were abundant in the lower half of the mounds and absent from the upper half. Verhaegen's observations thus suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "the upper half of these mounds offers a stronger case than the lower half does that microbes helped build them.",
+    "B": "the lower half of these mounds probably formed without microbes, since crystal fans indicate that precipitation produced its layers.",
+    "C": "microbes in mats grow toward light, which causes the laminae they form to thicken over the crest of a dome.",
+    "D": "microbial mats likely became more widespread in early seas during the period when these mounds were forming."
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "Crest-thickened laminae run from base to top, so on their own they do not settle anything: precipitation can make them too. The buried condition is that precipitation makes them only from carbonate-rich water that leaves crystal fans. The upper half has the thickened laminae but no fans, so precipitation is an unlikely source there and microbes the likely one; in the lower half, fans are present, so either process could explain the layers. Hence the upper half makes the stronger case for microbes, which is A.",
+  "why": {
+    "B": "The strongest trap: cautious and half right, but it fails on one point. Crystal fans show that precipitation could account for the lower layers, not that microbes were absent; the lower half is merely ambiguous.",
+    "C": "True according to the text, but it is background about how microbial mats behave in general, stated before the study; it says nothing about what Verhaegen found in these particular mounds.",
+    "D": "Not established. One set of mounds from one place cannot show a change across early seas, and the text gives no change over time in microbial mats."
+  },
+  "glossary": {
+    "rock": {
+      "de": "das Gestein, der Fels",
+      "definition": "the hard solid material that forms the Earth's crust",
+      "lemma": "rock",
+      "pos": "noun",
+      "synonyms": [
+        "stone",
+        "bedrock",
+        "mineral"
+      ]
+    },
+    "mounds": {
+      "de": "der Haufen, der Hügel",
+      "definition": "a raised pile of something",
+      "lemma": "mound",
+      "pos": "noun",
+      "synonyms": [
+        "heap",
+        "pile",
+        "hill"
+      ]
+    },
+    "called": {
+      "de": "genannt",
+      "definition": "named; having a particular name",
+      "lemma": "call",
+      "pos": "verb",
+      "synonyms": [
+        "named",
+        "known as",
+        "termed"
+      ]
+    },
+    "oldest": {
+      "de": "ältest",
+      "definition": "having existed a long time (oldest = more than any other)",
+      "lemma": "old",
+      "pos": "adjective",
+      "synonyms": [
+        "earliest",
+        "most ancient",
+        "first"
+      ]
+    },
+    "proposed": {
+      "de": "vorgeschlagen, geplant",
+      "definition": "suggested or planned but not yet made",
+      "lemma": "proposed",
+      "pos": "adjective",
+      "synonyms": [
+        "planned",
+        "suggested",
+        "intended"
+      ]
+    },
+    "evidence": {
+      "de": "der Beweis, die Belege",
+      "definition": "facts or signs that show whether something is true",
+      "lemma": "evidence",
+      "pos": "noun",
+      "synonyms": [
+        "proof",
+        "support",
+        "data"
+      ]
+    },
+    "life": {
+      "lemma": "life",
+      "pos": "noun",
+      "definition": "living things in general",
+      "synonyms": [
+        "living things",
+        "organisms",
+        "biology"
+      ],
+      "de": "das Leben"
+    },
+    "earth": {
+      "lemma": "Earth",
+      "pos": "proper noun",
+      "definition": "the planet we live on",
+      "synonyms": [],
+      "de": "die Erde"
+    },
+    "similar": {
+      "de": "ähnlich",
+      "definition": "almost the same but not exactly",
+      "lemma": "similar",
+      "pos": "adjective",
+      "synonyms": [
+        "alike",
+        "comparable",
+        "close"
+      ]
+    },
+    "form": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come into being, or to make something take shape",
+      "synonyms": [
+        "develop",
+        "arise",
+        "create",
+        "shape"
+      ],
+      "de": "sich bilden, bilden"
+    },
+    "today": {
+      "de": "heute",
+      "definition": "in the present time",
+      "lemma": "today",
+      "pos": "adverb",
+      "synonyms": [
+        "nowadays",
+        "now",
+        "currently"
+      ]
+    },
+    "microbes": {
+      "de": "die Mikrobe",
+      "definition": "a living thing too small to see without a microscope",
+      "lemma": "microbe",
+      "pos": "noun",
+      "synonyms": [
+        "microorganism",
+        "bacterium",
+        "germ"
+      ]
+    },
+    "trap": {
+      "lemma": "trap",
+      "pos": "verb",
+      "definition": "to catch and hold something",
+      "synonyms": [
+        "catch",
+        "capture",
+        "hold"
+      ],
+      "de": "festhalten, einfangen"
+    },
+    "sediment": {
+      "de": "das Sediment",
+      "definition": "sand, mud and other material that settles at the bottom of water",
+      "lemma": "sediment",
+      "pos": "noun",
+      "synonyms": [
+        "deposit",
+        "silt",
+        "sludge"
+      ]
+    },
+    "chemical": {
+      "de": "chemisch",
+      "definition": "relating to the substances things are made of and how they react",
+      "lemma": "chemical",
+      "pos": "adjective",
+      "synonyms": [
+        "molecular",
+        "compositional",
+        "analytical"
+      ]
+    },
+    "precipitation": {
+      "lemma": "precipitation",
+      "pos": "noun",
+      "definition": "the forming of solid material out of a liquid by a chemical process",
+      "synonyms": [
+        "deposition",
+        "crystallization",
+        "settling out"
+      ],
+      "de": "die Ausfällung"
+    },
+    "build": {
+      "de": "bauen",
+      "definition": "to make by putting materials together",
+      "lemma": "build",
+      "pos": "verb",
+      "synonyms": [
+        "construct",
+        "form",
+        "assemble"
+      ]
+    },
+    "geochemist": {
+      "de": "der Geochemiker, die Geochemikerin",
+      "definition": "a scientist who studies the chemistry of rocks, water and the earth",
+      "lemma": "geochemist",
+      "pos": "noun",
+      "synonyms": [
+        "earth chemist",
+        "geoscientist"
+      ]
+    },
+    "australia": {
+      "de": "Australien",
+      "definition": "a country and continent in the Southern Hemisphere",
+      "lemma": "Australia",
+      "pos": "proper noun",
+      "synonyms": []
+    },
+    "feature": {
+      "lemma": "feature",
+      "pos": "noun",
+      "definition": "a distinctive characteristic",
+      "synonyms": [
+        "characteristic",
+        "trait",
+        "mark"
+      ],
+      "de": "das Merkmal"
+    },
+    "produce": {
+      "de": "erzeugen, hervorbringen",
+      "definition": "to make or create something",
+      "lemma": "produce",
+      "pos": "verb",
+      "synonyms": [
+        "make",
+        "create",
+        "generate"
+      ]
+    },
+    "thin": {
+      "de": "dünn",
+      "definition": "not thick",
+      "lemma": "thin",
+      "pos": "adjective",
+      "synonyms": [
+        "slender",
+        "slim",
+        "narrow"
+      ]
+    },
+    "layers": {
+      "de": "die Schicht",
+      "definition": "a level of material lying over or under another",
+      "lemma": "layer",
+      "pos": "noun",
+      "synonyms": [
+        "stratum",
+        "bed",
+        "level"
+      ]
+    },
+    "upper": {
+      "de": "obere",
+      "definition": "higher in position",
+      "lemma": "upper",
+      "pos": "adjective",
+      "synonyms": [
+        "top",
+        "higher",
+        "uppermost"
+      ]
+    },
+    "absent": {
+      "de": "abwesend, fehlend",
+      "definition": "not present",
+      "lemma": "absent",
+      "pos": "adjective",
+      "synonyms": [
+        "missing",
+        "lacking",
+        "nonexistent"
+      ]
+    },
+    "microbial": {
+      "de": "mikrobiell",
+      "definition": "relating to microbes, living things too small to be seen without a microscope",
+      "lemma": "microbial",
+      "pos": "adjective",
+      "synonyms": [
+        "microorganismal",
+        "bacterial"
+      ]
+    },
+    "observations": {
+      "de": "die Beobachtung",
+      "definition": "something noticed or recorded by watching carefully",
+      "lemma": "observation",
+      "pos": "noun",
+      "synonyms": [
+        "finding",
+        "record",
+        "note"
+      ]
+    },
+    "suggest": {
+      "de": "nahelegen, darauf hindeuten",
+      "definition": "to show or point to something without proving it",
+      "lemma": "suggest",
+      "pos": "verb",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ]
+    },
+    "choice": {
+      "de": "die Auswahl, die Antwortmöglichkeit",
+      "definition": "one of the possible answers you can pick",
+      "lemma": "choice",
+      "pos": "noun",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ]
+    },
+    "logically": {
+      "de": "logisch, folgerichtig",
+      "definition": "in a way that follows reasonably from what came before",
+      "lemma": "logically",
+      "pos": "adverb",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ]
+    },
+    "completes": {
+      "de": "vervollständigen, ergänzen",
+      "definition": "to add the missing part so that something is whole",
+      "lemma": "complete",
+      "pos": "verb",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ]
+    },
+    "text": {
+      "de": "der Text",
+      "definition": "a piece of writing that you read",
+      "lemma": "text",
+      "pos": "noun",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ]
+    },
+    "early": {
+      "de": "früh",
+      "definition": "happening near the beginning of a period or development",
+      "lemma": "early",
+      "pos": "adjective",
+      "synonyms": [
+        "first",
+        "initial",
+        "pioneering"
+      ]
+    },
+    "probably": {
+      "de": "wahrscheinlich",
+      "definition": "very likely",
+      "lemma": "probably",
+      "pos": "adverb",
+      "synonyms": [
+        "likely",
+        "presumably",
+        "most likely"
+      ]
+    },
+    "formed": {
+      "de": "entstehen",
+      "definition": "to come into existence",
+      "lemma": "form",
+      "pos": "verb",
+      "synonyms": [
+        "develop",
+        "originate",
+        "arise"
+      ]
+    },
+    "layered": {
+      "lemma": "layered",
+      "pos": "adjective",
+      "definition": "made of layers",
+      "synonyms": [
+        "stratified",
+        "laminated",
+        "tiered"
+      ],
+      "de": "geschichtet"
+    },
+    "stromatolites": {
+      "lemma": "stromatolite",
+      "pos": "noun",
+      "definition": "a layered rock mound formed by mats of microbes",
+      "synonyms": [
+        "microbial mound",
+        "microbialite"
+      ],
+      "de": "der Stromatolith"
+    },
+    "mats": {
+      "lemma": "mat",
+      "pos": "noun",
+      "definition": "a thin layer of living things grown together",
+      "synonyms": [
+        "film",
+        "layer",
+        "carpet"
+      ],
+      "de": "die Matte, der Teppich"
+    },
+    "anouk": {
+      "lemma": "Anouk",
+      "pos": "proper noun",
+      "definition": "first name of Anouk Verhaegen, a geochemist mentioned in the text",
+      "synonyms": [],
+      "de": "Anouk (Vorname)"
+    },
+    "verhaegen": {
+      "lemma": "Verhaegen",
+      "pos": "proper noun",
+      "definition": "family name of Anouk Verhaegen, a geochemist mentioned in the text",
+      "synonyms": [],
+      "de": "Verhaegen (Familienname)"
+    },
+    "billion-year-old": {
+      "lemma": "billion-year-old",
+      "pos": "adjective",
+      "definition": "a billion (1,000,000,000) years old",
+      "synonyms": [
+        "ancient",
+        "eons-old"
+      ],
+      "de": "Milliarden Jahre alt"
+    },
+    "western": {
+      "lemma": "Western",
+      "pos": "proper noun",
+      "definition": "part of the name Western Australia, a state of Australia",
+      "synonyms": [],
+      "de": "West- (Westaustralien)"
+    },
+    "laminae": {
+      "lemma": "lamina",
+      "pos": "noun",
+      "definition": "a very thin layer",
+      "synonyms": [
+        "layer",
+        "sheet",
+        "film"
+      ],
+      "de": "die Lamina, die Feinschicht"
+    },
+    "thicken": {
+      "lemma": "thicken",
+      "pos": "verb",
+      "definition": "to become thicker",
+      "synonyms": [
+        "swell",
+        "widen",
+        "build up"
+      ],
+      "de": "sich verdicken"
+    },
+    "crest": {
+      "lemma": "crest",
+      "pos": "noun",
+      "definition": "the top of a hill or dome",
+      "synonyms": [
+        "top",
+        "peak",
+        "summit"
+      ],
+      "de": "der Scheitel, der Kamm"
+    },
+    "dome": {
+      "lemma": "dome",
+      "pos": "noun",
+      "definition": "a rounded, raised shape",
+      "synonyms": [
+        "mound",
+        "vault",
+        "cupola"
+      ],
+      "de": "die Kuppel, die Wölbung"
+    },
+    "crest-thickened": {
+      "lemma": "crest-thickened",
+      "pos": "adjective",
+      "definition": "thicker over the top of a dome than on its sides",
+      "synonyms": [
+        "crest-thick",
+        "thicker at the top"
+      ],
+      "de": "am Scheitel verdickt"
+    },
+    "telling": {
+      "lemma": "telling",
+      "pos": "adjective",
+      "definition": "revealing; showing something important",
+      "synonyms": [
+        "revealing",
+        "significant",
+        "indicative"
+      ],
+      "de": "aufschlussreich"
+    },
+    "grow": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to develop and spread in a certain direction",
+      "synonyms": [
+        "spread",
+        "extend",
+        "develop"
+      ],
+      "de": "wachsen"
+    },
+    "light": {
+      "de": "das Licht",
+      "definition": "the energy from the sun or a lamp that makes things visible",
+      "lemma": "light",
+      "pos": "noun",
+      "synonyms": [
+        "illumination",
+        "radiation",
+        "brightness"
+      ]
+    },
+    "water": {
+      "de": "das Wasser",
+      "definition": "the clear liquid in seas, rivers and living bodies",
+      "lemma": "water",
+      "pos": "noun",
+      "synonyms": [
+        "H2O",
+        "liquid",
+        "fluid"
+      ]
+    },
+    "rich": {
+      "de": "reich (an)",
+      "definition": "containing a large amount of something",
+      "lemma": "rich",
+      "pos": "adjective",
+      "synonyms": [
+        "abundant",
+        "full",
+        "plentiful"
+      ]
+    },
+    "dissolved": {
+      "de": "gelöst",
+      "definition": "to break up and disappear into a liquid",
+      "lemma": "dissolve",
+      "pos": "verb",
+      "synonyms": [
+        "liquefied",
+        "melted",
+        "in solution"
+      ]
+    },
+    "leaves": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "\"leave behind\": to deposit something that remains",
+      "synonyms": [
+        "deposit",
+        "leave behind",
+        "produce"
+      ],
+      "de": "zurücklassen, hinterlassen"
+    },
+    "examining": {
+      "de": "untersuchen, prüfen",
+      "definition": "to look at something carefully in order to learn about it",
+      "lemma": "examine",
+      "pos": "verb",
+      "synonyms": [
+        "studying",
+        "analyzing",
+        "inspecting",
+        "investigating"
+      ]
+    },
+    "found": {
+      "de": "herausfinden, feststellen",
+      "definition": "to discover something through research",
+      "lemma": "find",
+      "pos": "verb",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ]
+    },
+    "base": {
+      "de": "die Basis, der Grund",
+      "definition": "the lowest part, the bottom",
+      "lemma": "base",
+      "pos": "noun",
+      "synonyms": [
+        "bottom",
+        "bed",
+        "foot"
+      ]
+    },
+    "top": {
+      "lemma": "top",
+      "pos": "noun",
+      "definition": "the highest part",
+      "synonyms": [
+        "summit",
+        "peak",
+        "crest"
+      ],
+      "de": "die Spitze, das obere Ende"
+    },
+    "abundant": {
+      "de": "reichlich, üppig",
+      "definition": "existing in large quantities",
+      "lemma": "abundant",
+      "pos": "adjective",
+      "synonyms": [
+        "plentiful",
+        "lavish",
+        "ample"
+      ]
+    },
+    "lower": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "near the bottom (lower = nearer the bottom)",
+      "synonyms": [
+        "bottom",
+        "under",
+        "nether"
+      ],
+      "de": "unter (untere)"
+    },
+    "half": {
+      "de": "die Hälfte",
+      "definition": "one of two equal parts",
+      "lemma": "half",
+      "pos": "noun",
+      "synonyms": [
+        "fifty percent",
+        "fraction"
+      ]
+    },
+    "offers": {
+      "de": "anbieten, liefern",
+      "definition": "to give or provide something",
+      "lemma": "offer",
+      "pos": "verb",
+      "synonyms": [
+        "provide",
+        "give",
+        "present"
+      ]
+    },
+    "case": {
+      "lemma": "case",
+      "pos": "noun",
+      "definition": "a set of reasons supporting a claim",
+      "synonyms": [
+        "argument",
+        "evidence",
+        "grounds"
+      ],
+      "de": "die Beweislage, das Argument"
+    },
+    "helped": {
+      "de": "helfen",
+      "definition": "to make something easier",
+      "lemma": "help",
+      "pos": "verb",
+      "synonyms": [
+        "assist",
+        "aid",
+        "support"
+      ]
+    },
+    "indicate": {
+      "de": "zeigen, hinweisen auf",
+      "definition": "to show or point out",
+      "lemma": "indicate",
+      "pos": "verb",
+      "synonyms": [
+        "show",
+        "suggest",
+        "signal",
+        "reveal"
+      ]
+    },
+    "produced": {
+      "de": "hervorrufen, erzeugen",
+      "definition": "to cause or bring about",
+      "lemma": "produce",
+      "pos": "verb",
+      "synonyms": [
+        "caused",
+        "created",
+        "generated"
+      ]
+    },
+    "likely": {
+      "de": "wahrscheinlich",
+      "definition": "probably",
+      "lemma": "likely",
+      "pos": "adverb",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ]
+    },
+    "became": {
+      "de": "werden",
+      "definition": "to begin to be",
+      "lemma": "become",
+      "pos": "verb",
+      "synonyms": [
+        "grow",
+        "turn",
+        "come to be"
+      ]
+    },
+    "period": {
+      "de": "die Periode, die Epoche, die Zeit",
+      "definition": "a particular length of time in history",
+      "lemma": "period",
+      "pos": "noun",
+      "synonyms": [
+        "era",
+        "age",
+        "epoch"
+      ]
+    },
+    "forming": {
+      "de": "entstehen",
+      "definition": "to come into existence",
+      "lemma": "form",
+      "pos": "verb",
+      "synonyms": [
+        "develop",
+        "originate",
+        "arise"
+      ]
+    },
+    "carbonate": {
+      "lemma": "carbonate",
+      "pos": "noun",
+      "definition": "a chemical compound containing carbon and oxygen, as in limestone",
+      "synonyms": [
+        "mineral salt",
+        "calcium carbonate"
+      ],
+      "de": "das Karbonat"
+    },
+    "fans": {
+      "lemma": "fan",
+      "pos": "noun",
+      "definition": "a shape that spreads out from a point",
+      "synonyms": [
+        "spray",
+        "spread",
+        "radiating cluster"
+      ],
+      "de": "der Fächer"
+    },
+    "needle-like": {
+      "lemma": "needle-like",
+      "pos": "adjective",
+      "definition": "long, thin and pointed like a needle",
+      "synonyms": [
+        "acicular",
+        "spiky",
+        "pointed"
+      ],
+      "de": "nadelförmig"
+    },
+    "crystals": {
+      "lemma": "crystal",
+      "pos": "noun",
+      "definition": "a solid with a regular shape formed by its atoms",
+      "synonyms": [
+        "grain",
+        "mineral",
+        "prism"
+      ],
+      "de": "der Kristall"
+    },
+    "crystal": {
+      "lemma": "crystal",
+      "pos": "noun",
+      "definition": "a solid with a regular shape formed by its atoms",
+      "synonyms": [
+        "grain",
+        "mineral",
+        "prism"
+      ],
+      "de": "der Kristall"
+    },
+    "stronger": {
+      "lemma": "strong",
+      "pos": "adjective",
+      "definition": "convincing (stronger = more convincing)",
+      "synonyms": [
+        "more convincing",
+        "more compelling",
+        "firmer"
+      ],
+      "de": "stark (stärker, überzeugender)"
+    },
+    "widespread": {
+      "lemma": "widespread",
+      "pos": "adjective",
+      "definition": "found over a large area",
+      "synonyms": [
+        "common",
+        "extensive",
+        "prevalent"
+      ],
+      "de": "weit verbreitet"
+    },
+    "seas": {
+      "lemma": "sea",
+      "pos": "noun",
+      "definition": "a large body of salt water",
+      "synonyms": [
+        "ocean",
+        "waters",
+        "main"
+      ],
+      "de": "das Meer"
+    },
+    "causes": {
+      "lemma": "cause",
+      "pos": "verb",
+      "definition": "to make something happen",
+      "synonyms": [
+        "make",
+        "bring about",
+        "lead to"
+      ],
+      "de": "verursachen, bewirken"
+    }
+  }
+}

@@ -1,0 +1,1001 @@
+{
+  "id": "q-waggle-dance",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Honeybee foragers that find a rich patch of flowers perform a waggle dance, a looping run whose angle and duration encode the patch's direction and distance, and nestmates use it to locate the food. Because the dance is costly in time and energy, biologists have assumed that it must greatly improve a colony's foraging success. Entomologist Clara Vettori tested this by turning hives on their sides, which scrambles the dance's directional information without stopping bees from dancing. In a temperate woodland, where flowering trees bloom in large, scattered, short-lived patches, colonies with scrambled dances collected markedly less food than control colonies did; in a farming landscape of evenly spread clover, they collected about as much as controls. Vettori's results suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "the waggle dance offers honeybee colonies little benefit and may persist mainly as a holdover from their evolutionary past.",
+    "B": "colonies foraging in farming landscapes perform fewer waggle dances than colonies foraging in temperate woodlands do.",
+    "C": "how much the waggle dance helps a colony gather food may depend on how flowers are distributed around the hive.",
+    "D": "foragers in the woodland relied on floral scent rather than on dance information to find the patches they visited."
+  },
+  "answer": "C",
+  "explanation": "The pivot is the contrast in the last sentence: scrambling the dance cut food intake in the woodland, with its scattered, short-lived patches, but not among evenly spread clover. The dance's value therefore varied with the layout of the flowers, which is what C says.",
+  "why": {
+    "A": "Overgeneralizes from the clover result. In the woodland, colonies with scrambled dances collected markedly less food, so the dance clearly helped there.",
+    "B": "Unsupported. Vettori measured how much food colonies collected, not how often bees danced in each landscape.",
+    "D": "Reverses the evidence. Woodland colonies suffered when the dance information was scrambled, which shows they did depend on it."
+  },
+  "glossary": {
+    "honeybee": {
+      "lemma": "honeybee",
+      "pos": "noun",
+      "definition": "a bee that lives in colonies and makes honey",
+      "synonyms": [
+        "honey bee",
+        "Apis"
+      ],
+      "de": "die Honigbiene"
+    },
+    "foragers": {
+      "lemma": "forager",
+      "pos": "noun",
+      "definition": "an animal that searches for food",
+      "synonyms": [
+        "gatherer",
+        "food seeker",
+        "scout"
+      ],
+      "de": "die Sammlerin, der Futtersucher"
+    },
+    "find": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover by searching",
+      "synonyms": [
+        "locate",
+        "discover",
+        "identify"
+      ],
+      "de": "finden"
+    },
+    "rich": {
+      "lemma": "rich",
+      "pos": "adjective",
+      "definition": "containing a large amount of something",
+      "synonyms": [
+        "abundant",
+        "full",
+        "plentiful"
+      ],
+      "de": "reich (an)"
+    },
+    "patch": {
+      "lemma": "patch",
+      "pos": "noun",
+      "definition": "a small area of something",
+      "synonyms": [
+        "spot",
+        "area",
+        "stretch"
+      ],
+      "de": "die Stelle, der Fleck"
+    },
+    "flowers": {
+      "lemma": "flower",
+      "pos": "noun",
+      "definition": "the colored part of a plant that produces seeds",
+      "synonyms": [
+        "blossom",
+        "bloom",
+        "bud"
+      ],
+      "de": "die Blüte, die Blume"
+    },
+    "perform": {
+      "lemma": "perform",
+      "pos": "verb",
+      "definition": "to carry out an action or behavior",
+      "synonyms": [
+        "carry out",
+        "execute",
+        "do"
+      ],
+      "de": "ausführen"
+    },
+    "waggle": {
+      "lemma": "waggle",
+      "pos": "noun",
+      "definition": "a quick side-to-side shaking movement (\"waggle dance\")",
+      "synonyms": [
+        "wiggle",
+        "shake",
+        "wag"
+      ],
+      "de": "das Schwänzeln (\"Schwänzeltanz\")"
+    },
+    "dance": {
+      "lemma": "dance",
+      "pos": "noun",
+      "definition": "a pattern of movements a bee performs to share information",
+      "synonyms": [
+        "display",
+        "routine",
+        "signal"
+      ],
+      "de": "der Tanz"
+    },
+    "looping": {
+      "lemma": "looping",
+      "pos": "adjective",
+      "definition": "moving in curves that turn back on themselves",
+      "synonyms": [
+        "circling",
+        "curving",
+        "winding"
+      ],
+      "de": "schleifenförmig"
+    },
+    "run": {
+      "lemma": "run",
+      "pos": "noun",
+      "definition": "a short fast movement in one direction",
+      "synonyms": [
+        "dash",
+        "sprint",
+        "stretch"
+      ],
+      "de": "der Lauf"
+    },
+    "angle": {
+      "lemma": "angle",
+      "pos": "noun",
+      "definition": "the slant or tilt of something",
+      "synonyms": [
+        "slant",
+        "tilt",
+        "slope"
+      ],
+      "de": "der Winkel, die Schräge"
+    },
+    "duration": {
+      "lemma": "duration",
+      "pos": "noun",
+      "definition": "how long something lasts",
+      "synonyms": [
+        "length",
+        "span",
+        "period"
+      ],
+      "de": "die Dauer"
+    },
+    "encode": {
+      "lemma": "encode",
+      "pos": "verb",
+      "definition": "to express information in a coded form",
+      "synonyms": [
+        "convey",
+        "represent",
+        "signal"
+      ],
+      "de": "verschlüsseln, kodieren"
+    },
+    "direction": {
+      "lemma": "direction",
+      "pos": "noun",
+      "definition": "the way in which something moves",
+      "synonyms": [
+        "way",
+        "course",
+        "path"
+      ],
+      "de": "die Richtung"
+    },
+    "distance": {
+      "lemma": "distance",
+      "pos": "noun",
+      "definition": "how far one place is from another",
+      "synonyms": [
+        "remoteness",
+        "space",
+        "separation"
+      ],
+      "de": "die Entfernung"
+    },
+    "nestmates": {
+      "lemma": "nestmate",
+      "pos": "noun",
+      "definition": "an animal that lives in the same nest or hive",
+      "synonyms": [
+        "hivemate",
+        "colony member",
+        "sister"
+      ],
+      "de": "die Nestgenossin"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "noun",
+      "definition": "the act of using something",
+      "synonyms": [
+        "employment",
+        "application",
+        "circulation"
+      ],
+      "de": "der Gebrauch, die Verwendung"
+    },
+    "locate": {
+      "lemma": "locate",
+      "pos": "verb",
+      "definition": "to find where something is",
+      "synonyms": [
+        "find",
+        "pinpoint",
+        "track down"
+      ],
+      "de": "ausfindig machen, finden"
+    },
+    "food": {
+      "lemma": "food",
+      "pos": "noun",
+      "definition": "something that living things eat",
+      "synonyms": [
+        "nourishment",
+        "nutrition",
+        "fare"
+      ],
+      "de": "die Nahrung"
+    },
+    "costly": {
+      "lemma": "costly",
+      "pos": "adjective",
+      "definition": "using up a lot of resources",
+      "synonyms": [
+        "expensive",
+        "demanding",
+        "draining"
+      ],
+      "de": "kostspielig, aufwendig"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "a particular period in history; \"at the time\" means then, in that period",
+      "synonyms": [
+        "period",
+        "era",
+        "day"
+      ],
+      "de": "die Zeit (damals)"
+    },
+    "energy": {
+      "lemma": "energy",
+      "pos": "noun",
+      "definition": "the strength or power the body uses for activity",
+      "synonyms": [
+        "effort",
+        "vigor",
+        "strength"
+      ],
+      "de": "die Energie"
+    },
+    "biologists": {
+      "lemma": "biologist",
+      "pos": "noun",
+      "definition": "a scientist who studies living things",
+      "synonyms": [
+        "life scientists",
+        "naturalists"
+      ],
+      "de": "der Biologe"
+    },
+    "assumed": {
+      "lemma": "assume",
+      "pos": "verb",
+      "definition": "to believe something is true without proof",
+      "synonyms": [
+        "suppose",
+        "presume",
+        "take for granted"
+      ],
+      "de": "annehmen, voraussetzen"
+    },
+    "greatly": {
+      "lemma": "greatly",
+      "pos": "adverb",
+      "definition": "very much",
+      "synonyms": [
+        "considerably",
+        "hugely",
+        "substantially"
+      ],
+      "de": "stark, erheblich"
+    },
+    "improve": {
+      "lemma": "improve",
+      "pos": "verb",
+      "definition": "to make or become better",
+      "synonyms": [
+        "enhance",
+        "boost",
+        "strengthen"
+      ],
+      "de": "verbessern"
+    },
+    "colony": {
+      "lemma": "colony",
+      "pos": "noun",
+      "definition": "a group of bees or other animals living together",
+      "synonyms": [
+        "hive",
+        "swarm",
+        "community"
+      ],
+      "de": "das Volk, die Kolonie"
+    },
+    "foraging": {
+      "lemma": "foraging",
+      "pos": "noun",
+      "definition": "searching for food; used before a noun",
+      "synonyms": [
+        "food gathering",
+        "food search",
+        "provisioning"
+      ],
+      "de": "die Nahrungssuche"
+    },
+    "success": {
+      "lemma": "success",
+      "pos": "noun",
+      "definition": "achieving a desired result",
+      "synonyms": [
+        "achievement",
+        "effectiveness",
+        "triumph"
+      ],
+      "de": "der Erfolg"
+    },
+    "entomologist": {
+      "lemma": "entomologist",
+      "pos": "noun",
+      "definition": "a scientist who studies insects",
+      "synonyms": [
+        "insect scientist",
+        "bug expert"
+      ],
+      "de": "der Entomologe, die Entomologin"
+    },
+    "clara": {
+      "lemma": "Clara",
+      "pos": "proper noun",
+      "definition": "first name of Clara Vettori, the entomologist in the text",
+      "synonyms": [],
+      "de": "Clara (Vorname)"
+    },
+    "vettori": {
+      "lemma": "Vettori",
+      "pos": "proper noun",
+      "definition": "surname of Clara Vettori, the entomologist in the text",
+      "synonyms": [],
+      "de": "Vettori (Nachname)"
+    },
+    "tested": {
+      "lemma": "test",
+      "pos": "verb",
+      "definition": "to check whether an idea or claim is true by examining evidence",
+      "synonyms": [
+        "examine",
+        "check",
+        "assess"
+      ],
+      "de": "prüfen, testen"
+    },
+    "turning": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "to move something so it faces another way (\"turning on their sides\")",
+      "synonyms": [
+        "rotate",
+        "tip",
+        "tilt"
+      ],
+      "de": "drehen, kippen"
+    },
+    "hives": {
+      "lemma": "hive",
+      "pos": "noun",
+      "definition": "a box or shelter in which bees live",
+      "synonyms": [
+        "beehive",
+        "apiary",
+        "nest"
+      ],
+      "de": "der Bienenstock"
+    },
+    "sides": {
+      "lemma": "side",
+      "pos": "noun",
+      "definition": "the left or right of something",
+      "synonyms": [
+        "flank",
+        "edge",
+        "lateral direction"
+      ],
+      "de": "die Seite"
+    },
+    "scrambles": {
+      "lemma": "scramble",
+      "pos": "verb",
+      "definition": "to jumble something so that it no longer makes sense",
+      "synonyms": [
+        "jumble",
+        "garble",
+        "confuse"
+      ],
+      "de": "durcheinanderbringen"
+    },
+    "directional": {
+      "lemma": "directional",
+      "pos": "adjective",
+      "definition": "relating to direction",
+      "synonyms": [
+        "orienting",
+        "navigational",
+        "bearing"
+      ],
+      "de": "Richtungs-"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "stopping": {
+      "lemma": "stop",
+      "pos": "verb",
+      "definition": "to prevent someone from doing something",
+      "synonyms": [
+        "prevent",
+        "block",
+        "halt"
+      ],
+      "de": "abhalten, hindern"
+    },
+    "bees": {
+      "lemma": "bee",
+      "pos": "noun",
+      "definition": "a flying insect that collects nectar and pollen from flowers",
+      "synonyms": [
+        "pollinator",
+        "insect"
+      ],
+      "de": "die Biene"
+    },
+    "dancing": {
+      "lemma": "dance",
+      "pos": "verb",
+      "definition": "to perform a pattern of movements",
+      "synonyms": [
+        "perform",
+        "move",
+        "step"
+      ],
+      "de": "tanzen"
+    },
+    "temperate": {
+      "lemma": "temperate",
+      "pos": "adjective",
+      "definition": "having a mild climate, neither very hot nor very cold",
+      "synonyms": [
+        "mild",
+        "moderate",
+        "clement"
+      ],
+      "de": "gemäßigt"
+    },
+    "woodland": {
+      "lemma": "woodland",
+      "pos": "noun",
+      "definition": "land covered with trees",
+      "synonyms": [
+        "forest",
+        "woods",
+        "grove"
+      ],
+      "de": "der Wald"
+    },
+    "flowering": {
+      "lemma": "flowering",
+      "pos": "adjective",
+      "definition": "producing flowers",
+      "synonyms": [
+        "blooming",
+        "blossoming",
+        "in bloom"
+      ],
+      "de": "blühend, Blüten-"
+    },
+    "trees": {
+      "lemma": "tree",
+      "pos": "noun",
+      "definition": "a tall plant with a wooden trunk and branches",
+      "synonyms": [
+        "timber",
+        "woody plants"
+      ],
+      "de": "der Baum"
+    },
+    "bloom": {
+      "lemma": "bloom",
+      "pos": "verb",
+      "definition": "to produce flowers",
+      "synonyms": [
+        "flower",
+        "blossom",
+        "open"
+      ],
+      "de": "blühen"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big in size or amount",
+      "synonyms": [
+        "big",
+        "great",
+        "considerable"
+      ],
+      "de": "groß"
+    },
+    "scattered": {
+      "lemma": "scattered",
+      "pos": "adjective",
+      "definition": "spread far apart",
+      "synonyms": [
+        "dispersed",
+        "spread out",
+        "sparse"
+      ],
+      "de": "verstreut"
+    },
+    "short-lived": {
+      "lemma": "short-lived",
+      "pos": "adjective",
+      "definition": "lasting only a short time",
+      "synonyms": [
+        "brief",
+        "fleeting",
+        "transient"
+      ],
+      "de": "kurzlebig"
+    },
+    "patches": {
+      "lemma": "patch",
+      "pos": "noun",
+      "definition": "a small area of something",
+      "synonyms": [
+        "plot",
+        "spot",
+        "cluster"
+      ],
+      "de": "das Feld, die Fläche"
+    },
+    "colonies": {
+      "lemma": "colony",
+      "pos": "noun",
+      "definition": "a group of bees or other animals living together",
+      "synonyms": [
+        "hives",
+        "swarms",
+        "communities"
+      ],
+      "de": "das Volk, die Kolonie"
+    },
+    "scrambled": {
+      "lemma": "scrambled",
+      "pos": "adjective",
+      "definition": "jumbled so that it no longer makes sense",
+      "synonyms": [
+        "jumbled",
+        "garbled",
+        "confused"
+      ],
+      "de": "durcheinandergebracht"
+    },
+    "dances": {
+      "lemma": "dance",
+      "pos": "noun",
+      "definition": "a pattern of movements a bee performs to share information",
+      "synonyms": [
+        "display",
+        "routine",
+        "signal"
+      ],
+      "de": "der Tanz"
+    },
+    "collected": {
+      "lemma": "collect",
+      "pos": "verb",
+      "definition": "to gather things together",
+      "synonyms": [
+        "gathered",
+        "recorded",
+        "assembled"
+      ],
+      "de": "sammeln"
+    },
+    "markedly": {
+      "lemma": "markedly",
+      "pos": "adverb",
+      "definition": "in a clearly noticeable way",
+      "synonyms": [
+        "noticeably",
+        "considerably",
+        "distinctly"
+      ],
+      "de": "deutlich, merklich"
+    },
+    "control": {
+      "lemma": "control",
+      "pos": "adjective",
+      "definition": "in an experiment, left untreated for comparison",
+      "synonyms": [
+        "comparison",
+        "untreated",
+        "baseline"
+      ],
+      "de": "Kontroll-"
+    },
+    "farming": {
+      "lemma": "farming",
+      "pos": "noun",
+      "definition": "growing crops and raising animals",
+      "synonyms": [
+        "agriculture",
+        "husbandry",
+        "cultivation"
+      ],
+      "de": "die Landwirtschaft"
+    },
+    "landscape": {
+      "lemma": "landscape",
+      "pos": "noun",
+      "definition": "an area of land and its features",
+      "synonyms": [
+        "terrain",
+        "countryside",
+        "scenery"
+      ],
+      "de": "die Landschaft"
+    },
+    "evenly": {
+      "lemma": "evenly",
+      "pos": "adverb",
+      "definition": "in a regular, equal way",
+      "synonyms": [
+        "uniformly",
+        "equally",
+        "regularly"
+      ],
+      "de": "gleichmäßig"
+    },
+    "spread": {
+      "lemma": "spread",
+      "pos": "adjective",
+      "definition": "laid out over an area (\"evenly spread\")",
+      "synonyms": [
+        "distributed",
+        "scattered",
+        "dispersed"
+      ],
+      "de": "verteilt"
+    },
+    "clover": {
+      "lemma": "clover",
+      "pos": "noun",
+      "definition": "a small plant with three-part leaves, grown as animal food",
+      "synonyms": [
+        "trefoil",
+        "shamrock"
+      ],
+      "de": "der Klee"
+    },
+    "controls": {
+      "lemma": "control",
+      "pos": "noun",
+      "definition": "in an experiment, a group that is left untreated so it can be compared with the treated group",
+      "synonyms": [
+        "comparison group",
+        "baseline",
+        "standard"
+      ],
+      "de": "die Kontrollgruppe"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "what is found at the end of an experiment or study",
+      "synonyms": [
+        "findings",
+        "outcomes",
+        "data"
+      ],
+      "de": "das Ergebnis"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show or point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "a decision to pick one option; also one of the possible answers to a question",
+      "synonyms": [
+        "option",
+        "selection",
+        "alternative"
+      ],
+      "de": "die Wahl, die Antwortmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "offers": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to give or provide something",
+      "synonyms": [
+        "provide",
+        "give",
+        "present"
+      ],
+      "de": "anbieten, liefern"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "definition": "not much; only a small amount of",
+      "synonyms": [
+        "scant",
+        "small",
+        "slight"
+      ],
+      "de": "wenig, gering"
+    },
+    "benefit": {
+      "lemma": "benefit",
+      "pos": "noun",
+      "definition": "an advantage or helpful effect",
+      "synonyms": [
+        "advantage",
+        "gain",
+        "good"
+      ],
+      "de": "der Nutzen, der Vorteil"
+    },
+    "persist": {
+      "lemma": "persist",
+      "pos": "verb",
+      "definition": "to continue to exist",
+      "synonyms": [
+        "endure",
+        "survive",
+        "remain"
+      ],
+      "de": "fortbestehen"
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "adverb",
+      "definition": "mostly; more than anything else",
+      "synonyms": [
+        "mostly",
+        "chiefly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "holdover": {
+      "lemma": "holdover",
+      "pos": "noun",
+      "definition": "something that remains from an earlier time",
+      "synonyms": [
+        "relic",
+        "remnant",
+        "leftover"
+      ],
+      "de": "das Überbleibsel"
+    },
+    "evolutionary": {
+      "lemma": "evolutionary",
+      "pos": "adjective",
+      "definition": "relating to the slow development of species over many generations",
+      "synonyms": [
+        "ancestral",
+        "developmental",
+        "phylogenetic"
+      ],
+      "de": "evolutionär"
+    },
+    "past": {
+      "lemma": "past",
+      "pos": "noun",
+      "definition": "the time before the present",
+      "synonyms": [
+        "history",
+        "former times",
+        "bygone days"
+      ],
+      "de": "die Vergangenheit"
+    },
+    "landscapes": {
+      "lemma": "landscape",
+      "pos": "noun",
+      "definition": "an area of land and its features",
+      "synonyms": [
+        "terrains",
+        "countrysides",
+        "regions"
+      ],
+      "de": "die Landschaft"
+    },
+    "fewer": {
+      "lemma": "few",
+      "pos": "adjective",
+      "definition": "a smaller number of",
+      "synonyms": [
+        "less",
+        "not as many"
+      ],
+      "de": "weniger"
+    },
+    "woodlands": {
+      "lemma": "woodland",
+      "pos": "noun",
+      "definition": "land covered with trees",
+      "synonyms": [
+        "forests",
+        "woods",
+        "groves"
+      ],
+      "de": "der Wald"
+    },
+    "helps": {
+      "lemma": "help",
+      "pos": "verb",
+      "definition": "to make something easier or better",
+      "synonyms": [
+        "aid",
+        "assist",
+        "benefit"
+      ],
+      "de": "helfen"
+    },
+    "gather": {
+      "lemma": "gather",
+      "pos": "verb",
+      "definition": "to collect things from different places",
+      "synonyms": [
+        "collect",
+        "harvest",
+        "amass"
+      ],
+      "de": "sammeln"
+    },
+    "depend": {
+      "lemma": "depend",
+      "pos": "verb",
+      "definition": "to be caused or controlled by something (\"depend on\")",
+      "synonyms": [
+        "rely",
+        "rest",
+        "hinge"
+      ],
+      "de": "abhängen (von)"
+    },
+    "distributed": {
+      "lemma": "distribute",
+      "pos": "verb",
+      "definition": "to spread out over an area",
+      "synonyms": [
+        "spread",
+        "scatter",
+        "arrange"
+      ],
+      "de": "verteilen"
+    },
+    "hive": {
+      "lemma": "hive",
+      "pos": "noun",
+      "definition": "a box or shelter in which bees live",
+      "synonyms": [
+        "beehive",
+        "apiary",
+        "nest"
+      ],
+      "de": "der Bienenstock"
+    },
+    "relied": {
+      "lemma": "rely",
+      "pos": "verb",
+      "definition": "to depend on something (rely on)",
+      "synonyms": [
+        "depend",
+        "count on",
+        "lean on"
+      ],
+      "de": "sich verlassen, angewiesen sein"
+    },
+    "floral": {
+      "lemma": "floral",
+      "pos": "adjective",
+      "definition": "relating to flowers",
+      "synonyms": [
+        "flower",
+        "blossom",
+        "botanical"
+      ],
+      "de": "Blüten-"
+    },
+    "scent": {
+      "lemma": "scent",
+      "pos": "noun",
+      "definition": "a pleasant smell",
+      "synonyms": [
+        "smell",
+        "odor",
+        "fragrance"
+      ],
+      "de": "der Duft"
+    },
+    "visited": {
+      "lemma": "visit",
+      "pos": "verb",
+      "definition": "to go to a place",
+      "synonyms": [
+        "go to",
+        "call at",
+        "frequent"
+      ],
+      "de": "besuchen, anfliegen"
+    }
+  }
+}

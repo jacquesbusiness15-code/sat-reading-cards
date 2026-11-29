@@ -1,0 +1,772 @@
+{
+  "id": "q-baltic-wheat",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Economic historians often judge how well markets were connected by comparing the prices of the same good in different towns: where trade flows freely, prices converge, because merchants buy where a good is cheap and sell where it is dear. Historian Annika Lindqvist compiled records of wheat prices in two Baltic ports from 1780 to 1840, a period in which the cost of shipping grain between them fell by roughly half, at a fairly steady rate. The gap between the ports' wheat prices narrowed sharply from 1780 to 1810 but changed little after 1810, even as shipping costs kept falling. Lindqvist's data thus suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "factors other than shipping costs limited further convergence of the two ports' wheat prices after 1810.",
+    "B": "shipping costs may have had no measurable effect on the gap between the two ports' wheat prices at any point from 1780 to 1840.",
+    "C": "trade in wheat between the two ports likely declined after 1810 because the price gap had become too small to be profitable.",
+    "D": "shipping costs between the two ports probably fell more steeply before 1810 than they did in the decades after that year."
+  },
+  "answer": "A",
+  "explanation": "Before 1810, falling shipping costs and a narrowing price gap moved together. After 1810, costs kept falling at about the same rate, yet the gap stopped narrowing, so something other than shipping costs must have been holding the prices apart. A says only that and names no specific factor.",
+  "why": {
+    "B": "Overreaches. The gap did narrow sharply while costs fell before 1810; the data rule out only shipping costs as the whole story after 1810.",
+    "C": "Half right, then invents a cause. The text gives prices, not trade volumes, and offers no reason why trade would shrink.",
+    "D": "Contradicts the text, which says shipping costs fell \"at a fairly steady rate\" over the whole period."
+  },
+  "glossary": {
+    "economic": {
+      "lemma": "economic",
+      "pos": "adjective",
+      "definition": "relating to trade, money and the economy",
+      "synonyms": [
+        "financial",
+        "commercial",
+        "fiscal"
+      ],
+      "de": "wirtschaftlich, Wirtschafts-"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "judge": {
+      "lemma": "judge",
+      "pos": "verb",
+      "definition": "to form an opinion about something's quality",
+      "synonyms": [
+        "assess",
+        "evaluate",
+        "rate"
+      ],
+      "de": "beurteilen"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "in a good or satisfactory way",
+      "synonyms": [
+        "successfully",
+        "effectively",
+        "thoroughly"
+      ],
+      "de": "gut"
+    },
+    "markets": {
+      "lemma": "market",
+      "pos": "noun",
+      "definition": "a place where people meet to buy and sell goods",
+      "synonyms": [
+        "marketplaces",
+        "bazaars",
+        "fairs"
+      ],
+      "de": "der Markt"
+    },
+    "connected": {
+      "lemma": "connected",
+      "pos": "adjective",
+      "definition": "linked, here by trade",
+      "synonyms": [
+        "linked",
+        "joined",
+        "integrated"
+      ],
+      "de": "verbunden"
+    },
+    "comparing": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to show how things are alike or different",
+      "synonyms": [
+        "contrasting",
+        "measuring",
+        "setting against"
+      ],
+      "de": "vergleichen"
+    },
+    "prices": {
+      "lemma": "price",
+      "pos": "noun",
+      "definition": "the amount of money for which something is sold",
+      "synonyms": [
+        "cost",
+        "charge",
+        "rate"
+      ],
+      "de": "der Preis"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "noun",
+      "definition": "a product that is bought and sold",
+      "synonyms": [
+        "product",
+        "commodity",
+        "article"
+      ],
+      "de": "die Ware, das Gut"
+    },
+    "different": {
+      "lemma": "different",
+      "pos": "adjective",
+      "definition": "not the same as another",
+      "synonyms": [
+        "distinct",
+        "various",
+        "separate"
+      ],
+      "de": "verschieden, unterschiedlich"
+    },
+    "towns": {
+      "lemma": "town",
+      "pos": "noun",
+      "definition": "settlements larger than villages",
+      "synonyms": [
+        "municipalities",
+        "boroughs"
+      ],
+      "de": "die Stadt"
+    },
+    "trade": {
+      "lemma": "trade",
+      "pos": "noun",
+      "definition": "the buying and selling of goods",
+      "synonyms": [
+        "commerce",
+        "business",
+        "exchange"
+      ],
+      "de": "der Handel"
+    },
+    "flows": {
+      "lemma": "flow",
+      "pos": "verb",
+      "definition": "to move steadily and without obstacles",
+      "synonyms": [
+        "move",
+        "circulate",
+        "run"
+      ],
+      "de": "fließen"
+    },
+    "freely": {
+      "lemma": "freely",
+      "pos": "adverb",
+      "definition": "without restriction",
+      "synonyms": [
+        "liberally",
+        "openly",
+        "without limits"
+      ],
+      "de": "frei"
+    },
+    "converge": {
+      "lemma": "converge",
+      "pos": "verb",
+      "definition": "to come closer together until nearly the same",
+      "synonyms": [
+        "come together",
+        "meet",
+        "align"
+      ],
+      "de": "sich annähern"
+    },
+    "merchants": {
+      "lemma": "merchant",
+      "pos": "noun",
+      "definition": "a person who buys and sells goods as a business",
+      "synonyms": [
+        "trader",
+        "dealer",
+        "businessman"
+      ],
+      "de": "der Kaufmann, der Händler"
+    },
+    "buy": {
+      "lemma": "buy",
+      "pos": "verb",
+      "definition": "to get something by paying money for it",
+      "synonyms": [
+        "purchase",
+        "acquire",
+        "pay for"
+      ],
+      "de": "kaufen"
+    },
+    "cheap": {
+      "lemma": "cheap",
+      "pos": "adjective",
+      "definition": "low in price",
+      "synonyms": [
+        "inexpensive",
+        "low-cost",
+        "affordable"
+      ],
+      "de": "billig"
+    },
+    "sell": {
+      "lemma": "sell",
+      "pos": "verb",
+      "definition": "to give something to someone in exchange for money",
+      "synonyms": [
+        "trade",
+        "dispose of",
+        "part with"
+      ],
+      "de": "verkaufen"
+    },
+    "dear": {
+      "lemma": "dear",
+      "pos": "adjective",
+      "definition": "high in price",
+      "synonyms": [
+        "expensive",
+        "costly",
+        "pricey"
+      ],
+      "de": "teuer"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "annika": {
+      "lemma": "Annika",
+      "pos": "proper noun",
+      "definition": "first name of Annika Lindqvist, the historian in the text",
+      "synonyms": [],
+      "de": "Annika (Vorname)"
+    },
+    "lindqvist": {
+      "lemma": "Lindqvist",
+      "pos": "proper noun",
+      "definition": "surname of Annika Lindqvist, the historian in the text",
+      "synonyms": [],
+      "de": "Lindqvist (Nachname)"
+    },
+    "compiled": {
+      "lemma": "compile",
+      "pos": "verb",
+      "definition": "to collect and put together into one work",
+      "synonyms": [
+        "assemble",
+        "collect",
+        "put together"
+      ],
+      "de": "zusammenstellen"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "an accurate account that preserves information about something",
+      "synonyms": [
+        "account",
+        "document",
+        "register"
+      ],
+      "de": "die Aufzeichnung, das Dokument"
+    },
+    "wheat": {
+      "lemma": "wheat",
+      "pos": "noun",
+      "definition": "a cereal grain used to make flour and bread",
+      "synonyms": [
+        "grain",
+        "corn",
+        "cereal"
+      ],
+      "de": "der Weizen"
+    },
+    "baltic": {
+      "lemma": "Baltic",
+      "pos": "adjective",
+      "definition": "on or near the Baltic Sea in northern Europe",
+      "synonyms": [
+        "northern European",
+        "Baltic Sea"
+      ],
+      "de": "baltisch, Ostsee-"
+    },
+    "ports": {
+      "lemma": "port",
+      "pos": "noun",
+      "definition": "a town or city with a harbor where ships load and unload goods",
+      "synonyms": [
+        "harbor",
+        "seaport",
+        "haven"
+      ],
+      "de": "der Hafen, die Hafenstadt"
+    },
+    "period": {
+      "lemma": "period",
+      "pos": "noun",
+      "definition": "a particular length of time in history",
+      "synonyms": [
+        "era",
+        "age",
+        "epoch"
+      ],
+      "de": "die Periode, die Epoche, die Zeit"
+    },
+    "cost": {
+      "lemma": "cost",
+      "pos": "noun",
+      "definition": "the amount of money needed to do something",
+      "synonyms": [
+        "price",
+        "expense",
+        "charge"
+      ],
+      "de": "die Kosten"
+    },
+    "shipping": {
+      "lemma": "shipping",
+      "pos": "noun",
+      "definition": "the transport of goods, especially by sea",
+      "synonyms": [
+        "freight",
+        "transport",
+        "carriage"
+      ],
+      "de": "die Schifffahrt, der Versand"
+    },
+    "grain": {
+      "lemma": "grain",
+      "pos": "noun",
+      "definition": "the seeds of a cereal crop such as rice",
+      "synonyms": [
+        "cereal",
+        "seed",
+        "crop"
+      ],
+      "de": "das Korn, das Getreide"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become lower in amount",
+      "synonyms": [
+        "dropped",
+        "declined",
+        "decreased"
+      ],
+      "de": "fielen, sanken"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "approximately",
+      "synonyms": [
+        "about",
+        "approximately",
+        "around"
+      ],
+      "de": "ungefähr, etwa"
+    },
+    "half": {
+      "lemma": "half",
+      "pos": "noun",
+      "definition": "one of two equal parts",
+      "synonyms": [
+        "fifty percent",
+        "fraction"
+      ],
+      "de": "die Hälfte"
+    },
+    "fairly": {
+      "lemma": "fairly",
+      "pos": "adverb",
+      "definition": "to a moderate degree",
+      "synonyms": [
+        "rather",
+        "quite",
+        "reasonably"
+      ],
+      "de": "ziemlich"
+    },
+    "steady": {
+      "lemma": "steady",
+      "pos": "adjective",
+      "definition": "continuing at the same rate",
+      "synonyms": [
+        "constant",
+        "continuous",
+        "regular"
+      ],
+      "de": "stetig, gleichmäßig"
+    },
+    "rate": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "how fast something happens",
+      "synonyms": [
+        "pace",
+        "speed",
+        "tempo"
+      ],
+      "de": "die Geschwindigkeit, die Rate"
+    },
+    "gap": {
+      "lemma": "gap",
+      "pos": "noun",
+      "definition": "a large difference between two amounts",
+      "synonyms": [
+        "difference",
+        "disparity",
+        "divide"
+      ],
+      "de": "die Lücke, der Unterschied"
+    },
+    "narrowed": {
+      "lemma": "narrow",
+      "pos": "verb",
+      "definition": "to become smaller in difference or width",
+      "synonyms": [
+        "shrink",
+        "close",
+        "lessen"
+      ],
+      "de": "sich verringern"
+    },
+    "sharply": {
+      "lemma": "sharply",
+      "pos": "adverb",
+      "definition": "suddenly and by a large amount",
+      "synonyms": [
+        "steeply",
+        "dramatically",
+        "abruptly"
+      ],
+      "de": "stark, deutlich"
+    },
+    "changed": {
+      "lemma": "change",
+      "pos": "verb",
+      "definition": "to become different",
+      "synonyms": [
+        "altered",
+        "grown different",
+        "transformed"
+      ],
+      "de": "sich verändern"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "definition": "not much; only a small amount of",
+      "synonyms": [
+        "scant",
+        "small",
+        "slight"
+      ],
+      "de": "wenig, gering"
+    },
+    "costs": {
+      "lemma": "cost",
+      "pos": "noun",
+      "definition": "the amount of money needed to do something",
+      "synonyms": [
+        "expenses",
+        "prices",
+        "charges"
+      ],
+      "de": "die Kosten"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to continue doing something (\"kept falling\")",
+      "synonyms": [
+        "continue",
+        "go on",
+        "persist"
+      ],
+      "de": "weiterhin tun (\"sanken weiter\")"
+    },
+    "falling": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become lower in amount",
+      "synonyms": [
+        "decline",
+        "drop",
+        "decrease"
+      ],
+      "de": "sinken, fallen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and numbers collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ],
+      "de": "die Daten"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show or point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "a decision to pick one option; also one of the possible answers to a question",
+      "synonyms": [
+        "option",
+        "selection",
+        "alternative"
+      ],
+      "de": "die Wahl, die Antwortmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "factors": {
+      "lemma": "factor",
+      "pos": "noun",
+      "definition": "one of the things that cause a result",
+      "synonyms": [
+        "cause",
+        "element",
+        "influence"
+      ],
+      "de": "der Faktor"
+    },
+    "limited": {
+      "lemma": "limit",
+      "pos": "verb",
+      "definition": "to keep something from going beyond a certain point",
+      "synonyms": [
+        "restrict",
+        "curb",
+        "hold back"
+      ],
+      "de": "begrenzen"
+    },
+    "further": {
+      "lemma": "further",
+      "pos": "adjective",
+      "definition": "additional; going beyond what has already happened",
+      "synonyms": [
+        "additional",
+        "more",
+        "continued"
+      ],
+      "de": "weiter"
+    },
+    "convergence": {
+      "lemma": "convergence",
+      "pos": "noun",
+      "definition": "the process of coming closer together",
+      "synonyms": [
+        "coming together",
+        "narrowing",
+        "alignment"
+      ],
+      "de": "die Annäherung, die Konvergenz"
+    },
+    "measurable": {
+      "lemma": "measurable",
+      "pos": "adjective",
+      "definition": "large enough to be measured",
+      "synonyms": [
+        "detectable",
+        "appreciable",
+        "quantifiable"
+      ],
+      "de": "messbar"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a change that something causes",
+      "synonyms": [
+        "impact",
+        "influence",
+        "result"
+      ],
+      "de": "die Wirkung, der Effekt"
+    },
+    "point": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "a particular moment (turning point = moment of decisive change)",
+      "synonyms": [
+        "moment",
+        "juncture",
+        "stage"
+      ],
+      "de": "der Punkt"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "declined": {
+      "lemma": "decline",
+      "pos": "verb",
+      "definition": "to become smaller or less",
+      "synonyms": [
+        "decrease",
+        "drop",
+        "fall"
+      ],
+      "de": "zurückgehen, abnehmen"
+    },
+    "price": {
+      "lemma": "price",
+      "pos": "noun",
+      "definition": "the amount of money for which something is sold",
+      "synonyms": [
+        "cost",
+        "charge",
+        "rate"
+      ],
+      "de": "der Preis"
+    },
+    "become": {
+      "lemma": "become",
+      "pos": "verb",
+      "definition": "to begin to be something",
+      "synonyms": [
+        "grow",
+        "turn",
+        "get"
+      ],
+      "de": "werden"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "modest"
+      ],
+      "de": "klein"
+    },
+    "profitable": {
+      "lemma": "profitable",
+      "pos": "adjective",
+      "definition": "bringing in money; producing profit",
+      "synonyms": [
+        "lucrative",
+        "rewarding",
+        "moneymaking"
+      ],
+      "de": "profitabel, gewinnbringend"
+    },
+    "probably": {
+      "lemma": "probably",
+      "pos": "adverb",
+      "definition": "very likely",
+      "synonyms": [
+        "likely",
+        "presumably",
+        "most likely"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "steeply": {
+      "lemma": "steeply",
+      "pos": "adverb",
+      "definition": "quickly and by a large amount",
+      "synonyms": [
+        "sharply",
+        "rapidly",
+        "dramatically"
+      ],
+      "de": "steil, stark"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "generation"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    }
+  }
+}

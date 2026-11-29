@@ -1,0 +1,1046 @@
+{
+  "id": "q-pavilion-wards",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "blocks": [
+    {
+      "text": "Between 1860 and 1900, many European hospitals were rebuilt on the pavilion plan: long, narrow wards of perhaps thirty beds, instead of the hundred or more common earlier, with tall windows on facing walls. Reformers defended the design with the miasma theory, which held that disease spread through foul air, and death rates in the new hospitals did fall. Historian Ines Albrecht contends that the reformers were right about the result but wrong about the reason. Granting that cross-ventilation may have slowed airborne diseases such as measles, she argues that most of the decline came from fewer infections of surgical wounds, and that these fell because a smaller ward gave each nurse fewer patients whose dressings she changed by hand, one after another."
+    }
+  ],
+  "question": "Which finding, if true, would most directly support Albrecht's argument?",
+  "choices": {
+    "A": "When one pavilion hospital, without altering its buildings, reduced the number of patients assigned to each surgical nurse, its rate of wound infection fell.",
+    "B": "Measles deaths were lower in pavilion wards with fewer patients per nurse than in wards with more, even where the window plans were identical.",
+    "C": "In the older hundred-bed wards, each nurse had cared for roughly as many patients as each nurse later did in the thirty-bed pavilion wards.",
+    "D": "Nurses in the new pavilion hospitals, like those in the old wards, usually changed one patient's dressings after another without washing their hands."
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "Albrecht has to separate two things the pavilion plan changed together: ventilation and the number of patients each nurse handled. In A the buildings, and so the windows and air, stay the same, and only the number of patients per surgical nurse changes; wound infection, the outcome her argument is about, then falls. That is what her explanation predicts and what the ventilation explanation cannot account for.",
+  "why": {
+    "B": "Wrong disease. It holds the windows fixed, but measles is the airborne case she concedes, and fewer patients in a ward also means fewer people sharing its air; it says nothing about wound infections, where her claim lies.",
+    "C": "Points the other way. If smaller wards did not reduce the number of patients per nurse, her proposed cause did not change, and the fall in infections would need another explanation.",
+    "D": "A necessary condition, not evidence of the cause. Unwashed hands make spread from one wound to the next possible in both kinds of hospital, but this does not show that fewer patients per nurse is what lowered infections."
+  },
+  "glossary": {
+    "european": {
+      "lemma": "European",
+      "pos": "adjective",
+      "definition": "from or relating to Europe",
+      "synonyms": [
+        "Continental",
+        "Western"
+      ],
+      "de": "europäisch"
+    },
+    "hospitals": {
+      "lemma": "hospital",
+      "pos": "noun",
+      "definition": "a place where sick or injured people are treated",
+      "synonyms": [
+        "infirmary",
+        "clinic",
+        "medical center"
+      ],
+      "de": "das Krankenhaus"
+    },
+    "rebuilt": {
+      "lemma": "rebuild",
+      "pos": "verb",
+      "definition": "to build again in a new form",
+      "synonyms": [
+        "reconstructed",
+        "remodeled",
+        "renovated"
+      ],
+      "de": "umbauen, wiederaufbauen"
+    },
+    "pavilion": {
+      "lemma": "pavilion",
+      "pos": "noun",
+      "definition": "a separate building that is one of a group; pavilion plan = a hospital made of separate, narrow ward buildings",
+      "synonyms": [
+        "wing",
+        "block",
+        "annex"
+      ],
+      "de": "der Pavillon"
+    },
+    "plan": {
+      "lemma": "plan",
+      "pos": "noun",
+      "definition": "the way a building is laid out",
+      "synonyms": [
+        "layout",
+        "design",
+        "scheme"
+      ],
+      "de": "der Grundriss, der Bauplan"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adjective",
+      "definition": "measuring a great distance from end to end",
+      "synonyms": [
+        "extended",
+        "lengthy",
+        "elongated"
+      ],
+      "de": "lang"
+    },
+    "narrow": {
+      "lemma": "narrow",
+      "pos": "adjective",
+      "definition": "small in width",
+      "synonyms": [
+        "slim",
+        "thin",
+        "slender"
+      ],
+      "de": "schmal"
+    },
+    "wards": {
+      "lemma": "ward",
+      "pos": "noun",
+      "definition": "a large room in a hospital with beds for patients",
+      "synonyms": [
+        "sickrooms",
+        "units",
+        "halls"
+      ],
+      "de": "der Krankensaal, die Station"
+    },
+    "thirty": {
+      "lemma": "thirty",
+      "pos": "numeral",
+      "definition": "the number 30",
+      "synonyms": [
+        "30"
+      ],
+      "de": "dreißig"
+    },
+    "beds": {
+      "lemma": "bed",
+      "pos": "noun",
+      "definition": "a piece of furniture for sleeping; in a hospital, one patient's place",
+      "synonyms": [
+        "cots",
+        "berths"
+      ],
+      "de": "das Bett"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative; in place of that",
+      "synonyms": [
+        "rather",
+        "alternatively",
+        "in its place"
+      ],
+      "de": "stattdessen"
+    },
+    "hundred": {
+      "lemma": "hundred",
+      "pos": "number",
+      "definition": "the number 100",
+      "synonyms": [
+        "one hundred",
+        "century"
+      ],
+      "de": "hundert"
+    },
+    "common": {
+      "lemma": "common",
+      "pos": "adjective",
+      "definition": "widely shared or used",
+      "synonyms": [
+        "widespread",
+        "usual",
+        "popular"
+      ],
+      "de": "verbreitet, üblich"
+    },
+    "earlier": {
+      "lemma": "earlier",
+      "pos": "adverb",
+      "definition": "at a time before; before then",
+      "synonyms": [
+        "before",
+        "previously",
+        "formerly"
+      ],
+      "de": "früher"
+    },
+    "tall": {
+      "lemma": "tall",
+      "pos": "adjective",
+      "definition": "of great height",
+      "synonyms": [
+        "high",
+        "towering",
+        "lofty"
+      ],
+      "de": "hoch, groß"
+    },
+    "windows": {
+      "lemma": "window",
+      "pos": "noun",
+      "definition": "an opening in a wall, filled with glass, that lets in light and air",
+      "synonyms": [
+        "casements",
+        "panes"
+      ],
+      "de": "das Fenster"
+    },
+    "facing": {
+      "lemma": "face",
+      "pos": "verb",
+      "definition": "to be opposite something, looking toward it",
+      "synonyms": [
+        "opposite",
+        "fronting",
+        "confronting"
+      ],
+      "de": "gegenüberliegen"
+    },
+    "walls": {
+      "lemma": "wall",
+      "pos": "noun",
+      "definition": "a vertical structure that forms the side of a building",
+      "synonyms": [
+        "partition",
+        "barrier"
+      ],
+      "de": "die Wand, die Mauer"
+    },
+    "reformers": {
+      "lemma": "reformer",
+      "pos": "noun",
+      "definition": "a person who works to change and improve a system",
+      "synonyms": [
+        "campaigners",
+        "modernizers",
+        "improvers"
+      ],
+      "de": "der Reformer"
+    },
+    "defended": {
+      "lemma": "defend",
+      "pos": "verb",
+      "definition": "to argue in support of something",
+      "synonyms": [
+        "justified",
+        "supported",
+        "upheld"
+      ],
+      "de": "rechtfertigen, verteidigen"
+    },
+    "design": {
+      "lemma": "design",
+      "pos": "noun",
+      "definition": "the way a building is planned and made",
+      "synonyms": [
+        "layout",
+        "plan",
+        "architecture"
+      ],
+      "de": "der Entwurf, die Bauweise"
+    },
+    "miasma": {
+      "lemma": "miasma",
+      "pos": "noun",
+      "definition": "bad-smelling, unhealthy air once believed to cause disease",
+      "synonyms": [
+        "foul air",
+        "noxious vapor",
+        "bad air"
+      ],
+      "de": "das Miasma"
+    },
+    "theory": {
+      "de": "die Theorie",
+      "definition": "a set of ideas meant to explain why something happens",
+      "lemma": "theory",
+      "pos": "noun",
+      "synonyms": [
+        "explanation",
+        "hypothesis",
+        "model"
+      ]
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to believe or state that something is true",
+      "synonyms": [
+        "maintained",
+        "claimed",
+        "asserted"
+      ],
+      "de": "behaupten, annehmen"
+    },
+    "disease": {
+      "lemma": "disease",
+      "pos": "noun",
+      "definition": "an illness",
+      "synonyms": [
+        "illness",
+        "sickness",
+        "malady"
+      ],
+      "de": "die Krankheit"
+    },
+    "spread": {
+      "lemma": "spread",
+      "pos": "verb",
+      "definition": "to make something reach more people or places",
+      "synonyms": [
+        "disseminate",
+        "distribute",
+        "circulate"
+      ],
+      "de": "verbreiten"
+    },
+    "foul": {
+      "lemma": "foul",
+      "pos": "adjective",
+      "definition": "dirty and bad-smelling",
+      "synonyms": [
+        "polluted",
+        "stale",
+        "noxious"
+      ],
+      "de": "faul, verdorben"
+    },
+    "air": {
+      "lemma": "air",
+      "pos": "noun",
+      "definition": "the mixture of gases around the earth that we breathe",
+      "synonyms": [
+        "atmosphere"
+      ],
+      "de": "die Luft"
+    },
+    "death": {
+      "lemma": "death",
+      "pos": "noun",
+      "definition": "the end of life",
+      "synonyms": [
+        "demise",
+        "passing",
+        "dying"
+      ],
+      "de": "der Tod"
+    },
+    "rates": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "the number of times something happens out of a total",
+      "synonyms": [
+        "levels",
+        "frequencies",
+        "proportions"
+      ],
+      "de": "die Rate"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "recently built",
+      "synonyms": [
+        "recent",
+        "modern",
+        "fresh"
+      ],
+      "de": "neu"
+    },
+    "fall": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become lower in amount",
+      "synonyms": [
+        "drop",
+        "decline",
+        "decrease"
+      ],
+      "de": "fallen, sinken"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "ines": {
+      "lemma": "Ines",
+      "pos": "proper noun",
+      "definition": "first name of Ines Albrecht, the historian in the text",
+      "synonyms": [],
+      "de": "Ines"
+    },
+    "albrecht": {
+      "lemma": "Albrecht",
+      "pos": "proper noun",
+      "definition": "family name of Ines Albrecht, the historian in the text",
+      "synonyms": [],
+      "de": "Albrecht"
+    },
+    "contends": {
+      "lemma": "contend",
+      "pos": "verb",
+      "definition": "to argue that something is true",
+      "synonyms": [
+        "argue",
+        "maintain",
+        "claim"
+      ],
+      "de": "behaupten, die Ansicht vertreten"
+    },
+    "right": {
+      "lemma": "right",
+      "pos": "adjective",
+      "definition": "correct",
+      "synonyms": [
+        "correct",
+        "justified",
+        "accurate"
+      ],
+      "de": "richtig, im Recht"
+    },
+    "result": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "the outcome or effect of something",
+      "synonyms": [
+        "outcome",
+        "effect",
+        "consequence"
+      ],
+      "de": "das Ergebnis"
+    },
+    "wrong": {
+      "lemma": "wrong",
+      "pos": "adjective",
+      "definition": "not correct",
+      "synonyms": [
+        "mistaken",
+        "incorrect",
+        "in error"
+      ],
+      "de": "falsch"
+    },
+    "reason": {
+      "lemma": "reason",
+      "pos": "noun",
+      "definition": "a cause that explains why something happened",
+      "synonyms": [
+        "cause",
+        "explanation",
+        "basis"
+      ],
+      "de": "der Grund"
+    },
+    "granting": {
+      "lemma": "grant",
+      "pos": "verb",
+      "definition": "to admit that something is true",
+      "synonyms": [
+        "admitting",
+        "conceding",
+        "allowing"
+      ],
+      "de": "zugestehen, einräumen"
+    },
+    "cross-ventilation": {
+      "lemma": "cross-ventilation",
+      "pos": "noun",
+      "definition": "a flow of fresh air through a room from windows on opposite sides",
+      "synonyms": [
+        "through-draft",
+        "airflow"
+      ],
+      "de": "die Querlüftung"
+    },
+    "slowed": {
+      "lemma": "slow",
+      "pos": "verb",
+      "definition": "to make something happen less fast",
+      "synonyms": [
+        "reduced",
+        "checked",
+        "curbed"
+      ],
+      "de": "verlangsamen, bremsen"
+    },
+    "airborne": {
+      "lemma": "airborne",
+      "pos": "adjective",
+      "definition": "carried through the air",
+      "synonyms": [
+        "in the air",
+        "floating",
+        "wind-borne"
+      ],
+      "de": "in der Luft befindlich, über die Luft verbreitet"
+    },
+    "diseases": {
+      "lemma": "disease",
+      "pos": "noun",
+      "definition": "an illness of a living thing",
+      "synonyms": [
+        "illnesses",
+        "infections",
+        "blights"
+      ],
+      "de": "die Krankheit"
+    },
+    "measles": {
+      "lemma": "measles",
+      "pos": "noun",
+      "definition": "an infectious disease caused by a virus, with fever and red spots",
+      "synonyms": [
+        "rubeola",
+        "morbilli"
+      ],
+      "de": "die Masern"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "decline": {
+      "lemma": "decline",
+      "pos": "noun",
+      "definition": "a decrease in amount or quality",
+      "synonyms": [
+        "decrease",
+        "drop",
+        "fall"
+      ],
+      "de": "der Rückgang"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to result from (come from = be caused by)",
+      "synonyms": [
+        "resulted",
+        "arose",
+        "stemmed"
+      ],
+      "de": "kommen, herrühren"
+    },
+    "fewer": {
+      "lemma": "few",
+      "pos": "adjective",
+      "definition": "a smaller number of",
+      "synonyms": [
+        "less",
+        "not as many"
+      ],
+      "de": "weniger"
+    },
+    "infections": {
+      "lemma": "infection",
+      "pos": "noun",
+      "definition": "a disease caused by germs spreading in the body",
+      "synonyms": [
+        "diseases",
+        "illnesses",
+        "contagions"
+      ],
+      "de": "die Infektion"
+    },
+    "surgical": {
+      "lemma": "surgical",
+      "pos": "adjective",
+      "definition": "relating to surgery, treatment by cutting into the body",
+      "synonyms": [
+        "operative",
+        "postoperative"
+      ],
+      "de": "chirurgisch, Operations-"
+    },
+    "wounds": {
+      "lemma": "wound",
+      "pos": "noun",
+      "definition": "an injury where the surface is cut or torn",
+      "synonyms": [
+        "cuts",
+        "gashes",
+        "injuries"
+      ],
+      "de": "die Wunde"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become lower in amount",
+      "synonyms": [
+        "dropped",
+        "declined",
+        "decreased"
+      ],
+      "de": "fielen, sanken"
+    },
+    "smaller": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "less in size or amount",
+      "synonyms": [
+        "lesser",
+        "little",
+        "minor"
+      ],
+      "de": "klein (kleiner)"
+    },
+    "ward": {
+      "lemma": "ward",
+      "pos": "noun",
+      "definition": "a large room in a hospital with beds for patients",
+      "synonyms": [
+        "sickroom",
+        "unit",
+        "hall"
+      ],
+      "de": "der Krankensaal, die Station"
+    },
+    "gave": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to provide or cause to have",
+      "synonyms": [
+        "provided",
+        "allotted",
+        "assigned"
+      ],
+      "de": "geben"
+    },
+    "nurse": {
+      "lemma": "nurse",
+      "pos": "noun",
+      "definition": "a person trained to care for sick or injured people",
+      "synonyms": [
+        "caregiver",
+        "attendant",
+        "orderly"
+      ],
+      "de": "die Krankenschwester, der Pfleger"
+    },
+    "patients": {
+      "lemma": "patient",
+      "pos": "noun",
+      "definition": "a person who receives medical care",
+      "synonyms": [
+        "sick people",
+        "cases"
+      ],
+      "de": "die Patienten"
+    },
+    "dressings": {
+      "lemma": "dressing",
+      "pos": "noun",
+      "definition": "a covering, such as a bandage, put on a wound",
+      "synonyms": [
+        "bandages",
+        "compresses",
+        "gauze"
+      ],
+      "de": "der Verband"
+    },
+    "changed": {
+      "lemma": "change",
+      "pos": "verb",
+      "definition": "to replace one thing with a fresh one",
+      "synonyms": [
+        "replaced",
+        "renewed",
+        "swapped"
+      ],
+      "de": "wechseln"
+    },
+    "hand": {
+      "lemma": "hand",
+      "pos": "noun",
+      "definition": "by hand = using one's hands, not a tool or machine",
+      "synonyms": [
+        "manually",
+        "hands-on"
+      ],
+      "de": "die Hand (von Hand)"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "discovery",
+        "result",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "definition": "in accordance with fact; correct",
+      "synonyms": [
+        "accurate",
+        "correct",
+        "factual"
+      ],
+      "de": "wahr, zutreffend"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "in a clear, immediate way, without anything in between",
+      "synonyms": [
+        "straightforwardly",
+        "immediately",
+        "plainly"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to give evidence that something is true",
+      "synonyms": [
+        "back up",
+        "strengthen",
+        "bear out"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim and the reasons given for believing it",
+      "synonyms": [
+        "case",
+        "claim",
+        "reasoning",
+        "thesis"
+      ],
+      "de": "das Argument, die These"
+    },
+    "hospital": {
+      "lemma": "hospital",
+      "pos": "noun",
+      "definition": "a place where sick or injured people are treated",
+      "synonyms": [
+        "infirmary",
+        "clinic",
+        "medical center"
+      ],
+      "de": "das Krankenhaus"
+    },
+    "altering": {
+      "lemma": "alter",
+      "pos": "verb",
+      "definition": "to change",
+      "synonyms": [
+        "changing",
+        "modifying",
+        "remodeling"
+      ],
+      "de": "verändern"
+    },
+    "buildings": {
+      "lemma": "building",
+      "pos": "noun",
+      "definition": "a structure with walls and a roof, such as a house or museum",
+      "synonyms": [
+        "structure",
+        "edifice",
+        "construction"
+      ],
+      "de": "das Gebäude"
+    },
+    "reduced": {
+      "lemma": "reduce",
+      "pos": "verb",
+      "definition": "to make smaller in number",
+      "synonyms": [
+        "cut",
+        "lowered",
+        "decreased"
+      ],
+      "de": "verringern"
+    },
+    "number": {
+      "lemma": "number",
+      "pos": "noun",
+      "definition": "an amount or total counted",
+      "synonyms": [
+        "count",
+        "quantity",
+        "total"
+      ],
+      "de": "die Anzahl, die Zahl"
+    },
+    "assigned": {
+      "lemma": "assign",
+      "pos": "verb",
+      "definition": "to give someone as a responsibility",
+      "synonyms": [
+        "allotted",
+        "allocated",
+        "given"
+      ],
+      "de": "zuweisen"
+    },
+    "rate": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "how fast something happens",
+      "synonyms": [
+        "pace",
+        "speed",
+        "tempo"
+      ],
+      "de": "die Geschwindigkeit, die Rate"
+    },
+    "wound": {
+      "lemma": "wound",
+      "pos": "noun",
+      "definition": "an injury where the skin is cut or broken",
+      "synonyms": [
+        "injury",
+        "cut",
+        "incision"
+      ],
+      "de": "die Wunde"
+    },
+    "infection": {
+      "lemma": "infection",
+      "pos": "noun",
+      "definition": "illness caused by germs getting into the body or a wound",
+      "synonyms": [
+        "contamination",
+        "sepsis",
+        "disease"
+      ],
+      "de": "die Infektion"
+    },
+    "deaths": {
+      "lemma": "death",
+      "pos": "noun",
+      "definition": "the end of a person's life",
+      "synonyms": [
+        "fatalities",
+        "losses",
+        "demises"
+      ],
+      "de": "der Todesfall"
+    },
+    "lower": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "small in amount or level (lower = less)",
+      "synonyms": [
+        "reduced",
+        "smaller",
+        "lesser"
+      ],
+      "de": "niedrig (niedriger)"
+    },
+    "per": {
+      "lemma": "per",
+      "pos": "preposition",
+      "definition": "for each",
+      "synonyms": [
+        "for each",
+        "for every",
+        "a"
+      ],
+      "de": "pro, je"
+    },
+    "window": {
+      "lemma": "window",
+      "pos": "noun",
+      "definition": "an opening in a wall, filled with glass, that lets in light and air",
+      "synonyms": [
+        "casement",
+        "pane"
+      ],
+      "de": "das Fenster"
+    },
+    "plans": {
+      "lemma": "plan",
+      "pos": "noun",
+      "definition": "the way a building is laid out",
+      "synonyms": [
+        "layouts",
+        "designs",
+        "schemes"
+      ],
+      "de": "der Grundriss, der Bauplan"
+    },
+    "identical": {
+      "lemma": "identical",
+      "pos": "adjective",
+      "definition": "exactly the same in every way",
+      "synonyms": [
+        "the same",
+        "matching",
+        "equal"
+      ],
+      "de": "identisch, gleich"
+    },
+    "older": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "built long ago (older = built earlier)",
+      "synonyms": [
+        "earlier",
+        "aging",
+        "dated"
+      ],
+      "de": "alt (älter)"
+    },
+    "hundred-bed": {
+      "lemma": "hundred-bed",
+      "pos": "adjective",
+      "definition": "holding a hundred beds",
+      "synonyms": [
+        "large",
+        "crowded"
+      ],
+      "de": "mit hundert Betten"
+    },
+    "cared": {
+      "lemma": "care",
+      "pos": "verb",
+      "definition": "care for = to look after",
+      "synonyms": [
+        "looked after",
+        "tended",
+        "nursed"
+      ],
+      "de": "pflegen, versorgen"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "approximately",
+      "synonyms": [
+        "about",
+        "approximately",
+        "around"
+      ],
+      "de": "ungefähr, etwa"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "at a time after",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "then"
+      ],
+      "de": "später"
+    },
+    "thirty-bed": {
+      "lemma": "thirty-bed",
+      "pos": "adjective",
+      "definition": "holding thirty beds",
+      "synonyms": [
+        "smaller",
+        "compact"
+      ],
+      "de": "mit dreißig Betten"
+    },
+    "nurses": {
+      "lemma": "nurse",
+      "pos": "noun",
+      "definition": "a person trained to care for sick or injured people",
+      "synonyms": [
+        "caregivers",
+        "attendants",
+        "orderlies"
+      ],
+      "de": "die Krankenschwester, der Pfleger"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "definition": "similar to",
+      "synonyms": [
+        "similar to",
+        "resembling",
+        "akin to"
+      ],
+      "de": "ähnlich, wie"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "former; as before",
+      "synonyms": [
+        "former",
+        "previous",
+        "usual"
+      ],
+      "de": "alt, früher"
+    },
+    "usually": {
+      "lemma": "usually",
+      "pos": "adverb",
+      "definition": "in most cases",
+      "synonyms": [
+        "normally",
+        "generally",
+        "typically"
+      ],
+      "de": "gewöhnlich, meistens"
+    },
+    "patient": {
+      "lemma": "patient",
+      "pos": "noun",
+      "definition": "a person who receives medical care",
+      "synonyms": [
+        "case",
+        "invalid",
+        "sufferer"
+      ],
+      "de": "der Patient, die Patientin"
+    },
+    "washing": {
+      "lemma": "wash",
+      "pos": "verb",
+      "definition": "to clean with water",
+      "synonyms": [
+        "cleaning",
+        "rinsing",
+        "scrubbing"
+      ],
+      "de": "waschen"
+    },
+    "hands": {
+      "lemma": "hand",
+      "pos": "noun",
+      "definition": "the part of the arm at the end, with the fingers",
+      "synonyms": [
+        "palms",
+        "fingers"
+      ],
+      "de": "die Hand"
+    }
+  }
+}

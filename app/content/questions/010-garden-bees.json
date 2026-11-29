@@ -1,0 +1,506 @@
+{
+  "id": "q-garden-bees",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "Ecologist Noor Haddad surveyed wild bees in four urban community gardens, recording each garden's area, the number of flowering plant species it contained, and its bee species richness (the number of different bee species observed). Haddad hypothesized that a garden's bee species richness depends less on its size than on the variety of flowering plants it contains."
+    }
+  ],
+  "table": {
+    "title": "Bee survey in four community gardens",
+    "columns": [
+      "Garden",
+      "Area (m²)",
+      "Flowering plant species",
+      "Bee species observed"
+    ],
+    "rows": [
+      [
+        "1",
+        "2,400",
+        "12",
+        "18"
+      ],
+      [
+        "2",
+        "650",
+        "41",
+        "37"
+      ],
+      [
+        "3",
+        "1,800",
+        "38",
+        "35"
+      ],
+      [
+        "4",
+        "700",
+        "14",
+        "19"
+      ]
+    ]
+  },
+  "question": "Which choice most effectively uses data from the table to support Haddad's hypothesis?",
+  "choices": {
+    "A": "Garden 3 had both more flowering plant species and more bee species than Garden 4 did.",
+    "B": "Garden 2 and Garden 4 were similar in area, and Garden 4 had fewer bee species than Garden 2 did.",
+    "C": "Across the four gardens, the number of bee species observed ranged from 18 to 37.",
+    "D": "Garden 2 was far smaller than Garden 1 yet had more than three times as many flowering plant species and about twice as many bee species."
+  },
+  "answer": "D",
+  "explanation": "Supporting both parts of the hypothesis means showing a smaller garden with more plant variety beating a larger one in bee species. Garden 2 (650 m², 41 plant species, 37 bee species) against Garden 1 (2,400 m², 12 plant species, 18 bee species) does exactly that.",
+  "why": {
+    "A": "True but confounded. Garden 3 is also much larger than Garden 4, so the difference could come from size, which is what the hypothesis says matters less.",
+    "B": "True but incomplete. It shows equal size does not mean equal richness, but it leaves out flowering plant variety, the factor the hypothesis says does matter.",
+    "C": "True but irrelevant. A range of bee counts says nothing about size or plant variety."
+  },
+  "glossary": {
+    "ecologist": {
+      "lemma": "ecologist",
+      "pos": "noun",
+      "definition": "a scientist who studies how living things relate to each other and to their environment",
+      "synonyms": [
+        "environmental scientist",
+        "biologist",
+        "naturalist"
+      ],
+      "de": "der Ökologe, die Ökologin"
+    },
+    "noor": {
+      "lemma": "Noor",
+      "pos": "proper noun",
+      "definition": "first name of the ecologist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Ökologin"
+    },
+    "haddad": {
+      "lemma": "Haddad",
+      "pos": "proper noun",
+      "definition": "family name of the ecologist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Ökologin"
+    },
+    "surveyed": {
+      "lemma": "survey",
+      "pos": "verb",
+      "definition": "to count and record living things in an area in order to study them",
+      "synonyms": [
+        "count",
+        "census",
+        "examine",
+        "sample"
+      ],
+      "de": "erfassen, eine Bestandsaufnahme machen"
+    },
+    "wild": {
+      "lemma": "wild",
+      "pos": "adjective",
+      "definition": "living in nature, not kept or raised by people",
+      "synonyms": [
+        "untamed",
+        "undomesticated",
+        "native"
+      ],
+      "de": "wild, wild lebend"
+    },
+    "bees": {
+      "lemma": "bee",
+      "pos": "noun",
+      "definition": "a flying insect that collects nectar and pollen from flowers",
+      "synonyms": [
+        "pollinator",
+        "insect"
+      ],
+      "de": "die Biene"
+    },
+    "urban": {
+      "lemma": "urban",
+      "pos": "adjective",
+      "definition": "relating to a town or city",
+      "synonyms": [
+        "city",
+        "municipal",
+        "metropolitan"
+      ],
+      "de": "städtisch, urban"
+    },
+    "community": {
+      "lemma": "community",
+      "pos": "noun",
+      "definition": "a group of people living in one area; here, used to describe a garden shared by local residents",
+      "synonyms": [
+        "neighborhood",
+        "shared",
+        "public"
+      ],
+      "de": "die Gemeinschaft; Gemeinschafts-"
+    },
+    "gardens": {
+      "lemma": "garden",
+      "pos": "noun",
+      "definition": "a piece of land where flowers, fruit or vegetables are grown",
+      "synonyms": [
+        "plot",
+        "allotment",
+        "yard"
+      ],
+      "de": "der Garten"
+    },
+    "recording": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to write down information so it can be used later",
+      "synonyms": [
+        "note",
+        "log",
+        "document",
+        "register"
+      ],
+      "de": "aufzeichnen, erfassen"
+    },
+    "garden": {
+      "lemma": "garden",
+      "pos": "noun",
+      "definition": "a piece of land where flowers, fruit or vegetables are grown",
+      "synonyms": [
+        "plot",
+        "allotment",
+        "yard"
+      ],
+      "de": "der Garten"
+    },
+    "area": {
+      "lemma": "area",
+      "pos": "noun",
+      "definition": "the size of a surface, measured in square units",
+      "synonyms": [
+        "size",
+        "extent",
+        "expanse"
+      ],
+      "de": "die Fläche"
+    },
+    "number": {
+      "lemma": "number",
+      "pos": "noun",
+      "definition": "an amount or total counted",
+      "synonyms": [
+        "count",
+        "quantity",
+        "total"
+      ],
+      "de": "die Anzahl, die Zahl"
+    },
+    "flowering": {
+      "lemma": "flowering",
+      "pos": "adjective",
+      "definition": "producing flowers",
+      "synonyms": [
+        "blooming",
+        "blossoming",
+        "in bloom"
+      ],
+      "de": "blühend, Blüten-"
+    },
+    "plant": {
+      "lemma": "plant",
+      "pos": "noun",
+      "definition": "a living thing that grows in the ground, such as a flower or tree",
+      "synonyms": [
+        "flora",
+        "vegetation",
+        "herb"
+      ],
+      "de": "die Pflanze"
+    },
+    "species": {
+      "lemma": "species",
+      "pos": "noun",
+      "definition": "a group of living things of the same kind that can breed with each other",
+      "synonyms": [
+        "kind",
+        "type",
+        "variety"
+      ],
+      "de": "die Art, die Spezies"
+    },
+    "contained": {
+      "lemma": "contain",
+      "pos": "verb",
+      "definition": "to have something inside it or as a part of it",
+      "synonyms": [
+        "hold",
+        "include",
+        "have"
+      ],
+      "de": "enthalten, beherbergen"
+    },
+    "bee": {
+      "lemma": "bee",
+      "pos": "noun",
+      "definition": "a flying insect that collects nectar and pollen from flowers",
+      "synonyms": [
+        "pollinator",
+        "insect"
+      ],
+      "de": "die Biene"
+    },
+    "richness": {
+      "lemma": "richness",
+      "pos": "noun",
+      "definition": "in ecology, the number of different species found in a place",
+      "synonyms": [
+        "diversity",
+        "variety",
+        "abundance"
+      ],
+      "de": "der Reichtum, die Artenvielfalt"
+    },
+    "different": {
+      "lemma": "different",
+      "pos": "adjective",
+      "definition": "not the same as another",
+      "synonyms": [
+        "distinct",
+        "separate",
+        "dissimilar"
+      ],
+      "de": "verschieden, unterschiedlich"
+    },
+    "observed": {
+      "lemma": "observe",
+      "pos": "verb",
+      "definition": "to see and notice something, especially in a scientific study",
+      "synonyms": [
+        "see",
+        "notice",
+        "record",
+        "detect"
+      ],
+      "de": "beobachten"
+    },
+    "hypothesized": {
+      "lemma": "hypothesize",
+      "pos": "verb",
+      "definition": "to suggest an explanation that can then be tested",
+      "synonyms": [
+        "propose",
+        "suppose",
+        "theorize",
+        "speculate"
+      ],
+      "de": "die Hypothese aufstellen, vermuten"
+    },
+    "depends": {
+      "lemma": "depend",
+      "pos": "verb",
+      "definition": "to be decided or affected by something else",
+      "synonyms": [
+        "rely",
+        "hinge",
+        "be determined by"
+      ],
+      "de": "abhängen"
+    },
+    "size": {
+      "lemma": "size",
+      "pos": "noun",
+      "definition": "how big something is",
+      "synonyms": [
+        "area",
+        "dimensions",
+        "extent"
+      ],
+      "de": "die Größe"
+    },
+    "variety": {
+      "lemma": "variety",
+      "pos": "noun",
+      "definition": "a number of different kinds of something",
+      "synonyms": [
+        "diversity",
+        "range",
+        "assortment"
+      ],
+      "de": "die Vielfalt, die Auswahl"
+    },
+    "plants": {
+      "lemma": "plant",
+      "pos": "noun",
+      "definition": "a living thing that grows in the ground, such as a flower or tree",
+      "synonyms": [
+        "flora",
+        "vegetation",
+        "herb"
+      ],
+      "de": "die Pflanze"
+    },
+    "contains": {
+      "lemma": "contain",
+      "pos": "verb",
+      "definition": "to have something inside it or as a part of it",
+      "synonyms": [
+        "hold",
+        "include",
+        "have"
+      ],
+      "de": "enthalten, beherbergen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and numbers collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ],
+      "de": "die Daten"
+    },
+    "table": {
+      "lemma": "table",
+      "pos": "noun",
+      "definition": "a set of facts or numbers arranged in rows and columns",
+      "synonyms": [
+        "chart",
+        "grid",
+        "tabulation"
+      ],
+      "de": "die Tabelle"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to provide evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "confirm",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "hypothesis": {
+      "lemma": "hypothesis",
+      "pos": "noun",
+      "definition": "an idea or explanation that has not yet been proven and can be tested",
+      "synonyms": [
+        "theory",
+        "proposition",
+        "supposition"
+      ],
+      "de": "die Hypothese, die Annahme"
+    },
+    "similar": {
+      "lemma": "similar",
+      "pos": "adjective",
+      "definition": "almost the same but not exactly",
+      "synonyms": [
+        "alike",
+        "comparable",
+        "close"
+      ],
+      "de": "ähnlich"
+    },
+    "fewer": {
+      "lemma": "few",
+      "pos": "adjective",
+      "definition": "a smaller number of",
+      "synonyms": [
+        "less",
+        "not as many"
+      ],
+      "de": "weniger"
+    },
+    "ranged": {
+      "lemma": "range",
+      "pos": "verb",
+      "definition": "to vary between two limits",
+      "synonyms": [
+        "vary",
+        "extend",
+        "span",
+        "run"
+      ],
+      "de": "reichen, sich bewegen (zwischen)"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "used after a number to show how much bigger one amount is than another (\"three times as many\")",
+      "synonyms": [
+        "-fold",
+        "multiple"
+      ],
+      "de": "-mal (z. B. dreimal so viele)"
+    },
+    "twice": {
+      "lemma": "twice",
+      "pos": "adverb",
+      "definition": "two times as much or as many",
+      "synonyms": [
+        "double",
+        "two times",
+        "doubly"
+      ],
+      "de": "doppelt, zweimal"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount",
+      "synonyms": [
+        "much",
+        "considerably",
+        "greatly"
+      ],
+      "de": "weit, viel"
+    },
+    "smaller": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "less large in size; here, having less area",
+      "synonyms": [
+        "little",
+        "compact",
+        "tiny"
+      ],
+      "de": "kleiner"
+    }
+  }
+}

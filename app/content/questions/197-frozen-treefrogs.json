@@ -1,0 +1,868 @@
+{
+  "id": "q-frozen-treefrogs",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "Wood frogs and Cope's gray treefrogs both spend the winter in North American forests."
+    },
+    {
+      "kind": "note",
+      "text": "Wood frogs range north into Alaska and northern Canada; Cope's gray treefrogs live mostly farther south."
+    },
+    {
+      "kind": "note",
+      "text": "Both species breed in early spring, laying their eggs in temporary woodland ponds."
+    },
+    {
+      "kind": "note",
+      "text": "Both species can survive the freezing of up to about 65 percent of their body water."
+    },
+    {
+      "kind": "note",
+      "text": "As ice forms, the wood frog's liver floods its blood with glucose, which protects its cells from damage; the gray treefrog relies mainly on glycerol instead."
+    },
+    {
+      "kind": "note",
+      "text": "Herpetologist Dana Orrick found that in both species the heart stops beating while the frog is frozen and starts again within hours of thawing."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to emphasize a similarity in how the two species survive the winter. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Whereas the wood frog protects its cells with glucose released by its liver as ice forms, the gray treefrog relies mainly on glycerol.",
+    "B": "Wood frogs and Cope's gray treefrogs both breed in early spring, and both lay their eggs in temporary woodland ponds.",
+    "C": "Both species spend the winter in North American forests, though the wood frog's range extends much farther north, into Alaska.",
+    "D": "In both species, up to about 65 percent of the body's water can freeze, and the heart stops while frozen and restarts after thawing."
+  },
+  "answer": "D",
+  "explanation": "The goal asks for a similarity, and specifically one in how the frogs survive winter. Choice D gives two shared survival traits from the notes: both tolerate the freezing of up to about 65 percent of their body water, and in both the heart stops while frozen and starts again after thawing.",
+  "why": {
+    "A": "Accurate, but it emphasizes a difference between the species (glucose versus glycerol), not a similarity.",
+    "B": "A real similarity in \"both … and\" form, but it concerns breeding in spring, not surviving the winter.",
+    "C": "The strongest trap: it names a shared trait tied to winter, but it is about where the frogs spend the winter, not how they survive it, and it then adds a difference in range."
+  },
+  "glossary": {
+    "wood": {
+      "lemma": "wood",
+      "pos": "noun",
+      "definition": "part of the name \"wood frog\", a frog of northern forests",
+      "synonyms": [
+        "forest",
+        "woodland"
+      ],
+      "de": "der Wald (\"wood frog\" = Waldfrosch)"
+    },
+    "frogs": {
+      "lemma": "frog",
+      "pos": "noun",
+      "definition": "a small animal with smooth skin and long legs for jumping that lives in and near water",
+      "synonyms": [
+        "amphibians",
+        "anurans"
+      ],
+      "de": "der Frosch"
+    },
+    "cope": {
+      "lemma": "Cope",
+      "pos": "proper noun",
+      "definition": "part of the name Cope's gray treefrog, after the naturalist Edward Drinker Cope",
+      "synonyms": [],
+      "de": "Cope"
+    },
+    "gray": {
+      "lemma": "gray",
+      "pos": "adjective",
+      "definition": "of a color between black and white",
+      "synonyms": [
+        "grey",
+        "ashen",
+        "silvery"
+      ],
+      "de": "grau"
+    },
+    "treefrogs": {
+      "lemma": "treefrog",
+      "pos": "noun",
+      "definition": "a small frog that climbs trees",
+      "synonyms": [
+        "tree frogs",
+        "hylids"
+      ],
+      "de": "der Laubfrosch"
+    },
+    "spend": {
+      "lemma": "spend",
+      "pos": "verb",
+      "definition": "to pass time somewhere",
+      "synonyms": [
+        "pass",
+        "live through",
+        "stay"
+      ],
+      "de": "verbringen"
+    },
+    "winter": {
+      "lemma": "winter",
+      "pos": "noun",
+      "definition": "the coldest season of the year",
+      "synonyms": [
+        "wintertime",
+        "cold season"
+      ],
+      "de": "der Winter"
+    },
+    "north": {
+      "lemma": "North",
+      "pos": "proper noun",
+      "definition": "part of the name North America",
+      "synonyms": [],
+      "de": "Nord-"
+    },
+    "american": {
+      "lemma": "American",
+      "pos": "adjective",
+      "definition": "from or in America (\"North American\" = of North America)",
+      "synonyms": [
+        "of America",
+        "New World"
+      ],
+      "de": "amerikanisch (\"North American\" = nordamerikanisch)"
+    },
+    "forests": {
+      "lemma": "forest",
+      "pos": "noun",
+      "definition": "a large area densely covered with trees or, under water, with kelp",
+      "synonyms": [
+        "woods",
+        "woodland",
+        "stand"
+      ],
+      "de": "der Wald"
+    },
+    "range": {
+      "lemma": "range",
+      "pos": "verb",
+      "definition": "to live over a certain area",
+      "synonyms": [
+        "extend",
+        "spread",
+        "roam"
+      ],
+      "de": "verbreitet sein, vorkommen"
+    },
+    "alaska": {
+      "lemma": "Alaska",
+      "pos": "proper noun",
+      "definition": "a large US state in the far northwest of North America",
+      "synonyms": [],
+      "de": "Alaska"
+    },
+    "northern": {
+      "lemma": "northern",
+      "pos": "adjective",
+      "definition": "in or of the north",
+      "synonyms": [
+        "north",
+        "northerly",
+        "boreal"
+      ],
+      "de": "nördlich, Nord-"
+    },
+    "canada": {
+      "lemma": "Canada",
+      "pos": "proper noun",
+      "definition": "a large country north of the United States",
+      "synonyms": [],
+      "de": "Kanada"
+    },
+    "live": {
+      "lemma": "live",
+      "pos": "verb",
+      "definition": "to have a home in a certain place",
+      "synonyms": [
+        "dwell",
+        "reside",
+        "inhabit"
+      ],
+      "de": "leben"
+    },
+    "mostly": {
+      "lemma": "mostly",
+      "pos": "adverb",
+      "definition": "mainly; most of the time",
+      "synonyms": [
+        "mainly",
+        "largely",
+        "chiefly"
+      ],
+      "de": "hauptsächlich, meist"
+    },
+    "farther": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "at a greater distance (farther = more far)",
+      "synonyms": [
+        "further",
+        "more distant"
+      ],
+      "de": "weiter"
+    },
+    "south": {
+      "lemma": "south",
+      "pos": "adverb",
+      "definition": "toward the south (\"farther south\")",
+      "synonyms": [
+        "southward",
+        "to the south"
+      ],
+      "de": "südlich"
+    },
+    "species": {
+      "lemma": "species",
+      "pos": "noun",
+      "definition": "a group of plants or animals of the same kind",
+      "synonyms": [
+        "kind",
+        "type",
+        "variety"
+      ],
+      "de": "die Art, die Spezies"
+    },
+    "breed": {
+      "lemma": "breed",
+      "pos": "verb",
+      "definition": "to mate and produce young",
+      "synonyms": [
+        "reproduce",
+        "mate",
+        "spawn"
+      ],
+      "de": "sich fortpflanzen, laichen"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "happening near the beginning of a period or development",
+      "synonyms": [
+        "first",
+        "initial",
+        "pioneering"
+      ],
+      "de": "früh"
+    },
+    "spring": {
+      "lemma": "spring",
+      "pos": "noun",
+      "definition": "the season between winter and summer",
+      "synonyms": [
+        "springtime",
+        "vernal season"
+      ],
+      "de": "der Frühling"
+    },
+    "laying": {
+      "lemma": "lay",
+      "pos": "verb",
+      "definition": "to produce eggs",
+      "synonyms": [
+        "depositing",
+        "producing",
+        "spawning"
+      ],
+      "de": "(Eier) legen"
+    },
+    "eggs": {
+      "lemma": "egg",
+      "pos": "noun",
+      "definition": "the round object from which a young animal hatches",
+      "synonyms": [
+        "ova",
+        "spawn"
+      ],
+      "de": "das Ei"
+    },
+    "temporary": {
+      "lemma": "temporary",
+      "pos": "adjective",
+      "definition": "lasting only for a limited time",
+      "synonyms": [
+        "short-lived",
+        "seasonal",
+        "transient"
+      ],
+      "de": "vorübergehend, temporär"
+    },
+    "woodland": {
+      "lemma": "woodland",
+      "pos": "noun",
+      "definition": "land covered with trees",
+      "synonyms": [
+        "forest",
+        "woods",
+        "grove"
+      ],
+      "de": "der Wald"
+    },
+    "ponds": {
+      "lemma": "pond",
+      "pos": "noun",
+      "definition": "a small area of still water",
+      "synonyms": [
+        "pools",
+        "tarns",
+        "waterholes"
+      ],
+      "de": "der Teich, der Tümpel"
+    },
+    "survive": {
+      "lemma": "survive",
+      "pos": "verb",
+      "definition": "to continue to live, especially in difficult conditions",
+      "synonyms": [
+        "persist",
+        "endure",
+        "live on"
+      ],
+      "de": "überleben"
+    },
+    "freezing": {
+      "lemma": "freezing",
+      "pos": "noun",
+      "definition": "the process of turning into ice",
+      "synonyms": [
+        "icing",
+        "solidification",
+        "frost"
+      ],
+      "de": "das Gefrieren"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "definition": "parts out of every hundred",
+      "synonyms": [
+        "per cent",
+        "percentage"
+      ],
+      "de": "das Prozent"
+    },
+    "body": {
+      "lemma": "body",
+      "pos": "noun",
+      "definition": "the whole physical structure of an animal",
+      "synonyms": [
+        "physique",
+        "frame",
+        "form"
+      ],
+      "de": "der Körper"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid in seas, rivers and living bodies",
+      "synonyms": [
+        "H2O",
+        "liquid",
+        "fluid"
+      ],
+      "de": "das Wasser"
+    },
+    "ice": {
+      "lemma": "ice",
+      "pos": "noun",
+      "definition": "water frozen into a solid",
+      "synonyms": [
+        "frozen water",
+        "frost"
+      ],
+      "de": "das Eis"
+    },
+    "forms": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come into being",
+      "synonyms": [
+        "develops",
+        "appears",
+        "builds up"
+      ],
+      "de": "sich bilden"
+    },
+    "frog": {
+      "lemma": "frog",
+      "pos": "noun",
+      "definition": "a small animal with smooth skin and long legs for jumping",
+      "synonyms": [
+        "amphibian",
+        "anuran"
+      ],
+      "de": "der Frosch"
+    },
+    "liver": {
+      "lemma": "liver",
+      "pos": "noun",
+      "definition": "a large organ that cleans the blood and helps digestion",
+      "synonyms": [
+        "hepatic organ"
+      ],
+      "de": "die Leber"
+    },
+    "floods": {
+      "lemma": "flood",
+      "pos": "verb",
+      "definition": "to fill with a large amount of something",
+      "synonyms": [
+        "fills",
+        "swamps",
+        "saturates"
+      ],
+      "de": "überfluten"
+    },
+    "blood": {
+      "lemma": "blood",
+      "pos": "noun",
+      "definition": "the red liquid that flows through the body",
+      "synonyms": [
+        "bloodstream"
+      ],
+      "de": "das Blut"
+    },
+    "glucose": {
+      "lemma": "glucose",
+      "pos": "noun",
+      "definition": "a simple sugar that living things use for energy",
+      "synonyms": [
+        "blood sugar",
+        "dextrose",
+        "sugar"
+      ],
+      "de": "die Glukose, der Traubenzucker"
+    },
+    "protects": {
+      "lemma": "protect",
+      "pos": "verb",
+      "definition": "to keep from harm",
+      "synonyms": [
+        "guards",
+        "shields",
+        "defends"
+      ],
+      "de": "schützen"
+    },
+    "cells": {
+      "lemma": "cell",
+      "pos": "noun",
+      "definition": "the smallest living unit of a plant or animal",
+      "synonyms": [
+        "units",
+        "cellules"
+      ],
+      "de": "die Zelle"
+    },
+    "damage": {
+      "lemma": "damage",
+      "pos": "noun",
+      "definition": "physical harm that makes something less healthy or whole",
+      "synonyms": [
+        "harm",
+        "injury",
+        "destruction"
+      ],
+      "de": "der Schaden, die Schädigung"
+    },
+    "treefrog": {
+      "lemma": "treefrog",
+      "pos": "noun",
+      "definition": "a small frog that climbs trees",
+      "synonyms": [
+        "tree frog",
+        "hylid"
+      ],
+      "de": "der Laubfrosch"
+    },
+    "relies": {
+      "lemma": "rely",
+      "pos": "verb",
+      "definition": "to depend on",
+      "synonyms": [
+        "depends",
+        "counts",
+        "draws"
+      ],
+      "de": "sich verlassen auf, angewiesen sein"
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "adverb",
+      "definition": "mostly; more than anything else",
+      "synonyms": [
+        "mostly",
+        "chiefly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "glycerol": {
+      "lemma": "glycerol",
+      "pos": "noun",
+      "definition": "a sweet, syrupy substance that can act as antifreeze in cells",
+      "synonyms": [
+        "glycerin",
+        "glycerine"
+      ],
+      "de": "das Glycerin"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative; in place of that",
+      "synonyms": [
+        "rather",
+        "alternatively",
+        "in its place"
+      ],
+      "de": "stattdessen"
+    },
+    "herpetologist": {
+      "lemma": "herpetologist",
+      "pos": "noun",
+      "definition": "a scientist who studies reptiles and amphibians",
+      "synonyms": [
+        "amphibian expert",
+        "reptile scientist"
+      ],
+      "de": "der Herpetologe"
+    },
+    "dana": {
+      "lemma": "Dana",
+      "pos": "proper noun",
+      "definition": "first name of Dana Orrick, a herpetologist in the notes",
+      "synonyms": [],
+      "de": "Dana"
+    },
+    "orrick": {
+      "lemma": "Orrick",
+      "pos": "proper noun",
+      "definition": "family name of Dana Orrick, a herpetologist in the notes",
+      "synonyms": [],
+      "de": "Orrick"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discovered",
+        "learned",
+        "determined"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "heart": {
+      "lemma": "heart",
+      "pos": "noun",
+      "definition": "the organ that pumps blood through the body",
+      "synonyms": [
+        "cardiac organ"
+      ],
+      "de": "das Herz"
+    },
+    "stops": {
+      "lemma": "stop",
+      "pos": "verb",
+      "definition": "to no longer move or work",
+      "synonyms": [
+        "ceases",
+        "halts",
+        "quits"
+      ],
+      "de": "aufhören, stehen bleiben"
+    },
+    "beating": {
+      "lemma": "beat",
+      "pos": "verb",
+      "definition": "(of a heart) to pump with a regular rhythm",
+      "synonyms": [
+        "pumping",
+        "pulsing",
+        "throbbing"
+      ],
+      "de": "schlagen"
+    },
+    "frozen": {
+      "lemma": "frozen",
+      "pos": "adjective",
+      "definition": "turned to ice because of cold",
+      "synonyms": [
+        "iced",
+        "solidified",
+        "frosted"
+      ],
+      "de": "gefroren"
+    },
+    "starts": {
+      "lemma": "start",
+      "pos": "verb",
+      "definition": "to begin",
+      "synonyms": [
+        "begins",
+        "resumes",
+        "commences"
+      ],
+      "de": "anfangen"
+    },
+    "hours": {
+      "lemma": "hour",
+      "pos": "noun",
+      "definition": "a period of sixty minutes; in the plural, a part of the day",
+      "synonyms": [
+        "period",
+        "time"
+      ],
+      "de": "die Stunde"
+    },
+    "thawing": {
+      "lemma": "thaw",
+      "pos": "verb",
+      "definition": "to become unfrozen",
+      "synonyms": [
+        "melting",
+        "defrosting",
+        "warming"
+      ],
+      "de": "auftauen"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "written down",
+        "made",
+        "jotted down"
+      ],
+      "de": "(Notizen) machen, anfertigen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "short pieces of writing that help you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "emphasize": {
+      "lemma": "emphasize",
+      "pos": "verb",
+      "definition": "to give special importance to something",
+      "synonyms": [
+        "stress",
+        "highlight",
+        "underline"
+      ],
+      "de": "betonen, hervorheben"
+    },
+    "similarity": {
+      "lemma": "similarity",
+      "pos": "noun",
+      "definition": "a way in which things are alike",
+      "synonyms": [
+        "likeness",
+        "resemblance",
+        "parallel"
+      ],
+      "de": "die Ähnlichkeit, die Gemeinsamkeit"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand (shows a contrast)",
+      "synonyms": [
+        "while",
+        "although",
+        "but"
+      ],
+      "de": "während, wohingegen"
+    },
+    "released": {
+      "lemma": "release",
+      "pos": "verb",
+      "definition": "to let a substance out",
+      "synonyms": [
+        "discharged",
+        "emitted",
+        "freed"
+      ],
+      "de": "freisetzen"
+    },
+    "lay": {
+      "lemma": "lay",
+      "pos": "verb",
+      "definition": "to produce eggs",
+      "synonyms": [
+        "deposit",
+        "produce",
+        "spawn"
+      ],
+      "de": "(Eier) legen"
+    },
+    "extends": {
+      "lemma": "extend",
+      "pos": "verb",
+      "definition": "to reach or stretch over an area",
+      "synonyms": [
+        "stretches",
+        "reaches",
+        "spreads"
+      ],
+      "de": "sich erstrecken"
+    },
+    "freeze": {
+      "lemma": "freeze",
+      "pos": "verb",
+      "definition": "to turn into ice because of cold",
+      "synonyms": [
+        "ice over",
+        "solidify",
+        "turn to ice"
+      ],
+      "de": "gefrieren"
+    },
+    "restarts": {
+      "lemma": "restart",
+      "pos": "verb",
+      "definition": "to start again",
+      "synonyms": [
+        "resumes",
+        "starts again",
+        "revives"
+      ],
+      "de": "wieder anspringen"
+    }
+  }
+}

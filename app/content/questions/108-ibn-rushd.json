@@ -1,0 +1,329 @@
+{
+  "id": "q-ibn-rushd",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "The philosopher Ibn Rushd, known in Latin as Averroes, devoted much of his career to explaining the thought of Aristotle. Writing in Arabic in twelfth-century al-Andalus, ______ were later translated into Latin and Hebrew and studied in European universities."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "the commentaries that Ibn Rushd composed on Aristotle",
+    "B": "Ibn Rushd composing commentaries on Aristotle, which",
+    "C": "Ibn Rushd composed commentaries on Aristotle that",
+    "D": "Ibn Rushd's commentaries on Aristotle"
+  },
+  "answer": "C",
+  "explanation": "The opening phrase \"Writing in Arabic in twelfth-century al-Andalus\" must be followed directly by the person who was writing: Ibn Rushd. C does that, gives the main clause a finite verb (\"composed\"), and \"that were later translated\" can only describe the commentaries (a person would take \"who\", not \"that\").",
+  "why": {
+    "A": "Dangling modifier. It says the commentaries were writing in Arabic.",
+    "B": "No main verb. \"Composing\" is not a finite verb, so the sentence has no main clause.",
+    "D": "Dangling modifier hidden by a possessive. The subject is \"commentaries\", not Ibn Rushd, so the commentaries are the ones writing."
+  },
+  "glossary": {
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Wahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part of something",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey"
+      ],
+      "de": "entsprechen, sich halten an"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule of how something is done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "generally accepted as normal or correct",
+      "synonyms": [
+        "accepted",
+        "established",
+        "conventional"
+      ],
+      "de": "Standard-, allgemein anerkannt"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "das Englisch"
+    },
+    "writing": {
+      "lemma": "write",
+      "pos": "verb",
+      "definition": "to put words on paper or screen",
+      "synonyms": [
+        "pen",
+        "compose",
+        "set down"
+      ],
+      "de": "schreiben"
+    },
+    "known": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "to be generally understood or recognized",
+      "synonyms": [
+        "recognized",
+        "established",
+        "acknowledged"
+      ],
+      "de": "bekannt sein"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "after some time",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "then"
+      ],
+      "de": "später"
+    },
+    "philosopher": {
+      "lemma": "philosopher",
+      "pos": "noun",
+      "definition": "a person who studies basic questions about knowledge, reality and ethics",
+      "synonyms": [
+        "thinker",
+        "sage",
+        "theorist"
+      ],
+      "de": "der Philosoph"
+    },
+    "ibn": {
+      "lemma": "Ibn",
+      "pos": "proper noun",
+      "definition": "part of the Arabic name Ibn Rushd ('ibn' means 'son of')",
+      "synonyms": [],
+      "de": "Ibn (Teil des Namens: 'Sohn des')"
+    },
+    "rushd": {
+      "lemma": "Rushd",
+      "pos": "proper noun",
+      "definition": "part of the name of Ibn Rushd (1126–1198), a philosopher of al-Andalus",
+      "synonyms": [],
+      "de": "Rushd (Teil des Namens Ibn Rushd)"
+    },
+    "latin": {
+      "lemma": "Latin",
+      "pos": "proper noun",
+      "definition": "the language of ancient Rome, used by European scholars for centuries",
+      "synonyms": [],
+      "de": "das Latein"
+    },
+    "averroes": {
+      "lemma": "Averroes",
+      "pos": "proper noun",
+      "definition": "the Latin name of the philosopher Ibn Rushd",
+      "synonyms": [],
+      "de": "Averroes"
+    },
+    "devoted": {
+      "lemma": "devote",
+      "pos": "verb",
+      "definition": "to give over entirely to a purpose",
+      "synonyms": [
+        "dedicate",
+        "give",
+        "assign"
+      ],
+      "de": "widmen"
+    },
+    "career": {
+      "lemma": "career",
+      "pos": "noun",
+      "definition": "the work a person does over their life",
+      "synonyms": [
+        "working life",
+        "profession",
+        "life's work"
+      ],
+      "de": "die Laufbahn, die Karriere"
+    },
+    "explaining": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to make something clear",
+      "synonyms": [
+        "clarify",
+        "interpret",
+        "expound"
+      ],
+      "de": "erklären"
+    },
+    "thought": {
+      "lemma": "thought",
+      "pos": "noun",
+      "definition": "the ideas of a particular thinker",
+      "synonyms": [
+        "ideas",
+        "philosophy",
+        "teaching"
+      ],
+      "de": "das Denken, die Lehre"
+    },
+    "aristotle": {
+      "lemma": "Aristotle",
+      "pos": "proper noun",
+      "definition": "an ancient Greek philosopher (384–322 BCE)",
+      "synonyms": [],
+      "de": "Aristoteles"
+    },
+    "arabic": {
+      "lemma": "Arabic",
+      "pos": "proper noun",
+      "definition": "the Arabic language",
+      "synonyms": [],
+      "de": "das Arabisch"
+    },
+    "twelfth-century": {
+      "lemma": "twelfth-century",
+      "pos": "adjective",
+      "definition": "of the years 1101 to 1200",
+      "synonyms": [
+        "medieval",
+        "1100s"
+      ],
+      "de": "des zwölften Jahrhunderts"
+    },
+    "al-andalus": {
+      "lemma": "al-Andalus",
+      "pos": "proper noun",
+      "definition": "the parts of Spain and Portugal under Muslim rule in the Middle Ages",
+      "synonyms": [],
+      "de": "al-Andalus (das maurische Spanien)"
+    },
+    "translated": {
+      "lemma": "translate",
+      "pos": "verb",
+      "definition": "to put words into another language",
+      "synonyms": [
+        "render",
+        "convert",
+        "interpret"
+      ],
+      "de": "übersetzen"
+    },
+    "hebrew": {
+      "lemma": "Hebrew",
+      "pos": "proper noun",
+      "definition": "the Hebrew language",
+      "synonyms": [],
+      "de": "das Hebräisch"
+    },
+    "studied": {
+      "lemma": "study",
+      "pos": "verb",
+      "definition": "to read and examine closely in order to learn",
+      "synonyms": [
+        "read",
+        "examine",
+        "learn"
+      ],
+      "de": "studieren"
+    },
+    "european": {
+      "lemma": "European",
+      "pos": "adjective",
+      "definition": "from or in Europe",
+      "synonyms": [
+        "Continental",
+        "Western"
+      ],
+      "de": "europäisch"
+    },
+    "universities": {
+      "lemma": "university",
+      "pos": "noun",
+      "definition": "a place of higher education",
+      "synonyms": [
+        "college",
+        "academy",
+        "school"
+      ],
+      "de": "die Universität"
+    },
+    "commentaries": {
+      "lemma": "commentary",
+      "pos": "noun",
+      "definition": "a book that explains another text in detail",
+      "synonyms": [
+        "exposition",
+        "interpretation",
+        "gloss"
+      ],
+      "de": "der Kommentar"
+    },
+    "composed": {
+      "lemma": "compose",
+      "pos": "verb",
+      "definition": "to write a work",
+      "synonyms": [
+        "write",
+        "author",
+        "create"
+      ],
+      "de": "verfassen"
+    },
+    "composing": {
+      "lemma": "compose",
+      "pos": "verb",
+      "definition": "to write a work",
+      "synonyms": [
+        "write",
+        "author",
+        "create"
+      ],
+      "de": "verfassen"
+    }
+  }
+}

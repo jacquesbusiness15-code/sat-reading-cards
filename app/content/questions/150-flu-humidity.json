@@ -1,0 +1,908 @@
+{
+  "id": "q-flu-humidity",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "blocks": [
+    {
+      "text": "In temperate regions, influenza peaks each winter. One explanation is behavioral: in cold weather people crowd together indoors, where the virus passes easily from person to person. Epidemiologist Lars Brekke argues that the main driver is instead the low absolute humidity of winter air (the small total amount of water vapor it holds), which, according to laboratory studies, allows the virus to survive longer in airborne droplets."
+    }
+  ],
+  "question": "Which finding, if true, would most directly weaken Brekke's argument?",
+  "choices": {
+    "A": "Laboratory tests show that influenza virus also remains infectious for longer on hard surfaces, such as door handles, when the surrounding air is dry.",
+    "B": "In one temperate city, influenza transmission among children fell sharply during winter school holidays, though indoor humidity stayed as low as during term.",
+    "C": "Surveys indicate that people in temperate regions spend considerably more of their waking hours indoors in winter than they do in summer.",
+    "D": "Winters with unusually low absolute humidity brought earlier and higher influenza peaks in the same cities, even when temperatures were similar."
+  },
+  "answer": "B",
+  "explanation": "Brekke says low humidity, not crowding, mainly drives winter flu. B keeps the air just as dry and removes only the crowding (school closes), and transmission drops sharply, which suggests that contact, not humidity, was doing most of the work.",
+  "why": {
+    "A": "Supports Brekke: it adds another way dry air helps the virus.",
+    "C": "Consistent with both views. It confirms that people are indoors more in winter, but humidity is also low then, so it cannot tell the explanations apart.",
+    "D": "Supports Brekke rather than weakening him: with temperature held similar, drier winters brought earlier, higher flu seasons."
+  },
+  "glossary": {
+    "temperate": {
+      "lemma": "temperate",
+      "pos": "adjective",
+      "definition": "having a mild climate with distinct warm and cold seasons",
+      "synonyms": [
+        "mild",
+        "moderate"
+      ],
+      "de": "gemäßigt"
+    },
+    "regions": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "an area of the world",
+      "synonyms": [
+        "area",
+        "zone",
+        "territory"
+      ],
+      "de": "die Region, das Gebiet"
+    },
+    "influenza": {
+      "lemma": "influenza",
+      "pos": "noun",
+      "definition": "a contagious viral disease of the airways, the flu",
+      "synonyms": [
+        "flu",
+        "grippe"
+      ],
+      "de": "die Grippe, die Influenza"
+    },
+    "peaks": {
+      "lemma": "peak",
+      "pos": "verb",
+      "definition": "to reach its highest point",
+      "synonyms": [
+        "tops out",
+        "culminates",
+        "crests"
+      ],
+      "de": "seinen Höhepunkt erreichen"
+    },
+    "winter": {
+      "lemma": "winter",
+      "pos": "noun",
+      "definition": "the coldest season of the year",
+      "synonyms": [
+        "wintertime",
+        "cold season"
+      ],
+      "de": "der Winter"
+    },
+    "explanation": {
+      "lemma": "explanation",
+      "pos": "noun",
+      "definition": "a reason or account that makes something clear",
+      "synonyms": [
+        "account",
+        "reason",
+        "interpretation"
+      ],
+      "de": "die Erklärung"
+    },
+    "behavioral": {
+      "lemma": "behavioral",
+      "pos": "adjective",
+      "definition": "relating to how people behave",
+      "synonyms": [
+        "conduct-based",
+        "social",
+        "habitual"
+      ],
+      "de": "verhaltensbedingt, Verhaltens-"
+    },
+    "cold": {
+      "lemma": "cold",
+      "pos": "noun",
+      "definition": "low temperature; cold weather",
+      "synonyms": [
+        "chill",
+        "frost",
+        "coldness"
+      ],
+      "de": "die Kälte"
+    },
+    "weather": {
+      "lemma": "weather",
+      "pos": "noun",
+      "definition": "conditions of the air such as heat, cold, wind and rain",
+      "synonyms": [
+        "climate",
+        "conditions",
+        "elements"
+      ],
+      "de": "das Wetter"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "definition": "persons; human beings",
+      "synonyms": [
+        "persons",
+        "inhabitants",
+        "population"
+      ],
+      "de": "die Menschen, die Leute"
+    },
+    "crowd": {
+      "lemma": "crowd",
+      "pos": "verb",
+      "definition": "to come together closely in a space",
+      "synonyms": [
+        "cluster",
+        "huddle",
+        "pack"
+      ],
+      "de": "sich drängen"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "definition": "into one group or place; close to one another",
+      "synonyms": [
+        "closely",
+        "side by side",
+        "jointly"
+      ],
+      "de": "zusammen, dicht beieinander"
+    },
+    "indoors": {
+      "lemma": "indoors",
+      "pos": "adverb",
+      "definition": "inside a building",
+      "synonyms": [
+        "inside",
+        "under a roof",
+        "within doors"
+      ],
+      "de": "drinnen"
+    },
+    "virus": {
+      "lemma": "virus",
+      "pos": "noun",
+      "definition": "a tiny agent that causes disease and multiplies only inside living cells",
+      "synonyms": [
+        "pathogen",
+        "germ",
+        "bug"
+      ],
+      "de": "das Virus"
+    },
+    "passes": {
+      "lemma": "pass",
+      "pos": "verb",
+      "definition": "to spread from one person to another",
+      "synonyms": [
+        "spreads",
+        "transfers",
+        "travels"
+      ],
+      "de": "übertragen werden, übergehen"
+    },
+    "easily": {
+      "lemma": "easily",
+      "pos": "adverb",
+      "definition": "without difficulty",
+      "synonyms": [
+        "readily",
+        "simply",
+        "effortlessly"
+      ],
+      "de": "leicht, mühelos"
+    },
+    "person": {
+      "lemma": "person",
+      "pos": "noun",
+      "definition": "a human being; an individual",
+      "synonyms": [
+        "individual",
+        "human",
+        "someone"
+      ],
+      "de": "die Person, der Mensch"
+    },
+    "epidemiologist": {
+      "lemma": "epidemiologist",
+      "pos": "noun",
+      "definition": "a scientist who studies the causes and patterns of disease in populations",
+      "synonyms": [
+        "public health researcher",
+        "disease researcher"
+      ],
+      "de": "der Epidemiologe, die Epidemiologin"
+    },
+    "lars": {
+      "lemma": "Lars",
+      "pos": "proper noun",
+      "definition": "first name of Lars Brekke, an epidemiologist in the text",
+      "synonyms": [],
+      "de": "Lars (Vorname)"
+    },
+    "brekke": {
+      "lemma": "Brekke",
+      "pos": "proper noun",
+      "definition": "surname of Lars Brekke, an epidemiologist in the text",
+      "synonyms": [],
+      "de": "Brekke (Nachname)"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "driver": {
+      "lemma": "driver",
+      "pos": "noun",
+      "definition": "the main cause that makes something happen",
+      "synonyms": [
+        "cause",
+        "force",
+        "factor"
+      ],
+      "de": "der Treiber, die Hauptursache"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative; in place of that",
+      "synonyms": [
+        "rather",
+        "alternatively",
+        "in its place"
+      ],
+      "de": "stattdessen"
+    },
+    "low": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "small in amount or level",
+      "synonyms": [
+        "small",
+        "modest",
+        "minimal"
+      ],
+      "de": "niedrig"
+    },
+    "absolute": {
+      "lemma": "absolute",
+      "pos": "adjective",
+      "definition": "measured as a total amount, not in relation to anything else",
+      "synonyms": [
+        "total",
+        "actual",
+        "overall"
+      ],
+      "de": "absolut"
+    },
+    "humidity": {
+      "lemma": "humidity",
+      "pos": "noun",
+      "definition": "the amount of water vapor in the air",
+      "synonyms": [
+        "moisture",
+        "dampness",
+        "humidness"
+      ],
+      "de": "die Luftfeuchtigkeit"
+    },
+    "air": {
+      "lemma": "air",
+      "pos": "noun",
+      "definition": "the mixture of gases around the earth that we breathe",
+      "synonyms": [
+        "atmosphere"
+      ],
+      "de": "die Luft"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "modest"
+      ],
+      "de": "klein"
+    },
+    "total": {
+      "lemma": "total",
+      "pos": "noun",
+      "definition": "'in total': counting everything together",
+      "synonyms": [
+        "sum",
+        "whole",
+        "aggregate"
+      ],
+      "de": "die Gesamtzahl ('insgesamt')"
+    },
+    "amount": {
+      "lemma": "amount",
+      "pos": "noun",
+      "definition": "how much there is of something",
+      "synonyms": [
+        "quantity",
+        "volume",
+        "measure"
+      ],
+      "de": "die Menge"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid in seas, rivers and living bodies",
+      "synonyms": [
+        "H2O",
+        "liquid",
+        "fluid"
+      ],
+      "de": "das Wasser"
+    },
+    "vapor": {
+      "lemma": "vapor",
+      "pos": "noun",
+      "definition": "a gas formed from a liquid, such as water",
+      "synonyms": [
+        "steam",
+        "gas",
+        "mist"
+      ],
+      "de": "der Dampf"
+    },
+    "holds": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to believe or claim that something is true",
+      "synonyms": [
+        "maintains",
+        "believes",
+        "contends"
+      ],
+      "de": "vertreten, der Meinung sein"
+    },
+    "according": {
+      "lemma": "according",
+      "pos": "preposition",
+      "definition": "'according to': as stated by",
+      "synonyms": [
+        "as reported by",
+        "in the view of",
+        "per"
+      ],
+      "de": "laut, gemäß"
+    },
+    "laboratory": {
+      "lemma": "laboratory",
+      "pos": "noun",
+      "definition": "a room or building for scientific experiments",
+      "synonyms": [
+        "lab",
+        "research facility"
+      ],
+      "de": "das Labor"
+    },
+    "studies": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a piece of research",
+      "synonyms": [
+        "research",
+        "investigation",
+        "inquiry"
+      ],
+      "de": "die Studie"
+    },
+    "allows": {
+      "lemma": "allow",
+      "pos": "verb",
+      "definition": "to let something happen",
+      "synonyms": [
+        "lets",
+        "permits",
+        "enables"
+      ],
+      "de": "zulassen, erlauben"
+    },
+    "survive": {
+      "lemma": "survive",
+      "pos": "verb",
+      "definition": "to continue to live, especially in difficult conditions",
+      "synonyms": [
+        "persist",
+        "endure",
+        "live on"
+      ],
+      "de": "überleben"
+    },
+    "longer": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a great amount of time (longer = for more time)",
+      "synonyms": [
+        "more lastingly"
+      ],
+      "de": "lange (länger)"
+    },
+    "airborne": {
+      "lemma": "airborne",
+      "pos": "adjective",
+      "definition": "carried through the air",
+      "synonyms": [
+        "in the air",
+        "floating",
+        "wind-borne"
+      ],
+      "de": "in der Luft befindlich, über die Luft verbreitet"
+    },
+    "droplets": {
+      "lemma": "droplet",
+      "pos": "noun",
+      "definition": "a very small drop of liquid",
+      "synonyms": [
+        "drop",
+        "bead",
+        "particle"
+      ],
+      "de": "das Tröpfchen"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "discovery",
+        "result",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "definition": "in accordance with fact; correct",
+      "synonyms": [
+        "accurate",
+        "correct",
+        "factual"
+      ],
+      "de": "wahr, zutreffend"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "in a clear, immediate way, without anything in between",
+      "synonyms": [
+        "straightforwardly",
+        "immediately",
+        "plainly"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "weaken": {
+      "lemma": "weaken",
+      "pos": "verb",
+      "definition": "to make something less strong or convincing",
+      "synonyms": [
+        "undermine",
+        "diminish",
+        "impair"
+      ],
+      "de": "schwächen, entkräften"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim and the reasons given for believing it",
+      "synonyms": [
+        "case",
+        "claim",
+        "reasoning",
+        "thesis"
+      ],
+      "de": "das Argument, die These"
+    },
+    "tests": {
+      "lemma": "test",
+      "pos": "noun",
+      "definition": "an experiment to find out something",
+      "synonyms": [
+        "experiment",
+        "trial",
+        "assay"
+      ],
+      "de": "der Test, der Versuch"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to have a visible sign or feature",
+      "synonyms": [
+        "display",
+        "exhibit",
+        "reveal"
+      ],
+      "de": "zeigen, aufweisen"
+    },
+    "remains": {
+      "lemma": "remain",
+      "pos": "verb",
+      "definition": "to continue to be",
+      "synonyms": [
+        "stays",
+        "continues to be",
+        "is still"
+      ],
+      "de": "bleiben"
+    },
+    "infectious": {
+      "lemma": "infectious",
+      "pos": "adjective",
+      "definition": "able to cause infection",
+      "synonyms": [
+        "contagious",
+        "virulent",
+        "transmissible"
+      ],
+      "de": "ansteckend, infektiös"
+    },
+    "hard": {
+      "lemma": "hard",
+      "pos": "adjective",
+      "definition": "firm and solid; not soft",
+      "synonyms": [
+        "solid",
+        "firm",
+        "rigid"
+      ],
+      "de": "hart"
+    },
+    "surfaces": {
+      "lemma": "surface",
+      "pos": "noun",
+      "definition": "the outside or top layer of something",
+      "synonyms": [
+        "exterior",
+        "face",
+        "outside"
+      ],
+      "de": "die Oberfläche"
+    },
+    "door": {
+      "lemma": "door",
+      "pos": "noun",
+      "definition": "a hinged panel that opens and closes the entrance to a room",
+      "synonyms": [
+        "entrance",
+        "doorway",
+        "gate"
+      ],
+      "de": "die Tür"
+    },
+    "handles": {
+      "lemma": "handle",
+      "pos": "noun",
+      "definition": "the part of an object held by the hand",
+      "synonyms": [
+        "knob",
+        "grip",
+        "lever"
+      ],
+      "de": "der Griff, die Klinke"
+    },
+    "surrounding": {
+      "lemma": "surrounding",
+      "pos": "adjective",
+      "definition": "all around a place",
+      "synonyms": [
+        "nearby",
+        "neighboring",
+        "adjacent"
+      ],
+      "de": "umliegend, umgebend"
+    },
+    "dry": {
+      "lemma": "dry",
+      "pos": "adjective",
+      "definition": "without water or moisture",
+      "synonyms": [
+        "arid",
+        "parched",
+        "dehydrated"
+      ],
+      "de": "trocken"
+    },
+    "city": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large town",
+      "synonyms": [
+        "town",
+        "metropolis",
+        "municipality"
+      ],
+      "de": "die Stadt"
+    },
+    "transmission": {
+      "lemma": "transmission",
+      "pos": "noun",
+      "definition": "the passing of a disease from one person to another",
+      "synonyms": [
+        "spread",
+        "passing",
+        "contagion"
+      ],
+      "de": "die Übertragung"
+    },
+    "children": {
+      "lemma": "child",
+      "pos": "noun",
+      "definition": "a young human being below the age of full development",
+      "synonyms": [
+        "kid",
+        "youngster",
+        "minor"
+      ],
+      "de": "das Kind"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become lower in amount",
+      "synonyms": [
+        "dropped",
+        "declined",
+        "decreased"
+      ],
+      "de": "fielen, sanken"
+    },
+    "sharply": {
+      "lemma": "sharply",
+      "pos": "adverb",
+      "definition": "suddenly and by a large amount",
+      "synonyms": [
+        "steeply",
+        "dramatically",
+        "abruptly"
+      ],
+      "de": "stark, steil"
+    },
+    "school": {
+      "lemma": "school",
+      "pos": "noun",
+      "definition": "a place where children are taught; used before a noun ('school holidays')",
+      "synonyms": [
+        "schoolhouse",
+        "academy"
+      ],
+      "de": "die Schule, Schul-"
+    },
+    "holidays": {
+      "lemma": "holiday",
+      "pos": "noun",
+      "definition": "a period when school is closed",
+      "synonyms": [
+        "vacation",
+        "break",
+        "recess"
+      ],
+      "de": "die Ferien"
+    },
+    "indoor": {
+      "lemma": "indoor",
+      "pos": "adjective",
+      "definition": "inside a building",
+      "synonyms": [
+        "inside",
+        "interior",
+        "internal"
+      ],
+      "de": "Innen-, in Innenräumen"
+    },
+    "stayed": {
+      "lemma": "stay",
+      "pos": "verb",
+      "definition": "to remain in the same place or state",
+      "synonyms": [
+        "remained",
+        "kept",
+        "continued"
+      ],
+      "de": "bleiben"
+    },
+    "term": {
+      "lemma": "term",
+      "pos": "noun",
+      "definition": "a fixed period in office; 'term limits' cap how many a person may serve",
+      "synonyms": [
+        "tenure",
+        "period",
+        "stint"
+      ],
+      "de": "die Amtszeit"
+    },
+    "surveys": {
+      "lemma": "survey",
+      "pos": "noun",
+      "definition": "a set of questions asked of many people to collect information",
+      "synonyms": [
+        "poll",
+        "questionnaire",
+        "study"
+      ],
+      "de": "die Umfrage"
+    },
+    "indicate": {
+      "lemma": "indicate",
+      "pos": "verb",
+      "definition": "to show or point out",
+      "synonyms": [
+        "show",
+        "suggest",
+        "signal",
+        "reveal"
+      ],
+      "de": "zeigen, hinweisen auf"
+    },
+    "spend": {
+      "lemma": "spend",
+      "pos": "verb",
+      "definition": "to pass time in a certain place or way",
+      "synonyms": [
+        "pass",
+        "devote",
+        "use"
+      ],
+      "de": "verbringen"
+    },
+    "considerably": {
+      "lemma": "considerably",
+      "pos": "adverb",
+      "definition": "by a large amount",
+      "synonyms": [
+        "significantly",
+        "substantially",
+        "much"
+      ],
+      "de": "erheblich, beträchtlich"
+    },
+    "waking": {
+      "lemma": "waking",
+      "pos": "adjective",
+      "definition": "spent awake",
+      "synonyms": [
+        "awake",
+        "conscious"
+      ],
+      "de": "wach"
+    },
+    "hours": {
+      "lemma": "hour",
+      "pos": "noun",
+      "definition": "a period of sixty minutes; in the plural, a part of the day",
+      "synonyms": [
+        "period",
+        "time"
+      ],
+      "de": "die Stunde"
+    },
+    "summer": {
+      "lemma": "summer",
+      "pos": "noun",
+      "definition": "the warmest season of the year",
+      "synonyms": [
+        "summertime",
+        "midyear"
+      ],
+      "de": "der Sommer"
+    },
+    "winters": {
+      "lemma": "winter",
+      "pos": "noun",
+      "definition": "the coldest season of the year",
+      "synonyms": [
+        "wintertimes",
+        "cold seasons"
+      ],
+      "de": "der Winter"
+    },
+    "unusually": {
+      "lemma": "unusually",
+      "pos": "adverb",
+      "definition": "to a greater degree than is common",
+      "synonyms": [
+        "exceptionally",
+        "remarkably",
+        "uncommonly"
+      ],
+      "de": "ungewöhnlich"
+    },
+    "brought": {
+      "lemma": "bring",
+      "pos": "verb",
+      "definition": "to cause to happen or come",
+      "synonyms": [
+        "produced",
+        "saw",
+        "yielded"
+      ],
+      "de": "brachte"
+    },
+    "earlier": {
+      "lemma": "earlier",
+      "pos": "adjective",
+      "definition": "happening before something else",
+      "synonyms": [
+        "previous",
+        "prior",
+        "former"
+      ],
+      "de": "früher"
+    },
+    "higher": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater in amount or strength",
+      "synonyms": [
+        "greater",
+        "stronger",
+        "increased"
+      ],
+      "de": "höher"
+    },
+    "cities": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large and important town",
+      "synonyms": [
+        "town",
+        "metropolis",
+        "municipality"
+      ],
+      "de": "die Stadt"
+    },
+    "temperatures": {
+      "lemma": "temperature",
+      "pos": "noun",
+      "definition": "how hot or cold something is",
+      "synonyms": [
+        "heat levels",
+        "warmth",
+        "degrees"
+      ],
+      "de": "die Temperatur"
+    },
+    "similar": {
+      "lemma": "similar",
+      "pos": "adjective",
+      "definition": "almost the same but not exactly",
+      "synonyms": [
+        "alike",
+        "comparable",
+        "close"
+      ],
+      "de": "ähnlich"
+    }
+  }
+}

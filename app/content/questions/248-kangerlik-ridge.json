@@ -1,0 +1,786 @@
+{
+  "id": "q-kangerlik-ridge",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "Warm Atlantic water reaching Greenland's fjords has driven most of the island's tidewater glaciers (glaciers that end in the sea, shedding icebergs from a calving front) into retreat over the past two decades, though rarely at a steady pace. Kangerlik Glacier is an extreme case. From 2009 to 2018, while unpinned neighbors lost several kilometers, its front, braced against a submarine ridge of sediment that kept the warmest water away, advanced and withdrew by a few hundred meters each season without any net change in position. Once the front slipped off the ridge in 2019, glaciologist Signe Haldorsen notes, it withdrew nearly four kilometers in two summers, to roughly the point that models omitting the ridge assign it today. For a decade, she argues, the ridge had ______ the front's retreat."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "arrested",
+    "B": "mitigated",
+    "C": "reversed",
+    "D": "precipitated"
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "Two details decide it. During the decade the front moved back and forth \"without any net change in position,\" so its retreat did not merely slow; it stopped. And after it slipped off the ridge it ended up \"roughly\" where models without the ridge put it, so the ridge produced no lasting reduction in the retreat, only a halt. To arrest a process is to bring it to a stop, which is what the ridge did for those ten years.",
+  "why": {
+    "B": "The strongest trap: next to neighbors that \"lost several kilometers,\" Kangerlik's decade looks like a milder retreat. But to mitigate is to make something less severe while it continues, and the front showed no net retreat at all; then it caught up to the position models give without the ridge, so the retreat was not lessened in the end.",
+    "C": "The front did advance at times, by a few hundred meters each season, but it withdrew by as much, with no net change. Nothing was turned back: it simply held its position until it slipped off the ridge.",
+    "D": "The rapid withdrawal came after the front \"slipped off the ridge,\" so losing the ridge set it off. While the ridge held, the front stayed put, the opposite of hastening its retreat."
+  },
+  "glossary": {
+    "greenland": {
+      "lemma": "Greenland",
+      "pos": "proper noun",
+      "definition": "a very large island in the North Atlantic, mostly covered in ice",
+      "synonyms": [],
+      "de": "Grönland"
+    },
+    "glaciers": {
+      "lemma": "glacier",
+      "pos": "noun",
+      "definition": "a huge, slowly moving mass of ice",
+      "synonyms": [
+        "ice sheets",
+        "ice fields",
+        "ice masses"
+      ],
+      "de": "der Gletscher"
+    },
+    "sea": {
+      "lemma": "sea",
+      "pos": "noun",
+      "definition": "the salt water that covers most of the earth",
+      "synonyms": [
+        "ocean",
+        "the deep"
+      ],
+      "de": "das Meer, die See"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid in seas, rivers and living bodies",
+      "synonyms": [
+        "H2O",
+        "liquid",
+        "fluid"
+      ],
+      "de": "das Wasser"
+    },
+    "glacier": {
+      "lemma": "glacier",
+      "pos": "noun",
+      "definition": "a large, slowly moving mass of ice on land",
+      "synonyms": [
+        "ice river",
+        "ice stream",
+        "ice mass"
+      ],
+      "de": "der Gletscher"
+    },
+    "glaciologist": {
+      "lemma": "glaciologist",
+      "pos": "noun",
+      "definition": "a scientist who studies glaciers and ice",
+      "synonyms": [
+        "ice scientist",
+        "glacier expert"
+      ],
+      "de": "der Glaziologe"
+    },
+    "hundred": {
+      "lemma": "hundred",
+      "pos": "number",
+      "definition": "the number 100",
+      "synonyms": [
+        "one hundred",
+        "century"
+      ],
+      "de": "hundert"
+    },
+    "meters": {
+      "lemma": "meter",
+      "pos": "noun",
+      "definition": "a unit of length equal to 100 centimeters",
+      "synonyms": [
+        "metre",
+        "m"
+      ],
+      "de": "der Meter"
+    },
+    "position": {
+      "lemma": "position",
+      "pos": "noun",
+      "definition": "the place where something is",
+      "synonyms": [
+        "location",
+        "place",
+        "spot"
+      ],
+      "de": "die Position, die Stellung"
+    },
+    "sediment": {
+      "lemma": "sediment",
+      "pos": "noun",
+      "definition": "sand, mud and other material that settles at the bottom of water",
+      "synonyms": [
+        "deposit",
+        "silt",
+        "sludge"
+      ],
+      "de": "das Sediment"
+    },
+    "decade": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "decennium"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost; not quite",
+      "synonyms": [
+        "almost",
+        "practically",
+        "virtually"
+      ],
+      "de": "fast, beinahe"
+    },
+    "kilometers": {
+      "lemma": "kilometer",
+      "pos": "noun",
+      "definition": "a unit of distance equal to 1,000 meters",
+      "synonyms": [
+        "km"
+      ],
+      "de": "der Kilometer"
+    },
+    "summers": {
+      "lemma": "summer",
+      "pos": "noun",
+      "definition": "the warmest season of the year",
+      "synonyms": [
+        "summertimes",
+        "hot seasons"
+      ],
+      "de": "der Sommer"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "approximately",
+      "synonyms": [
+        "about",
+        "approximately",
+        "around"
+      ],
+      "de": "ungefähr, etwa"
+    },
+    "models": {
+      "lemma": "model",
+      "pos": "noun",
+      "definition": "a simplified description, often mathematical, used to explain or predict something",
+      "synonyms": [
+        "simulation",
+        "framework",
+        "representation"
+      ],
+      "de": "das Modell"
+    },
+    "today": {
+      "lemma": "today",
+      "pos": "adverb",
+      "definition": "in the present time",
+      "synonyms": [
+        "nowadays",
+        "now",
+        "currently"
+      ],
+      "de": "heute"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate in meaning",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "präzise, genau"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language that has a meaning",
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words that express one idea",
+      "synonyms": [
+        "expression",
+        "wording",
+        "term"
+      ],
+      "de": "die Wendung, der Ausdruck"
+    },
+    "tidewater": {
+      "lemma": "tidewater",
+      "pos": "adjective",
+      "definition": "(of a glacier) ending in the sea",
+      "synonyms": [
+        "marine-terminating",
+        "sea-ending",
+        "coastal"
+      ],
+      "de": "in das Meer mündend (Gezeiten-)"
+    },
+    "end": {
+      "lemma": "end",
+      "pos": "verb",
+      "definition": "to finish or stop at a certain place",
+      "synonyms": [
+        "terminate",
+        "finish",
+        "stop"
+      ],
+      "de": "enden"
+    },
+    "icebergs": {
+      "lemma": "iceberg",
+      "pos": "noun",
+      "definition": "a large mass of ice floating in the sea, broken off a glacier",
+      "synonyms": [
+        "floes",
+        "ice masses"
+      ],
+      "de": "der Eisberg"
+    },
+    "calving": {
+      "lemma": "calving",
+      "pos": "noun",
+      "definition": "the breaking off of ice chunks from the end of a glacier; \"calving front\" is the edge where this happens",
+      "synonyms": [
+        "breaking off",
+        "splitting",
+        "shedding"
+      ],
+      "de": "das Kalben (Abbrechen von Eis)"
+    },
+    "front": {
+      "lemma": "front",
+      "pos": "noun",
+      "definition": "the forward edge of a glacier",
+      "synonyms": [
+        "edge",
+        "margin",
+        "terminus"
+      ],
+      "de": "die Front, der Rand"
+    },
+    "kangerlik": {
+      "lemma": "Kangerlik",
+      "pos": "proper noun",
+      "definition": "an invented glacier in Greenland named in the text",
+      "synonyms": [],
+      "de": "Kangerlik (Gletscher)"
+    },
+    "signe": {
+      "lemma": "Signe",
+      "pos": "proper noun",
+      "definition": "first name of Signe Haldorsen, a glaciologist in the text",
+      "synonyms": [],
+      "de": "Signe (Vorname)"
+    },
+    "haldorsen": {
+      "lemma": "Haldorsen",
+      "pos": "proper noun",
+      "definition": "Signe Haldorsen, a glaciologist in the text",
+      "synonyms": [],
+      "de": "Haldorsen (Nachname)"
+    },
+    "submarine": {
+      "lemma": "submarine",
+      "pos": "adjective",
+      "definition": "under the surface of the sea",
+      "synonyms": [
+        "undersea",
+        "underwater",
+        "subsea"
+      ],
+      "de": "unterseeisch, Unterwasser-"
+    },
+    "ridge": {
+      "lemma": "ridge",
+      "pos": "noun",
+      "definition": "a long, narrow raised strip of ground, here on the sea floor",
+      "synonyms": [
+        "crest",
+        "rise",
+        "bank"
+      ],
+      "de": "der Rücken, die Schwelle"
+    },
+    "warmest": {
+      "lemma": "warm",
+      "pos": "adjective",
+      "definition": "having the highest temperature",
+      "synonyms": [
+        "hottest",
+        "mildest"
+      ],
+      "de": "am wärmsten"
+    },
+    "lost": {
+      "lemma": "lose",
+      "pos": "verb",
+      "definition": "to no longer have",
+      "synonyms": [
+        "gave up",
+        "parted with",
+        "forfeited"
+      ],
+      "de": "verlieren"
+    },
+    "retreat": {
+      "lemma": "retreat",
+      "pos": "noun",
+      "definition": "the movement of a glacier's edge back inland",
+      "synonyms": [
+        "recession",
+        "withdrawal",
+        "pullback"
+      ],
+      "de": "der Rückzug"
+    },
+    "arrested": {
+      "lemma": "arrest",
+      "pos": "verb",
+      "definition": "to stop the progress of something",
+      "synonyms": [
+        "halted",
+        "stopped",
+        "stalled"
+      ],
+      "de": "aufhalten, zum Stillstand bringen"
+    },
+    "mitigated": {
+      "lemma": "mitigate",
+      "pos": "verb",
+      "definition": "to make something less severe",
+      "synonyms": [
+        "lessened",
+        "eased",
+        "reduced"
+      ],
+      "de": "abmildern, lindern"
+    },
+    "precipitated": {
+      "lemma": "precipitate",
+      "pos": "verb",
+      "definition": "to cause something to happen suddenly or sooner",
+      "synonyms": [
+        "triggered",
+        "hastened",
+        "sparked"
+      ],
+      "de": "auslösen, beschleunigen"
+    },
+    "atlantic": {
+      "lemma": "Atlantic",
+      "pos": "adjective",
+      "definition": "from the Atlantic Ocean",
+      "synonyms": [
+        "oceanic",
+        "North Atlantic"
+      ],
+      "de": "atlantisch"
+    },
+    "reaching": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "arriving at a place",
+      "synonyms": [
+        "arriving at",
+        "getting to",
+        "entering"
+      ],
+      "de": "erreichen"
+    },
+    "fjords": {
+      "lemma": "fjord",
+      "pos": "noun",
+      "definition": "a long, narrow inlet of the sea between steep cliffs",
+      "synonyms": [
+        "inlets",
+        "sounds",
+        "firths"
+      ],
+      "de": "der Fjord"
+    },
+    "driven": {
+      "lemma": "drive",
+      "pos": "verb",
+      "definition": "to force into a certain state",
+      "synonyms": [
+        "forced",
+        "pushed",
+        "propelled"
+      ],
+      "de": "treiben"
+    },
+    "island": {
+      "lemma": "island",
+      "pos": "noun",
+      "definition": "a piece of land surrounded by water",
+      "synonyms": [
+        "isle",
+        "landmass"
+      ],
+      "de": "die Insel"
+    },
+    "shedding": {
+      "lemma": "shed",
+      "pos": "verb",
+      "definition": "letting fall or breaking off",
+      "synonyms": [
+        "dropping",
+        "casting off",
+        "releasing"
+      ],
+      "de": "abwerfen, abstoßen"
+    },
+    "rarely": {
+      "lemma": "rarely",
+      "pos": "adverb",
+      "definition": "not often",
+      "synonyms": [
+        "seldom",
+        "infrequently",
+        "hardly ever"
+      ],
+      "de": "selten"
+    },
+    "steady": {
+      "lemma": "steady",
+      "pos": "adjective",
+      "definition": "even and regular",
+      "synonyms": [
+        "even",
+        "constant",
+        "regular"
+      ],
+      "de": "gleichmäßig"
+    },
+    "pace": {
+      "lemma": "pace",
+      "pos": "noun",
+      "definition": "the speed at which something happens",
+      "synonyms": [
+        "speed",
+        "rate",
+        "tempo"
+      ],
+      "de": "das Tempo"
+    },
+    "extreme": {
+      "lemma": "extreme",
+      "pos": "adjective",
+      "definition": "far beyond the usual",
+      "synonyms": [
+        "exceptional",
+        "outlying",
+        "unusual"
+      ],
+      "de": "extrem"
+    },
+    "case": {
+      "lemma": "case",
+      "pos": "noun",
+      "definition": "an example of something",
+      "synonyms": [
+        "instance",
+        "example",
+        "specimen"
+      ],
+      "de": "der Fall"
+    },
+    "unpinned": {
+      "lemma": "unpinned",
+      "pos": "adjective",
+      "definition": "not held in place",
+      "synonyms": [
+        "unanchored",
+        "free",
+        "unbraced"
+      ],
+      "de": "nicht verankert"
+    },
+    "neighbors": {
+      "lemma": "neighbor",
+      "pos": "noun",
+      "definition": "something located next to another, here nearby glaciers",
+      "synonyms": [
+        "neighboring glaciers",
+        "adjacent ones"
+      ],
+      "de": "der Nachbar"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "adjective",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a number of",
+        "various",
+        "some"
+      ],
+      "de": "mehrere"
+    },
+    "braced": {
+      "lemma": "brace",
+      "pos": "verb",
+      "definition": "pressed firmly against something for support",
+      "synonyms": [
+        "propped",
+        "supported",
+        "steadied"
+      ],
+      "de": "abgestützt"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to make something stay in a certain place",
+      "synonyms": [
+        "held",
+        "kept back",
+        "prevented"
+      ],
+      "de": "halten"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "definition": "at a distance",
+      "synonyms": [
+        "off",
+        "at bay",
+        "clear"
+      ],
+      "de": "weg, fern"
+    },
+    "advanced": {
+      "lemma": "advance",
+      "pos": "verb",
+      "definition": "moved forward",
+      "synonyms": [
+        "moved forward",
+        "progressed",
+        "pushed out"
+      ],
+      "de": "vorrücken"
+    },
+    "withdrew": {
+      "lemma": "withdraw",
+      "pos": "verb",
+      "definition": "moved back",
+      "synonyms": [
+        "retreated",
+        "pulled back",
+        "receded"
+      ],
+      "de": "sich zurückziehen"
+    },
+    "season": {
+      "lemma": "season",
+      "pos": "noun",
+      "definition": "one of the parts of the year, such as summer or winter",
+      "synonyms": [
+        "period",
+        "time of year"
+      ],
+      "de": "die Jahreszeit"
+    },
+    "net": {
+      "lemma": "net",
+      "pos": "adjective",
+      "definition": "remaining after gains and losses are added up",
+      "synonyms": [
+        "overall",
+        "final",
+        "resulting"
+      ],
+      "de": "netto, insgesamt"
+    },
+    "change": {
+      "lemma": "change",
+      "pos": "noun",
+      "definition": "a difference from before",
+      "synonyms": [
+        "shift",
+        "alteration",
+        "variation"
+      ],
+      "de": "die Veränderung"
+    },
+    "slipped": {
+      "lemma": "slip",
+      "pos": "verb",
+      "definition": "slid off a surface",
+      "synonyms": [
+        "slid",
+        "moved off",
+        "came loose"
+      ],
+      "de": "abrutschen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to point out",
+      "synonyms": [
+        "observes",
+        "remarks",
+        "points out"
+      ],
+      "de": "feststellen, bemerken"
+    },
+    "point": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "a particular place",
+      "synonyms": [
+        "spot",
+        "location",
+        "position"
+      ],
+      "de": "der Punkt, die Stelle"
+    },
+    "assign": {
+      "lemma": "assign",
+      "pos": "verb",
+      "definition": "to give or attribute, here a calculated position",
+      "synonyms": [
+        "give",
+        "attribute",
+        "allot"
+      ],
+      "de": "zuweisen"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons for a view",
+      "synonyms": [
+        "contends",
+        "maintains",
+        "claims"
+      ],
+      "de": "argumentieren"
+    },
+    "reversed": {
+      "lemma": "reverse",
+      "pos": "verb",
+      "definition": "to turn something back in the opposite direction",
+      "synonyms": [
+        "turned back",
+        "undid",
+        "inverted"
+      ],
+      "de": "umkehren"
+    },
+    "warm": {
+      "lemma": "warm",
+      "pos": "adjective",
+      "definition": "fairly hot; warmer than the ice it touches",
+      "synonyms": [
+        "mild",
+        "heated",
+        "tepid"
+      ],
+      "de": "warm"
+    },
+    "omitting": {
+      "lemma": "omit",
+      "pos": "verb",
+      "definition": "leaving out",
+      "synonyms": [
+        "leaving out",
+        "excluding",
+        "dropping"
+      ],
+      "de": "weglassen"
+    },
+    "past": {
+      "lemma": "past",
+      "pos": "adjective",
+      "definition": "just gone by",
+      "synonyms": [
+        "last",
+        "recent",
+        "preceding"
+      ],
+      "de": "vergangen"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten-year periods"
+      ],
+      "de": "das Jahrzehnt"
+    }
+  }
+}

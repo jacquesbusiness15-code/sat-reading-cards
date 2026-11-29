@@ -1,0 +1,562 @@
+{
+  "id": "q-isaiah-scroll",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "The Great Isaiah Scroll, found in a cave near Qumran in 1947, was copied roughly a thousand years earlier than the oldest previously known Hebrew manuscripts of the book of Isaiah, and its text differs from theirs in many hundreds of places. To scholars who had assumed that a millennium of copying by hand would have badly corrupted the text, that number at first seemed to confirm their fears. ______ most of the differences involve spelling and rarely change the meaning of a passage, suggesting that the book was transmitted with remarkable care."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Even so,",
+    "B": "Indeed,",
+    "C": "Specifically,",
+    "D": "As a result,"
+  },
+  "answer": "A",
+  "explanation": "The sentence before the blank says the large number of differences seemed to confirm fears of a badly corrupted text. The last sentence undercuts that: the differences are mostly spelling, rarely change meaning, and point to careful transmission. \"Even so\" grants the large number while turning to what counts against the feared conclusion.",
+  "why": {
+    "B": "The quick-read trap. \"Indeed\" would extend the fears of corruption, but the last sentence says the text was transmitted \"with remarkable care\".",
+    "C": "\"Specifically\" would introduce details of the previous claim, but these details refute the feared corruption rather than spell it out.",
+    "D": "\"As a result\" implies that the scholars' fears caused the differences to be minor, which makes no sense."
+  },
+  "glossary": {
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Wahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part of something",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "following reasonably from what came before",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that links one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "der Übergang, das Bindewort"
+    },
+    "earlier": {
+      "lemma": "earlier",
+      "pos": "adverb",
+      "definition": "at a time before something else",
+      "synonyms": [
+        "before",
+        "sooner",
+        "previously"
+      ],
+      "de": "früher"
+    },
+    "hand": {
+      "lemma": "hand",
+      "pos": "noun",
+      "definition": "'by hand' = with a pen, not a machine",
+      "synonyms": [
+        "manually",
+        "handwritten",
+        "with a pen"
+      ],
+      "de": "die Hand (von Hand)"
+    },
+    "known": {
+      "lemma": "known",
+      "pos": "adjective",
+      "definition": "recognized; whose existence is known",
+      "synonyms": [
+        "recognized",
+        "identified",
+        "familiar"
+      ],
+      "de": "bekannt"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "approximately",
+      "synonyms": [
+        "approximately",
+        "about",
+        "around"
+      ],
+      "de": "ungefähr, etwa"
+    },
+    "copied": {
+      "lemma": "copy",
+      "pos": "verb",
+      "definition": "to write out again exactly",
+      "synonyms": [
+        "transcribe",
+        "reproduce",
+        "duplicate"
+      ],
+      "de": "abschreiben, kopieren"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to come across something",
+      "synonyms": [
+        "discover",
+        "come upon",
+        "uncover"
+      ],
+      "de": "finden"
+    },
+    "hebrew": {
+      "lemma": "Hebrew",
+      "pos": "proper noun",
+      "definition": "the Hebrew language",
+      "synonyms": [],
+      "de": "das Hebräisch"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "definition": "large; part of the name 'Great Isaiah Scroll'",
+      "synonyms": [
+        "large",
+        "big",
+        "major"
+      ],
+      "de": "groß"
+    },
+    "isaiah": {
+      "lemma": "Isaiah",
+      "pos": "proper noun",
+      "definition": "a Hebrew prophet; the book of the Bible named after him",
+      "synonyms": [],
+      "de": "Jesaja"
+    },
+    "scroll": {
+      "lemma": "scroll",
+      "pos": "noun",
+      "definition": "a long roll of writing material",
+      "synonyms": [
+        "roll",
+        "manuscript",
+        "document"
+      ],
+      "de": "die Schriftrolle"
+    },
+    "cave": {
+      "lemma": "cave",
+      "pos": "noun",
+      "definition": "a natural hollow in a hill or cliff",
+      "synonyms": [
+        "cavern",
+        "grotto",
+        "hollow"
+      ],
+      "de": "die Höhle"
+    },
+    "qumran": {
+      "lemma": "Qumran",
+      "pos": "proper noun",
+      "definition": "an archaeological site near the Dead Sea",
+      "synonyms": [],
+      "de": "Qumran"
+    },
+    "thousand": {
+      "lemma": "thousand",
+      "pos": "number",
+      "definition": "the number 1,000",
+      "synonyms": [
+        "1,000",
+        "ten hundred",
+        "millennium"
+      ],
+      "de": "tausend"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelvemonth",
+        "annum",
+        "season"
+      ],
+      "de": "das Jahr"
+    },
+    "oldest": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "having existed a long time (oldest = more than any other)",
+      "synonyms": [
+        "earliest",
+        "most ancient",
+        "first"
+      ],
+      "de": "ältest"
+    },
+    "previously": {
+      "lemma": "previously",
+      "pos": "adverb",
+      "definition": "before; earlier",
+      "synonyms": [
+        "formerly",
+        "before",
+        "earlier"
+      ],
+      "de": "zuvor, bisher"
+    },
+    "manuscripts": {
+      "lemma": "manuscript",
+      "pos": "noun",
+      "definition": "a book or document written by hand",
+      "synonyms": [
+        "codex",
+        "handwritten copy",
+        "document"
+      ],
+      "de": "die Handschrift"
+    },
+    "book": {
+      "lemma": "book",
+      "pos": "noun",
+      "definition": "a written work; one of the parts of the Bible",
+      "synonyms": [
+        "volume",
+        "text",
+        "work"
+      ],
+      "de": "das Buch"
+    },
+    "scholars": {
+      "lemma": "scholar",
+      "pos": "noun",
+      "definition": "a person who studies a subject in depth",
+      "synonyms": [
+        "academic",
+        "expert",
+        "researcher"
+      ],
+      "de": "der Gelehrte, die Wissenschaftlerin"
+    },
+    "copying": {
+      "lemma": "copying",
+      "pos": "noun",
+      "definition": "the act of writing out again exactly",
+      "synonyms": [
+        "transcription",
+        "duplication",
+        "reproduction"
+      ],
+      "de": "das Abschreiben"
+    },
+    "spelling": {
+      "lemma": "spelling",
+      "pos": "noun",
+      "definition": "the way words are written with letters",
+      "synonyms": [
+        "orthography",
+        "lettering",
+        "writing"
+      ],
+      "de": "die Schreibweise"
+    },
+    "indeed": {
+      "lemma": "indeed",
+      "pos": "adverb",
+      "definition": "used to confirm and strengthen a statement",
+      "synonyms": [
+        "in fact",
+        "truly",
+        "certainly"
+      ],
+      "de": "in der Tat, tatsächlich"
+    },
+    "assumed": {
+      "lemma": "assume",
+      "pos": "verb",
+      "definition": "to believe without proof",
+      "synonyms": [
+        "suppose",
+        "presume",
+        "take for granted"
+      ],
+      "de": "annehmen"
+    },
+    "millennium": {
+      "lemma": "millennium",
+      "pos": "noun",
+      "definition": "a period of a thousand years",
+      "synonyms": [
+        "thousand years",
+        "millenary"
+      ],
+      "de": "das Jahrtausend"
+    },
+    "badly": {
+      "lemma": "badly",
+      "pos": "adverb",
+      "definition": "severely; to a serious degree",
+      "synonyms": [
+        "severely",
+        "seriously",
+        "gravely"
+      ],
+      "de": "schwer, stark"
+    },
+    "corrupted": {
+      "lemma": "corrupt",
+      "pos": "verb",
+      "definition": "to introduce errors into a text",
+      "synonyms": [
+        "distort",
+        "garble",
+        "damage"
+      ],
+      "de": "verfälschen, entstellen"
+    },
+    "number": {
+      "lemma": "number",
+      "pos": "noun",
+      "definition": "an amount counted",
+      "synonyms": [
+        "count",
+        "total",
+        "quantity"
+      ],
+      "de": "die Anzahl, die Zahl"
+    },
+    "seemed": {
+      "lemma": "seem",
+      "pos": "verb",
+      "definition": "to appear to be",
+      "synonyms": [
+        "appear",
+        "look",
+        "come across as"
+      ],
+      "de": "scheinen"
+    },
+    "confirm": {
+      "lemma": "confirm",
+      "pos": "verb",
+      "definition": "to show that something is true",
+      "synonyms": [
+        "verify",
+        "bear out",
+        "support"
+      ],
+      "de": "bestätigen"
+    },
+    "fears": {
+      "lemma": "fear",
+      "pos": "noun",
+      "definition": "a worry that something bad is true or will happen",
+      "synonyms": [
+        "worry",
+        "concern",
+        "dread"
+      ],
+      "de": "die Befürchtung"
+    },
+    "differs": {
+      "lemma": "differ",
+      "pos": "verb",
+      "definition": "to be unlike",
+      "synonyms": [
+        "diverge",
+        "vary",
+        "depart"
+      ],
+      "de": "sich unterscheiden"
+    },
+    "hundreds": {
+      "lemma": "hundred",
+      "pos": "noun",
+      "definition": "the number 100; 'hundreds' = many",
+      "synonyms": [
+        "many",
+        "scores"
+      ],
+      "de": "das Hundert (Hunderte)"
+    },
+    "places": {
+      "lemma": "place",
+      "pos": "noun",
+      "definition": "a particular point in a text",
+      "synonyms": [
+        "spot",
+        "point",
+        "passage"
+      ],
+      "de": "die Stelle"
+    },
+    "involve": {
+      "lemma": "involve",
+      "pos": "verb",
+      "definition": "to have as a part",
+      "synonyms": [
+        "concern",
+        "entail",
+        "include"
+      ],
+      "de": "betreffen, beinhalten"
+    },
+    "rarely": {
+      "lemma": "rarely",
+      "pos": "adverb",
+      "definition": "not often",
+      "synonyms": [
+        "seldom",
+        "hardly ever",
+        "infrequently"
+      ],
+      "de": "selten"
+    },
+    "change": {
+      "lemma": "change",
+      "pos": "verb",
+      "definition": "to make different",
+      "synonyms": [
+        "alter",
+        "modify",
+        "affect"
+      ],
+      "de": "ändern, verändern"
+    },
+    "meaning": {
+      "lemma": "meaning",
+      "pos": "noun",
+      "definition": "what something expresses",
+      "synonyms": [
+        "sense",
+        "significance",
+        "content"
+      ],
+      "de": "die Bedeutung"
+    },
+    "passage": {
+      "lemma": "passage",
+      "pos": "noun",
+      "definition": "a short section of a text",
+      "synonyms": [
+        "section",
+        "verse",
+        "excerpt"
+      ],
+      "de": "die Stelle, der Abschnitt"
+    },
+    "suggesting": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to indicate that something is probably true",
+      "synonyms": [
+        "indicating",
+        "implying",
+        "pointing to"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "transmitted": {
+      "lemma": "transmit",
+      "pos": "verb",
+      "definition": "to pass on from one generation or copy to the next",
+      "synonyms": [
+        "pass on",
+        "hand down",
+        "convey"
+      ],
+      "de": "überliefern"
+    },
+    "remarkable": {
+      "lemma": "remarkable",
+      "pos": "adjective",
+      "definition": "unusual and worth noticing",
+      "synonyms": [
+        "notable",
+        "striking",
+        "extraordinary"
+      ],
+      "de": "bemerkenswert"
+    },
+    "care": {
+      "lemma": "care",
+      "pos": "noun",
+      "definition": "close attention to avoid mistakes",
+      "synonyms": [
+        "attention",
+        "caution",
+        "precision"
+      ],
+      "de": "die Sorgfalt"
+    },
+    "specifically": {
+      "lemma": "specifically",
+      "pos": "adverb",
+      "definition": "to give a more exact detail",
+      "synonyms": [
+        "in particular",
+        "namely",
+        "precisely"
+      ],
+      "de": "genauer gesagt, insbesondere"
+    },
+    "result": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "'as a result' = because of this",
+      "synonyms": [
+        "consequence",
+        "outcome",
+        "effect"
+      ],
+      "de": "die Folge (infolgedessen)"
+    },
+    "differences": {
+      "lemma": "difference",
+      "pos": "noun",
+      "definition": "a way in which two things are not the same",
+      "synonyms": [
+        "variation",
+        "discrepancy",
+        "divergence"
+      ],
+      "de": "der Unterschied, die Abweichung"
+    }
+  }
+}

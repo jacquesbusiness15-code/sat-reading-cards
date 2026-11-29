@@ -1,0 +1,1053 @@
+{
+  "id": "q-amamiya-strike",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "blocks": [
+    {
+      "text": "Histories of Japanese labor have often dated the beginning of organized worker protest to the founding of the country's first trade unions near the end of the nineteenth century. In June 1886, however, women who reeled silk at the Amamiya mill in Kofu stopped work after local manufacturers lengthened the working day and cut pay, and they won concessions from the mill's owners. The strikers had no union and left no written program. For historian Keiko Arai, episodes like this one indicate that the absence of formal labor organizations in a given period should not be taken as evidence that workers in that period did not act collectively."
+    }
+  ],
+  "question": "Which choice best describes the overall structure of the text?",
+  "choices": {
+    "A": "It notes a widely accepted chronology, presents a case that sits uneasily with it, and draws from such cases a lesson about how the historical record should be interpreted.",
+    "B": "It notes a widely accepted chronology, presents a case that disproves it, and then proposes an earlier starting date for organized worker protest in Japan.",
+    "C": "It presents a scholar's general claim about labor history, illustrates that claim with a single strike, and then notes a limitation of the strike as evidence.",
+    "D": "Contrasting union-led protest with protest by unorganized workers, it describes a strike of the second kind and argues that such strikes achieved more."
+  },
+  "answer": "A",
+  "explanation": "Sentence 1 gives the usual chronology (organized protest begins with the first unions late in the century). The Amamiya strike, by women with \"no union\" who still won concessions, fits that chronology awkwardly. Arai then draws a general lesson about reading the record: the absence of formal organizations is not evidence that workers did not act collectively.",
+  "why": {
+    "B": "Overstates the move. The text never says the strike disproves the chronology, and Arai offers a lesson about interpreting evidence, not a new starting date.",
+    "C": "Wrong order and function. Arai's claim comes last, not first, and \"no union and no written program\" is what makes the strike telling for her, not a limitation she concedes.",
+    "D": "Half right. The strike was by unorganized workers and won concessions, but the text never compares its results with union-led protest or claims such strikes achieved more."
+  },
+  "glossary": {
+    "histories": {
+      "lemma": "history",
+      "pos": "noun",
+      "definition": "written accounts of past events",
+      "synonyms": [
+        "accounts",
+        "chronicles",
+        "narratives"
+      ],
+      "de": "die Geschichtsdarstellung"
+    },
+    "japanese": {
+      "lemma": "Japanese",
+      "pos": "proper noun",
+      "definition": "from Japan",
+      "synonyms": [
+        "of Japan"
+      ],
+      "de": "japanisch"
+    },
+    "labor": {
+      "lemma": "labor",
+      "pos": "noun",
+      "definition": "workers as a group, and their work",
+      "synonyms": [
+        "workers",
+        "the workforce",
+        "working people"
+      ],
+      "de": "die Arbeiterschaft, die Arbeit"
+    },
+    "dated": {
+      "lemma": "date",
+      "pos": "verb",
+      "definition": "to assign a time when something began",
+      "synonyms": [
+        "placed",
+        "timed",
+        "fixed"
+      ],
+      "de": "datiert"
+    },
+    "beginning": {
+      "lemma": "beginning",
+      "pos": "noun",
+      "definition": "the point at which something starts",
+      "synonyms": [
+        "start",
+        "origin",
+        "onset"
+      ],
+      "de": "der Beginn, der Anfang"
+    },
+    "organized": {
+      "lemma": "organized",
+      "pos": "adjective",
+      "definition": "planned and carried out by a group acting together",
+      "synonyms": [
+        "coordinated",
+        "collective",
+        "structured"
+      ],
+      "de": "organisiert"
+    },
+    "worker": {
+      "lemma": "worker",
+      "pos": "noun",
+      "definition": "a person who does paid work, especially manual work",
+      "synonyms": [
+        "laborer",
+        "employee",
+        "wage earner"
+      ],
+      "de": "der Arbeiter"
+    },
+    "protest": {
+      "lemma": "protest",
+      "pos": "noun",
+      "definition": "an action showing strong objection to something",
+      "synonyms": [
+        "demonstration",
+        "resistance",
+        "dissent"
+      ],
+      "de": "der Protest"
+    },
+    "founding": {
+      "lemma": "founding",
+      "pos": "noun",
+      "definition": "the act of setting up an organization",
+      "synonyms": [
+        "establishment",
+        "creation",
+        "formation"
+      ],
+      "de": "die Gründung"
+    },
+    "country": {
+      "lemma": "country",
+      "pos": "noun",
+      "definition": "a nation with its own government",
+      "synonyms": [
+        "nation",
+        "state",
+        "land"
+      ],
+      "de": "das Land"
+    },
+    "trade": {
+      "lemma": "trade",
+      "pos": "noun",
+      "definition": "a skilled job or type of work",
+      "synonyms": [
+        "craft",
+        "occupation",
+        "industry"
+      ],
+      "de": "das Gewerbe, der Beruf"
+    },
+    "unions": {
+      "lemma": "union",
+      "pos": "noun",
+      "definition": "organizations of workers formed to protect their pay and conditions",
+      "synonyms": [
+        "labor organizations",
+        "guilds",
+        "associations"
+      ],
+      "de": "die Gewerkschaft"
+    },
+    "end": {
+      "lemma": "end",
+      "pos": "noun",
+      "definition": "the final part of a period",
+      "synonyms": [
+        "close",
+        "conclusion",
+        "finish"
+      ],
+      "de": "das Ende"
+    },
+    "nineteenth": {
+      "lemma": "nineteenth",
+      "pos": "adjective",
+      "definition": "coming after the eighteenth; here, of the years 1801 to 1900",
+      "synonyms": [
+        "19th"
+      ],
+      "de": "neunzehnte"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "era"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "june": {
+      "lemma": "June",
+      "pos": "proper noun",
+      "definition": "the sixth month of the year",
+      "synonyms": [],
+      "de": "der Juni"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a statement that contrasts with the previous one",
+      "synonyms": [
+        "nevertheless",
+        "yet",
+        "still"
+      ],
+      "de": "jedoch"
+    },
+    "women": {
+      "lemma": "woman",
+      "pos": "noun",
+      "definition": "adult female people",
+      "synonyms": [
+        "ladies",
+        "females"
+      ],
+      "de": "die Frauen"
+    },
+    "reeled": {
+      "lemma": "reel",
+      "pos": "verb",
+      "definition": "to unwind silk thread from cocoons onto a reel",
+      "synonyms": [
+        "wound",
+        "spun",
+        "unwound"
+      ],
+      "de": "haspeln, abwickeln"
+    },
+    "silk": {
+      "lemma": "silk",
+      "pos": "noun",
+      "definition": "a fine thread made by silkworms, used for cloth",
+      "synonyms": [
+        "silk thread",
+        "silk fiber"
+      ],
+      "de": "die Seide"
+    },
+    "amamiya": {
+      "lemma": "Amamiya",
+      "pos": "proper noun",
+      "definition": "a silk mill in Kofu, Japan, site of an 1886 strike",
+      "synonyms": [],
+      "de": "Amamiya, Seidenspinnerei in Kofu"
+    },
+    "mill": {
+      "lemma": "mill",
+      "pos": "noun",
+      "definition": "a factory, especially one making thread or cloth",
+      "synonyms": [
+        "factory",
+        "works",
+        "plant"
+      ],
+      "de": "die Spinnerei, die Fabrik"
+    },
+    "kofu": {
+      "lemma": "Kofu",
+      "pos": "proper noun",
+      "definition": "a city in central Japan, a center of silk production",
+      "synonyms": [],
+      "de": "Kofu, Stadt in Japan"
+    },
+    "stopped": {
+      "lemma": "stop",
+      "pos": "verb",
+      "definition": "to cease doing something",
+      "synonyms": [
+        "ceased",
+        "quit",
+        "halted"
+      ],
+      "de": "hörten auf"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "paid labor",
+      "synonyms": [
+        "labor",
+        "employment",
+        "their jobs"
+      ],
+      "de": "die Arbeit"
+    },
+    "local": {
+      "lemma": "local",
+      "pos": "adjective",
+      "definition": "belonging to a particular area",
+      "synonyms": [
+        "regional",
+        "nearby",
+        "area"
+      ],
+      "de": "örtlich, lokal"
+    },
+    "manufacturers": {
+      "lemma": "manufacturer",
+      "pos": "noun",
+      "definition": "people or companies that make goods in factories",
+      "synonyms": [
+        "producers",
+        "factory owners",
+        "makers"
+      ],
+      "de": "der Hersteller, der Fabrikant"
+    },
+    "lengthened": {
+      "lemma": "lengthen",
+      "pos": "verb",
+      "definition": "to make longer",
+      "synonyms": [
+        "extended",
+        "prolonged",
+        "stretched"
+      ],
+      "de": "verlängerten"
+    },
+    "working": {
+      "lemma": "working",
+      "pos": "adjective",
+      "definition": "spent at work",
+      "synonyms": [
+        "work",
+        "labor"
+      ],
+      "de": "Arbeits-"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "the hours of one day, here those spent at work",
+      "synonyms": [
+        "workday",
+        "shift"
+      ],
+      "de": "der Tag"
+    },
+    "cut": {
+      "lemma": "cut",
+      "pos": "verb",
+      "definition": "to reduce",
+      "synonyms": [
+        "reduced",
+        "lowered",
+        "slashed"
+      ],
+      "de": "kürzten"
+    },
+    "pay": {
+      "lemma": "pay",
+      "pos": "noun",
+      "definition": "money received for work",
+      "synonyms": [
+        "wages",
+        "earnings",
+        "salary"
+      ],
+      "de": "der Lohn"
+    },
+    "won": {
+      "lemma": "win",
+      "pos": "verb",
+      "definition": "to gain something through effort or struggle",
+      "synonyms": [
+        "gained",
+        "secured",
+        "obtained"
+      ],
+      "de": "erreichten, gewannen"
+    },
+    "concessions": {
+      "lemma": "concession",
+      "pos": "noun",
+      "definition": "something given up or granted to settle a dispute",
+      "synonyms": [
+        "compromises",
+        "allowances",
+        "grants"
+      ],
+      "de": "das Zugeständnis"
+    },
+    "owners": {
+      "lemma": "owner",
+      "pos": "noun",
+      "definition": "people who own something, here the mill",
+      "synonyms": [
+        "proprietors",
+        "employers",
+        "bosses"
+      ],
+      "de": "der Eigentümer, der Besitzer"
+    },
+    "strikers": {
+      "lemma": "striker",
+      "pos": "noun",
+      "definition": "workers who refuse to work as a protest",
+      "synonyms": [
+        "walkout participants",
+        "protesters"
+      ],
+      "de": "der Streikende"
+    },
+    "union": {
+      "lemma": "union",
+      "pos": "noun",
+      "definition": "an organization of workers formed to protect their pay and conditions",
+      "synonyms": [
+        "labor organization",
+        "association",
+        "guild"
+      ],
+      "de": "die Gewerkschaft"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to leave behind after one is gone",
+      "synonyms": [
+        "produced",
+        "bequeathed",
+        "left behind"
+      ],
+      "de": "hinterließen"
+    },
+    "written": {
+      "lemma": "written",
+      "pos": "adjective",
+      "definition": "set down in writing",
+      "synonyms": [
+        "recorded",
+        "documented",
+        "printed"
+      ],
+      "de": "schriftlich"
+    },
+    "program": {
+      "lemma": "program",
+      "pos": "noun",
+      "definition": "a set of stated aims or demands",
+      "synonyms": [
+        "platform",
+        "agenda",
+        "manifesto"
+      ],
+      "de": "das Programm"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "an expert who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "keiko": {
+      "lemma": "Keiko",
+      "pos": "proper noun",
+      "definition": "first name of the historian in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Historikerin"
+    },
+    "arai": {
+      "lemma": "Arai",
+      "pos": "proper noun",
+      "definition": "family name of the historian in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Historikerin"
+    },
+    "episodes": {
+      "lemma": "episode",
+      "pos": "noun",
+      "definition": "events forming one part of a longer history",
+      "synonyms": [
+        "incidents",
+        "events",
+        "occurrences"
+      ],
+      "de": "die Episode, das Ereignis"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "definition": "similar to",
+      "synonyms": [
+        "similar to",
+        "such as"
+      ],
+      "de": "wie"
+    },
+    "indicate": {
+      "lemma": "indicate",
+      "pos": "verb",
+      "definition": "to point to or suggest something",
+      "synonyms": [
+        "suggest",
+        "show",
+        "signal"
+      ],
+      "de": "zeigen, deuten darauf hin"
+    },
+    "absence": {
+      "lemma": "absence",
+      "pos": "noun",
+      "definition": "the state of not existing or being present",
+      "synonyms": [
+        "lack",
+        "want",
+        "nonexistence"
+      ],
+      "de": "das Fehlen"
+    },
+    "formal": {
+      "lemma": "formal",
+      "pos": "adjective",
+      "definition": "official and organized according to set rules",
+      "synonyms": [
+        "official",
+        "established",
+        "institutional"
+      ],
+      "de": "formell, offiziell"
+    },
+    "organizations": {
+      "lemma": "organization",
+      "pos": "noun",
+      "definition": "organized groups with a shared purpose",
+      "synonyms": [
+        "bodies",
+        "associations",
+        "institutions"
+      ],
+      "de": "die Organisation"
+    },
+    "given": {
+      "lemma": "given",
+      "pos": "adjective",
+      "definition": "specific; particular",
+      "synonyms": [
+        "particular",
+        "specific",
+        "certain"
+      ],
+      "de": "bestimmt, gegeben"
+    },
+    "period": {
+      "lemma": "period",
+      "pos": "noun",
+      "definition": "a length of time in history",
+      "synonyms": [
+        "era",
+        "age",
+        "time"
+      ],
+      "de": "der Zeitraum, die Periode"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to regard or interpret something in a certain way",
+      "synonyms": [
+        "regarded",
+        "interpreted",
+        "understood"
+      ],
+      "de": "aufgefasst"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts that show whether something is true",
+      "synonyms": [
+        "proof",
+        "indication",
+        "sign"
+      ],
+      "de": "der Beweis, der Beleg"
+    },
+    "workers": {
+      "lemma": "worker",
+      "pos": "noun",
+      "definition": "people who do paid work, especially manual work",
+      "synonyms": [
+        "laborers",
+        "employees",
+        "wage earners"
+      ],
+      "de": "die Arbeiter"
+    },
+    "act": {
+      "lemma": "act",
+      "pos": "verb",
+      "definition": "to do something; to take action",
+      "synonyms": [
+        "take action",
+        "behave",
+        "operate"
+      ],
+      "de": "handeln"
+    },
+    "collectively": {
+      "lemma": "collectively",
+      "pos": "adverb",
+      "definition": "as a group, together",
+      "synonyms": [
+        "jointly",
+        "together",
+        "in concert"
+      ],
+      "de": "gemeinsam, kollektiv"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers offered",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Wahl, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most fittingly; to the highest degree",
+      "synonyms": [
+        "most",
+        "most accurately"
+      ],
+      "de": "am besten"
+    },
+    "describes": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to give an account of something",
+      "synonyms": [
+        "characterizes",
+        "depicts",
+        "portrays"
+      ],
+      "de": "beschreibt"
+    },
+    "overall": {
+      "lemma": "overall",
+      "pos": "adjective",
+      "definition": "taking everything into account",
+      "synonyms": [
+        "general",
+        "whole",
+        "total"
+      ],
+      "de": "gesamt"
+    },
+    "structure": {
+      "lemma": "structure",
+      "pos": "noun",
+      "definition": "the way the parts of something are arranged",
+      "synonyms": [
+        "organization",
+        "arrangement",
+        "layout"
+      ],
+      "de": "die Struktur, der Aufbau"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a written passage",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to mention or point out",
+      "synonyms": [
+        "mentions",
+        "records",
+        "points out"
+      ],
+      "de": "stellt fest, nennt"
+    },
+    "widely": {
+      "lemma": "widely",
+      "pos": "adverb",
+      "definition": "by many people",
+      "synonyms": [
+        "broadly",
+        "generally",
+        "commonly"
+      ],
+      "de": "weithin"
+    },
+    "accepted": {
+      "lemma": "accepted",
+      "pos": "adjective",
+      "definition": "generally agreed to be correct",
+      "synonyms": [
+        "established",
+        "recognized",
+        "standard"
+      ],
+      "de": "anerkannt"
+    },
+    "chronology": {
+      "lemma": "chronology",
+      "pos": "noun",
+      "definition": "an arrangement of events in the order in which they happened",
+      "synonyms": [
+        "timeline",
+        "dating",
+        "sequence"
+      ],
+      "de": "die Chronologie, die zeitliche Einordnung"
+    },
+    "presents": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to set out or offer something for consideration",
+      "synonyms": [
+        "offers",
+        "sets out",
+        "puts forward"
+      ],
+      "de": "stellt vor, präsentiert"
+    },
+    "case": {
+      "lemma": "case",
+      "pos": "noun",
+      "definition": "an instance or example of something",
+      "synonyms": [
+        "instance",
+        "example",
+        "episode"
+      ],
+      "de": "der Fall"
+    },
+    "sits": {
+      "lemma": "sit",
+      "pos": "verb",
+      "definition": "to fit or be placed in relation to something (with \"uneasily\")",
+      "synonyms": [
+        "fits",
+        "rests",
+        "stands"
+      ],
+      "de": "steht, passt"
+    },
+    "uneasily": {
+      "lemma": "uneasily",
+      "pos": "adverb",
+      "definition": "awkwardly; not comfortably",
+      "synonyms": [
+        "awkwardly",
+        "uncomfortably",
+        "poorly"
+      ],
+      "de": "schlecht, unbequem"
+    },
+    "draws": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "to take or derive a conclusion or lesson",
+      "synonyms": [
+        "derives",
+        "extracts",
+        "takes"
+      ],
+      "de": "zieht, leitet ab"
+    },
+    "cases": {
+      "lemma": "case",
+      "pos": "noun",
+      "definition": "instances or examples of something",
+      "synonyms": [
+        "instances",
+        "examples",
+        "episodes"
+      ],
+      "de": "die Fälle"
+    },
+    "lesson": {
+      "lemma": "lesson",
+      "pos": "noun",
+      "definition": "a general point learned from experience or evidence",
+      "synonyms": [
+        "moral",
+        "insight",
+        "principle"
+      ],
+      "de": "die Lehre"
+    },
+    "historical": {
+      "lemma": "historical",
+      "pos": "adjective",
+      "definition": "relating to past events",
+      "synonyms": [
+        "past",
+        "of history"
+      ],
+      "de": "historisch"
+    },
+    "record": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "the body of evidence that survives about the past",
+      "synonyms": [
+        "evidence",
+        "documentation",
+        "archive"
+      ],
+      "de": "die Überlieferung, die Quellenlage"
+    },
+    "interpreted": {
+      "lemma": "interpret",
+      "pos": "verb",
+      "definition": "to explain the meaning of",
+      "synonyms": [
+        "read",
+        "understood",
+        "construed"
+      ],
+      "de": "interpretiert, gedeutet"
+    },
+    "disproves": {
+      "lemma": "disprove",
+      "pos": "verb",
+      "definition": "to show that something is false",
+      "synonyms": [
+        "refutes",
+        "rebuts",
+        "invalidates"
+      ],
+      "de": "widerlegt"
+    },
+    "proposes": {
+      "lemma": "propose",
+      "pos": "verb",
+      "definition": "to put forward an idea",
+      "synonyms": [
+        "suggests",
+        "puts forward",
+        "advances"
+      ],
+      "de": "schlägt vor"
+    },
+    "earlier": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "happening before another time",
+      "synonyms": [
+        "prior",
+        "previous",
+        "sooner"
+      ],
+      "de": "früher"
+    },
+    "starting": {
+      "lemma": "starting",
+      "pos": "adjective",
+      "definition": "marking the beginning",
+      "synonyms": [
+        "initial",
+        "opening",
+        "first"
+      ],
+      "de": "Anfangs-"
+    },
+    "date": {
+      "lemma": "date",
+      "pos": "noun",
+      "definition": "a particular time when something happened",
+      "synonyms": [
+        "time",
+        "point",
+        "moment"
+      ],
+      "de": "das Datum, der Zeitpunkt"
+    },
+    "japan": {
+      "lemma": "Japan",
+      "pos": "proper noun",
+      "definition": "an island country in East Asia",
+      "synonyms": [],
+      "de": "Japan"
+    },
+    "scholar": {
+      "lemma": "scholar",
+      "pos": "noun",
+      "definition": "an academic expert in a subject",
+      "synonyms": [
+        "academic",
+        "researcher",
+        "expert"
+      ],
+      "de": "der Wissenschaftler, der Gelehrte"
+    },
+    "general": {
+      "lemma": "general",
+      "pos": "adjective",
+      "definition": "applying widely, not to one case only",
+      "synonyms": [
+        "broad",
+        "sweeping",
+        "overall"
+      ],
+      "de": "allgemein"
+    },
+    "claim": {
+      "lemma": "claim",
+      "pos": "noun",
+      "definition": "a statement that something is true",
+      "synonyms": [
+        "assertion",
+        "contention",
+        "argument"
+      ],
+      "de": "die Behauptung"
+    },
+    "history": {
+      "lemma": "history",
+      "pos": "noun",
+      "definition": "the study of past events",
+      "synonyms": [
+        "the past",
+        "historical study"
+      ],
+      "de": "die Geschichte"
+    },
+    "illustrates": {
+      "lemma": "illustrate",
+      "pos": "verb",
+      "definition": "to explain or support something with an example",
+      "synonyms": [
+        "exemplifies",
+        "demonstrates",
+        "shows"
+      ],
+      "de": "veranschaulicht"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "definition": "only one",
+      "synonyms": [
+        "one",
+        "lone",
+        "solitary"
+      ],
+      "de": "einzeln"
+    },
+    "strike": {
+      "lemma": "strike",
+      "pos": "noun",
+      "definition": "a refusal by workers to work, as a protest",
+      "synonyms": [
+        "walkout",
+        "work stoppage",
+        "stoppage"
+      ],
+      "de": "der Streik"
+    },
+    "limitation": {
+      "lemma": "limitation",
+      "pos": "noun",
+      "definition": "a weakness or limit on what something can show",
+      "synonyms": [
+        "weakness",
+        "drawback",
+        "shortcoming"
+      ],
+      "de": "die Einschränkung"
+    },
+    "contrasting": {
+      "lemma": "contrast",
+      "pos": "verb",
+      "definition": "to compare in order to show differences",
+      "synonyms": [
+        "comparing",
+        "opposing",
+        "setting against"
+      ],
+      "de": "gegenüberstellend"
+    },
+    "union-led": {
+      "lemma": "union-led",
+      "pos": "adjective",
+      "definition": "organized and directed by a trade union",
+      "synonyms": [
+        "union-organized",
+        "union-run"
+      ],
+      "de": "gewerkschaftlich geführt"
+    },
+    "unorganized": {
+      "lemma": "unorganized",
+      "pos": "adjective",
+      "definition": "not belonging to a union or formal organization",
+      "synonyms": [
+        "nonunion",
+        "unaffiliated",
+        "informal"
+      ],
+      "de": "nicht organisiert"
+    },
+    "kind": {
+      "lemma": "kind",
+      "pos": "noun",
+      "definition": "a type or sort",
+      "synonyms": [
+        "type",
+        "sort",
+        "category"
+      ],
+      "de": "die Art"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to claim something and give reasons for it",
+      "synonyms": [
+        "contends",
+        "maintains",
+        "asserts"
+      ],
+      "de": "argumentiert"
+    },
+    "strikes": {
+      "lemma": "strike",
+      "pos": "noun",
+      "definition": "refusals by workers to work, as a protest",
+      "synonyms": [
+        "walkouts",
+        "work stoppages"
+      ],
+      "de": "die Streiks"
+    },
+    "achieved": {
+      "lemma": "achieve",
+      "pos": "verb",
+      "definition": "to succeed in gaining a result",
+      "synonyms": [
+        "accomplished",
+        "gained",
+        "attained"
+      ],
+      "de": "erreichten"
+    }
+  }
+}

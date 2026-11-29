@@ -1,0 +1,835 @@
+{
+  "id": "q-gender-covert-naming",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "The word for \"bridge\" is masculine in Spanish and feminine in German, and in some studies Spanish speakers have rated pictured bridges as more similar to men, German speakers as more similar to women. Such results are often cited as evidence that grammatical gender shapes how speakers conceive of objects. Psycholinguist Hanne Kjeldsen found the same pattern among native speakers of the two languages even when the instructions and materials were entirely in English. When participants also had to repeat a string of digits aloud throughout the rating task, however (a demand that keeps people from silently naming what they see), the pattern disappeared. Kjeldsen's results suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "the effect may depend on speakers' covertly putting objects into words in their own language, not on a fixed mental image.",
+    "B": "the effect may depend on the language in which a task is presented rather than on the native language of each speaker.",
+    "C": "Spanish and German assign different grammatical genders to some nouns, including the word for \"bridge.\"",
+    "D": "repeating digits probably distracted participants so much that their ratings of the pictured objects became random."
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "The pattern survived when the task was entirely in English, so it does not come from the task language; it vanished when a digit task blocked \"silently naming what they see\". Together these suggest the effect arises from speakers privately naming the objects in their native language during the task, not from a lasting way of picturing them, as A says.",
+  "why": {
+    "B": "The strongest trap: it sounds like a cautious alternative, but the pattern held \"even when the instructions and materials were entirely in English\", so task language did not drive it.",
+    "C": "The text states this as background; it does not follow from Kjeldsen's results.",
+    "D": "The text explains the digit task as a way to block silent naming; nothing shows the ratings became random, only that the gender pattern disappeared."
+  },
+  "glossary": {
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a unit of language with its own meaning",
+      "synonyms": [
+        "term",
+        "expression",
+        "name"
+      ],
+      "de": "das Wort"
+    },
+    "bridge": {
+      "lemma": "bridge",
+      "pos": "noun",
+      "definition": "a structure built over a river or road so people can cross",
+      "synonyms": [
+        "span",
+        "overpass",
+        "viaduct"
+      ],
+      "de": "die Brücke"
+    },
+    "masculine": {
+      "lemma": "masculine",
+      "pos": "adjective",
+      "definition": "in grammar, of the gender class that includes most words for males",
+      "synonyms": [
+        "male"
+      ],
+      "de": "maskulin, männlich"
+    },
+    "spanish": {
+      "lemma": "Spanish",
+      "pos": "proper noun",
+      "definition": "the language of Spain and much of Latin America",
+      "synonyms": [],
+      "de": "Spanisch"
+    },
+    "feminine": {
+      "lemma": "feminine",
+      "pos": "adjective",
+      "definition": "in grammar, of the gender class that includes most words for females",
+      "synonyms": [
+        "female"
+      ],
+      "de": "feminin, weiblich"
+    },
+    "german": {
+      "lemma": "German",
+      "pos": "proper noun",
+      "definition": "the language of Germany, Austria and parts of Switzerland",
+      "synonyms": [],
+      "de": "Deutsch"
+    },
+    "studies": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a piece of research",
+      "synonyms": [
+        "investigations",
+        "experiments",
+        "research"
+      ],
+      "de": "die Studie"
+    },
+    "speakers": {
+      "lemma": "speaker",
+      "pos": "noun",
+      "definition": "a person who speaks a certain language",
+      "synonyms": [
+        "users",
+        "talkers",
+        "native speakers"
+      ],
+      "de": "der Sprecher"
+    },
+    "rated": {
+      "lemma": "rate",
+      "pos": "verb",
+      "definition": "to judge something on a scale",
+      "synonyms": [
+        "scored",
+        "ranked",
+        "judged"
+      ],
+      "de": "bewerten, einstufen"
+    },
+    "pictured": {
+      "lemma": "pictured",
+      "pos": "adjective",
+      "definition": "shown in a picture",
+      "synonyms": [
+        "depicted",
+        "illustrated",
+        "portrayed"
+      ],
+      "de": "abgebildet"
+    },
+    "bridges": {
+      "lemma": "bridge",
+      "pos": "noun",
+      "definition": "a structure built over a river or road so people can cross",
+      "synonyms": [
+        "spans",
+        "overpasses",
+        "viaducts"
+      ],
+      "de": "die Brücke"
+    },
+    "similar": {
+      "lemma": "similar",
+      "pos": "adjective",
+      "definition": "almost the same but not exactly",
+      "synonyms": [
+        "alike",
+        "comparable",
+        "close"
+      ],
+      "de": "ähnlich"
+    },
+    "men": {
+      "lemma": "man",
+      "pos": "noun",
+      "definition": "an adult male person",
+      "synonyms": [
+        "males",
+        "gentlemen",
+        "fellows"
+      ],
+      "de": "der Mann"
+    },
+    "women": {
+      "lemma": "woman",
+      "pos": "noun",
+      "definition": "an adult female person",
+      "synonyms": [
+        "ladies",
+        "females"
+      ],
+      "de": "die Frau"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "what a study finds",
+      "synonyms": [
+        "findings",
+        "outcomes",
+        "data"
+      ],
+      "de": "das Ergebnis"
+    },
+    "cited": {
+      "lemma": "cite",
+      "pos": "verb",
+      "definition": "to mention something as proof",
+      "synonyms": [
+        "quoted",
+        "referred to",
+        "invoked"
+      ],
+      "de": "anführen, zitieren"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts that show whether something is true",
+      "synonyms": [
+        "proof",
+        "support",
+        "grounds"
+      ],
+      "de": "der Beleg, der Beweis"
+    },
+    "grammatical": {
+      "lemma": "grammatical",
+      "pos": "adjective",
+      "definition": "having to do with grammar, the rules of a language",
+      "synonyms": [
+        "syntactic",
+        "linguistic",
+        "formal"
+      ],
+      "de": "grammatisch"
+    },
+    "gender": {
+      "lemma": "gender",
+      "pos": "noun",
+      "definition": "in grammar, a class of nouns, such as masculine or feminine",
+      "synonyms": [
+        "noun class",
+        "grammatical class",
+        "category"
+      ],
+      "de": "das Genus, das grammatische Geschlecht"
+    },
+    "shapes": {
+      "lemma": "shape",
+      "pos": "verb",
+      "definition": "to have a strong influence on something",
+      "synonyms": [
+        "influences",
+        "molds",
+        "determines"
+      ],
+      "de": "prägen, formen"
+    },
+    "conceive": {
+      "lemma": "conceive",
+      "pos": "verb",
+      "definition": "to form an idea of something in the mind (\"conceive of\")",
+      "synonyms": [
+        "think",
+        "imagine",
+        "envision"
+      ],
+      "de": "sich vorstellen, auffassen"
+    },
+    "objects": {
+      "lemma": "object",
+      "pos": "noun",
+      "definition": "a thing that can be seen and touched",
+      "synonyms": [
+        "things",
+        "items",
+        "articles"
+      ],
+      "de": "der Gegenstand"
+    },
+    "psycholinguist": {
+      "lemma": "psycholinguist",
+      "pos": "noun",
+      "definition": "a scientist who studies how the mind learns, produces and understands language",
+      "synonyms": [
+        "language scientist",
+        "cognitive linguist",
+        "psychologist of language"
+      ],
+      "de": "der Psycholinguist"
+    },
+    "hanne": {
+      "lemma": "Hanne",
+      "pos": "proper noun",
+      "definition": "first name of the psycholinguist in the text",
+      "synonyms": [],
+      "de": "Hanne (Vorname)"
+    },
+    "kjeldsen": {
+      "lemma": "Kjeldsen",
+      "pos": "proper noun",
+      "definition": "family name of the psycholinguist in the text",
+      "synonyms": [],
+      "de": "Kjeldsen (Nachname)"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to learn something through study or research",
+      "synonyms": [
+        "discovered",
+        "determined",
+        "established"
+      ],
+      "de": "herausfinden"
+    },
+    "pattern": {
+      "lemma": "pattern",
+      "pos": "noun",
+      "definition": "a regular way in which something happens",
+      "synonyms": [
+        "trend",
+        "tendency",
+        "regularity"
+      ],
+      "de": "das Muster"
+    },
+    "native": {
+      "lemma": "native",
+      "pos": "adjective",
+      "definition": "learned as one's first language from birth",
+      "synonyms": [
+        "first",
+        "mother",
+        "home"
+      ],
+      "de": "Mutter- (native speaker = Muttersprachler)"
+    },
+    "languages": {
+      "lemma": "language",
+      "pos": "noun",
+      "definition": "the system of words used by a people",
+      "synonyms": [
+        "tongues",
+        "idioms"
+      ],
+      "de": "die Sprache"
+    },
+    "instructions": {
+      "lemma": "instruction",
+      "pos": "noun",
+      "definition": "words that tell someone what to do",
+      "synonyms": [
+        "directions",
+        "guidelines",
+        "orders"
+      ],
+      "de": "die Anweisung"
+    },
+    "materials": {
+      "lemma": "material",
+      "pos": "noun",
+      "definition": "things used for a task, such as pictures and forms",
+      "synonyms": [
+        "items",
+        "resources",
+        "stimuli"
+      ],
+      "de": "das Material"
+    },
+    "entirely": {
+      "lemma": "entirely",
+      "pos": "adverb",
+      "definition": "completely",
+      "synonyms": [
+        "completely",
+        "wholly",
+        "fully"
+      ],
+      "de": "vollständig, ganz"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch"
+    },
+    "participants": {
+      "lemma": "participant",
+      "pos": "noun",
+      "definition": "a person who takes part in a study",
+      "synonyms": [
+        "subjects",
+        "volunteers",
+        "respondents"
+      ],
+      "de": "der Teilnehmer"
+    },
+    "repeat": {
+      "lemma": "repeat",
+      "pos": "verb",
+      "definition": "to say something again",
+      "synonyms": [
+        "recite",
+        "reiterate",
+        "echo"
+      ],
+      "de": "wiederholen"
+    },
+    "string": {
+      "lemma": "string",
+      "pos": "noun",
+      "definition": "a series of things one after another",
+      "synonyms": [
+        "series",
+        "sequence",
+        "chain"
+      ],
+      "de": "die Folge, die Reihe"
+    },
+    "digits": {
+      "lemma": "digit",
+      "pos": "noun",
+      "definition": "any of the numbers from 0 to 9",
+      "synonyms": [
+        "numbers",
+        "numerals",
+        "figures"
+      ],
+      "de": "die Ziffer"
+    },
+    "aloud": {
+      "lemma": "aloud",
+      "pos": "adverb",
+      "definition": "in a voice that others can hear",
+      "synonyms": [
+        "out loud",
+        "audibly",
+        "vocally"
+      ],
+      "de": "laut"
+    },
+    "throughout": {
+      "lemma": "throughout",
+      "pos": "preposition",
+      "definition": "during the whole of",
+      "synonyms": [
+        "all through",
+        "during",
+        "for the duration of"
+      ],
+      "de": "während des ganzen"
+    },
+    "rating": {
+      "lemma": "rating",
+      "pos": "noun",
+      "definition": "the act of judging something on a scale",
+      "synonyms": [
+        "scoring",
+        "ranking",
+        "grading"
+      ],
+      "de": "die Bewertung"
+    },
+    "task": {
+      "lemma": "task",
+      "pos": "noun",
+      "definition": "a piece of work to be done",
+      "synonyms": [
+        "job",
+        "assignment",
+        "exercise"
+      ],
+      "de": "die Aufgabe"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to bring in a point that contrasts with what came before",
+      "synonyms": [
+        "nevertheless",
+        "yet",
+        "still"
+      ],
+      "de": "jedoch"
+    },
+    "demand": {
+      "lemma": "demand",
+      "pos": "noun",
+      "definition": "something that requires effort or attention",
+      "synonyms": [
+        "requirement",
+        "burden",
+        "load"
+      ],
+      "de": "die Anforderung"
+    },
+    "keeps": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "\"keep from\" = to prevent someone from doing something",
+      "synonyms": [
+        "stops",
+        "prevents",
+        "bars"
+      ],
+      "de": "abhalten (von)"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "definition": "human beings; persons",
+      "synonyms": [
+        "persons",
+        "individuals",
+        "humans"
+      ],
+      "de": "die Leute, die Menschen"
+    },
+    "silently": {
+      "lemma": "silently",
+      "pos": "adverb",
+      "definition": "without making any sound",
+      "synonyms": [
+        "quietly",
+        "inwardly",
+        "soundlessly"
+      ],
+      "de": "still, lautlos"
+    },
+    "naming": {
+      "lemma": "name",
+      "pos": "verb",
+      "definition": "to say the word for something",
+      "synonyms": [
+        "labeling",
+        "calling",
+        "identifying"
+      ],
+      "de": "benennen"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "definition": "to notice with the eyes",
+      "synonyms": [
+        "view",
+        "observe",
+        "perceive"
+      ],
+      "de": "sehen"
+    },
+    "disappeared": {
+      "lemma": "disappear",
+      "pos": "verb",
+      "definition": "to stop existing or being seen",
+      "synonyms": [
+        "vanished",
+        "faded",
+        "went away"
+      ],
+      "de": "verschwinden"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers to pick from",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahlmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows correct reasoning",
+      "synonyms": [
+        "rationally",
+        "reasonably",
+        "coherently"
+      ],
+      "de": "logisch"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a change or result that something causes",
+      "synonyms": [
+        "impact",
+        "influence",
+        "result"
+      ],
+      "de": "die Wirkung, der Effekt"
+    },
+    "depend": {
+      "lemma": "depend",
+      "pos": "verb",
+      "definition": "\"depend on\" = to be caused or decided by something",
+      "synonyms": [
+        "rest",
+        "hinge",
+        "rely"
+      ],
+      "de": "abhängen (von)"
+    },
+    "covertly": {
+      "lemma": "covertly",
+      "pos": "adverb",
+      "definition": "secretly; without showing it",
+      "synonyms": [
+        "secretly",
+        "privately",
+        "inwardly"
+      ],
+      "de": "verdeckt, im Stillen"
+    },
+    "putting": {
+      "lemma": "put",
+      "pos": "verb",
+      "definition": "\"put into words\" = to express in language",
+      "synonyms": [
+        "expressing",
+        "rendering",
+        "casting"
+      ],
+      "de": "in Worte fassen"
+    },
+    "words": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a unit of language; \"put into words\" = to say in language",
+      "synonyms": [
+        "language",
+        "terms",
+        "speech"
+      ],
+      "de": "das Wort"
+    },
+    "language": {
+      "lemma": "language",
+      "pos": "noun",
+      "definition": "the system of words used by a people",
+      "synonyms": [
+        "tongue",
+        "idiom"
+      ],
+      "de": "die Sprache"
+    },
+    "fixed": {
+      "lemma": "fixed",
+      "pos": "adjective",
+      "definition": "not changing",
+      "synonyms": [
+        "stable",
+        "set",
+        "permanent"
+      ],
+      "de": "fest, unveränderlich"
+    },
+    "mental": {
+      "lemma": "mental",
+      "pos": "adjective",
+      "definition": "existing in the mind",
+      "synonyms": [
+        "inner",
+        "psychological",
+        "cognitive"
+      ],
+      "de": "geistig, mental"
+    },
+    "image": {
+      "lemma": "image",
+      "pos": "noun",
+      "definition": "a picture formed in the mind",
+      "synonyms": [
+        "picture",
+        "idea",
+        "representation"
+      ],
+      "de": "das Bild, die Vorstellung"
+    },
+    "presented": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to give or show something to someone",
+      "synonyms": [
+        "given",
+        "offered",
+        "shown"
+      ],
+      "de": "darbieten, vorlegen"
+    },
+    "speaker": {
+      "lemma": "speaker",
+      "pos": "noun",
+      "definition": "a person who speaks a certain language",
+      "synonyms": [
+        "user",
+        "talker",
+        "native speaker"
+      ],
+      "de": "der Sprecher"
+    },
+    "assign": {
+      "lemma": "assign",
+      "pos": "verb",
+      "definition": "to give something to someone or something as its own",
+      "synonyms": [
+        "give",
+        "allot",
+        "attach"
+      ],
+      "de": "zuweisen"
+    },
+    "different": {
+      "lemma": "different",
+      "pos": "adjective",
+      "definition": "not the same",
+      "synonyms": [
+        "distinct",
+        "unlike",
+        "dissimilar"
+      ],
+      "de": "verschieden"
+    },
+    "genders": {
+      "lemma": "gender",
+      "pos": "noun",
+      "definition": "in grammar, a class of nouns, such as masculine or feminine",
+      "synonyms": [
+        "noun classes",
+        "grammatical classes",
+        "categories"
+      ],
+      "de": "das Genus, das grammatische Geschlecht"
+    },
+    "nouns": {
+      "lemma": "noun",
+      "pos": "noun",
+      "definition": "a word that names a person, place or thing",
+      "synonyms": [
+        "names",
+        "substantives"
+      ],
+      "de": "das Substantiv, das Nomen"
+    },
+    "including": {
+      "lemma": "include",
+      "pos": "verb",
+      "definition": "to have as part of a group",
+      "synonyms": [
+        "among them",
+        "such as",
+        "counting"
+      ],
+      "de": "einschließlich"
+    },
+    "repeating": {
+      "lemma": "repeat",
+      "pos": "verb",
+      "definition": "to say something again",
+      "synonyms": [
+        "reciting",
+        "reiterating",
+        "echoing"
+      ],
+      "de": "wiederholen"
+    },
+    "probably": {
+      "lemma": "probably",
+      "pos": "adverb",
+      "definition": "very likely",
+      "synonyms": [
+        "likely",
+        "presumably",
+        "most likely"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "distracted": {
+      "lemma": "distract",
+      "pos": "verb",
+      "definition": "to draw someone's attention away from something",
+      "synonyms": [
+        "diverted",
+        "sidetracked",
+        "disturbed"
+      ],
+      "de": "ablenken"
+    },
+    "ratings": {
+      "lemma": "rating",
+      "pos": "noun",
+      "definition": "a score given on a scale",
+      "synonyms": [
+        "scores",
+        "rankings",
+        "grades"
+      ],
+      "de": "die Bewertung"
+    },
+    "became": {
+      "lemma": "become",
+      "pos": "verb",
+      "definition": "to begin to be",
+      "synonyms": [
+        "grew",
+        "turned",
+        "got"
+      ],
+      "de": "werden"
+    },
+    "random": {
+      "lemma": "random",
+      "pos": "adjective",
+      "definition": "without any pattern or plan",
+      "synonyms": [
+        "arbitrary",
+        "haphazard",
+        "patternless"
+      ],
+      "de": "zufällig"
+    }
+  }
+}

@@ -1,0 +1,923 @@
+{
+  "id": "q-fjord-r",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Sociolinguists have long held that a sound change typically spreads outward from cities, reaching rural speakers last. In one Norwegian fjord region, the replacement of a rolled \"r\" by a throaty, uvular one largely fits this pattern: the uvular \"r\" appeared first among townspeople and only decades later on the surrounding farms. Linguist Sigrun Aasen, however, recorded speakers on a remote island whose fishing families had for generations sold their catch directly in a distant port city, where the uvular \"r\" was already common. Elderly islanders, she found, used the uvular \"r\" more consistently than did residents of the mainland villages that lie between the island and the region's nearest town. Aasen's recordings suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "islanders may have originated the uvular \"r\" and later spread it from the island to the region's nearest town.",
+    "B": "the path a sound change follows may depend more on patterns of regular contact than on distance from a city.",
+    "C": "residents of the mainland villages will eventually abandon the uvular \"r\" and return to the rolled \"r.\"",
+    "D": "sound changes in rural communities generally appear among elderly speakers before they reach younger ones."
+  },
+  "answer": "B",
+  "explanation": "The island is farther from the town than the mainland villages, yet its elderly speakers use the uvular \"r\" more. What sets the island apart is its long, direct trade with a port city where the sound was already common. Contact, not mere distance, best explains the finding, and B hedges with \"may.\"",
+  "why": {
+    "A": "Reverses the direction. The text says the uvular \"r\" was already common in the port city the islanders traded with, so it came to the island from outside.",
+    "C": "Unsupported prediction. Nothing in the text suggests the mainland villages are moving back to the rolled \"r.\"",
+    "D": "Overgeneralizes from one detail. Aasen recorded elderly islanders, but the text compares islanders with mainlanders, not older with younger speakers."
+  },
+  "glossary": {
+    "sociolinguists": {
+      "lemma": "sociolinguist",
+      "pos": "noun",
+      "definition": "a scholar who studies how language varies across social groups",
+      "synonyms": [
+        "language researcher",
+        "linguist"
+      ],
+      "de": "der Soziolinguist, die Soziolinguistin"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "for ages",
+        "for a long time",
+        "for years"
+      ],
+      "de": "seit Langem, lange"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to believe or maintain an opinion",
+      "synonyms": [
+        "believe",
+        "maintain",
+        "contend"
+      ],
+      "de": "die Ansicht vertreten, behaupten"
+    },
+    "sound": {
+      "lemma": "sound",
+      "pos": "noun",
+      "definition": "what is heard when something is said (\"by sound\" = phonetically)",
+      "synonyms": [
+        "pronunciation",
+        "phonetics",
+        "noise"
+      ],
+      "de": "der Laut, der Klang"
+    },
+    "change": {
+      "lemma": "change",
+      "pos": "noun",
+      "definition": "an alteration",
+      "synonyms": [
+        "alteration",
+        "modification",
+        "revision"
+      ],
+      "de": "die Änderung"
+    },
+    "typically": {
+      "lemma": "typically",
+      "pos": "adverb",
+      "definition": "usually; in most cases",
+      "synonyms": [
+        "usually",
+        "normally",
+        "generally"
+      ],
+      "de": "typischerweise, üblicherweise"
+    },
+    "spreads": {
+      "lemma": "spread",
+      "pos": "verb",
+      "definition": "to move outward and reach more places",
+      "synonyms": [
+        "travels",
+        "extends",
+        "circulates"
+      ],
+      "de": "sich ausbreiten"
+    },
+    "outward": {
+      "lemma": "outward",
+      "pos": "adverb",
+      "definition": "away from the center",
+      "synonyms": [
+        "outwards",
+        "away",
+        "out"
+      ],
+      "de": "nach außen"
+    },
+    "cities": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large town",
+      "synonyms": [
+        "towns",
+        "metropolises",
+        "municipalities"
+      ],
+      "de": "die Stadt"
+    },
+    "reaching": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at a place",
+      "synonyms": [
+        "getting to",
+        "arriving at",
+        "attaining"
+      ],
+      "de": "erreichen"
+    },
+    "rural": {
+      "lemma": "rural",
+      "pos": "adjective",
+      "definition": "relating to the countryside",
+      "synonyms": [
+        "country",
+        "agricultural",
+        "pastoral"
+      ],
+      "de": "ländlich"
+    },
+    "speakers": {
+      "lemma": "speaker",
+      "pos": "noun",
+      "definition": "a person who speaks a particular language",
+      "synonyms": [
+        "user",
+        "talker"
+      ],
+      "de": "der Sprecher"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "adverb",
+      "definition": "after all the others",
+      "synonyms": [
+        "finally",
+        "lastly",
+        "at the end"
+      ],
+      "de": "zuletzt"
+    },
+    "norwegian": {
+      "lemma": "Norwegian",
+      "pos": "adjective",
+      "definition": "from or relating to Norway",
+      "synonyms": [
+        "Norse",
+        "Scandinavian"
+      ],
+      "de": "norwegisch"
+    },
+    "fjord": {
+      "lemma": "fjord",
+      "pos": "noun",
+      "definition": "a long, narrow sea inlet between high cliffs",
+      "synonyms": [
+        "inlet",
+        "sound",
+        "firth"
+      ],
+      "de": "der Fjord"
+    },
+    "region": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "an area of land",
+      "synonyms": [
+        "area",
+        "territory",
+        "zone"
+      ],
+      "de": "die Region"
+    },
+    "replacement": {
+      "lemma": "replacement",
+      "pos": "noun",
+      "definition": "the act of putting something new in place of the old",
+      "synonyms": [
+        "substitution",
+        "supplanting",
+        "swap"
+      ],
+      "de": "die Ersetzung, der Ersatz"
+    },
+    "rolled": {
+      "lemma": "rolled",
+      "pos": "adjective",
+      "definition": "(of an r sound) made by vibrating the tip of the tongue",
+      "synonyms": [
+        "trilled",
+        "rolling",
+        "tongue-tip"
+      ],
+      "de": "gerollt"
+    },
+    "r": {
+      "lemma": "r",
+      "pos": "noun",
+      "definition": "the letter r, or the sound it stands for",
+      "synonyms": [
+        "letter r",
+        "r sound"
+      ],
+      "de": "das R"
+    },
+    "throaty": {
+      "lemma": "throaty",
+      "pos": "adjective",
+      "definition": "sounding deep and made at the back of the throat",
+      "synonyms": [
+        "guttural",
+        "husky",
+        "deep"
+      ],
+      "de": "kehlig"
+    },
+    "uvular": {
+      "lemma": "uvular",
+      "pos": "adjective",
+      "definition": "made with the back of the tongue against the uvula, the soft flap at the back of the mouth",
+      "synonyms": [
+        "guttural",
+        "back-of-throat"
+      ],
+      "de": "uvular, Zäpfchen-"
+    },
+    "largely": {
+      "lemma": "largely",
+      "pos": "adverb",
+      "definition": "mostly; to a great extent",
+      "synonyms": [
+        "mostly",
+        "mainly",
+        "for the most part"
+      ],
+      "de": "weitgehend, größtenteils"
+    },
+    "fits": {
+      "lemma": "fit",
+      "pos": "verb",
+      "definition": "to match or agree with",
+      "synonyms": [
+        "match",
+        "suit",
+        "conform to"
+      ],
+      "de": "passen zu"
+    },
+    "pattern": {
+      "lemma": "pattern",
+      "pos": "noun",
+      "definition": "a regular way in which something happens or appears",
+      "synonyms": [
+        "trend",
+        "regularity",
+        "tendency"
+      ],
+      "de": "das Muster"
+    },
+    "appeared": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to be shown or present somewhere",
+      "synonyms": [
+        "show",
+        "feature",
+        "be displayed"
+      ],
+      "de": "erscheinen, stehen"
+    },
+    "townspeople": {
+      "lemma": "townspeople",
+      "pos": "noun",
+      "definition": "the people who live in a town",
+      "synonyms": [
+        "townsfolk",
+        "residents",
+        "citizens"
+      ],
+      "de": "die Stadtbewohner"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "generation"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adjective",
+      "definition": "coming at a time after something else",
+      "synonyms": [
+        "subsequent",
+        "following",
+        "more recent"
+      ],
+      "de": "später"
+    },
+    "surrounding": {
+      "lemma": "surrounding",
+      "pos": "adjective",
+      "definition": "all around a place",
+      "synonyms": [
+        "nearby",
+        "neighboring",
+        "adjacent"
+      ],
+      "de": "umliegend, umgebend"
+    },
+    "farms": {
+      "lemma": "farm",
+      "pos": "noun",
+      "definition": "an area of land used for growing crops or raising animals",
+      "synonyms": [
+        "homestead",
+        "ranch",
+        "holding"
+      ],
+      "de": "der Bauernhof"
+    },
+    "linguist": {
+      "lemma": "linguist",
+      "pos": "noun",
+      "definition": "a scientist who studies language",
+      "synonyms": [
+        "language scientist",
+        "language expert",
+        "philologist"
+      ],
+      "de": "der Sprachwissenschaftler, der Linguist"
+    },
+    "sigrun": {
+      "lemma": "Sigrun",
+      "pos": "proper noun",
+      "definition": "first name of Sigrun Aasen, the linguist in the text",
+      "synonyms": [],
+      "de": "Sigrun (Vorname)"
+    },
+    "aasen": {
+      "lemma": "Aasen",
+      "pos": "proper noun",
+      "definition": "surname of Sigrun Aasen, the linguist in the text",
+      "synonyms": [],
+      "de": "Aasen (Nachname)"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a point that contrasts with what came before",
+      "synonyms": [
+        "but",
+        "nevertheless",
+        "yet"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to capture sound so that it can be played again",
+      "synonyms": [
+        "tape",
+        "capture",
+        "register"
+      ],
+      "de": "aufnehmen"
+    },
+    "remote": {
+      "lemma": "remote",
+      "pos": "adjective",
+      "definition": "far away from towns and other people",
+      "synonyms": [
+        "isolated",
+        "distant",
+        "outlying"
+      ],
+      "de": "abgelegen"
+    },
+    "island": {
+      "lemma": "island",
+      "pos": "noun",
+      "definition": "a piece of land surrounded by water",
+      "synonyms": [
+        "isle",
+        "islet"
+      ],
+      "de": "die Insel"
+    },
+    "fishing": {
+      "lemma": "fishing",
+      "pos": "adjective",
+      "definition": "living by catching fish",
+      "synonyms": [
+        "fisher",
+        "seafaring",
+        "maritime"
+      ],
+      "de": "Fischer-"
+    },
+    "families": {
+      "lemma": "family",
+      "pos": "noun",
+      "definition": "a group of related people, often a powerful household",
+      "synonyms": [
+        "house",
+        "clan",
+        "lineage"
+      ],
+      "de": "die Familie"
+    },
+    "generations": {
+      "lemma": "generation",
+      "pos": "noun",
+      "definition": "all the people born around the same time; one step in a family line",
+      "synonyms": [
+        "age group",
+        "cohort",
+        "lineage step"
+      ],
+      "de": "die Generation"
+    },
+    "sold": {
+      "lemma": "sell",
+      "pos": "verb",
+      "definition": "to give in exchange for money",
+      "synonyms": [
+        "marketed",
+        "traded",
+        "retailed"
+      ],
+      "de": "verkauft"
+    },
+    "catch": {
+      "lemma": "catch",
+      "pos": "noun",
+      "definition": "the fish caught on a trip or over a period",
+      "synonyms": [
+        "haul",
+        "take",
+        "harvest"
+      ],
+      "de": "der Fang"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "in a clear, immediate way, without anything in between",
+      "synonyms": [
+        "straightforwardly",
+        "immediately",
+        "plainly"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "distant": {
+      "lemma": "distant",
+      "pos": "adjective",
+      "definition": "far away",
+      "synonyms": [
+        "faraway",
+        "remote",
+        "far-off"
+      ],
+      "de": "fern, entfernt"
+    },
+    "port": {
+      "lemma": "port",
+      "pos": "noun",
+      "definition": "a town or city with a harbor where ships load and unload goods",
+      "synonyms": [
+        "harbor",
+        "seaport",
+        "haven"
+      ],
+      "de": "der Hafen"
+    },
+    "city": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large town",
+      "synonyms": [
+        "town",
+        "metropolis",
+        "municipality"
+      ],
+      "de": "die Stadt"
+    },
+    "common": {
+      "lemma": "common",
+      "pos": "adjective",
+      "definition": "widely shared or used",
+      "synonyms": [
+        "widespread",
+        "usual",
+        "popular"
+      ],
+      "de": "verbreitet, üblich"
+    },
+    "elderly": {
+      "lemma": "elderly",
+      "pos": "adjective",
+      "definition": "old",
+      "synonyms": [
+        "aged",
+        "old",
+        "senior"
+      ],
+      "de": "betagt, älter"
+    },
+    "islanders": {
+      "lemma": "islander",
+      "pos": "noun",
+      "definition": "a person who lives on an island",
+      "synonyms": [
+        "island dweller",
+        "inhabitant",
+        "native"
+      ],
+      "de": "der Inselbewohner, die Inselbewohnerin"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employed",
+        "utilized",
+        "applied"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "consistently": {
+      "lemma": "consistently",
+      "pos": "adverb",
+      "definition": "always in the same way; regularly",
+      "synonyms": [
+        "regularly",
+        "uniformly",
+        "reliably",
+        "systematically"
+      ],
+      "de": "einheitlich, durchgängig"
+    },
+    "residents": {
+      "lemma": "resident",
+      "pos": "noun",
+      "definition": "a person who lives in a particular place",
+      "synonyms": [
+        "inhabitant",
+        "local",
+        "dweller"
+      ],
+      "de": "der Bewohner, die Einwohnerin"
+    },
+    "mainland": {
+      "lemma": "mainland",
+      "pos": "noun",
+      "definition": "a large area of land as opposed to nearby islands; used before a noun",
+      "synonyms": [
+        "continent",
+        "coast",
+        "shore"
+      ],
+      "de": "das Festland"
+    },
+    "villages": {
+      "lemma": "village",
+      "pos": "noun",
+      "definition": "a small group of houses in the country, smaller than a town",
+      "synonyms": [
+        "hamlet",
+        "settlement",
+        "community"
+      ],
+      "de": "das Dorf"
+    },
+    "lie": {
+      "lemma": "lie",
+      "pos": "verb",
+      "definition": "to be located in a place",
+      "synonyms": [
+        "sit",
+        "be situated",
+        "be located"
+      ],
+      "de": "liegen"
+    },
+    "nearest": {
+      "lemma": "near",
+      "pos": "adjective",
+      "definition": "closest in distance",
+      "synonyms": [
+        "closest",
+        "nearby",
+        "adjacent"
+      ],
+      "de": "nächste, nächstgelegene"
+    },
+    "town": {
+      "lemma": "town",
+      "pos": "noun",
+      "definition": "a settlement larger than a village",
+      "synonyms": [
+        "municipality",
+        "city",
+        "borough"
+      ],
+      "de": "die Stadt"
+    },
+    "recordings": {
+      "lemma": "recording",
+      "pos": "noun",
+      "definition": "sound captured so that it can be played again",
+      "synonyms": [
+        "audio record",
+        "tape",
+        "transcript"
+      ],
+      "de": "die Aufnahme, die Tonaufnahme"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show or point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "a decision to pick one option; also one of the possible answers to a question",
+      "synonyms": [
+        "option",
+        "selection",
+        "alternative"
+      ],
+      "de": "die Wahl, die Antwortmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "originated": {
+      "lemma": "originate",
+      "pos": "verb",
+      "definition": "to come from a particular place",
+      "synonyms": [
+        "come from",
+        "arise",
+        "stem"
+      ],
+      "de": "stammen, herrühren"
+    },
+    "spread": {
+      "lemma": "spread",
+      "pos": "verb",
+      "definition": "to make something reach more people or places",
+      "synonyms": [
+        "disseminate",
+        "distribute",
+        "circulate"
+      ],
+      "de": "verbreiten"
+    },
+    "path": {
+      "lemma": "path",
+      "pos": "noun",
+      "definition": "the route along which something moves",
+      "synonyms": [
+        "route",
+        "course",
+        "track"
+      ],
+      "de": "der Weg, die Bahn"
+    },
+    "follows": {
+      "lemma": "follow",
+      "pos": "verb",
+      "definition": "to move along a route",
+      "synonyms": [
+        "take",
+        "trace",
+        "travel"
+      ],
+      "de": "folgen, nehmen"
+    },
+    "depend": {
+      "lemma": "depend",
+      "pos": "verb",
+      "definition": "to be caused or controlled by something (\"depend on\")",
+      "synonyms": [
+        "rely",
+        "rest",
+        "hinge"
+      ],
+      "de": "abhängen (von)"
+    },
+    "patterns": {
+      "lemma": "pattern",
+      "pos": "noun",
+      "definition": "a regular, repeated arrangement",
+      "synonyms": [
+        "sequences",
+        "designs",
+        "rhythms"
+      ],
+      "de": "das Muster"
+    },
+    "regular": {
+      "lemma": "regular",
+      "pos": "adjective",
+      "definition": "happening often and in a steady pattern",
+      "synonyms": [
+        "frequent",
+        "habitual",
+        "routine"
+      ],
+      "de": "regelmäßig"
+    },
+    "contact": {
+      "lemma": "contact",
+      "pos": "noun",
+      "definition": "meeting and communication between people",
+      "synonyms": [
+        "interaction",
+        "communication",
+        "dealings"
+      ],
+      "de": "der Kontakt"
+    },
+    "distance": {
+      "lemma": "distance",
+      "pos": "noun",
+      "definition": "how far one place is from another",
+      "synonyms": [
+        "remoteness",
+        "space",
+        "separation"
+      ],
+      "de": "die Entfernung"
+    },
+    "eventually": {
+      "lemma": "eventually",
+      "pos": "adverb",
+      "definition": "in the end, after some time",
+      "synonyms": [
+        "finally",
+        "ultimately",
+        "in time"
+      ],
+      "de": "schließlich, letztendlich"
+    },
+    "abandon": {
+      "lemma": "abandon",
+      "pos": "verb",
+      "definition": "to give up something completely",
+      "synonyms": [
+        "give up",
+        "drop",
+        "forsake"
+      ],
+      "de": "aufgeben"
+    },
+    "return": {
+      "lemma": "return",
+      "pos": "verb",
+      "definition": "to go back to something used before",
+      "synonyms": [
+        "revert",
+        "go back",
+        "resume"
+      ],
+      "de": "zurückkehren"
+    },
+    "changes": {
+      "lemma": "change",
+      "pos": "noun",
+      "definition": "the act or result of becoming different",
+      "synonyms": [
+        "shift",
+        "alteration",
+        "variation"
+      ],
+      "de": "die Veränderung"
+    },
+    "communities": {
+      "lemma": "community",
+      "pos": "noun",
+      "definition": "a group of people who share something, such as a language or place",
+      "synonyms": [
+        "groups",
+        "populations",
+        "societies"
+      ],
+      "de": "die Gemeinschaft"
+    },
+    "generally": {
+      "lemma": "generally",
+      "pos": "adverb",
+      "definition": "usually; by most people",
+      "synonyms": [
+        "usually",
+        "commonly",
+        "widely"
+      ],
+      "de": "allgemein, gewöhnlich"
+    },
+    "appear": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to show up for the first time",
+      "synonyms": [
+        "emerge",
+        "arise",
+        "surface"
+      ],
+      "de": "auftreten, aufkommen"
+    },
+    "reach": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at a certain point or state",
+      "synonyms": [
+        "arrive at",
+        "attain",
+        "achieve"
+      ],
+      "de": "erreichen"
+    },
+    "younger": {
+      "lemma": "young",
+      "pos": "adjective",
+      "definition": "having lived a shorter time",
+      "synonyms": [
+        "junior",
+        "youthful"
+      ],
+      "de": "jünger"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used instead of repeating a noun (\"ones\" = those sound changes)",
+      "synonyms": [
+        "those",
+        "them"
+      ],
+      "de": "diejenigen"
+    }
+  }
+}

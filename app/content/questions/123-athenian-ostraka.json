@@ -1,0 +1,789 @@
+{
+  "id": "q-athenian-ostraka",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "In classical Athens, citizens could vote to exile a prominent politician for ten years by scratching his name on a potsherd, or ostrakon. Historians have often treated surviving ostraka as a rough gauge of popular feeling, on the assumption that each sherd records one citizen's independent choice. Epigrapher Thalia Moraitis examined 190 ostraka bearing the name of a single politician that had been discarded together in one well and found that they had been inscribed by only fourteen distinct hands, many on fragments broken from the same few pots. Ostraka from the same decade found scattered across the city's marketplace, by contrast, showed almost as many hands as sherds. Moraitis's analysis suggests that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "the ostraka in the well offer a weaker gauge of independent popular feeling than do those from the marketplace.",
+    "B": "the politician named in the well may have been targeted by an organized campaign that produced most of the votes cast against him.",
+    "C": "voters might never have exiled the politician named on the ostraka in the well, because those sherds were not used in a vote.",
+    "D": "the ostraka in the marketplace could also have been inscribed in advance by a small group of writers, as those in the well were."
+  },
+  "answer": "A",
+  "explanation": "The assumption is one sherd, one independent writer. In the well, 190 sherds come from fourteen hands, so many voters did not write their own; in the marketplace, the hands nearly match the sherds. The well deposit therefore fits the one-sherd, one-writer assumption worse than the marketplace sherds do, which is all A says.",
+  "why": {
+    "B": "Overreaches in scope. A campaign may explain the well deposit, but 190 sherds say nothing about how many votes in total were cast against the politician, so \"most of the votes\" is unsupported.",
+    "C": "Unsupported link. The text never says whether the sherds were used in a vote or whether the politician was exiled.",
+    "D": "Contradicts the evidence. The marketplace ostraka show \"almost as many hands as sherds,\" the opposite of a few writers preparing them in advance."
+  },
+  "glossary": {
+    "classical": {
+      "lemma": "classical",
+      "pos": "adjective",
+      "definition": "belonging to the great age of ancient Greece, about 480 to 323 BCE",
+      "synonyms": [
+        "ancient",
+        "Greek",
+        "Classical-era"
+      ],
+      "de": "klassisch"
+    },
+    "athens": {
+      "lemma": "Athens",
+      "pos": "proper noun",
+      "definition": "a city-state of ancient Greece, today the capital of Greece",
+      "synonyms": [],
+      "de": "Athen"
+    },
+    "citizens": {
+      "lemma": "citizen",
+      "pos": "noun",
+      "definition": "a member of a state with the right to take part in its government",
+      "synonyms": [
+        "voters",
+        "nationals",
+        "members"
+      ],
+      "de": "der Bürger, die Bürgerin"
+    },
+    "vote": {
+      "lemma": "vote",
+      "pos": "noun",
+      "definition": "a formal decision made by voting",
+      "synonyms": [
+        "ballot",
+        "poll",
+        "decision"
+      ],
+      "de": "die Abstimmung"
+    },
+    "exile": {
+      "lemma": "exile",
+      "pos": "verb",
+      "definition": "to force someone to leave their country",
+      "synonyms": [
+        "banish",
+        "expel",
+        "deport"
+      ],
+      "de": "verbannen"
+    },
+    "prominent": {
+      "lemma": "prominent",
+      "pos": "adjective",
+      "definition": "important and well known",
+      "synonyms": [
+        "eminent",
+        "distinguished",
+        "respected"
+      ],
+      "de": "prominent, angesehen"
+    },
+    "politician": {
+      "lemma": "politician",
+      "pos": "noun",
+      "definition": "a person active in government or public affairs",
+      "synonyms": [
+        "statesman",
+        "leader",
+        "official"
+      ],
+      "de": "der Politiker, die Politikerin"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "scratching": {
+      "lemma": "scratch",
+      "pos": "verb",
+      "definition": "to mark a surface with something sharp",
+      "synonyms": [
+        "etch",
+        "incise",
+        "carve"
+      ],
+      "de": "einritzen, kratzen"
+    },
+    "name": {
+      "lemma": "name",
+      "pos": "noun",
+      "definition": "the word by which a person is known",
+      "synonyms": [
+        "title",
+        "label",
+        "designation"
+      ],
+      "de": "der Name"
+    },
+    "potsherd": {
+      "lemma": "potsherd",
+      "pos": "noun",
+      "definition": "a broken piece of pottery",
+      "synonyms": [
+        "sherd",
+        "shard",
+        "fragment"
+      ],
+      "de": "die Tonscherbe"
+    },
+    "ostrakon": {
+      "lemma": "ostrakon",
+      "pos": "noun",
+      "definition": "a piece of broken pottery on which an Athenian wrote a name to vote for exile",
+      "synonyms": [
+        "potsherd",
+        "ballot sherd"
+      ],
+      "de": "das Ostrakon, die Stimmscherbe"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "treated": {
+      "lemma": "treat",
+      "pos": "verb",
+      "definition": "to regard something in a particular way",
+      "synonyms": [
+        "regard",
+        "consider",
+        "view"
+      ],
+      "de": "behandeln, betrachten"
+    },
+    "surviving": {
+      "lemma": "surviving",
+      "pos": "adjective",
+      "definition": "still existing today",
+      "synonyms": [
+        "remaining",
+        "extant",
+        "existing"
+      ],
+      "de": "erhalten, überliefert"
+    },
+    "ostraka": {
+      "lemma": "ostrakon",
+      "pos": "noun",
+      "definition": "pieces of broken pottery on which Athenians wrote a name to vote for exile (plural of ostrakon)",
+      "synonyms": [
+        "potsherds",
+        "ballot sherds"
+      ],
+      "de": "die Ostraka, die Stimmscherben"
+    },
+    "rough": {
+      "lemma": "rough",
+      "pos": "adjective",
+      "definition": "approximate; not exact",
+      "synonyms": [
+        "approximate",
+        "imprecise",
+        "general"
+      ],
+      "de": "grob, ungefähr"
+    },
+    "gauge": {
+      "lemma": "gauge",
+      "pos": "noun",
+      "definition": "a measure or indicator of something",
+      "synonyms": [
+        "measure",
+        "indicator",
+        "yardstick"
+      ],
+      "de": "der Maßstab"
+    },
+    "popular": {
+      "lemma": "popular",
+      "pos": "adjective",
+      "definition": "of or by ordinary people",
+      "synonyms": [
+        "public",
+        "general",
+        "common"
+      ],
+      "de": "Volks-, des Volkes"
+    },
+    "feeling": {
+      "lemma": "feeling",
+      "pos": "noun",
+      "definition": "the opinion or attitude of a group",
+      "synonyms": [
+        "sentiment",
+        "opinion",
+        "mood"
+      ],
+      "de": "die Stimmung, die Meinung"
+    },
+    "assumption": {
+      "lemma": "assumption",
+      "pos": "noun",
+      "definition": "something believed to be true without proof",
+      "synonyms": [
+        "belief",
+        "premise",
+        "supposition"
+      ],
+      "de": "die Annahme"
+    },
+    "sherd": {
+      "lemma": "sherd",
+      "pos": "noun",
+      "definition": "a broken piece of pottery",
+      "synonyms": [
+        "shard",
+        "fragment",
+        "potsherd"
+      ],
+      "de": "die Scherbe"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to set down in a lasting form",
+      "synonyms": [
+        "register",
+        "document",
+        "log"
+      ],
+      "de": "festhalten, verzeichnen"
+    },
+    "citizen": {
+      "lemma": "citizen",
+      "pos": "noun",
+      "definition": "a member of a state with the right to take part in its government",
+      "synonyms": [
+        "voter",
+        "national",
+        "member"
+      ],
+      "de": "der Bürger, die Bürgerin"
+    },
+    "independent": {
+      "lemma": "independent",
+      "pos": "adjective",
+      "definition": "made without influence or direction from others",
+      "synonyms": [
+        "autonomous",
+        "separate",
+        "free"
+      ],
+      "de": "unabhängig"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "a decision to pick one option; also one of the possible answers to a question",
+      "synonyms": [
+        "option",
+        "selection",
+        "alternative"
+      ],
+      "de": "die Wahl, die Antwortmöglichkeit"
+    },
+    "epigrapher": {
+      "lemma": "epigrapher",
+      "pos": "noun",
+      "definition": "a scholar who studies ancient inscriptions",
+      "synonyms": [
+        "inscription expert",
+        "paleographer"
+      ],
+      "de": "der Epigraphiker, die Epigraphikerin"
+    },
+    "thalia": {
+      "lemma": "Thalia",
+      "pos": "proper noun",
+      "definition": "first name of Thalia Moraitis, the epigrapher in the text",
+      "synonyms": [],
+      "de": "Thalia (Vorname)"
+    },
+    "moraitis": {
+      "lemma": "Moraitis",
+      "pos": "proper noun",
+      "definition": "surname of Thalia Moraitis, the epigrapher in the text",
+      "synonyms": [],
+      "de": "Moraitis (Nachname)"
+    },
+    "examined": {
+      "lemma": "examine",
+      "pos": "verb",
+      "definition": "to look at something closely in order to study it",
+      "synonyms": [
+        "inspect",
+        "study",
+        "analyze"
+      ],
+      "de": "untersuchen"
+    },
+    "bearing": {
+      "lemma": "bear",
+      "pos": "verb",
+      "definition": "to carry or show a mark, name or inscription",
+      "synonyms": [
+        "carry",
+        "display",
+        "show"
+      ],
+      "de": "tragen"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "definition": "only one",
+      "synonyms": [
+        "one",
+        "sole",
+        "lone",
+        "individual"
+      ],
+      "de": "einzig, einzeln"
+    },
+    "discarded": {
+      "lemma": "discard",
+      "pos": "verb",
+      "definition": "to throw something away because it is no longer wanted",
+      "synonyms": [
+        "throw away",
+        "dispose of",
+        "scrap"
+      ],
+      "de": "wegwerfen, verwerfen"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "definition": "as a whole; in combination",
+      "synonyms": [
+        "combined",
+        "jointly",
+        "collectively"
+      ],
+      "de": "zusammen"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "noun",
+      "definition": "a deep hole dug in the ground to reach water",
+      "synonyms": [
+        "shaft",
+        "pit",
+        "cistern"
+      ],
+      "de": "der Brunnen"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "inscribed": {
+      "lemma": "inscribe",
+      "pos": "verb",
+      "definition": "to write or stamp words onto a surface",
+      "synonyms": [
+        "engrave",
+        "stamp",
+        "letter"
+      ],
+      "de": "beschriften, einprägen"
+    },
+    "fourteen": {
+      "lemma": "fourteen",
+      "pos": "numeral",
+      "definition": "the number 14",
+      "synonyms": [
+        "14"
+      ],
+      "de": "vierzehn"
+    },
+    "distinct": {
+      "lemma": "distinct",
+      "pos": "adjective",
+      "definition": "clearly separate and different",
+      "synonyms": [
+        "separate",
+        "discrete",
+        "different"
+      ],
+      "de": "deutlich getrennt, verschieden"
+    },
+    "hands": {
+      "lemma": "hand",
+      "pos": "noun",
+      "definition": "a person's handwriting; a writer identified by it",
+      "synonyms": [
+        "handwriting",
+        "script",
+        "writer"
+      ],
+      "de": "die Handschrift, der Schreiber"
+    },
+    "fragments": {
+      "lemma": "fragment",
+      "pos": "noun",
+      "definition": "a small piece broken off something",
+      "synonyms": [
+        "piece",
+        "shard",
+        "chip"
+      ],
+      "de": "das Bruchstück, das Fragment"
+    },
+    "broken": {
+      "lemma": "broken",
+      "pos": "adjective",
+      "definition": "damaged and in pieces",
+      "synonyms": [
+        "damaged",
+        "shattered",
+        "cracked"
+      ],
+      "de": "zerbrochen, kaputt"
+    },
+    "pots": {
+      "lemma": "pot",
+      "pos": "noun",
+      "definition": "a round container, usually made of clay",
+      "synonyms": [
+        "jar",
+        "vessel",
+        "container"
+      ],
+      "de": "der Topf, das Gefäß"
+    },
+    "decade": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "decennium"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "scattered": {
+      "lemma": "scattered",
+      "pos": "adjective",
+      "definition": "spread far apart",
+      "synonyms": [
+        "dispersed",
+        "spread out",
+        "sparse"
+      ],
+      "de": "verstreut"
+    },
+    "city": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large town",
+      "synonyms": [
+        "town",
+        "metropolis",
+        "municipality"
+      ],
+      "de": "die Stadt"
+    },
+    "marketplace": {
+      "lemma": "marketplace",
+      "pos": "noun",
+      "definition": "an open square where goods are bought and sold; in Athens also the center of public life",
+      "synonyms": [
+        "agora",
+        "market",
+        "square"
+      ],
+      "de": "der Marktplatz"
+    },
+    "contrast": {
+      "lemma": "contrast",
+      "pos": "noun",
+      "definition": "a clear difference between things; \"by contrast\" introduces an opposite point",
+      "synonyms": [
+        "difference",
+        "opposition",
+        "distinction"
+      ],
+      "de": "der Gegensatz; by contrast: im Gegensatz dazu"
+    },
+    "showed": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to reveal or make visible",
+      "synonyms": [
+        "reveal",
+        "display",
+        "exhibit"
+      ],
+      "de": "zeigen, aufweisen"
+    },
+    "sherds": {
+      "lemma": "sherd",
+      "pos": "noun",
+      "definition": "a broken piece of pottery",
+      "synonyms": [
+        "shards",
+        "fragments",
+        "potsherds"
+      ],
+      "de": "die Scherbe"
+    },
+    "analysis": {
+      "lemma": "analysis",
+      "pos": "noun",
+      "definition": "a detailed study of something to understand it",
+      "synonyms": [
+        "study",
+        "examination",
+        "investigation"
+      ],
+      "de": "die Analyse, die Untersuchung"
+    },
+    "suggests": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to indicate that something is probably true",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "offer": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to provide or give",
+      "synonyms": [
+        "provide",
+        "give",
+        "supply"
+      ],
+      "de": "bieten, liefern"
+    },
+    "weaker": {
+      "lemma": "weak",
+      "pos": "adjective",
+      "definition": "less strong (weaker = smaller in effect)",
+      "synonyms": [
+        "smaller",
+        "fainter",
+        "less strong"
+      ],
+      "de": "schwächer"
+    },
+    "named": {
+      "lemma": "name",
+      "pos": "verb",
+      "definition": "to give the name of someone",
+      "synonyms": [
+        "identify",
+        "list",
+        "mention"
+      ],
+      "de": "nennen, benennen"
+    },
+    "targeted": {
+      "lemma": "target",
+      "pos": "verb",
+      "definition": "to aim an action or attack at a particular person",
+      "synonyms": [
+        "aim at",
+        "single out",
+        "go after"
+      ],
+      "de": "ins Visier nehmen"
+    },
+    "organized": {
+      "lemma": "organized",
+      "pos": "adjective",
+      "definition": "planned and carried out by a group acting together",
+      "synonyms": [
+        "coordinated",
+        "collective",
+        "structured"
+      ],
+      "de": "organisiert"
+    },
+    "campaign": {
+      "lemma": "campaign",
+      "pos": "noun",
+      "definition": "organized actions to achieve a political or social aim",
+      "synonyms": [
+        "movement",
+        "drive",
+        "crusade"
+      ],
+      "de": "die Kampagne"
+    },
+    "produced": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to cause or bring about",
+      "synonyms": [
+        "caused",
+        "created",
+        "generated"
+      ],
+      "de": "hervorrufen, erzeugen"
+    },
+    "votes": {
+      "lemma": "vote",
+      "pos": "noun",
+      "definition": "a formal choice made by a voter in an election",
+      "synonyms": [
+        "ballot",
+        "choice",
+        "voice"
+      ],
+      "de": "die Stimme (Wählerstimme)"
+    },
+    "cast": {
+      "lemma": "cast",
+      "pos": "verb",
+      "definition": "to give a vote",
+      "synonyms": [
+        "register",
+        "give",
+        "submit"
+      ],
+      "de": "abgeben (Stimme)"
+    },
+    "voters": {
+      "lemma": "voter",
+      "pos": "noun",
+      "definition": "a person who votes in an election",
+      "synonyms": [
+        "elector",
+        "citizen",
+        "member of the electorate"
+      ],
+      "de": "der Wähler, die Wählerin"
+    },
+    "exiled": {
+      "lemma": "exile",
+      "pos": "verb",
+      "definition": "to force someone to leave their country",
+      "synonyms": [
+        "banish",
+        "expel",
+        "deport"
+      ],
+      "de": "verbannen"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employed",
+        "utilized",
+        "applied"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "advance": {
+      "lemma": "advance",
+      "pos": "noun",
+      "definition": "used in \"in advance\": beforehand, ahead of time",
+      "synonyms": [
+        "beforehand",
+        "ahead of time",
+        "early"
+      ],
+      "de": "im Voraus"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "modest"
+      ],
+      "de": "klein"
+    },
+    "group": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of things considered together",
+      "synonyms": [
+        "set",
+        "cluster",
+        "batch"
+      ],
+      "de": "die Gruppe"
+    },
+    "writers": {
+      "lemma": "writer",
+      "pos": "noun",
+      "definition": "a person who writes something, here who scratched the names",
+      "synonyms": [
+        "scribe",
+        "author",
+        "inscriber"
+      ],
+      "de": "der Schreiber, die Schreiberin"
+    }
+  }
+}

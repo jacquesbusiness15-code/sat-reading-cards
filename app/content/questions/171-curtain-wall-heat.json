@@ -1,0 +1,701 @@
+{
+  "id": "q-curtain-wall-heat",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "In the years after 1950, many architects hailed the glass curtain wall—a thin façade hung from a building's frame rather than carrying any of its weight—as the purest expression of modernism, and critics praised it as a symbol of corporate openness. Early examples, however, overheated badly in summer and lost heat rapidly in winter, and engineers warned that these problems could not be solved without sacrificing the transparency that made the walls attractive. ______ the curtain wall spread to office towers in nearly every major city over the next two decades, its appeal resting far more on what it represented than on how it performed."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Nevertheless,",
+    "B": "Instead,",
+    "C": "Consequently,",
+    "D": "Likewise,"
+  },
+  "answer": "A",
+  "explanation": "The sentence before the blank gives reasons the curtain wall should not have succeeded: it overheated, lost heat, and engineers said the problems could not be fixed. The blank sentence reports that it spread everywhere anyway, and its last clause (\"far more on what it represented than on how it performed\") confirms that it succeeded despite those faults. \"Nevertheless\" signals an outcome that happens in spite of what was just said.",
+  "why": {
+    "B": "\"Instead\" also signals contrast, but it introduces something that replaces what came before. The spread of the curtain wall does not replace the engineers' warnings; it happens in spite of them.",
+    "C": "The strongest trap. The praise in the first sentence could explain the spread, but the sentence directly before the blank lists faults and warnings, and the spread was not caused by those. \"Consequently\" would claim the problems led to the success.",
+    "D": "\"Likewise\" signals a similar point. Wide adoption is not similar to overheating and engineers' warnings; it runs against them."
+  },
+  "glossary": {
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "architects": {
+      "lemma": "architect",
+      "pos": "noun",
+      "definition": "a person who designs buildings",
+      "synonyms": [
+        "designer",
+        "planner",
+        "building designer"
+      ],
+      "de": "der Architekt"
+    },
+    "glass": {
+      "lemma": "glass",
+      "pos": "noun",
+      "definition": "a hard, clear material used for windows and walls",
+      "synonyms": [
+        "glazing",
+        "pane"
+      ],
+      "de": "das Glas"
+    },
+    "thin": {
+      "lemma": "thin",
+      "pos": "adjective",
+      "definition": "not thick",
+      "synonyms": [
+        "slender",
+        "slim",
+        "narrow"
+      ],
+      "de": "dünn"
+    },
+    "hung": {
+      "lemma": "hang",
+      "pos": "verb",
+      "definition": "to be attached at the top so that it is held up from above",
+      "synonyms": [
+        "suspend",
+        "dangle",
+        "attach"
+      ],
+      "de": "hängen, aufhängen"
+    },
+    "building": {
+      "lemma": "building",
+      "pos": "noun",
+      "definition": "a structure with walls and a roof, such as a house or office tower",
+      "synonyms": [
+        "structure",
+        "edifice",
+        "construction"
+      ],
+      "de": "das Gebäude"
+    },
+    "carrying": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to support the weight of something",
+      "synonyms": [
+        "bear",
+        "support",
+        "hold up"
+      ],
+      "de": "tragen"
+    },
+    "weight": {
+      "lemma": "weight",
+      "pos": "noun",
+      "definition": "how heavy something is",
+      "synonyms": [
+        "heaviness",
+        "mass",
+        "load"
+      ],
+      "de": "das Gewicht"
+    },
+    "expression": {
+      "lemma": "expression",
+      "pos": "noun",
+      "definition": "something that shows or represents an idea or feeling",
+      "synonyms": [
+        "embodiment",
+        "manifestation",
+        "representation"
+      ],
+      "de": "der Ausdruck"
+    },
+    "modernism": {
+      "lemma": "modernism",
+      "pos": "noun",
+      "definition": "a 20th-century movement in art and architecture that rejected traditional styles",
+      "synonyms": [
+        "modern movement",
+        "avant-garde"
+      ],
+      "de": "die Moderne, der Modernismus"
+    },
+    "critics": {
+      "lemma": "critic",
+      "pos": "noun",
+      "definition": "a person who judges and writes about art, buildings or books",
+      "synonyms": [
+        "reviewer",
+        "commentator",
+        "judge"
+      ],
+      "de": "der Kritiker, die Kritikerin"
+    },
+    "praised": {
+      "lemma": "praise",
+      "pos": "verb",
+      "definition": "to express approval or admiration",
+      "synonyms": [
+        "acclaimed",
+        "commended",
+        "applauded"
+      ],
+      "de": "loben"
+    },
+    "symbol": {
+      "lemma": "symbol",
+      "pos": "noun",
+      "definition": "a picture or sign that stands for an idea",
+      "synonyms": [
+        "sign",
+        "icon",
+        "emblem"
+      ],
+      "de": "das Symbol, das Zeichen"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "happening near the beginning of a period or development",
+      "synonyms": [
+        "first",
+        "initial",
+        "pioneering"
+      ],
+      "de": "früh"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "but; used to introduce a point that contrasts with what came before",
+      "synonyms": [
+        "but",
+        "yet",
+        "nonetheless"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "badly": {
+      "lemma": "badly",
+      "pos": "adverb",
+      "definition": "severely; to a serious degree",
+      "synonyms": [
+        "severely",
+        "seriously",
+        "gravely"
+      ],
+      "de": "schwer, stark"
+    },
+    "lost": {
+      "lemma": "lose",
+      "pos": "verb",
+      "definition": "to no longer have something",
+      "synonyms": [
+        "forfeit",
+        "be deprived of",
+        "miss"
+      ],
+      "de": "verlieren"
+    },
+    "heat": {
+      "lemma": "heat",
+      "pos": "noun",
+      "definition": "high temperature ('heat wave' = a period of unusually hot weather or water)",
+      "synonyms": [
+        "warmth",
+        "hotness"
+      ],
+      "de": "die Hitze"
+    },
+    "rapidly": {
+      "lemma": "rapidly",
+      "pos": "adverb",
+      "definition": "very quickly",
+      "synonyms": [
+        "quickly",
+        "swiftly",
+        "fast"
+      ],
+      "de": "rasch, schnell"
+    },
+    "winter": {
+      "lemma": "winter",
+      "pos": "noun",
+      "definition": "the coldest season of the year",
+      "synonyms": [
+        "wintertime",
+        "cold season"
+      ],
+      "de": "der Winter"
+    },
+    "engineers": {
+      "lemma": "engineer",
+      "pos": "noun",
+      "definition": "a person who designs machines, roads or other structures",
+      "synonyms": [
+        "designers",
+        "planners",
+        "technicians"
+      ],
+      "de": "der Ingenieur, die Ingenieurin"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause something to be a certain way",
+      "synonyms": [
+        "render",
+        "cause to be",
+        "cause"
+      ],
+      "de": "machen (zu)"
+    },
+    "walls": {
+      "lemma": "wall",
+      "pos": "noun",
+      "definition": "a vertical structure that forms the side of a building",
+      "synonyms": [
+        "partition",
+        "barrier"
+      ],
+      "de": "die Wand, die Mauer"
+    },
+    "spread": {
+      "lemma": "spread",
+      "pos": "verb",
+      "definition": "to become common in more and more places",
+      "synonyms": [
+        "extend",
+        "proliferate",
+        "expand"
+      ],
+      "de": "sich ausbreiten, sich verbreiten"
+    },
+    "office": {
+      "lemma": "office",
+      "pos": "noun",
+      "definition": "a room or building where people do business or desk work (used before a noun)",
+      "synonyms": [
+        "workplace",
+        "bureau",
+        "business premises"
+      ],
+      "de": "das Büro"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost; not quite",
+      "synonyms": [
+        "almost",
+        "practically",
+        "virtually"
+      ],
+      "de": "fast, beinahe"
+    },
+    "major": {
+      "lemma": "major",
+      "pos": "adjective",
+      "definition": "very important; large",
+      "synonyms": [
+        "leading",
+        "chief",
+        "principal"
+      ],
+      "de": "bedeutend, wichtig"
+    },
+    "city": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large and important town",
+      "synonyms": [
+        "metropolis",
+        "town",
+        "urban center"
+      ],
+      "de": "die Stadt"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "definition": "coming immediately after",
+      "synonyms": [
+        "following",
+        "subsequent",
+        "succeeding"
+      ],
+      "de": "nächste(r)"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "generation"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "appeal": {
+      "lemma": "appeal",
+      "pos": "noun",
+      "definition": "the quality that makes something attractive",
+      "synonyms": [
+        "attraction",
+        "draw",
+        "advantage"
+      ],
+      "de": "der Reiz"
+    },
+    "resting": {
+      "lemma": "rest",
+      "pos": "verb",
+      "definition": "\"rest on\": to depend on or be based on something",
+      "synonyms": [
+        "depend",
+        "rely",
+        "be based"
+      ],
+      "de": "beruhen (auf)"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "a great deal"
+      ],
+      "de": "weit, viel"
+    },
+    "performed": {
+      "lemma": "perform",
+      "pos": "verb",
+      "definition": "to work or function in a particular way",
+      "synonyms": [
+        "function",
+        "work",
+        "operate"
+      ],
+      "de": "funktionieren, sich bewähren"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "nevertheless": {
+      "lemma": "nevertheless",
+      "pos": "adverb",
+      "definition": "in spite of that",
+      "synonyms": [
+        "nonetheless",
+        "even so",
+        "still"
+      ],
+      "de": "dennoch, trotzdem"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative; in place of that",
+      "synonyms": [
+        "rather",
+        "alternatively",
+        "in its place"
+      ],
+      "de": "stattdessen"
+    },
+    "consequently": {
+      "lemma": "consequently",
+      "pos": "adverb",
+      "definition": "as a result",
+      "synonyms": [
+        "therefore",
+        "thus",
+        "as a result"
+      ],
+      "de": "folglich"
+    },
+    "likewise": {
+      "lemma": "likewise",
+      "pos": "adverb",
+      "definition": "in the same way",
+      "synonyms": [
+        "similarly",
+        "in the same way",
+        "also"
+      ],
+      "de": "ebenso, gleichermaßen"
+    },
+    "hailed": {
+      "lemma": "hail",
+      "pos": "verb",
+      "definition": "to praise someone or something publicly and enthusiastically",
+      "synonyms": [
+        "acclaim",
+        "praise",
+        "celebrate"
+      ],
+      "de": "feiern, bejubeln"
+    },
+    "curtain": {
+      "lemma": "curtain",
+      "pos": "noun",
+      "definition": "a hanging cloth; in \"curtain wall,\" an outer wall that hangs from a building's frame",
+      "synonyms": [
+        "drape",
+        "screen",
+        "hanging"
+      ],
+      "de": "der Vorhang"
+    },
+    "wall": {
+      "lemma": "wall",
+      "pos": "noun",
+      "definition": "a vertical structure that forms the side of a building",
+      "synonyms": [
+        "façade",
+        "partition",
+        "side"
+      ],
+      "de": "die Wand, die Mauer"
+    },
+    "façade": {
+      "lemma": "façade",
+      "pos": "noun",
+      "definition": "the outer front or face of a building",
+      "synonyms": [
+        "front",
+        "face",
+        "exterior"
+      ],
+      "de": "die Fassade"
+    },
+    "frame": {
+      "lemma": "frame",
+      "pos": "noun",
+      "definition": "the structure of beams or columns that holds up a building",
+      "synonyms": [
+        "skeleton",
+        "framework",
+        "structure"
+      ],
+      "de": "das Tragwerk, das Gerüst"
+    },
+    "purest": {
+      "lemma": "pure",
+      "pos": "adjective",
+      "definition": "complete and typical; not mixed with anything else",
+      "synonyms": [
+        "perfect",
+        "truest",
+        "unmixed"
+      ],
+      "de": "rein"
+    },
+    "corporate": {
+      "lemma": "corporate",
+      "pos": "adjective",
+      "definition": "relating to large business companies",
+      "synonyms": [
+        "business",
+        "commercial",
+        "company"
+      ],
+      "de": "Unternehmens-, Firmen-"
+    },
+    "openness": {
+      "lemma": "openness",
+      "pos": "noun",
+      "definition": "the quality of being honest and having nothing to hide",
+      "synonyms": [
+        "transparency",
+        "frankness",
+        "candor"
+      ],
+      "de": "die Offenheit"
+    },
+    "examples": {
+      "lemma": "example",
+      "pos": "noun",
+      "definition": "one of a group of things that shows what the others are like",
+      "synonyms": [
+        "instance",
+        "specimen",
+        "case"
+      ],
+      "de": "das Beispiel"
+    },
+    "overheated": {
+      "lemma": "overheat",
+      "pos": "verb",
+      "definition": "to become too hot",
+      "synonyms": [
+        "heat up",
+        "overwarm",
+        "get too hot"
+      ],
+      "de": "überhitzen"
+    },
+    "summer": {
+      "lemma": "summer",
+      "pos": "noun",
+      "definition": "the warmest season of the year",
+      "synonyms": [
+        "summertime",
+        "midsummer",
+        "hot season"
+      ],
+      "de": "der Sommer"
+    },
+    "warned": {
+      "lemma": "warn",
+      "pos": "verb",
+      "definition": "to tell someone about a possible danger or problem",
+      "synonyms": [
+        "caution",
+        "alert",
+        "advise"
+      ],
+      "de": "warnen"
+    },
+    "problems": {
+      "lemma": "problem",
+      "pos": "noun",
+      "definition": "something that causes difficulty and needs to be dealt with",
+      "synonyms": [
+        "difficulty",
+        "trouble",
+        "defect"
+      ],
+      "de": "das Problem"
+    },
+    "solved": {
+      "lemma": "solve",
+      "pos": "verb",
+      "definition": "to find a way to fix a problem",
+      "synonyms": [
+        "fix",
+        "resolve",
+        "remedy"
+      ],
+      "de": "lösen"
+    },
+    "sacrificing": {
+      "lemma": "sacrifice",
+      "pos": "verb",
+      "definition": "to give up something valuable in order to get something else",
+      "synonyms": [
+        "give up",
+        "forfeit",
+        "surrender"
+      ],
+      "de": "opfern, aufgeben"
+    },
+    "transparency": {
+      "lemma": "transparency",
+      "pos": "noun",
+      "definition": "the quality of being see-through",
+      "synonyms": [
+        "clearness",
+        "see-through quality",
+        "translucency"
+      ],
+      "de": "die Transparenz, die Durchsichtigkeit"
+    },
+    "attractive": {
+      "lemma": "attractive",
+      "pos": "adjective",
+      "definition": "pleasing and appealing",
+      "synonyms": [
+        "appealing",
+        "desirable",
+        "striking"
+      ],
+      "de": "attraktiv, reizvoll"
+    },
+    "towers": {
+      "lemma": "tower",
+      "pos": "noun",
+      "definition": "a tall, narrow building",
+      "synonyms": [
+        "high-rise",
+        "skyscraper",
+        "block"
+      ],
+      "de": "der Turm, das Hochhaus"
+    },
+    "represented": {
+      "lemma": "represent",
+      "pos": "verb",
+      "definition": "to stand for or be a symbol of something",
+      "synonyms": [
+        "symbolize",
+        "stand for",
+        "embody"
+      ],
+      "de": "darstellen, verkörpern"
+    }
+  }
+}

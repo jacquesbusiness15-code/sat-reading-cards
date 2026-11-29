@@ -1,0 +1,944 @@
+{
+  "id": "q-mughal-faces",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "blocks": [
+    {
+      "text": "Because many paintings made in the imperial Mughal workshop under the emperor Akbar bear inscriptions naming more than one artist—one credited with the composition, another with the coloring—scholars have often described the workshop as a kind of assembly line in which individual style was submerged. Art historian Farah Qureshi has found, however, that throughout one illustrated manuscript from the last decade of the sixteenth century, the faces of the principal figures were painted by only four artists, each of whom rendered features in a manner distinguishable from the others, and that one of these artists often supplied the faces on pages otherwise completed by entirely different teams."
+    }
+  ],
+  "question": "Which choice best states the main idea of the text?",
+  "choices": {
+    "A": "Mughal court paintings were usually the work of single artists, even when their inscriptions named several contributors.",
+    "B": "Faces were regarded as the most important element of a Mughal painting and were therefore reserved for the workshop's finest artists.",
+    "C": "Qureshi argues that inscriptions naming several artists are an unreliable guide to how Mughal paintings were actually produced.",
+    "D": "Qureshi's findings suggest that collaborative production in Akbar's workshop did not necessarily erase distinctions among individual painters."
+  },
+  "answer": "D",
+  "explanation": "The text sets up the usual view (an \"assembly line\" where \"individual style was submerged\") and then gives Qureshi's evidence against it: the faces came from just four artists whose styles can be told apart, and one of them was brought in for faces across different teams' pages. The work was still shared, but individual hands stayed visible. D states that cautiously (\"did not necessarily erase\").",
+  "why": {
+    "A": "Overstates in the wrong direction. Qureshi's evidence keeps the collaboration (faces by one artist, the rest by other teams); it does not show single artists made the paintings.",
+    "B": "Plausible in the world, not in the text. The text says certain artists painted the faces, but never says faces were thought most important or that these were the best artists.",
+    "C": "Unsupported. Nothing in Qureshi's findings questions the inscriptions; her evidence is consistent with several artists working on each painting."
+  },
+  "glossary": {
+    "paintings": {
+      "lemma": "painting",
+      "pos": "noun",
+      "definition": "a picture made with paint",
+      "synonyms": [
+        "picture",
+        "artwork",
+        "canvas"
+      ],
+      "de": "das Gemälde, das Bild"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or create something from a material",
+      "synonyms": [
+        "produce",
+        "create",
+        "fashion"
+      ],
+      "de": "herstellen, machen"
+    },
+    "imperial": {
+      "lemma": "imperial",
+      "pos": "adjective",
+      "definition": "belonging to an emperor or empire",
+      "synonyms": [
+        "royal",
+        "regal",
+        "sovereign"
+      ],
+      "de": "kaiserlich"
+    },
+    "mughal": {
+      "lemma": "Mughal",
+      "pos": "adjective",
+      "definition": "relating to the Mughal Empire, which ruled much of South Asia from the 1500s to the 1800s",
+      "synonyms": [
+        "Mogul",
+        "of the Mughal Empire"
+      ],
+      "de": "Mogul-, mogulisch"
+    },
+    "workshop": {
+      "lemma": "workshop",
+      "pos": "noun",
+      "definition": "a place where a group of artists or craftspeople work together",
+      "synonyms": [
+        "studio",
+        "atelier",
+        "workroom"
+      ],
+      "de": "die Werkstatt, das Atelier"
+    },
+    "emperor": {
+      "lemma": "emperor",
+      "pos": "noun",
+      "definition": "the male ruler of an empire",
+      "synonyms": [
+        "ruler",
+        "monarch",
+        "sovereign"
+      ],
+      "de": "der Kaiser, der Herrscher"
+    },
+    "akbar": {
+      "lemma": "Akbar",
+      "pos": "proper noun",
+      "definition": "Akbar (1542–1605), Mughal emperor from 1556 to 1605",
+      "synonyms": [],
+      "de": "Akbar, Mogulkaiser (1556–1605)"
+    },
+    "bear": {
+      "lemma": "bear",
+      "pos": "verb",
+      "definition": "to carry or show a mark or inscription",
+      "synonyms": [
+        "carry",
+        "display",
+        "have"
+      ],
+      "de": "tragen, aufweisen"
+    },
+    "inscriptions": {
+      "lemma": "inscription",
+      "pos": "noun",
+      "definition": "words written on a painting, book or object",
+      "synonyms": [
+        "caption",
+        "label",
+        "lettering"
+      ],
+      "de": "die Inschrift, die Beschriftung"
+    },
+    "naming": {
+      "lemma": "name",
+      "pos": "verb",
+      "definition": "to give the name of someone",
+      "synonyms": [
+        "identify",
+        "list",
+        "mention"
+      ],
+      "de": "nennen, benennen"
+    },
+    "artist": {
+      "lemma": "artist",
+      "pos": "noun",
+      "definition": "a person who makes art, such as paintings",
+      "synonyms": [
+        "painter",
+        "creator",
+        "craftsman"
+      ],
+      "de": "der Künstler, die Künstlerin"
+    },
+    "credited": {
+      "lemma": "credit",
+      "pos": "verb",
+      "definition": "to say that someone is responsible for something",
+      "synonyms": [
+        "attribute",
+        "ascribe",
+        "assign"
+      ],
+      "de": "zuschreiben"
+    },
+    "composition": {
+      "lemma": "composition",
+      "pos": "noun",
+      "definition": "the arrangement of the parts of a picture; drawing its design",
+      "synonyms": [
+        "design",
+        "layout",
+        "arrangement"
+      ],
+      "de": "die Komposition, der Bildaufbau"
+    },
+    "coloring": {
+      "lemma": "coloring",
+      "pos": "noun",
+      "definition": "the act of adding color to a picture",
+      "synonyms": [
+        "painting",
+        "tinting",
+        "coloration"
+      ],
+      "de": "das Kolorieren, die Farbgebung"
+    },
+    "scholars": {
+      "lemma": "scholar",
+      "pos": "noun",
+      "definition": "a person who studies a subject in depth, especially at a university",
+      "synonyms": [
+        "academic",
+        "researcher",
+        "expert"
+      ],
+      "de": "der Gelehrte, der Wissenschaftler"
+    },
+    "described": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "characterize",
+        "depict"
+      ],
+      "de": "beschreiben"
+    },
+    "kind": {
+      "lemma": "kind",
+      "pos": "noun",
+      "definition": "a type or sort ('a kind of' = something like)",
+      "synonyms": [
+        "sort",
+        "type",
+        "form"
+      ],
+      "de": "die Art"
+    },
+    "assembly": {
+      "lemma": "assembly",
+      "pos": "noun",
+      "definition": "the putting together of parts ('assembly line' = a factory system in which each worker adds one part)",
+      "synonyms": [
+        "construction",
+        "production",
+        "putting together"
+      ],
+      "de": "die Montage ('assembly line' = das Fließband)"
+    },
+    "line": {
+      "lemma": "line",
+      "pos": "noun",
+      "definition": "a row or series ('assembly line' = a factory system in which each worker adds one part)",
+      "synonyms": [
+        "row",
+        "series",
+        "chain"
+      ],
+      "de": "die Linie, die Reihe ('assembly line' = das Fließband)"
+    },
+    "individual": {
+      "lemma": "individual",
+      "pos": "adjective",
+      "definition": "belonging to one particular person",
+      "synonyms": [
+        "personal",
+        "single",
+        "distinct"
+      ],
+      "de": "individuell, einzeln"
+    },
+    "style": {
+      "lemma": "style",
+      "pos": "noun",
+      "definition": "the particular way an artist does things, which makes the work recognizable",
+      "synonyms": [
+        "manner",
+        "touch",
+        "approach"
+      ],
+      "de": "der Stil"
+    },
+    "submerged": {
+      "lemma": "submerge",
+      "pos": "verb",
+      "definition": "to hide something so that it cannot be seen",
+      "synonyms": [
+        "bury",
+        "hide",
+        "suppress"
+      ],
+      "de": "untergehen lassen, verdecken"
+    },
+    "art": {
+      "lemma": "art",
+      "pos": "noun",
+      "definition": "paintings, drawings and other visual works as a subject of study",
+      "synonyms": [
+        "fine art",
+        "visual art"
+      ],
+      "de": "die Kunst"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "farah": {
+      "lemma": "Farah",
+      "pos": "proper noun",
+      "definition": "first name of Farah Qureshi, an art historian mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Kunsthistorikerin"
+    },
+    "qureshi": {
+      "lemma": "Qureshi",
+      "pos": "proper noun",
+      "definition": "surname of Farah Qureshi, an art historian mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Kunsthistorikerin"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a point that contrasts with what was said before",
+      "synonyms": [
+        "nevertheless",
+        "but",
+        "yet"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "throughout": {
+      "lemma": "throughout",
+      "pos": "preposition",
+      "definition": "during the whole of a period of time",
+      "synonyms": [
+        "during",
+        "all through",
+        "for the whole of"
+      ],
+      "de": "während des gesamten, hindurch"
+    },
+    "illustrated": {
+      "lemma": "illustrated",
+      "pos": "adjective",
+      "definition": "with pictures in it",
+      "synonyms": [
+        "pictorial",
+        "decorated",
+        "with pictures"
+      ],
+      "de": "illustriert, bebildert"
+    },
+    "manuscript": {
+      "lemma": "manuscript",
+      "pos": "noun",
+      "definition": "a book written and decorated by hand",
+      "synonyms": [
+        "codex",
+        "handwritten book",
+        "volume"
+      ],
+      "de": "die Handschrift, das Manuskript"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "adjective",
+      "definition": "coming at the end",
+      "synonyms": [
+        "final",
+        "closing",
+        "concluding"
+      ],
+      "de": "letzte"
+    },
+    "decade": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "ten-year period"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "sixteenth": {
+      "lemma": "sixteenth",
+      "pos": "adjective",
+      "definition": "coming after fifteen others in order ('sixteenth century' = the 1500s)",
+      "synonyms": [
+        "16th"
+      ],
+      "de": "sechzehnte"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "age",
+        "era"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "faces": {
+      "lemma": "face",
+      "pos": "noun",
+      "definition": "the front of the head, with the eyes, nose and mouth",
+      "synonyms": [
+        "countenance",
+        "features",
+        "visage"
+      ],
+      "de": "das Gesicht"
+    },
+    "principal": {
+      "lemma": "principal",
+      "pos": "adjective",
+      "definition": "most important; main",
+      "synonyms": [
+        "main",
+        "chief",
+        "leading"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "figures": {
+      "lemma": "figure",
+      "pos": "noun",
+      "definition": "a person shown in a painting or drawing",
+      "synonyms": [
+        "character",
+        "person",
+        "subject"
+      ],
+      "de": "die Figur, die Gestalt"
+    },
+    "painted": {
+      "lemma": "paint",
+      "pos": "verb",
+      "definition": "to make a picture with paint",
+      "synonyms": [
+        "depict",
+        "portray",
+        "render"
+      ],
+      "de": "malen"
+    },
+    "artists": {
+      "lemma": "artist",
+      "pos": "noun",
+      "definition": "a person who makes art, such as paintings",
+      "synonyms": [
+        "painter",
+        "creator",
+        "craftsman"
+      ],
+      "de": "der Künstler, die Künstlerin"
+    },
+    "rendered": {
+      "lemma": "render",
+      "pos": "verb",
+      "definition": "to show or draw something in a particular way",
+      "synonyms": [
+        "depict",
+        "portray",
+        "draw"
+      ],
+      "de": "darstellen, wiedergeben"
+    },
+    "features": {
+      "lemma": "feature",
+      "pos": "noun",
+      "definition": "a part of the face, such as the eyes, nose or mouth",
+      "synonyms": [
+        "facial features",
+        "lineaments",
+        "traits"
+      ],
+      "de": "die Gesichtszüge"
+    },
+    "manner": {
+      "lemma": "manner",
+      "pos": "noun",
+      "definition": "the way something is done",
+      "synonyms": [
+        "way",
+        "style",
+        "fashion"
+      ],
+      "de": "die Art, die Weise"
+    },
+    "distinguishable": {
+      "lemma": "distinguishable",
+      "pos": "adjective",
+      "definition": "able to be told apart from others",
+      "synonyms": [
+        "recognizable",
+        "different",
+        "distinct"
+      ],
+      "de": "unterscheidbar"
+    },
+    "others": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "definition": "the remaining people or things in a group",
+      "synonyms": [
+        "the rest",
+        "the remainder"
+      ],
+      "de": "die anderen"
+    },
+    "supplied": {
+      "lemma": "supply",
+      "pos": "verb",
+      "definition": "to provide something that is needed",
+      "synonyms": [
+        "provide",
+        "furnish",
+        "give"
+      ],
+      "de": "bereitstellen, liefern"
+    },
+    "pages": {
+      "lemma": "page",
+      "pos": "noun",
+      "definition": "one side of a sheet of paper in a book",
+      "synonyms": [
+        "leaf",
+        "sheet",
+        "folio"
+      ],
+      "de": "die Seite"
+    },
+    "otherwise": {
+      "lemma": "otherwise",
+      "pos": "adverb",
+      "definition": "in other ways or respects",
+      "synonyms": [
+        "in other respects",
+        "apart from that",
+        "else"
+      ],
+      "de": "ansonsten, im Übrigen"
+    },
+    "completed": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to finish making something",
+      "synonyms": [
+        "finish",
+        "build",
+        "finalize"
+      ],
+      "de": "fertigstellen, vollenden"
+    },
+    "entirely": {
+      "lemma": "entirely",
+      "pos": "adverb",
+      "definition": "completely",
+      "synonyms": [
+        "completely",
+        "wholly",
+        "totally"
+      ],
+      "de": "völlig, gänzlich"
+    },
+    "different": {
+      "lemma": "different",
+      "pos": "adjective",
+      "definition": "not the same as another",
+      "synonyms": [
+        "distinct",
+        "various",
+        "separate"
+      ],
+      "de": "verschieden, unterschiedlich"
+    },
+    "teams": {
+      "lemma": "team",
+      "pos": "noun",
+      "definition": "a group of people who work together",
+      "synonyms": [
+        "group",
+        "crew",
+        "unit"
+      ],
+      "de": "das Team, die Gruppe"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to express something clearly in words",
+      "synonyms": [
+        "express",
+        "declare",
+        "say"
+      ],
+      "de": "darlegen, angeben"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or point being expressed",
+      "synonyms": [
+        "point",
+        "concept",
+        "message"
+      ],
+      "de": "die Idee, der Gedanke"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "court": {
+      "lemma": "court",
+      "pos": "noun",
+      "definition": "the place where a ruler lives and the people around him or her",
+      "synonyms": [
+        "royal household",
+        "palace",
+        "royal circle"
+      ],
+      "de": "der Hof"
+    },
+    "usually": {
+      "lemma": "usually",
+      "pos": "adverb",
+      "definition": "in most cases",
+      "synonyms": [
+        "generally",
+        "normally",
+        "typically"
+      ],
+      "de": "gewöhnlich, meistens"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "writing or art that someone has produced",
+      "synonyms": [
+        "writing",
+        "output",
+        "pieces"
+      ],
+      "de": "das Werk, die Arbeiten"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "definition": "only one",
+      "synonyms": [
+        "one",
+        "sole",
+        "lone",
+        "individual"
+      ],
+      "de": "einzig, einzeln"
+    },
+    "named": {
+      "lemma": "name",
+      "pos": "verb",
+      "definition": "to give the name of someone",
+      "synonyms": [
+        "identify",
+        "list",
+        "mention"
+      ],
+      "de": "nennen, benennen"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "contributors": {
+      "lemma": "contributor",
+      "pos": "noun",
+      "definition": "a person who helps produce something",
+      "synonyms": [
+        "participant",
+        "collaborator",
+        "helper"
+      ],
+      "de": "der Mitwirkende, die Mitwirkende"
+    },
+    "regarded": {
+      "lemma": "regard",
+      "pos": "verb",
+      "definition": "to think of something in a particular way",
+      "synonyms": [
+        "consider",
+        "view",
+        "see"
+      ],
+      "de": "betrachten, ansehen"
+    },
+    "important": {
+      "lemma": "important",
+      "pos": "adjective",
+      "definition": "having great value or effect",
+      "synonyms": [
+        "significant",
+        "essential",
+        "crucial"
+      ],
+      "de": "wichtig"
+    },
+    "element": {
+      "lemma": "element",
+      "pos": "noun",
+      "definition": "one part of a whole",
+      "synonyms": [
+        "part",
+        "component",
+        "feature"
+      ],
+      "de": "das Element, der Bestandteil"
+    },
+    "painting": {
+      "lemma": "painting",
+      "pos": "noun",
+      "definition": "a picture made with paint",
+      "synonyms": [
+        "picture",
+        "artwork",
+        "canvas"
+      ],
+      "de": "das Gemälde, das Bild"
+    },
+    "therefore": {
+      "lemma": "therefore",
+      "pos": "adverb",
+      "definition": "for that reason; as a result",
+      "synonyms": [
+        "thus",
+        "consequently",
+        "hence"
+      ],
+      "de": "deshalb, daher"
+    },
+    "reserved": {
+      "lemma": "reserve",
+      "pos": "verb",
+      "definition": "to keep something for a particular person or purpose",
+      "synonyms": [
+        "set aside",
+        "keep",
+        "save"
+      ],
+      "de": "vorbehalten"
+    },
+    "finest": {
+      "lemma": "fine",
+      "pos": "adjective",
+      "definition": "of high quality (finest = the best)",
+      "synonyms": [
+        "best",
+        "most skilled",
+        "top"
+      ],
+      "de": "fein (die besten)"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "unreliable": {
+      "lemma": "unreliable",
+      "pos": "adjective",
+      "definition": "not able to be trusted",
+      "synonyms": [
+        "untrustworthy",
+        "doubtful",
+        "questionable"
+      ],
+      "de": "unzuverlässig"
+    },
+    "guide": {
+      "lemma": "guide",
+      "pos": "noun",
+      "definition": "something that helps you understand or find out about something",
+      "synonyms": [
+        "indicator",
+        "clue",
+        "key"
+      ],
+      "de": "der Anhaltspunkt, der Leitfaden"
+    },
+    "actually": {
+      "lemma": "actually",
+      "pos": "adverb",
+      "definition": "in fact; really",
+      "synonyms": [
+        "really",
+        "in fact",
+        "truly"
+      ],
+      "de": "tatsächlich, eigentlich"
+    },
+    "produced": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to make or create something",
+      "synonyms": [
+        "make",
+        "create",
+        "manufacture"
+      ],
+      "de": "herstellen, schaffen"
+    },
+    "findings": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "discovery",
+        "result",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show or point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "collaborative": {
+      "lemma": "collaborative",
+      "pos": "adjective",
+      "definition": "done by several people working together",
+      "synonyms": [
+        "joint",
+        "shared",
+        "cooperative"
+      ],
+      "de": "gemeinschaftlich, kollaborativ"
+    },
+    "production": {
+      "lemma": "production",
+      "pos": "noun",
+      "definition": "the process of making something",
+      "synonyms": [
+        "making",
+        "creation",
+        "manufacture"
+      ],
+      "de": "die Herstellung, die Produktion"
+    },
+    "necessarily": {
+      "lemma": "necessarily",
+      "pos": "adverb",
+      "definition": "in every case; unavoidably ('not necessarily' = not always)",
+      "synonyms": [
+        "inevitably",
+        "automatically",
+        "of necessity"
+      ],
+      "de": "notwendigerweise"
+    },
+    "erase": {
+      "lemma": "erase",
+      "pos": "verb",
+      "definition": "to remove something completely",
+      "synonyms": [
+        "wipe out",
+        "eliminate",
+        "efface"
+      ],
+      "de": "auslöschen, tilgen"
+    },
+    "distinctions": {
+      "lemma": "distinction",
+      "pos": "noun",
+      "definition": "a difference between similar things",
+      "synonyms": [
+        "difference",
+        "contrast",
+        "differentiation"
+      ],
+      "de": "der Unterschied"
+    },
+    "painters": {
+      "lemma": "painter",
+      "pos": "noun",
+      "definition": "an artist who paints pictures",
+      "synonyms": [
+        "artist",
+        "illustrator",
+        "miniaturist"
+      ],
+      "de": "der Maler, die Malerin"
+    }
+  }
+}

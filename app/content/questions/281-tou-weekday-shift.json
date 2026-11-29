@@ -1,0 +1,867 @@
+{
+  "id": "q-tou-weekday-shift",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "Time-of-use electricity tariffs, which charge more during the evening hours of heaviest demand, have prompted a narrower debate than they once did: few economists still doubt that households respond mainly by moving consumption to other hours rather than giving it up. The dispute is over where it goes. Critics expect it to bunch up as soon as the high price ends, creating a new peak late in the evening. In one utility's trial, households were randomly assigned either to a flat rate or to a tariff whose higher price applied from 4 to 9 p.m.; analyzing a typical weekday, economist Rafael Medeiros-Kuhn argues that the critics' fear was not borne out."
+    }
+  ],
+  "chart": {
+    "kind": "bar",
+    "title": "Average electricity use per household on a weekday",
+    "yLabel": "Electricity use",
+    "unit": " kWh",
+    "categories": [
+      "7 a.m.–4 p.m.",
+      "4–9 p.m.",
+      "9 p.m.–midnight",
+      "Midnight–7 a.m."
+    ],
+    "series": [
+      {
+        "name": "Flat rate",
+        "values": [
+          5.6,
+          6.0,
+          2.4,
+          4.0
+        ]
+      },
+      {
+        "name": "Time-of-use tariff",
+        "values": [
+          5.7,
+          4.6,
+          2.6,
+          5.1
+        ]
+      }
+    ]
+  },
+  "question": "Which choice most effectively uses data from the graph to support Medeiros-Kuhn's argument?",
+  "choices": {
+    "A": "Tariff households used 1.4 kWh less from 4 to 9 p.m. and 1.4 kWh more across the other hours, so their daily total was unchanged.",
+    "B": "Tariff households used about twice as much electricity after midnight as in the three hours after the price fell, 5.1 versus 2.6 kWh.",
+    "C": "From 7 a.m. to 4 p.m., tariff households and flat-rate households used nearly the same amount of electricity, 5.7 and 5.6 kWh.",
+    "D": "Relative to flat-rate households, tariff households added more than five times as much use after midnight as between 9 p.m. and midnight."
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "The text concedes that households move their consumption; the dispute is where it goes, and the critics predict a new peak right after the high price ends at 9 p.m. What the tariff added in any period is its use minus flat-rate use in that period. From 9 p.m. to midnight that is 2.6 − 2.4 = 0.2 kWh; after midnight it is 5.1 − 4.0 = 1.1 kWh, more than five times as much. The moved use landed overnight, not in a late-evening peak, which is what D says.",
+  "why": {
+    "A": "True, but it proves the conceded point. The text says few economists doubt that use is moved rather than given up; the argument is about where it went, and A never says.",
+    "B": "The strongest trap: it seems to show use landing overnight rather than just after 9 p.m., but it compares raw levels within one group. Flat-rate households also use far more after midnight (4.0 versus 2.4 kWh), a longer stretch of hours; only the gain over flat-rate households shows where the moved use went.",
+    "C": "True but unresponsive. Daytime use barely changed, which says nothing about whether the moved use formed a new late-evening peak."
+  },
+  "glossary": {
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employs",
+        "applies",
+        "draws on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and numbers collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ],
+      "de": "die Daten"
+    },
+    "graph": {
+      "lemma": "graph",
+      "pos": "noun",
+      "definition": "a drawing that shows numbers as bars or lines",
+      "synonyms": [
+        "chart",
+        "diagram",
+        "plot"
+      ],
+      "de": "das Diagramm"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to give evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim backed by reasons",
+      "synonyms": [
+        "case",
+        "contention",
+        "position"
+      ],
+      "de": "das Argument, die These"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to claim and give reasons for",
+      "synonyms": [
+        "contends",
+        "maintains",
+        "claims"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "economist": {
+      "lemma": "economist",
+      "pos": "noun",
+      "definition": "an expert who studies how money, goods and work are produced and shared",
+      "synonyms": [
+        "financial analyst",
+        "political economist"
+      ],
+      "de": "der Ökonom, die Ökonomin"
+    },
+    "economists": {
+      "lemma": "economist",
+      "pos": "noun",
+      "definition": "experts who study how money, goods and work are produced and shared",
+      "synonyms": [
+        "financial analysts",
+        "political economists"
+      ],
+      "de": "die Ökonomen"
+    },
+    "time-of-use": {
+      "lemma": "time-of-use",
+      "pos": "adjective",
+      "definition": "priced according to the time of day when power is used",
+      "synonyms": [
+        "time-based",
+        "peak-priced",
+        "time-varying"
+      ],
+      "de": "zeitabhängig (Tarif)"
+    },
+    "electricity": {
+      "lemma": "electricity",
+      "pos": "noun",
+      "definition": "electric power supplied to homes",
+      "synonyms": [
+        "power",
+        "current",
+        "energy"
+      ],
+      "de": "der Strom, die Elektrizität"
+    },
+    "tariffs": {
+      "lemma": "tariff",
+      "pos": "noun",
+      "definition": "a fixed list of prices charged for a service such as electricity",
+      "synonyms": [
+        "rate plans",
+        "price schedules",
+        "pricing schemes"
+      ],
+      "de": "die Tarife"
+    },
+    "tariff": {
+      "lemma": "tariff",
+      "pos": "noun",
+      "definition": "a fixed list of prices charged for a service such as electricity; here also used before a noun",
+      "synonyms": [
+        "rate plan",
+        "price schedule",
+        "pricing scheme"
+      ],
+      "de": "der Tarif; Tarif-"
+    },
+    "charge": {
+      "lemma": "charge",
+      "pos": "verb",
+      "definition": "to ask a price for something",
+      "synonyms": [
+        "bill",
+        "ask",
+        "levy"
+      ],
+      "de": "berechnen, verlangen"
+    },
+    "hours": {
+      "lemma": "hour",
+      "pos": "noun",
+      "definition": "periods of sixty minutes; times of day",
+      "synonyms": [
+        "periods",
+        "times"
+      ],
+      "de": "die Stunden"
+    },
+    "heaviest": {
+      "lemma": "heavy",
+      "pos": "adjective",
+      "definition": "greatest in amount",
+      "synonyms": [
+        "greatest",
+        "highest",
+        "largest"
+      ],
+      "de": "stärkste, höchste"
+    },
+    "demand": {
+      "lemma": "demand",
+      "pos": "noun",
+      "definition": "the amount of electricity people want to use",
+      "synonyms": [
+        "need",
+        "consumption",
+        "load"
+      ],
+      "de": "die Nachfrage"
+    },
+    "households": {
+      "lemma": "household",
+      "pos": "noun",
+      "definition": "the people who live together in one home",
+      "synonyms": [
+        "homes",
+        "families",
+        "residences"
+      ],
+      "de": "die Haushalte"
+    },
+    "respond": {
+      "lemma": "respond",
+      "pos": "verb",
+      "definition": "to act in reaction to something",
+      "synonyms": [
+        "react",
+        "reply",
+        "adjust"
+      ],
+      "de": "reagieren"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "particular moments or periods of the day",
+      "synonyms": [
+        "moments",
+        "periods",
+        "hours"
+      ],
+      "de": "die Zeiten"
+    },
+    "utility": {
+      "lemma": "utility",
+      "pos": "noun",
+      "definition": "a company that supplies electricity, gas or water",
+      "synonyms": [
+        "power company",
+        "supplier",
+        "provider"
+      ],
+      "de": "der Versorger, das Energieversorgungsunternehmen"
+    },
+    "trial": {
+      "lemma": "trial",
+      "pos": "noun",
+      "definition": "a test of a policy or treatment on real people",
+      "synonyms": [
+        "experiment",
+        "test",
+        "study"
+      ],
+      "de": "der Versuch, die Studie"
+    },
+    "randomly": {
+      "lemma": "randomly",
+      "pos": "adverb",
+      "definition": "by chance, without a pattern or choice",
+      "synonyms": [
+        "by chance",
+        "arbitrarily",
+        "haphazardly"
+      ],
+      "de": "zufällig"
+    },
+    "assigned": {
+      "lemma": "assign",
+      "pos": "verb",
+      "definition": "to put someone into a group",
+      "synonyms": [
+        "allocated",
+        "placed",
+        "allotted"
+      ],
+      "de": "zugeteilt"
+    },
+    "flat": {
+      "lemma": "flat",
+      "pos": "adjective",
+      "definition": "the same at all times; not changing",
+      "synonyms": [
+        "fixed",
+        "uniform",
+        "constant"
+      ],
+      "de": "einheitlich, pauschal"
+    },
+    "rate": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "a price charged per unit",
+      "synonyms": [
+        "price",
+        "charge",
+        "tariff"
+      ],
+      "de": "der Tarif, der Preis"
+    },
+    "higher": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater in amount",
+      "synonyms": [
+        "greater",
+        "steeper",
+        "larger"
+      ],
+      "de": "höher"
+    },
+    "price": {
+      "lemma": "price",
+      "pos": "noun",
+      "definition": "the amount of money charged",
+      "synonyms": [
+        "cost",
+        "charge",
+        "rate"
+      ],
+      "de": "der Preis"
+    },
+    "applied": {
+      "lemma": "apply",
+      "pos": "verb",
+      "definition": "to be in force; to be used",
+      "synonyms": [
+        "held",
+        "was in force",
+        "operated"
+      ],
+      "de": "galt"
+    },
+    "p": {
+      "lemma": "p.m.",
+      "pos": "abbreviation",
+      "definition": "part of 'p.m.': after noon (from Latin post meridiem)",
+      "synonyms": [
+        "afternoon",
+        "evening"
+      ],
+      "de": "nachmittags, abends"
+    },
+    "m": {
+      "lemma": "p.m./a.m.",
+      "pos": "abbreviation",
+      "definition": "part of 'a.m.' or 'p.m.' (meridiem: noon)",
+      "synonyms": [
+        "meridiem"
+      ],
+      "de": "Teil von a.m./p.m."
+    },
+    "rafael": {
+      "lemma": "Rafael",
+      "pos": "proper noun",
+      "definition": "first name of the economist in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Ökonomen"
+    },
+    "medeiros-kuhn": {
+      "lemma": "Medeiros-Kuhn",
+      "pos": "proper noun",
+      "definition": "family name of the economist in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Ökonomen"
+    },
+    "consumption": {
+      "lemma": "consumption",
+      "pos": "noun",
+      "definition": "the amount of energy or goods used",
+      "synonyms": [
+        "use",
+        "usage",
+        "intake"
+      ],
+      "de": "der Verbrauch"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to consume energy or goods",
+      "synonyms": [
+        "consumed",
+        "drew",
+        "spent"
+      ],
+      "de": "verbrauchten"
+    },
+    "kwh": {
+      "lemma": "kWh",
+      "pos": "noun",
+      "definition": "kilowatt-hour, a unit of electrical energy",
+      "synonyms": [
+        "kilowatt-hour",
+        "unit of energy"
+      ],
+      "de": "die Kilowattstunde"
+    },
+    "flat-rate": {
+      "lemma": "flat-rate",
+      "pos": "adjective",
+      "definition": "paying the same price at all times",
+      "synonyms": [
+        "fixed-price",
+        "single-rate",
+        "uniform-rate"
+      ],
+      "de": "mit Einheitstarif"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost",
+      "synonyms": [
+        "almost",
+        "close to",
+        "about"
+      ],
+      "de": "fast, beinahe"
+    },
+    "total": {
+      "lemma": "total",
+      "pos": "noun",
+      "definition": "the whole amount ('in total' = altogether)",
+      "synonyms": [
+        "sum",
+        "whole",
+        "aggregate"
+      ],
+      "de": "die Summe (insgesamt)"
+    },
+    "weekday": {
+      "lemma": "weekday",
+      "pos": "noun",
+      "definition": "a day from Monday to Friday; here used before a noun",
+      "synonyms": [
+        "workday",
+        "business day",
+        "working day"
+      ],
+      "de": "der Werktag; Werktags-"
+    },
+    "evening": {
+      "lemma": "evening",
+      "pos": "noun",
+      "definition": "the time between late afternoon and night; here used before a noun",
+      "synonyms": [
+        "dusk",
+        "nightfall",
+        "late afternoon"
+      ],
+      "de": "der Abend; Abend-"
+    },
+    "prompted": {
+      "lemma": "prompt",
+      "pos": "verb",
+      "definition": "to cause or give rise to",
+      "synonyms": [
+        "caused",
+        "provoked",
+        "triggered"
+      ],
+      "de": "auslösen, veranlassen"
+    },
+    "narrower": {
+      "lemma": "narrow",
+      "pos": "adjective",
+      "definition": "more limited in range",
+      "synonyms": [
+        "more limited",
+        "more focused",
+        "tighter"
+      ],
+      "de": "enger, begrenzter"
+    },
+    "debate": {
+      "lemma": "debate",
+      "pos": "noun",
+      "definition": "a discussion between people who disagree",
+      "synonyms": [
+        "argument",
+        "dispute",
+        "discussion"
+      ],
+      "de": "die Debatte"
+    },
+    "doubt": {
+      "lemma": "doubt",
+      "pos": "verb",
+      "definition": "to think something is probably not true",
+      "synonyms": [
+        "question",
+        "dispute",
+        "distrust"
+      ],
+      "de": "bezweifeln"
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "adverb",
+      "definition": "mostly; above all",
+      "synonyms": [
+        "mostly",
+        "chiefly",
+        "largely"
+      ],
+      "de": "hauptsächlich"
+    },
+    "moving": {
+      "lemma": "move",
+      "pos": "verb",
+      "definition": "to put something at a different time or place",
+      "synonyms": [
+        "shifting",
+        "transferring",
+        "relocating"
+      ],
+      "de": "verlagern"
+    },
+    "giving": {
+      "lemma": "give up",
+      "pos": "phrasal verb",
+      "definition": "'giving up' = doing without",
+      "synonyms": [
+        "abandoning",
+        "forgoing",
+        "dropping"
+      ],
+      "de": "aufgeben, verzichten"
+    },
+    "dispute": {
+      "lemma": "dispute",
+      "pos": "noun",
+      "definition": "a disagreement",
+      "synonyms": [
+        "disagreement",
+        "argument",
+        "controversy"
+      ],
+      "de": "der Streit, die Streitfrage"
+    },
+    "goes": {
+      "lemma": "go",
+      "pos": "verb",
+      "definition": "to end up somewhere",
+      "synonyms": [
+        "ends up",
+        "lands",
+        "moves"
+      ],
+      "de": "hingehen, landen"
+    },
+    "critics": {
+      "lemma": "critic",
+      "pos": "noun",
+      "definition": "people who find fault with an idea or policy",
+      "synonyms": [
+        "detractors",
+        "skeptics",
+        "opponents"
+      ],
+      "de": "die Kritiker"
+    },
+    "expect": {
+      "lemma": "expect",
+      "pos": "verb",
+      "definition": "to think something will happen",
+      "synonyms": [
+        "predict",
+        "anticipate",
+        "forecast"
+      ],
+      "de": "erwarten"
+    },
+    "bunch": {
+      "lemma": "bunch up",
+      "pos": "phrasal verb",
+      "definition": "'bunch up' = to gather closely together",
+      "synonyms": [
+        "cluster",
+        "pile up",
+        "crowd together"
+      ],
+      "de": "sich ballen, sich häufen"
+    },
+    "soon": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "definition": "'as soon as' = at the moment when",
+      "synonyms": [
+        "the moment",
+        "right when",
+        "immediately"
+      ],
+      "de": "sobald"
+    },
+    "high": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "large in amount",
+      "synonyms": [
+        "elevated",
+        "steep",
+        "expensive"
+      ],
+      "de": "hoch"
+    },
+    "ends": {
+      "lemma": "end",
+      "pos": "verb",
+      "definition": "to stop",
+      "synonyms": [
+        "stops",
+        "finishes",
+        "ceases"
+      ],
+      "de": "endet"
+    },
+    "creating": {
+      "lemma": "create",
+      "pos": "verb",
+      "definition": "to bring into being",
+      "synonyms": [
+        "producing",
+        "forming",
+        "generating"
+      ],
+      "de": "erzeugen, schaffen"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "not existing before",
+      "synonyms": [
+        "fresh",
+        "additional",
+        "novel"
+      ],
+      "de": "neu"
+    },
+    "peak": {
+      "lemma": "peak",
+      "pos": "noun",
+      "definition": "the highest point of demand",
+      "synonyms": [
+        "high point",
+        "maximum",
+        "spike"
+      ],
+      "de": "die Spitze, der Spitzenwert"
+    },
+    "late": {
+      "lemma": "late",
+      "pos": "adjective",
+      "definition": "near the end of a period",
+      "synonyms": [
+        "later",
+        "advanced"
+      ],
+      "de": "spät"
+    },
+    "analyzing": {
+      "lemma": "analyze",
+      "pos": "verb",
+      "definition": "to study something closely to understand it",
+      "synonyms": [
+        "examining",
+        "studying",
+        "evaluating"
+      ],
+      "de": "analysieren"
+    },
+    "typical": {
+      "lemma": "typical",
+      "pos": "adjective",
+      "definition": "usual; representative",
+      "synonyms": [
+        "ordinary",
+        "usual",
+        "normal"
+      ],
+      "de": "typisch, gewöhnlich"
+    },
+    "fear": {
+      "lemma": "fear",
+      "pos": "noun",
+      "definition": "a worry that something bad will happen",
+      "synonyms": [
+        "worry",
+        "concern",
+        "apprehension"
+      ],
+      "de": "die Befürchtung"
+    },
+    "borne": {
+      "lemma": "bear out",
+      "pos": "phrasal verb",
+      "definition": "'borne out' = confirmed by evidence",
+      "synonyms": [
+        "confirmed",
+        "supported",
+        "vindicated"
+      ],
+      "de": "bestätigt"
+    },
+    "daily": {
+      "lemma": "daily",
+      "pos": "adjective",
+      "definition": "for one whole day",
+      "synonyms": [
+        "day's",
+        "per-day",
+        "everyday"
+      ],
+      "de": "täglich, Tages-"
+    },
+    "unchanged": {
+      "lemma": "unchanged",
+      "pos": "adjective",
+      "definition": "not different from before",
+      "synonyms": [
+        "the same",
+        "unaltered",
+        "steady"
+      ],
+      "de": "unverändert"
+    },
+    "twice": {
+      "lemma": "twice",
+      "pos": "adverb",
+      "definition": "two times as much",
+      "synonyms": [
+        "double",
+        "two times",
+        "doubly"
+      ],
+      "de": "doppelt so viel"
+    },
+    "midnight": {
+      "lemma": "midnight",
+      "pos": "noun",
+      "definition": "twelve o'clock at night",
+      "synonyms": [
+        "twelve at night",
+        "the middle of the night"
+      ],
+      "de": "die Mitternacht"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to go down",
+      "synonyms": [
+        "dropped",
+        "declined",
+        "decreased"
+      ],
+      "de": "fiel, sank"
+    },
+    "versus": {
+      "lemma": "versus",
+      "pos": "preposition",
+      "definition": "compared with",
+      "synonyms": [
+        "against",
+        "compared with",
+        "as opposed to"
+      ],
+      "de": "gegenüber"
+    },
+    "amount": {
+      "lemma": "amount",
+      "pos": "noun",
+      "definition": "a quantity",
+      "synonyms": [
+        "quantity",
+        "volume",
+        "sum"
+      ],
+      "de": "die Menge"
+    },
+    "relative": {
+      "lemma": "relative to",
+      "pos": "phrase",
+      "definition": "'relative to' = compared with",
+      "synonyms": [
+        "compared with",
+        "in comparison to",
+        "against"
+      ],
+      "de": "im Vergleich zu"
+    },
+    "added": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to put on more",
+      "synonyms": [
+        "put on",
+        "increased by",
+        "tacked on"
+      ],
+      "de": "fügten hinzu, legten zu"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "noun",
+      "definition": "the amount of electricity consumed",
+      "synonyms": [
+        "consumption",
+        "usage",
+        "demand"
+      ],
+      "de": "der Verbrauch"
+    }
+  }
+}

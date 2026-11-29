@@ -1,0 +1,830 @@
+{
+  "id": "q-hermit-crab-chains",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "Hermit crabs must move into larger empty shells as they grow."
+    },
+    {
+      "kind": "note",
+      "text": "When a large shell appears, nearby crabs sometimes line up by size and swap shells in sequence, a behavior called a vacancy chain."
+    },
+    {
+      "kind": "note",
+      "text": "Biologist Ruth Okonkwo predicted that vacancy chains would form more often where crabs are densely crowded."
+    },
+    {
+      "kind": "note",
+      "text": "She placed single large empty shells on Belizean beaches with high and low crab densities."
+    },
+    {
+      "kind": "note",
+      "text": "Chains formed around 64% of shells at high-density sites and around 19% at low-density sites."
+    },
+    {
+      "kind": "note",
+      "text": "At high-density sites, chains more often broke down when a larger crab seized a shell by force."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to present the study's prediction and indicate whether the results supported it. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Okonkwo predicted that crowded hermit crabs would form vacancy chains more often, and her Belize results bore this out: chains formed around 64% of shells at dense sites, 19% at sparse ones.",
+    "B": "Crowded crabs, Okonkwo predicted, would form vacancy chains more often; at high-density sites, however, chains more often broke down when a larger crab seized a shell by force.",
+    "C": "Supporting her hypothesis, Okonkwo's Belize study found vacancy chains forming around 64% of shells at high-density sites and around 19% at low-density sites.",
+    "D": "To test her prediction that crowded crabs form vacancy chains more often, Okonkwo placed single large empty shells on Belizean beaches with high and low crab densities."
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "The goal has two parts: say what the study predicted, and say whether the results supported it. A states the prediction (crowded crabs form vacancy chains more often), says the results bore it out, and gives the figures that show it: about 64% of shells at dense sites against 19% at sparse ones.",
+  "why": {
+    "B": "States the prediction, and its \"however\" sounds like a verdict, but the breakdowns concern whether chains last, not how often they form. It never says whether the prediction held.",
+    "C": "The strongest trap. It reports the results and says they supported \"her hypothesis,\" but it never says what that hypothesis was, so the prediction is not presented.",
+    "D": "States the prediction and how it was tested, but it stops before the results, so it does not say whether they supported it."
+  },
+  "glossary": {
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (\"take notes\" = write down short points)",
+      "synonyms": [
+        "written down",
+        "jotted",
+        "recorded"
+      ],
+      "de": "(Notizen) machen, aufschreiben"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short written record of facts, made to remember them",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "hermit": {
+      "lemma": "hermit",
+      "pos": "noun",
+      "definition": "a person who lives alone (\"hermit crab\" = a crab that lives in an empty shell)",
+      "synonyms": [
+        "recluse",
+        "loner"
+      ],
+      "de": "der Einsiedler (der Einsiedlerkrebs)"
+    },
+    "crabs": {
+      "lemma": "crab",
+      "pos": "noun",
+      "definition": "a sea animal with a hard shell, ten legs and two claws",
+      "synonyms": [
+        "crustaceans",
+        "decapods"
+      ],
+      "de": "die Krabbe, der Krebs"
+    },
+    "move": {
+      "lemma": "move",
+      "pos": "verb",
+      "definition": "to go to live in a different place",
+      "synonyms": [
+        "relocate",
+        "shift",
+        "transfer"
+      ],
+      "de": "umziehen, wechseln"
+    },
+    "larger": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big",
+      "synonyms": [
+        "bigger",
+        "roomier",
+        "greater"
+      ],
+      "de": "größer"
+    },
+    "empty": {
+      "lemma": "empty",
+      "pos": "adjective",
+      "definition": "containing nothing",
+      "synonyms": [
+        "vacant",
+        "unoccupied",
+        "hollow"
+      ],
+      "de": "leer"
+    },
+    "shells": {
+      "lemma": "shell",
+      "pos": "noun",
+      "definition": "the hard outer covering of a snail or sea animal",
+      "synonyms": [
+        "casings",
+        "husks",
+        "homes"
+      ],
+      "de": "das Schneckenhaus, die Muschelschale"
+    },
+    "grow": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to get bigger",
+      "synonyms": [
+        "get bigger",
+        "develop",
+        "increase"
+      ],
+      "de": "wachsen"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big",
+      "synonyms": [
+        "big",
+        "roomy",
+        "sizable"
+      ],
+      "de": "groß"
+    },
+    "shell": {
+      "lemma": "shell",
+      "pos": "noun",
+      "definition": "the hard outer covering of a snail or sea animal",
+      "synonyms": [
+        "casing",
+        "husk",
+        "home"
+      ],
+      "de": "das Schneckenhaus, die Muschelschale"
+    },
+    "appears": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to become available or come into view",
+      "synonyms": [
+        "turns up",
+        "shows up",
+        "emerges"
+      ],
+      "de": "auftauchen, erscheinen"
+    },
+    "nearby": {
+      "lemma": "nearby",
+      "pos": "adjective",
+      "definition": "close by",
+      "synonyms": [
+        "neighboring",
+        "adjacent",
+        "close"
+      ],
+      "de": "in der Nähe, benachbart"
+    },
+    "sometimes": {
+      "lemma": "sometimes",
+      "pos": "adverb",
+      "definition": "on some occasions",
+      "synonyms": [
+        "occasionally",
+        "at times",
+        "now and then"
+      ],
+      "de": "manchmal"
+    },
+    "line": {
+      "lemma": "line",
+      "pos": "verb",
+      "definition": "to stand in a row (\"line up\")",
+      "synonyms": [
+        "queue",
+        "form a row",
+        "arrange themselves"
+      ],
+      "de": "sich aufreihen (\"line up\")"
+    },
+    "size": {
+      "lemma": "size",
+      "pos": "noun",
+      "definition": "how big something is",
+      "synonyms": [
+        "dimensions",
+        "bulk",
+        "magnitude"
+      ],
+      "de": "die Größe"
+    },
+    "swap": {
+      "lemma": "swap",
+      "pos": "verb",
+      "definition": "to exchange one thing for another",
+      "synonyms": [
+        "exchange",
+        "trade",
+        "switch"
+      ],
+      "de": "tauschen"
+    },
+    "sequence": {
+      "lemma": "sequence",
+      "pos": "noun",
+      "definition": "a series of things that follow each other in order (\"in sequence\" = one after another)",
+      "synonyms": [
+        "order",
+        "succession",
+        "series"
+      ],
+      "de": "die Reihenfolge, die Abfolge"
+    },
+    "behavior": {
+      "lemma": "behavior",
+      "pos": "noun",
+      "definition": "the way an animal acts",
+      "synonyms": [
+        "conduct",
+        "activity",
+        "habit"
+      ],
+      "de": "das Verhalten"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "definition": "to give a name to",
+      "synonyms": [
+        "named",
+        "termed",
+        "known as"
+      ],
+      "de": "genannt"
+    },
+    "vacancy": {
+      "lemma": "vacancy",
+      "pos": "noun",
+      "definition": "an empty place (\"vacancy chain\" = a series of moves into places left empty)",
+      "synonyms": [
+        "opening",
+        "gap",
+        "empty spot"
+      ],
+      "de": "die Leerstelle (die Leerstellenkette)"
+    },
+    "chain": {
+      "lemma": "chain",
+      "pos": "noun",
+      "definition": "a series of connected events",
+      "synonyms": [
+        "sequence",
+        "series",
+        "succession"
+      ],
+      "de": "die Kette"
+    },
+    "biologist": {
+      "lemma": "biologist",
+      "pos": "noun",
+      "definition": "a scientist who studies living things",
+      "synonyms": [
+        "life scientist",
+        "naturalist",
+        "zoologist"
+      ],
+      "de": "der Biologe, die Biologin"
+    },
+    "ruth": {
+      "lemma": "Ruth",
+      "pos": "proper noun",
+      "definition": "a first name (Ruth Okonkwo, an invented biologist)",
+      "synonyms": [],
+      "de": "Ruth"
+    },
+    "okonkwo": {
+      "lemma": "Okonkwo",
+      "pos": "proper noun",
+      "definition": "a family name (Ruth Okonkwo, an invented biologist)",
+      "synonyms": [],
+      "de": "Okonkwo"
+    },
+    "predicted": {
+      "lemma": "predict",
+      "pos": "verb",
+      "definition": "to say that something will happen",
+      "synonyms": [
+        "forecast",
+        "expected",
+        "anticipated"
+      ],
+      "de": "vorhersagen"
+    },
+    "chains": {
+      "lemma": "chain",
+      "pos": "noun",
+      "definition": "a series of connected events",
+      "synonyms": [
+        "sequences",
+        "series",
+        "successions"
+      ],
+      "de": "die Kette"
+    },
+    "form": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come into being",
+      "synonyms": [
+        "develop",
+        "arise",
+        "take shape"
+      ],
+      "de": "sich bilden, entstehen"
+    },
+    "densely": {
+      "lemma": "densely",
+      "pos": "adverb",
+      "definition": "closely packed together",
+      "synonyms": [
+        "thickly",
+        "tightly",
+        "compactly"
+      ],
+      "de": "dicht"
+    },
+    "crowded": {
+      "lemma": "crowded",
+      "pos": "adjective",
+      "definition": "with many individuals close together",
+      "synonyms": [
+        "packed",
+        "thronged",
+        "congested"
+      ],
+      "de": "gedrängt, dicht besiedelt"
+    },
+    "placed": {
+      "lemma": "place",
+      "pos": "verb",
+      "definition": "to put in a particular position",
+      "synonyms": [
+        "put",
+        "set",
+        "laid"
+      ],
+      "de": "platzieren, auslegen"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "definition": "only one",
+      "synonyms": [
+        "individual",
+        "lone",
+        "solitary"
+      ],
+      "de": "einzeln"
+    },
+    "belizean": {
+      "lemma": "Belizean",
+      "pos": "proper noun",
+      "definition": "in or from Belize",
+      "synonyms": [],
+      "de": "belizisch"
+    },
+    "beaches": {
+      "lemma": "beach",
+      "pos": "noun",
+      "definition": "an area of sand or stones beside the sea",
+      "synonyms": [
+        "shores",
+        "coasts",
+        "strands"
+      ],
+      "de": "der Strand"
+    },
+    "high": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "great in amount",
+      "synonyms": [
+        "great",
+        "large",
+        "elevated"
+      ],
+      "de": "hoch"
+    },
+    "low": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "small in amount",
+      "synonyms": [
+        "small",
+        "slight",
+        "reduced"
+      ],
+      "de": "niedrig"
+    },
+    "crab": {
+      "lemma": "crab",
+      "pos": "noun",
+      "definition": "a sea animal with a hard shell, ten legs and two claws",
+      "synonyms": [
+        "crustacean",
+        "decapod"
+      ],
+      "de": "die Krabbe, der Krebs"
+    },
+    "densities": {
+      "lemma": "density",
+      "pos": "noun",
+      "definition": "the number of animals in a given area",
+      "synonyms": [
+        "concentrations",
+        "crowding levels",
+        "numbers"
+      ],
+      "de": "die Dichte"
+    },
+    "formed": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come into being",
+      "synonyms": [
+        "developed",
+        "arose",
+        "took shape"
+      ],
+      "de": "sich bilden, entstehen"
+    },
+    "high-density": {
+      "lemma": "high-density",
+      "pos": "adjective",
+      "definition": "with many animals in a given area",
+      "synonyms": [
+        "crowded",
+        "packed",
+        "dense"
+      ],
+      "de": "mit hoher Dichte"
+    },
+    "sites": {
+      "lemma": "site",
+      "pos": "noun",
+      "definition": "a place where something is studied or happens",
+      "synonyms": [
+        "locations",
+        "spots",
+        "places"
+      ],
+      "de": "der Standort, der Ort"
+    },
+    "low-density": {
+      "lemma": "low-density",
+      "pos": "adjective",
+      "definition": "with few animals in a given area",
+      "synonyms": [
+        "sparse",
+        "thin",
+        "uncrowded"
+      ],
+      "de": "mit geringer Dichte"
+    },
+    "broke": {
+      "lemma": "break",
+      "pos": "verb",
+      "definition": "to stop working (\"break down\" = fail, collapse)",
+      "synonyms": [
+        "collapsed",
+        "failed",
+        "fell apart"
+      ],
+      "de": "zusammenbrechen (\"break down\")"
+    },
+    "seized": {
+      "lemma": "seize",
+      "pos": "verb",
+      "definition": "to take hold of something suddenly and by force",
+      "synonyms": [
+        "grabbed",
+        "snatched",
+        "took"
+      ],
+      "de": "an sich reißen, ergreifen"
+    },
+    "force": {
+      "lemma": "force",
+      "pos": "noun",
+      "definition": "physical strength or violence",
+      "synonyms": [
+        "strength",
+        "violence",
+        "might"
+      ],
+      "de": "die Gewalt"
+    },
+    "present": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to show or describe something to others",
+      "synonyms": [
+        "introduce",
+        "describe",
+        "set out"
+      ],
+      "de": "darstellen, vorstellen"
+    },
+    "indicate": {
+      "lemma": "indicate",
+      "pos": "verb",
+      "definition": "to show or make clear",
+      "synonyms": [
+        "show",
+        "state",
+        "signal"
+      ],
+      "de": "angeben, zeigen"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "what a study finds",
+      "synonyms": [
+        "findings",
+        "outcomes",
+        "data"
+      ],
+      "de": "das Ergebnis"
+    },
+    "supported": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to show that an idea is probably true",
+      "synonyms": [
+        "confirmed",
+        "backed",
+        "bore out"
+      ],
+      "de": "stützen, bestätigen"
+    },
+    "belize": {
+      "lemma": "Belize",
+      "pos": "proper noun",
+      "definition": "a country in Central America on the Caribbean Sea",
+      "synonyms": [],
+      "de": "Belize"
+    },
+    "bore": {
+      "lemma": "bear",
+      "pos": "verb",
+      "definition": "to show that something is true (\"bear out\" = confirm)",
+      "synonyms": [
+        "confirmed",
+        "supported",
+        "proved"
+      ],
+      "de": "bestätigen (\"bear out\")"
+    },
+    "dense": {
+      "lemma": "dense",
+      "pos": "adjective",
+      "definition": "closely packed",
+      "synonyms": [
+        "crowded",
+        "packed",
+        "thick"
+      ],
+      "de": "dicht"
+    },
+    "sparse": {
+      "lemma": "sparse",
+      "pos": "adjective",
+      "definition": "thinly scattered, with few individuals",
+      "synonyms": [
+        "thin",
+        "scattered",
+        "scant"
+      ],
+      "de": "spärlich, dünn besiedelt"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used instead of repeating a noun (here: sites)",
+      "synonyms": [
+        "those",
+        "them"
+      ],
+      "de": "die (anstelle eines Nomens)"
+    },
+    "prediction": {
+      "lemma": "prediction",
+      "pos": "noun",
+      "definition": "a statement about what will happen",
+      "synonyms": [
+        "forecast",
+        "expectation",
+        "hypothesis"
+      ],
+      "de": "die Vorhersage"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a piece of scientific research",
+      "synonyms": [
+        "research",
+        "investigation",
+        "experiment"
+      ],
+      "de": "die Studie"
+    },
+    "supporting": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to show that an idea is probably true",
+      "synonyms": [
+        "confirming",
+        "backing",
+        "bearing out"
+      ],
+      "de": "stützend, bestätigend"
+    },
+    "hypothesis": {
+      "lemma": "hypothesis",
+      "pos": "noun",
+      "definition": "an idea that a study tests",
+      "synonyms": [
+        "prediction",
+        "theory",
+        "supposition"
+      ],
+      "de": "die Hypothese"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something by study",
+      "synonyms": [
+        "discovered",
+        "observed",
+        "recorded"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "forming": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come into being",
+      "synonyms": [
+        "developing",
+        "arising",
+        "taking shape"
+      ],
+      "de": "sich bilden, entstehen"
+    },
+    "test": {
+      "lemma": "test",
+      "pos": "verb",
+      "definition": "to try out an idea to see whether it is true",
+      "synonyms": [
+        "check",
+        "examine",
+        "try"
+      ],
+      "de": "überprüfen, testen"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to add a point that contrasts with what came before",
+      "synonyms": [
+        "but",
+        "nevertheless",
+        "yet"
+      ],
+      "de": "jedoch, allerdings"
+    }
+  }
+}

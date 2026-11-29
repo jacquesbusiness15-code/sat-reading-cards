@@ -1,0 +1,922 @@
+{
+  "id": "q-salmon-nitrogen",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "blocks": [
+    {
+      "text": "It might seem that the tall spruce forests lining salmon streams in southeastern Alaska owe their growth simply to moisture, since trees near water have more of it. Yet nitrogen, not water, limits growth in many of these forests, and salmon that die after spawning carry nitrogen from the ocean inland, often in carcasses that bears drag among the trees. Because ocean nitrogen contains proportionally more of the heavy isotope nitrogen-15 than nitrogen from land does, forest ecologist Teodor Halvik could estimate its share in spruce needles: up to a quarter beside spawning reaches, but almost none beside stretches of the same streams that waterfalls keep salmon from reaching."
+    }
+  ],
+  "question": "Which choice best describes the overall structure of the text?",
+  "choices": {
+    "A": "It describes a pattern, explains how a chemical tracer works, and concludes that moisture plays no part in the growth of streamside trees.",
+    "B": "It offers an intuitive account of a pattern, presents evidence that confirms that account, and then notes an exception caused by waterfalls.",
+    "C": "It raises an obvious explanation for a pattern, introduces a factor that explanation overlooks, and reports a comparison that separates that factor from the obvious one.",
+    "D": "It introduces a method for measuring nitrogen and then evaluates how reliably the method distinguishes nitrogen from the ocean from nitrogen from land."
+  },
+  "answer": "C",
+  "explanation": "The text moves from the moisture explanation (\"It might seem\"), to the overlooked factor (salmon nitrogen, since nitrogen limits growth), to Halvik's comparison. That comparison is the key: stretches above and below waterfalls are on \"the same streams,\" so both have water, but only one gets salmon. Comparing them separates the salmon's contribution from moisture.",
+  "why": {
+    "A": "Overstates the ending. The text shows salmon nitrogen matters; it never says moisture plays no part at all.",
+    "B": "Misreads the evidence. The isotope data support the overlooked factor, not the moisture account, and the waterfall stretches are the control in the comparison, not an exception.",
+    "D": "Wrong focus. The isotope method is a tool used along the way; the text never evaluates how reliable it is."
+  },
+  "glossary": {
+    "seem": {
+      "lemma": "seem",
+      "pos": "verb",
+      "definition": "to appear to be true",
+      "synonyms": [
+        "appear",
+        "look",
+        "strike one as"
+      ],
+      "de": "scheinen"
+    },
+    "tall": {
+      "lemma": "tall",
+      "pos": "adjective",
+      "definition": "of great height",
+      "synonyms": [
+        "high",
+        "towering",
+        "lofty"
+      ],
+      "de": "hoch, groß"
+    },
+    "spruce": {
+      "lemma": "spruce",
+      "pos": "noun",
+      "definition": "an evergreen tree with short, sharp needles",
+      "synonyms": [
+        "conifer",
+        "evergreen",
+        "fir"
+      ],
+      "de": "die Fichte"
+    },
+    "forests": {
+      "lemma": "forest",
+      "pos": "noun",
+      "definition": "a large area covered with trees",
+      "synonyms": [
+        "woodlands",
+        "woods",
+        "timberlands"
+      ],
+      "de": "der Wald"
+    },
+    "lining": {
+      "lemma": "line",
+      "pos": "verb",
+      "definition": "to form a row along the edge of something",
+      "synonyms": [
+        "bordering",
+        "edging",
+        "flanking"
+      ],
+      "de": "säumen"
+    },
+    "salmon": {
+      "lemma": "salmon",
+      "pos": "noun",
+      "definition": "a large fish that hatches in rivers, lives in the sea, and returns to rivers to breed",
+      "synonyms": [
+        "fish"
+      ],
+      "de": "der Lachs"
+    },
+    "streams": {
+      "lemma": "stream",
+      "pos": "noun",
+      "definition": "a small, narrow river",
+      "synonyms": [
+        "creeks",
+        "brooks",
+        "rivulets"
+      ],
+      "de": "der Bach"
+    },
+    "southeastern": {
+      "lemma": "southeastern",
+      "pos": "adjective",
+      "definition": "in or from the southeast",
+      "synonyms": [
+        "southeast"
+      ],
+      "de": "südöstlich"
+    },
+    "alaska": {
+      "lemma": "Alaska",
+      "pos": "proper noun",
+      "definition": "a large US state in the far northwest of North America",
+      "synonyms": [],
+      "de": "Alaska"
+    },
+    "owe": {
+      "lemma": "owe",
+      "pos": "verb",
+      "definition": "to have something because of someone or something ('owe X to Y')",
+      "synonyms": [
+        "credit",
+        "be indebted for",
+        "attribute"
+      ],
+      "de": "verdanken"
+    },
+    "growth": {
+      "lemma": "growth",
+      "pos": "noun",
+      "definition": "an increase in size",
+      "synonyms": [
+        "expansion",
+        "development",
+        "increase"
+      ],
+      "de": "das Wachstum"
+    },
+    "simply": {
+      "lemma": "simply",
+      "pos": "adverb",
+      "definition": "just; only",
+      "synonyms": [
+        "merely",
+        "just",
+        "only"
+      ],
+      "de": "einfach, bloß"
+    },
+    "moisture": {
+      "lemma": "moisture",
+      "pos": "noun",
+      "definition": "water or wetness in the soil or air",
+      "synonyms": [
+        "wetness",
+        "dampness",
+        "humidity"
+      ],
+      "de": "die Feuchtigkeit"
+    },
+    "trees": {
+      "lemma": "tree",
+      "pos": "noun",
+      "definition": "a tall plant with a wooden trunk and branches",
+      "synonyms": [
+        "timber",
+        "woody plants"
+      ],
+      "de": "der Baum"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid in seas, rivers and living bodies",
+      "synonyms": [
+        "H2O",
+        "liquid",
+        "fluid"
+      ],
+      "de": "das Wasser"
+    },
+    "nitrogen": {
+      "lemma": "nitrogen",
+      "pos": "noun",
+      "definition": "a chemical element that plants need to grow",
+      "synonyms": [
+        "N"
+      ],
+      "de": "der Stickstoff"
+    },
+    "limits": {
+      "lemma": "limit",
+      "pos": "verb",
+      "definition": "to keep something from increasing beyond a certain level",
+      "synonyms": [
+        "restricts",
+        "restrains",
+        "caps"
+      ],
+      "de": "begrenzen"
+    },
+    "die": {
+      "lemma": "die",
+      "pos": "verb",
+      "definition": "to stop living",
+      "synonyms": [
+        "perish",
+        "expire",
+        "pass away"
+      ],
+      "de": "sterben"
+    },
+    "spawning": {
+      "lemma": "spawning",
+      "pos": "adjective",
+      "definition": "where fish lay and fertilize their eggs",
+      "synonyms": [
+        "breeding",
+        "egg-laying"
+      ],
+      "de": "Laich-"
+    },
+    "carry": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to take something from one place to another",
+      "synonyms": [
+        "transport",
+        "bring",
+        "convey"
+      ],
+      "de": "tragen, befördern"
+    },
+    "ocean": {
+      "lemma": "ocean",
+      "pos": "noun",
+      "definition": "the large body of salt water covering most of the Earth",
+      "synonyms": [
+        "sea",
+        "deep"
+      ],
+      "de": "der Ozean, das Meer"
+    },
+    "inland": {
+      "lemma": "inland",
+      "pos": "adverb",
+      "definition": "away from the coast, toward the interior of a land",
+      "synonyms": [
+        "landward",
+        "into the interior",
+        "upcountry"
+      ],
+      "de": "landeinwärts"
+    },
+    "carcasses": {
+      "lemma": "carcass",
+      "pos": "noun",
+      "definition": "the dead body of an animal",
+      "synonyms": [
+        "bodies",
+        "remains",
+        "corpses"
+      ],
+      "de": "der Kadaver"
+    },
+    "bears": {
+      "lemma": "bear",
+      "pos": "noun",
+      "definition": "a large, heavy animal with thick fur",
+      "synonyms": [
+        "grizzlies",
+        "bruins"
+      ],
+      "de": "der Bär"
+    },
+    "drag": {
+      "lemma": "drag",
+      "pos": "verb",
+      "definition": "to pull something heavy along the ground",
+      "synonyms": [
+        "haul",
+        "pull",
+        "tow"
+      ],
+      "de": "schleppen, ziehen"
+    },
+    "contains": {
+      "lemma": "contain",
+      "pos": "verb",
+      "definition": "to have something inside it or as a part of it",
+      "synonyms": [
+        "holds",
+        "includes",
+        "has"
+      ],
+      "de": "enthalten"
+    },
+    "proportionally": {
+      "lemma": "proportionally",
+      "pos": "adverb",
+      "definition": "in relation to the total amount",
+      "synonyms": [
+        "relatively",
+        "comparatively",
+        "proportionately"
+      ],
+      "de": "anteilig, verhältnismäßig"
+    },
+    "heavy": {
+      "lemma": "heavy",
+      "pos": "adjective",
+      "definition": "having more mass; a 'heavy isotope' has extra neutrons",
+      "synonyms": [
+        "weighty",
+        "massive",
+        "dense"
+      ],
+      "de": "schwer"
+    },
+    "isotope": {
+      "lemma": "isotope",
+      "pos": "noun",
+      "definition": "one of two or more forms of an element whose atoms differ in mass",
+      "synonyms": [
+        "variant",
+        "nuclide"
+      ],
+      "de": "das Isotop"
+    },
+    "nitrogen-15": {
+      "lemma": "nitrogen-15",
+      "pos": "noun",
+      "definition": "a heavy, stable isotope of nitrogen, used as a chemical tracer",
+      "synonyms": [
+        "15N",
+        "heavy nitrogen"
+      ],
+      "de": "Stickstoff-15"
+    },
+    "land": {
+      "lemma": "land",
+      "pos": "noun",
+      "definition": "the solid surface of the Earth, not the sea",
+      "synonyms": [
+        "ground",
+        "earth",
+        "terra firma"
+      ],
+      "de": "das Land"
+    },
+    "forest": {
+      "lemma": "forest",
+      "pos": "noun",
+      "definition": "a large area covered with trees",
+      "synonyms": [
+        "woodland",
+        "woods",
+        "timberland"
+      ],
+      "de": "der Wald"
+    },
+    "ecologist": {
+      "lemma": "ecologist",
+      "pos": "noun",
+      "definition": "a scientist who studies how living things relate to each other and to their environment",
+      "synonyms": [
+        "environmental scientist",
+        "biologist",
+        "naturalist"
+      ],
+      "de": "der Ökologe, die Ökologin"
+    },
+    "teodor": {
+      "lemma": "Teodor",
+      "pos": "proper noun",
+      "definition": "first name of Teodor Halvik, an ecologist mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Ökologen"
+    },
+    "halvik": {
+      "lemma": "Halvik",
+      "pos": "proper noun",
+      "definition": "surname of Teodor Halvik, an ecologist mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Ökologen"
+    },
+    "estimate": {
+      "lemma": "estimate",
+      "pos": "verb",
+      "definition": "to calculate roughly the size or amount of something",
+      "synonyms": [
+        "gauge",
+        "approximate",
+        "assess"
+      ],
+      "de": "schätzen"
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "noun",
+      "definition": "a part of a whole",
+      "synonyms": [
+        "proportion",
+        "portion",
+        "fraction"
+      ],
+      "de": "der Anteil"
+    },
+    "needles": {
+      "lemma": "needle",
+      "pos": "noun",
+      "definition": "the thin, pointed leaf of a pine or spruce tree",
+      "synonyms": [
+        "leaves",
+        "spines"
+      ],
+      "de": "die Nadel"
+    },
+    "quarter": {
+      "lemma": "quarter",
+      "pos": "noun",
+      "definition": "one of four equal parts",
+      "synonyms": [
+        "fourth",
+        "25 percent"
+      ],
+      "de": "das Viertel"
+    },
+    "beside": {
+      "lemma": "beside",
+      "pos": "preposition",
+      "definition": "next to; at the side of",
+      "synonyms": [
+        "next to",
+        "alongside",
+        "by"
+      ],
+      "de": "neben"
+    },
+    "reaches": {
+      "lemma": "reach",
+      "pos": "noun",
+      "definition": "a stretch of a river between two points",
+      "synonyms": [
+        "stretches",
+        "sections",
+        "lengths"
+      ],
+      "de": "der Flussabschnitt"
+    },
+    "none": {
+      "lemma": "none",
+      "pos": "pronoun",
+      "definition": "not any",
+      "synonyms": [
+        "nothing",
+        "not any",
+        "zero"
+      ],
+      "de": "keiner, nichts"
+    },
+    "stretches": {
+      "lemma": "stretch",
+      "pos": "noun",
+      "definition": "a continuous section of a river or land",
+      "synonyms": [
+        "sections",
+        "reaches",
+        "lengths"
+      ],
+      "de": "der Abschnitt"
+    },
+    "waterfalls": {
+      "lemma": "waterfall",
+      "pos": "noun",
+      "definition": "a place where a river falls over a steep drop",
+      "synonyms": [
+        "falls",
+        "cascades",
+        "cataracts"
+      ],
+      "de": "der Wasserfall"
+    },
+    "keep": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to hold back or retain",
+      "synonyms": [
+        "retain",
+        "hold",
+        "preserve"
+      ],
+      "de": "behalten, zurückhalten"
+    },
+    "reaching": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at a place",
+      "synonyms": [
+        "getting to",
+        "arriving at",
+        "attaining"
+      ],
+      "de": "erreichen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "best": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "most successfully or accurately (best = in the most suitable way)",
+      "synonyms": [
+        "most accurately",
+        "most fully",
+        "most suitably"
+      ],
+      "de": "am besten"
+    },
+    "describes": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like or what it does",
+      "synonyms": [
+        "characterizes",
+        "explains",
+        "portrays"
+      ],
+      "de": "beschreiben"
+    },
+    "overall": {
+      "lemma": "overall",
+      "pos": "adjective",
+      "definition": "taking everything into account",
+      "synonyms": [
+        "general",
+        "total",
+        "whole"
+      ],
+      "de": "gesamt, Gesamt-"
+    },
+    "structure": {
+      "lemma": "structure",
+      "pos": "noun",
+      "definition": "the way the parts of something are arranged",
+      "synonyms": [
+        "organization",
+        "arrangement",
+        "framework"
+      ],
+      "de": "die Struktur, der Aufbau"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "pattern": {
+      "lemma": "pattern",
+      "pos": "noun",
+      "definition": "a regular way in which something happens or appears",
+      "synonyms": [
+        "trend",
+        "regularity",
+        "tendency"
+      ],
+      "de": "das Muster"
+    },
+    "explains": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give the reason for something",
+      "synonyms": [
+        "accounts for",
+        "clarifies",
+        "makes clear"
+      ],
+      "de": "erklären"
+    },
+    "chemical": {
+      "lemma": "chemical",
+      "pos": "adjective",
+      "definition": "relating to the substances things are made of",
+      "synonyms": [
+        "molecular",
+        "elemental"
+      ],
+      "de": "chemisch"
+    },
+    "tracer": {
+      "lemma": "tracer",
+      "pos": "noun",
+      "definition": "a substance used to follow where something goes",
+      "synonyms": [
+        "marker",
+        "tag",
+        "label"
+      ],
+      "de": "der Tracer, der Markierungsstoff"
+    },
+    "works": {
+      "lemma": "work",
+      "pos": "verb",
+      "definition": "to operate or function",
+      "synonyms": [
+        "functions",
+        "operates",
+        "acts"
+      ],
+      "de": "funktionieren"
+    },
+    "concludes": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "to decide something after considering the evidence",
+      "synonyms": [
+        "infers",
+        "deduces",
+        "judges"
+      ],
+      "de": "folgern, schließen"
+    },
+    "plays": {
+      "lemma": "play",
+      "pos": "verb",
+      "definition": "'play a part' = to have an effect or role",
+      "synonyms": [
+        "has",
+        "takes"
+      ],
+      "de": "spielen ('play a part' = eine Rolle spielen)"
+    },
+    "part": {
+      "lemma": "part",
+      "pos": "noun",
+      "definition": "a role or share in something ('play a part')",
+      "synonyms": [
+        "role",
+        "share",
+        "hand"
+      ],
+      "de": "die Rolle, der Teil"
+    },
+    "streamside": {
+      "lemma": "streamside",
+      "pos": "adjective",
+      "definition": "along the bank of a stream",
+      "synonyms": [
+        "riverside",
+        "creekside",
+        "riparian"
+      ],
+      "de": "am Bach gelegen, Ufer-"
+    },
+    "offers": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to present or provide something",
+      "synonyms": [
+        "provides",
+        "presents",
+        "gives"
+      ],
+      "de": "bieten, liefern"
+    },
+    "intuitive": {
+      "lemma": "intuitive",
+      "pos": "adjective",
+      "definition": "seeming true based on feeling, without careful reasoning",
+      "synonyms": [
+        "instinctive",
+        "commonsense",
+        "natural"
+      ],
+      "de": "intuitiv, naheliegend"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "noun",
+      "definition": "an explanation of why something happens",
+      "synonyms": [
+        "explanation",
+        "version",
+        "interpretation"
+      ],
+      "de": "die Erklärung, die Darstellung"
+    },
+    "presents": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to show or offer for consideration",
+      "synonyms": [
+        "offers",
+        "gives",
+        "puts forward"
+      ],
+      "de": "darlegen, vorstellen"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts that show whether something is true",
+      "synonyms": [
+        "proof",
+        "support",
+        "data"
+      ],
+      "de": "der Beweis, die Belege"
+    },
+    "confirms": {
+      "lemma": "confirm",
+      "pos": "verb",
+      "definition": "to show that something is true",
+      "synonyms": [
+        "verifies",
+        "supports",
+        "proves"
+      ],
+      "de": "bestätigen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short piece of writing that helps you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "exception": {
+      "lemma": "exception",
+      "pos": "noun",
+      "definition": "a case that does not follow the general rule",
+      "synonyms": [
+        "anomaly",
+        "deviation",
+        "special case"
+      ],
+      "de": "die Ausnahme"
+    },
+    "caused": {
+      "lemma": "cause",
+      "pos": "verb",
+      "definition": "to make something happen",
+      "synonyms": [
+        "produced",
+        "brought about",
+        "created"
+      ],
+      "de": "verursachen"
+    },
+    "raises": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to bring up an idea for discussion",
+      "synonyms": [
+        "brings up",
+        "puts forward",
+        "mentions"
+      ],
+      "de": "aufwerfen, anführen"
+    },
+    "obvious": {
+      "lemma": "obvious",
+      "pos": "adjective",
+      "definition": "easy to see or think of",
+      "synonyms": [
+        "evident",
+        "apparent",
+        "plain"
+      ],
+      "de": "offensichtlich, naheliegend"
+    },
+    "explanation": {
+      "lemma": "explanation",
+      "pos": "noun",
+      "definition": "a reason given for why something happens",
+      "synonyms": [
+        "account",
+        "reason",
+        "interpretation"
+      ],
+      "de": "die Erklärung"
+    },
+    "introduces": {
+      "lemma": "introduce",
+      "pos": "verb",
+      "definition": "to bring something in for the first time",
+      "synonyms": [
+        "brings in",
+        "presents",
+        "raises"
+      ],
+      "de": "einführen"
+    },
+    "factor": {
+      "lemma": "factor",
+      "pos": "noun",
+      "definition": "one of the things that cause or influence a result",
+      "synonyms": [
+        "element",
+        "cause",
+        "influence"
+      ],
+      "de": "der Faktor"
+    },
+    "overlooks": {
+      "lemma": "overlook",
+      "pos": "verb",
+      "definition": "to fail to notice or consider something",
+      "synonyms": [
+        "misses",
+        "neglects",
+        "ignores"
+      ],
+      "de": "übersehen"
+    },
+    "reports": {
+      "lemma": "report",
+      "pos": "verb",
+      "definition": "to describe the results of a study",
+      "synonyms": [
+        "describes",
+        "presents",
+        "relates"
+      ],
+      "de": "berichten"
+    },
+    "comparison": {
+      "lemma": "comparison",
+      "pos": "noun",
+      "definition": "the act of examining how two things are alike or different",
+      "synonyms": [
+        "contrast",
+        "juxtaposition",
+        "matching"
+      ],
+      "de": "der Vergleich"
+    },
+    "separates": {
+      "lemma": "separate",
+      "pos": "verb",
+      "definition": "to tell apart or keep apart",
+      "synonyms": [
+        "distinguishes",
+        "isolates",
+        "divides"
+      ],
+      "de": "trennen"
+    },
+    "method": {
+      "lemma": "method",
+      "pos": "noun",
+      "definition": "a particular way of doing something",
+      "synonyms": [
+        "technique",
+        "procedure",
+        "approach"
+      ],
+      "de": "die Methode"
+    },
+    "measuring": {
+      "lemma": "measure",
+      "pos": "verb",
+      "definition": "to find the exact size or amount of something",
+      "synonyms": [
+        "gauging",
+        "quantifying",
+        "assessing"
+      ],
+      "de": "messen"
+    },
+    "evaluates": {
+      "lemma": "evaluate",
+      "pos": "verb",
+      "definition": "to judge how good or useful something is",
+      "synonyms": [
+        "assesses",
+        "judges",
+        "appraises"
+      ],
+      "de": "bewerten"
+    },
+    "reliably": {
+      "lemma": "reliably",
+      "pos": "adverb",
+      "definition": "in a way that can be trusted",
+      "synonyms": [
+        "dependably",
+        "consistently",
+        "accurately"
+      ],
+      "de": "zuverlässig"
+    },
+    "distinguishes": {
+      "lemma": "distinguish",
+      "pos": "verb",
+      "definition": "to recognize the difference between things",
+      "synonyms": [
+        "differentiates",
+        "tells apart",
+        "discriminates"
+      ],
+      "de": "unterscheiden"
+    }
+  }
+}

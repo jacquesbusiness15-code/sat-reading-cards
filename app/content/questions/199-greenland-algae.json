@@ -1,0 +1,655 @@
+{
+  "id": "q-greenland-algae",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "Glacier algae are microscopic algae that grow on the surface of ice sheets."
+    },
+    {
+      "kind": "note",
+      "text": "Their dark pigments absorb sunlight, which can speed up melting."
+    },
+    {
+      "kind": "note",
+      "text": "In the summer of 2022, glaciologist Tomás Arriaga's team measured algae concentrations and surface melting at 30 plots on the southwestern Greenland Ice Sheet."
+    },
+    {
+      "kind": "note",
+      "text": "Plots with the most algae melted up to 13 percent faster than plots with the least, though even the plots with the least algae melted substantially."
+    },
+    {
+      "kind": "note",
+      "text": "Arriaga concluded that glacier algae are a significant driver of melting in the region."
+    },
+    {
+      "kind": "note",
+      "text": "Dust and soot, which also darken ice, were most abundant in the same plots as the algae, so the team could not separate their effects from those of the algae."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to present Arriaga's conclusion while acknowledging a limitation of his study. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Arriaga concluded that glacier algae are a significant driver of melting in the region, though the effects of dust and soot, most abundant in the same plots, could not be separated from the algae's.",
+    "B": "Even though the plots with the least algae melted substantially, Arriaga concluded that glacier algae are a significant driver of melting in the region.",
+    "C": "Plots with the most glacier algae melted up to 13 percent faster than plots with the least, though dust and soot, most abundant in the same plots, also darken ice.",
+    "D": "Though glacier algae are microscopic, Arriaga concluded that they are a significant driver of melting in the region, since their dark pigments absorb sunlight."
+  },
+  "answer": "A",
+  "explanation": "Both halves are needed: Arriaga's conclusion and a limitation of his study. Choice A states the conclusion (algae are \"a significant driver of melting\") and then, with \"though,\" names the study's real weakness: dust and soot were concentrated in the same plots, so their effects \"could not be separated from the algae's,\" which means the faster melting cannot be credited to the algae alone.",
+  "why": {
+    "B": "The strongest trap. It has the conclusion and an \"even though\" clause, but substantial melting in low-algae plots only shows that algae are not the sole cause, which Arriaga never claimed; it does not weaken his conclusion that they are a significant driver.",
+    "C": "Points toward the dust-and-soot problem, but it gives the study's result instead of Arriaga's conclusion and never says the effects could not be separated.",
+    "D": "Gives the conclusion with a \"though\" clause, but the algae's small size is a fact about the algae, not a limitation of the study."
+  },
+  "glossary": {
+    "glacier": {
+      "lemma": "glacier",
+      "pos": "noun",
+      "definition": "a large, slowly moving mass of ice on land",
+      "synonyms": [
+        "ice river",
+        "ice stream",
+        "ice mass"
+      ],
+      "de": "der Gletscher"
+    },
+    "algae": {
+      "lemma": "alga",
+      "pos": "noun",
+      "definition": "simple plantlike organisms that live in water and make food from sunlight",
+      "synonyms": [
+        "seaweed",
+        "phytoplankton"
+      ],
+      "de": "die Alge"
+    },
+    "microscopic": {
+      "lemma": "microscopic",
+      "pos": "adjective",
+      "definition": "so small it can be seen only with a microscope",
+      "synonyms": [
+        "tiny",
+        "minute",
+        "infinitesimal"
+      ],
+      "de": "mikroskopisch klein"
+    },
+    "grow": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to live and develop in a particular place",
+      "synonyms": [
+        "thrive",
+        "develop",
+        "flourish"
+      ],
+      "de": "wachsen"
+    },
+    "surface": {
+      "lemma": "surface",
+      "pos": "noun",
+      "definition": "the outside or top layer of something",
+      "synonyms": [
+        "exterior",
+        "face",
+        "outside"
+      ],
+      "de": "die Oberfläche"
+    },
+    "ice": {
+      "lemma": "ice",
+      "pos": "noun",
+      "definition": "water frozen into a solid",
+      "synonyms": [
+        "frozen water",
+        "frost"
+      ],
+      "de": "das Eis"
+    },
+    "sheets": {
+      "lemma": "sheet",
+      "pos": "noun",
+      "definition": "a wide, flat layer; \"ice sheet\" means a huge layer of ice covering land",
+      "synonyms": [
+        "layer",
+        "expanse",
+        "cover"
+      ],
+      "de": "die Decke, die Schicht"
+    },
+    "dark": {
+      "lemma": "dark",
+      "pos": "adjective",
+      "definition": "having little light or a deep, blackish color",
+      "synonyms": [
+        "dim",
+        "black",
+        "shadowy"
+      ],
+      "de": "dunkel"
+    },
+    "pigments": {
+      "lemma": "pigment",
+      "pos": "noun",
+      "definition": "a substance that gives color to living tissue",
+      "synonyms": [
+        "colorants",
+        "dyes",
+        "coloring"
+      ],
+      "de": "das Pigment"
+    },
+    "absorb": {
+      "lemma": "absorb",
+      "pos": "verb",
+      "definition": "to take in light or heat",
+      "synonyms": [
+        "soak up",
+        "take in",
+        "trap"
+      ],
+      "de": "absorbieren, aufnehmen"
+    },
+    "sunlight": {
+      "lemma": "sunlight",
+      "pos": "noun",
+      "definition": "light from the sun",
+      "synonyms": [
+        "sunshine",
+        "daylight",
+        "solar radiation"
+      ],
+      "de": "das Sonnenlicht"
+    },
+    "speed": {
+      "lemma": "speed",
+      "pos": "verb",
+      "definition": "to make faster (\"speed up\")",
+      "synonyms": [
+        "accelerate",
+        "hasten",
+        "quicken"
+      ],
+      "de": "beschleunigen"
+    },
+    "melting": {
+      "lemma": "melting",
+      "pos": "noun",
+      "definition": "turning from ice into water",
+      "synonyms": [
+        "thawing",
+        "melt",
+        "liquefying"
+      ],
+      "de": "das Schmelzen"
+    },
+    "summer": {
+      "lemma": "summer",
+      "pos": "noun",
+      "definition": "the warmest season of the year",
+      "synonyms": [
+        "summertime",
+        "midyear"
+      ],
+      "de": "der Sommer"
+    },
+    "glaciologist": {
+      "lemma": "glaciologist",
+      "pos": "noun",
+      "definition": "a scientist who studies glaciers and ice",
+      "synonyms": [
+        "ice scientist",
+        "glacier expert"
+      ],
+      "de": "der Glaziologe"
+    },
+    "tomás": {
+      "lemma": "Tomás",
+      "pos": "proper noun",
+      "definition": "first name of Tomás Arriaga, a glaciologist in the notes",
+      "synonyms": [],
+      "de": "Tomás"
+    },
+    "arriaga": {
+      "lemma": "Arriaga",
+      "pos": "proper noun",
+      "definition": "family name of Tomás Arriaga, a glaciologist in the notes",
+      "synonyms": [],
+      "de": "Arriaga"
+    },
+    "team": {
+      "lemma": "team",
+      "pos": "noun",
+      "definition": "a group of people working together",
+      "synonyms": [
+        "group",
+        "crew",
+        "unit"
+      ],
+      "de": "das Team"
+    },
+    "measured": {
+      "lemma": "measure",
+      "pos": "verb",
+      "definition": "to find the exact size or amount of something",
+      "synonyms": [
+        "calculated",
+        "quantified",
+        "assessed"
+      ],
+      "de": "messen"
+    },
+    "concentrations": {
+      "lemma": "concentration",
+      "pos": "noun",
+      "definition": "the amount of a substance in a certain volume",
+      "synonyms": [
+        "levels",
+        "amounts",
+        "densities"
+      ],
+      "de": "die Konzentration"
+    },
+    "plots": {
+      "lemma": "plot",
+      "pos": "noun",
+      "definition": "a small marked area of ground used for measurements",
+      "synonyms": [
+        "patches",
+        "areas",
+        "sections"
+      ],
+      "de": "die Parzelle, die Messfläche"
+    },
+    "southwestern": {
+      "lemma": "southwestern",
+      "pos": "adjective",
+      "definition": "in the southwest",
+      "synonyms": [
+        "southwest",
+        "SW"
+      ],
+      "de": "südwestlich"
+    },
+    "greenland": {
+      "lemma": "Greenland",
+      "pos": "proper noun",
+      "definition": "a very large island in the North Atlantic, mostly covered in ice",
+      "synonyms": [],
+      "de": "Grönland"
+    },
+    "sheet": {
+      "lemma": "sheet",
+      "pos": "noun",
+      "definition": "a wide, flat layer (\"ice sheet\" = a huge layer of ice covering land)",
+      "synonyms": [
+        "layer",
+        "expanse",
+        "cover"
+      ],
+      "de": "die Decke (\"ice sheet\" = Eisschild)"
+    },
+    "melted": {
+      "lemma": "melt",
+      "pos": "verb",
+      "definition": "to turn from ice into water",
+      "synonyms": [
+        "thawed",
+        "liquefied",
+        "dissolved"
+      ],
+      "de": "schmelzen"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "definition": "parts out of every hundred",
+      "synonyms": [
+        "per cent",
+        "percentage"
+      ],
+      "de": "das Prozent"
+    },
+    "faster": {
+      "lemma": "fast",
+      "pos": "adverb",
+      "definition": "quickly (faster = more quickly)",
+      "synonyms": [
+        "quickly",
+        "rapidly",
+        "swiftly"
+      ],
+      "de": "schnell (schneller)"
+    },
+    "substantially": {
+      "lemma": "substantially",
+      "pos": "adverb",
+      "definition": "by a large amount",
+      "synonyms": [
+        "considerably",
+        "significantly",
+        "greatly"
+      ],
+      "de": "erheblich, wesentlich"
+    },
+    "concluded": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "to decide that something is true after considering evidence",
+      "synonyms": [
+        "inferred",
+        "determined",
+        "judged"
+      ],
+      "de": "folgern, zu dem Schluss kommen"
+    },
+    "significant": {
+      "lemma": "significant",
+      "pos": "adjective",
+      "definition": "large or important enough to matter",
+      "synonyms": [
+        "important",
+        "major",
+        "considerable"
+      ],
+      "de": "bedeutend, erheblich"
+    },
+    "driver": {
+      "lemma": "driver",
+      "pos": "noun",
+      "definition": "a thing that causes something to happen",
+      "synonyms": [
+        "cause",
+        "force",
+        "factor"
+      ],
+      "de": "die treibende Kraft, der Antrieb"
+    },
+    "region": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "an area of land",
+      "synonyms": [
+        "area",
+        "territory",
+        "zone"
+      ],
+      "de": "die Region"
+    },
+    "dust": {
+      "lemma": "dust",
+      "pos": "noun",
+      "definition": "fine dry powder of earth",
+      "synonyms": [
+        "dirt",
+        "earth",
+        "grit"
+      ],
+      "de": "der Staub"
+    },
+    "soot": {
+      "lemma": "soot",
+      "pos": "noun",
+      "definition": "black powder left by burning",
+      "synonyms": [
+        "smut",
+        "carbon black",
+        "grime"
+      ],
+      "de": "der Ruß"
+    },
+    "darken": {
+      "lemma": "darken",
+      "pos": "verb",
+      "definition": "to make something darker",
+      "synonyms": [
+        "blacken",
+        "dim",
+        "shade"
+      ],
+      "de": "verdunkeln"
+    },
+    "abundant": {
+      "lemma": "abundant",
+      "pos": "adjective",
+      "definition": "existing in large quantities",
+      "synonyms": [
+        "plentiful",
+        "lavish",
+        "ample"
+      ],
+      "de": "reichlich, üppig"
+    },
+    "separate": {
+      "lemma": "separate",
+      "pos": "verb",
+      "definition": "to tell apart; to keep one thing from another",
+      "synonyms": [
+        "distinguish",
+        "isolate",
+        "disentangle"
+      ],
+      "de": "trennen"
+    },
+    "effects": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a change caused by something",
+      "synonyms": [
+        "impacts",
+        "influences",
+        "results"
+      ],
+      "de": "die Wirkung, der Effekt"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "written down",
+        "made",
+        "jotted down"
+      ],
+      "de": "(Notizen) machen, anfertigen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "short pieces of writing that help you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "present": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to introduce or show something to others",
+      "synonyms": [
+        "introduce",
+        "show",
+        "describe"
+      ],
+      "de": "vorstellen, präsentieren"
+    },
+    "conclusion": {
+      "lemma": "conclusion",
+      "pos": "noun",
+      "definition": "a judgment reached by reasoning",
+      "synonyms": [
+        "judgment",
+        "inference",
+        "verdict"
+      ],
+      "de": "die Schlussfolgerung"
+    },
+    "acknowledging": {
+      "lemma": "acknowledge",
+      "pos": "verb",
+      "definition": "to admit that something is true",
+      "synonyms": [
+        "admitting",
+        "conceding",
+        "recognizing"
+      ],
+      "de": "einräumen, anerkennen"
+    },
+    "limitation": {
+      "lemma": "limitation",
+      "pos": "noun",
+      "definition": "a weakness or limit on what something can do",
+      "synonyms": [
+        "drawback",
+        "shortcoming",
+        "restriction"
+      ],
+      "de": "die Einschränkung"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a detailed piece of research on a subject",
+      "synonyms": [
+        "research",
+        "investigation",
+        "analysis"
+      ],
+      "de": "die Studie, die Untersuchung"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "separated": {
+      "lemma": "separate",
+      "pos": "verb",
+      "definition": "to tell apart; to keep one thing from another",
+      "synonyms": [
+        "distinguished",
+        "isolated",
+        "disentangled"
+      ],
+      "de": "trennen"
+    }
+  }
+}

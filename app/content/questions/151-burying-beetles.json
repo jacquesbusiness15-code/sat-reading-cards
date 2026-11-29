@@ -1,0 +1,761 @@
+{
+  "id": "q-burying-beetles",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "blocks": [
+    {
+      "text": "In burying beetles (genus Nicrophorus), a mated pair buries the carcass of a small vertebrate and raises its larvae on it, and the male usually stays for several days before leaving. Noting that males regurgitate food to the larvae far less often than females do, entomologist Rhea Castellanos argues that the male's prolonged presence serves mainly to guard the carcass against rival beetles, which kill the resident brood when they take over, rather than to feed the offspring."
+    }
+  ],
+  "question": "Which finding, if true, would most directly support Castellanos's argument?",
+  "choices": {
+    "A": "When rival beetles were released near breeding carcasses, males stayed with their broods longer than males in undisturbed plots did, but fed the larvae no more often.",
+    "B": "Broods tended by both parents produced heavier larvae than broods tended by the female alone, particularly on large carcasses.",
+    "C": "Males that stayed with their broods for longer periods regurgitated food to the larvae more often than males that left early did.",
+    "D": "Females remained with their broods for about the same length of time whether or not rival beetles had been released near the carcass."
+  },
+  "answer": "A",
+  "explanation": "Castellanos's claim is that males stay mainly to guard, not to feed. A shows that the threat of rivals, and nothing else, lengthens the male's stay, while his feeding does not rise: staying tracks the danger, not provisioning. That separates the two explanations.",
+  "why": {
+    "B": "Consistent with both views. Heavier larvae could come from the male's extra feeding or from his protection, so this does not tell guarding apart from feeding.",
+    "C": "Points the wrong way. Linking a longer stay to more feeding suggests males stay in order to feed, the very explanation Castellanos rejects.",
+    "D": "Wrong group. The argument is about why males stay; how females respond to rivals says nothing about the male's purpose."
+  },
+  "glossary": {
+    "burying": {
+      "lemma": "bury",
+      "pos": "verb",
+      "definition": "used in a name: burying beetles put carcasses under the ground",
+      "synonyms": [
+        "interring",
+        "entombing"
+      ],
+      "de": "Toten- (Totengräber-)"
+    },
+    "beetles": {
+      "lemma": "beetle",
+      "pos": "noun",
+      "definition": "an insect with hard wing covers",
+      "synonyms": [
+        "insects",
+        "bugs"
+      ],
+      "de": "der Käfer"
+    },
+    "genus": {
+      "lemma": "genus",
+      "pos": "noun",
+      "definition": "a group of closely related species",
+      "synonyms": [
+        "group",
+        "class",
+        "kind"
+      ],
+      "de": "die Gattung"
+    },
+    "nicrophorus": {
+      "lemma": "Nicrophorus",
+      "pos": "proper noun",
+      "definition": "the scientific name of the genus of burying beetles",
+      "synonyms": [],
+      "de": "Nicrophorus (Gattung der Totengräber)"
+    },
+    "mated": {
+      "lemma": "mated",
+      "pos": "adjective",
+      "definition": "joined as a breeding pair",
+      "synonyms": [
+        "paired",
+        "coupled",
+        "partnered"
+      ],
+      "de": "verpaart"
+    },
+    "pair": {
+      "lemma": "pair",
+      "pos": "noun",
+      "definition": "two animals that breed together",
+      "synonyms": [
+        "couple",
+        "duo",
+        "twosome"
+      ],
+      "de": "das Paar"
+    },
+    "buries": {
+      "lemma": "bury",
+      "pos": "verb",
+      "definition": "to put something under the ground",
+      "synonyms": [
+        "covers",
+        "sinks",
+        "submerges"
+      ],
+      "de": "vergräbt"
+    },
+    "carcass": {
+      "lemma": "carcass",
+      "pos": "noun",
+      "definition": "the dead body of an animal",
+      "synonyms": [
+        "body",
+        "corpse",
+        "remains"
+      ],
+      "de": "der Kadaver"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "modest"
+      ],
+      "de": "klein"
+    },
+    "vertebrate": {
+      "lemma": "vertebrate",
+      "pos": "noun",
+      "definition": "an animal with a backbone, such as a mouse or bird",
+      "synonyms": [
+        "backboned animal",
+        "chordate"
+      ],
+      "de": "das Wirbeltier"
+    },
+    "raises": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to care for young animals until they are grown",
+      "synonyms": [
+        "rears",
+        "brings up",
+        "nurtures"
+      ],
+      "de": "aufziehen"
+    },
+    "larvae": {
+      "lemma": "larva",
+      "pos": "noun",
+      "definition": "the young, worm-like stage of an insect",
+      "synonyms": [
+        "grubs",
+        "maggots",
+        "young"
+      ],
+      "de": "die Larven"
+    },
+    "male": {
+      "lemma": "male",
+      "pos": "adjective",
+      "definition": "of the sex that does not bear young",
+      "synonyms": [
+        "masculine",
+        "bull"
+      ],
+      "de": "männlich"
+    },
+    "usually": {
+      "lemma": "usually",
+      "pos": "adverb",
+      "definition": "in most cases",
+      "synonyms": [
+        "normally",
+        "generally",
+        "typically"
+      ],
+      "de": "gewöhnlich, meistens"
+    },
+    "stays": {
+      "lemma": "stay",
+      "pos": "verb",
+      "definition": "to remain in a place",
+      "synonyms": [
+        "remains",
+        "lingers",
+        "waits"
+      ],
+      "de": "bleiben"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period of twenty-four hours",
+      "synonyms": [
+        "dates",
+        "24-hour periods"
+      ],
+      "de": "die Tage"
+    },
+    "leaving": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to go away from a place",
+      "synonyms": [
+        "departing",
+        "going away",
+        "exiting"
+      ],
+      "de": "weggehen, verlassen"
+    },
+    "noting": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to mention or point out",
+      "synonyms": [
+        "mention",
+        "observe",
+        "point out"
+      ],
+      "de": "anmerken, darauf hinweisen"
+    },
+    "males": {
+      "lemma": "male",
+      "pos": "noun",
+      "definition": "an animal of the sex that does not bear young",
+      "synonyms": [
+        "bulls",
+        "males"
+      ],
+      "de": "das Männchen"
+    },
+    "regurgitate": {
+      "lemma": "regurgitate",
+      "pos": "verb",
+      "definition": "to bring swallowed food back up into the mouth",
+      "synonyms": [
+        "bring up",
+        "disgorge",
+        "throw up"
+      ],
+      "de": "hervorwürgen"
+    },
+    "food": {
+      "lemma": "food",
+      "pos": "noun",
+      "definition": "something that living things eat",
+      "synonyms": [
+        "nourishment",
+        "nutrition",
+        "fare"
+      ],
+      "de": "die Nahrung"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "a great deal"
+      ],
+      "de": "weit, viel"
+    },
+    "females": {
+      "lemma": "female",
+      "pos": "noun",
+      "definition": "an animal of the sex that lays eggs or bears young",
+      "synonyms": [
+        "mothers",
+        "she-beetles"
+      ],
+      "de": "die Weibchen"
+    },
+    "entomologist": {
+      "lemma": "entomologist",
+      "pos": "noun",
+      "definition": "a scientist who studies insects",
+      "synonyms": [
+        "insect scientist",
+        "bug expert"
+      ],
+      "de": "der Entomologe, die Entomologin"
+    },
+    "rhea": {
+      "lemma": "Rhea",
+      "pos": "proper noun",
+      "definition": "first name of the entomologist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Entomologin"
+    },
+    "castellanos": {
+      "lemma": "Castellanos",
+      "pos": "proper noun",
+      "definition": "family name of the entomologist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Entomologin"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "prolonged": {
+      "lemma": "prolonged",
+      "pos": "adjective",
+      "definition": "lasting a long time",
+      "synonyms": [
+        "extended",
+        "lengthy",
+        "long"
+      ],
+      "de": "anhaltend, lang"
+    },
+    "presence": {
+      "lemma": "presence",
+      "pos": "noun",
+      "definition": "the fact of being in a particular place",
+      "synonyms": [
+        "existence",
+        "occurrence",
+        "appearance"
+      ],
+      "de": "das Vorhandensein"
+    },
+    "serves": {
+      "lemma": "serve",
+      "pos": "verb",
+      "definition": "to have a particular purpose or use",
+      "synonyms": [
+        "functions",
+        "works",
+        "acts"
+      ],
+      "de": "dienen"
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "adverb",
+      "definition": "mostly; more than anything else",
+      "synonyms": [
+        "mostly",
+        "chiefly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "guard": {
+      "lemma": "guard",
+      "pos": "verb",
+      "definition": "to protect from attack",
+      "synonyms": [
+        "defend",
+        "protect",
+        "watch over"
+      ],
+      "de": "bewachen"
+    },
+    "rival": {
+      "lemma": "rival",
+      "pos": "noun",
+      "definition": "a person or group competing with another",
+      "synonyms": [
+        "competitor",
+        "opponent",
+        "adversary"
+      ],
+      "de": "der Rivale, der Konkurrent"
+    },
+    "kill": {
+      "lemma": "kill",
+      "pos": "verb",
+      "definition": "to cause to die",
+      "synonyms": [
+        "slay",
+        "destroy",
+        "murder"
+      ],
+      "de": "töten"
+    },
+    "resident": {
+      "lemma": "resident",
+      "pos": "adjective",
+      "definition": "living in a particular place",
+      "synonyms": [
+        "local",
+        "settled",
+        "established"
+      ],
+      "de": "ansässig"
+    },
+    "brood": {
+      "lemma": "brood",
+      "pos": "noun",
+      "definition": "a family of young animals hatched at one time",
+      "synonyms": [
+        "offspring",
+        "young",
+        "clutch"
+      ],
+      "de": "die Brut"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "'take over' = to seize control of something",
+      "synonyms": [
+        "seize",
+        "capture",
+        "assume"
+      ],
+      "de": "übernehmen"
+    },
+    "feed": {
+      "lemma": "feed",
+      "pos": "verb",
+      "definition": "to give food to",
+      "synonyms": [
+        "nourish",
+        "provision",
+        "nurture"
+      ],
+      "de": "füttern"
+    },
+    "offspring": {
+      "lemma": "offspring",
+      "pos": "noun",
+      "definition": "an animal's young",
+      "synonyms": [
+        "young",
+        "progeny",
+        "brood"
+      ],
+      "de": "der Nachwuchs"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "discovery",
+        "result",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "definition": "in accordance with fact; correct",
+      "synonyms": [
+        "accurate",
+        "correct",
+        "factual"
+      ],
+      "de": "wahr, zutreffend"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "in a clear, immediate way, without anything in between",
+      "synonyms": [
+        "straightforwardly",
+        "immediately",
+        "plainly"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to give evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim and the reasons given for believing it",
+      "synonyms": [
+        "case",
+        "claim",
+        "reasoning",
+        "thesis"
+      ],
+      "de": "das Argument, die These"
+    },
+    "released": {
+      "lemma": "release",
+      "pos": "verb",
+      "definition": "to set free",
+      "synonyms": [
+        "freed",
+        "let go",
+        "set loose"
+      ],
+      "de": "freilassen, aussetzen"
+    },
+    "breeding": {
+      "lemma": "breeding",
+      "pos": "adjective",
+      "definition": "used for producing and raising young",
+      "synonyms": [
+        "reproductive",
+        "nesting",
+        "rearing"
+      ],
+      "de": "Brut-"
+    },
+    "carcasses": {
+      "lemma": "carcass",
+      "pos": "noun",
+      "definition": "the dead body of an animal",
+      "synonyms": [
+        "bodies",
+        "remains",
+        "corpses"
+      ],
+      "de": "der Kadaver"
+    },
+    "stayed": {
+      "lemma": "stay",
+      "pos": "verb",
+      "definition": "to remain in the same place or state",
+      "synonyms": [
+        "remained",
+        "kept",
+        "continued"
+      ],
+      "de": "bleiben"
+    },
+    "broods": {
+      "lemma": "brood",
+      "pos": "noun",
+      "definition": "a family of young animals hatched at one time",
+      "synonyms": [
+        "offspring",
+        "young",
+        "clutches"
+      ],
+      "de": "die Bruten"
+    },
+    "longer": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a great amount of time (longer = for more time)",
+      "synonyms": [
+        "more lastingly"
+      ],
+      "de": "lange (länger)"
+    },
+    "undisturbed": {
+      "lemma": "undisturbed",
+      "pos": "adjective",
+      "definition": "left alone; not interfered with",
+      "synonyms": [
+        "untouched",
+        "unaltered",
+        "control"
+      ],
+      "de": "ungestört"
+    },
+    "plots": {
+      "lemma": "plot",
+      "pos": "noun",
+      "definition": "a small marked area of land used in a study",
+      "synonyms": [
+        "patches",
+        "areas",
+        "parcels"
+      ],
+      "de": "die Versuchsflächen"
+    },
+    "fed": {
+      "lemma": "feed",
+      "pos": "verb",
+      "definition": "to give food to",
+      "synonyms": [
+        "nourished",
+        "provisioned",
+        "nurtured"
+      ],
+      "de": "füttern"
+    },
+    "tended": {
+      "lemma": "tend",
+      "pos": "verb",
+      "definition": "to take care of",
+      "synonyms": [
+        "cared for",
+        "looked after",
+        "minded"
+      ],
+      "de": "pflegen, versorgen"
+    },
+    "parents": {
+      "lemma": "parent",
+      "pos": "noun",
+      "definition": "a mother or father",
+      "synonyms": [
+        "mothers and fathers",
+        "progenitors"
+      ],
+      "de": "die Eltern"
+    },
+    "produced": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to cause or bring about",
+      "synonyms": [
+        "caused",
+        "created",
+        "generated"
+      ],
+      "de": "hervorrufen, erzeugen"
+    },
+    "heavier": {
+      "lemma": "heavy",
+      "pos": "adjective",
+      "definition": "weighing a lot (heavier = weighing more)",
+      "synonyms": [
+        "weightier",
+        "bigger",
+        "larger"
+      ],
+      "de": "schwerer"
+    },
+    "female": {
+      "lemma": "female",
+      "pos": "noun",
+      "definition": "an animal of the sex that lays eggs or bears young",
+      "synonyms": [
+        "mother",
+        "she-beetle"
+      ],
+      "de": "das Weibchen"
+    },
+    "alone": {
+      "lemma": "alone",
+      "pos": "adverb",
+      "definition": "only; without anything else",
+      "synonyms": [
+        "only",
+        "solely",
+        "by itself"
+      ],
+      "de": "allein"
+    },
+    "particularly": {
+      "lemma": "particularly",
+      "pos": "adverb",
+      "definition": "especially",
+      "synonyms": [
+        "especially",
+        "notably",
+        "above all"
+      ],
+      "de": "besonders"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big in size or amount",
+      "synonyms": [
+        "big",
+        "great",
+        "considerable"
+      ],
+      "de": "groß"
+    },
+    "periods": {
+      "lemma": "period",
+      "pos": "noun",
+      "definition": "a length of time",
+      "synonyms": [
+        "spans",
+        "stretches",
+        "durations"
+      ],
+      "de": "die Zeiträume"
+    },
+    "regurgitated": {
+      "lemma": "regurgitate",
+      "pos": "verb",
+      "definition": "to bring swallowed food back up into the mouth",
+      "synonyms": [
+        "brought up",
+        "disgorged"
+      ],
+      "de": "hervorwürgen"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to go away from a place",
+      "synonyms": [
+        "departed",
+        "went away",
+        "exited"
+      ],
+      "de": "weggehen"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "happening near the beginning of a period or development",
+      "synonyms": [
+        "first",
+        "initial",
+        "pioneering"
+      ],
+      "de": "früh"
+    },
+    "remained": {
+      "lemma": "remain",
+      "pos": "verb",
+      "definition": "to stay in a place",
+      "synonyms": [
+        "stayed",
+        "lingered",
+        "waited"
+      ],
+      "de": "bleiben"
+    },
+    "length": {
+      "lemma": "length",
+      "pos": "noun",
+      "definition": "how long something lasts",
+      "synonyms": [
+        "duration",
+        "span",
+        "extent"
+      ],
+      "de": "die Dauer, die Länge"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "an amount of time; a period",
+      "synonyms": [
+        "period",
+        "duration",
+        "span"
+      ],
+      "de": "die Zeit"
+    }
+  }
+}

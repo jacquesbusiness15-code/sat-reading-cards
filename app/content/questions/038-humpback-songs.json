@@ -1,0 +1,457 @@
+{
+  "id": "q-humpback-songs",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "Humpback whale song is a cultural trait: young males learn it from older ones rather than inheriting it. Sung by every male in a population and revised only gradually over a breeding season, ______"
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "the song can nonetheless be replaced within a year or two by an entirely new version that spreads eastward from Australia.",
+    "B": "male humpback whales can nonetheless replace it within a year or two with an entirely new version that spreads eastward from Australia.",
+    "C": "researchers have nonetheless observed its replacement within a year or two by an entirely new version spreading eastward from Australia.",
+    "D": "the replacement of the song by an entirely new version can nonetheless occur within a year or two, spreading eastward from Australia."
+  },
+  "answer": "A",
+  "explanation": "The opening modifier \"Sung by every male ... and revised only gradually\" must be followed immediately by the thing that is sung and revised: the song. Only choice A puts \"the song\" right after the comma.",
+  "why": {
+    "B": "Dangling modifier. The whales sing the song; they are not \"sung by every male.\" The pronoun \"it\" refers to the song, but the modifier attaches to the subject, \"male humpback whales.\"",
+    "C": "Dangling modifier. Placed right after the modifier, \"researchers\" become the ones \"sung by every male.\"",
+    "D": "Dangling modifier. The subject is \"the replacement,\" and a replacement is not sung or revised. \"The song\" is buried in a prepositional phrase, where the modifier cannot attach to it."
+  },
+  "glossary": {
+    "humpback": {
+      "lemma": "humpback",
+      "pos": "noun",
+      "definition": "a large whale with long flippers, known for its songs ('humpback whale')",
+      "synonyms": [
+        "humpback whale"
+      ],
+      "de": "der Buckelwal"
+    },
+    "whale": {
+      "lemma": "whale",
+      "pos": "noun",
+      "definition": "a very large sea mammal; used before a noun ('whale song')",
+      "synonyms": [
+        "cetacean"
+      ],
+      "de": "der Wal, Wal-"
+    },
+    "song": {
+      "lemma": "song",
+      "pos": "noun",
+      "definition": "a series of musical sounds made by an animal",
+      "synonyms": [
+        "call",
+        "melody",
+        "tune"
+      ],
+      "de": "der Gesang, das Lied"
+    },
+    "cultural": {
+      "lemma": "cultural",
+      "pos": "adjective",
+      "definition": "passed on by learning from others rather than through genes",
+      "synonyms": [
+        "learned",
+        "social",
+        "traditional"
+      ],
+      "de": "kulturell"
+    },
+    "trait": {
+      "lemma": "trait",
+      "pos": "noun",
+      "definition": "a feature or characteristic",
+      "synonyms": [
+        "feature",
+        "characteristic",
+        "attribute"
+      ],
+      "de": "das Merkmal"
+    },
+    "young": {
+      "lemma": "young",
+      "pos": "adjective",
+      "definition": "not old; in an early stage of life",
+      "synonyms": [
+        "juvenile",
+        "youthful",
+        "immature"
+      ],
+      "de": "jung"
+    },
+    "males": {
+      "lemma": "male",
+      "pos": "noun",
+      "definition": "an animal of the sex that does not bear young",
+      "synonyms": [
+        "bulls",
+        "males"
+      ],
+      "de": "das Männchen"
+    },
+    "learn": {
+      "lemma": "learn",
+      "pos": "verb",
+      "definition": "to gain knowledge or skill by study or experience",
+      "synonyms": [
+        "pick up",
+        "acquire",
+        "master"
+      ],
+      "de": "lernen"
+    },
+    "older": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "having lived a long time (older = more grown)",
+      "synonyms": [
+        "elder",
+        "more mature",
+        "senior"
+      ],
+      "de": "alt (älter)"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used instead of repeating a noun ('mild ones' = mild winters)",
+      "synonyms": [
+        "those"
+      ],
+      "de": "die (Ersatzwort für ein Nomen)"
+    },
+    "inheriting": {
+      "lemma": "inherit",
+      "pos": "verb",
+      "definition": "to receive a trait from one's parents through genes",
+      "synonyms": [
+        "receiving",
+        "being born with",
+        "acquiring genetically"
+      ],
+      "de": "erben"
+    },
+    "sung": {
+      "lemma": "sing",
+      "pos": "verb",
+      "definition": "to make musical sounds with the voice",
+      "synonyms": [
+        "performed",
+        "chanted",
+        "voiced"
+      ],
+      "de": "singen"
+    },
+    "male": {
+      "lemma": "male",
+      "pos": "adjective",
+      "definition": "of the sex that does not bear young",
+      "synonyms": [
+        "masculine",
+        "bull"
+      ],
+      "de": "männlich"
+    },
+    "population": {
+      "lemma": "population",
+      "pos": "noun",
+      "definition": "a group of animals or plants of one species living in a particular area",
+      "synonyms": [
+        "group",
+        "community",
+        "stock"
+      ],
+      "de": "die Population, der Bestand"
+    },
+    "revised": {
+      "lemma": "revise",
+      "pos": "verb",
+      "definition": "to change or alter something",
+      "synonyms": [
+        "altered",
+        "modified",
+        "amended"
+      ],
+      "de": "überarbeiten, abändern"
+    },
+    "gradually": {
+      "lemma": "gradually",
+      "pos": "adverb",
+      "definition": "slowly, little by little",
+      "synonyms": [
+        "slowly",
+        "steadily",
+        "progressively"
+      ],
+      "de": "allmählich"
+    },
+    "breeding": {
+      "lemma": "breeding",
+      "pos": "noun",
+      "definition": "producing young; used before a noun ('breeding season')",
+      "synonyms": [
+        "mating",
+        "reproduction"
+      ],
+      "de": "die Fortpflanzung, Paarungs-"
+    },
+    "season": {
+      "lemma": "season",
+      "pos": "noun",
+      "definition": "a part of the year, such as the growing or breeding season",
+      "synonyms": [
+        "period",
+        "time",
+        "spell"
+      ],
+      "de": "die Jahreszeit, die Saison"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "complies",
+        "follows",
+        "agrees"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule of how something is done, such as in grammar",
+      "synonyms": [
+        "rules",
+        "norms",
+        "standards"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct ('Standard English' = the formal, correct form of English)",
+      "synonyms": [
+        "formal",
+        "accepted",
+        "conventional"
+      ],
+      "de": "Standard-, Hochsprache"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "das Englisch"
+    },
+    "nonetheless": {
+      "lemma": "nonetheless",
+      "pos": "adverb",
+      "definition": "in spite of that",
+      "synonyms": [
+        "nevertheless",
+        "even so",
+        "still"
+      ],
+      "de": "dennoch, trotzdem"
+    },
+    "replaced": {
+      "lemma": "replace",
+      "pos": "verb",
+      "definition": "to take the place of something",
+      "synonyms": [
+        "supplanted",
+        "superseded",
+        "displaced"
+      ],
+      "de": "ersetzen"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelvemonth",
+        "season"
+      ],
+      "de": "das Jahr"
+    },
+    "entirely": {
+      "lemma": "entirely",
+      "pos": "adverb",
+      "definition": "completely",
+      "synonyms": [
+        "completely",
+        "wholly",
+        "fully"
+      ],
+      "de": "vollständig, ganz"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "recently made or appeared",
+      "synonyms": [
+        "novel",
+        "fresh",
+        "recent"
+      ],
+      "de": "neu"
+    },
+    "version": {
+      "lemma": "version",
+      "pos": "noun",
+      "definition": "a particular form of something",
+      "synonyms": [
+        "form",
+        "variant",
+        "edition"
+      ],
+      "de": "die Version, die Fassung"
+    },
+    "spreads": {
+      "lemma": "spread",
+      "pos": "verb",
+      "definition": "to move outward and reach more places",
+      "synonyms": [
+        "travels",
+        "extends",
+        "circulates"
+      ],
+      "de": "sich ausbreiten"
+    },
+    "eastward": {
+      "lemma": "eastward",
+      "pos": "adverb",
+      "definition": "toward the east",
+      "synonyms": [
+        "east",
+        "eastwards"
+      ],
+      "de": "ostwärts"
+    },
+    "australia": {
+      "lemma": "Australia",
+      "pos": "proper noun",
+      "definition": "a country and continent in the Southern Hemisphere",
+      "synonyms": [],
+      "de": "Australien"
+    },
+    "whales": {
+      "lemma": "whale",
+      "pos": "noun",
+      "definition": "a very large sea mammal",
+      "synonyms": [
+        "cetaceans",
+        "leviathans"
+      ],
+      "de": "der Wal"
+    },
+    "replace": {
+      "lemma": "replace",
+      "pos": "verb",
+      "definition": "to take the place of something",
+      "synonyms": [
+        "supplant",
+        "supersede",
+        "swap"
+      ],
+      "de": "ersetzen"
+    },
+    "researchers": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies a subject to discover new facts",
+      "synonyms": [
+        "scientists",
+        "investigators",
+        "scholars"
+      ],
+      "de": "der Forscher, die Forscherin"
+    },
+    "observed": {
+      "lemma": "observe",
+      "pos": "verb",
+      "definition": "to see and notice something, especially in a study",
+      "synonyms": [
+        "saw",
+        "noticed",
+        "recorded"
+      ],
+      "de": "beobachten"
+    },
+    "replacement": {
+      "lemma": "replacement",
+      "pos": "noun",
+      "definition": "the act of putting something new in place of the old",
+      "synonyms": [
+        "substitution",
+        "supplanting",
+        "swap"
+      ],
+      "de": "die Ersetzung, der Ersatz"
+    },
+    "spreading": {
+      "lemma": "spread",
+      "pos": "verb",
+      "definition": "to move outward and reach more places",
+      "synonyms": [
+        "traveling",
+        "extending",
+        "circulating"
+      ],
+      "de": "sich ausbreiten"
+    },
+    "occur": {
+      "lemma": "occur",
+      "pos": "verb",
+      "definition": "to happen",
+      "synonyms": [
+        "happen",
+        "take place",
+        "come about"
+      ],
+      "de": "geschehen, stattfinden"
+    }
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "id": "q-capsaicin-burn",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "Three familiar plant compounds each trigger a different receptor on sensory neurons: capsaicin, from chili peppers, activates one that ordinarily responds to scalding heat______ allyl isothiocyanate, from wasabi, activates one that responds to irritating chemicals; and menthol, from mint, activates one that responds to cold."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "heat,",
+    "B": "heat:",
+    "C": "heat;",
+    "D": "heat, and"
+  },
+  "answer": "C",
+  "explanation": "The colon introduces a list of three items, and each item contains its own commas (\"capsaicin, from chili peppers, activates…\"). In such a list the items are separated by semicolons, as the writer does before \"and menthol.\" A semicolon is needed after \"heat\" too.",
+  "why": {
+    "A": "A comma would blur the boundaries of a list whose items already contain commas, and it doesn't match the semicolon used before the third item.",
+    "B": "A sentence can't use a second colon here; the colon after \"neurons\" already introduces the list, and items within it are separated by semicolons.",
+    "D": "Puts \"and\" before the second of three items, then repeats \"and\" before the third, and uses a comma where the list needs a semicolon."
+  },
+  "glossary": {
+    "familiar": {
+      "lemma": "familiar",
+      "pos": "adjective",
+      "definition": "well known",
+      "synonyms": [
+        "known",
+        "common",
+        "everyday"
+      ],
+      "de": "vertraut, bekannt"
+    },
+    "plant": {
+      "lemma": "plant",
+      "pos": "noun",
+      "definition": "a living thing that grows in the ground; here used before another noun",
+      "synonyms": [
+        "vegetable",
+        "botanical",
+        "herbal"
+      ],
+      "de": "die Pflanze; Pflanzen-"
+    },
+    "compounds": {
+      "lemma": "compound",
+      "pos": "noun",
+      "definition": "a chemical substance made of two or more elements joined together",
+      "synonyms": [
+        "substances",
+        "chemicals",
+        "molecules"
+      ],
+      "de": "die Verbindungen"
+    },
+    "trigger": {
+      "lemma": "trigger",
+      "pos": "verb",
+      "definition": "to cause something to start",
+      "synonyms": [
+        "activate",
+        "set off",
+        "start"
+      ],
+      "de": "auslösen"
+    },
+    "different": {
+      "lemma": "different",
+      "pos": "adjective",
+      "definition": "not the same as another",
+      "synonyms": [
+        "distinct",
+        "separate",
+        "another"
+      ],
+      "de": "verschieden, anders"
+    },
+    "receptor": {
+      "lemma": "receptor",
+      "pos": "noun",
+      "definition": "a protein on a cell that responds to a particular chemical or stimulus",
+      "synonyms": [
+        "sensor",
+        "detector"
+      ],
+      "de": "der Rezeptor"
+    },
+    "sensory": {
+      "lemma": "sensory",
+      "pos": "adjective",
+      "definition": "relating to the senses",
+      "synonyms": [
+        "sensing",
+        "perceptual",
+        "afferent"
+      ],
+      "de": "sensorisch"
+    },
+    "neurons": {
+      "lemma": "neuron",
+      "pos": "noun",
+      "definition": "a nerve cell that carries signals in the brain and body",
+      "synonyms": [
+        "nerve cells",
+        "brain cells"
+      ],
+      "de": "die Neuronen, die Nervenzellen"
+    },
+    "capsaicin": {
+      "lemma": "capsaicin",
+      "pos": "noun",
+      "definition": "the chemical compound that makes chili peppers taste hot",
+      "synonyms": [
+        "pepper compound"
+      ],
+      "de": "das Capsaicin"
+    },
+    "chili": {
+      "lemma": "chili",
+      "pos": "noun",
+      "definition": "a hot-tasting pepper; here used before \"peppers\"",
+      "synonyms": [
+        "hot pepper",
+        "chile"
+      ],
+      "de": "der Chili; Chili-"
+    },
+    "peppers": {
+      "lemma": "pepper",
+      "pos": "noun",
+      "definition": "a hollow fruit eaten as a vegetable or spice",
+      "synonyms": [
+        "capsicums",
+        "chilies"
+      ],
+      "de": "die Paprikaschoten, die Pfefferschoten"
+    },
+    "activates": {
+      "lemma": "activate",
+      "pos": "verb",
+      "definition": "to make something start working",
+      "synonyms": [
+        "triggers",
+        "switches on",
+        "stimulates"
+      ],
+      "de": "aktivieren"
+    },
+    "ordinarily": {
+      "lemma": "ordinarily",
+      "pos": "adverb",
+      "definition": "usually; normally",
+      "synonyms": [
+        "usually",
+        "normally",
+        "typically"
+      ],
+      "de": "gewöhnlich, normalerweise"
+    },
+    "responds": {
+      "lemma": "respond",
+      "pos": "verb",
+      "definition": "to react",
+      "synonyms": [
+        "reacts",
+        "answers",
+        "is sensitive"
+      ],
+      "de": "reagieren"
+    },
+    "scalding": {
+      "lemma": "scalding",
+      "pos": "adjective",
+      "definition": "hot enough to burn the skin",
+      "synonyms": [
+        "burning",
+        "searing",
+        "boiling"
+      ],
+      "de": "brühend heiß, verbrühend"
+    },
+    "heat": {
+      "lemma": "heat",
+      "pos": "noun",
+      "definition": "the quality of being hot",
+      "synonyms": [
+        "warmth",
+        "hotness",
+        "burning"
+      ],
+      "de": "die Hitze"
+    },
+    "allyl": {
+      "lemma": "allyl",
+      "pos": "noun",
+      "definition": "a chemical group of three carbon atoms; part of the compound's name",
+      "synonyms": [
+        "allyl group"
+      ],
+      "de": "das Allyl"
+    },
+    "isothiocyanate": {
+      "lemma": "isothiocyanate",
+      "pos": "noun",
+      "definition": "a sulfur-containing compound; allyl isothiocyanate gives mustard and wasabi their bite",
+      "synonyms": [
+        "mustard oil"
+      ],
+      "de": "das Isothiocyanat"
+    },
+    "wasabi": {
+      "lemma": "wasabi",
+      "pos": "noun",
+      "definition": "a sharp-tasting green paste made from a Japanese plant root",
+      "synonyms": [
+        "Japanese horseradish"
+      ],
+      "de": "das Wasabi"
+    },
+    "irritating": {
+      "lemma": "irritating",
+      "pos": "adjective",
+      "definition": "causing pain, itching or soreness",
+      "synonyms": [
+        "stinging",
+        "harsh",
+        "inflaming"
+      ],
+      "de": "reizend"
+    },
+    "chemicals": {
+      "lemma": "chemical",
+      "pos": "noun",
+      "definition": "a substance made by or used in chemistry",
+      "synonyms": [
+        "substances",
+        "compounds",
+        "agents"
+      ],
+      "de": "die Chemikalien"
+    },
+    "menthol": {
+      "lemma": "menthol",
+      "pos": "noun",
+      "definition": "a compound from mint oil that feels cool on the skin",
+      "synonyms": [
+        "mint compound"
+      ],
+      "de": "das Menthol"
+    },
+    "mint": {
+      "lemma": "mint",
+      "pos": "noun",
+      "definition": "a plant with fresh-smelling leaves",
+      "synonyms": [
+        "peppermint",
+        "spearmint"
+      ],
+      "de": "die Minze"
+    },
+    "cold": {
+      "lemma": "cold",
+      "pos": "noun",
+      "definition": "low temperature",
+      "synonyms": [
+        "coolness",
+        "chill",
+        "coldness"
+      ],
+      "de": "die Kälte"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing you read and answer questions about",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "complies",
+        "obeys",
+        "matches"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "accepted rules of how language is written",
+      "synonyms": [
+        "rules",
+        "norms",
+        "standards"
+      ],
+      "de": "die Konventionen, die Regeln"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "generally accepted and used as the norm",
+      "synonyms": [
+        "normal",
+        "accepted",
+        "usual"
+      ],
+      "de": "Standard-, üblich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [
+        "English language"
+      ],
+      "de": "das Englisch"
+    }
+  }
+}

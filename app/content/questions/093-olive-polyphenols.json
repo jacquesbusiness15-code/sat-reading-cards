@@ -1,0 +1,1022 @@
+{
+  "id": "q-olive-polyphenols",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "blocks": [
+    {
+      "label": "Text 1",
+      "text": "Populations that follow a traditional Mediterranean diet have notably low rates of heart disease, and nutrition scientist Paolo Ricci credits the polyphenols in olive oil for much of that advantage. Polyphenols are plant compounds that, in laboratory experiments, slow the oxidation of LDL cholesterol, a process thought to promote the buildup of plaque in arteries. Ricci therefore argues that the polyphenol content of olive oil is the main reason the diet protects the heart."
+    },
+    {
+      "label": "Text 2",
+      "text": "In a five-year trial led by epidemiologist Hana Mori, adults at high cardiovascular risk ate a low-fat control diet or a diet rich in either extra-virgin olive oil or refined olive oil, which keeps the oil's fats but little of its polyphenols. Blood tests showed less oxidized LDL in the extra-virgin group than in the refined group. Heart attacks and strokes, though, were markedly rarer in both olive oil groups than in the control group, and almost equally so."
+    }
+  ],
+  "question": "Based on the texts, how would Mori (Text 2) most likely respond to Ricci's argument (Text 1)?",
+  "choices": {
+    "A": "Mori would argue that polyphenols slow the oxidation of LDL cholesterol in laboratory experiments but not in the human body.",
+    "B": "She would recommend refined olive oil over extra-virgin olive oil for people at high risk of heart attacks and strokes.",
+    "C": "Granting that the process Ricci describes occurs in people, she would doubt that it accounts for most of the diet's benefit to the heart.",
+    "D": "Endorsing it, she would point to the lower levels of oxidized LDL found in participants who consumed extra-virgin olive oil."
+  },
+  "answer": "C",
+  "explanation": "Mori's trial confirms part of Ricci's chain: the polyphenol-rich oil did leave less oxidized LDL in the blood. But the low-polyphenol refined oil cut heart attacks and strokes \"almost equally,\" so lower LDL oxidation did not translate into extra protection. She would accept the mechanism but doubt it is \"the main reason\" the diet protects the heart.",
+  "why": {
+    "A": "Echoes Text 1's wording but is contradicted by Text 2: Mori's blood tests found less oxidized LDL in the extra-virgin group, so the effect did show up in people.",
+    "B": "Overreaches. The two oils gave almost equal protection, which gives no reason to prefer the refined one.",
+    "D": "Half right. The oxidized-LDL result fits Ricci's mechanism, but the nearly equal heart outcomes are what bear on his claim, and they undercut it."
+  },
+  "glossary": {
+    "populations": {
+      "lemma": "population",
+      "pos": "noun",
+      "definition": "all the people living in a particular place",
+      "synonyms": [
+        "peoples",
+        "communities",
+        "societies"
+      ],
+      "de": "die Bevölkerungen"
+    },
+    "follow": {
+      "lemma": "follow",
+      "pos": "verb",
+      "definition": "to act according to a plan or pattern",
+      "synonyms": [
+        "observe",
+        "keep to",
+        "adhere to"
+      ],
+      "de": "befolgen, sich halten an"
+    },
+    "traditional": {
+      "lemma": "traditional",
+      "pos": "adjective",
+      "definition": "following customs passed down over generations",
+      "synonyms": [
+        "customary",
+        "conventional",
+        "time-honored"
+      ],
+      "de": "traditionell"
+    },
+    "mediterranean": {
+      "lemma": "Mediterranean",
+      "pos": "proper noun",
+      "definition": "relating to the lands around the Mediterranean Sea",
+      "synonyms": [],
+      "de": "mediterran, Mittelmeer-"
+    },
+    "diet": {
+      "lemma": "diet",
+      "pos": "noun",
+      "definition": "the kinds of food a person usually eats",
+      "synonyms": [
+        "eating pattern",
+        "nutrition",
+        "fare"
+      ],
+      "de": "die Ernährung, die Ernährungsweise"
+    },
+    "notably": {
+      "lemma": "notably",
+      "pos": "adverb",
+      "definition": "in a way that is worth noticing",
+      "synonyms": [
+        "remarkably",
+        "strikingly",
+        "markedly"
+      ],
+      "de": "bemerkenswert"
+    },
+    "low": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "small in amount or level",
+      "synonyms": [
+        "reduced",
+        "small",
+        "scant"
+      ],
+      "de": "niedrig"
+    },
+    "rates": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "how often something happens within a group",
+      "synonyms": [
+        "frequencies",
+        "incidences",
+        "levels"
+      ],
+      "de": "die Raten, die Häufigkeiten"
+    },
+    "heart": {
+      "lemma": "heart",
+      "pos": "noun",
+      "definition": "the organ that pumps blood through the body",
+      "synonyms": [
+        "cardiac organ"
+      ],
+      "de": "das Herz"
+    },
+    "disease": {
+      "lemma": "disease",
+      "pos": "noun",
+      "definition": "an illness of the body",
+      "synonyms": [
+        "illness",
+        "sickness",
+        "disorder"
+      ],
+      "de": "die Krankheit"
+    },
+    "nutrition": {
+      "lemma": "nutrition",
+      "pos": "noun",
+      "definition": "the science of food and how the body uses it",
+      "synonyms": [
+        "dietetics",
+        "food science"
+      ],
+      "de": "die Ernährung, die Ernährungswissenschaft"
+    },
+    "scientist": {
+      "lemma": "scientist",
+      "pos": "noun",
+      "definition": "a person who studies the natural world by research",
+      "synonyms": [
+        "researcher",
+        "investigator",
+        "expert"
+      ],
+      "de": "der Wissenschaftler, die Wissenschaftlerin"
+    },
+    "paolo": {
+      "lemma": "Paolo",
+      "pos": "proper noun",
+      "definition": "first name of the nutrition scientist in Text 1",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Ernährungswissenschaftlers"
+    },
+    "ricci": {
+      "lemma": "Ricci",
+      "pos": "proper noun",
+      "definition": "family name of the nutrition scientist in Text 1",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Ernährungswissenschaftlers"
+    },
+    "credits": {
+      "lemma": "credit",
+      "pos": "verb",
+      "definition": "to say that something is the cause of a good result",
+      "synonyms": [
+        "attributes",
+        "ascribes",
+        "thanks"
+      ],
+      "de": "zuschreiben"
+    },
+    "polyphenols": {
+      "lemma": "polyphenol",
+      "pos": "noun",
+      "definition": "a type of plant compound with antioxidant properties",
+      "synonyms": [
+        "plant antioxidants",
+        "phenolic compounds"
+      ],
+      "de": "die Polyphenole"
+    },
+    "olive": {
+      "lemma": "olive",
+      "pos": "noun",
+      "definition": "a small fruit pressed to make oil; here used before \"oil\"",
+      "synonyms": [
+        "olive fruit"
+      ],
+      "de": "die Olive; Oliven-"
+    },
+    "oil": {
+      "lemma": "oil",
+      "pos": "noun",
+      "definition": "a thick liquid made from plants or animals, used in food or medicine",
+      "synonyms": [
+        "fat",
+        "grease",
+        "lipid"
+      ],
+      "de": "das Öl"
+    },
+    "advantage": {
+      "lemma": "advantage",
+      "pos": "noun",
+      "definition": "something that puts one in a better position than others",
+      "synonyms": [
+        "edge",
+        "benefit",
+        "superiority"
+      ],
+      "de": "der Vorteil"
+    },
+    "plant": {
+      "lemma": "plant",
+      "pos": "noun",
+      "definition": "a living thing that grows in the ground; here used before another noun",
+      "synonyms": [
+        "vegetable",
+        "botanical",
+        "herbal"
+      ],
+      "de": "die Pflanze; Pflanzen-"
+    },
+    "compounds": {
+      "lemma": "compound",
+      "pos": "noun",
+      "definition": "a chemical substance made of two or more elements joined together",
+      "synonyms": [
+        "substances",
+        "chemicals",
+        "molecules"
+      ],
+      "de": "die Verbindungen"
+    },
+    "laboratory": {
+      "lemma": "laboratory",
+      "pos": "noun",
+      "definition": "a room or building for scientific experiments; here used before another noun",
+      "synonyms": [
+        "lab",
+        "research facility"
+      ],
+      "de": "das Labor; Labor-"
+    },
+    "experiments": {
+      "lemma": "experiment",
+      "pos": "noun",
+      "definition": "a scientific test done to discover something",
+      "synonyms": [
+        "tests",
+        "trials",
+        "studies"
+      ],
+      "de": "die Experimente"
+    },
+    "slow": {
+      "lemma": "slow",
+      "pos": "verb",
+      "definition": "to make something happen less quickly",
+      "synonyms": [
+        "reduce",
+        "delay",
+        "retard"
+      ],
+      "de": "verlangsamen"
+    },
+    "oxidation": {
+      "lemma": "oxidation",
+      "pos": "noun",
+      "definition": "a chemical reaction in which a substance combines with oxygen or loses electrons",
+      "synonyms": [
+        "oxidizing",
+        "rusting"
+      ],
+      "de": "die Oxidation"
+    },
+    "ldl": {
+      "lemma": "LDL",
+      "pos": "noun",
+      "definition": "low-density lipoprotein, a particle that carries cholesterol in the blood (\"bad\" cholesterol)",
+      "synonyms": [
+        "low-density lipoprotein",
+        "bad cholesterol"
+      ],
+      "de": "das LDL"
+    },
+    "cholesterol": {
+      "lemma": "cholesterol",
+      "pos": "noun",
+      "definition": "a fatty substance carried in the blood",
+      "synonyms": [
+        "blood fat",
+        "lipid"
+      ],
+      "de": "das Cholesterin"
+    },
+    "process": {
+      "lemma": "process",
+      "pos": "noun",
+      "definition": "a series of changes that happen over time",
+      "synonyms": [
+        "sequence",
+        "course",
+        "mechanism"
+      ],
+      "de": "der Prozess, der Vorgang"
+    },
+    "thought": {
+      "lemma": "think",
+      "pos": "verb",
+      "definition": "to be believed or considered",
+      "synonyms": [
+        "believed",
+        "considered",
+        "supposed"
+      ],
+      "de": "angenommen, gelten als"
+    },
+    "promote": {
+      "lemma": "promote",
+      "pos": "verb",
+      "definition": "to help something happen or develop",
+      "synonyms": [
+        "encourage",
+        "foster",
+        "advance"
+      ],
+      "de": "fördern, begünstigen"
+    },
+    "buildup": {
+      "lemma": "buildup",
+      "pos": "noun",
+      "definition": "a gradual increase or collection of something",
+      "synonyms": [
+        "accumulation",
+        "collection",
+        "deposit"
+      ],
+      "de": "die Ansammlung"
+    },
+    "plaque": {
+      "lemma": "plaque",
+      "pos": "noun",
+      "definition": "a fatty deposit on the inner walls of arteries",
+      "synonyms": [
+        "deposit",
+        "fatty buildup"
+      ],
+      "de": "die Plaque, die Ablagerung"
+    },
+    "arteries": {
+      "lemma": "artery",
+      "pos": "noun",
+      "definition": "a blood vessel that carries blood away from the heart",
+      "synonyms": [
+        "blood vessels",
+        "vessels"
+      ],
+      "de": "die Arterien"
+    },
+    "therefore": {
+      "lemma": "therefore",
+      "pos": "adverb",
+      "definition": "for that reason",
+      "synonyms": [
+        "thus",
+        "consequently",
+        "hence"
+      ],
+      "de": "deshalb, daher"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons for a view",
+      "synonyms": [
+        "contends",
+        "claims",
+        "maintains"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "polyphenol": {
+      "lemma": "polyphenol",
+      "pos": "noun",
+      "definition": "a type of plant compound; here used before \"content\"",
+      "synonyms": [
+        "plant antioxidant",
+        "phenolic compound"
+      ],
+      "de": "das Polyphenol; Polyphenol-"
+    },
+    "content": {
+      "lemma": "content",
+      "pos": "noun",
+      "definition": "the amount of a substance contained in something",
+      "synonyms": [
+        "amount",
+        "level",
+        "proportion"
+      ],
+      "de": "der Gehalt"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "reason": {
+      "lemma": "reason",
+      "pos": "noun",
+      "definition": "a cause that explains why something happens",
+      "synonyms": [
+        "cause",
+        "explanation",
+        "basis"
+      ],
+      "de": "der Grund"
+    },
+    "protects": {
+      "lemma": "protect",
+      "pos": "verb",
+      "definition": "to keep from harm",
+      "synonyms": [
+        "guards",
+        "shields",
+        "defends"
+      ],
+      "de": "schützen"
+    },
+    "five-year": {
+      "lemma": "five-year",
+      "pos": "adjective",
+      "definition": "lasting five years",
+      "synonyms": [
+        "five-year-long",
+        "quinquennial"
+      ],
+      "de": "fünfjährig"
+    },
+    "trial": {
+      "lemma": "trial",
+      "pos": "noun",
+      "definition": "a scientific test of a treatment on people",
+      "synonyms": [
+        "study",
+        "experiment",
+        "test"
+      ],
+      "de": "die Studie, der Versuch"
+    },
+    "led": {
+      "lemma": "lead",
+      "pos": "verb",
+      "definition": "to be in charge of",
+      "synonyms": [
+        "directed",
+        "headed",
+        "ran"
+      ],
+      "de": "leiten"
+    },
+    "epidemiologist": {
+      "lemma": "epidemiologist",
+      "pos": "noun",
+      "definition": "a scientist who studies the causes and patterns of disease in populations",
+      "synonyms": [
+        "public health researcher",
+        "disease researcher"
+      ],
+      "de": "der Epidemiologe, die Epidemiologin"
+    },
+    "hana": {
+      "lemma": "Hana",
+      "pos": "proper noun",
+      "definition": "first name of the epidemiologist in Text 2",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Epidemiologin"
+    },
+    "mori": {
+      "lemma": "Mori",
+      "pos": "proper noun",
+      "definition": "family name of the epidemiologist in Text 2",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Epidemiologin"
+    },
+    "adults": {
+      "lemma": "adult",
+      "pos": "noun",
+      "definition": "a fully grown person",
+      "synonyms": [
+        "grown-ups",
+        "grown people"
+      ],
+      "de": "die Erwachsenen"
+    },
+    "high": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "large in amount or level; above normal",
+      "synonyms": [
+        "elevated",
+        "great",
+        "raised"
+      ],
+      "de": "hoch"
+    },
+    "cardiovascular": {
+      "lemma": "cardiovascular",
+      "pos": "adjective",
+      "definition": "relating to the heart and blood vessels",
+      "synonyms": [
+        "heart",
+        "circulatory",
+        "cardiac"
+      ],
+      "de": "kardiovaskulär, Herz-Kreislauf-"
+    },
+    "risk": {
+      "lemma": "risk",
+      "pos": "noun",
+      "definition": "the chance of something bad happening",
+      "synonyms": [
+        "danger",
+        "likelihood",
+        "threat"
+      ],
+      "de": "das Risiko"
+    },
+    "ate": {
+      "lemma": "eat",
+      "pos": "verb",
+      "definition": "to take food into the body",
+      "synonyms": [
+        "consumed",
+        "had",
+        "followed"
+      ],
+      "de": "essen"
+    },
+    "low-fat": {
+      "lemma": "low-fat",
+      "pos": "adjective",
+      "definition": "containing little fat",
+      "synonyms": [
+        "lean",
+        "reduced-fat",
+        "fat-reduced"
+      ],
+      "de": "fettarm"
+    },
+    "control": {
+      "lemma": "control",
+      "pos": "noun",
+      "definition": "in an experiment, the comparison group that does not get the treatment; here used before another noun",
+      "synonyms": [
+        "comparison",
+        "baseline",
+        "reference"
+      ],
+      "de": "die Kontrolle; Kontroll-"
+    },
+    "rich": {
+      "lemma": "rich",
+      "pos": "adjective",
+      "definition": "containing a large amount of something",
+      "synonyms": [
+        "full",
+        "abundant",
+        "heavy"
+      ],
+      "de": "reich (an)"
+    },
+    "extra-virgin": {
+      "lemma": "extra-virgin",
+      "pos": "adjective",
+      "definition": "describing the highest-quality olive oil, pressed without heat or chemicals",
+      "synonyms": [
+        "unrefined",
+        "cold-pressed"
+      ],
+      "de": "nativ extra"
+    },
+    "refined": {
+      "lemma": "refined",
+      "pos": "adjective",
+      "definition": "processed to remove impurities or other substances",
+      "synonyms": [
+        "processed",
+        "purified",
+        "treated"
+      ],
+      "de": "raffiniert"
+    },
+    "keeps": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to continue to have",
+      "synonyms": [
+        "retains",
+        "preserves",
+        "holds"
+      ],
+      "de": "behalten"
+    },
+    "fats": {
+      "lemma": "fat",
+      "pos": "noun",
+      "definition": "an oily substance in food that supplies energy",
+      "synonyms": [
+        "lipids",
+        "oils"
+      ],
+      "de": "die Fette"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "pronoun",
+      "definition": "only a small amount",
+      "synonyms": [
+        "not much",
+        "a small amount",
+        "hardly any"
+      ],
+      "de": "wenig"
+    },
+    "blood": {
+      "lemma": "blood",
+      "pos": "noun",
+      "definition": "the red liquid that flows through the body",
+      "synonyms": [
+        "bloodstream"
+      ],
+      "de": "das Blut"
+    },
+    "tests": {
+      "lemma": "test",
+      "pos": "noun",
+      "definition": "a medical examination of a sample",
+      "synonyms": [
+        "analyses",
+        "exams",
+        "checks"
+      ],
+      "de": "die Tests, die Untersuchungen"
+    },
+    "showed": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to make clear or reveal",
+      "synonyms": [
+        "revealed",
+        "indicated",
+        "demonstrated"
+      ],
+      "de": "zeigen"
+    },
+    "oxidized": {
+      "lemma": "oxidize",
+      "pos": "verb",
+      "definition": "to change chemically by combining with oxygen",
+      "synonyms": [
+        "oxygenated",
+        "rusted"
+      ],
+      "de": "oxidiert"
+    },
+    "group": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of people classed or studied together",
+      "synonyms": [
+        "set",
+        "category",
+        "cohort"
+      ],
+      "de": "die Gruppe"
+    },
+    "attacks": {
+      "lemma": "attack",
+      "pos": "noun",
+      "definition": "a sudden episode of illness (\"heart attack\")",
+      "synonyms": [
+        "episodes",
+        "seizures",
+        "bouts"
+      ],
+      "de": "die Anfälle (Herzinfarkte)"
+    },
+    "strokes": {
+      "lemma": "stroke",
+      "pos": "noun",
+      "definition": "a sudden loss of blood flow to part of the brain",
+      "synonyms": [
+        "brain attacks",
+        "apoplexies"
+      ],
+      "de": "die Schlaganfälle"
+    },
+    "markedly": {
+      "lemma": "markedly",
+      "pos": "adverb",
+      "definition": "clearly and noticeably",
+      "synonyms": [
+        "noticeably",
+        "significantly",
+        "distinctly"
+      ],
+      "de": "deutlich"
+    },
+    "rarer": {
+      "lemma": "rare",
+      "pos": "adjective",
+      "definition": "less common; happening less often",
+      "synonyms": [
+        "less common",
+        "less frequent",
+        "scarcer"
+      ],
+      "de": "seltener"
+    },
+    "groups": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of people classed or studied together",
+      "synonyms": [
+        "sets",
+        "categories",
+        "cohorts"
+      ],
+      "de": "die Gruppen"
+    },
+    "equally": {
+      "lemma": "equally",
+      "pos": "adverb",
+      "definition": "to the same degree",
+      "synonyms": [
+        "evenly",
+        "alike",
+        "just as much"
+      ],
+      "de": "gleichermaßen"
+    },
+    "based": {
+      "lemma": "base",
+      "pos": "verb",
+      "definition": "to use something as the starting point for a judgment (\"based on\")",
+      "synonyms": [
+        "founded",
+        "grounded",
+        "built"
+      ],
+      "de": "basierend, ausgehend (von)"
+    },
+    "texts": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "pieces of writing you read and compare",
+      "synonyms": [
+        "passages",
+        "writings",
+        "excerpts"
+      ],
+      "de": "die Texte"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing you read and answer questions about",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "respond": {
+      "lemma": "respond",
+      "pos": "verb",
+      "definition": "to react or reply to something",
+      "synonyms": [
+        "reply",
+        "react",
+        "answer"
+      ],
+      "de": "reagieren, antworten"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a set of reasons given to support a view",
+      "synonyms": [
+        "case",
+        "reasoning",
+        "claim"
+      ],
+      "de": "das Argument, die Argumentation"
+    },
+    "argue": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons for a view",
+      "synonyms": [
+        "contend",
+        "claim",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "human": {
+      "lemma": "human",
+      "pos": "adjective",
+      "definition": "relating to people",
+      "synonyms": [
+        "people's",
+        "mortal"
+      ],
+      "de": "menschlich"
+    },
+    "body": {
+      "lemma": "body",
+      "pos": "noun",
+      "definition": "the whole physical structure of a person",
+      "synonyms": [
+        "physique",
+        "organism",
+        "frame"
+      ],
+      "de": "der Körper"
+    },
+    "recommend": {
+      "lemma": "recommend",
+      "pos": "verb",
+      "definition": "to advise as the best choice",
+      "synonyms": [
+        "advise",
+        "suggest",
+        "advocate"
+      ],
+      "de": "empfehlen"
+    },
+    "granting": {
+      "lemma": "grant",
+      "pos": "verb",
+      "definition": "to admit that something is true",
+      "synonyms": [
+        "admitting",
+        "conceding",
+        "allowing"
+      ],
+      "de": "zugestehen, einräumen"
+    },
+    "describes": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like or what it does",
+      "synonyms": [
+        "characterizes",
+        "explains",
+        "depicts"
+      ],
+      "de": "beschreiben"
+    },
+    "occurs": {
+      "lemma": "occur",
+      "pos": "verb",
+      "definition": "to happen",
+      "synonyms": [
+        "happens",
+        "takes place",
+        "arises"
+      ],
+      "de": "vorkommen, auftreten"
+    },
+    "doubt": {
+      "lemma": "doubt",
+      "pos": "verb",
+      "definition": "to feel uncertain that something is true",
+      "synonyms": [
+        "question",
+        "distrust",
+        "disbelieve"
+      ],
+      "de": "bezweifeln"
+    },
+    "accounts": {
+      "lemma": "account",
+      "pos": "verb",
+      "definition": "\"account for\": to explain or be the cause of",
+      "synonyms": [
+        "explains",
+        "causes",
+        "is responsible for"
+      ],
+      "de": "erklären, ausmachen"
+    },
+    "benefit": {
+      "lemma": "benefit",
+      "pos": "noun",
+      "definition": "a helpful or good effect",
+      "synonyms": [
+        "advantage",
+        "gain",
+        "improvement"
+      ],
+      "de": "der Nutzen, der Vorteil"
+    },
+    "endorsing": {
+      "lemma": "endorse",
+      "pos": "verb",
+      "definition": "to say publicly that you support something",
+      "synonyms": [
+        "supporting",
+        "backing",
+        "approving"
+      ],
+      "de": "befürworten, unterstützen"
+    },
+    "point": {
+      "lemma": "point",
+      "pos": "verb",
+      "definition": "\"point to\": to mention as evidence",
+      "synonyms": [
+        "refer",
+        "cite",
+        "indicate"
+      ],
+      "de": "hinweisen auf"
+    },
+    "lower": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "smaller in amount",
+      "synonyms": [
+        "smaller",
+        "reduced",
+        "decreased"
+      ],
+      "de": "niedriger"
+    },
+    "levels": {
+      "lemma": "level",
+      "pos": "noun",
+      "definition": "the amount of a substance measured in something",
+      "synonyms": [
+        "concentrations",
+        "amounts",
+        "readings"
+      ],
+      "de": "die Werte, die Spiegel"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to detect something in a test",
+      "synonyms": [
+        "detected",
+        "measured",
+        "observed"
+      ],
+      "de": "finden, feststellen"
+    },
+    "participants": {
+      "lemma": "participant",
+      "pos": "noun",
+      "definition": "a person who takes part in a study",
+      "synonyms": [
+        "subjects",
+        "volunteers",
+        "members"
+      ],
+      "de": "die Teilnehmenden, die Probanden"
+    },
+    "consumed": {
+      "lemma": "consume",
+      "pos": "verb",
+      "definition": "to eat or drink",
+      "synonyms": [
+        "ate",
+        "took in",
+        "ingested"
+      ],
+      "de": "verzehren, konsumieren"
+    },
+    "people": {
+      "lemma": "person",
+      "pos": "noun",
+      "definition": "human beings",
+      "synonyms": [
+        "persons",
+        "individuals",
+        "humans"
+      ],
+      "de": "die Menschen, die Leute"
+    }
+  }
+}

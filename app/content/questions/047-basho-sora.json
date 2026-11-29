@@ -1,0 +1,476 @@
+{
+  "id": "q-basho-sora",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "Matsuo Bashō's travel narrative The Narrow Road to the Deep North, which mixes prose with haiku, has often been read as a faithful record of his 1689 journey through northern Japan. A diary kept by Bashō's traveling companion—Kawai Sora, a disciple who also wrote haiku ______ records dates and stops that do not always match Bashō's account, suggesting that the poet reshaped events for artistic effect."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "haiku,",
+    "B": "haiku—",
+    "C": "haiku;",
+    "D": "haiku"
+  },
+  "answer": "B",
+  "explanation": "The phrase \"Kawai Sora, a disciple who also wrote haiku\" is an interruption inside the sentence \"A diary kept by Bashō's traveling companion … records dates and stops\". It opens with a dash, so it must close with a dash.",
+  "why": {
+    "A": "The tempting trap, because the phrase already contains a comma. But an interruption opened with a dash must close with a dash, not a comma.",
+    "C": "A semicolon would cut off the subject \"A diary\" from its verb \"records\"; neither side is a complete clause.",
+    "D": "Leaves the interruption unclosed, so the dash-opened phrase runs straight into the main verb."
+  },
+  "glossary": {
+    "matsuo": {
+      "lemma": "Matsuo",
+      "pos": "proper noun",
+      "definition": "family name of Matsuo Bashō (1644–1694), a Japanese poet",
+      "synonyms": [],
+      "de": "Familienname des japanischen Dichters Matsuo Bashō"
+    },
+    "bashō": {
+      "lemma": "Bashō",
+      "pos": "proper noun",
+      "definition": "Matsuo Bashō (1644–1694), the most famous Japanese haiku poet",
+      "synonyms": [],
+      "de": "Bashō, berühmter japanischer Haiku-Dichter"
+    },
+    "travel": {
+      "lemma": "travel",
+      "pos": "noun",
+      "definition": "the act of going on journeys",
+      "synonyms": [
+        "journeying",
+        "touring",
+        "voyaging"
+      ],
+      "de": "das Reisen, Reise-"
+    },
+    "narrative": {
+      "lemma": "narrative",
+      "pos": "noun",
+      "definition": "a story or account of events",
+      "synonyms": [
+        "account",
+        "story",
+        "chronicle"
+      ],
+      "de": "die Erzählung, der Bericht"
+    },
+    "narrow": {
+      "lemma": "narrow",
+      "pos": "adjective",
+      "definition": "small in width; part of the title The Narrow Road to the Deep North",
+      "synonyms": [
+        "thin",
+        "slender",
+        "tight"
+      ],
+      "de": "schmal"
+    },
+    "road": {
+      "lemma": "road",
+      "pos": "noun",
+      "definition": "a way for traveling from one place to another",
+      "synonyms": [
+        "path",
+        "route",
+        "way"
+      ],
+      "de": "die Straße, der Weg"
+    },
+    "deep": {
+      "lemma": "deep",
+      "pos": "adjective",
+      "definition": "far inside; remote (the Deep North = the remote north)",
+      "synonyms": [
+        "remote",
+        "far",
+        "inner"
+      ],
+      "de": "tief"
+    },
+    "north": {
+      "lemma": "north",
+      "pos": "noun",
+      "definition": "the northern part of a country",
+      "synonyms": [
+        "northern region",
+        "upper country"
+      ],
+      "de": "der Norden"
+    },
+    "mixes": {
+      "lemma": "mix",
+      "pos": "verb",
+      "definition": "to combine different things",
+      "synonyms": [
+        "combines",
+        "blends",
+        "mingles"
+      ],
+      "de": "mischen, verbinden"
+    },
+    "prose": {
+      "lemma": "prose",
+      "pos": "noun",
+      "definition": "ordinary written language, not in verse",
+      "synonyms": [
+        "plain writing",
+        "text",
+        "non-verse"
+      ],
+      "de": "die Prosa"
+    },
+    "haiku": {
+      "lemma": "haiku",
+      "pos": "noun",
+      "definition": "a short Japanese poem of three lines with 5, 7 and 5 syllables",
+      "synonyms": [
+        "short poem",
+        "verse",
+        "tercet"
+      ],
+      "de": "das Haiku"
+    },
+    "read": {
+      "lemma": "read",
+      "pos": "verb",
+      "definition": "to interpret something in a certain way",
+      "synonyms": [
+        "interpreted",
+        "understood",
+        "taken"
+      ],
+      "de": "gelesen, gedeutet"
+    },
+    "faithful": {
+      "lemma": "faithful",
+      "pos": "adjective",
+      "definition": "accurate; true to the facts",
+      "synonyms": [
+        "accurate",
+        "true",
+        "exact"
+      ],
+      "de": "getreu, genau"
+    },
+    "record": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "a written account of events",
+      "synonyms": [
+        "account",
+        "chronicle",
+        "log"
+      ],
+      "de": "der Bericht, die Aufzeichnung"
+    },
+    "journey": {
+      "lemma": "journey",
+      "pos": "noun",
+      "definition": "a trip from one place to another",
+      "synonyms": [
+        "trip",
+        "voyage",
+        "expedition"
+      ],
+      "de": "die Reise"
+    },
+    "northern": {
+      "lemma": "northern",
+      "pos": "adjective",
+      "definition": "in or from the north",
+      "synonyms": [
+        "north",
+        "upper",
+        "boreal"
+      ],
+      "de": "nördlich, Nord-"
+    },
+    "japan": {
+      "lemma": "Japan",
+      "pos": "proper noun",
+      "definition": "an island country in East Asia",
+      "synonyms": [],
+      "de": "Japan"
+    },
+    "diary": {
+      "lemma": "diary",
+      "pos": "noun",
+      "definition": "a book in which someone writes daily events",
+      "synonyms": [
+        "journal",
+        "log",
+        "daybook"
+      ],
+      "de": "das Tagebuch"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to write and maintain a record regularly (keep a diary)",
+      "synonyms": [
+        "wrote",
+        "maintained",
+        "recorded"
+      ],
+      "de": "führen (ein Tagebuch)"
+    },
+    "traveling": {
+      "lemma": "traveling",
+      "pos": "adjective",
+      "definition": "going on a journey (traveling companion = person who travels with you)",
+      "synonyms": [
+        "journeying",
+        "touring",
+        "itinerant"
+      ],
+      "de": "Reise-, reisend"
+    },
+    "companion": {
+      "lemma": "companion",
+      "pos": "noun",
+      "definition": "a person who goes somewhere with another",
+      "synonyms": [
+        "fellow traveler",
+        "partner",
+        "comrade"
+      ],
+      "de": "der Begleiter, die Begleiterin"
+    },
+    "kawai": {
+      "lemma": "Kawai",
+      "pos": "proper noun",
+      "definition": "family name of Kawai Sora, Bashō's traveling companion",
+      "synonyms": [],
+      "de": "Familienname von Bashōs Reisebegleiter"
+    },
+    "sora": {
+      "lemma": "Sora",
+      "pos": "proper noun",
+      "definition": "Kawai Sora (1649–1710), a poet and student of Bashō",
+      "synonyms": [],
+      "de": "Sora, Schüler und Reisebegleiter Bashōs"
+    },
+    "disciple": {
+      "lemma": "disciple",
+      "pos": "noun",
+      "definition": "a follower or student of a teacher",
+      "synonyms": [
+        "follower",
+        "pupil",
+        "apprentice"
+      ],
+      "de": "der Schüler, der Jünger"
+    },
+    "wrote": {
+      "lemma": "write",
+      "pos": "verb",
+      "definition": "to create poems or other texts",
+      "synonyms": [
+        "composed",
+        "penned",
+        "created"
+      ],
+      "de": "schreiben"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to write down information so it is kept",
+      "synonyms": [
+        "notes",
+        "logs",
+        "writes down"
+      ],
+      "de": "aufzeichnen, festhalten"
+    },
+    "dates": {
+      "lemma": "date",
+      "pos": "noun",
+      "definition": "a particular day of the month or year",
+      "synonyms": [
+        "day",
+        "time",
+        "calendar day"
+      ],
+      "de": "das Datum"
+    },
+    "stops": {
+      "lemma": "stop",
+      "pos": "noun",
+      "definition": "a place where one stays during a journey",
+      "synonyms": [
+        "halt",
+        "stay",
+        "stopover"
+      ],
+      "de": "der Halt, die Station"
+    },
+    "match": {
+      "lemma": "match",
+      "pos": "verb",
+      "definition": "to be the same as something else",
+      "synonyms": [
+        "agree with",
+        "correspond to",
+        "fit"
+      ],
+      "de": "übereinstimmen mit"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "noun",
+      "definition": "a description of events",
+      "synonyms": [
+        "report",
+        "version",
+        "story"
+      ],
+      "de": "der Bericht, die Darstellung"
+    },
+    "suggesting": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to indicate something without saying it directly",
+      "synonyms": [
+        "implying",
+        "indicating",
+        "hinting"
+      ],
+      "de": "nahelegen, andeuten"
+    },
+    "poet": {
+      "lemma": "poet",
+      "pos": "noun",
+      "definition": "a person who writes poems",
+      "synonyms": [
+        "versifier",
+        "bard",
+        "lyricist"
+      ],
+      "de": "der Dichter"
+    },
+    "reshaped": {
+      "lemma": "reshape",
+      "pos": "verb",
+      "definition": "to change the form of something",
+      "synonyms": [
+        "reworked",
+        "remodeled",
+        "rearranged"
+      ],
+      "de": "umgestalten"
+    },
+    "events": {
+      "lemma": "event",
+      "pos": "noun",
+      "definition": "something that happens",
+      "synonyms": [
+        "happening",
+        "occurrence",
+        "incident"
+      ],
+      "de": "das Ereignis"
+    },
+    "artistic": {
+      "lemma": "artistic",
+      "pos": "adjective",
+      "definition": "relating to art or creative skill",
+      "synonyms": [
+        "aesthetic",
+        "creative",
+        "literary"
+      ],
+      "de": "künstlerisch"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "an impression made on a reader or viewer",
+      "synonyms": [
+        "impact",
+        "impression",
+        "result"
+      ],
+      "de": "die Wirkung, der Effekt"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "selection"
+      ],
+      "de": "die Auswahlmöglichkeit, die Antwortoption"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "complies",
+        "matches",
+        "follows"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule of how something is done, such as writing",
+      "synonyms": [
+        "rule",
+        "norm",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as the normal or correct form (Standard English)",
+      "synonyms": [
+        "accepted",
+        "correct",
+        "normal"
+      ],
+      "de": "Standard-, Hoch-"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [
+        "English language"
+      ],
+      "de": "Englisch"
+    }
+  }
+}

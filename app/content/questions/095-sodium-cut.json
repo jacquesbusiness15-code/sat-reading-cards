@@ -1,0 +1,667 @@
+{
+  "id": "q-sodium-cut",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "Eating less sodium lowers blood pressure, but whether deeper cuts are worth the effort is debated. In a twelve-week trial, physician Teodora Lungu asked adults with either normal or high baseline blood pressure to reduce their daily sodium intake by either 1,000 or 2,000 milligrams. Lungu concluded that the added benefit of the deeper cut is far greater for people whose blood pressure is already high."
+    }
+  ],
+  "table": {
+    "title": "Average change in systolic blood pressure after twelve weeks",
+    "columns": [
+      "Baseline blood pressure",
+      "Daily sodium reduction (mg)",
+      "Change in systolic pressure (mm Hg)"
+    ],
+    "rows": [
+      [
+        "Normal",
+        "1,000",
+        "−1.4"
+      ],
+      [
+        "Normal",
+        "2,000",
+        "−1.9"
+      ],
+      [
+        "High",
+        "1,000",
+        "−3.8"
+      ],
+      [
+        "High",
+        "2,000",
+        "−7.6"
+      ]
+    ]
+  },
+  "question": "Which choice most effectively uses data from the table to support Lungu's conclusion?",
+  "choices": {
+    "A": "Across both baseline groups, the deeper cut produced larger drops than the smaller cut did, with the largest drop, 7.6 points, in the high group.",
+    "B": "With a 1,000-milligram cut, participants with high baseline pressure showed a drop of 3.8 points, more than twice the 1.4-point drop in the normal group.",
+    "C": "Participants with normal baseline pressure who made the deeper cut lowered systolic pressure by only 1.9 points, far less than the 7.6 points of the high group.",
+    "D": "For participants with high baseline pressure, the larger cut doubled the drop produced by the smaller one, whereas for the normal group it added only half a point."
+  },
+  "answer": "D",
+  "explanation": "Lungu's conclusion is about the added benefit of going from the smaller cut to the deeper one, compared across groups. For high baseline pressure the drop doubles, from 3.8 to 7.6 (3.8 extra points); for normal pressure it goes from 1.4 to 1.9 (0.5 extra). Only D compares those two gains.",
+  "why": {
+    "A": "True but incomplete. It shows the deeper cut helps both groups and names the largest single drop, but never compares how much the deeper cut adds in each group.",
+    "B": "True but off target. It compares the groups at the smaller cut only, so it says nothing about the extra benefit of the deeper cut.",
+    "C": "Echo trap. It sounds like the conclusion (\"far less\" for normal pressure) but compares total drops at the deeper cut, which mixes the effect of baseline pressure with the extra effect of the deeper cut."
+  },
+  "glossary": {
+    "eating": {
+      "lemma": "eat",
+      "pos": "verb",
+      "definition": "to take food into the body",
+      "synonyms": [
+        "consuming",
+        "taking in",
+        "ingesting"
+      ],
+      "de": "essen"
+    },
+    "sodium": {
+      "lemma": "sodium",
+      "pos": "noun",
+      "definition": "a chemical element found mainly in salt",
+      "synonyms": [
+        "salt",
+        "Na"
+      ],
+      "de": "das Natrium"
+    },
+    "lowers": {
+      "lemma": "lower",
+      "pos": "verb",
+      "definition": "to make something less",
+      "synonyms": [
+        "reduces",
+        "decreases",
+        "brings down"
+      ],
+      "de": "senken"
+    },
+    "blood": {
+      "lemma": "blood",
+      "pos": "noun",
+      "definition": "the red liquid that flows through the body",
+      "synonyms": [
+        "bloodstream"
+      ],
+      "de": "das Blut"
+    },
+    "pressure": {
+      "lemma": "pressure",
+      "pos": "noun",
+      "definition": "the force of blood pushing against the walls of blood vessels",
+      "synonyms": [
+        "force",
+        "tension"
+      ],
+      "de": "der Druck"
+    },
+    "deeper": {
+      "lemma": "deep",
+      "pos": "adjective",
+      "definition": "larger or more extreme",
+      "synonyms": [
+        "larger",
+        "bigger",
+        "more severe"
+      ],
+      "de": "tiefer, stärker"
+    },
+    "cuts": {
+      "lemma": "cut",
+      "pos": "noun",
+      "definition": "a reduction",
+      "synonyms": [
+        "reductions",
+        "decreases",
+        "cutbacks"
+      ],
+      "de": "die Kürzungen, die Senkungen"
+    },
+    "worth": {
+      "lemma": "worth",
+      "pos": "adjective",
+      "definition": "good enough to justify something",
+      "synonyms": [
+        "deserving",
+        "justifying",
+        "meriting"
+      ],
+      "de": "wert"
+    },
+    "effort": {
+      "lemma": "effort",
+      "pos": "noun",
+      "definition": "the mental or physical work needed to do something",
+      "synonyms": [
+        "exertion",
+        "work",
+        "strain"
+      ],
+      "de": "die Anstrengung, die Mühe"
+    },
+    "debated": {
+      "lemma": "debate",
+      "pos": "verb",
+      "definition": "to discuss or argue about",
+      "synonyms": [
+        "disputed",
+        "argued",
+        "contested"
+      ],
+      "de": "diskutieren, umstritten sein"
+    },
+    "twelve-week": {
+      "lemma": "twelve-week",
+      "pos": "adjective",
+      "definition": "lasting twelve weeks",
+      "synonyms": [
+        "three-month",
+        "quarter-long"
+      ],
+      "de": "zwölfwöchig"
+    },
+    "trial": {
+      "lemma": "trial",
+      "pos": "noun",
+      "definition": "a scientific test of a treatment on people",
+      "synonyms": [
+        "study",
+        "experiment",
+        "test"
+      ],
+      "de": "die Studie, der Versuch"
+    },
+    "physician": {
+      "lemma": "physician",
+      "pos": "noun",
+      "definition": "a medical doctor",
+      "synonyms": [
+        "doctor",
+        "medic",
+        "clinician"
+      ],
+      "de": "der Arzt, die Ärztin"
+    },
+    "teodora": {
+      "lemma": "Teodora",
+      "pos": "proper noun",
+      "definition": "first name of the physician in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Ärztin"
+    },
+    "lungu": {
+      "lemma": "Lungu",
+      "pos": "proper noun",
+      "definition": "family name of the physician in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Ärztin"
+    },
+    "asked": {
+      "lemma": "ask",
+      "pos": "verb",
+      "definition": "to request that someone do something",
+      "synonyms": [
+        "requested",
+        "told",
+        "instructed"
+      ],
+      "de": "bitten"
+    },
+    "adults": {
+      "lemma": "adult",
+      "pos": "noun",
+      "definition": "a fully grown person",
+      "synonyms": [
+        "grown-ups",
+        "grown people"
+      ],
+      "de": "die Erwachsenen"
+    },
+    "normal": {
+      "lemma": "normal",
+      "pos": "adjective",
+      "definition": "usual; within the healthy range",
+      "synonyms": [
+        "typical",
+        "usual",
+        "regular"
+      ],
+      "de": "normal"
+    },
+    "high": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "large in amount or level; above normal",
+      "synonyms": [
+        "elevated",
+        "great",
+        "raised"
+      ],
+      "de": "hoch"
+    },
+    "baseline": {
+      "lemma": "baseline",
+      "pos": "noun",
+      "definition": "a starting measurement used for comparison; here used before another noun",
+      "synonyms": [
+        "starting point",
+        "initial level",
+        "reference"
+      ],
+      "de": "der Ausgangswert; Ausgangs-"
+    },
+    "reduce": {
+      "lemma": "reduce",
+      "pos": "verb",
+      "definition": "to make smaller",
+      "synonyms": [
+        "lower",
+        "cut",
+        "decrease"
+      ],
+      "de": "reduzieren, verringern"
+    },
+    "daily": {
+      "lemma": "daily",
+      "pos": "adjective",
+      "definition": "happening every day",
+      "synonyms": [
+        "everyday",
+        "day-to-day",
+        "diurnal"
+      ],
+      "de": "täglich"
+    },
+    "intake": {
+      "lemma": "intake",
+      "pos": "noun",
+      "definition": "the amount of something taken into the body",
+      "synonyms": [
+        "consumption",
+        "ingestion"
+      ],
+      "de": "die Aufnahme, die Zufuhr"
+    },
+    "milligrams": {
+      "lemma": "milligram",
+      "pos": "noun",
+      "definition": "one thousandth of a gram",
+      "synonyms": [
+        "mg"
+      ],
+      "de": "die Milligramm"
+    },
+    "concluded": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "to decide after considering evidence",
+      "synonyms": [
+        "decided",
+        "inferred",
+        "determined"
+      ],
+      "de": "schlussfolgern"
+    },
+    "added": {
+      "lemma": "added",
+      "pos": "adjective",
+      "definition": "extra; in addition",
+      "synonyms": [
+        "extra",
+        "additional",
+        "further"
+      ],
+      "de": "zusätzlich"
+    },
+    "benefit": {
+      "lemma": "benefit",
+      "pos": "noun",
+      "definition": "a helpful or good effect",
+      "synonyms": [
+        "advantage",
+        "gain",
+        "improvement"
+      ],
+      "de": "der Nutzen, der Vorteil"
+    },
+    "cut": {
+      "lemma": "cut",
+      "pos": "noun",
+      "definition": "a reduction",
+      "synonyms": [
+        "reduction",
+        "decrease",
+        "cutback"
+      ],
+      "de": "die Senkung, die Kürzung"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount",
+      "synonyms": [
+        "much",
+        "considerably",
+        "greatly"
+      ],
+      "de": "weit, viel"
+    },
+    "greater": {
+      "lemma": "great",
+      "pos": "adjective",
+      "definition": "larger in amount",
+      "synonyms": [
+        "larger",
+        "bigger",
+        "higher"
+      ],
+      "de": "größer"
+    },
+    "people": {
+      "lemma": "person",
+      "pos": "noun",
+      "definition": "human beings",
+      "synonyms": [
+        "persons",
+        "individuals",
+        "humans"
+      ],
+      "de": "die Menschen, die Leute"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employs",
+        "applies",
+        "draws on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and numbers collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ],
+      "de": "die Daten"
+    },
+    "table": {
+      "lemma": "table",
+      "pos": "noun",
+      "definition": "a set of facts or numbers arranged in rows and columns",
+      "synonyms": [
+        "chart",
+        "grid",
+        "tabulation"
+      ],
+      "de": "die Tabelle"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to provide evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "conclusion": {
+      "lemma": "conclusion",
+      "pos": "noun",
+      "definition": "a judgment reached after considering evidence",
+      "synonyms": [
+        "verdict",
+        "inference",
+        "finding"
+      ],
+      "de": "die Schlussfolgerung"
+    },
+    "groups": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of people classed or studied together",
+      "synonyms": [
+        "sets",
+        "categories",
+        "cohorts"
+      ],
+      "de": "die Gruppen"
+    },
+    "produced": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to cause or bring about",
+      "synonyms": [
+        "caused",
+        "yielded",
+        "brought about"
+      ],
+      "de": "bewirken, hervorbringen"
+    },
+    "larger": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "bigger in size or amount",
+      "synonyms": [
+        "bigger",
+        "greater"
+      ],
+      "de": "größer"
+    },
+    "drops": {
+      "lemma": "drop",
+      "pos": "noun",
+      "definition": "decreases",
+      "synonyms": [
+        "falls",
+        "declines",
+        "decreases"
+      ],
+      "de": "die Rückgänge"
+    },
+    "smaller": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "less in size or amount",
+      "synonyms": [
+        "lesser",
+        "lower"
+      ],
+      "de": "kleiner"
+    },
+    "largest": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "biggest in size or amount",
+      "synonyms": [
+        "biggest",
+        "greatest"
+      ],
+      "de": "größte"
+    },
+    "drop": {
+      "lemma": "drop",
+      "pos": "noun",
+      "definition": "a decrease",
+      "synonyms": [
+        "fall",
+        "decline",
+        "decrease"
+      ],
+      "de": "der Rückgang, der Abfall"
+    },
+    "points": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "a unit on a scale of measurement",
+      "synonyms": [
+        "units",
+        "degrees"
+      ],
+      "de": "die Punkte, die Einheiten"
+    },
+    "group": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of people classed or studied together",
+      "synonyms": [
+        "set",
+        "category",
+        "cohort"
+      ],
+      "de": "die Gruppe"
+    },
+    "milligram": {
+      "lemma": "milligram",
+      "pos": "noun",
+      "definition": "one thousandth of a gram; here used before another noun",
+      "synonyms": [
+        "mg"
+      ],
+      "de": "das Milligramm; Milligramm-"
+    },
+    "participants": {
+      "lemma": "participant",
+      "pos": "noun",
+      "definition": "a person who takes part in a study",
+      "synonyms": [
+        "subjects",
+        "volunteers",
+        "members"
+      ],
+      "de": "die Teilnehmenden, die Probanden"
+    },
+    "showed": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to have or display",
+      "synonyms": [
+        "displayed",
+        "had",
+        "exhibited"
+      ],
+      "de": "zeigen, aufweisen"
+    },
+    "twice": {
+      "lemma": "twice",
+      "pos": "adverb",
+      "definition": "two times as much",
+      "synonyms": [
+        "double",
+        "two times",
+        "doubly"
+      ],
+      "de": "doppelt"
+    },
+    "point": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "a unit on a scale of measurement",
+      "synonyms": [
+        "unit",
+        "degree"
+      ],
+      "de": "der Punkt, die Einheit"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to carry out",
+      "synonyms": [
+        "carried out",
+        "did",
+        "performed"
+      ],
+      "de": "machen, vornehmen"
+    },
+    "lowered": {
+      "lemma": "lower",
+      "pos": "verb",
+      "definition": "to make something less",
+      "synonyms": [
+        "reduced",
+        "decreased",
+        "brought down"
+      ],
+      "de": "senken"
+    },
+    "systolic": {
+      "lemma": "systolic",
+      "pos": "adjective",
+      "definition": "describing blood pressure while the heart is pumping (the higher of the two numbers)",
+      "synonyms": [
+        "upper",
+        "peak"
+      ],
+      "de": "systolisch"
+    },
+    "doubled": {
+      "lemma": "double",
+      "pos": "verb",
+      "definition": "to make twice as large",
+      "synonyms": [
+        "twofolded",
+        "duplicated"
+      ],
+      "de": "verdoppeln"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand",
+      "synonyms": [
+        "while",
+        "although",
+        "but"
+      ],
+      "de": "wohingegen, während"
+    },
+    "half": {
+      "lemma": "half",
+      "pos": "noun",
+      "definition": "one of two equal parts",
+      "synonyms": [
+        "fifty percent",
+        "moiety"
+      ],
+      "de": "die Hälfte"
+    }
+  }
+}

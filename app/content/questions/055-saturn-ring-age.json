@@ -1,0 +1,855 @@
+{
+  "id": "q-saturn-ring-age",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "blocks": [
+    {
+      "text": "Saturn's rings consist overwhelmingly of water ice, with only a small fraction of darker, rocky material. Because a steady rain of tiny dust grains from outside the Saturn system darkens exposed ice over time, planetary scientist Hana Ruiz argues that the rings' brightness indicates they are young—perhaps a few hundred million years old rather than as old as Saturn itself. Critics counter that the rings could be ancient yet stay bright if processes within the rings continually remove or bury the dark material."
+    }
+  ],
+  "question": "Which finding, if true, would most directly support Ruiz's argument?",
+  "choices": {
+    "A": "Measured dust infall would have made ice exposed since Saturn formed far darker than the rings, even with every known churning process at work.",
+    "B": "Enceladus, an icy moon of Saturn, has one of the brightest surfaces of any body in the solar system.",
+    "C": "Small amounts of rocky material are scattered throughout the rings, showing that the ice has received at least some dust.",
+    "D": "Collisions between ring particles continually break them into smaller pieces, exposing fresh, clean ice."
+  },
+  "answer": "A",
+  "explanation": "Ruiz's argument depends on the claim that old ice would be darker than the rings are. Choice A confirms that with measured dust rates, and it also answers the critics: it holds \"even with every known churning process at work\" in the rings, which is the kind of cleaning the critics rely on.",
+  "why": {
+    "B": "Irrelevant. A bright moon says nothing about how fast the rings darken or how old they are.",
+    "C": "Fits both sides. The text already says the rings contain some dark material; this does not show whether the rings are young or old.",
+    "D": "Supports the critics. A process that keeps exposing clean ice would let ancient rings stay bright."
+  },
+  "glossary": {
+    "saturn": {
+      "lemma": "Saturn",
+      "pos": "proper noun",
+      "definition": "the sixth planet from the Sun, known for its rings",
+      "synonyms": [],
+      "de": "der Saturn"
+    },
+    "rings": {
+      "lemma": "ring",
+      "pos": "noun",
+      "definition": "a flat band of ice and rock pieces circling a planet",
+      "synonyms": [
+        "band",
+        "hoop",
+        "circle"
+      ],
+      "de": "der Ring"
+    },
+    "consist": {
+      "lemma": "consist",
+      "pos": "verb",
+      "definition": "\"consist of\": to be made up of",
+      "synonyms": [
+        "comprise",
+        "be composed",
+        "be made up"
+      ],
+      "de": "bestehen"
+    },
+    "overwhelmingly": {
+      "lemma": "overwhelmingly",
+      "pos": "adverb",
+      "definition": "to a very great degree; almost entirely",
+      "synonyms": [
+        "predominantly",
+        "mostly",
+        "largely"
+      ],
+      "de": "überwiegend"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid that forms seas, lakes and rain",
+      "synonyms": [
+        "H2O",
+        "liquid"
+      ],
+      "de": "das Wasser"
+    },
+    "ice": {
+      "lemma": "ice",
+      "pos": "noun",
+      "definition": "water frozen into a solid",
+      "synonyms": [
+        "frozen water",
+        "frost"
+      ],
+      "de": "das Eis"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size or amount",
+      "synonyms": [
+        "little",
+        "minor",
+        "slight"
+      ],
+      "de": "klein"
+    },
+    "fraction": {
+      "lemma": "fraction",
+      "pos": "noun",
+      "definition": "a small part of something",
+      "synonyms": [
+        "portion",
+        "part",
+        "bit"
+      ],
+      "de": "der Bruchteil"
+    },
+    "darker": {
+      "lemma": "dark",
+      "pos": "adjective",
+      "definition": "having little light or a deep, blackish color",
+      "synonyms": [
+        "dimmer",
+        "blacker",
+        "duskier"
+      ],
+      "de": "dunkler"
+    },
+    "rocky": {
+      "lemma": "rocky",
+      "pos": "adjective",
+      "definition": "made of rock",
+      "synonyms": [
+        "stony",
+        "rock-like"
+      ],
+      "de": "felsig, Gesteins-"
+    },
+    "material": {
+      "lemma": "material",
+      "pos": "noun",
+      "definition": "the stuff out of which something is made",
+      "synonyms": [
+        "matter",
+        "substance",
+        "stuff"
+      ],
+      "de": "das Material"
+    },
+    "steady": {
+      "lemma": "steady",
+      "pos": "adjective",
+      "definition": "continuing at the same rate",
+      "synonyms": [
+        "constant",
+        "continuous",
+        "regular"
+      ],
+      "de": "stetig, gleichmäßig"
+    },
+    "rain": {
+      "lemma": "rain",
+      "pos": "noun",
+      "definition": "a large number of small things falling continuously, like rain",
+      "synonyms": [
+        "shower",
+        "stream",
+        "deluge"
+      ],
+      "de": "der Regen"
+    },
+    "tiny": {
+      "lemma": "tiny",
+      "pos": "adjective",
+      "definition": "extremely small",
+      "synonyms": [
+        "minute",
+        "minuscule",
+        "very small"
+      ],
+      "de": "winzig"
+    },
+    "dust": {
+      "lemma": "dust",
+      "pos": "noun",
+      "definition": "fine, dry powder made of tiny particles",
+      "synonyms": [
+        "powder",
+        "grit",
+        "particles"
+      ],
+      "de": "der Staub"
+    },
+    "grains": {
+      "lemma": "grain",
+      "pos": "noun",
+      "definition": "very small, hard pieces of a substance such as sand or dust",
+      "synonyms": [
+        "particles",
+        "granules",
+        "specks"
+      ],
+      "de": "das Korn, das Körnchen"
+    },
+    "outside": {
+      "lemma": "outside",
+      "pos": "preposition",
+      "definition": "beyond the limits of",
+      "synonyms": [
+        "beyond",
+        "outside of"
+      ],
+      "de": "außerhalb"
+    },
+    "system": {
+      "lemma": "system",
+      "pos": "noun",
+      "definition": "a planet together with its moons and rings",
+      "synonyms": [
+        "group",
+        "set",
+        "family"
+      ],
+      "de": "das System"
+    },
+    "darkens": {
+      "lemma": "darken",
+      "pos": "verb",
+      "definition": "to make something darker",
+      "synonyms": [
+        "dim",
+        "blacken",
+        "dull"
+      ],
+      "de": "verdunkeln"
+    },
+    "exposed": {
+      "lemma": "exposed",
+      "pos": "adjective",
+      "definition": "not covered or protected",
+      "synonyms": [
+        "uncovered",
+        "bare",
+        "unprotected"
+      ],
+      "de": "freiliegend, ungeschützt"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "a length of time; \"over time\" means gradually",
+      "synonyms": [
+        "duration",
+        "period"
+      ],
+      "de": "die Zeit"
+    },
+    "planetary": {
+      "lemma": "planetary",
+      "pos": "adjective",
+      "definition": "having to do with planets",
+      "synonyms": [
+        "planet-related",
+        "astronomical"
+      ],
+      "de": "planetar, Planeten-"
+    },
+    "scientist": {
+      "lemma": "scientist",
+      "pos": "noun",
+      "definition": "a person who studies the natural world in a systematic way",
+      "synonyms": [
+        "researcher",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Wissenschaftler, die Wissenschaftlerin"
+    },
+    "hana": {
+      "lemma": "Hana",
+      "pos": "proper noun",
+      "definition": "first name of Hana Ruiz, a scientist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Wissenschaftlerin"
+    },
+    "ruiz": {
+      "lemma": "Ruiz",
+      "pos": "proper noun",
+      "definition": "surname of Hana Ruiz, a scientist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Wissenschaftlerin"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "contend",
+        "maintain",
+        "claim"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "brightness": {
+      "lemma": "brightness",
+      "pos": "noun",
+      "definition": "the quality of reflecting or giving off much light",
+      "synonyms": [
+        "brilliance",
+        "luminosity",
+        "radiance"
+      ],
+      "de": "die Helligkeit"
+    },
+    "indicates": {
+      "lemma": "indicate",
+      "pos": "verb",
+      "definition": "to be a sign of something",
+      "synonyms": [
+        "show",
+        "suggest",
+        "signal"
+      ],
+      "de": "anzeigen, darauf hindeuten"
+    },
+    "young": {
+      "lemma": "young",
+      "pos": "adjective",
+      "definition": "having existed for only a short time",
+      "synonyms": [
+        "new",
+        "recent",
+        "youthful"
+      ],
+      "de": "jung"
+    },
+    "hundred": {
+      "lemma": "hundred",
+      "pos": "number",
+      "definition": "the number 100",
+      "synonyms": [
+        "century",
+        "one hundred"
+      ],
+      "de": "hundert"
+    },
+    "million": {
+      "lemma": "million",
+      "pos": "number",
+      "definition": "the number 1,000,000",
+      "synonyms": [
+        "thousand thousand",
+        "1,000,000"
+      ],
+      "de": "die Million"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "of a certain age; having existed for a long time",
+      "synonyms": [
+        "aged",
+        "of age"
+      ],
+      "de": "alt"
+    },
+    "critics": {
+      "lemma": "critic",
+      "pos": "noun",
+      "definition": "a person who argues against an idea",
+      "synonyms": [
+        "opponent",
+        "skeptic",
+        "detractor"
+      ],
+      "de": "der Kritiker, die Kritikerin"
+    },
+    "counter": {
+      "lemma": "counter",
+      "pos": "verb",
+      "definition": "to reply with an opposing argument",
+      "synonyms": [
+        "respond",
+        "retort",
+        "rebut"
+      ],
+      "de": "entgegnen, kontern"
+    },
+    "ancient": {
+      "lemma": "ancient",
+      "pos": "adjective",
+      "definition": "very old; existing for a very long time",
+      "synonyms": [
+        "age-old",
+        "primeval",
+        "old"
+      ],
+      "de": "uralt"
+    },
+    "stay": {
+      "lemma": "stay",
+      "pos": "verb",
+      "definition": "to remain in a certain state",
+      "synonyms": [
+        "remain",
+        "keep",
+        "continue"
+      ],
+      "de": "bleiben"
+    },
+    "bright": {
+      "lemma": "bright",
+      "pos": "adjective",
+      "definition": "reflecting or giving off much light",
+      "synonyms": [
+        "shining",
+        "brilliant",
+        "luminous"
+      ],
+      "de": "hell, glänzend"
+    },
+    "processes": {
+      "lemma": "process",
+      "pos": "noun",
+      "definition": "a series of natural actions or changes",
+      "synonyms": [
+        "mechanism",
+        "operation",
+        "activity"
+      ],
+      "de": "der Prozess, der Vorgang"
+    },
+    "continually": {
+      "lemma": "continually",
+      "pos": "adverb",
+      "definition": "again and again without stopping",
+      "synonyms": [
+        "constantly",
+        "repeatedly",
+        "perpetually"
+      ],
+      "de": "ständig, fortwährend"
+    },
+    "remove": {
+      "lemma": "remove",
+      "pos": "verb",
+      "definition": "to take something away",
+      "synonyms": [
+        "eliminate",
+        "clear",
+        "take away"
+      ],
+      "de": "entfernen"
+    },
+    "bury": {
+      "lemma": "bury",
+      "pos": "verb",
+      "definition": "to cover something so that it is hidden",
+      "synonyms": [
+        "cover",
+        "hide",
+        "conceal"
+      ],
+      "de": "vergraben, verdecken"
+    },
+    "dark": {
+      "lemma": "dark",
+      "pos": "adjective",
+      "definition": "having little light or a deep, blackish color",
+      "synonyms": [
+        "dim",
+        "black",
+        "shadowy"
+      ],
+      "de": "dunkel"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "result",
+        "discovery",
+        "conclusion"
+      ],
+      "de": "das Ergebnis, der Befund"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "definition": "real; correct",
+      "synonyms": [
+        "accurate",
+        "correct",
+        "factual"
+      ],
+      "de": "wahr"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "in a clear, immediate way, without anything in between",
+      "synonyms": [
+        "immediately",
+        "straightforwardly"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to give evidence that something is true",
+      "synonyms": [
+        "back up",
+        "confirm",
+        "strengthen"
+      ],
+      "de": "stützen, belegen"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim and the reasons given for believing it",
+      "synonyms": [
+        "case",
+        "reasoning",
+        "contention"
+      ],
+      "de": "das Argument"
+    },
+    "measured": {
+      "lemma": "measure",
+      "pos": "verb",
+      "definition": "to find the exact size or amount of something",
+      "synonyms": [
+        "gauge",
+        "determine",
+        "quantify"
+      ],
+      "de": "messen"
+    },
+    "infall": {
+      "lemma": "infall",
+      "pos": "noun",
+      "definition": "the falling of material onto something from space",
+      "synonyms": [
+        "influx",
+        "inflow",
+        "arrival"
+      ],
+      "de": "der Einfall, das Einströmen"
+    },
+    "formed": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come into existence",
+      "synonyms": [
+        "develop",
+        "originate",
+        "arise"
+      ],
+      "de": "entstehen"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "greatly"
+      ],
+      "de": "weit, viel"
+    },
+    "churning": {
+      "lemma": "churning",
+      "pos": "adjective",
+      "definition": "stirring or mixing with strong movement",
+      "synonyms": [
+        "stirring",
+        "mixing",
+        "agitating"
+      ],
+      "de": "aufwühlend, durchmischend"
+    },
+    "process": {
+      "lemma": "process",
+      "pos": "noun",
+      "definition": "a series of steps that happen over time",
+      "synonyms": [
+        "procedure",
+        "course",
+        "sequence"
+      ],
+      "de": "der Prozess, der Vorgang"
+    },
+    "enceladus": {
+      "lemma": "Enceladus",
+      "pos": "proper noun",
+      "definition": "an icy moon of Saturn",
+      "synonyms": [],
+      "de": "Enceladus (Saturnmond)"
+    },
+    "icy": {
+      "lemma": "icy",
+      "pos": "adjective",
+      "definition": "made of or covered with ice",
+      "synonyms": [
+        "frozen",
+        "frosty",
+        "glacial"
+      ],
+      "de": "eisig, vereist"
+    },
+    "moon": {
+      "lemma": "moon",
+      "pos": "noun",
+      "definition": "a natural body that orbits a planet",
+      "synonyms": [
+        "satellite",
+        "natural satellite"
+      ],
+      "de": "der Mond"
+    },
+    "brightest": {
+      "lemma": "bright",
+      "pos": "adjective",
+      "definition": "reflecting or giving off much light",
+      "synonyms": [
+        "shiniest",
+        "most brilliant",
+        "most luminous"
+      ],
+      "de": "hellste"
+    },
+    "surfaces": {
+      "lemma": "surface",
+      "pos": "noun",
+      "definition": "the outside or top layer of something",
+      "synonyms": [
+        "exterior",
+        "face",
+        "outside"
+      ],
+      "de": "die Oberfläche"
+    },
+    "body": {
+      "lemma": "body",
+      "pos": "noun",
+      "definition": "an object in space, such as a planet, moon or asteroid",
+      "synonyms": [
+        "object",
+        "celestial body",
+        "world"
+      ],
+      "de": "der Himmelskörper"
+    },
+    "solar": {
+      "lemma": "solar",
+      "pos": "adjective",
+      "definition": "relating to the Sun",
+      "synonyms": [
+        "sun's",
+        "of the sun"
+      ],
+      "de": "Sonnen-, solar"
+    },
+    "amounts": {
+      "lemma": "amount",
+      "pos": "noun",
+      "definition": "a quantity of something",
+      "synonyms": [
+        "quantity",
+        "measure",
+        "volume"
+      ],
+      "de": "die Menge"
+    },
+    "scattered": {
+      "lemma": "scattered",
+      "pos": "adjective",
+      "definition": "spread over a wide area, far apart from each other",
+      "synonyms": [
+        "dispersed",
+        "spread",
+        "strewn"
+      ],
+      "de": "verstreut"
+    },
+    "throughout": {
+      "lemma": "throughout",
+      "pos": "preposition",
+      "definition": "in every part of a place",
+      "synonyms": [
+        "across",
+        "all over",
+        "everywhere in"
+      ],
+      "de": "überall in"
+    },
+    "showing": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove or make clear",
+      "synonyms": [
+        "demonstrate",
+        "prove",
+        "reveal"
+      ],
+      "de": "zeigen"
+    },
+    "received": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to get or be given something",
+      "synonyms": [
+        "get",
+        "obtain",
+        "take in"
+      ],
+      "de": "erhalten, empfangen"
+    },
+    "collisions": {
+      "lemma": "collision",
+      "pos": "noun",
+      "definition": "an event in which two objects hit each other",
+      "synonyms": [
+        "crash",
+        "impact",
+        "clash"
+      ],
+      "de": "der Zusammenstoß"
+    },
+    "ring": {
+      "lemma": "ring",
+      "pos": "noun",
+      "definition": "a flat band of ice and rock pieces circling a planet",
+      "synonyms": [
+        "band",
+        "hoop",
+        "circle"
+      ],
+      "de": "der Ring"
+    },
+    "particles": {
+      "lemma": "particle",
+      "pos": "noun",
+      "definition": "an extremely small piece of matter",
+      "synonyms": [
+        "grain",
+        "speck",
+        "fragment"
+      ],
+      "de": "das Teilchen, der Partikel"
+    },
+    "break": {
+      "lemma": "break",
+      "pos": "verb",
+      "definition": "to split into pieces",
+      "synonyms": [
+        "shatter",
+        "fracture",
+        "smash"
+      ],
+      "de": "zerbrechen"
+    },
+    "smaller": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "lesser in size or amount",
+      "synonyms": [
+        "littler",
+        "tinier",
+        "more minor"
+      ],
+      "de": "kleiner"
+    },
+    "pieces": {
+      "lemma": "piece",
+      "pos": "noun",
+      "definition": "a part of something that has been broken off",
+      "synonyms": [
+        "fragment",
+        "bit",
+        "chunk"
+      ],
+      "de": "das Stück"
+    },
+    "exposing": {
+      "lemma": "expose",
+      "pos": "verb",
+      "definition": "to uncover something so it can be seen",
+      "synonyms": [
+        "reveal",
+        "uncover",
+        "bare"
+      ],
+      "de": "freilegen"
+    },
+    "fresh": {
+      "lemma": "fresh",
+      "pos": "adjective",
+      "definition": "new and not yet changed by age",
+      "synonyms": [
+        "new",
+        "unspoiled",
+        "pristine"
+      ],
+      "de": "frisch"
+    },
+    "clean": {
+      "lemma": "clean",
+      "pos": "adjective",
+      "definition": "free from dirt or dark material",
+      "synonyms": [
+        "spotless",
+        "pure",
+        "unsoiled"
+      ],
+      "de": "sauber"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause something to become a certain way",
+      "synonyms": [
+        "render",
+        "cause",
+        "turn"
+      ],
+      "de": "machen"
+    },
+    "known": {
+      "lemma": "known",
+      "pos": "adjective",
+      "definition": "recognized or understood by scientists",
+      "synonyms": [
+        "recognized",
+        "identified",
+        "established"
+      ],
+      "de": "bekannt"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "operation or activity; \"at work\" means operating",
+      "synonyms": [
+        "operation",
+        "action",
+        "activity"
+      ],
+      "de": "die Arbeit, das Wirken"
+    }
+  }
+}

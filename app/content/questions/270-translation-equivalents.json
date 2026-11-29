@@ -1,0 +1,991 @@
+{
+  "id": "q-translation-equivalents",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "blocks": [
+    {
+      "text": "Shown a familiar object, such as a ball, beside an unfamiliar one and asked to \"find the dax,\" most monolingual toddlers pick the unfamiliar object, as if assuming that each thing has only one name, a tendency called mutual exclusivity. Bilingual toddlers, who often hear two names for the same thing, show the tendency less strongly, and many researchers have attributed the difference to bilingual exposure as such. Testing 18-month-olds, psychologist Ines Carvalho counted each bilingual child's translation equivalents (word pairs with the same meaning in the two languages, such as \"dog\" and \"perro\"). Children who knew many equivalents, who also tended to hear their two languages in more even proportions, showed the weaker tendency, while those who knew few chose the unfamiliar object about as often as monolinguals did, a pattern that held even among children who heard each language about half the time and among children whose vocabularies were the same overall size."
+    }
+  ],
+  "question": "Which choice best states the main idea of the text?",
+  "choices": {
+    "A": "Learning many particular cases of one thing having two names may be what leads bilingual toddlers to relax the assumption that each thing has one name.",
+    "B": "Toddlers raised with two languages appear to relax the assumption that each thing has one name mainly when they hear both languages in roughly equal amounts.",
+    "C": "Among bilingual toddlers, the assumption that each thing has only one name seems to fade as the total number of words a child knows increases.",
+    "D": "Hearing two languages from birth seems to weaken bilingual toddlers' tendency to assume that each thing has only one name, as many researchers propose."
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "Bilinguals who knew few translation equivalents behaved like monolinguals, so hearing two languages is not enough by itself. The weaker tendency went with knowing many equivalents, and the end of the last sentence rules out the two rival explanations: the pattern held among children who heard each language about half the time and among children with vocabularies of the same size. What remains is the number of learned word pairs, that is, cases where one thing has two names. A puts this in new words.",
+  "why": {
+    "B": "The strongest trap: the text does say that children who knew many equivalents \"also tended to hear their two languages in more even proportions.\" But the pattern \"held even among children who heard each language about half the time,\" so balance of exposure does not explain it.",
+    "C": "Names the wrong variable: the pattern held \"among children whose vocabularies were the same overall size,\" so total vocabulary is ruled out.",
+    "D": "This is the view of \"many researchers\" that Carvalho's results challenge: bilinguals who knew few equivalents chose like monolinguals, so bilingual exposure as such does not weaken the tendency."
+  },
+  "glossary": {
+    "shown": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to let someone see something",
+      "synonyms": [
+        "displayed",
+        "presented",
+        "offered"
+      ],
+      "de": "zeigen"
+    },
+    "familiar": {
+      "lemma": "familiar",
+      "pos": "adjective",
+      "definition": "well known",
+      "synonyms": [
+        "well-known",
+        "common",
+        "recognizable"
+      ],
+      "de": "bekannt, vertraut"
+    },
+    "object": {
+      "lemma": "object",
+      "pos": "noun",
+      "definition": "a thing that can be seen and touched",
+      "synonyms": [
+        "thing",
+        "item",
+        "article"
+      ],
+      "de": "der Gegenstand"
+    },
+    "ball": {
+      "lemma": "ball",
+      "pos": "noun",
+      "definition": "a round object used in games",
+      "synonyms": [
+        "sphere",
+        "toy ball"
+      ],
+      "de": "der Ball"
+    },
+    "beside": {
+      "lemma": "beside",
+      "pos": "preposition",
+      "definition": "next to; at the side of",
+      "synonyms": [
+        "next to",
+        "alongside",
+        "by"
+      ],
+      "de": "neben"
+    },
+    "unfamiliar": {
+      "lemma": "unfamiliar",
+      "pos": "adjective",
+      "definition": "not known or seen before",
+      "synonyms": [
+        "strange",
+        "unknown",
+        "new"
+      ],
+      "de": "unbekannt, fremd"
+    },
+    "asked": {
+      "lemma": "ask",
+      "pos": "verb",
+      "definition": "to put a question to someone",
+      "synonyms": [
+        "questioned",
+        "queried",
+        "quizzed"
+      ],
+      "de": "fragen"
+    },
+    "find": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to look for and discover",
+      "synonyms": [
+        "locate",
+        "pick out",
+        "spot"
+      ],
+      "de": "finden"
+    },
+    "dax": {
+      "lemma": "dax",
+      "pos": "noun",
+      "definition": "a made-up word used in experiments to stand for a new name",
+      "synonyms": [
+        "nonsense word",
+        "made-up word",
+        "pseudoword"
+      ],
+      "de": "das Kunstwort \"dax\""
+    },
+    "monolingual": {
+      "lemma": "monolingual",
+      "pos": "adjective",
+      "definition": "able to use only one language",
+      "synonyms": [
+        "one-language",
+        "unilingual"
+      ],
+      "de": "einsprachig"
+    },
+    "toddlers": {
+      "lemma": "toddler",
+      "pos": "noun",
+      "definition": "a young child who is just learning to walk, about one to three years old",
+      "synonyms": [
+        "small child",
+        "infant",
+        "tot"
+      ],
+      "de": "das Kleinkind"
+    },
+    "pick": {
+      "lemma": "pick",
+      "pos": "verb",
+      "definition": "to choose",
+      "synonyms": [
+        "choose",
+        "select",
+        "take"
+      ],
+      "de": "wählen, aussuchen"
+    },
+    "assuming": {
+      "lemma": "assume",
+      "pos": "verb",
+      "definition": "believing something is true without proof",
+      "synonyms": [
+        "supposing",
+        "presuming",
+        "taking for granted"
+      ],
+      "de": "annehmen, voraussetzen"
+    },
+    "thing": {
+      "lemma": "thing",
+      "pos": "noun",
+      "definition": "an object or matter",
+      "synonyms": [
+        "object",
+        "item",
+        "matter"
+      ],
+      "de": "das Ding, die Sache"
+    },
+    "name": {
+      "lemma": "name",
+      "pos": "noun",
+      "definition": "the word by which a thing is known",
+      "synonyms": [
+        "title",
+        "label",
+        "term"
+      ],
+      "de": "der Name"
+    },
+    "tendency": {
+      "lemma": "tendency",
+      "pos": "noun",
+      "definition": "a habit of behaving in a certain way",
+      "synonyms": [
+        "inclination",
+        "bias",
+        "leaning"
+      ],
+      "de": "die Neigung, die Tendenz"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "definition": "named; having a particular name",
+      "synonyms": [
+        "named",
+        "known as",
+        "termed"
+      ],
+      "de": "genannt"
+    },
+    "mutual": {
+      "lemma": "mutual",
+      "pos": "adjective",
+      "definition": "shared by or applying to two or more things",
+      "synonyms": [
+        "reciprocal",
+        "shared",
+        "joint"
+      ],
+      "de": "gegenseitig"
+    },
+    "exclusivity": {
+      "lemma": "exclusivity",
+      "pos": "noun",
+      "definition": "the state of shutting others out; \"mutual exclusivity\" means each thing can have only one name",
+      "synonyms": [
+        "exclusiveness",
+        "exclusion"
+      ],
+      "de": "die Exklusivität (\"mutual exclusivity\": wechselseitige Ausschließlichkeit)"
+    },
+    "bilingual": {
+      "lemma": "bilingual",
+      "pos": "adjective",
+      "definition": "able to use two languages",
+      "synonyms": [
+        "two-language",
+        "dual-language"
+      ],
+      "de": "zweisprachig"
+    },
+    "hear": {
+      "lemma": "hear",
+      "pos": "verb",
+      "definition": "to perceive sounds or speech with the ears",
+      "synonyms": [
+        "listen to",
+        "catch"
+      ],
+      "de": "hören"
+    },
+    "names": {
+      "lemma": "name",
+      "pos": "noun",
+      "definition": "words by which people are known",
+      "synonyms": [
+        "labels",
+        "titles",
+        "designations"
+      ],
+      "de": "der Name"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to display a quality or tendency",
+      "synonyms": [
+        "display",
+        "exhibit",
+        "reveal"
+      ],
+      "de": "zeigen"
+    },
+    "strongly": {
+      "lemma": "strongly",
+      "pos": "adverb",
+      "definition": "to a great degree",
+      "synonyms": [
+        "powerfully",
+        "intensely",
+        "greatly"
+      ],
+      "de": "stark"
+    },
+    "researchers": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies something carefully to find out new facts",
+      "synonyms": [
+        "scientist",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Forscher, die Forscherin"
+    },
+    "attributed": {
+      "lemma": "attribute",
+      "pos": "verb",
+      "definition": "to say that something is caused by something",
+      "synonyms": [
+        "ascribed",
+        "credited",
+        "put down"
+      ],
+      "de": "zuschreiben, zurückführen (auf)"
+    },
+    "difference": {
+      "lemma": "difference",
+      "pos": "noun",
+      "definition": "the way in which two things are not the same",
+      "synonyms": [
+        "gap",
+        "disparity",
+        "contrast"
+      ],
+      "de": "der Unterschied"
+    },
+    "exposure": {
+      "lemma": "exposure",
+      "pos": "noun",
+      "definition": "the experience of hearing or meeting something regularly",
+      "synonyms": [
+        "contact",
+        "experience",
+        "acquaintance"
+      ],
+      "de": "der Kontakt, das Ausgesetztsein"
+    },
+    "testing": {
+      "lemma": "test",
+      "pos": "verb",
+      "definition": "giving someone a task to measure what they can do",
+      "synonyms": [
+        "examining",
+        "assessing",
+        "evaluating"
+      ],
+      "de": "testen, prüfen"
+    },
+    "month-olds": {
+      "lemma": "month-old",
+      "pos": "noun",
+      "definition": "\"18-month-olds\": children who are 18 months old",
+      "synonyms": [
+        "infant",
+        "toddler"
+      ],
+      "de": "(\"18-month-olds\") die 18 Monate alten Kinder"
+    },
+    "psychologist": {
+      "lemma": "psychologist",
+      "pos": "noun",
+      "definition": "an expert who studies the mind and behavior",
+      "synonyms": [
+        "behavioral scientist",
+        "mind researcher"
+      ],
+      "de": "der Psychologe, die Psychologin"
+    },
+    "ines": {
+      "lemma": "Ines",
+      "pos": "proper noun",
+      "definition": "first name of the invented psychologist Ines Carvalho in the text",
+      "synonyms": [],
+      "de": "Ines (Vorname)"
+    },
+    "carvalho": {
+      "lemma": "Carvalho",
+      "pos": "proper noun",
+      "definition": "family name of the invented psychologist Ines Carvalho in the text",
+      "synonyms": [],
+      "de": "Carvalho (Nachname)"
+    },
+    "counted": {
+      "lemma": "count",
+      "pos": "verb",
+      "definition": "to find the number of things",
+      "synonyms": [
+        "tallied",
+        "totaled",
+        "numbered"
+      ],
+      "de": "zählen"
+    },
+    "child": {
+      "lemma": "child",
+      "pos": "noun",
+      "definition": "a young human being",
+      "synonyms": [
+        "kid",
+        "youngster",
+        "minor"
+      ],
+      "de": "das Kind"
+    },
+    "translation": {
+      "lemma": "translation equivalent",
+      "pos": "noun",
+      "definition": "\"translation equivalent\": a word in one language that has the same meaning as a word in another",
+      "synonyms": [
+        "counterpart",
+        "cognate pair"
+      ],
+      "de": "das Übersetzungsäquivalent"
+    },
+    "equivalents": {
+      "lemma": "equivalent",
+      "pos": "noun",
+      "definition": "a word that has the same meaning as another, in a different language",
+      "synonyms": [
+        "counterpart",
+        "match",
+        "translation"
+      ],
+      "de": "das Äquivalent, die Entsprechung"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a unit of language with its own meaning",
+      "synonyms": [
+        "term",
+        "expression",
+        "name"
+      ],
+      "de": "das Wort"
+    },
+    "pairs": {
+      "lemma": "pair",
+      "pos": "noun",
+      "definition": "two things that go together",
+      "synonyms": [
+        "couples",
+        "twos",
+        "sets"
+      ],
+      "de": "das Paar"
+    },
+    "meaning": {
+      "lemma": "meaning",
+      "pos": "noun",
+      "definition": "what something represents or expresses",
+      "synonyms": [
+        "significance",
+        "sense",
+        "message"
+      ],
+      "de": "die Bedeutung"
+    },
+    "languages": {
+      "lemma": "language",
+      "pos": "noun",
+      "definition": "the system of words used by a people",
+      "synonyms": [
+        "tongues",
+        "idioms"
+      ],
+      "de": "die Sprache"
+    },
+    "dog": {
+      "lemma": "dog",
+      "pos": "noun",
+      "definition": "a common animal kept by people as a pet or guard",
+      "synonyms": [
+        "hound",
+        "cur",
+        "canine"
+      ],
+      "de": "der Hund"
+    },
+    "perro": {
+      "lemma": "perro",
+      "pos": "noun",
+      "definition": "Spanish for \"dog\"",
+      "synonyms": [
+        "dog",
+        "hound"
+      ],
+      "de": "der Hund (spanisch \"perro\")"
+    },
+    "children": {
+      "lemma": "child",
+      "pos": "noun",
+      "definition": "a young human being",
+      "synonyms": [
+        "kids",
+        "youngsters",
+        "young people"
+      ],
+      "de": "das Kind"
+    },
+    "knew": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "to have learned something, such as a word",
+      "synonyms": [
+        "had learned",
+        "understood"
+      ],
+      "de": "kennen"
+    },
+    "tended": {
+      "lemma": "tend",
+      "pos": "verb",
+      "definition": "to usually do something",
+      "synonyms": [
+        "inclined",
+        "were apt",
+        "were likely"
+      ],
+      "de": "dazu neigen"
+    },
+    "proportions": {
+      "lemma": "proportion",
+      "pos": "noun",
+      "definition": "the share of the whole that each part makes up",
+      "synonyms": [
+        "shares",
+        "ratios",
+        "parts"
+      ],
+      "de": "der Anteil, das Verhältnis"
+    },
+    "showed": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to display a quality or tendency",
+      "synonyms": [
+        "displayed",
+        "exhibited",
+        "revealed"
+      ],
+      "de": "zeigen"
+    },
+    "weaker": {
+      "lemma": "weak",
+      "pos": "adjective",
+      "definition": "less strong (weaker = smaller in effect)",
+      "synonyms": [
+        "smaller",
+        "fainter",
+        "less strong"
+      ],
+      "de": "schwächer"
+    },
+    "chose": {
+      "lemma": "choose",
+      "pos": "verb",
+      "definition": "to pick one from several possibilities",
+      "synonyms": [
+        "picked",
+        "selected",
+        "took"
+      ],
+      "de": "wählen, aussuchen"
+    },
+    "monolinguals": {
+      "lemma": "monolingual",
+      "pos": "noun",
+      "definition": "a person who uses only one language",
+      "synonyms": [
+        "one-language speaker",
+        "unilingual"
+      ],
+      "de": "der/die Einsprachige"
+    },
+    "pattern": {
+      "lemma": "pattern",
+      "pos": "noun",
+      "definition": "a regular way in which something happens",
+      "synonyms": [
+        "trend",
+        "tendency",
+        "order"
+      ],
+      "de": "das Muster"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to stay true or valid",
+      "synonyms": [
+        "applied",
+        "stood",
+        "remained valid"
+      ],
+      "de": "gelten, zutreffen"
+    },
+    "heard": {
+      "lemma": "hear",
+      "pos": "verb",
+      "definition": "perceived sounds or speech with the ears",
+      "synonyms": [
+        "caught",
+        "listened to"
+      ],
+      "de": "hören"
+    },
+    "language": {
+      "lemma": "language",
+      "pos": "noun",
+      "definition": "the system of words used by a people",
+      "synonyms": [
+        "tongue",
+        "idiom"
+      ],
+      "de": "die Sprache"
+    },
+    "half": {
+      "lemma": "half",
+      "pos": "noun",
+      "definition": "one of two equal parts",
+      "synonyms": [
+        "fifty percent",
+        "fraction"
+      ],
+      "de": "die Hälfte"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "the length of a period in which something happens",
+      "synonyms": [
+        "period",
+        "span",
+        "duration"
+      ],
+      "de": "die Zeit, die Dauer"
+    },
+    "vocabularies": {
+      "lemma": "vocabulary",
+      "pos": "noun",
+      "definition": "all the words a person knows",
+      "synonyms": [
+        "lexicon",
+        "word stock",
+        "word store"
+      ],
+      "de": "der Wortschatz"
+    },
+    "overall": {
+      "lemma": "overall",
+      "pos": "adverb",
+      "definition": "in total; taking everything into account",
+      "synonyms": [
+        "in total",
+        "altogether",
+        "on the whole"
+      ],
+      "de": "insgesamt"
+    },
+    "size": {
+      "lemma": "size",
+      "pos": "noun",
+      "definition": "how big something is",
+      "synonyms": [
+        "area",
+        "dimensions",
+        "extent"
+      ],
+      "de": "die Größe"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to express something in words",
+      "synonyms": [
+        "expresses",
+        "says",
+        "declares"
+      ],
+      "de": "darlegen, ausdrücken"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or point being expressed",
+      "synonyms": [
+        "point",
+        "concept",
+        "message"
+      ],
+      "de": "die Idee, der Gedanke"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "learning": {
+      "lemma": "learning",
+      "pos": "noun",
+      "definition": "the gaining of knowledge or skill",
+      "synonyms": [
+        "study",
+        "education",
+        "acquisition"
+      ],
+      "de": "das Lernen"
+    },
+    "particular": {
+      "lemma": "particular",
+      "pos": "adjective",
+      "definition": "single and specific",
+      "synonyms": [
+        "specific",
+        "individual",
+        "distinct"
+      ],
+      "de": "einzeln, bestimmt"
+    },
+    "cases": {
+      "lemma": "case",
+      "pos": "noun",
+      "definition": "an instance of something",
+      "synonyms": [
+        "instances",
+        "examples",
+        "occurrences"
+      ],
+      "de": "der Fall"
+    },
+    "leads": {
+      "lemma": "lead",
+      "pos": "verb",
+      "definition": "to cause someone to do something",
+      "synonyms": [
+        "causes",
+        "prompts",
+        "drives"
+      ],
+      "de": "dazu bringen, veranlassen"
+    },
+    "relax": {
+      "lemma": "relax",
+      "pos": "verb",
+      "definition": "to make a rule or belief less strict",
+      "synonyms": [
+        "loosen",
+        "ease",
+        "soften"
+      ],
+      "de": "lockern"
+    },
+    "assumption": {
+      "de": "die Annahme",
+      "definition": "something believed to be true without proof",
+      "lemma": "assumption",
+      "pos": "noun",
+      "synonyms": [
+        "belief",
+        "premise",
+        "supposition"
+      ]
+    },
+    "raised": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "brought up a child",
+      "synonyms": [
+        "brought up",
+        "reared",
+        "nurtured"
+      ],
+      "de": "aufziehen, großziehen"
+    },
+    "appear": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to seem",
+      "synonyms": [
+        "seem",
+        "look",
+        "come across"
+      ],
+      "de": "scheinen"
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "adverb",
+      "definition": "mostly; more than anything else",
+      "synonyms": [
+        "mostly",
+        "chiefly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "about; not exactly",
+      "synonyms": [
+        "approximately",
+        "about",
+        "around"
+      ],
+      "de": "ungefähr"
+    },
+    "equal": {
+      "lemma": "equal",
+      "pos": "adjective",
+      "definition": "the same in size or amount",
+      "synonyms": [
+        "identical",
+        "matching",
+        "equivalent"
+      ],
+      "de": "gleich"
+    },
+    "amounts": {
+      "lemma": "amount",
+      "pos": "noun",
+      "definition": "quantities",
+      "synonyms": [
+        "quantities",
+        "sums",
+        "levels"
+      ],
+      "de": "die Beträge, die Mengen"
+    },
+    "seems": {
+      "lemma": "seem",
+      "pos": "verb",
+      "definition": "to appear to be, judging from what is known",
+      "synonyms": [
+        "appear",
+        "look",
+        "come across as"
+      ],
+      "de": "scheinen"
+    },
+    "fade": {
+      "lemma": "fade",
+      "pos": "verb",
+      "definition": "to become gradually weaker and disappear",
+      "synonyms": [
+        "dwindle",
+        "decline",
+        "die out"
+      ],
+      "de": "verblassen, schwinden"
+    },
+    "total": {
+      "lemma": "total",
+      "pos": "adjective",
+      "definition": "complete; counting everything",
+      "synonyms": [
+        "overall",
+        "entire",
+        "whole"
+      ],
+      "de": "gesamt, Gesamt-"
+    },
+    "number": {
+      "lemma": "number",
+      "pos": "noun",
+      "definition": "an amount or total counted",
+      "synonyms": [
+        "count",
+        "quantity",
+        "total"
+      ],
+      "de": "die Anzahl, die Zahl"
+    },
+    "words": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a unit of language with its own meaning",
+      "synonyms": [
+        "terms",
+        "expressions"
+      ],
+      "de": "das Wort"
+    },
+    "knows": {
+      "de": "wissen",
+      "definition": "to be aware of; to have information about",
+      "lemma": "know",
+      "pos": "verb",
+      "synonyms": [
+        "be aware",
+        "understand"
+      ]
+    },
+    "increases": {
+      "lemma": "increase",
+      "pos": "verb",
+      "definition": "to make larger in amount",
+      "synonyms": [
+        "raises",
+        "boosts",
+        "enlarges"
+      ],
+      "de": "erhöht"
+    },
+    "hearing": {
+      "lemma": "hear",
+      "pos": "verb",
+      "definition": "perceiving sounds or speech with the ears",
+      "synonyms": [
+        "listening to",
+        "catching"
+      ],
+      "de": "hören"
+    },
+    "birth": {
+      "lemma": "birth",
+      "pos": "noun",
+      "definition": "the moment a baby is born",
+      "synonyms": [
+        "delivery",
+        "childbirth",
+        "nativity"
+      ],
+      "de": "die Geburt"
+    },
+    "weaken": {
+      "lemma": "weaken",
+      "pos": "verb",
+      "definition": "to become less strong",
+      "synonyms": [
+        "lessen",
+        "diminish",
+        "fade"
+      ],
+      "de": "schwächer werden, nachlassen"
+    },
+    "assume": {
+      "lemma": "assume",
+      "pos": "verb",
+      "definition": "to believe something is true without proof",
+      "synonyms": [
+        "suppose",
+        "presume",
+        "take for granted"
+      ],
+      "de": "annehmen"
+    },
+    "propose": {
+      "lemma": "propose",
+      "pos": "verb",
+      "definition": "to put forward an idea for others to consider",
+      "synonyms": [
+        "suggest",
+        "put forward",
+        "advance"
+      ],
+      "de": "vorschlagen"
+    }
+  }
+}

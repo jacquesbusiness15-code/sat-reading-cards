@@ -1,0 +1,1274 @@
+{
+  "id": "q-typhoon-grocer-son",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "blocks": [
+    {
+      "text": "The following text is from Joseph Conrad's 1902 novella Typhoon. Captain MacWhirr commands a steamship.\n\nHaving just enough imagination to carry him through each successive day, and no more, he was tranquilly sure of himself; … It is your imaginative superior who is touchy, overbearing, and difficult to please; but every ship Captain MacWhirr commanded was the floating abode of harmony and peace. … Yet the uninteresting lives of men so entirely given to the actuality of the bare existence have their mysterious side. It was impossible in Captain MacWhirr's case, for instance, to understand what under heaven could have induced that perfectly satisfactory son of a petty grocer in Belfast to run away to sea. And yet he had done that very thing at the age of fifteen. [[It was enough … to give you the idea of an immense, potent, and invisible hand thrust into the ant-heap of the earth, … setting the unconscious faces of the multitude towards inconceivable goals and in undreamt-of directions.]]"
+    }
+  ],
+  "question": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+  "choices": {
+    "A": "It suggests that MacWhirr's decision, unlike the rest of his conduct, sprang from an inner impulse that he could neither name nor resist.",
+    "B": "It treats one inexplicable act in MacWhirr's life as a sign that people at large are moved by forces they do not perceive.",
+    "C": "It concedes that MacWhirr's life, though given almost entirely to the actuality of bare existence, once departed from that pattern.",
+    "D": "It presents the narrator's view that the boy's flight, though hard to account for, set him on the course toward the command he later held."
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "The underlined sentence does not explain MacWhirr's running away; the narrator has just called the cause \"impossible … to understand.\" What it does is move outward from him: the \"invisible hand\" is thrust into \"the ant-heap of the earth\" and turns \"the unconscious faces of the multitude\" toward \"inconceivable goals.\" The single puzzling act becomes an image of how people in general may be steered by forces they neither see nor understand. That is B.",
+  "why": {
+    "A": "The strongest trap: \"unconscious\" and \"invisible\" fit an impulse he could neither name nor resist. But the force in the sentence is outside him, a hand thrust into the ant-heap and laying hold of people from without, and the sentence is about \"the multitude,\" not about MacWhirr's inner life.",
+    "C": "This is what the two sentences before it do: \"Yet the uninteresting lives … have their mysterious side,\" followed by the example of his running away. The underlined sentence comes after that concession and draws a wider picture from it.",
+    "D": "The hand sets faces \"towards inconceivable goals,\" which can sound like his later career at sea. But the goals are unimaginable ones and belong to \"the multitude\"; the sentence says nothing about where MacWhirr's own course led."
+  },
+  "glossary": {
+    "following": {
+      "lemma": "following",
+      "pos": "adjective",
+      "definition": "coming next in time",
+      "synonyms": [
+        "next",
+        "subsequent",
+        "succeeding"
+      ],
+      "de": "folgend, nachfolgend"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "joseph": {
+      "lemma": "Joseph Conrad",
+      "pos": "proper noun",
+      "definition": "first name of Joseph Conrad, Polish-born British novelist (1857–1924)",
+      "synonyms": [],
+      "de": "Joseph (Vorname)"
+    },
+    "conrad": {
+      "lemma": "Conrad",
+      "pos": "proper noun",
+      "definition": "Joseph Conrad, Polish-born British novelist (1857–1924)",
+      "synonyms": [],
+      "de": "Conrad (Nachname)"
+    },
+    "novella": {
+      "lemma": "novella",
+      "pos": "noun",
+      "definition": "a story longer than a short story but shorter than a novel",
+      "synonyms": [
+        "short novel",
+        "novelette",
+        "tale"
+      ],
+      "de": "die Novelle"
+    },
+    "typhoon": {
+      "lemma": "Typhoon",
+      "pos": "proper noun",
+      "definition": "title of Conrad's novella about a ship caught in a tropical storm",
+      "synonyms": [],
+      "de": "Taifun (Titel)"
+    },
+    "captain": {
+      "lemma": "captain",
+      "pos": "noun",
+      "definition": "the person in command of a ship",
+      "synonyms": [
+        "commander",
+        "skipper",
+        "master"
+      ],
+      "de": "der Kapitän"
+    },
+    "macwhirr": {
+      "lemma": "MacWhirr",
+      "pos": "proper noun",
+      "definition": "family name of Captain MacWhirr, the ship's captain in the story",
+      "synonyms": [],
+      "de": "MacWhirr (Nachname)"
+    },
+    "commands": {
+      "lemma": "command",
+      "pos": "verb",
+      "definition": "to be in charge of a ship and its crew",
+      "synonyms": [
+        "leads",
+        "heads",
+        "directs"
+      ],
+      "de": "befehligen, führen"
+    },
+    "steamship": {
+      "lemma": "steamship",
+      "pos": "noun",
+      "definition": "a ship driven by a steam engine",
+      "synonyms": [
+        "steamer",
+        "steamboat"
+      ],
+      "de": "der Dampfer, das Dampfschiff"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "adjective",
+      "definition": "as much as is needed; sufficient",
+      "synonyms": [
+        "sufficient",
+        "adequate",
+        "ample"
+      ],
+      "de": "genug, ausreichend"
+    },
+    "imagination": {
+      "lemma": "imagination",
+      "pos": "noun",
+      "definition": "the ability to picture things that are not present or real",
+      "synonyms": [
+        "fancy",
+        "inventiveness",
+        "creativity"
+      ],
+      "de": "die Fantasie, die Vorstellungskraft"
+    },
+    "carry": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to keep someone going through a period of time",
+      "synonyms": [
+        "sustain",
+        "see through",
+        "get through"
+      ],
+      "de": "tragen, (durch etwas) bringen"
+    },
+    "successive": {
+      "lemma": "successive",
+      "pos": "adjective",
+      "definition": "following one after another",
+      "synonyms": [
+        "consecutive",
+        "subsequent",
+        "sequential"
+      ],
+      "de": "aufeinanderfolgend"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "the time when it is light, between sunrise and sunset",
+      "synonyms": [
+        "daytime",
+        "daylight"
+      ],
+      "de": "der Tag"
+    },
+    "tranquilly": {
+      "lemma": "tranquilly",
+      "pos": "adverb",
+      "definition": "in a calm, untroubled way",
+      "synonyms": [
+        "calmly",
+        "serenely",
+        "peacefully"
+      ],
+      "de": "ruhig, gelassen"
+    },
+    "sure": {
+      "lemma": "sure",
+      "pos": "adjective",
+      "definition": "certain; confident that something is true",
+      "synonyms": [
+        "certain",
+        "confident",
+        "positive"
+      ],
+      "de": "sicher"
+    },
+    "imaginative": {
+      "lemma": "imaginative",
+      "pos": "adjective",
+      "definition": "having a lot of imagination",
+      "synonyms": [
+        "inventive",
+        "fanciful",
+        "creative"
+      ],
+      "de": "fantasievoll"
+    },
+    "superior": {
+      "lemma": "superior",
+      "pos": "noun",
+      "definition": "a person of higher rank or ability",
+      "synonyms": [
+        "better",
+        "senior",
+        "betters"
+      ],
+      "de": "der/die Überlegene, der Vorgesetzte"
+    },
+    "touchy": {
+      "lemma": "touchy",
+      "pos": "adjective",
+      "definition": "easily offended or upset",
+      "synonyms": [
+        "sensitive",
+        "irritable",
+        "thin-skinned"
+      ],
+      "de": "empfindlich, reizbar"
+    },
+    "overbearing": {
+      "lemma": "overbearing",
+      "pos": "adjective",
+      "definition": "trying to control others in an unpleasant way",
+      "synonyms": [
+        "domineering",
+        "bossy",
+        "high-handed"
+      ],
+      "de": "herrisch, anmaßend"
+    },
+    "difficult": {
+      "de": "schwierig",
+      "definition": "not easy",
+      "lemma": "difficult",
+      "pos": "adjective",
+      "synonyms": [
+        "hard",
+        "tough",
+        "challenging"
+      ]
+    },
+    "please": {
+      "lemma": "please",
+      "pos": "verb",
+      "definition": "to make someone happy or satisfied",
+      "synonyms": [
+        "delight",
+        "gratify",
+        "satisfy"
+      ],
+      "de": "gefallen, erfreuen"
+    },
+    "ship": {
+      "lemma": "ship",
+      "pos": "noun",
+      "definition": "a large boat for traveling on the sea",
+      "synonyms": [
+        "vessel",
+        "boat",
+        "craft"
+      ],
+      "de": "das Schiff"
+    },
+    "commanded": {
+      "lemma": "command",
+      "pos": "verb",
+      "definition": "to be in charge of a ship and its crew",
+      "synonyms": [
+        "led",
+        "captained",
+        "directed"
+      ],
+      "de": "befehligen, führen"
+    },
+    "floating": {
+      "lemma": "floating",
+      "pos": "adjective",
+      "definition": "resting on water without sinking",
+      "synonyms": [
+        "afloat",
+        "drifting",
+        "buoyant"
+      ],
+      "de": "schwimmend"
+    },
+    "abode": {
+      "lemma": "abode",
+      "pos": "noun",
+      "definition": "(formal) a home; the place where someone lives",
+      "synonyms": [
+        "home",
+        "dwelling",
+        "residence"
+      ],
+      "de": "die Wohnstätte, die Behausung"
+    },
+    "harmony": {
+      "lemma": "harmony",
+      "pos": "noun",
+      "definition": "a state of peaceful agreement",
+      "synonyms": [
+        "accord",
+        "concord",
+        "peace"
+      ],
+      "de": "die Harmonie, die Eintracht"
+    },
+    "peace": {
+      "lemma": "peace",
+      "pos": "noun",
+      "definition": "freedom from quarrels and disturbance",
+      "synonyms": [
+        "calm",
+        "tranquillity",
+        "quiet"
+      ],
+      "de": "der Frieden"
+    },
+    "uninteresting": {
+      "lemma": "uninteresting",
+      "pos": "adjective",
+      "definition": "not interesting; dull",
+      "synonyms": [
+        "dull",
+        "unremarkable",
+        "humdrum"
+      ],
+      "de": "uninteressant, langweilig"
+    },
+    "lives": {
+      "lemma": "life",
+      "pos": "noun",
+      "definition": "the way a person lives",
+      "synonyms": [
+        "existence",
+        "circumstances",
+        "experience"
+      ],
+      "de": "das Leben"
+    },
+    "men": {
+      "lemma": "man",
+      "pos": "noun",
+      "definition": "people in general (older use)",
+      "synonyms": [
+        "people",
+        "humans",
+        "persons"
+      ],
+      "de": "der Mensch"
+    },
+    "entirely": {
+      "lemma": "entirely",
+      "pos": "adverb",
+      "definition": "completely",
+      "synonyms": [
+        "completely",
+        "wholly",
+        "fully"
+      ],
+      "de": "völlig, ganz"
+    },
+    "given": {
+      "lemma": "given",
+      "pos": "adjective",
+      "definition": "devoted to; occupied entirely with (\"given to\")",
+      "synonyms": [
+        "devoted",
+        "dedicated",
+        "absorbed"
+      ],
+      "de": "hingegeben, ergeben"
+    },
+    "actuality": {
+      "lemma": "actuality",
+      "pos": "noun",
+      "definition": "the real, practical facts of life",
+      "synonyms": [
+        "reality",
+        "fact",
+        "substance"
+      ],
+      "de": "die Wirklichkeit"
+    },
+    "bare": {
+      "lemma": "bare",
+      "pos": "adjective",
+      "definition": "basic and plain, with nothing extra",
+      "synonyms": [
+        "mere",
+        "plain",
+        "simple"
+      ],
+      "de": "bloß, nackt"
+    },
+    "existence": {
+      "lemma": "existence",
+      "pos": "noun",
+      "definition": "the fact of being alive; a way of living",
+      "synonyms": [
+        "life",
+        "being",
+        "living"
+      ],
+      "de": "das Dasein, die Existenz"
+    },
+    "mysterious": {
+      "lemma": "mysterious",
+      "pos": "adjective",
+      "definition": "hard to explain or understand",
+      "synonyms": [
+        "puzzling",
+        "enigmatic",
+        "inexplicable"
+      ],
+      "de": "geheimnisvoll, rätselhaft"
+    },
+    "side": {
+      "lemma": "side",
+      "pos": "noun",
+      "definition": "one aspect or part of a person's character or life",
+      "synonyms": [
+        "aspect",
+        "facet",
+        "dimension"
+      ],
+      "de": "die Seite"
+    },
+    "impossible": {
+      "lemma": "impossible",
+      "pos": "adjective",
+      "definition": "not able to be done",
+      "synonyms": [
+        "unfeasible",
+        "unworkable",
+        "out of the question"
+      ],
+      "de": "unmöglich"
+    },
+    "case": {
+      "lemma": "case",
+      "pos": "noun",
+      "definition": "an example or situation",
+      "synonyms": [
+        "example",
+        "situation",
+        "instance"
+      ],
+      "de": "der Fall"
+    },
+    "instance": {
+      "lemma": "instance",
+      "pos": "noun",
+      "definition": "one case of something (\"for instance\" = for example)",
+      "synonyms": [
+        "example",
+        "case",
+        "illustration"
+      ],
+      "de": "das Beispiel (\"zum Beispiel\")"
+    },
+    "understand": {
+      "lemma": "understand",
+      "pos": "verb",
+      "definition": "to know why or how something happened",
+      "synonyms": [
+        "comprehend",
+        "grasp",
+        "fathom"
+      ],
+      "de": "verstehen"
+    },
+    "heaven": {
+      "lemma": "heaven",
+      "pos": "noun",
+      "definition": "the sky, or the home of God (\"under heaven\" = on earth, at all)",
+      "synonyms": [
+        "paradise",
+        "the skies"
+      ],
+      "de": "der Himmel"
+    },
+    "induced": {
+      "lemma": "induce",
+      "pos": "verb",
+      "definition": "to persuade or lead someone to do something",
+      "synonyms": [
+        "prompted",
+        "led",
+        "moved"
+      ],
+      "de": "veranlassen, bewegen"
+    },
+    "perfectly": {
+      "lemma": "perfectly",
+      "pos": "adverb",
+      "definition": "completely, with no doubt at all",
+      "synonyms": [
+        "completely",
+        "fully",
+        "entirely"
+      ],
+      "de": "vollkommen, völlig"
+    },
+    "satisfactory": {
+      "lemma": "satisfactory",
+      "pos": "adjective",
+      "definition": "good enough; giving no cause for complaint",
+      "synonyms": [
+        "acceptable",
+        "adequate",
+        "decent"
+      ],
+      "de": "zufriedenstellend"
+    },
+    "son": {
+      "lemma": "son",
+      "pos": "noun",
+      "definition": "a male child of a parent",
+      "synonyms": [
+        "boy",
+        "male child",
+        "offspring"
+      ],
+      "de": "der Sohn"
+    },
+    "petty": {
+      "lemma": "petty",
+      "pos": "adjective",
+      "definition": "small and unimportant in business or rank",
+      "synonyms": [
+        "small",
+        "minor",
+        "humble"
+      ],
+      "de": "klein, unbedeutend"
+    },
+    "grocer": {
+      "lemma": "grocer",
+      "pos": "noun",
+      "definition": "a person who sells food and household goods in a shop",
+      "synonyms": [
+        "shopkeeper",
+        "storekeeper",
+        "merchant"
+      ],
+      "de": "der Krämer, der Lebensmittelhändler"
+    },
+    "belfast": {
+      "lemma": "Belfast",
+      "pos": "proper noun",
+      "definition": "a city in Northern Ireland",
+      "synonyms": [],
+      "de": "Belfast"
+    },
+    "run": {
+      "lemma": "run away",
+      "pos": "verb",
+      "definition": "to leave home secretly and suddenly (\"run away to sea\")",
+      "synonyms": [
+        "flee",
+        "escape",
+        "bolt"
+      ],
+      "de": "weglaufen, davonlaufen"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "definition": "from home or from a place (\"run away\")",
+      "synonyms": [
+        "off",
+        "from home"
+      ],
+      "de": "weg, fort"
+    },
+    "sea": {
+      "lemma": "sea",
+      "pos": "noun",
+      "definition": "the salt water that covers most of the earth",
+      "synonyms": [
+        "ocean",
+        "the deep"
+      ],
+      "de": "das Meer, die See"
+    },
+    "thing": {
+      "lemma": "thing",
+      "pos": "noun",
+      "definition": "an object or matter",
+      "synonyms": [
+        "object",
+        "item",
+        "matter"
+      ],
+      "de": "das Ding, die Sache"
+    },
+    "age": {
+      "lemma": "age",
+      "pos": "noun",
+      "definition": "the number of years a person has lived",
+      "synonyms": [
+        "years",
+        "time of life"
+      ],
+      "de": "das Alter"
+    },
+    "fifteen": {
+      "lemma": "fifteen",
+      "pos": "number",
+      "definition": "the number 15",
+      "synonyms": [
+        "15"
+      ],
+      "de": "fünfzehn"
+    },
+    "give": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to cause someone to have (an idea or feeling)",
+      "synonyms": [
+        "provide",
+        "suggest",
+        "impart"
+      ],
+      "de": "geben, vermitteln"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a picture or notion in the mind",
+      "synonyms": [
+        "notion",
+        "impression",
+        "image"
+      ],
+      "de": "die Vorstellung, die Idee"
+    },
+    "immense": {
+      "lemma": "immense",
+      "pos": "adjective",
+      "definition": "extremely large",
+      "synonyms": [
+        "huge",
+        "vast",
+        "enormous"
+      ],
+      "de": "riesig, gewaltig"
+    },
+    "potent": {
+      "lemma": "potent",
+      "pos": "adjective",
+      "definition": "very strong in effect",
+      "synonyms": [
+        "powerful",
+        "strong",
+        "forceful"
+      ],
+      "de": "stark, wirksam"
+    },
+    "invisible": {
+      "lemma": "invisible",
+      "pos": "adjective",
+      "definition": "not able to be seen",
+      "synonyms": [
+        "unseen",
+        "hidden",
+        "imperceptible"
+      ],
+      "de": "unsichtbar"
+    },
+    "hand": {
+      "lemma": "hand",
+      "pos": "noun",
+      "definition": "the part of the arm used for holding and grasping",
+      "synonyms": [
+        "fist",
+        "palm",
+        "grip"
+      ],
+      "de": "die Hand"
+    },
+    "thrust": {
+      "lemma": "thrust",
+      "pos": "verb",
+      "definition": "pushed suddenly and with force",
+      "synonyms": [
+        "pushed",
+        "plunged",
+        "shoved"
+      ],
+      "de": "stoßen, stecken"
+    },
+    "ant-heap": {
+      "lemma": "ant-heap",
+      "pos": "noun",
+      "definition": "an anthill; here an image for the crowded world of people",
+      "synonyms": [
+        "anthill",
+        "ant hill",
+        "hive"
+      ],
+      "de": "der Ameisenhaufen"
+    },
+    "earth": {
+      "lemma": "earth",
+      "pos": "noun",
+      "definition": "the world in which people live",
+      "synonyms": [
+        "world",
+        "globe",
+        "planet"
+      ],
+      "de": "die Erde, die Welt"
+    },
+    "setting": {
+      "lemma": "set",
+      "pos": "verb",
+      "definition": "to turn or point something in a particular direction",
+      "synonyms": [
+        "turning",
+        "pointing",
+        "directing"
+      ],
+      "de": "richten, wenden"
+    },
+    "unconscious": {
+      "lemma": "unconscious",
+      "pos": "adjective",
+      "definition": "not aware of what is happening",
+      "synonyms": [
+        "unaware",
+        "unknowing",
+        "oblivious"
+      ],
+      "de": "ahnungslos, unbewusst"
+    },
+    "faces": {
+      "lemma": "face",
+      "pos": "noun",
+      "definition": "the front of the head, with the eyes, nose and mouth",
+      "synonyms": [
+        "countenances",
+        "features",
+        "visages"
+      ],
+      "de": "das Gesicht"
+    },
+    "multitude": {
+      "lemma": "multitude",
+      "pos": "noun",
+      "definition": "a very large crowd of people",
+      "synonyms": [
+        "crowd",
+        "mass",
+        "throng"
+      ],
+      "de": "die Menge, die Masse"
+    },
+    "inconceivable": {
+      "lemma": "inconceivable",
+      "pos": "adjective",
+      "definition": "impossible to imagine or think of",
+      "synonyms": [
+        "unimaginable",
+        "unthinkable",
+        "incredible"
+      ],
+      "de": "unvorstellbar"
+    },
+    "goals": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aims",
+        "objectives",
+        "purposes"
+      ],
+      "de": "das Ziel"
+    },
+    "undreamt-of": {
+      "lemma": "undreamt-of",
+      "pos": "adjective",
+      "definition": "never imagined, even in dreams",
+      "synonyms": [
+        "unimagined",
+        "unforeseen",
+        "unexpected"
+      ],
+      "de": "ungeahnt"
+    },
+    "directions": {
+      "lemma": "direction",
+      "pos": "noun",
+      "definition": "the way something moves or points",
+      "synonyms": [
+        "course",
+        "way",
+        "bearing"
+      ],
+      "de": "die Richtung"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "describes": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "depict",
+        "characterize"
+      ],
+      "de": "beschreiben"
+    },
+    "function": {
+      "lemma": "function",
+      "pos": "noun",
+      "definition": "the purpose or role something has",
+      "synonyms": [
+        "role",
+        "purpose",
+        "job"
+      ],
+      "de": "die Funktion"
+    },
+    "underlined": {
+      "lemma": "underlined",
+      "pos": "adjective",
+      "definition": "with a line drawn under it",
+      "synonyms": [
+        "underscored",
+        "marked",
+        "highlighted"
+      ],
+      "de": "unterstrichen"
+    },
+    "sentence": {
+      "lemma": "sentence",
+      "pos": "noun",
+      "definition": "a group of words that expresses a complete thought",
+      "synonyms": [
+        "statement",
+        "clause",
+        "line"
+      ],
+      "de": "der Satz"
+    },
+    "whole": {
+      "lemma": "whole",
+      "pos": "noun",
+      "definition": "the complete thing; 'as a whole' means considered all together",
+      "synonyms": [
+        "entirety",
+        "totality",
+        "entire thing"
+      ],
+      "de": "das Ganze"
+    },
+    "suggests": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to put forward an idea cautiously",
+      "synonyms": [
+        "proposes",
+        "implies",
+        "hints"
+      ],
+      "de": "andeuten, vorschlagen"
+    },
+    "decision": {
+      "lemma": "decision",
+      "pos": "noun",
+      "definition": "a choice made after thinking",
+      "synonyms": [
+        "choice",
+        "resolution",
+        "determination"
+      ],
+      "de": "die Entscheidung"
+    },
+    "unlike": {
+      "lemma": "unlike",
+      "pos": "preposition",
+      "definition": "in contrast to; different from",
+      "synonyms": [
+        "in contrast to",
+        "different from",
+        "as opposed to"
+      ],
+      "de": "im Gegensatz zu, anders als"
+    },
+    "rest": {
+      "lemma": "rest",
+      "pos": "noun",
+      "definition": "what is left over; the remainder",
+      "synonyms": [
+        "remainder",
+        "balance",
+        "remnant"
+      ],
+      "de": "der Rest"
+    },
+    "conduct": {
+      "lemma": "conduct",
+      "pos": "noun",
+      "definition": "the way a person behaves",
+      "synonyms": [
+        "behavior",
+        "practice",
+        "comportment"
+      ],
+      "de": "das Verhalten"
+    },
+    "sprang": {
+      "lemma": "spring",
+      "pos": "verb",
+      "definition": "to come from a source (\"spring from\")",
+      "synonyms": [
+        "arose",
+        "came",
+        "stemmed"
+      ],
+      "de": "entspringen, herrühren"
+    },
+    "inner": {
+      "lemma": "inner",
+      "pos": "adjective",
+      "definition": "inside a person's mind or feelings",
+      "synonyms": [
+        "inward",
+        "private",
+        "internal"
+      ],
+      "de": "innerlich, inner"
+    },
+    "impulse": {
+      "lemma": "impulse",
+      "pos": "noun",
+      "definition": "an urge or motive to act",
+      "synonyms": [
+        "urge",
+        "drive",
+        "motive"
+      ],
+      "de": "der Antrieb, der Impuls"
+    },
+    "name": {
+      "lemma": "name",
+      "pos": "verb",
+      "definition": "to identify or put into words",
+      "synonyms": [
+        "identify",
+        "specify",
+        "label"
+      ],
+      "de": "benennen"
+    },
+    "resist": {
+      "lemma": "resist",
+      "pos": "verb",
+      "definition": "to withstand or not give way to",
+      "synonyms": [
+        "withstand",
+        "defy",
+        "avoid"
+      ],
+      "de": "sich widersetzen, widerstehen"
+    },
+    "treats": {
+      "lemma": "treat",
+      "pos": "verb",
+      "definition": "to regard or present something in a certain way",
+      "synonyms": [
+        "regards",
+        "presents",
+        "handles"
+      ],
+      "de": "behandeln, betrachten"
+    },
+    "inexplicable": {
+      "lemma": "inexplicable",
+      "pos": "adjective",
+      "definition": "impossible to explain",
+      "synonyms": [
+        "unaccountable",
+        "mysterious",
+        "baffling"
+      ],
+      "de": "unerklärlich"
+    },
+    "act": {
+      "lemma": "act",
+      "pos": "noun",
+      "definition": "a thing done",
+      "synonyms": [
+        "deed",
+        "action",
+        "step"
+      ],
+      "de": "die Tat"
+    },
+    "life": {
+      "lemma": "life",
+      "pos": "noun",
+      "definition": "the time a person is alive; the course of a person's existence",
+      "synonyms": [
+        "existence",
+        "career",
+        "days"
+      ],
+      "de": "das Leben"
+    },
+    "sign": {
+      "lemma": "sign",
+      "pos": "noun",
+      "definition": "something that shows something else is true",
+      "synonyms": [
+        "indication",
+        "evidence",
+        "signal"
+      ],
+      "de": "das Zeichen"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "definition": "human beings; persons",
+      "synonyms": [
+        "persons",
+        "individuals",
+        "humans"
+      ],
+      "de": "die Leute, die Menschen"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "\"at large\" = as a whole; in general",
+      "synonyms": [
+        "general",
+        "as a whole"
+      ],
+      "de": "insgesamt (\"im Allgemeinen\")"
+    },
+    "moved": {
+      "lemma": "move",
+      "pos": "verb",
+      "definition": "to cause someone to act or go somewhere",
+      "synonyms": [
+        "driven",
+        "impelled",
+        "propelled"
+      ],
+      "de": "bewegen, antreiben"
+    },
+    "forces": {
+      "lemma": "force",
+      "pos": "noun",
+      "definition": "a power that causes things to happen",
+      "synonyms": [
+        "powers",
+        "agencies",
+        "influences"
+      ],
+      "de": "die Kraft, die Macht"
+    },
+    "perceive": {
+      "lemma": "perceive",
+      "pos": "verb",
+      "definition": "to notice or come to see something",
+      "synonyms": [
+        "notice",
+        "see",
+        "observe"
+      ],
+      "de": "bemerken, wahrnehmen"
+    },
+    "concedes": {
+      "de": "zugeben, einräumen",
+      "definition": "to admit that something is true",
+      "lemma": "concede",
+      "pos": "verb",
+      "synonyms": [
+        "admit",
+        "grant",
+        "acknowledge"
+      ]
+    },
+    "departed": {
+      "lemma": "depart",
+      "pos": "verb",
+      "definition": "to differ from a usual pattern (\"depart from\")",
+      "synonyms": [
+        "deviated",
+        "diverged",
+        "strayed"
+      ],
+      "de": "abweichen"
+    },
+    "pattern": {
+      "lemma": "pattern",
+      "pos": "noun",
+      "definition": "a regular way in which something happens",
+      "synonyms": [
+        "trend",
+        "tendency",
+        "order"
+      ],
+      "de": "das Muster"
+    },
+    "presents": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to show or offer something for others to consider",
+      "synonyms": [
+        "offer",
+        "put forward",
+        "introduce"
+      ],
+      "de": "präsentieren, vorstellen"
+    },
+    "narrator": {
+      "lemma": "narrator",
+      "pos": "noun",
+      "definition": "the person who tells the story in a novel",
+      "synonyms": [
+        "storyteller",
+        "teller",
+        "voice"
+      ],
+      "de": "der Erzähler, die Erzählerin"
+    },
+    "view": {
+      "lemma": "view",
+      "pos": "noun",
+      "definition": "an opinion or way of thinking about something",
+      "synonyms": [
+        "opinion",
+        "belief",
+        "position"
+      ],
+      "de": "die Ansicht"
+    },
+    "boy": {
+      "lemma": "boy",
+      "pos": "noun",
+      "definition": "a male child",
+      "synonyms": [
+        "lad",
+        "youngster",
+        "youth"
+      ],
+      "de": "der Junge"
+    },
+    "flight": {
+      "lemma": "flight",
+      "pos": "noun",
+      "definition": "running away; escape",
+      "synonyms": [
+        "escape",
+        "departure",
+        "getaway"
+      ],
+      "de": "die Flucht"
+    },
+    "hard": {
+      "lemma": "hard",
+      "pos": "adjective",
+      "definition": "difficult",
+      "synonyms": [
+        "difficult",
+        "tough",
+        "awkward"
+      ],
+      "de": "schwer, schwierig"
+    },
+    "account": {
+      "lemma": "account for",
+      "pos": "verb",
+      "definition": "to explain the cause of something",
+      "synonyms": [
+        "explain",
+        "justify",
+        "make sense of"
+      ],
+      "de": "erklären"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "verb",
+      "definition": "to place on a path or direction (\"set on a course\")",
+      "synonyms": [
+        "put",
+        "placed",
+        "started"
+      ],
+      "de": "bringen, setzen"
+    },
+    "course": {
+      "lemma": "course",
+      "pos": "noun",
+      "definition": "a path or route taken",
+      "synonyms": [
+        "path",
+        "route",
+        "track"
+      ],
+      "de": "der Kurs, der Weg"
+    },
+    "command": {
+      "lemma": "command",
+      "pos": "noun",
+      "definition": "the position of being in charge of a ship",
+      "synonyms": [
+        "captaincy",
+        "charge",
+        "leadership"
+      ],
+      "de": "das Kommando"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "at a time after this",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "eventually"
+      ],
+      "de": "später"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to have a position or job",
+      "synonyms": [
+        "occupied",
+        "had",
+        "filled"
+      ],
+      "de": "innehaben"
+    }
+  }
+}

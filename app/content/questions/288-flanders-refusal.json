@@ -1,0 +1,1078 @@
+{
+  "id": "q-flanders-refusal",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "The following text is from Virginia Woolf's 1922 novel Jacob's Room. Betty Flanders, a widow raising three young sons, has received a letter from Mr. Floyd, the village clergyman, proposing marriage."
+    },
+    {
+      "text": "\"How could I think of marriage!\" she said to herself bitterly… she drew the blotting-paper towards her, and read Mr. Floyd's letter again, and her breast went up and down when she came to the word \"love,\" but not so fast this time, for she saw Johnny chasing the geese, and knew that it was impossible for her to marry any one—let alone Mr. Floyd, who was so much younger than she was, but what a nice man—and such a scholar too.\n\"Dear Mr. Floyd,\" she wrote.… \"I am much surprised...\" she wrote.\nBut the letter which Mr. Floyd found on the table when he got up early next morning did not begin \"I am much surprised,\" and it was such a motherly, respectful, inconsequent, regretful letter that he kept it for many years; long after his marriage with Miss Wimbush, of Andover…"
+    }
+  ],
+  "question": "Based on the text, what can most reasonably be inferred about the letter Mrs. Flanders sends to Mr. Floyd?",
+  "choices": {
+    "A": "She set aside the stiff opening she had first drafted, and the refusal she finally sent was kind enough that Mr. Floyd long treasured it.",
+    "B": "Its wandering, apologetic manner may have left Mr. Floyd unsure whether she had declined him, which would explain why he kept it so long.",
+    "C": "Marriage to anyone seemed out of the question to her because of her sons, even before she considered how much younger Mr. Floyd was.",
+    "D": "Distracted by her household cares, she wrote it in haste, so that it turned out more inconsequent and regretful than she had intended."
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "Two details have to be put together. She begins a cool, formal reply (\"I am much surprised...\"), yet the letter Mr. Floyd actually finds \"did not begin 'I am much surprised,'\" so she must have abandoned that draft for another. The letter she sent is \"regretful\" (she has just decided that marriage is \"impossible\"), so it declines him, but it is also \"motherly\" and \"respectful,\" and he \"kept it for many years,\" even after marrying someone else: a refusal gentle enough to be cherished.",
+  "why": {
+    "B": "The strongest trap. \"Inconsequent\" and \"regretful\" can sound uncertain, but nothing suggests he misunderstood her: she has decided marriage is \"impossible,\" the letter is regretful, and he goes on to marry Miss Wimbush. He keeps it out of affection, not confusion.",
+    "C": "True but unresponsive. The text does say she thought it \"impossible for her to marry any one—let alone Mr. Floyd,\" but this describes her reasons, not the letter she sends.",
+    "D": "Reuses the text's words but reverses the evidence. Discarding the first opening for a different one suggests revision, not haste, and nothing says the result differed from what she intended."
+  },
+  "glossary": {
+    "following": {
+      "lemma": "following",
+      "pos": "adjective",
+      "definition": "coming next in time",
+      "synonyms": [
+        "next",
+        "subsequent",
+        "succeeding"
+      ],
+      "de": "folgend, nachfolgend"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "novel": {
+      "lemma": "novel",
+      "pos": "noun",
+      "definition": "a long written story about imaginary people and events",
+      "synonyms": [
+        "fiction",
+        "story",
+        "narrative"
+      ],
+      "de": "der Roman"
+    },
+    "room": {
+      "lemma": "room",
+      "pos": "noun",
+      "definition": "a part of a house with walls; here part of the title Jacob's Room",
+      "synonyms": [
+        "chamber",
+        "quarters"
+      ],
+      "de": "das Zimmer"
+    },
+    "raising": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to bring up a child",
+      "synonyms": [
+        "bringing up",
+        "rearing",
+        "caring for"
+      ],
+      "de": "großziehen"
+    },
+    "young": {
+      "lemma": "young",
+      "pos": "adjective",
+      "definition": "having lived for only a short time",
+      "synonyms": [
+        "little",
+        "juvenile",
+        "youthful"
+      ],
+      "de": "jung, klein"
+    },
+    "received": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to get or be given something",
+      "synonyms": [
+        "get",
+        "obtain",
+        "take in"
+      ],
+      "de": "erhalten, empfangen"
+    },
+    "letter": {
+      "lemma": "letter",
+      "pos": "noun",
+      "definition": "a written message sent to someone",
+      "synonyms": [
+        "message",
+        "note",
+        "missive"
+      ],
+      "de": "der Brief"
+    },
+    "mr": {
+      "lemma": "Mr",
+      "pos": "abbreviation",
+      "definition": "Mister, a title before a man's name",
+      "synonyms": [
+        "Mister"
+      ],
+      "de": "Herr"
+    },
+    "village": {
+      "lemma": "village",
+      "pos": "noun",
+      "definition": "a small group of houses in the countryside",
+      "synonyms": [
+        "hamlet",
+        "settlement",
+        "small town"
+      ],
+      "de": "das Dorf"
+    },
+    "clergyman": {
+      "lemma": "clergyman",
+      "pos": "noun",
+      "definition": "a priest or minister of a church",
+      "synonyms": [
+        "priest",
+        "minister",
+        "cleric"
+      ],
+      "de": "der Geistliche"
+    },
+    "proposing": {
+      "lemma": "propose",
+      "pos": "verb",
+      "definition": "to ask someone to marry you; here, to offer",
+      "synonyms": [
+        "offering",
+        "suggesting",
+        "asking for"
+      ],
+      "de": "einen Heiratsantrag machen, vorschlagen"
+    },
+    "marriage": {
+      "lemma": "marriage",
+      "pos": "noun",
+      "definition": "the legal union of husband and wife",
+      "synonyms": [
+        "matrimony",
+        "wedlock",
+        "union"
+      ],
+      "de": "die Ehe, die Heirat"
+    },
+    "think": {
+      "lemma": "think",
+      "pos": "verb",
+      "definition": "to consider something as possible",
+      "synonyms": [
+        "consider",
+        "contemplate",
+        "entertain"
+      ],
+      "de": "denken an"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "definition": "to speak words",
+      "synonyms": [
+        "spoke",
+        "remarked",
+        "declared"
+      ],
+      "de": "sagen"
+    },
+    "drew": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "to pull toward oneself",
+      "synonyms": [
+        "pulled",
+        "moved",
+        "brought"
+      ],
+      "de": "ziehen"
+    },
+    "read": {
+      "lemma": "read",
+      "pos": "verb",
+      "definition": "to look at and understand written words",
+      "synonyms": [
+        "peruse",
+        "study",
+        "look at"
+      ],
+      "de": "lesen"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "definition": "\"went up and down\": moved up and down",
+      "synonyms": [
+        "moved",
+        "rose and fell",
+        "heaved"
+      ],
+      "de": "sich heben und senken"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "\"came to\": reached a point in reading",
+      "synonyms": [
+        "reached",
+        "arrived at",
+        "got to"
+      ],
+      "de": "kommen zu"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language that has a meaning",
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "de": "das Wort"
+    },
+    "love": {
+      "lemma": "love",
+      "pos": "noun",
+      "definition": "a strong feeling of affection and attraction",
+      "synonyms": [
+        "affection",
+        "devotion",
+        "passion"
+      ],
+      "de": "die Liebe"
+    },
+    "fast": {
+      "lemma": "fast",
+      "pos": "adverb",
+      "definition": "quickly",
+      "synonyms": [
+        "quickly",
+        "rapidly",
+        "swiftly"
+      ],
+      "de": "schnell"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "one occasion (\"this time\")",
+      "synonyms": [
+        "occasion",
+        "instance",
+        "moment"
+      ],
+      "de": "das Mal"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "definition": "to notice with the eyes",
+      "synonyms": [
+        "noticed",
+        "watched",
+        "spotted"
+      ],
+      "de": "sehen"
+    },
+    "knew": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "to be aware of a fact",
+      "synonyms": [
+        "understood",
+        "realized",
+        "recognized"
+      ],
+      "de": "wissen"
+    },
+    "impossible": {
+      "lemma": "impossible",
+      "pos": "adjective",
+      "definition": "not able to be done",
+      "synonyms": [
+        "unfeasible",
+        "unworkable",
+        "out of the question"
+      ],
+      "de": "unmöglich"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "definition": "\"let alone\": and still less; not to mention",
+      "synonyms": [
+        "never mind",
+        "not to mention"
+      ],
+      "de": "geschweige denn"
+    },
+    "alone": {
+      "lemma": "alone",
+      "pos": "adverb",
+      "definition": "part of \"let alone\": still less, not to mention",
+      "synonyms": [
+        "never mind",
+        "much less"
+      ],
+      "de": "geschweige denn"
+    },
+    "younger": {
+      "lemma": "young",
+      "pos": "adjective",
+      "definition": "having existed for a shorter time",
+      "synonyms": [
+        "newer",
+        "less old"
+      ],
+      "de": "jünger"
+    },
+    "nice": {
+      "lemma": "nice",
+      "pos": "adjective",
+      "definition": "pleasant and kind",
+      "synonyms": [
+        "pleasant",
+        "kind",
+        "agreeable"
+      ],
+      "de": "nett"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "definition": "an adult male person",
+      "synonyms": [
+        "person",
+        "individual",
+        "candidate"
+      ],
+      "de": "der Mann"
+    },
+    "scholar": {
+      "lemma": "scholar",
+      "pos": "noun",
+      "definition": "a learned person who has studied a subject in depth",
+      "synonyms": [
+        "academic",
+        "learned man",
+        "intellectual"
+      ],
+      "de": "der Gelehrte"
+    },
+    "dear": {
+      "lemma": "dear",
+      "pos": "adjective",
+      "definition": "a polite word used to begin a letter",
+      "synonyms": [
+        "esteemed",
+        "respected"
+      ],
+      "de": "lieber, sehr geehrter"
+    },
+    "wrote": {
+      "lemma": "write",
+      "pos": "verb",
+      "definition": "to put words on a surface",
+      "synonyms": [
+        "pen",
+        "put down",
+        "compose"
+      ],
+      "de": "schreiben"
+    },
+    "surprised": {
+      "lemma": "surprised",
+      "pos": "adjective",
+      "definition": "feeling that something is unexpected",
+      "synonyms": [
+        "astonished",
+        "taken aback",
+        "amazed"
+      ],
+      "de": "überrascht"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to come upon",
+      "synonyms": [
+        "discovered",
+        "came upon",
+        "saw"
+      ],
+      "de": "finden"
+    },
+    "table": {
+      "lemma": "table",
+      "pos": "noun",
+      "definition": "a piece of furniture with a flat top",
+      "synonyms": [
+        "desk",
+        "board",
+        "stand"
+      ],
+      "de": "der Tisch"
+    },
+    "got": {
+      "lemma": "get",
+      "pos": "verb",
+      "definition": "\"got up\": rose from bed",
+      "synonyms": [
+        "rose",
+        "arose",
+        "woke"
+      ],
+      "de": "aufstehen"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adverb",
+      "definition": "near the beginning of the day",
+      "synonyms": [
+        "at dawn",
+        "in good time",
+        "betimes"
+      ],
+      "de": "früh"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "definition": "coming immediately after",
+      "synonyms": [
+        "following",
+        "subsequent",
+        "succeeding"
+      ],
+      "de": "nächste(r)"
+    },
+    "morning": {
+      "lemma": "morning",
+      "pos": "noun",
+      "definition": "the early part of the day, before noon",
+      "synonyms": [
+        "forenoon",
+        "a.m."
+      ],
+      "de": "der Morgen, der Vormittag"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to hold on to and not throw away",
+      "synonyms": [
+        "retained",
+        "saved",
+        "held on to"
+      ],
+      "de": "behalten, aufbewahren"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "a great while (\"long after\" = much later than)",
+      "synonyms": [
+        "well",
+        "much",
+        "far"
+      ],
+      "de": "lange"
+    },
+    "miss": {
+      "lemma": "Miss",
+      "pos": "noun",
+      "definition": "a title used before the name of an unmarried woman",
+      "synonyms": [
+        "Ms.",
+        "mademoiselle"
+      ],
+      "de": "Fräulein"
+    },
+    "based": {
+      "lemma": "base",
+      "pos": "verb",
+      "definition": "used in \"based on\": using something as the reason or starting point",
+      "synonyms": [
+        "founded",
+        "grounded",
+        "relying"
+      ],
+      "de": "basierend (auf), ausgehend (von)"
+    },
+    "reasonably": {
+      "lemma": "reasonably",
+      "pos": "adverb",
+      "definition": "in a way that is fair and sensible",
+      "synonyms": [
+        "sensibly",
+        "logically",
+        "justifiably"
+      ],
+      "de": "vernünftigerweise"
+    },
+    "inferred": {
+      "lemma": "infer",
+      "pos": "verb",
+      "definition": "to conclude something from evidence",
+      "synonyms": [
+        "deduce",
+        "conclude",
+        "gather"
+      ],
+      "de": "folgern, schließen"
+    },
+    "mrs": {
+      "lemma": "Mrs",
+      "pos": "noun",
+      "definition": "a title used before the family name of a married woman",
+      "synonyms": [
+        "madam",
+        "missus"
+      ],
+      "de": "Frau (Anrede)"
+    },
+    "sends": {
+      "lemma": "send",
+      "pos": "verb",
+      "definition": "to cause something to go somewhere",
+      "synonyms": [
+        "transmits",
+        "dispatches",
+        "directs"
+      ],
+      "de": "senden, schicken"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "verb",
+      "definition": "\"set aside\": to put away and not use",
+      "synonyms": [
+        "put",
+        "laid",
+        "cast"
+      ],
+      "de": "beiseitelegen"
+    },
+    "aside": {
+      "lemma": "aside",
+      "pos": "adverb",
+      "definition": "\"set aside\": put away, given up",
+      "synonyms": [
+        "away",
+        "apart",
+        "to one side"
+      ],
+      "de": "beiseite"
+    },
+    "stiff": {
+      "lemma": "stiff",
+      "pos": "adjective",
+      "definition": "awkward and not relaxed or natural",
+      "synonyms": [
+        "rigid",
+        "wooden",
+        "stilted",
+        "labored"
+      ],
+      "de": "steif, ungelenk"
+    },
+    "opening": {
+      "lemma": "opening",
+      "pos": "noun",
+      "definition": "the first words of a letter or speech",
+      "synonyms": [
+        "beginning",
+        "start",
+        "introduction"
+      ],
+      "de": "der Anfang, die Einleitung"
+    },
+    "refusal": {
+      "lemma": "refusal",
+      "pos": "noun",
+      "definition": "the act of saying no to something that is offered",
+      "synonyms": [
+        "rejection",
+        "declining",
+        "turning down"
+      ],
+      "de": "die Ablehnung, die Weigerung"
+    },
+    "sent": {
+      "lemma": "send",
+      "pos": "verb",
+      "definition": "to cause a letter to go to someone",
+      "synonyms": [
+        "dispatch",
+        "mail",
+        "post"
+      ],
+      "de": "senden, schicken"
+    },
+    "kind": {
+      "lemma": "kind",
+      "pos": "adjective",
+      "definition": "gentle and caring",
+      "synonyms": [
+        "gentle",
+        "considerate",
+        "warm"
+      ],
+      "de": "freundlich, liebevoll"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "adverb",
+      "definition": "to the degree that is needed",
+      "synonyms": [
+        "sufficiently",
+        "adequately",
+        "amply"
+      ],
+      "de": "genug, ausreichend"
+    },
+    "manner": {
+      "lemma": "manner",
+      "pos": "noun",
+      "definition": "the way something is done",
+      "synonyms": [
+        "way",
+        "style",
+        "fashion"
+      ],
+      "de": "die Art, die Weise"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to cause someone to be in a certain state",
+      "synonyms": [
+        "made",
+        "rendered",
+        "caused"
+      ],
+      "de": "zurücklassen"
+    },
+    "declined": {
+      "lemma": "decline",
+      "pos": "verb",
+      "definition": "to refuse politely",
+      "synonyms": [
+        "refused",
+        "rejected",
+        "turned down"
+      ],
+      "de": "ablehnen"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give the reason for something",
+      "synonyms": [
+        "account for",
+        "clarify",
+        "make clear"
+      ],
+      "de": "erklären"
+    },
+    "anyone": {
+      "lemma": "anyone",
+      "pos": "pronoun",
+      "definition": "any person at all",
+      "synonyms": [
+        "anybody",
+        "any person"
+      ],
+      "de": "irgendjemand"
+    },
+    "seemed": {
+      "lemma": "seem",
+      "pos": "verb",
+      "definition": "to give the impression of being something",
+      "synonyms": [
+        "appeared",
+        "looked",
+        "felt"
+      ],
+      "de": "scheinen"
+    },
+    "question": {
+      "lemma": "question",
+      "pos": "noun",
+      "definition": "\"out of the question\": impossible",
+      "synonyms": [
+        "possibility",
+        "consideration"
+      ],
+      "de": "die Frage (außer Frage = unmöglich)"
+    },
+    "considered": {
+      "lemma": "consider",
+      "pos": "verb",
+      "definition": "to think about",
+      "synonyms": [
+        "weighed",
+        "thought about",
+        "pondered"
+      ],
+      "de": "bedenken, erwägen"
+    },
+    "distracted": {
+      "lemma": "distract",
+      "pos": "verb",
+      "definition": "to draw someone's attention away",
+      "synonyms": [
+        "diverted",
+        "sidetracked",
+        "preoccupied"
+      ],
+      "de": "ablenken"
+    },
+    "household": {
+      "lemma": "household",
+      "pos": "noun",
+      "definition": "the people who live together in one home; used here before a noun",
+      "synonyms": [
+        "domestic",
+        "family",
+        "home"
+      ],
+      "de": "Haushalts-"
+    },
+    "turned": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "\"turned out\": proved to be in the end",
+      "synonyms": [
+        "proved",
+        "ended up",
+        "came out"
+      ],
+      "de": "sich erweisen"
+    },
+    "intended": {
+      "lemma": "intend",
+      "pos": "verb",
+      "definition": "to plan or mean to do",
+      "synonyms": [
+        "meant",
+        "planned",
+        "aimed"
+      ],
+      "de": "beabsichtigen"
+    },
+    "virginia": {
+      "lemma": "Virginia",
+      "pos": "proper noun",
+      "definition": "first name of Virginia Woolf (1882–1941), English novelist",
+      "synonyms": [],
+      "de": "Virginia"
+    },
+    "woolf": {
+      "lemma": "Woolf",
+      "pos": "proper noun",
+      "definition": "family name of Virginia Woolf (1882–1941), English novelist",
+      "synonyms": [],
+      "de": "Woolf"
+    },
+    "jacob": {
+      "lemma": "Jacob",
+      "pos": "proper noun",
+      "definition": "Jacob Flanders, the hero of the novel, one of Betty's sons",
+      "synonyms": [],
+      "de": "Jacob"
+    },
+    "betty": {
+      "lemma": "Betty",
+      "pos": "proper noun",
+      "definition": "first name of Betty Flanders, the widow in the text",
+      "synonyms": [],
+      "de": "Betty"
+    },
+    "flanders": {
+      "lemma": "Flanders",
+      "pos": "proper noun",
+      "definition": "family name of Betty Flanders and her sons",
+      "synonyms": [],
+      "de": "Flanders"
+    },
+    "widow": {
+      "lemma": "widow",
+      "pos": "noun",
+      "definition": "a woman whose husband has died",
+      "synonyms": [
+        "widowed woman",
+        "relict"
+      ],
+      "de": "die Witwe"
+    },
+    "sons": {
+      "lemma": "son",
+      "pos": "noun",
+      "definition": "a male child",
+      "synonyms": [
+        "boys",
+        "male children",
+        "offspring"
+      ],
+      "de": "der Sohn"
+    },
+    "floyd": {
+      "lemma": "Floyd",
+      "pos": "proper noun",
+      "definition": "Mr. Floyd, the clergyman in the text",
+      "synonyms": [],
+      "de": "Floyd"
+    },
+    "bitterly": {
+      "lemma": "bitterly",
+      "pos": "adverb",
+      "definition": "with sadness and resentment",
+      "synonyms": [
+        "resentfully",
+        "ruefully",
+        "sorrowfully"
+      ],
+      "de": "bitter, verbittert"
+    },
+    "blotting-paper": {
+      "lemma": "blotting-paper",
+      "pos": "noun",
+      "definition": "thick soft paper used to dry fresh ink when writing",
+      "synonyms": [
+        "blotter",
+        "blotting pad"
+      ],
+      "de": "das Löschpapier"
+    },
+    "breast": {
+      "lemma": "breast",
+      "pos": "noun",
+      "definition": "the chest",
+      "synonyms": [
+        "chest",
+        "bosom",
+        "bust"
+      ],
+      "de": "die Brust"
+    },
+    "johnny": {
+      "lemma": "Johnny",
+      "pos": "proper noun",
+      "definition": "John, the youngest of Betty Flanders's sons",
+      "synonyms": [],
+      "de": "Johnny"
+    },
+    "chasing": {
+      "lemma": "chase",
+      "pos": "verb",
+      "definition": "to run after",
+      "synonyms": [
+        "pursuing",
+        "running after",
+        "hunting"
+      ],
+      "de": "jagen, hinterherlaufen"
+    },
+    "geese": {
+      "lemma": "goose",
+      "pos": "noun",
+      "definition": "a large water bird kept on farms",
+      "synonyms": [
+        "ganders",
+        "waterfowl"
+      ],
+      "de": "die Gans (Gänse)"
+    },
+    "marry": {
+      "lemma": "marry",
+      "pos": "verb",
+      "definition": "to become the husband or wife of",
+      "synonyms": [
+        "wed",
+        "take as spouse",
+        "get married to"
+      ],
+      "de": "heiraten"
+    },
+    "begin": {
+      "lemma": "begin",
+      "pos": "verb",
+      "definition": "to start with certain words",
+      "synonyms": [
+        "start",
+        "open",
+        "commence"
+      ],
+      "de": "beginnen"
+    },
+    "motherly": {
+      "lemma": "motherly",
+      "pos": "adjective",
+      "definition": "caring and protective, like a mother",
+      "synonyms": [
+        "maternal",
+        "nurturing",
+        "protective"
+      ],
+      "de": "mütterlich"
+    },
+    "respectful": {
+      "lemma": "respectful",
+      "pos": "adjective",
+      "definition": "showing respect and politeness",
+      "synonyms": [
+        "courteous",
+        "polite",
+        "deferential"
+      ],
+      "de": "respektvoll"
+    },
+    "inconsequent": {
+      "lemma": "inconsequent",
+      "pos": "adjective",
+      "definition": "jumping from one thing to another without clear logic",
+      "synonyms": [
+        "rambling",
+        "disjointed",
+        "illogical"
+      ],
+      "de": "sprunghaft, unzusammenhängend"
+    },
+    "regretful": {
+      "lemma": "regretful",
+      "pos": "adjective",
+      "definition": "feeling or showing sorrow about something",
+      "synonyms": [
+        "sorry",
+        "rueful",
+        "apologetic"
+      ],
+      "de": "bedauernd"
+    },
+    "wimbush": {
+      "lemma": "Wimbush",
+      "pos": "proper noun",
+      "definition": "Miss Wimbush, the woman Mr. Floyd later marries",
+      "synonyms": [],
+      "de": "Wimbush"
+    },
+    "andover": {
+      "lemma": "Andover",
+      "pos": "proper noun",
+      "definition": "a town in southern England",
+      "synonyms": [],
+      "de": "Andover"
+    },
+    "drafted": {
+      "lemma": "draft",
+      "pos": "verb",
+      "definition": "to write a first version of",
+      "synonyms": [
+        "sketched",
+        "composed",
+        "wrote out"
+      ],
+      "de": "entwerfen"
+    },
+    "finally": {
+      "lemma": "finally",
+      "pos": "adverb",
+      "definition": "in the end",
+      "synonyms": [
+        "ultimately",
+        "at last",
+        "eventually"
+      ],
+      "de": "schließlich"
+    },
+    "treasured": {
+      "lemma": "treasure",
+      "pos": "verb",
+      "definition": "to value highly and keep carefully",
+      "synonyms": [
+        "cherished",
+        "prized",
+        "valued"
+      ],
+      "de": "in Ehren halten, schätzen"
+    },
+    "wandering": {
+      "lemma": "wandering",
+      "pos": "adjective",
+      "definition": "moving from topic to topic without a clear line",
+      "synonyms": [
+        "rambling",
+        "meandering",
+        "digressive"
+      ],
+      "de": "abschweifend"
+    },
+    "apologetic": {
+      "lemma": "apologetic",
+      "pos": "adjective",
+      "definition": "showing that one is sorry",
+      "synonyms": [
+        "regretful",
+        "sorry",
+        "contrite"
+      ],
+      "de": "entschuldigend"
+    },
+    "unsure": {
+      "lemma": "unsure",
+      "pos": "adjective",
+      "definition": "not certain",
+      "synonyms": [
+        "uncertain",
+        "doubtful",
+        "unclear"
+      ],
+      "de": "unsicher"
+    },
+    "cares": {
+      "lemma": "care",
+      "pos": "noun",
+      "definition": "a worry or duty",
+      "synonyms": [
+        "worries",
+        "concerns",
+        "duties"
+      ],
+      "de": "die Sorge"
+    },
+    "haste": {
+      "lemma": "haste",
+      "pos": "noun",
+      "definition": "great speed, often careless",
+      "synonyms": [
+        "hurry",
+        "rush",
+        "speed"
+      ],
+      "de": "die Eile"
+    }
+  }
+}

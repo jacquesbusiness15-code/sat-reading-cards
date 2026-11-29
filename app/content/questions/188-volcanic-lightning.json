@@ -1,0 +1,832 @@
+{
+  "id": "q-volcanic-lightning",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "Volcanic lightning consists of electrical discharges in the ash plumes of some erupting volcanoes."
+    },
+    {
+      "kind": "note",
+      "text": "It forms when ash particles collide and exchange electric charge, separating positive and negative charges within the plume."
+    },
+    {
+      "kind": "note",
+      "text": "It was widely photographed during the 2010 eruption of Eyjafjallajökull in Iceland."
+    },
+    {
+      "kind": "note",
+      "text": "Volcanologist Mirela Sato has produced small sparks of it in a laboratory by firing ash out of a pressurized tank."
+    },
+    {
+      "kind": "note",
+      "text": "Ash plumes are dangerous to aircraft but can be hard to see at night or under cloud cover."
+    },
+    {
+      "kind": "note",
+      "text": "Researchers hope that monitoring volcanic lightning could help them detect such hidden plumes."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to introduce volcanic lightning to an audience unfamiliar with it and explain why researchers want to monitor it. Which choice most effectively uses relevant information from the notes to accomplish these goals?",
+  "choices": {
+    "A": "Volcanic lightning, like that widely photographed during Iceland's 2010 Eyjafjallajökull eruption, could help researchers detect ash plumes hidden by darkness or cloud.",
+    "B": "Volcanic lightning, which forms when colliding ash particles in an eruption plume exchange electric charge, could help researchers detect ash plumes hidden by darkness or cloud.",
+    "C": "Volcanic lightning, which forms when colliding ash particles in an eruption plume exchange electric charge, has been reproduced on a small scale in Sato's laboratory.",
+    "D": "Researchers hope that monitoring volcanic lightning will let them detect ash plumes, which endanger aircraft but can be hard to see at night or under cloud cover."
+  },
+  "answer": "B",
+  "explanation": "Two goals: an unfamiliar reader must learn what volcanic lightning is, and why researchers want to monitor it. B explains it (it forms when colliding ash particles in a plume exchange electric charge) and gives the reason (detecting plumes hidden by darkness or cloud).",
+  "why": {
+    "A": "The strongest trap: it gives the reason, and the famous eruption looks like an introduction. But an example of where it was photographed does not tell an unfamiliar reader what volcanic lightning is or how it forms.",
+    "C": "Introduces volcanic lightning just as B does, but follows it with Sato's experiment instead of the reason researchers want to monitor it.",
+    "D": "Explains the reason most fully (danger to aircraft, hidden plumes), but uses \"volcanic lightning\" as if the reader already knew the term; it never says what it is."
+  },
+  "glossary": {
+    "volcanic": {
+      "lemma": "volcanic",
+      "pos": "adjective",
+      "definition": "produced by a volcano",
+      "synonyms": [
+        "igneous",
+        "eruptive"
+      ],
+      "de": "vulkanisch"
+    },
+    "lightning": {
+      "lemma": "lightning",
+      "pos": "noun",
+      "definition": "a flash of light in the sky caused by electricity",
+      "synonyms": [
+        "electrical discharge",
+        "flash",
+        "bolt"
+      ],
+      "de": "der Blitz"
+    },
+    "consists": {
+      "lemma": "consist",
+      "pos": "verb",
+      "definition": "to be made of (\"consist of\")",
+      "synonyms": [
+        "is made up",
+        "is composed",
+        "comprises"
+      ],
+      "de": "bestehen (aus)"
+    },
+    "electrical": {
+      "lemma": "electrical",
+      "pos": "adjective",
+      "definition": "relating to electricity",
+      "synonyms": [
+        "electric",
+        "power-related"
+      ],
+      "de": "elektrisch"
+    },
+    "discharges": {
+      "lemma": "discharge",
+      "pos": "noun",
+      "definition": "a sudden release of electricity",
+      "synonyms": [
+        "sparks",
+        "flashes",
+        "releases"
+      ],
+      "de": "die Entladung"
+    },
+    "ash": {
+      "lemma": "ash",
+      "pos": "noun",
+      "definition": "the fine gray powder a volcano throws out",
+      "synonyms": [
+        "volcanic dust",
+        "cinders",
+        "tephra"
+      ],
+      "de": "die Asche"
+    },
+    "plumes": {
+      "lemma": "plume",
+      "pos": "noun",
+      "definition": "a long cloud of smoke or fluid that rises and spreads",
+      "synonyms": [
+        "cloud",
+        "column",
+        "billow"
+      ],
+      "de": "die Fahne, die Wolke"
+    },
+    "erupting": {
+      "lemma": "erupt",
+      "pos": "verb",
+      "definition": "(of a volcano) to throw out lava, ash and gas",
+      "synonyms": [
+        "exploding",
+        "blowing",
+        "bursting"
+      ],
+      "de": "ausbrechen"
+    },
+    "volcanoes": {
+      "lemma": "volcano",
+      "pos": "noun",
+      "definition": "a mountain with an opening through which lava, ash and gas come out",
+      "synonyms": [
+        "volcanic mountains",
+        "craters"
+      ],
+      "de": "der Vulkan"
+    },
+    "forms": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come into being",
+      "synonyms": [
+        "develops",
+        "arises",
+        "emerges"
+      ],
+      "de": "entstehen"
+    },
+    "particles": {
+      "lemma": "particle",
+      "pos": "noun",
+      "definition": "an extremely small piece of matter",
+      "synonyms": [
+        "grain",
+        "speck",
+        "fragment"
+      ],
+      "de": "das Teilchen, der Partikel"
+    },
+    "collide": {
+      "lemma": "collide",
+      "pos": "verb",
+      "definition": "to hit each other while moving",
+      "synonyms": [
+        "crash",
+        "bump",
+        "strike"
+      ],
+      "de": "zusammenstoßen"
+    },
+    "exchange": {
+      "lemma": "exchange",
+      "pos": "verb",
+      "definition": "to give and receive",
+      "synonyms": [
+        "swap",
+        "trade",
+        "pass"
+      ],
+      "de": "austauschen"
+    },
+    "electric": {
+      "lemma": "electric",
+      "pos": "adjective",
+      "definition": "caused by electricity",
+      "synonyms": [
+        "electrical",
+        "power-related"
+      ],
+      "de": "elektrisch"
+    },
+    "charge": {
+      "lemma": "charge",
+      "pos": "noun",
+      "definition": "an amount of electricity carried by something",
+      "synonyms": [
+        "electric charge",
+        "electricity"
+      ],
+      "de": "die Ladung"
+    },
+    "separating": {
+      "lemma": "separate",
+      "pos": "verb",
+      "definition": "to move things apart",
+      "synonyms": [
+        "dividing",
+        "splitting",
+        "parting"
+      ],
+      "de": "trennen"
+    },
+    "positive": {
+      "lemma": "positive",
+      "pos": "adjective",
+      "definition": "(of electric charge) of the kind carried by protons, marked +",
+      "synonyms": [
+        "plus",
+        "+"
+      ],
+      "de": "positiv"
+    },
+    "negative": {
+      "lemma": "negative",
+      "pos": "adjective",
+      "definition": "(of electric charge) of the kind carried by electrons, marked −",
+      "synonyms": [
+        "minus",
+        "−"
+      ],
+      "de": "negativ"
+    },
+    "charges": {
+      "lemma": "charge",
+      "pos": "noun",
+      "definition": "an amount of electricity carried by something",
+      "synonyms": [
+        "electric charges",
+        "electricity"
+      ],
+      "de": "die Ladung"
+    },
+    "plume": {
+      "lemma": "plume",
+      "pos": "noun",
+      "definition": "a tall cloud of smoke or ash rising into the air",
+      "synonyms": [
+        "column",
+        "cloud"
+      ],
+      "de": "die Wolke, die Säule"
+    },
+    "widely": {
+      "lemma": "widely",
+      "pos": "adverb",
+      "definition": "by many people; over a large area",
+      "synonyms": [
+        "broadly",
+        "extensively",
+        "commonly"
+      ],
+      "de": "weithin, vielfach"
+    },
+    "photographed": {
+      "lemma": "photograph",
+      "pos": "verb",
+      "definition": "to take a photograph of something",
+      "synonyms": [
+        "shoot",
+        "capture",
+        "take pictures of"
+      ],
+      "de": "fotografieren"
+    },
+    "eruption": {
+      "lemma": "eruption",
+      "pos": "noun",
+      "definition": "an event in which a volcano throws out lava, ash and gas",
+      "synonyms": [
+        "outburst",
+        "explosion",
+        "blast"
+      ],
+      "de": "der Ausbruch"
+    },
+    "eyjafjallajökull": {
+      "lemma": "Eyjafjallajökull",
+      "pos": "proper noun",
+      "definition": "a volcano under a glacier in southern Iceland",
+      "synonyms": [],
+      "de": "Eyjafjallajökull"
+    },
+    "iceland": {
+      "lemma": "Iceland",
+      "pos": "proper noun",
+      "definition": "an island country in the North Atlantic",
+      "synonyms": [],
+      "de": "Iceland"
+    },
+    "volcanologist": {
+      "lemma": "volcanologist",
+      "pos": "noun",
+      "definition": "a scientist who studies volcanoes",
+      "synonyms": [
+        "volcano scientist",
+        "vulcanologist",
+        "geologist"
+      ],
+      "de": "der Vulkanologe"
+    },
+    "mirela": {
+      "lemma": "Mirela",
+      "pos": "proper noun",
+      "definition": "first name of Mirela Sato, a volcanologist mentioned in the text",
+      "synonyms": [],
+      "de": "Mirela"
+    },
+    "sato": {
+      "lemma": "Sato",
+      "pos": "proper noun",
+      "definition": "family name of the volcanologist Mirela Sato",
+      "synonyms": [],
+      "de": "Sato"
+    },
+    "produced": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to cause or bring about",
+      "synonyms": [
+        "caused",
+        "created",
+        "generated"
+      ],
+      "de": "hervorrufen, erzeugen"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "modest"
+      ],
+      "de": "klein"
+    },
+    "sparks": {
+      "lemma": "spark",
+      "pos": "noun",
+      "definition": "a tiny flash of light caused by electricity",
+      "synonyms": [
+        "flashes",
+        "flickers",
+        "discharges"
+      ],
+      "de": "der Funke"
+    },
+    "laboratory": {
+      "lemma": "laboratory",
+      "pos": "noun",
+      "definition": "a room or building for scientific experiments",
+      "synonyms": [
+        "lab",
+        "research facility"
+      ],
+      "de": "das Labor"
+    },
+    "firing": {
+      "lemma": "fire",
+      "pos": "verb",
+      "definition": "to shoot something out with force",
+      "synonyms": [
+        "shooting",
+        "blasting",
+        "launching"
+      ],
+      "de": "schießen, herausschleudern"
+    },
+    "pressurized": {
+      "lemma": "pressurized",
+      "pos": "adjective",
+      "definition": "holding gas at high pressure",
+      "synonyms": [
+        "compressed",
+        "pressure-filled"
+      ],
+      "de": "unter Druck stehend"
+    },
+    "tank": {
+      "lemma": "tank",
+      "pos": "noun",
+      "definition": "a large container for gas or liquid",
+      "synonyms": [
+        "container",
+        "vessel",
+        "cylinder"
+      ],
+      "de": "der Tank, der Behälter"
+    },
+    "dangerous": {
+      "lemma": "dangerous",
+      "pos": "adjective",
+      "definition": "able to cause harm",
+      "synonyms": [
+        "hazardous",
+        "risky",
+        "perilous"
+      ],
+      "de": "gefährlich"
+    },
+    "aircraft": {
+      "lemma": "aircraft",
+      "pos": "noun",
+      "definition": "airplanes and other flying vehicles",
+      "synonyms": [
+        "planes",
+        "airplanes",
+        "jets"
+      ],
+      "de": "das Flugzeug, die Luftfahrzeuge"
+    },
+    "hard": {
+      "lemma": "hard",
+      "pos": "adjective",
+      "definition": "difficult",
+      "synonyms": [
+        "difficult",
+        "tough",
+        "tricky"
+      ],
+      "de": "schwer, schwierig"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "definition": "to notice with the eyes",
+      "synonyms": [
+        "notice",
+        "spot",
+        "view"
+      ],
+      "de": "sehen"
+    },
+    "night": {
+      "lemma": "night",
+      "pos": "noun",
+      "definition": "the time of darkness between evening and morning",
+      "synonyms": [
+        "nighttime",
+        "darkness"
+      ],
+      "de": "die Nacht"
+    },
+    "cloud": {
+      "lemma": "cloud",
+      "pos": "noun",
+      "definition": "a white or gray mass of water drops in the sky",
+      "synonyms": [
+        "overcast",
+        "mist",
+        "haze"
+      ],
+      "de": "die Wolke"
+    },
+    "cover": {
+      "lemma": "cover",
+      "pos": "noun",
+      "definition": "a layer that hides something (\"cloud cover\" = clouds covering the sky)",
+      "synonyms": [
+        "blanket",
+        "layer",
+        "veil"
+      ],
+      "de": "die Decke (Wolkendecke)"
+    },
+    "researchers": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies something carefully to find out new facts",
+      "synonyms": [
+        "scientist",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Forscher, die Forscherin"
+    },
+    "hope": {
+      "lemma": "hope",
+      "pos": "verb",
+      "definition": "to want something to happen and think it possible",
+      "synonyms": [
+        "wish",
+        "expect",
+        "anticipate"
+      ],
+      "de": "hoffen"
+    },
+    "monitoring": {
+      "lemma": "monitor",
+      "pos": "verb",
+      "definition": "to watch something closely over time",
+      "synonyms": [
+        "tracking",
+        "observing",
+        "watching"
+      ],
+      "de": "überwachen, beobachten"
+    },
+    "help": {
+      "lemma": "help",
+      "pos": "verb",
+      "definition": "to make something easier or better",
+      "synonyms": [
+        "aid",
+        "assist",
+        "benefit"
+      ],
+      "de": "helfen"
+    },
+    "detect": {
+      "lemma": "detect",
+      "pos": "verb",
+      "definition": "to notice or sense something that is not obvious",
+      "synonyms": [
+        "sense",
+        "notice",
+        "perceive",
+        "discover"
+      ],
+      "de": "erkennen, wahrnehmen"
+    },
+    "hidden": {
+      "lemma": "hidden",
+      "pos": "adjective",
+      "definition": "not able to be seen",
+      "synonyms": [
+        "concealed",
+        "obscured",
+        "invisible"
+      ],
+      "de": "verborgen"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "written down",
+        "made",
+        "jotted down"
+      ],
+      "de": "(Notizen) machen, anfertigen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short piece of writing that helps you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "introduce": {
+      "lemma": "introduce",
+      "pos": "verb",
+      "definition": "to present something to people for the first time",
+      "synonyms": [
+        "present",
+        "acquaint",
+        "bring in"
+      ],
+      "de": "vorstellen, einführen"
+    },
+    "audience": {
+      "lemma": "audience",
+      "pos": "noun",
+      "definition": "the people who read or listen to something",
+      "synonyms": [
+        "readers",
+        "listeners",
+        "public"
+      ],
+      "de": "das Publikum, die Leserschaft"
+    },
+    "unfamiliar": {
+      "lemma": "unfamiliar",
+      "pos": "adjective",
+      "definition": "not knowing about something",
+      "synonyms": [
+        "unacquainted",
+        "new to",
+        "unaware of"
+      ],
+      "de": "nicht vertraut, unbekannt"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give the reason for something",
+      "synonyms": [
+        "account for",
+        "clarify",
+        "make clear"
+      ],
+      "de": "erklären"
+    },
+    "want": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do something",
+      "synonyms": [
+        "wish",
+        "desire",
+        "aim"
+      ],
+      "de": "wollen"
+    },
+    "monitor": {
+      "lemma": "monitor",
+      "pos": "verb",
+      "definition": "to watch something closely over time",
+      "synonyms": [
+        "track",
+        "observe",
+        "watch"
+      ],
+      "de": "überwachen, beobachten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goals": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aims",
+        "objectives",
+        "purposes"
+      ],
+      "de": "das Ziel"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "definition": "similar to",
+      "synonyms": [
+        "similar to",
+        "resembling",
+        "akin to"
+      ],
+      "de": "ähnlich, wie"
+    },
+    "darkness": {
+      "lemma": "darkness",
+      "pos": "noun",
+      "definition": "the state of having no light",
+      "synonyms": [
+        "dark",
+        "night",
+        "gloom"
+      ],
+      "de": "die Dunkelheit"
+    },
+    "colliding": {
+      "lemma": "collide",
+      "pos": "verb",
+      "definition": "to hit each other while moving",
+      "synonyms": [
+        "crashing",
+        "bumping",
+        "striking"
+      ],
+      "de": "zusammenstoßen"
+    },
+    "reproduced": {
+      "lemma": "reproduce",
+      "pos": "verb",
+      "definition": "to make something again so that it is the same as before",
+      "synonyms": [
+        "re-create",
+        "copy",
+        "duplicate"
+      ],
+      "de": "wiedergeben, nachbilden"
+    },
+    "scale": {
+      "lemma": "scale",
+      "pos": "noun",
+      "definition": "size or level (\"on a small scale\")",
+      "synonyms": [
+        "size",
+        "extent",
+        "level"
+      ],
+      "de": "der Maßstab"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "definition": "to allow",
+      "synonyms": [
+        "allow",
+        "permit"
+      ],
+      "de": "lassen"
+    },
+    "endanger": {
+      "lemma": "endanger",
+      "pos": "verb",
+      "definition": "to put in danger",
+      "synonyms": [
+        "threaten",
+        "imperil",
+        "put at risk"
+      ],
+      "de": "gefährden"
+    }
+  }
+}

@@ -1,0 +1,1092 @@
+{
+  "id": "q-warden-vellum",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "blocks": [
+    {
+      "text": "The following text is from Anthony Trollope's 1855 novel The Warden. Mr Harding is a clergyman in charge of the music at Barchester Cathedral; his daughter is married to Archdeacon Grantly.\n\nWe must mention one other peculiarity of Mr Harding. As we have before stated, he has an income of eight hundred a year, and has no family but his one daughter; and yet he is never quite at ease in money matters. [[The vellum and gilding of \"Harding's Church Music\" cost more than any one knows, except the author, the publisher, and the Rev. Theophilus Grantly, who allows none of his father-in-law's extravagances to escape him.]] Then he is generous to his daughter, for whose service he keeps a small carriage and pair of ponies. … No doubt with such an income Mr Harding should be above the world, as the saying is; but, at any rate, he is not above Archdeacon Theophilus Grantly, for he is always more or less in debt to his son-in-law, who has, to a certain extent, assumed the arrangement of the precentor's pecuniary affairs."
+    }
+  ],
+  "question": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+  "choices": {
+    "A": "It identifies one reason for Harding's financial unease and introduces the relative to whom, as the text later reveals, that unease has left him beholden.",
+    "B": "It suggests that Harding's money troubles result largely from the archdeacon's close supervision of what he spends on his publication.",
+    "C": "It reveals that Harding's spending extends beyond his own interests to the comfort of the members of his household.",
+    "D": "It shifts the focus from Harding's finances to his son-in-law's character, which becomes the main concern of the rest of the text."
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "The sentence before it says Harding is \"never quite at ease in money matters\"; the underlined sentence gives the first cause (the costly vellum and gilding of his book). It also brings in Grantly, who notices every extravagance. That detail pays off in the last sentence: Harding is \"always more or less in debt to his son-in-law,\" who now manages his money. So the sentence does two jobs, and seeing the second one requires reading to the end.",
+  "why": {
+    "B": "Reverses cause and effect. Grantly watches the spending and later manages Harding's affairs because Harding is in debt; nothing says his supervision causes the troubles.",
+    "C": "True of the next sentence (the carriage and ponies for his daughter), not of the underlined one, which is about the cost of his own book.",
+    "D": "Grantly's watchfulness is mentioned in a clause, but the text returns at once to Harding's generosity and ends on Harding's debts; Grantly's character is never its main concern."
+  },
+  "glossary": {
+    "following": {
+      "lemma": "following",
+      "pos": "adjective",
+      "definition": "coming next in time",
+      "synonyms": [
+        "next",
+        "subsequent",
+        "succeeding"
+      ],
+      "de": "folgend, nachfolgend"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "anthony": {
+      "lemma": "Anthony",
+      "pos": "proper noun",
+      "definition": "first name of Anthony Trollope",
+      "synonyms": [],
+      "de": "Anthony (Vorname)"
+    },
+    "trollope": {
+      "lemma": "Trollope",
+      "pos": "proper noun",
+      "definition": "Anthony Trollope (1815–1882), English novelist",
+      "synonyms": [],
+      "de": "Trollope (englischer Romanautor)"
+    },
+    "novel": {
+      "lemma": "novel",
+      "pos": "noun",
+      "definition": "a long written story about imaginary people and events",
+      "synonyms": [
+        "fiction",
+        "story",
+        "narrative"
+      ],
+      "de": "der Roman"
+    },
+    "warden": {
+      "lemma": "Warden",
+      "pos": "proper noun",
+      "definition": "part of the title The Warden, a novel by Trollope",
+      "synonyms": [],
+      "de": "„Der Hospitalvorsteher“ (Romantitel)"
+    },
+    "mr": {
+      "lemma": "Mr",
+      "pos": "abbreviation",
+      "definition": "Mister, a title before a man's name",
+      "synonyms": [
+        "Mister"
+      ],
+      "de": "Herr"
+    },
+    "harding": {
+      "lemma": "Harding",
+      "pos": "proper noun",
+      "definition": "Septimus Harding, the clergyman at the center of the novel",
+      "synonyms": [],
+      "de": "Harding (Romanfigur)"
+    },
+    "clergyman": {
+      "lemma": "clergyman",
+      "pos": "noun",
+      "definition": "a priest or minister of a church",
+      "synonyms": [
+        "priest",
+        "minister",
+        "cleric"
+      ],
+      "de": "der Geistliche"
+    },
+    "charge": {
+      "lemma": "charge",
+      "pos": "noun",
+      "definition": "responsibility for something (in charge of = responsible for)",
+      "synonyms": [
+        "responsibility",
+        "care",
+        "control"
+      ],
+      "de": "die Verantwortung (in charge of = zuständig für)"
+    },
+    "music": {
+      "lemma": "music",
+      "pos": "noun",
+      "definition": "sounds arranged in a pleasing way",
+      "synonyms": [
+        "melody",
+        "tunes",
+        "harmony"
+      ],
+      "de": "die Musik"
+    },
+    "barchester": {
+      "lemma": "Barchester",
+      "pos": "proper noun",
+      "definition": "the invented English cathedral town where the novel is set",
+      "synonyms": [],
+      "de": "Barchester (erfundene Stadt)"
+    },
+    "cathedral": {
+      "lemma": "cathedral",
+      "pos": "noun",
+      "definition": "the main church of a district led by a bishop",
+      "synonyms": [
+        "minster",
+        "church",
+        "basilica"
+      ],
+      "de": "die Kathedrale, der Dom"
+    },
+    "daughter": {
+      "lemma": "daughter",
+      "pos": "noun",
+      "definition": "a female child of a parent",
+      "synonyms": [
+        "female child",
+        "offspring"
+      ],
+      "de": "die Tochter"
+    },
+    "married": {
+      "lemma": "married",
+      "pos": "adjective",
+      "definition": "joined to someone as husband or wife (married to)",
+      "synonyms": [
+        "wed",
+        "wedded"
+      ],
+      "de": "verheiratet"
+    },
+    "archdeacon": {
+      "lemma": "archdeacon",
+      "pos": "noun",
+      "definition": "a senior clergyman who assists a bishop",
+      "synonyms": [
+        "church official",
+        "cleric",
+        "dignitary"
+      ],
+      "de": "der Erzdiakon"
+    },
+    "grantly": {
+      "lemma": "Grantly",
+      "pos": "proper noun",
+      "definition": "Theophilus Grantly, the archdeacon married to Harding's daughter",
+      "synonyms": [],
+      "de": "Grantly (Romanfigur)"
+    },
+    "mention": {
+      "lemma": "mention",
+      "pos": "verb",
+      "definition": "to speak or write about something briefly",
+      "synonyms": [
+        "note",
+        "refer to",
+        "cite"
+      ],
+      "de": "erwähnen"
+    },
+    "peculiarity": {
+      "lemma": "peculiarity",
+      "pos": "noun",
+      "definition": "an odd or unusual trait",
+      "synonyms": [
+        "quirk",
+        "oddity",
+        "idiosyncrasy"
+      ],
+      "de": "die Eigenheit, die Eigentümlichkeit"
+    },
+    "stated": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to say clearly",
+      "synonyms": [
+        "say",
+        "declare",
+        "mention"
+      ],
+      "de": "feststellen, angeben"
+    },
+    "income": {
+      "lemma": "income",
+      "pos": "noun",
+      "definition": "the money that a person or group receives",
+      "synonyms": [
+        "earnings",
+        "revenue",
+        "money"
+      ],
+      "de": "das Einkommen"
+    },
+    "hundred": {
+      "lemma": "hundred",
+      "pos": "number",
+      "definition": "the number 100",
+      "synonyms": [
+        "one hundred",
+        "century"
+      ],
+      "de": "hundert"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "family": {
+      "lemma": "family",
+      "pos": "noun",
+      "definition": "a group of people related by birth or marriage",
+      "synonyms": [
+        "kin",
+        "clan",
+        "household"
+      ],
+      "de": "die Familie"
+    },
+    "ease": {
+      "lemma": "ease",
+      "pos": "noun",
+      "definition": "freedom from worry (at ease = relaxed)",
+      "synonyms": [
+        "comfort",
+        "calm",
+        "peace"
+      ],
+      "de": "die Ruhe (at ease = unbesorgt)"
+    },
+    "money": {
+      "lemma": "money",
+      "pos": "noun",
+      "definition": "coins, notes or funds used to buy things",
+      "synonyms": [
+        "cash",
+        "funds",
+        "finances"
+      ],
+      "de": "das Geld"
+    },
+    "matters": {
+      "lemma": "matter",
+      "pos": "noun",
+      "definition": "a subject or situation (money matters = finances)",
+      "synonyms": [
+        "affairs",
+        "business",
+        "questions"
+      ],
+      "de": "die Angelegenheit"
+    },
+    "vellum": {
+      "lemma": "vellum",
+      "pos": "noun",
+      "definition": "fine parchment made from calfskin, used for luxurious books",
+      "synonyms": [
+        "parchment",
+        "calfskin"
+      ],
+      "de": "das Pergament, das Velin"
+    },
+    "gilding": {
+      "lemma": "gilding",
+      "pos": "noun",
+      "definition": "a thin layer of gold applied as decoration",
+      "synonyms": [
+        "gilt",
+        "gold leaf"
+      ],
+      "de": "die Vergoldung"
+    },
+    "church": {
+      "lemma": "church",
+      "pos": "noun",
+      "definition": "a building or organization for Christian worship",
+      "synonyms": [
+        "chapel",
+        "house of worship"
+      ],
+      "de": "die Kirche"
+    },
+    "cost": {
+      "lemma": "cost",
+      "pos": "noun",
+      "definition": "the amount of money needed to do something",
+      "synonyms": [
+        "price",
+        "expense",
+        "charge"
+      ],
+      "de": "die Kosten"
+    },
+    "knows": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "to be aware of something",
+      "synonyms": [
+        "is aware",
+        "realizes",
+        "understands"
+      ],
+      "de": "wissen"
+    },
+    "except": {
+      "lemma": "except",
+      "pos": "preposition",
+      "definition": "but not; apart from",
+      "synonyms": [
+        "besides",
+        "apart from",
+        "save"
+      ],
+      "de": "außer"
+    },
+    "author": {
+      "lemma": "author",
+      "pos": "noun",
+      "definition": "the person who wrote a book",
+      "synonyms": [
+        "writer",
+        "novelist",
+        "creator"
+      ],
+      "de": "der Autor, der Verfasser"
+    },
+    "publisher": {
+      "lemma": "publisher",
+      "pos": "noun",
+      "definition": "a company or person that prints and sells books",
+      "synonyms": [
+        "press",
+        "publishing house",
+        "printer"
+      ],
+      "de": "der Verlag, der Verleger"
+    },
+    "rev": {
+      "lemma": "Rev",
+      "pos": "abbreviation",
+      "definition": "Reverend, a title for a clergyman",
+      "synonyms": [
+        "Reverend"
+      ],
+      "de": "Hochwürden (Abk.)"
+    },
+    "theophilus": {
+      "lemma": "Theophilus",
+      "pos": "proper noun",
+      "definition": "first name of Archdeacon Grantly",
+      "synonyms": [],
+      "de": "Theophilus (Vorname)"
+    },
+    "allows": {
+      "lemma": "allow",
+      "pos": "verb",
+      "definition": "to let something happen",
+      "synonyms": [
+        "lets",
+        "permits",
+        "enables"
+      ],
+      "de": "zulassen, erlauben"
+    },
+    "none": {
+      "lemma": "none",
+      "pos": "pronoun",
+      "definition": "not any",
+      "synonyms": [
+        "nothing",
+        "not any",
+        "zero"
+      ],
+      "de": "keiner, nichts"
+    },
+    "father-in-law": {
+      "lemma": "father-in-law",
+      "pos": "noun",
+      "definition": "the father of one's husband or wife",
+      "synonyms": [
+        "in-law",
+        "spouse's father"
+      ],
+      "de": "der Schwiegervater"
+    },
+    "extravagances": {
+      "lemma": "extravagance",
+      "pos": "noun",
+      "definition": "a costly purchase or habit that is not really needed",
+      "synonyms": [
+        "indulgence",
+        "luxury",
+        "excess"
+      ],
+      "de": "die Verschwendung, der Luxus"
+    },
+    "escape": {
+      "lemma": "escape",
+      "pos": "verb",
+      "definition": "to go unnoticed by someone",
+      "synonyms": [
+        "elude",
+        "slip past",
+        "evade"
+      ],
+      "de": "entgehen"
+    },
+    "generous": {
+      "lemma": "generous",
+      "pos": "adjective",
+      "definition": "glad to give money or gifts",
+      "synonyms": [
+        "giving",
+        "liberal",
+        "open-handed"
+      ],
+      "de": "großzügig"
+    },
+    "service": {
+      "lemma": "service",
+      "pos": "noun",
+      "definition": "use or benefit (for whose service = for her use)",
+      "synonyms": [
+        "use",
+        "benefit",
+        "convenience"
+      ],
+      "de": "der Dienst, die Nutzung"
+    },
+    "keeps": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to continue to have",
+      "synonyms": [
+        "retains",
+        "preserves",
+        "holds"
+      ],
+      "de": "behalten"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "modest"
+      ],
+      "de": "klein"
+    },
+    "carriage": {
+      "lemma": "carriage",
+      "pos": "noun",
+      "definition": "a vehicle with wheels pulled by horses",
+      "synonyms": [
+        "coach",
+        "wagon",
+        "buggy"
+      ],
+      "de": "die Kutsche"
+    },
+    "pair": {
+      "lemma": "pair",
+      "pos": "noun",
+      "definition": "two matching animals, here two horses that pull a carriage together",
+      "synonyms": [
+        "team",
+        "couple",
+        "brace"
+      ],
+      "de": "das Paar, das Gespann"
+    },
+    "ponies": {
+      "lemma": "pony",
+      "pos": "noun",
+      "definition": "a small horse",
+      "synonyms": [
+        "small horse",
+        "cob"
+      ],
+      "de": "das Pony"
+    },
+    "doubt": {
+      "lemma": "doubt",
+      "pos": "noun",
+      "definition": "uncertainty (no doubt = certainly)",
+      "synonyms": [
+        "question",
+        "uncertainty"
+      ],
+      "de": "der Zweifel (no doubt = zweifellos)"
+    },
+    "world": {
+      "lemma": "world",
+      "pos": "noun",
+      "definition": "everyday worldly cares (above the world = free of money worries)",
+      "synonyms": [
+        "worldly cares",
+        "daily life"
+      ],
+      "de": "die Welt"
+    },
+    "saying": {
+      "lemma": "saying",
+      "pos": "noun",
+      "definition": "a well-known phrase (as the saying is = as people say)",
+      "synonyms": [
+        "proverb",
+        "expression",
+        "adage"
+      ],
+      "de": "die Redensart"
+    },
+    "rate": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "used in \"at any rate\" = in any case, anyway",
+      "synonyms": [
+        "case",
+        "event"
+      ],
+      "de": "at any rate = jedenfalls"
+    },
+    "debt": {
+      "lemma": "debt",
+      "pos": "noun",
+      "definition": "money that someone owes (in debt = owing money)",
+      "synonyms": [
+        "liability",
+        "arrears",
+        "dues"
+      ],
+      "de": "die Schulden"
+    },
+    "son-in-law": {
+      "lemma": "son-in-law",
+      "pos": "noun",
+      "definition": "the husband of one's daughter",
+      "synonyms": [
+        "in-law",
+        "daughter's husband"
+      ],
+      "de": "der Schwiegersohn"
+    },
+    "certain": {
+      "lemma": "certain",
+      "pos": "determiner",
+      "definition": "particular, specific (but not named)",
+      "synonyms": [
+        "particular",
+        "specific",
+        "some"
+      ],
+      "de": "bestimmte"
+    },
+    "extent": {
+      "lemma": "extent",
+      "pos": "noun",
+      "definition": "the degree to which something happens (\"the extent to which\")",
+      "synonyms": [
+        "degree",
+        "scope",
+        "measure"
+      ],
+      "de": "das Ausmaß, der Umfang"
+    },
+    "assumed": {
+      "lemma": "assume",
+      "pos": "verb",
+      "definition": "to take on a task or responsibility",
+      "synonyms": [
+        "take over",
+        "take on",
+        "undertake"
+      ],
+      "de": "übernehmen"
+    },
+    "arrangement": {
+      "lemma": "arrangement",
+      "pos": "noun",
+      "definition": "the organizing or managing of something",
+      "synonyms": [
+        "management",
+        "handling",
+        "organization"
+      ],
+      "de": "die Regelung, die Verwaltung"
+    },
+    "precentor": {
+      "lemma": "precentor",
+      "pos": "noun",
+      "definition": "the clergyman in charge of music in a cathedral",
+      "synonyms": [
+        "choirmaster",
+        "music director",
+        "cantor"
+      ],
+      "de": "der Präzentor, der Kantor"
+    },
+    "pecuniary": {
+      "lemma": "pecuniary",
+      "pos": "adjective",
+      "definition": "relating to money",
+      "synonyms": [
+        "financial",
+        "monetary",
+        "fiscal"
+      ],
+      "de": "finanziell, Geld-"
+    },
+    "affairs": {
+      "lemma": "affair",
+      "pos": "noun",
+      "definition": "a person's business or money matters",
+      "synonyms": [
+        "matters",
+        "business",
+        "finances"
+      ],
+      "de": "die Angelegenheiten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "describes": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "depict",
+        "characterize"
+      ],
+      "de": "beschreiben"
+    },
+    "function": {
+      "lemma": "function",
+      "pos": "noun",
+      "definition": "the purpose or role something has",
+      "synonyms": [
+        "role",
+        "purpose",
+        "job"
+      ],
+      "de": "die Funktion"
+    },
+    "underlined": {
+      "lemma": "underlined",
+      "pos": "adjective",
+      "definition": "with a line drawn under it",
+      "synonyms": [
+        "underscored",
+        "marked",
+        "highlighted"
+      ],
+      "de": "unterstrichen"
+    },
+    "sentence": {
+      "lemma": "sentence",
+      "pos": "noun",
+      "definition": "a group of words that expresses a complete thought",
+      "synonyms": [
+        "statement",
+        "clause",
+        "line"
+      ],
+      "de": "der Satz"
+    },
+    "whole": {
+      "lemma": "whole",
+      "pos": "noun",
+      "definition": "the complete thing; 'as a whole' means considered all together",
+      "synonyms": [
+        "entirety",
+        "totality",
+        "entire thing"
+      ],
+      "de": "das Ganze"
+    },
+    "identifies": {
+      "lemma": "identify",
+      "pos": "verb",
+      "definition": "to name or recognize something as a particular thing",
+      "synonyms": [
+        "name",
+        "recognize",
+        "pinpoint"
+      ],
+      "de": "identifizieren, benennen"
+    },
+    "reason": {
+      "lemma": "reason",
+      "pos": "noun",
+      "definition": "a cause that explains why something happened",
+      "synonyms": [
+        "cause",
+        "explanation",
+        "basis"
+      ],
+      "de": "der Grund"
+    },
+    "financial": {
+      "lemma": "financial",
+      "pos": "adjective",
+      "definition": "relating to money and how it is managed",
+      "synonyms": [
+        "monetary",
+        "economic",
+        "fiscal"
+      ],
+      "de": "finanziell, Finanz-"
+    },
+    "unease": {
+      "lemma": "unease",
+      "pos": "noun",
+      "definition": "a feeling of worry or discomfort",
+      "synonyms": [
+        "worry",
+        "anxiety",
+        "disquiet"
+      ],
+      "de": "das Unbehagen"
+    },
+    "introduces": {
+      "lemma": "introduce",
+      "pos": "verb",
+      "definition": "to bring something up for the first time",
+      "synonyms": [
+        "present",
+        "bring in",
+        "raise"
+      ],
+      "de": "einführen, vorbringen"
+    },
+    "relative": {
+      "lemma": "relative",
+      "pos": "noun",
+      "definition": "a member of one's family",
+      "synonyms": [
+        "relation",
+        "kinsman",
+        "family member"
+      ],
+      "de": "der/die Verwandte"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "at a later point",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "further on"
+      ],
+      "de": "später"
+    },
+    "reveals": {
+      "lemma": "reveal",
+      "pos": "verb",
+      "definition": "to make something known that was hidden",
+      "synonyms": [
+        "shows",
+        "discloses",
+        "uncovers"
+      ],
+      "de": "enthüllen, offenbaren"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to cause someone to end up in a certain state",
+      "synonyms": [
+        "render",
+        "make"
+      ],
+      "de": "lassen, zurücklassen"
+    },
+    "beholden": {
+      "lemma": "beholden",
+      "pos": "adjective",
+      "definition": "owing something to someone, and so under their influence",
+      "synonyms": [
+        "indebted",
+        "obligated",
+        "bound"
+      ],
+      "de": "verpflichtet, zu Dank verpflichtet"
+    },
+    "suggests": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to indicate that something is probably true",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "troubles": {
+      "lemma": "trouble",
+      "pos": "noun",
+      "definition": "a problem or difficulty",
+      "synonyms": [
+        "problems",
+        "difficulties",
+        "worries"
+      ],
+      "de": "die Schwierigkeiten"
+    },
+    "result": {
+      "lemma": "result",
+      "pos": "verb",
+      "definition": "to happen because of something (result from)",
+      "synonyms": [
+        "stem",
+        "arise",
+        "follow"
+      ],
+      "de": "sich ergeben (result from = herrühren von)"
+    },
+    "largely": {
+      "lemma": "largely",
+      "pos": "adverb",
+      "definition": "mostly; to a great extent",
+      "synonyms": [
+        "mostly",
+        "mainly",
+        "for the most part"
+      ],
+      "de": "weitgehend, größtenteils"
+    },
+    "close": {
+      "lemma": "close",
+      "pos": "adjective",
+      "definition": "careful and thorough",
+      "synonyms": [
+        "careful",
+        "strict",
+        "attentive"
+      ],
+      "de": "genau, streng"
+    },
+    "supervision": {
+      "lemma": "supervision",
+      "pos": "noun",
+      "definition": "watching over what someone does",
+      "synonyms": [
+        "oversight",
+        "monitoring",
+        "control"
+      ],
+      "de": "die Aufsicht"
+    },
+    "spends": {
+      "lemma": "spend",
+      "pos": "verb",
+      "definition": "to pay out money",
+      "synonyms": [
+        "pays out",
+        "lays out",
+        "expends"
+      ],
+      "de": "ausgeben"
+    },
+    "publication": {
+      "lemma": "publication",
+      "pos": "noun",
+      "definition": "a book or other printed work",
+      "synonyms": [
+        "book",
+        "work",
+        "volume"
+      ],
+      "de": "die Veröffentlichung"
+    },
+    "spending": {
+      "lemma": "spending",
+      "pos": "noun",
+      "definition": "the money that someone spends",
+      "synonyms": [
+        "expenditure",
+        "outlay",
+        "consumption"
+      ],
+      "de": "die Ausgaben"
+    },
+    "extends": {
+      "lemma": "extend",
+      "pos": "verb",
+      "definition": "to reach or include more",
+      "synonyms": [
+        "reach",
+        "stretch",
+        "spread"
+      ],
+      "de": "sich erstrecken"
+    },
+    "interests": {
+      "lemma": "interest",
+      "pos": "noun",
+      "definition": "the things a person cares about or enjoys",
+      "synonyms": [
+        "pursuits",
+        "concerns",
+        "passions"
+      ],
+      "de": "das Interesse"
+    },
+    "comfort": {
+      "lemma": "comfort",
+      "pos": "noun",
+      "definition": "a pleasant, easy state free of hardship",
+      "synonyms": [
+        "ease",
+        "convenience",
+        "well-being"
+      ],
+      "de": "der Komfort, die Bequemlichkeit"
+    },
+    "members": {
+      "lemma": "member",
+      "pos": "noun",
+      "definition": "a person who belongs to a group",
+      "synonyms": [
+        "insider",
+        "fellow",
+        "associate"
+      ],
+      "de": "das Mitglied"
+    },
+    "household": {
+      "lemma": "household",
+      "pos": "noun",
+      "definition": "the people who live together in one home",
+      "synonyms": [
+        "family",
+        "home",
+        "family circle"
+      ],
+      "de": "der Haushalt"
+    },
+    "shifts": {
+      "lemma": "shift",
+      "pos": "verb",
+      "definition": "to move or change",
+      "synonyms": [
+        "moves",
+        "switches",
+        "turns"
+      ],
+      "de": "verlagern"
+    },
+    "focus": {
+      "lemma": "focus",
+      "pos": "noun",
+      "definition": "the center of attention",
+      "synonyms": [
+        "attention",
+        "emphasis",
+        "center"
+      ],
+      "de": "der Fokus, der Schwerpunkt"
+    },
+    "finances": {
+      "lemma": "finances",
+      "pos": "noun",
+      "definition": "a person's money and how it is managed",
+      "synonyms": [
+        "funds",
+        "money",
+        "accounts"
+      ],
+      "de": "die Finanzen"
+    },
+    "character": {
+      "lemma": "character",
+      "pos": "noun",
+      "definition": "a person's nature and qualities",
+      "synonyms": [
+        "personality",
+        "nature",
+        "temperament"
+      ],
+      "de": "der Charakter"
+    },
+    "becomes": {
+      "lemma": "become",
+      "pos": "verb",
+      "definition": "to begin to be something; to change into",
+      "synonyms": [
+        "turns into",
+        "develops into",
+        "grows into"
+      ],
+      "de": "werden"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "concern": {
+      "lemma": "concern",
+      "pos": "noun",
+      "definition": "the main subject of interest",
+      "synonyms": [
+        "subject",
+        "interest",
+        "matter"
+      ],
+      "de": "das Anliegen, das Thema"
+    },
+    "rest": {
+      "lemma": "rest",
+      "pos": "noun",
+      "definition": "the remaining part",
+      "synonyms": [
+        "remainder",
+        "balance",
+        "others"
+      ],
+      "de": "der Rest"
+    }
+  }
+}

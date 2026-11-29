@@ -1,0 +1,902 @@
+{
+  "id": "q-swirl-dark-lanes",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "blocks": [
+    {
+      "text": "Lunar swirls (pale, serpentine markings found on both the near and far sides of the Moon) occur only where the crust is locally magnetized, and most planetary scientists attribute their pallor to shielding: the magnetic field deflects the solar wind, whose charged particles otherwise darken lunar soil over millions of years. Planetary geologist Ines Okonjo does not dispute that the fields deflect the wind. In spectra of the Reiner Gamma swirl, however, she found that the dark lanes winding between its bright loops are darker than ordinary soil far from any magnetic anomaly, a pattern shielding alone cannot produce, since a field that merely blocked particles would leave the unshielded lanes no darker than the open plains. Okonjo proposes that the field steers the particles it turns away from the loops onto the lanes."
+    }
+  ],
+  "question": "Which choice best states the main idea of the text?",
+  "choices": {
+    "A": "Okonjo's spectra indicate that at Reiner Gamma, shielding cannot by itself account for how much paler the swirl's loops are than ordinary lunar soil.",
+    "B": "A swirl's magnetic field, Okonjo argues, not only spares some soil from the solar wind but also leaves other soil more exposed than it would otherwise be.",
+    "C": "Lunar swirls are found on both the near and far sides of the Moon, but they occur only in places where the crust is locally magnetized.",
+    "D": "Okonjo's findings suggest that the solar wind darkens lunar soil considerably faster than most planetary scientists have assumed it does."
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "Okonjo keeps the shielding account's mechanism (she \"does not dispute that the fields deflect the wind\") but adds to it. Her evidence is about the dark lanes, which are darker than soil \"far from any magnetic anomaly\"; shielding alone would leave them only as dark as the open plains. Her proposal, in the last sentence, is that the particles kept off the loops are steered onto the lanes. Put together: the field both protects some soil and overexposes other soil. B says this in new words.",
+  "why": {
+    "A": "The strongest trap: it swaps the region. The anomaly Okonjo found is in the dark lanes, which are darker than ordinary soil; nothing in the text says the pale loops are paler than shielding predicts, and her account leaves their pallor to shielding.",
+    "C": "True but not the main idea. The text does say this in its first sentence, but it is background to Okonjo's argument, which the choice leaves out entirely.",
+    "D": "Not established. Okonjo's point is about where the particles land, not how fast they darken soil; extra darkening on the lanes comes from extra particles, not from a faster rate."
+  },
+  "glossary": {
+    "lunar": {
+      "lemma": "lunar",
+      "pos": "adjective",
+      "definition": "of the Moon",
+      "synonyms": [
+        "moon",
+        "selenic"
+      ],
+      "de": "Mond-"
+    },
+    "swirls": {
+      "lemma": "swirl",
+      "pos": "noun",
+      "definition": "a pattern of curving, twisting shapes; here, a pale marking on the Moon",
+      "synonyms": [
+        "whorl",
+        "spiral",
+        "curl"
+      ],
+      "de": "der Wirbel"
+    },
+    "pale": {
+      "lemma": "pale",
+      "pos": "adjective",
+      "definition": "light in color",
+      "synonyms": [
+        "light",
+        "bright",
+        "whitish"
+      ],
+      "de": "hell, blass"
+    },
+    "serpentine": {
+      "lemma": "serpentine",
+      "pos": "adjective",
+      "definition": "winding and curving like a snake",
+      "synonyms": [
+        "winding",
+        "snaking",
+        "sinuous"
+      ],
+      "de": "schlangenförmig, gewunden"
+    },
+    "markings": {
+      "lemma": "marking",
+      "pos": "noun",
+      "definition": "a patch of color or pattern on a surface",
+      "synonyms": [
+        "mark",
+        "pattern",
+        "patch"
+      ],
+      "de": "die Zeichnung, die Markierung"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adjective",
+      "definition": "more distant ('far side' = the side facing away from Earth); also 'far from' = at a great distance from",
+      "synonyms": [
+        "distant",
+        "remote",
+        "farther"
+      ],
+      "de": "fern, abgewandt; weit"
+    },
+    "sides": {
+      "lemma": "side",
+      "pos": "noun",
+      "definition": "the left or right of something",
+      "synonyms": [
+        "flank",
+        "edge",
+        "lateral direction"
+      ],
+      "de": "die Seite"
+    },
+    "moon": {
+      "lemma": "moon",
+      "pos": "noun",
+      "definition": "a natural body that orbits a planet",
+      "synonyms": [
+        "satellite",
+        "natural satellite"
+      ],
+      "de": "der Mond"
+    },
+    "occur": {
+      "lemma": "occur",
+      "pos": "verb",
+      "definition": "to happen",
+      "synonyms": [
+        "happen",
+        "take place",
+        "come about"
+      ],
+      "de": "geschehen, stattfinden"
+    },
+    "crust": {
+      "lemma": "crust",
+      "pos": "noun",
+      "definition": "the hard outer layer of a planet or moon",
+      "synonyms": [
+        "outer layer",
+        "shell",
+        "surface rock"
+      ],
+      "de": "die Kruste"
+    },
+    "locally": {
+      "lemma": "locally",
+      "pos": "adverb",
+      "definition": "by or in the local area",
+      "synonyms": [
+        "in the area",
+        "regionally",
+        "by the community"
+      ],
+      "de": "vor Ort, lokal"
+    },
+    "magnetized": {
+      "lemma": "magnetized",
+      "pos": "adjective",
+      "definition": "having a magnetic field of its own",
+      "synonyms": [
+        "magnetic",
+        "polarized"
+      ],
+      "de": "magnetisiert"
+    },
+    "planetary": {
+      "lemma": "planetary",
+      "pos": "adjective",
+      "definition": "having to do with planets",
+      "synonyms": [
+        "planet-related",
+        "astronomical"
+      ],
+      "de": "planetar, Planeten-"
+    },
+    "scientists": {
+      "lemma": "scientist",
+      "pos": "noun",
+      "definition": "a person who studies the natural world in a systematic way",
+      "synonyms": [
+        "researcher",
+        "investigator",
+        "expert"
+      ],
+      "de": "der Wissenschaftler, die Wissenschaftlerin"
+    },
+    "attribute": {
+      "lemma": "attribute",
+      "pos": "verb",
+      "definition": "to say that something is caused by something (\"attribute to\")",
+      "synonyms": [
+        "ascribe",
+        "credit",
+        "trace"
+      ],
+      "de": "zuschreiben, zurückführen (auf)"
+    },
+    "pallor": {
+      "lemma": "pallor",
+      "pos": "noun",
+      "definition": "paleness; a light color",
+      "synonyms": [
+        "paleness",
+        "lightness",
+        "whiteness"
+      ],
+      "de": "die Blässe, die Helligkeit"
+    },
+    "shielding": {
+      "lemma": "shield",
+      "pos": "verb",
+      "definition": "to protect from harm",
+      "synonyms": [
+        "protect",
+        "guard",
+        "screen",
+        "shelter"
+      ],
+      "de": "schützen, abschirmen"
+    },
+    "magnetic": {
+      "lemma": "magnetic",
+      "pos": "adjective",
+      "definition": "relating to the force of magnets that attracts iron and points a compass north",
+      "synonyms": [
+        "magnetized"
+      ],
+      "de": "magnetisch, Magnet-"
+    },
+    "field": {
+      "lemma": "field",
+      "pos": "noun",
+      "definition": "an area in which a physical force acts (here: Earth's magnetic field)",
+      "synonyms": [
+        "force field",
+        "zone",
+        "area"
+      ],
+      "de": "das Feld (Magnetfeld)"
+    },
+    "deflects": {
+      "lemma": "deflect",
+      "pos": "verb",
+      "definition": "to turn something aside from its path",
+      "synonyms": [
+        "diverts",
+        "turns aside",
+        "repels"
+      ],
+      "de": "ablenken"
+    },
+    "solar": {
+      "lemma": "solar",
+      "pos": "adjective",
+      "definition": "relating to the Sun",
+      "synonyms": [
+        "sun's",
+        "of the sun"
+      ],
+      "de": "Sonnen-, solar"
+    },
+    "wind": {
+      "lemma": "wind",
+      "pos": "noun",
+      "definition": "air moving across the earth",
+      "synonyms": [
+        "breeze",
+        "gust",
+        "air current"
+      ],
+      "de": "der Wind"
+    },
+    "charged": {
+      "lemma": "charged",
+      "pos": "adjective",
+      "definition": "carrying an electric charge",
+      "synonyms": [
+        "ionized",
+        "electrified"
+      ],
+      "de": "geladen"
+    },
+    "particles": {
+      "lemma": "particle",
+      "pos": "noun",
+      "definition": "an extremely small piece of matter",
+      "synonyms": [
+        "grain",
+        "speck",
+        "fragment"
+      ],
+      "de": "das Teilchen, der Partikel"
+    },
+    "otherwise": {
+      "lemma": "otherwise",
+      "pos": "adverb",
+      "definition": "in other ways or respects",
+      "synonyms": [
+        "in other respects",
+        "apart from that",
+        "else"
+      ],
+      "de": "ansonsten, im Übrigen"
+    },
+    "darken": {
+      "lemma": "darken",
+      "pos": "verb",
+      "definition": "to make something darker",
+      "synonyms": [
+        "blacken",
+        "dim",
+        "shade"
+      ],
+      "de": "verdunkeln"
+    },
+    "soil": {
+      "lemma": "soil",
+      "pos": "noun",
+      "definition": "the top layer of earth in which plants grow",
+      "synonyms": [
+        "earth",
+        "ground",
+        "dirt"
+      ],
+      "de": "der Boden, die Erde"
+    },
+    "millions": {
+      "lemma": "million",
+      "pos": "noun",
+      "definition": "the number 1,000,000 (in \"millions of\": a very large number)",
+      "synonyms": [
+        "masses",
+        "multitudes"
+      ],
+      "de": "die Million"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "geologist": {
+      "lemma": "geologist",
+      "pos": "noun",
+      "definition": "a scientist who studies rocks and the structure of the Earth",
+      "synonyms": [
+        "earth scientist",
+        "rock scientist"
+      ],
+      "de": "der Geologe, die Geologin"
+    },
+    "ines": {
+      "lemma": "Ines",
+      "pos": "proper noun",
+      "definition": "first name of Ines Okonjo, a planetary geologist in the text",
+      "synonyms": [],
+      "de": "Ines"
+    },
+    "okonjo": {
+      "lemma": "Okonjo",
+      "pos": "proper noun",
+      "definition": "surname of Ines Okonjo, a planetary geologist in the text",
+      "synonyms": [],
+      "de": "Okonjo"
+    },
+    "dispute": {
+      "lemma": "dispute",
+      "pos": "verb",
+      "definition": "to argue that something is not true",
+      "synonyms": [
+        "contest",
+        "challenge",
+        "deny"
+      ],
+      "de": "bestreiten"
+    },
+    "fields": {
+      "lemma": "field",
+      "pos": "noun",
+      "definition": "an area in which a physical force acts (here: a magnetic field)",
+      "synonyms": [
+        "force field",
+        "zone of force"
+      ],
+      "de": "das Feld"
+    },
+    "deflect": {
+      "lemma": "deflect",
+      "pos": "verb",
+      "definition": "to turn something aside from its path",
+      "synonyms": [
+        "divert",
+        "turn aside",
+        "repel"
+      ],
+      "de": "ablenken"
+    },
+    "spectra": {
+      "lemma": "spectrum",
+      "pos": "noun",
+      "definition": "measurements of how much light of each color a surface reflects",
+      "synonyms": [
+        "light readings",
+        "spectral data"
+      ],
+      "de": "das Spektrum (Pl. die Spektren)"
+    },
+    "reiner": {
+      "lemma": "Reiner",
+      "pos": "proper noun",
+      "definition": "part of the name Reiner Gamma, a swirl on the Moon's near side",
+      "synonyms": [],
+      "de": "Reiner"
+    },
+    "gamma": {
+      "lemma": "Gamma",
+      "pos": "proper noun",
+      "definition": "part of the name Reiner Gamma, a swirl on the Moon's near side",
+      "synonyms": [],
+      "de": "Gamma"
+    },
+    "swirl": {
+      "lemma": "swirl",
+      "pos": "noun",
+      "definition": "a pattern of curving, twisting shapes; here, a pale marking on the Moon",
+      "synonyms": [
+        "whorl",
+        "spiral",
+        "curl"
+      ],
+      "de": "der Wirbel"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "but; in spite of this",
+      "synonyms": [
+        "yet",
+        "nevertheless",
+        "still"
+      ],
+      "de": "jedoch"
+    },
+    "dark": {
+      "lemma": "dark",
+      "pos": "adjective",
+      "definition": "having little light or a deep, blackish color",
+      "synonyms": [
+        "dim",
+        "black",
+        "shadowy"
+      ],
+      "de": "dunkel"
+    },
+    "lanes": {
+      "lemma": "lane",
+      "pos": "noun",
+      "definition": "a narrow strip or band",
+      "synonyms": [
+        "strip",
+        "band",
+        "channel"
+      ],
+      "de": "der Streifen"
+    },
+    "winding": {
+      "lemma": "wind",
+      "pos": "verb",
+      "definition": "to follow a twisting, curving course",
+      "synonyms": [
+        "twisting",
+        "snaking",
+        "meandering"
+      ],
+      "de": "sich winden"
+    },
+    "bright": {
+      "lemma": "bright",
+      "pos": "adjective",
+      "definition": "reflecting or giving off much light",
+      "synonyms": [
+        "shining",
+        "brilliant",
+        "luminous"
+      ],
+      "de": "hell, glänzend"
+    },
+    "loops": {
+      "lemma": "loop",
+      "pos": "noun",
+      "definition": "a curved shape that bends round on itself",
+      "synonyms": [
+        "curve",
+        "coil",
+        "ring"
+      ],
+      "de": "die Schleife"
+    },
+    "darker": {
+      "lemma": "dark",
+      "pos": "adjective",
+      "definition": "having little light or a deep, blackish color",
+      "synonyms": [
+        "dimmer",
+        "blacker",
+        "duskier"
+      ],
+      "de": "dunkler"
+    },
+    "ordinary": {
+      "lemma": "ordinary",
+      "pos": "adjective",
+      "definition": "normal; with nothing special about it",
+      "synonyms": [
+        "normal",
+        "typical",
+        "regular"
+      ],
+      "de": "gewöhnlich"
+    },
+    "anomaly": {
+      "lemma": "anomaly",
+      "pos": "noun",
+      "definition": "a place where something differs from the normal; here, a spot of local magnetism",
+      "synonyms": [
+        "irregularity",
+        "abnormality",
+        "deviation"
+      ],
+      "de": "die Anomalie"
+    },
+    "pattern": {
+      "lemma": "pattern",
+      "pos": "noun",
+      "definition": "a regular way in which something happens or appears",
+      "synonyms": [
+        "trend",
+        "regularity",
+        "tendency"
+      ],
+      "de": "das Muster"
+    },
+    "alone": {
+      "lemma": "alone",
+      "pos": "adverb",
+      "definition": "only; without anything else",
+      "synonyms": [
+        "only",
+        "solely",
+        "by itself"
+      ],
+      "de": "allein"
+    },
+    "produce": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to make or create something",
+      "synonyms": [
+        "make",
+        "create",
+        "generate"
+      ],
+      "de": "erzeugen, hervorbringen"
+    },
+    "merely": {
+      "lemma": "merely",
+      "pos": "adverb",
+      "definition": "only; nothing more than",
+      "synonyms": [
+        "only",
+        "simply",
+        "just"
+      ],
+      "de": "lediglich, bloß"
+    },
+    "blocked": {
+      "lemma": "block",
+      "pos": "verb",
+      "definition": "to stop something from getting through",
+      "synonyms": [
+        "stopped",
+        "obstructed",
+        "screened"
+      ],
+      "de": "abblocken, abhalten"
+    },
+    "leave": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to let something stay where it is or as it is",
+      "synonyms": [
+        "abandon",
+        "let remain",
+        "drop"
+      ],
+      "de": "(übrig) lassen"
+    },
+    "unshielded": {
+      "lemma": "unshielded",
+      "pos": "adjective",
+      "definition": "not protected",
+      "synonyms": [
+        "unprotected",
+        "exposed",
+        "uncovered"
+      ],
+      "de": "ungeschützt"
+    },
+    "open": {
+      "lemma": "open",
+      "pos": "adjective",
+      "definition": "not enclosed or covered",
+      "synonyms": [
+        "uncovered",
+        "clear",
+        "unenclosed"
+      ],
+      "de": "offen, frei"
+    },
+    "plains": {
+      "lemma": "plain",
+      "pos": "noun",
+      "definition": "a large area of flat land",
+      "synonyms": [
+        "flatland",
+        "lowland",
+        "expanse"
+      ],
+      "de": "die Ebene"
+    },
+    "proposes": {
+      "lemma": "propose",
+      "pos": "verb",
+      "definition": "to suggest an idea for others to consider",
+      "synonyms": [
+        "suggest",
+        "put forward",
+        "offer"
+      ],
+      "de": "vorschlagen"
+    },
+    "steers": {
+      "lemma": "steer",
+      "pos": "verb",
+      "definition": "to guide in a particular direction",
+      "synonyms": [
+        "guides",
+        "directs",
+        "channels"
+      ],
+      "de": "lenken"
+    },
+    "turns": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "'turn away' = to send something off in another direction",
+      "synonyms": [
+        "diverts",
+        "deflects",
+        "sends"
+      ],
+      "de": "abwenden, ablenken"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "definition": "at a distance from a place",
+      "synonyms": [
+        "distant",
+        "off",
+        "removed"
+      ],
+      "de": "entfernt, weg"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to express something clearly in words",
+      "synonyms": [
+        "express",
+        "declare",
+        "say"
+      ],
+      "de": "darlegen, angeben"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or point being expressed",
+      "synonyms": [
+        "point",
+        "concept",
+        "message"
+      ],
+      "de": "die Idee, der Gedanke"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "indicate": {
+      "lemma": "indicate",
+      "pos": "verb",
+      "definition": "to show or point out",
+      "synonyms": [
+        "show",
+        "suggest",
+        "signal",
+        "reveal"
+      ],
+      "de": "zeigen, hinweisen auf"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "verb",
+      "definition": "to explain or be the reason for something (account for)",
+      "synonyms": [
+        "explain",
+        "justify",
+        "clarify"
+      ],
+      "de": "erklären (account for)"
+    },
+    "paler": {
+      "lemma": "pale",
+      "pos": "adjective",
+      "definition": "light in color (paler = lighter)",
+      "synonyms": [
+        "lighter",
+        "brighter",
+        "whiter"
+      ],
+      "de": "heller, blasser"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "spares": {
+      "lemma": "spare",
+      "pos": "verb",
+      "definition": "to keep something from harm or damage",
+      "synonyms": [
+        "protects",
+        "shields",
+        "saves"
+      ],
+      "de": "verschonen"
+    },
+    "leaves": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to cause something to be in a certain state",
+      "synonyms": [
+        "makes",
+        "renders",
+        "keeps"
+      ],
+      "de": "lassen"
+    },
+    "exposed": {
+      "lemma": "expose",
+      "pos": "verb",
+      "definition": "to put someone in a situation where something affects them",
+      "synonyms": [
+        "subjected",
+        "submitted",
+        "left open"
+      ],
+      "de": "aussetzen"
+    },
+    "places": {
+      "lemma": "place",
+      "pos": "noun",
+      "definition": "a particular area or spot",
+      "synonyms": [
+        "location",
+        "spot",
+        "site"
+      ],
+      "de": "der Ort, die Stelle"
+    },
+    "findings": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "result",
+        "discovery",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show or point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "darkens": {
+      "lemma": "darken",
+      "pos": "verb",
+      "definition": "to make something darker",
+      "synonyms": [
+        "dim",
+        "blacken",
+        "dull"
+      ],
+      "de": "verdunkeln"
+    },
+    "considerably": {
+      "lemma": "considerably",
+      "pos": "adverb",
+      "definition": "by a large amount",
+      "synonyms": [
+        "significantly",
+        "substantially",
+        "much"
+      ],
+      "de": "erheblich, beträchtlich"
+    },
+    "faster": {
+      "lemma": "fast",
+      "pos": "adverb",
+      "definition": "quickly (faster = more quickly)",
+      "synonyms": [
+        "quickly",
+        "rapidly",
+        "swiftly"
+      ],
+      "de": "schnell (schneller)"
+    },
+    "assumed": {
+      "lemma": "assume",
+      "pos": "verb",
+      "definition": "to believe something is true without proof",
+      "synonyms": [
+        "suppose",
+        "presume",
+        "take for granted"
+      ],
+      "de": "annehmen, voraussetzen"
+    }
+  }
+}

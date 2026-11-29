@@ -1,0 +1,744 @@
+{
+  "id": "q-biochar-sand",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "Biochar, a charcoal made by heating crop waste with little or no oxygen, is often added to farm soils, but its effects on yield vary widely. Soil scientist Kwame Asante suspects that biochar helps crops chiefly by increasing how much water a soil can hold, so its benefit should be greatest in soils that otherwise hold little water. To test this idea, Asante grew maize with and without biochar in a sandy soil and in a clay soil."
+    }
+  ],
+  "table": {
+    "title": "Maize trial results",
+    "columns": [
+      "Soil",
+      "Biochar added",
+      "Water-holding capacity (%)",
+      "Maize yield (tons per hectare)"
+    ],
+    "rows": [
+      [
+        "Sandy",
+        "No",
+        "9",
+        "3.1"
+      ],
+      [
+        "Sandy",
+        "Yes",
+        "14",
+        "4.0"
+      ],
+      [
+        "Clay",
+        "No",
+        "31",
+        "5.2"
+      ],
+      [
+        "Clay",
+        "Yes",
+        "32",
+        "5.3"
+      ]
+    ]
+  },
+  "question": "Which choice most effectively uses data from the table to support Asante's idea?",
+  "choices": {
+    "A": "Clay soil produced higher maize yields than sandy soil did in both treatments, 5.2 against 3.1 tons per hectare without biochar and 5.3 against 4.0 with it.",
+    "B": "Biochar raised maize yields in both soils, and the highest yield, 5.3 tons per hectare, came from clay soil treated with biochar.",
+    "C": "In sandy soil, biochar raised water-holding capacity from 9 to 14 percent and yield from 3.1 to 4.0 tons per hectare, whereas in clay soil it barely changed either measure.",
+    "D": "Adding biochar increased maize yield by 0.9 ton per hectare in sandy soil, nine times the increase it produced in clay soil."
+  },
+  "answer": "C",
+  "explanation": "Asante's idea has two linked parts: biochar works by raising water-holding capacity, and so it helps most where soil holds little water. C supports both: in sandy soil biochar raised water-holding capacity (9 to 14 percent) and yield (3.1 to 4.0 tons), while in clay soil, which already holds plenty of water, both barely moved (31 to 32 percent, 5.2 to 5.3 tons).",
+  "why": {
+    "A": "True but irrelevant. Clay outyields sand with or without biochar, so this is about the soils, not about what biochar does.",
+    "B": "True but misleading. The highest yield on clay reflects the soil, not biochar, and the choice never compares how much biochar helped in each soil.",
+    "D": "True but half the idea. It shows the benefit is far larger in sandy soil but leaves out water-holding capacity, the mechanism Asante proposes."
+  },
+  "glossary": {
+    "biochar": {
+      "lemma": "biochar",
+      "pos": "noun",
+      "definition": "charcoal made from plant waste and added to soil to improve it",
+      "synonyms": [
+        "charcoal soil additive",
+        "agricultural charcoal"
+      ],
+      "de": "die Pflanzenkohle"
+    },
+    "charcoal": {
+      "lemma": "charcoal",
+      "pos": "noun",
+      "definition": "a black substance made by burning wood or plant matter with little air",
+      "synonyms": [
+        "char",
+        "carbon",
+        "coal"
+      ],
+      "de": "die Holzkohle"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce from materials",
+      "synonyms": [
+        "produced",
+        "created",
+        "manufactured"
+      ],
+      "de": "herstellen"
+    },
+    "heating": {
+      "lemma": "heat",
+      "pos": "verb",
+      "definition": "to make something warmer",
+      "synonyms": [
+        "warm",
+        "heat up"
+      ],
+      "de": "erhitzen, erwärmen"
+    },
+    "crop": {
+      "lemma": "crop",
+      "pos": "noun",
+      "definition": "a plant grown in large amounts on a farm",
+      "synonyms": [
+        "harvest",
+        "planting"
+      ],
+      "de": "die Feldfrucht, die Kultur"
+    },
+    "waste": {
+      "lemma": "waste",
+      "pos": "noun",
+      "definition": "unwanted material left over after a process",
+      "synonyms": [
+        "refuse",
+        "byproducts",
+        "rubbish"
+      ],
+      "de": "der Abfall"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "definition": "not much",
+      "synonyms": [
+        "scant",
+        "minimal",
+        "limited"
+      ],
+      "de": "wenig"
+    },
+    "oxygen": {
+      "lemma": "oxygen",
+      "pos": "noun",
+      "definition": "a chemical element; a gas that is part of air and water",
+      "synonyms": [
+        "O",
+        "gas"
+      ],
+      "de": "der Sauerstoff"
+    },
+    "added": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to put something in or together with something else",
+      "synonyms": [
+        "mixed in",
+        "included",
+        "put in"
+      ],
+      "de": "hinzufügen, beimengen"
+    },
+    "farm": {
+      "lemma": "farm",
+      "pos": "noun",
+      "definition": "land and buildings used for growing crops or raising animals",
+      "synonyms": [
+        "homestead",
+        "ranch",
+        "holding"
+      ],
+      "de": "der Bauernhof"
+    },
+    "soils": {
+      "lemma": "soil",
+      "pos": "noun",
+      "definition": "the top layer of the earth in which plants grow",
+      "synonyms": [
+        "earth",
+        "ground",
+        "dirt"
+      ],
+      "de": "der Boden, die Erde"
+    },
+    "effects": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a change that something causes",
+      "synonyms": [
+        "results",
+        "impacts",
+        "consequences"
+      ],
+      "de": "die Wirkung"
+    },
+    "yield": {
+      "lemma": "yield",
+      "pos": "noun",
+      "definition": "the amount of a crop produced",
+      "synonyms": [
+        "harvest",
+        "output",
+        "production"
+      ],
+      "de": "der Ertrag"
+    },
+    "vary": {
+      "lemma": "vary",
+      "pos": "verb",
+      "definition": "to be different in different cases",
+      "synonyms": [
+        "differ",
+        "fluctuate",
+        "range"
+      ],
+      "de": "variieren, schwanken"
+    },
+    "widely": {
+      "lemma": "widely",
+      "pos": "adverb",
+      "definition": "by many people; over a large area",
+      "synonyms": [
+        "broadly",
+        "extensively",
+        "commonly"
+      ],
+      "de": "weithin, vielfach"
+    },
+    "soil": {
+      "lemma": "soil",
+      "pos": "noun",
+      "definition": "the earth in which plants grow",
+      "synonyms": [
+        "earth",
+        "ground",
+        "dirt"
+      ],
+      "de": "der Boden, das Erdreich"
+    },
+    "scientist": {
+      "lemma": "scientist",
+      "pos": "noun",
+      "definition": "a person who studies the natural world in a systematic way",
+      "synonyms": [
+        "researcher",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Wissenschaftler, die Wissenschaftlerin"
+    },
+    "kwame": {
+      "lemma": "Kwame",
+      "pos": "proper noun",
+      "definition": "first name of the soil scientist in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Bodenkundlers"
+    },
+    "asante": {
+      "lemma": "Asante",
+      "pos": "proper noun",
+      "definition": "family name of the soil scientist in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Bodenkundlers"
+    },
+    "suspects": {
+      "lemma": "suspect",
+      "pos": "verb",
+      "definition": "to believe something is probably true without being certain",
+      "synonyms": [
+        "supposes",
+        "believes",
+        "surmises"
+      ],
+      "de": "vermuten"
+    },
+    "helps": {
+      "lemma": "help",
+      "pos": "verb",
+      "definition": "to make something better or easier",
+      "synonyms": [
+        "aids",
+        "benefits",
+        "assists"
+      ],
+      "de": "helfen, fördern"
+    },
+    "crops": {
+      "lemma": "crop",
+      "pos": "noun",
+      "definition": "a plant grown in large amounts by farmers",
+      "synonyms": [
+        "produce",
+        "plant",
+        "harvest"
+      ],
+      "de": "die Feldfrucht, die Nutzpflanze"
+    },
+    "chiefly": {
+      "lemma": "chiefly",
+      "pos": "adverb",
+      "definition": "mainly; mostly",
+      "synonyms": [
+        "mainly",
+        "primarily",
+        "principally"
+      ],
+      "de": "hauptsächlich, vor allem"
+    },
+    "increasing": {
+      "lemma": "increase",
+      "pos": "verb",
+      "definition": "to make larger in amount",
+      "synonyms": [
+        "raising",
+        "boosting",
+        "enlarging"
+      ],
+      "de": "erhöhen, steigern"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid in seas, rivers and living bodies",
+      "synonyms": [
+        "H2O",
+        "liquid",
+        "fluid"
+      ],
+      "de": "das Wasser"
+    },
+    "hold": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to contain or keep (water) inside",
+      "synonyms": [
+        "retain",
+        "store",
+        "contain"
+      ],
+      "de": "halten, speichern"
+    },
+    "benefit": {
+      "lemma": "benefit",
+      "pos": "noun",
+      "definition": "an advantage or helpful effect",
+      "synonyms": [
+        "advantage",
+        "gain",
+        "good"
+      ],
+      "de": "der Nutzen, der Vorteil"
+    },
+    "greatest": {
+      "lemma": "great",
+      "pos": "adjective",
+      "definition": "largest in amount or importance",
+      "synonyms": [
+        "largest",
+        "biggest",
+        "utmost"
+      ],
+      "de": "größte"
+    },
+    "otherwise": {
+      "lemma": "otherwise",
+      "pos": "adverb",
+      "definition": "without it; in other circumstances",
+      "synonyms": [
+        "else",
+        "without it",
+        "on their own"
+      ],
+      "de": "ansonsten, sonst"
+    },
+    "test": {
+      "lemma": "test",
+      "pos": "verb",
+      "definition": "to find out whether something is true",
+      "synonyms": [
+        "check",
+        "examine",
+        "try out"
+      ],
+      "de": "prüfen, testen"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or point being expressed",
+      "synonyms": [
+        "point",
+        "concept",
+        "message"
+      ],
+      "de": "die Idee, der Gedanke"
+    },
+    "grew": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to become larger in size or population",
+      "synonyms": [
+        "expand",
+        "increase",
+        "develop"
+      ],
+      "de": "wachsen"
+    },
+    "maize": {
+      "lemma": "maize",
+      "pos": "noun",
+      "definition": "a tall cereal plant with large yellow seeds on cobs; corn",
+      "synonyms": [
+        "corn",
+        "Indian corn"
+      ],
+      "de": "der Mais"
+    },
+    "sandy": {
+      "lemma": "sandy",
+      "pos": "adjective",
+      "definition": "made mostly of sand",
+      "synonyms": [
+        "gritty",
+        "sand-rich",
+        "loose"
+      ],
+      "de": "sandig"
+    },
+    "clay": {
+      "lemma": "clay",
+      "pos": "noun",
+      "definition": "a heavy, fine-grained soil that holds water; here, used before another noun",
+      "synonyms": [
+        "loam",
+        "earth",
+        "heavy soil"
+      ],
+      "de": "der Ton, der Lehm; Ton-"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and measurements collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "findings"
+      ],
+      "de": "die Daten"
+    },
+    "table": {
+      "lemma": "table",
+      "pos": "noun",
+      "definition": "a set of facts or numbers arranged in rows and columns",
+      "synonyms": [
+        "chart",
+        "grid",
+        "tabulation"
+      ],
+      "de": "die Tabelle"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to provide evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "produced": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to cause or bring about",
+      "synonyms": [
+        "caused",
+        "created",
+        "generated"
+      ],
+      "de": "hervorrufen, erzeugen"
+    },
+    "higher": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater in amount or strength",
+      "synonyms": [
+        "greater",
+        "stronger",
+        "increased"
+      ],
+      "de": "höher"
+    },
+    "yields": {
+      "lemma": "yield",
+      "pos": "noun",
+      "definition": "the amount of food that land produces",
+      "synonyms": [
+        "harvest",
+        "output",
+        "produce"
+      ],
+      "de": "der Ertrag"
+    },
+    "treatments": {
+      "lemma": "treatment",
+      "pos": "noun",
+      "definition": "one of the ways something is handled in an experiment",
+      "synonyms": [
+        "conditions",
+        "applications",
+        "regimes"
+      ],
+      "de": "die Behandlung, die Versuchsvariante"
+    },
+    "tons": {
+      "lemma": "ton",
+      "pos": "noun",
+      "definition": "a unit of weight (a metric ton is 1,000 kilograms)",
+      "synonyms": [
+        "tonnes"
+      ],
+      "de": "die Tonne"
+    },
+    "per": {
+      "lemma": "per",
+      "pos": "preposition",
+      "definition": "for each",
+      "synonyms": [
+        "for each",
+        "for every",
+        "a"
+      ],
+      "de": "pro, je"
+    },
+    "hectare": {
+      "lemma": "hectare",
+      "pos": "noun",
+      "definition": "a unit of area equal to 10,000 square meters",
+      "synonyms": [
+        "10,000 m²"
+      ],
+      "de": "der Hektar"
+    },
+    "raised": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to make higher",
+      "synonyms": [
+        "lifted",
+        "increased",
+        "boosted"
+      ],
+      "de": "erhöhen, anheben"
+    },
+    "highest": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greatest in amount or level",
+      "synonyms": [
+        "top",
+        "greatest",
+        "maximum"
+      ],
+      "de": "höchste(r)"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to be found in or result from",
+      "synonyms": [
+        "arose",
+        "resulted",
+        "originated"
+      ],
+      "de": "stammen, kommen"
+    },
+    "treated": {
+      "lemma": "treat",
+      "pos": "verb",
+      "definition": "to apply a substance to something",
+      "synonyms": [
+        "dressed",
+        "amended",
+        "supplied"
+      ],
+      "de": "behandeln"
+    },
+    "water-holding": {
+      "lemma": "water-holding",
+      "pos": "adjective",
+      "definition": "able to keep water inside",
+      "synonyms": [
+        "water-retaining",
+        "moisture-holding"
+      ],
+      "de": "wasserhaltend, Wasserhalte-"
+    },
+    "capacity": {
+      "lemma": "capacity",
+      "pos": "noun",
+      "definition": "the largest amount something can contain",
+      "synonyms": [
+        "volume",
+        "holding power",
+        "limit"
+      ],
+      "de": "die Kapazität, das Fassungsvermögen"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "definition": "parts out of every hundred",
+      "synonyms": [
+        "per cent",
+        "percentage"
+      ],
+      "de": "das Prozent"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand (shows a contrast)",
+      "synonyms": [
+        "while",
+        "although",
+        "but"
+      ],
+      "de": "während, wohingegen"
+    },
+    "barely": {
+      "lemma": "barely",
+      "pos": "adverb",
+      "definition": "only just; almost not",
+      "synonyms": [
+        "hardly",
+        "scarcely",
+        "only just"
+      ],
+      "de": "kaum"
+    },
+    "changed": {
+      "lemma": "change",
+      "pos": "verb",
+      "definition": "to become different",
+      "synonyms": [
+        "altered",
+        "grown different",
+        "transformed"
+      ],
+      "de": "sich verändern"
+    },
+    "measure": {
+      "lemma": "measure",
+      "pos": "noun",
+      "definition": "an amount or degree of something",
+      "synonyms": [
+        "degree",
+        "extent",
+        "amount"
+      ],
+      "de": "das Maß"
+    },
+    "adding": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to put something with something else",
+      "synonyms": [
+        "include",
+        "attach",
+        "append"
+      ],
+      "de": "hinzufügen"
+    },
+    "increased": {
+      "lemma": "increase",
+      "pos": "verb",
+      "definition": "to make or become larger in amount",
+      "synonyms": [
+        "raise",
+        "boost",
+        "grow"
+      ],
+      "de": "erhöhen, steigern"
+    },
+    "ton": {
+      "lemma": "ton",
+      "pos": "noun",
+      "definition": "a unit of weight; a metric ton is 1,000 kilograms",
+      "synonyms": [
+        "tonne",
+        "metric ton"
+      ],
+      "de": "die Tonne"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "used after a number to show how much bigger one amount is than another",
+      "synonyms": [
+        "-fold",
+        "multiples"
+      ],
+      "de": "-mal (z. B. neunmal)"
+    },
+    "increase": {
+      "lemma": "increase",
+      "pos": "verb",
+      "definition": "to make larger in amount",
+      "synonyms": [
+        "raise",
+        "boost",
+        "lift"
+      ],
+      "de": "erhöhen, steigern"
+    }
+  }
+}

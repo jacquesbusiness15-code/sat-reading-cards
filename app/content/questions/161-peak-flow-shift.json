@@ -1,0 +1,753 @@
+{
+  "id": "q-peak-flow-shift",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "In mountain rivers fed by melting snow, the date of peak streamflow (the day of the year when a river carries the most water) is a sensitive gauge of warming, since warmer springs melt the snowpack sooner. Hydrologist Ines Barreto compared two neighboring basins, one draining low slopes and the other draining high peaks. Because snow at lower elevations lies closer to its melting point, Barreto argues, warming over the past half century has advanced peak flow far more in the low basin than in the high one."
+    }
+  ],
+  "chart": {
+    "kind": "line",
+    "title": "Average date of peak streamflow, by decade",
+    "yLabel": "Day of the year",
+    "categories": [
+      "1970s",
+      "1980s",
+      "1990s",
+      "2000s",
+      "2010s"
+    ],
+    "series": [
+      {
+        "name": "Low basin",
+        "values": [
+          150,
+          146,
+          139,
+          131,
+          122
+        ]
+      },
+      {
+        "name": "High basin",
+        "values": [
+          172,
+          171,
+          169,
+          167,
+          165
+        ]
+      }
+    ]
+  },
+  "question": "Which choice most effectively uses data from the graph to support Barreto's argument?",
+  "choices": {
+    "A": "In every decade shown, peak flow in the high basin arrived later in the year than peak flow in the low basin did.",
+    "B": "Over the five decades shown, peak flow in the low basin moved 28 days earlier, while in the high basin it moved only 7 days earlier.",
+    "C": "The low basin's peak flow advanced by 9 days between the last two decades shown, its largest change between consecutive decades.",
+    "D": "During the most recent decade shown, peak flow in the low basin arrived 43 days before peak flow in the high basin."
+  },
+  "answer": "B",
+  "explanation": "Barreto's argument is about how much peak flow has advanced in each basin, so it needs the change over time in both basins side by side. B gives it: the low basin moved from day 150 to day 122 (28 days earlier), the high basin from day 172 to day 165 (only 7 days earlier).",
+  "why": {
+    "A": "True but beside the point. The high basin peaks later in every decade, but that is a difference in timing caused by elevation, not a difference in how much the timing has shifted.",
+    "C": "True but one-sided. It describes a change in the low basin only, so it cannot show that the low basin advanced more than the high basin.",
+    "D": "True but static. A 43-day gap in one decade says nothing about change unless it is compared with the earlier gap (22 days in the 1970s), which this choice leaves out."
+  },
+  "glossary": {
+    "mountain": {
+      "lemma": "mountain",
+      "pos": "noun",
+      "definition": "a very high hill",
+      "synonyms": [
+        "peak",
+        "mount",
+        "summit"
+      ],
+      "de": "der Berg"
+    },
+    "rivers": {
+      "lemma": "river",
+      "pos": "noun",
+      "definition": "a large natural stream of water flowing to the sea",
+      "synonyms": [
+        "streams",
+        "waterways",
+        "watercourses"
+      ],
+      "de": "der Fluss"
+    },
+    "fed": {
+      "lemma": "feed",
+      "pos": "verb",
+      "definition": "to supply with water",
+      "synonyms": [
+        "supplied",
+        "watered",
+        "filled"
+      ],
+      "de": "gespeist"
+    },
+    "melting": {
+      "lemma": "melting",
+      "pos": "noun",
+      "definition": "the change from solid to liquid; 'melting point' is the temperature at which this happens",
+      "synonyms": [
+        "thawing",
+        "liquefaction"
+      ],
+      "de": "das Schmelzen; Schmelz- (Schmelzpunkt)"
+    },
+    "snow": {
+      "lemma": "snow",
+      "pos": "noun",
+      "definition": "frozen water that falls from the sky as white flakes",
+      "synonyms": [
+        "snowfall",
+        "powder"
+      ],
+      "de": "der Schnee"
+    },
+    "date": {
+      "lemma": "date",
+      "pos": "noun",
+      "definition": "a particular time when something happened",
+      "synonyms": [
+        "time",
+        "point",
+        "moment"
+      ],
+      "de": "das Datum, der Zeitpunkt"
+    },
+    "peak": {
+      "lemma": "peak",
+      "pos": "adjective",
+      "definition": "greatest or highest; at its maximum",
+      "synonyms": [
+        "maximum",
+        "highest",
+        "top"
+      ],
+      "de": "Spitzen-, höchste(r)"
+    },
+    "streamflow": {
+      "lemma": "streamflow",
+      "pos": "noun",
+      "definition": "the amount of water flowing in a river or stream",
+      "synonyms": [
+        "river flow",
+        "discharge",
+        "runoff"
+      ],
+      "de": "der Abfluss"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period of twenty-four hours, or the time when it is light",
+      "synonyms": [
+        "daytime",
+        "twenty-four hours"
+      ],
+      "de": "der Tag"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "river": {
+      "lemma": "river",
+      "pos": "noun",
+      "definition": "a large natural stream of water",
+      "synonyms": [
+        "stream",
+        "waterway",
+        "watercourse"
+      ],
+      "de": "der Fluss"
+    },
+    "carries": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to have flowing through it; to transport",
+      "synonyms": [
+        "transports",
+        "conveys",
+        "holds"
+      ],
+      "de": "führen, transportieren"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid in seas, rivers and living bodies",
+      "synonyms": [
+        "H2O",
+        "liquid",
+        "fluid"
+      ],
+      "de": "das Wasser"
+    },
+    "sensitive": {
+      "lemma": "sensitive",
+      "pos": "adjective",
+      "definition": "able to detect very small changes",
+      "synonyms": [
+        "precise",
+        "responsive",
+        "delicate"
+      ],
+      "de": "empfindlich"
+    },
+    "gauge": {
+      "lemma": "gauge",
+      "pos": "noun",
+      "definition": "a measure or indicator of something",
+      "synonyms": [
+        "measure",
+        "indicator",
+        "yardstick"
+      ],
+      "de": "der Maßstab"
+    },
+    "warming": {
+      "lemma": "warming",
+      "pos": "noun",
+      "definition": "a rise in temperature, especially of the earth's climate",
+      "synonyms": [
+        "heating",
+        "temperature rise",
+        "climate change"
+      ],
+      "de": "die Erwärmung"
+    },
+    "warmer": {
+      "lemma": "warm",
+      "pos": "adjective",
+      "definition": "having a higher temperature",
+      "synonyms": [
+        "hotter",
+        "milder",
+        "less cold"
+      ],
+      "de": "wärmer"
+    },
+    "springs": {
+      "lemma": "spring",
+      "pos": "noun",
+      "definition": "the season between winter and summer",
+      "synonyms": [
+        "springtime",
+        "vernal season"
+      ],
+      "de": "der Frühling"
+    },
+    "melt": {
+      "lemma": "melt",
+      "pos": "verb",
+      "definition": "to turn from a solid such as ice or snow into a liquid",
+      "synonyms": [
+        "thaw",
+        "dissolve",
+        "liquefy"
+      ],
+      "de": "schmelzen"
+    },
+    "snowpack": {
+      "lemma": "snowpack",
+      "pos": "noun",
+      "definition": "the layer of snow that builds up on the ground over winter",
+      "synonyms": [
+        "snow cover",
+        "snow layer"
+      ],
+      "de": "die Schneedecke"
+    },
+    "sooner": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "definition": "after a short time (sooner = earlier)",
+      "synonyms": [
+        "earlier",
+        "more quickly",
+        "faster"
+      ],
+      "de": "früher, eher"
+    },
+    "hydrologist": {
+      "lemma": "hydrologist",
+      "pos": "noun",
+      "definition": "a scientist who studies water in rivers, lakes, soil and the atmosphere",
+      "synonyms": [
+        "water scientist",
+        "hydrology expert"
+      ],
+      "de": "der Hydrologe, die Hydrologin"
+    },
+    "ines": {
+      "lemma": "Ines",
+      "pos": "proper noun",
+      "definition": "first name of the hydrologist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Hydrologin"
+    },
+    "barreto": {
+      "lemma": "Barreto",
+      "pos": "proper noun",
+      "definition": "family name of the hydrologist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Hydrologin"
+    },
+    "compared": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to look at things to see how they are alike or different",
+      "synonyms": [
+        "contrasted",
+        "set side by side",
+        "weighed"
+      ],
+      "de": "vergleichen"
+    },
+    "neighboring": {
+      "lemma": "neighboring",
+      "pos": "adjective",
+      "definition": "nearby; next to another place",
+      "synonyms": [
+        "nearby",
+        "adjacent",
+        "adjoining"
+      ],
+      "de": "benachbart"
+    },
+    "basins": {
+      "lemma": "basin",
+      "pos": "noun",
+      "definition": "the whole area of land drained by a river and its branches",
+      "synonyms": [
+        "catchments",
+        "watersheds",
+        "drainage areas"
+      ],
+      "de": "das Einzugsgebiet, das Flussbecken"
+    },
+    "draining": {
+      "lemma": "drain",
+      "pos": "verb",
+      "definition": "of a river, to carry away the water that falls on an area of land",
+      "synonyms": [
+        "emptying",
+        "channeling",
+        "carrying off"
+      ],
+      "de": "entwässern"
+    },
+    "low": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "small in amount or level",
+      "synonyms": [
+        "small",
+        "modest",
+        "minimal"
+      ],
+      "de": "niedrig"
+    },
+    "slopes": {
+      "lemma": "slope",
+      "pos": "noun",
+      "definition": "a surface of land that goes up or down at an angle",
+      "synonyms": [
+        "incline",
+        "hillside",
+        "bank"
+      ],
+      "de": "der Hang, der Abhang"
+    },
+    "high": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater than normal in level",
+      "synonyms": [
+        "elevated",
+        "raised",
+        "abundant"
+      ],
+      "de": "hoch"
+    },
+    "peaks": {
+      "lemma": "peak",
+      "pos": "noun",
+      "definition": "the pointed top of a mountain",
+      "synonyms": [
+        "summits",
+        "mountaintops",
+        "crests"
+      ],
+      "de": "der Gipfel"
+    },
+    "lower": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "small in amount or level (lower = less)",
+      "synonyms": [
+        "colder",
+        "smaller",
+        "reduced"
+      ],
+      "de": "niedrig (niedriger)"
+    },
+    "elevations": {
+      "lemma": "elevation",
+      "pos": "noun",
+      "definition": "height above sea level",
+      "synonyms": [
+        "altitudes",
+        "heights"
+      ],
+      "de": "die Höhenlage"
+    },
+    "lies": {
+      "lemma": "lie",
+      "pos": "verb",
+      "definition": "to be found in a certain place",
+      "synonyms": [
+        "be",
+        "sit",
+        "be located"
+      ],
+      "de": "liegen"
+    },
+    "closer": {
+      "lemma": "close",
+      "pos": "adjective",
+      "definition": "nearer",
+      "synonyms": [
+        "nearer",
+        "nigher"
+      ],
+      "de": "näher"
+    },
+    "point": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "a particular level or temperature ('melting point' = the temperature at which something melts)",
+      "synonyms": [
+        "level",
+        "threshold",
+        "mark"
+      ],
+      "de": "der Punkt"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "past": {
+      "lemma": "past",
+      "pos": "noun",
+      "definition": "the time before the present",
+      "synonyms": [
+        "history",
+        "former times",
+        "bygone days"
+      ],
+      "de": "die Vergangenheit"
+    },
+    "half": {
+      "lemma": "half",
+      "pos": "noun",
+      "definition": "one of two equal parts",
+      "synonyms": [
+        "fifty percent",
+        "fraction"
+      ],
+      "de": "die Hälfte"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "advanced": {
+      "lemma": "advance",
+      "pos": "verb",
+      "definition": "to move to an earlier time; to bring forward",
+      "synonyms": [
+        "moved forward",
+        "brought forward",
+        "shifted earlier"
+      ],
+      "de": "vorverlegen, vorrücken"
+    },
+    "flow": {
+      "lemma": "flow",
+      "pos": "noun",
+      "definition": "the amount of water moving along a river",
+      "synonyms": [
+        "streamflow",
+        "discharge",
+        "current"
+      ],
+      "de": "der Abfluss, die Strömung"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "a great deal"
+      ],
+      "de": "weit, viel"
+    },
+    "basin": {
+      "lemma": "basin",
+      "pos": "noun",
+      "definition": "the whole area of land drained by a river and its smaller streams",
+      "synonyms": [
+        "drainage area",
+        "watershed",
+        "catchment"
+      ],
+      "de": "das Becken, das Einzugsgebiet"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and measurements collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "findings"
+      ],
+      "de": "die Daten"
+    },
+    "graph": {
+      "lemma": "graph",
+      "pos": "noun",
+      "definition": "a drawing that shows how numbers relate, using lines or bars",
+      "synonyms": [
+        "chart",
+        "diagram",
+        "plot"
+      ],
+      "de": "das Diagramm, die Grafik"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to provide evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim and the reasons given for believing it",
+      "synonyms": [
+        "case",
+        "claim",
+        "reasoning",
+        "thesis"
+      ],
+      "de": "das Argument, die These"
+    },
+    "decade": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "decennium"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "shown": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to display, as in a graph",
+      "synonyms": [
+        "displayed",
+        "presented",
+        "depicted"
+      ],
+      "de": "zeigen, darstellen"
+    },
+    "arrived": {
+      "lemma": "arrive",
+      "pos": "verb",
+      "definition": "to come; to happen at a certain time",
+      "synonyms": [
+        "came",
+        "occurred",
+        "appeared"
+      ],
+      "de": "eintreffen, kommen"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "at a time after the one just mentioned",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "after that"
+      ],
+      "de": "später"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "generation"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "moved": {
+      "lemma": "move",
+      "pos": "verb",
+      "definition": "to change position or time",
+      "synonyms": [
+        "shifted",
+        "went",
+        "changed"
+      ],
+      "de": "sich verschieben"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period of twenty-four hours",
+      "synonyms": [
+        "24-hour periods",
+        "dates"
+      ],
+      "de": "die Tage"
+    },
+    "earlier": {
+      "lemma": "earlier",
+      "pos": "adjective",
+      "definition": "happening before something else",
+      "synonyms": [
+        "previous",
+        "prior",
+        "former"
+      ],
+      "de": "früher"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "adjective",
+      "definition": "final; coming at the end",
+      "synonyms": [
+        "final",
+        "closing",
+        "concluding"
+      ],
+      "de": "letzte(r)"
+    },
+    "largest": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "biggest of all",
+      "synonyms": [
+        "biggest",
+        "greatest",
+        "most extensive"
+      ],
+      "de": "größte"
+    },
+    "change": {
+      "lemma": "change",
+      "pos": "noun",
+      "definition": "an alteration",
+      "synonyms": [
+        "alteration",
+        "modification",
+        "revision"
+      ],
+      "de": "die Änderung"
+    },
+    "consecutive": {
+      "lemma": "consecutive",
+      "pos": "adjective",
+      "definition": "following one after another without a break",
+      "synonyms": [
+        "successive",
+        "sequential",
+        "in a row"
+      ],
+      "de": "aufeinanderfolgend"
+    },
+    "recent": {
+      "lemma": "recent",
+      "pos": "adjective",
+      "definition": "happening a short time ago",
+      "synonyms": [
+        "new",
+        "latest",
+        "current"
+      ],
+      "de": "neu, jüngst"
+    }
+  }
+}

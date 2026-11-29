@@ -1,0 +1,789 @@
+{
+  "id": "q-rock-flour-maize",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "Rock flour is the silt-fine powder that glaciers grind from bedrock."
+    },
+    {
+      "kind": "note",
+      "text": "Some agronomists have proposed spreading it on depleted farmland as a slow-release source of potassium and other minerals."
+    },
+    {
+      "kind": "note",
+      "text": "In a two-season trial in Ghana, soil scientist Abena Owusu-Ansah applied rock flour from Greenland to maize plots on two types of soil."
+    },
+    {
+      "kind": "note",
+      "text": "On sandy, acidic plots, maize yields were 8% higher than on untreated plots in the first season and 30% higher in the second."
+    },
+    {
+      "kind": "note",
+      "text": "On clay plots, yields did not differ from those on untreated plots in either season."
+    },
+    {
+      "kind": "note",
+      "text": "Owusu-Ansah suggests that the clay soils already held enough potassium."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to emphasize that the effect of rock flour on crop yields depended on the soil it was applied to, for an audience unfamiliar with rock flour. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Applied to maize plots in Ghana, rock flour from Greenland raised yields on sandy, acidic soil by as much as 30% but left yields on clay soil unchanged.",
+    "B": "Rock flour, the silt-fine powder that glaciers grind from bedrock, was applied to maize plots on two types of soil, sandy and clay, in a two-season trial in Ghana.",
+    "C": "Glaciers grind bedrock into a fine powder known as rock flour, which raised maize yields on sandy, acidic plots in Ghana by 8% in one season and 30% in the next.",
+    "D": "In a Ghanaian trial, rock flour, a fine powder ground from bedrock by glaciers, increased maize yields on sandy, acidic plots but made no difference on clay plots."
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "The goal has two parts: explain rock flour to readers who do not know it, and show that its effect on yields depended on the soil. D does both: it explains rock flour as a fine powder ground from bedrock by glaciers, and it sets the gain on sandy, acidic plots against no change on clay plots.",
+  "why": {
+    "A": "The strongest trap. It shows the soil contrast best of all, but \"rock flour from Greenland\" only says where the powder came from. It assumes the reader already knows what rock flour is.",
+    "B": "Explains rock flour and names both soils, but it describes only how the trial was set up. It reports no effect, so it cannot show that the effect depended on the soil.",
+    "C": "Explains rock flour and shows that the effect varied, but over time, between seasons, not between soils. It mentions only the sandy plots."
+  },
+  "glossary": {
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (\"take notes\" = write down short points)",
+      "synonyms": [
+        "written down",
+        "jotted",
+        "recorded"
+      ],
+      "de": "(Notizen) machen, aufschreiben"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short written record of facts, made to remember them",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "emphasize": {
+      "lemma": "emphasize",
+      "pos": "verb",
+      "definition": "to give special importance to something",
+      "synonyms": [
+        "stress",
+        "highlight",
+        "underline"
+      ],
+      "de": "betonen, hervorheben"
+    },
+    "rock": {
+      "lemma": "rock",
+      "pos": "noun",
+      "definition": "the hard stone of the earth (\"rock flour\" = very fine powder ground from rock)",
+      "synonyms": [
+        "stone",
+        "bedrock"
+      ],
+      "de": "der Fels, das Gestein (das Gesteinsmehl)"
+    },
+    "flour": {
+      "lemma": "flour",
+      "pos": "noun",
+      "definition": "a fine powder (\"rock flour\" = powder ground from rock by glaciers)",
+      "synonyms": [
+        "powder",
+        "dust",
+        "meal"
+      ],
+      "de": "das Mehl (das Gesteinsmehl)"
+    },
+    "silt-fine": {
+      "lemma": "silt-fine",
+      "pos": "adjective",
+      "definition": "as fine as silt, the very small grains in mud",
+      "synonyms": [
+        "powdery",
+        "dust-fine"
+      ],
+      "de": "schlufffein, staubfein"
+    },
+    "powder": {
+      "lemma": "powder",
+      "pos": "noun",
+      "definition": "a dry substance made of very small grains",
+      "synonyms": [
+        "dust",
+        "grains",
+        "flour"
+      ],
+      "de": "das Pulver"
+    },
+    "glaciers": {
+      "lemma": "glacier",
+      "pos": "noun",
+      "definition": "a huge, slowly moving mass of ice",
+      "synonyms": [
+        "ice sheets",
+        "ice fields",
+        "ice masses"
+      ],
+      "de": "der Gletscher"
+    },
+    "grind": {
+      "lemma": "grind",
+      "pos": "verb",
+      "definition": "to crush something into small pieces or powder",
+      "synonyms": [
+        "crush",
+        "pulverize",
+        "mill"
+      ],
+      "de": "zermahlen"
+    },
+    "bedrock": {
+      "lemma": "bedrock",
+      "pos": "noun",
+      "definition": "the solid rock under the soil",
+      "synonyms": [
+        "base rock",
+        "solid rock"
+      ],
+      "de": "das Grundgestein"
+    },
+    "agronomists": {
+      "lemma": "agronomist",
+      "pos": "noun",
+      "definition": "a scientist who studies soil and crops",
+      "synonyms": [
+        "crop scientists",
+        "soil scientists",
+        "farm experts"
+      ],
+      "de": "der Agronom, die Agronomin"
+    },
+    "proposed": {
+      "lemma": "propose",
+      "pos": "verb",
+      "definition": "to suggest an idea or plan",
+      "synonyms": [
+        "suggested",
+        "put forward",
+        "recommended"
+      ],
+      "de": "vorschlagen"
+    },
+    "spreading": {
+      "lemma": "spread",
+      "pos": "verb",
+      "definition": "to lay something over a surface",
+      "synonyms": [
+        "scattering",
+        "applying",
+        "distributing"
+      ],
+      "de": "ausbringen, verteilen"
+    },
+    "depleted": {
+      "lemma": "depleted",
+      "pos": "adjective",
+      "definition": "having lost much of what it contained",
+      "synonyms": [
+        "exhausted",
+        "drained",
+        "impoverished"
+      ],
+      "de": "ausgelaugt, erschöpft"
+    },
+    "farmland": {
+      "lemma": "farmland",
+      "pos": "noun",
+      "definition": "land used for farming",
+      "synonyms": [
+        "fields",
+        "cropland",
+        "arable land"
+      ],
+      "de": "das Ackerland"
+    },
+    "slow-release": {
+      "lemma": "slow-release",
+      "pos": "adjective",
+      "definition": "giving out a substance gradually over a long time",
+      "synonyms": [
+        "gradual",
+        "time-release",
+        "sustained"
+      ],
+      "de": "langsam freisetzend, Depot-"
+    },
+    "source": {
+      "lemma": "source",
+      "pos": "noun",
+      "definition": "a thing that something comes from",
+      "synonyms": [
+        "supply",
+        "origin",
+        "provider"
+      ],
+      "de": "die Quelle"
+    },
+    "potassium": {
+      "lemma": "potassium",
+      "pos": "noun",
+      "definition": "a chemical element that plants need to grow",
+      "synonyms": [
+        "potash",
+        "K"
+      ],
+      "de": "das Kalium"
+    },
+    "minerals": {
+      "lemma": "mineral",
+      "pos": "noun",
+      "definition": "a natural substance, such as iron or potassium, found in rocks and soil",
+      "synonyms": [
+        "nutrients",
+        "elements",
+        "salts"
+      ],
+      "de": "der Mineralstoff"
+    },
+    "two-season": {
+      "lemma": "two-season",
+      "pos": "adjective",
+      "definition": "lasting two growing seasons",
+      "synonyms": [
+        "two-year",
+        "two-harvest"
+      ],
+      "de": "über zwei Anbauperioden"
+    },
+    "trial": {
+      "lemma": "trial",
+      "pos": "noun",
+      "definition": "a test of how well something works",
+      "synonyms": [
+        "test",
+        "experiment",
+        "study"
+      ],
+      "de": "der Versuch, die Erprobung"
+    },
+    "ghana": {
+      "lemma": "Ghana",
+      "pos": "proper noun",
+      "definition": "a country in West Africa",
+      "synonyms": [],
+      "de": "Ghana"
+    },
+    "soil": {
+      "lemma": "soil",
+      "pos": "noun",
+      "definition": "the top layer of the earth in which plants grow",
+      "synonyms": [
+        "earth",
+        "ground",
+        "dirt"
+      ],
+      "de": "der Boden, die Erde"
+    },
+    "scientist": {
+      "lemma": "scientist",
+      "pos": "noun",
+      "definition": "a person who studies a science",
+      "synonyms": [
+        "researcher",
+        "investigator",
+        "expert"
+      ],
+      "de": "der Wissenschaftler, die Wissenschaftlerin"
+    },
+    "abena": {
+      "lemma": "Abena",
+      "pos": "proper noun",
+      "definition": "a first name (Abena Owusu-Ansah, an invented soil scientist)",
+      "synonyms": [],
+      "de": "Abena"
+    },
+    "owusu-ansah": {
+      "lemma": "Owusu-Ansah",
+      "pos": "proper noun",
+      "definition": "a family name (Abena Owusu-Ansah, an invented soil scientist)",
+      "synonyms": [],
+      "de": "Owusu-Ansah"
+    },
+    "applied": {
+      "lemma": "apply",
+      "pos": "verb",
+      "definition": "to put a substance onto a surface",
+      "synonyms": [
+        "spread",
+        "put on",
+        "laid"
+      ],
+      "de": "ausbringen, auftragen"
+    },
+    "greenland": {
+      "lemma": "Greenland",
+      "pos": "proper noun",
+      "definition": "a large island in the Arctic, mostly covered by ice",
+      "synonyms": [],
+      "de": "Grönland"
+    },
+    "maize": {
+      "lemma": "maize",
+      "pos": "noun",
+      "definition": "a tall plant grown for its yellow grain; corn",
+      "synonyms": [
+        "corn",
+        "sweetcorn"
+      ],
+      "de": "der Mais"
+    },
+    "plots": {
+      "lemma": "plot",
+      "pos": "noun",
+      "definition": "a small piece of land used for growing plants",
+      "synonyms": [
+        "patches",
+        "beds",
+        "parcels"
+      ],
+      "de": "die Parzelle, das Versuchsfeld"
+    },
+    "types": {
+      "lemma": "type",
+      "pos": "noun",
+      "definition": "a kind or sort",
+      "synonyms": [
+        "kinds",
+        "sorts",
+        "varieties"
+      ],
+      "de": "die Art, der Typ"
+    },
+    "sandy": {
+      "lemma": "sandy",
+      "pos": "adjective",
+      "definition": "containing a lot of sand",
+      "synonyms": [
+        "gritty",
+        "loose",
+        "light"
+      ],
+      "de": "sandig"
+    },
+    "acidic": {
+      "lemma": "acidic",
+      "pos": "adjective",
+      "definition": "containing acid; sour (of soil, with a low pH)",
+      "synonyms": [
+        "sour",
+        "acid",
+        "low-pH"
+      ],
+      "de": "sauer"
+    },
+    "yields": {
+      "lemma": "yield",
+      "pos": "noun",
+      "definition": "the amount of a crop that is produced",
+      "synonyms": [
+        "harvests",
+        "output",
+        "crops"
+      ],
+      "de": "der Ertrag"
+    },
+    "higher": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater than usual in amount",
+      "synonyms": [
+        "greater",
+        "larger",
+        "bigger"
+      ],
+      "de": "höher"
+    },
+    "untreated": {
+      "lemma": "untreated",
+      "pos": "adjective",
+      "definition": "not treated with any substance",
+      "synonyms": [
+        "unfertilized",
+        "plain",
+        "natural"
+      ],
+      "de": "unbehandelt"
+    },
+    "season": {
+      "lemma": "season",
+      "pos": "noun",
+      "definition": "the period of the year when a crop is grown",
+      "synonyms": [
+        "growing period",
+        "harvest",
+        "cycle"
+      ],
+      "de": "die Anbauperiode, die Saison"
+    },
+    "clay": {
+      "lemma": "clay",
+      "pos": "noun",
+      "definition": "heavy, sticky earth",
+      "synonyms": [
+        "loam",
+        "mud",
+        "marl"
+      ],
+      "de": "der Ton, der Lehm"
+    },
+    "differ": {
+      "lemma": "differ",
+      "pos": "verb",
+      "definition": "to be different",
+      "synonyms": [
+        "vary",
+        "diverge",
+        "contrast"
+      ],
+      "de": "sich unterscheiden"
+    },
+    "suggests": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to put forward an idea as a possible explanation",
+      "synonyms": [
+        "proposes",
+        "speculates",
+        "hypothesizes"
+      ],
+      "de": "vermuten, nahelegen"
+    },
+    "soils": {
+      "lemma": "soil",
+      "pos": "noun",
+      "definition": "the top layer of the earth in which plants grow",
+      "synonyms": [
+        "earths",
+        "grounds"
+      ],
+      "de": "der Boden, die Erde"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to contain",
+      "synonyms": [
+        "contained",
+        "stored",
+        "had"
+      ],
+      "de": "enthalten"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "determiner",
+      "definition": "as much as is needed",
+      "synonyms": [
+        "sufficient",
+        "adequate",
+        "ample"
+      ],
+      "de": "genug"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a change that something causes",
+      "synonyms": [
+        "impact",
+        "result",
+        "influence"
+      ],
+      "de": "die Wirkung"
+    },
+    "depended": {
+      "lemma": "depend",
+      "pos": "verb",
+      "definition": "to change according to something (\"depend on\")",
+      "synonyms": [
+        "hinged",
+        "rested",
+        "was contingent"
+      ],
+      "de": "abhängen von"
+    },
+    "audience": {
+      "lemma": "audience",
+      "pos": "noun",
+      "definition": "the people who read or listen to something",
+      "synonyms": [
+        "readers",
+        "listeners",
+        "public"
+      ],
+      "de": "das Publikum, die Leserschaft"
+    },
+    "unfamiliar": {
+      "lemma": "unfamiliar",
+      "pos": "adjective",
+      "definition": "not knowing about something",
+      "synonyms": [
+        "unacquainted",
+        "new to",
+        "unaware of"
+      ],
+      "de": "nicht vertraut, unbekannt"
+    },
+    "raised": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to increase",
+      "synonyms": [
+        "increased",
+        "boosted",
+        "lifted"
+      ],
+      "de": "steigern, erhöhen"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to let something stay as it is",
+      "synonyms": [
+        "kept",
+        "allowed to stay"
+      ],
+      "de": "lassen"
+    },
+    "unchanged": {
+      "lemma": "unchanged",
+      "pos": "adjective",
+      "definition": "not different from before",
+      "synonyms": [
+        "unaltered",
+        "the same",
+        "steady"
+      ],
+      "de": "unverändert"
+    },
+    "fine": {
+      "lemma": "fine",
+      "pos": "adjective",
+      "definition": "made of very small grains",
+      "synonyms": [
+        "powdery",
+        "minute",
+        "delicate"
+      ],
+      "de": "fein"
+    },
+    "ghanaian": {
+      "lemma": "Ghanaian",
+      "pos": "proper noun",
+      "definition": "from or in Ghana",
+      "synonyms": [],
+      "de": "ghanaisch"
+    },
+    "ground": {
+      "lemma": "grind",
+      "pos": "verb",
+      "definition": "to crush into small pieces or powder",
+      "synonyms": [
+        "crushed",
+        "pulverized",
+        "milled"
+      ],
+      "de": "zermahlen"
+    },
+    "increased": {
+      "lemma": "increase",
+      "pos": "verb",
+      "definition": "to make greater",
+      "synonyms": [
+        "raised",
+        "boosted",
+        "lifted"
+      ],
+      "de": "steigern, erhöhen"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause (\"make a difference\" = have an effect)",
+      "synonyms": [
+        "caused",
+        "produced",
+        "had"
+      ],
+      "de": "machen, bewirken"
+    },
+    "difference": {
+      "lemma": "difference",
+      "pos": "noun",
+      "definition": "a change in a situation (\"make no difference\" = have no effect)",
+      "synonyms": [
+        "effect",
+        "change",
+        "impact"
+      ],
+      "de": "der Unterschied"
+    },
+    "known": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "to call by a name (\"known as\" = called)",
+      "synonyms": [
+        "called",
+        "named",
+        "termed"
+      ],
+      "de": "bekannt (als)"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "definition": "coming straight after",
+      "synonyms": [
+        "following",
+        "subsequent",
+        "later"
+      ],
+      "de": "nächste"
+    },
+    "crop": {
+      "lemma": "crop",
+      "pos": "noun",
+      "definition": "a plant grown by farmers for food (\"crop yields\")",
+      "synonyms": [
+        "harvest",
+        "produce",
+        "plant"
+      ],
+      "de": "die Feldfrucht, die Ernte"
+    }
+  }
+}

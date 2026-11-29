@@ -1,0 +1,854 @@
+{
+  "id": "q-federalist-senate-stay",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "The following text is from Federalist No. 63 (1788), an essay generally attributed to James Madison that argues for creating a senate in the proposed United States government.\n\n…such an institution may be sometimes necessary as a defense to the people against their own temporary errors and delusions. As the cool and deliberate sense of the community ought, in all governments, and actually will, in all free governments, ultimately prevail over the views of its rulers; so there are particular moments in public affairs when the people, stimulated by some irregular passion, … may call for measures which they themselves will afterwards be the most ready to lament and condemn. In these critical moments, how salutary will be the interference of some temperate and respectable body of citizens, in order to check the misguided career, and to ______ the blow meditated by the people against themselves, until reason, justice, and truth can regain their authority over the public mind?"
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "parry",
+    "B": "stay",
+    "C": "avert",
+    "D": "temper"
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "Two details fix the meaning. Madison grants that the \"cool and deliberate sense of the community\" will \"ultimately prevail,\" so the senate is not meant to defeat the people's will for good; and the blank is followed by \"until reason, justice, and truth can regain their authority.\" The senate only holds the blow back for a time. \"Stay\" in its legal sense (as in a stay of execution) means exactly that: to stop or postpone temporarily. (Madison's own word is \"suspend.\")",
+  "why": {
+    "A": "Fits the image of a \"blow,\" but to parry is to knock a blow aside in a single motion; it cannot last \"until\" reason returns, and nothing is deflected elsewhere.",
+    "C": "The strongest trap: the measures are ones the people will \"lament,\" so preventing them sounds good. But to avert is to prevent for good, which clashes with \"until\" and with Madison's concession that the community's deliberate sense will ultimately prevail.",
+    "D": "Echoes \"temperate\" earlier in the sentence. To temper is to soften or moderate, but the senate's role here is to hold the measure off for a time, not to make it milder."
+  },
+  "glossary": {
+    "following": {
+      "lemma": "following",
+      "pos": "adjective",
+      "definition": "coming next in time",
+      "synonyms": [
+        "next",
+        "subsequent",
+        "succeeding"
+      ],
+      "de": "folgend, nachfolgend"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "federalist": {
+      "lemma": "Federalist",
+      "pos": "proper noun",
+      "definition": "part of the title of The Federalist, 85 essays (1787–1788) urging adoption of the US Constitution",
+      "synonyms": [],
+      "de": "Federalist (Essayreihe zur US-Verfassung)"
+    },
+    "essay": {
+      "lemma": "essay",
+      "pos": "noun",
+      "definition": "a short piece of writing on one subject",
+      "synonyms": [
+        "article",
+        "paper",
+        "treatise"
+      ],
+      "de": "der Essay, der Aufsatz"
+    },
+    "generally": {
+      "lemma": "generally",
+      "pos": "adverb",
+      "definition": "usually; by most people",
+      "synonyms": [
+        "usually",
+        "commonly",
+        "widely"
+      ],
+      "de": "allgemein, gewöhnlich"
+    },
+    "attributed": {
+      "lemma": "attribute",
+      "pos": "verb",
+      "definition": "to say that a piece of writing was written by a particular person",
+      "synonyms": [
+        "ascribe",
+        "credit",
+        "assign"
+      ],
+      "de": "zuschreiben"
+    },
+    "james": {
+      "lemma": "James",
+      "pos": "proper noun",
+      "definition": "first name of James Madison",
+      "synonyms": [],
+      "de": "James (Vorname)"
+    },
+    "madison": {
+      "lemma": "Madison",
+      "pos": "proper noun",
+      "definition": "James Madison (1751–1836), an author of The Federalist and fourth president of the United States",
+      "synonyms": [],
+      "de": "Madison (vierter US-Präsident)"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "creating": {
+      "lemma": "create",
+      "pos": "verb",
+      "definition": "to bring something new into existence",
+      "synonyms": [
+        "establish",
+        "set up",
+        "found"
+      ],
+      "de": "schaffen, einrichten"
+    },
+    "senate": {
+      "lemma": "senate",
+      "pos": "noun",
+      "definition": "the smaller, upper house of a lawmaking body",
+      "synonyms": [
+        "upper house",
+        "upper chamber",
+        "council"
+      ],
+      "de": "der Senat"
+    },
+    "proposed": {
+      "lemma": "proposed",
+      "pos": "adjective",
+      "definition": "suggested or planned but not yet made",
+      "synonyms": [
+        "planned",
+        "suggested",
+        "intended"
+      ],
+      "de": "vorgeschlagen, geplant"
+    },
+    "united": {
+      "lemma": "United",
+      "pos": "proper noun",
+      "definition": "part of the name United States",
+      "synonyms": [],
+      "de": "Vereinigt (Vereinigte Staaten)"
+    },
+    "states": {
+      "lemma": "States",
+      "pos": "proper noun",
+      "definition": "part of the name United States",
+      "synonyms": [],
+      "de": "Teil von „Vereinigte Staaten“"
+    },
+    "government": {
+      "lemma": "government",
+      "pos": "noun",
+      "definition": "the group of people who rule a country",
+      "synonyms": [
+        "administration",
+        "state",
+        "regime"
+      ],
+      "de": "die Regierung"
+    },
+    "institution": {
+      "lemma": "institution",
+      "pos": "noun",
+      "definition": "an established body or organization with a public role",
+      "synonyms": [
+        "body",
+        "establishment",
+        "organization"
+      ],
+      "de": "die Einrichtung, die Institution"
+    },
+    "sometimes": {
+      "lemma": "sometimes",
+      "pos": "adverb",
+      "definition": "on some occasions but not always",
+      "synonyms": [
+        "occasionally",
+        "at times",
+        "now and then"
+      ],
+      "de": "manchmal"
+    },
+    "necessary": {
+      "lemma": "necessary",
+      "pos": "adjective",
+      "definition": "needed; required",
+      "synonyms": [
+        "needed",
+        "essential",
+        "required"
+      ],
+      "de": "notwendig"
+    },
+    "defense": {
+      "lemma": "defense",
+      "pos": "noun",
+      "definition": "protection against harm",
+      "synonyms": [
+        "protection",
+        "safeguard",
+        "shield"
+      ],
+      "de": "die Verteidigung, der Schutz"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "definition": "persons; human beings",
+      "synonyms": [
+        "persons",
+        "inhabitants",
+        "population"
+      ],
+      "de": "die Menschen, die Leute"
+    },
+    "temporary": {
+      "lemma": "temporary",
+      "pos": "adjective",
+      "definition": "lasting only for a limited time",
+      "synonyms": [
+        "short-lived",
+        "seasonal",
+        "transient"
+      ],
+      "de": "vorübergehend, temporär"
+    },
+    "errors": {
+      "lemma": "error",
+      "pos": "noun",
+      "definition": "a mistake",
+      "synonyms": [
+        "mistakes",
+        "inaccuracies",
+        "faults"
+      ],
+      "de": "der Fehler, der Irrtum"
+    },
+    "delusions": {
+      "lemma": "delusion",
+      "pos": "noun",
+      "definition": "a false belief that someone holds firmly",
+      "synonyms": [
+        "illusion",
+        "misconception",
+        "fallacy"
+      ],
+      "de": "der Wahn, die Täuschung"
+    },
+    "cool": {
+      "lemma": "cool",
+      "pos": "adjective",
+      "definition": "calm and not driven by strong feeling",
+      "synonyms": [
+        "calm",
+        "level-headed",
+        "composed"
+      ],
+      "de": "besonnen, kühl"
+    },
+    "deliberate": {
+      "lemma": "deliberate",
+      "pos": "adjective",
+      "definition": "careful and slow, reached after long thought",
+      "synonyms": [
+        "considered",
+        "thoughtful",
+        "measured"
+      ],
+      "de": "überlegt, besonnen"
+    },
+    "sense": {
+      "lemma": "sense",
+      "pos": "noun",
+      "definition": "the shared judgment or opinion of a group",
+      "synonyms": [
+        "judgment",
+        "opinion",
+        "view"
+      ],
+      "de": "die Meinung, das Urteil"
+    },
+    "community": {
+      "lemma": "community",
+      "pos": "noun",
+      "definition": "the people of a country or society as a whole",
+      "synonyms": [
+        "public",
+        "society",
+        "populace"
+      ],
+      "de": "die Gemeinschaft, die Allgemeinheit"
+    },
+    "ought": {
+      "lemma": "ought",
+      "pos": "verb",
+      "definition": "used to say what would be expected (ought to = should)",
+      "synonyms": [
+        "should",
+        "would be expected"
+      ],
+      "de": "sollte (eigentlich)"
+    },
+    "governments": {
+      "lemma": "government",
+      "pos": "noun",
+      "definition": "a system or body that rules a country",
+      "synonyms": [
+        "regime",
+        "administration",
+        "state"
+      ],
+      "de": "die Regierung"
+    },
+    "actually": {
+      "lemma": "actually",
+      "pos": "adverb",
+      "definition": "in fact; really",
+      "synonyms": [
+        "really",
+        "in fact",
+        "truly"
+      ],
+      "de": "tatsächlich, wirklich"
+    },
+    "free": {
+      "lemma": "free",
+      "pos": "adjective",
+      "definition": "(of a government) run by the people, not by a tyrant",
+      "synonyms": [
+        "democratic",
+        "self-governing",
+        "independent"
+      ],
+      "de": "frei"
+    },
+    "ultimately": {
+      "lemma": "ultimately",
+      "pos": "adverb",
+      "definition": "in the end, at the deepest level",
+      "synonyms": [
+        "finally",
+        "in the end",
+        "fundamentally"
+      ],
+      "de": "letztlich, letzten Endes"
+    },
+    "prevail": {
+      "lemma": "prevail",
+      "pos": "verb",
+      "definition": "to win or prove stronger than an opponent",
+      "synonyms": [
+        "win",
+        "triumph",
+        "win out"
+      ],
+      "de": "sich durchsetzen, die Oberhand gewinnen"
+    },
+    "views": {
+      "lemma": "view",
+      "pos": "noun",
+      "definition": "an opinion or way of thinking",
+      "synonyms": [
+        "opinion",
+        "outlook",
+        "position"
+      ],
+      "de": "die Ansicht"
+    },
+    "rulers": {
+      "lemma": "ruler",
+      "pos": "noun",
+      "definition": "a person who governs a country",
+      "synonyms": [
+        "leader",
+        "governor",
+        "sovereign"
+      ],
+      "de": "der Herrscher; die Regierenden"
+    },
+    "particular": {
+      "lemma": "particular",
+      "pos": "adjective",
+      "definition": "specific; this one and not another",
+      "synonyms": [
+        "specific",
+        "certain",
+        "individual"
+      ],
+      "de": "bestimmt, besondere(r)"
+    },
+    "moments": {
+      "lemma": "moment",
+      "pos": "noun",
+      "definition": "a particular point or short period of time",
+      "synonyms": [
+        "instant",
+        "juncture",
+        "time"
+      ],
+      "de": "der Moment, der Augenblick"
+    },
+    "public": {
+      "lemma": "public",
+      "pos": "adjective",
+      "definition": "relating to the whole community; open to all",
+      "synonyms": [
+        "civic",
+        "community",
+        "communal"
+      ],
+      "de": "öffentlich"
+    },
+    "affairs": {
+      "lemma": "affair",
+      "pos": "noun",
+      "definition": "matters or business (public affairs = the business of government)",
+      "synonyms": [
+        "matters",
+        "business",
+        "concerns"
+      ],
+      "de": "die Angelegenheiten"
+    },
+    "stimulated": {
+      "lemma": "stimulate",
+      "pos": "verb",
+      "definition": "to stir up or excite",
+      "synonyms": [
+        "stir",
+        "arouse",
+        "provoke"
+      ],
+      "de": "anregen, aufstacheln"
+    },
+    "irregular": {
+      "lemma": "irregular",
+      "pos": "adjective",
+      "definition": "not controlled by rules or reason; disorderly",
+      "synonyms": [
+        "unruly",
+        "wayward",
+        "disorderly"
+      ],
+      "de": "ungeregelt, regellos"
+    },
+    "passion": {
+      "lemma": "passion",
+      "pos": "noun",
+      "definition": "a strong, uncontrolled feeling",
+      "synonyms": [
+        "emotion",
+        "fervor",
+        "frenzy"
+      ],
+      "de": "die Leidenschaft"
+    },
+    "call": {
+      "lemma": "call",
+      "pos": "verb",
+      "definition": "to demand loudly (call for = ask for)",
+      "synonyms": [
+        "demand",
+        "ask",
+        "clamor"
+      ],
+      "de": "fordern (call for = verlangen)"
+    },
+    "measures": {
+      "lemma": "measure",
+      "pos": "noun",
+      "definition": "an official action or law",
+      "synonyms": [
+        "action",
+        "step",
+        "law"
+      ],
+      "de": "die Maßnahme"
+    },
+    "afterwards": {
+      "lemma": "afterwards",
+      "pos": "adverb",
+      "definition": "at a later time",
+      "synonyms": [
+        "later",
+        "subsequently",
+        "then"
+      ],
+      "de": "danach, später"
+    },
+    "ready": {
+      "lemma": "ready",
+      "pos": "adjective",
+      "definition": "willing or quick to do something",
+      "synonyms": [
+        "willing",
+        "quick",
+        "inclined"
+      ],
+      "de": "bereit, geneigt"
+    },
+    "lament": {
+      "lemma": "lament",
+      "pos": "verb",
+      "definition": "to express sorrow or regret about something",
+      "synonyms": [
+        "regret",
+        "mourn",
+        "bewail"
+      ],
+      "de": "beklagen, bedauern"
+    },
+    "condemn": {
+      "lemma": "condemn",
+      "pos": "verb",
+      "definition": "to say strongly that something is wrong",
+      "synonyms": [
+        "denounce",
+        "censure",
+        "deplore"
+      ],
+      "de": "verurteilen"
+    },
+    "critical": {
+      "lemma": "critical",
+      "pos": "adjective",
+      "definition": "at a dangerous turning point",
+      "synonyms": [
+        "crucial",
+        "decisive",
+        "perilous"
+      ],
+      "de": "kritisch, entscheidend"
+    },
+    "salutary": {
+      "lemma": "salutary",
+      "pos": "adjective",
+      "definition": "having a good effect, though perhaps not pleasant",
+      "synonyms": [
+        "beneficial",
+        "helpful",
+        "wholesome"
+      ],
+      "de": "heilsam, nützlich"
+    },
+    "interference": {
+      "lemma": "interference",
+      "pos": "noun",
+      "definition": "stepping in to affect what others are doing",
+      "synonyms": [
+        "intervention",
+        "involvement",
+        "intercession"
+      ],
+      "de": "das Eingreifen"
+    },
+    "temperate": {
+      "lemma": "temperate",
+      "pos": "adjective",
+      "definition": "calm and moderate; not ruled by strong feeling",
+      "synonyms": [
+        "moderate",
+        "restrained",
+        "sober"
+      ],
+      "de": "besonnen, gemäßigt"
+    },
+    "respectable": {
+      "lemma": "respectable",
+      "pos": "adjective",
+      "definition": "deserving respect; of good standing",
+      "synonyms": [
+        "esteemed",
+        "reputable",
+        "worthy"
+      ],
+      "de": "angesehen, achtbar"
+    },
+    "body": {
+      "lemma": "body",
+      "pos": "noun",
+      "definition": "an organized group of people with a shared role",
+      "synonyms": [
+        "group",
+        "assembly",
+        "organization"
+      ],
+      "de": "das Gremium, die Körperschaft"
+    },
+    "citizens": {
+      "lemma": "citizen",
+      "pos": "noun",
+      "definition": "a person who belongs to a country and has rights in it",
+      "synonyms": [
+        "national",
+        "inhabitant",
+        "voter"
+      ],
+      "de": "der Bürger, die Bürgerin"
+    },
+    "order": {
+      "lemma": "order",
+      "pos": "noun",
+      "definition": "in order to = for the purpose of",
+      "synonyms": [
+        "purpose",
+        "aim"
+      ],
+      "de": "die Ordnung (in order to = um zu)"
+    },
+    "check": {
+      "lemma": "check",
+      "pos": "verb",
+      "definition": "to stop or hold back the progress of something",
+      "synonyms": [
+        "halt",
+        "curb",
+        "restrain",
+        "arrest"
+      ],
+      "de": "aufhalten, hemmen"
+    },
+    "misguided": {
+      "lemma": "misguided",
+      "pos": "adjective",
+      "definition": "based on bad judgment",
+      "synonyms": [
+        "mistaken",
+        "ill-advised",
+        "wrongheaded"
+      ],
+      "de": "fehlgeleitet, irregeleitet"
+    },
+    "career": {
+      "lemma": "career",
+      "pos": "noun",
+      "definition": "a fast, headlong course or rush (an old sense)",
+      "synonyms": [
+        "course",
+        "rush",
+        "headlong charge"
+      ],
+      "de": "der Lauf, der rasende Lauf"
+    },
+    "blow": {
+      "lemma": "blow",
+      "pos": "noun",
+      "definition": "a hard hit; here, a harmful act",
+      "synonyms": [
+        "stroke",
+        "strike",
+        "hit"
+      ],
+      "de": "der Schlag"
+    },
+    "meditated": {
+      "lemma": "meditate",
+      "pos": "verb",
+      "definition": "to plan or intend something (an old sense)",
+      "synonyms": [
+        "plan",
+        "intend",
+        "contemplate"
+      ],
+      "de": "planen, beabsichtigen"
+    },
+    "reason": {
+      "lemma": "reason",
+      "pos": "noun",
+      "definition": "the power to think clearly and sensibly",
+      "synonyms": [
+        "rationality",
+        "good sense",
+        "judgment"
+      ],
+      "de": "die Vernunft"
+    },
+    "justice": {
+      "lemma": "justice",
+      "pos": "noun",
+      "definition": "the quality of being fair and correct",
+      "synonyms": [
+        "fairness",
+        "rightness",
+        "validity"
+      ],
+      "de": "die Richtigkeit, die Berechtigung"
+    },
+    "truth": {
+      "lemma": "truth",
+      "pos": "noun",
+      "definition": "what is true or right",
+      "synonyms": [
+        "fact",
+        "verity",
+        "reality"
+      ],
+      "de": "die Wahrheit"
+    },
+    "regain": {
+      "lemma": "regain",
+      "pos": "verb",
+      "definition": "to get back something that was lost",
+      "synonyms": [
+        "recover",
+        "win back",
+        "retrieve"
+      ],
+      "de": "zurückgewinnen"
+    },
+    "authority": {
+      "lemma": "authority",
+      "pos": "noun",
+      "definition": "the accepted right to decide and to be obeyed",
+      "synonyms": [
+        "power",
+        "command",
+        "right to rule"
+      ],
+      "de": "die Autorität, die Geltung"
+    },
+    "mind": {
+      "lemma": "mind",
+      "pos": "noun",
+      "definition": "the part of a person that thinks and feels",
+      "synonyms": [
+        "consciousness",
+        "intellect",
+        "psyche"
+      ],
+      "de": "der Geist, das Bewusstsein"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate in meaning",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "präzise, genau"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language that has a meaning",
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words that express one idea",
+      "synonyms": [
+        "expression",
+        "wording",
+        "term"
+      ],
+      "de": "die Wendung, der Ausdruck"
+    },
+    "parry": {
+      "lemma": "parry",
+      "pos": "verb",
+      "definition": "to turn aside a blow or attack",
+      "synonyms": [
+        "deflect",
+        "ward off",
+        "fend off"
+      ],
+      "de": "parieren, abwehren"
+    },
+    "stay": {
+      "lemma": "stay",
+      "pos": "verb",
+      "definition": "to stop or delay something for a time (as in a stay of execution)",
+      "synonyms": [
+        "suspend",
+        "postpone",
+        "delay",
+        "halt"
+      ],
+      "de": "aufschieben, aussetzen"
+    },
+    "avert": {
+      "lemma": "avert",
+      "pos": "verb",
+      "definition": "to prevent something bad from happening at all",
+      "synonyms": [
+        "prevent",
+        "avoid",
+        "forestall"
+      ],
+      "de": "abwenden, verhüten"
+    },
+    "temper": {
+      "lemma": "temper",
+      "pos": "verb",
+      "definition": "to make something milder, weaker or less extreme",
+      "synonyms": [
+        "moderate",
+        "soften",
+        "tone down",
+        "qualify"
+      ],
+      "de": "mäßigen, abschwächen"
+    }
+  }
+}

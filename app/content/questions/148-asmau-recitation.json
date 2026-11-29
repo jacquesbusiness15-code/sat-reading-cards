@@ -1,0 +1,819 @@
+{
+  "id": "q-asmau-recitation",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "blocks": [
+    {
+      "text": "Nana Asma'u (1793 to 1864), a daughter of the founder of the Sokoto Caliphate in what is now northern Nigeria, wrote dozens of poems in Arabic, Fulfulde, and Hausa and trained women teachers who carried her work to rural villages. Because her poems survive as manuscripts, scholars have usually studied them as written literature. Historian Binta Lawal argues, however, that Asma'u composed her Hausa poems chiefly to be memorized and recited by village women who could not read, rather than to be read."
+    }
+  ],
+  "question": "Which finding, if true, would most directly support Lawal's argument?",
+  "choices": {
+    "A": "Fluent in several languages, Asma'u wrote most of her prose works on law, history, and theology in Arabic rather than in Hausa.",
+    "B": "Copies of Asma'u's Hausa poems were kept in the private libraries of learned men in several towns of the caliphate.",
+    "C": "Asma'u's Hausa poems, unlike her prose, rely heavily on refrains and on long lists that are repeated in full at regular intervals.",
+    "D": "Many of Asma'u's Hausa poems recount the lives of devout women from early Islamic history and praise their learning."
+  },
+  "answer": "C",
+  "explanation": "Lawal's claim is about how the Hausa poems were meant to be used: heard and memorized, not read. Refrains and lists repeated in full are devices that help listeners remember and reciters perform, and they are largely redundant for someone with the page in front of them; that they appear in the poems but not in her prose points to an oral purpose.",
+  "why": {
+    "A": "Concerns her languages and her prose, not how the Hausa poems were meant to be used.",
+    "B": "Points the other way. Copies in scholars' libraries suggest the poems were read by literate men, which fits the traditional view.",
+    "D": "Describes the poems' subject matter. Poems about learned women could be read or recited, so this does not bear on Lawal's claim."
+  },
+  "glossary": {
+    "nana": {
+      "lemma": "Nana",
+      "pos": "proper noun",
+      "definition": "part of the name of Nana Asma'u, a nineteenth-century poet and teacher",
+      "synonyms": [],
+      "de": "Nana (Ehrenname)"
+    },
+    "asma'u": {
+      "lemma": "Asma'u",
+      "pos": "proper noun",
+      "definition": "Nana Asma'u (1793 to 1864), poet, scholar and teacher of the Sokoto Caliphate",
+      "synonyms": [],
+      "de": "Asma'u (Name)"
+    },
+    "daughter": {
+      "lemma": "daughter",
+      "pos": "noun",
+      "definition": "a female child of a parent",
+      "synonyms": [
+        "female child",
+        "offspring"
+      ],
+      "de": "die Tochter"
+    },
+    "founder": {
+      "lemma": "founder",
+      "pos": "noun",
+      "definition": "a person who starts an organization or state",
+      "synonyms": [
+        "creator",
+        "originator",
+        "establisher"
+      ],
+      "de": "der Gründer"
+    },
+    "sokoto": {
+      "lemma": "Sokoto",
+      "pos": "proper noun",
+      "definition": "a city in northwestern Nigeria; the Sokoto Caliphate was an Islamic state founded there in the early 1800s",
+      "synonyms": [],
+      "de": "Sokoto (Stadt in Nigeria)"
+    },
+    "caliphate": {
+      "lemma": "caliphate",
+      "pos": "noun",
+      "definition": "a state ruled by a caliph, an Islamic political and religious leader",
+      "synonyms": [
+        "Islamic state",
+        "empire",
+        "realm"
+      ],
+      "de": "das Kalifat"
+    },
+    "northern": {
+      "lemma": "northern",
+      "pos": "adjective",
+      "definition": "in or of the north",
+      "synonyms": [
+        "north",
+        "northerly",
+        "boreal"
+      ],
+      "de": "nördlich, Nord-"
+    },
+    "nigeria": {
+      "lemma": "Nigeria",
+      "pos": "proper noun",
+      "definition": "a country in West Africa",
+      "synonyms": [],
+      "de": "Nigeria"
+    },
+    "wrote": {
+      "lemma": "write",
+      "pos": "verb",
+      "definition": "to put words on a surface",
+      "synonyms": [
+        "pen",
+        "put down",
+        "compose"
+      ],
+      "de": "schreiben"
+    },
+    "dozens": {
+      "lemma": "dozen",
+      "pos": "noun",
+      "definition": "a group of twelve ('dozens' = many, several groups of twelve)",
+      "synonyms": [
+        "many",
+        "scores",
+        "numerous"
+      ],
+      "de": "das Dutzend"
+    },
+    "poems": {
+      "lemma": "poem",
+      "pos": "noun",
+      "definition": "a piece of writing in verse",
+      "synonyms": [
+        "verse",
+        "poetry",
+        "ode"
+      ],
+      "de": "das Gedicht"
+    },
+    "arabic": {
+      "lemma": "Arabic",
+      "pos": "proper noun",
+      "definition": "the Arabic language",
+      "synonyms": [],
+      "de": "das Arabisch"
+    },
+    "fulfulde": {
+      "lemma": "Fulfulde",
+      "pos": "proper noun",
+      "definition": "the language of the Fulani people of West Africa",
+      "synonyms": [],
+      "de": "Fulfulde (Sprache der Fulbe)"
+    },
+    "hausa": {
+      "lemma": "Hausa",
+      "pos": "proper noun",
+      "definition": "a major language of northern Nigeria and nearby regions",
+      "synonyms": [],
+      "de": "Hausa (Sprache)"
+    },
+    "trained": {
+      "lemma": "train",
+      "pos": "verb",
+      "definition": "to teach someone the skills of a job",
+      "synonyms": [
+        "taught",
+        "instructed",
+        "prepared"
+      ],
+      "de": "ausbilden"
+    },
+    "women": {
+      "lemma": "woman",
+      "pos": "noun",
+      "definition": "adult female people",
+      "synonyms": [
+        "ladies",
+        "females"
+      ],
+      "de": "die Frauen"
+    },
+    "teachers": {
+      "lemma": "teacher",
+      "pos": "noun",
+      "definition": "a person who teaches in a school",
+      "synonyms": [
+        "instructor",
+        "educator",
+        "tutor"
+      ],
+      "de": "der Lehrer, die Lehrerin"
+    },
+    "carried": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to take something from one place to another",
+      "synonyms": [
+        "took",
+        "brought",
+        "spread"
+      ],
+      "de": "tragen, verbreiten"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "tasks done as part of a job",
+      "synonyms": [
+        "labor",
+        "duties",
+        "tasks"
+      ],
+      "de": "die Arbeit"
+    },
+    "rural": {
+      "lemma": "rural",
+      "pos": "adjective",
+      "definition": "relating to the countryside",
+      "synonyms": [
+        "country",
+        "agricultural",
+        "pastoral"
+      ],
+      "de": "ländlich"
+    },
+    "villages": {
+      "lemma": "village",
+      "pos": "noun",
+      "definition": "a small group of houses in the country, smaller than a town",
+      "synonyms": [
+        "hamlet",
+        "settlement",
+        "community"
+      ],
+      "de": "das Dorf"
+    },
+    "survive": {
+      "lemma": "survive",
+      "pos": "verb",
+      "definition": "to continue to live, especially in difficult conditions",
+      "synonyms": [
+        "persist",
+        "endure",
+        "live on"
+      ],
+      "de": "überleben"
+    },
+    "manuscripts": {
+      "lemma": "manuscript",
+      "pos": "noun",
+      "definition": "a text written by hand",
+      "synonyms": [
+        "handwritten copy",
+        "draft",
+        "document"
+      ],
+      "de": "das Manuskript, die Handschrift"
+    },
+    "scholars": {
+      "lemma": "scholar",
+      "pos": "noun",
+      "definition": "a person who studies a subject in depth, especially at a university",
+      "synonyms": [
+        "academic",
+        "researcher",
+        "expert"
+      ],
+      "de": "der Gelehrte, der Wissenschaftler"
+    },
+    "usually": {
+      "lemma": "usually",
+      "pos": "adverb",
+      "definition": "in most cases",
+      "synonyms": [
+        "normally",
+        "generally",
+        "typically"
+      ],
+      "de": "gewöhnlich, meistens"
+    },
+    "studied": {
+      "lemma": "study",
+      "pos": "verb",
+      "definition": "to examine something carefully in order to learn about it",
+      "synonyms": [
+        "examined",
+        "researched",
+        "investigated"
+      ],
+      "de": "untersuchen, erforschen"
+    },
+    "written": {
+      "lemma": "write",
+      "pos": "verb",
+      "definition": "to create a text or poem",
+      "synonyms": [
+        "composed",
+        "authored",
+        "penned"
+      ],
+      "de": "schreiben, verfassen"
+    },
+    "literature": {
+      "lemma": "literature",
+      "pos": "noun",
+      "definition": "written works valued as art, such as novels and poetry",
+      "synonyms": [
+        "writing",
+        "letters",
+        "belles-lettres"
+      ],
+      "de": "die Literatur"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "binta": {
+      "lemma": "Binta",
+      "pos": "proper noun",
+      "definition": "first name of Binta Lawal, a historian in the text",
+      "synonyms": [],
+      "de": "Binta (Vorname)"
+    },
+    "lawal": {
+      "lemma": "Lawal",
+      "pos": "proper noun",
+      "definition": "surname of Binta Lawal, a historian in the text",
+      "synonyms": [],
+      "de": "Lawal (Nachname)"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "but; on the other hand",
+      "synonyms": [
+        "but",
+        "yet",
+        "nevertheless"
+      ],
+      "de": "jedoch, aber"
+    },
+    "composed": {
+      "lemma": "compose",
+      "pos": "verb",
+      "definition": "to write a poem or piece of music",
+      "synonyms": [
+        "wrote",
+        "created",
+        "penned"
+      ],
+      "de": "verfassen, dichten"
+    },
+    "chiefly": {
+      "lemma": "chiefly",
+      "pos": "adverb",
+      "definition": "mainly; mostly",
+      "synonyms": [
+        "mainly",
+        "primarily",
+        "principally"
+      ],
+      "de": "hauptsächlich, vor allem"
+    },
+    "memorized": {
+      "lemma": "memorize",
+      "pos": "verb",
+      "definition": "to learn something so you remember it exactly",
+      "synonyms": [
+        "learned by heart",
+        "committed to memory",
+        "learned"
+      ],
+      "de": "auswendig lernen"
+    },
+    "recited": {
+      "lemma": "recite",
+      "pos": "verb",
+      "definition": "to say a poem or text aloud from memory",
+      "synonyms": [
+        "declaim",
+        "perform",
+        "repeat"
+      ],
+      "de": "vortragen, rezitieren"
+    },
+    "village": {
+      "lemma": "village",
+      "pos": "noun",
+      "definition": "a small group of houses in the countryside",
+      "synonyms": [
+        "hamlet",
+        "settlement",
+        "small town"
+      ],
+      "de": "das Dorf"
+    },
+    "read": {
+      "lemma": "read",
+      "pos": "verb",
+      "definition": "to look at and understand written words",
+      "synonyms": [
+        "peruse",
+        "study",
+        "look at"
+      ],
+      "de": "lesen"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "discovery",
+        "result",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "definition": "in accordance with fact; correct",
+      "synonyms": [
+        "accurate",
+        "correct",
+        "factual"
+      ],
+      "de": "wahr, zutreffend"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "in a clear, immediate way, without anything in between",
+      "synonyms": [
+        "straightforwardly",
+        "immediately",
+        "plainly"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to agree with and argue in favor of something",
+      "synonyms": [
+        "back",
+        "endorse",
+        "agree with"
+      ],
+      "de": "unterstützen, befürworten"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim and the reasons given for believing it",
+      "synonyms": [
+        "case",
+        "claim",
+        "reasoning",
+        "thesis"
+      ],
+      "de": "das Argument, die These"
+    },
+    "fluent": {
+      "lemma": "fluent",
+      "pos": "adjective",
+      "definition": "able to speak a language easily and well",
+      "synonyms": [
+        "proficient",
+        "articulate",
+        "skilled"
+      ],
+      "de": "fließend"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "languages": {
+      "lemma": "language",
+      "pos": "noun",
+      "definition": "a system of words and grammar used by a group of people to communicate",
+      "synonyms": [
+        "tongue",
+        "speech",
+        "idiom"
+      ],
+      "de": "die Sprache"
+    },
+    "prose": {
+      "lemma": "prose",
+      "pos": "noun",
+      "definition": "ordinary written language, not in verse",
+      "synonyms": [
+        "plain writing",
+        "text",
+        "non-verse"
+      ],
+      "de": "die Prosa"
+    },
+    "works": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "a piece of writing",
+      "synonyms": [
+        "writing",
+        "composition",
+        "text"
+      ],
+      "de": "das Werk"
+    },
+    "law": {
+      "lemma": "law",
+      "pos": "noun",
+      "definition": "the system of rules that a country enforces through its courts",
+      "synonyms": [
+        "legal system",
+        "legislation",
+        "rules"
+      ],
+      "de": "das Recht, das Gesetz"
+    },
+    "history": {
+      "lemma": "history",
+      "pos": "noun",
+      "definition": "the past events of a people, country or religion",
+      "synonyms": [
+        "past",
+        "heritage",
+        "chronicle"
+      ],
+      "de": "die Geschichte"
+    },
+    "theology": {
+      "lemma": "theology",
+      "pos": "noun",
+      "definition": "the study of religious belief and of God",
+      "synonyms": [
+        "divinity",
+        "religious studies",
+        "doctrine"
+      ],
+      "de": "die Theologie"
+    },
+    "copies": {
+      "lemma": "copy",
+      "pos": "noun",
+      "definition": "a single written reproduction of a text",
+      "synonyms": [
+        "manuscript",
+        "transcript",
+        "duplicate"
+      ],
+      "de": "die Abschrift, die Kopie"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to store something in a place",
+      "synonyms": [
+        "stored",
+        "held",
+        "preserved"
+      ],
+      "de": "aufbewahren"
+    },
+    "private": {
+      "lemma": "private",
+      "pos": "adjective",
+      "definition": "belonging to one person, not public",
+      "synonyms": [
+        "personal",
+        "own",
+        "individual"
+      ],
+      "de": "privat"
+    },
+    "libraries": {
+      "lemma": "library",
+      "pos": "noun",
+      "definition": "a collection of books and manuscripts",
+      "synonyms": [
+        "collection",
+        "archive",
+        "book room"
+      ],
+      "de": "die Bibliothek"
+    },
+    "learned": {
+      "lemma": "learned",
+      "pos": "adjective",
+      "definition": "having much knowledge from study",
+      "synonyms": [
+        "scholarly",
+        "erudite",
+        "educated"
+      ],
+      "de": "gelehrt"
+    },
+    "men": {
+      "lemma": "man",
+      "pos": "noun",
+      "definition": "an adult male person",
+      "synonyms": [
+        "gentlemen",
+        "males"
+      ],
+      "de": "der Mann"
+    },
+    "towns": {
+      "lemma": "town",
+      "pos": "noun",
+      "definition": "settlements larger than villages",
+      "synonyms": [
+        "municipalities",
+        "boroughs"
+      ],
+      "de": "die Stadt"
+    },
+    "unlike": {
+      "lemma": "unlike",
+      "pos": "preposition",
+      "definition": "in contrast to; different from",
+      "synonyms": [
+        "in contrast to",
+        "different from",
+        "as opposed to"
+      ],
+      "de": "im Gegensatz zu, anders als"
+    },
+    "rely": {
+      "lemma": "rely",
+      "pos": "verb",
+      "definition": "to depend on something ('rely on')",
+      "synonyms": [
+        "depend",
+        "count",
+        "lean"
+      ],
+      "de": "sich verlassen (auf)"
+    },
+    "heavily": {
+      "lemma": "heavily",
+      "pos": "adverb",
+      "definition": "to a great degree; in large amounts",
+      "synonyms": [
+        "substantially",
+        "greatly",
+        "extensively"
+      ],
+      "de": "stark, in großem Umfang"
+    },
+    "refrains": {
+      "lemma": "refrain",
+      "pos": "noun",
+      "definition": "a line or group of lines repeated regularly in a poem or song",
+      "synonyms": [
+        "chorus",
+        "burden",
+        "repeated line"
+      ],
+      "de": "der Refrain, der Kehrreim"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adjective",
+      "definition": "having many items; great in length",
+      "synonyms": [
+        "lengthy",
+        "extended",
+        "extensive"
+      ],
+      "de": "lang"
+    },
+    "lists": {
+      "lemma": "list",
+      "pos": "noun",
+      "definition": "a series of items written or said one after another",
+      "synonyms": [
+        "series",
+        "catalog",
+        "sequence"
+      ],
+      "de": "die Liste, die Aufzählung"
+    },
+    "repeated": {
+      "lemma": "repeated",
+      "pos": "adjective",
+      "definition": "happening again and again",
+      "synonyms": [
+        "recurring",
+        "periodic",
+        "regular"
+      ],
+      "de": "wiederholt, wiederkehrend"
+    },
+    "full": {
+      "lemma": "full",
+      "pos": "noun",
+      "definition": "'in full': completely, with nothing left out",
+      "synonyms": [
+        "entirety",
+        "whole",
+        "completeness"
+      ],
+      "de": "vollständig ('in voller Länge')"
+    },
+    "regular": {
+      "lemma": "regular",
+      "pos": "adjective",
+      "definition": "happening at fixed, even times or spaces",
+      "synonyms": [
+        "even",
+        "steady",
+        "periodic"
+      ],
+      "de": "regelmäßig"
+    },
+    "intervals": {
+      "lemma": "interval",
+      "pos": "noun",
+      "definition": "a space of time or text between two points ('at intervals' = every so often)",
+      "synonyms": [
+        "gap",
+        "pause",
+        "space"
+      ],
+      "de": "der Abstand, das Intervall"
+    },
+    "recount": {
+      "lemma": "recount",
+      "pos": "verb",
+      "definition": "to tell the story of something",
+      "synonyms": [
+        "narrate",
+        "relate",
+        "tell"
+      ],
+      "de": "erzählen, schildern"
+    },
+    "lives": {
+      "lemma": "life",
+      "pos": "noun",
+      "definition": "the experience of living as a person ('moral lives')",
+      "synonyms": [
+        "existence",
+        "experience",
+        "being"
+      ],
+      "de": "das Leben"
+    },
+    "devout": {
+      "lemma": "devout",
+      "pos": "adjective",
+      "definition": "deeply religious",
+      "synonyms": [
+        "pious",
+        "faithful",
+        "religious"
+      ],
+      "de": "fromm"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "happening near the beginning of a period or development",
+      "synonyms": [
+        "first",
+        "initial",
+        "pioneering"
+      ],
+      "de": "früh"
+    },
+    "islamic": {
+      "lemma": "Islamic",
+      "pos": "proper noun",
+      "definition": "relating to Islam, the religion of Muslims",
+      "synonyms": [],
+      "de": "islamisch"
+    },
+    "praise": {
+      "lemma": "praise",
+      "pos": "verb",
+      "definition": "to say good things about someone or something",
+      "synonyms": [
+        "admire",
+        "commend",
+        "applaud"
+      ],
+      "de": "loben, preisen"
+    },
+    "learning": {
+      "lemma": "learning",
+      "pos": "noun",
+      "definition": "the gaining of knowledge or skill",
+      "synonyms": [
+        "study",
+        "education",
+        "acquisition"
+      ],
+      "de": "das Lernen"
+    }
+  }
+}

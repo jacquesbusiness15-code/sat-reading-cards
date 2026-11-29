@@ -1,0 +1,600 @@
+{
+  "id": "q-inner-core-rotation",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Earth's inner core, a solid sphere of iron and nickel, is separated from the rocky mantle by the liquid outer core, so it could in principle rotate at a slightly different rate from the rest of the planet. Seismic waves from earthquakes that recur at nearly the same spot offer a test: if the inner core turned in step with the mantle, waves from each repeat would cross it along the same path and arrive at distant stations with identical travel times. ______ the travel times of some of these waves have shifted subtly over the decades, suggesting that the inner core does not turn exactly in step with the mantle."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Moreover,",
+    "B": "Likewise,",
+    "C": "Instead,",
+    "D": "Consequently,"
+  },
+  "answer": "C",
+  "explanation": "The second sentence describes what would happen if the inner core turned in step with the mantle: identical travel times. The last sentence reports what was actually observed, travel times that shifted. \"Instead\" marks that the observation replaced the expected result.",
+  "why": {
+    "A": "Adds rather than contrasts. Shifting travel times do not add to the predicted identical ones; they contradict them.",
+    "B": "Signals similarity, but the observed shifts are the opposite of the identical times the test predicts.",
+    "D": "Implies cause and effect, but the shifts are not a result of the hypothetical in-step rotation; they are evidence against it."
+  },
+  "glossary": {
+    "earth": {
+      "lemma": "Earth",
+      "pos": "proper noun",
+      "definition": "the planet we live on",
+      "synonyms": [
+        "the world",
+        "the globe"
+      ],
+      "de": "die Erde"
+    },
+    "inner": {
+      "lemma": "inner",
+      "pos": "adjective",
+      "definition": "nearer to the center",
+      "synonyms": [
+        "interior",
+        "central",
+        "innermost"
+      ],
+      "de": "inner"
+    },
+    "core": {
+      "lemma": "core",
+      "pos": "noun",
+      "definition": "the central part of a planet",
+      "synonyms": [
+        "center",
+        "heart",
+        "nucleus"
+      ],
+      "de": "der Kern"
+    },
+    "solid": {
+      "lemma": "solid",
+      "pos": "adjective",
+      "definition": "firm and hard, not liquid or gas",
+      "synonyms": [
+        "rigid",
+        "hard",
+        "firm"
+      ],
+      "de": "fest"
+    },
+    "sphere": {
+      "lemma": "sphere",
+      "pos": "noun",
+      "definition": "a round object like a ball",
+      "synonyms": [
+        "ball",
+        "globe",
+        "orb"
+      ],
+      "de": "die Kugel"
+    },
+    "iron": {
+      "lemma": "iron",
+      "pos": "noun",
+      "definition": "a strong, hard metal",
+      "synonyms": [
+        "Fe",
+        "metal"
+      ],
+      "de": "das Eisen"
+    },
+    "nickel": {
+      "lemma": "nickel",
+      "pos": "noun",
+      "definition": "a hard, silvery-white metal",
+      "synonyms": [
+        "Ni",
+        "metal"
+      ],
+      "de": "das Nickel"
+    },
+    "separated": {
+      "lemma": "separate",
+      "pos": "verb",
+      "definition": "to keep apart",
+      "synonyms": [
+        "divide",
+        "isolate",
+        "part"
+      ],
+      "de": "trennen"
+    },
+    "rocky": {
+      "lemma": "rocky",
+      "pos": "adjective",
+      "definition": "made of rock",
+      "synonyms": [
+        "stony",
+        "rock-like"
+      ],
+      "de": "felsig, Gesteins-"
+    },
+    "mantle": {
+      "lemma": "mantle",
+      "pos": "noun",
+      "definition": "the thick layer of hot rock between Earth's crust and its core",
+      "synonyms": [
+        "middle layer",
+        "rock layer"
+      ],
+      "de": "der Erdmantel"
+    },
+    "liquid": {
+      "lemma": "liquid",
+      "pos": "adjective",
+      "definition": "flowing freely like water",
+      "synonyms": [
+        "fluid",
+        "molten",
+        "runny"
+      ],
+      "de": "flüssig"
+    },
+    "outer": {
+      "lemma": "outer",
+      "pos": "adjective",
+      "definition": "farther from the center",
+      "synonyms": [
+        "external",
+        "exterior",
+        "outlying"
+      ],
+      "de": "äußer"
+    },
+    "principle": {
+      "lemma": "principle",
+      "pos": "noun",
+      "definition": "\"in principle\": in theory, though not yet shown in practice",
+      "synonyms": [
+        "theory",
+        "concept",
+        "idea"
+      ],
+      "de": "das Prinzip"
+    },
+    "rotate": {
+      "lemma": "rotate",
+      "pos": "verb",
+      "definition": "to turn around a center or axis",
+      "synonyms": [
+        "spin",
+        "turn",
+        "revolve"
+      ],
+      "de": "rotieren, sich drehen"
+    },
+    "slightly": {
+      "lemma": "slightly",
+      "pos": "adverb",
+      "definition": "a little",
+      "synonyms": [
+        "a little",
+        "somewhat",
+        "marginally"
+      ],
+      "de": "leicht, geringfügig"
+    },
+    "different": {
+      "lemma": "different",
+      "pos": "adjective",
+      "definition": "not the same",
+      "synonyms": [
+        "distinct",
+        "dissimilar",
+        "unlike"
+      ],
+      "de": "unterschiedlich, anders"
+    },
+    "rate": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "how fast something happens",
+      "synonyms": [
+        "pace",
+        "speed",
+        "tempo"
+      ],
+      "de": "die Geschwindigkeit, die Rate"
+    },
+    "rest": {
+      "lemma": "rest",
+      "pos": "noun",
+      "definition": "the part that remains",
+      "synonyms": [
+        "remainder",
+        "balance",
+        "others"
+      ],
+      "de": "der Rest"
+    },
+    "planet": {
+      "lemma": "planet",
+      "pos": "noun",
+      "definition": "a large round body in space that moves around a star",
+      "synonyms": [
+        "world",
+        "celestial body"
+      ],
+      "de": "der Planet"
+    },
+    "seismic": {
+      "lemma": "seismic",
+      "pos": "adjective",
+      "definition": "relating to earthquakes or vibrations of the earth",
+      "synonyms": [
+        "earthquake-related",
+        "tectonic"
+      ],
+      "de": "seismisch"
+    },
+    "waves": {
+      "lemma": "wave",
+      "pos": "noun",
+      "definition": "a vibration that travels through a material",
+      "synonyms": [
+        "vibration",
+        "pulse",
+        "tremor"
+      ],
+      "de": "die Welle"
+    },
+    "earthquakes": {
+      "lemma": "earthquake",
+      "pos": "noun",
+      "definition": "a sudden, violent shaking of the ground",
+      "synonyms": [
+        "quake",
+        "tremor",
+        "seism"
+      ],
+      "de": "das Erdbeben"
+    },
+    "recur": {
+      "lemma": "recur",
+      "pos": "verb",
+      "definition": "to happen again",
+      "synonyms": [
+        "repeat",
+        "return",
+        "reoccur"
+      ],
+      "de": "wiederkehren, sich wiederholen"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost; not quite",
+      "synonyms": [
+        "almost",
+        "practically",
+        "virtually"
+      ],
+      "de": "fast, beinahe"
+    },
+    "spot": {
+      "lemma": "spot",
+      "pos": "noun",
+      "definition": "a particular place",
+      "synonyms": [
+        "place",
+        "location",
+        "site"
+      ],
+      "de": "die Stelle"
+    },
+    "offer": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to provide or supply",
+      "synonyms": [
+        "provide",
+        "give",
+        "present"
+      ],
+      "de": "bieten, liefern"
+    },
+    "test": {
+      "lemma": "test",
+      "pos": "noun",
+      "definition": "a way of finding out whether something is true",
+      "synonyms": [
+        "trial",
+        "check",
+        "experiment"
+      ],
+      "de": "der Test, die Prüfung"
+    },
+    "turned": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "to rotate; to move in a circle",
+      "synonyms": [
+        "rotate",
+        "spin",
+        "revolve"
+      ],
+      "de": "sich drehen"
+    },
+    "step": {
+      "lemma": "step",
+      "pos": "noun",
+      "definition": "\"in step with\": moving at the same pace as",
+      "synonyms": [
+        "pace",
+        "stride",
+        "rhythm"
+      ],
+      "de": "der Schritt, der Gleichschritt"
+    },
+    "repeat": {
+      "lemma": "repeat",
+      "pos": "noun",
+      "definition": "something that happens again",
+      "synonyms": [
+        "recurrence",
+        "repetition",
+        "rerun"
+      ],
+      "de": "die Wiederholung"
+    },
+    "cross": {
+      "lemma": "cross",
+      "pos": "verb",
+      "definition": "to pass through from one side to the other",
+      "synonyms": [
+        "traverse",
+        "pass through",
+        "go across"
+      ],
+      "de": "durchqueren"
+    },
+    "path": {
+      "lemma": "path",
+      "pos": "noun",
+      "definition": "the route along which something moves",
+      "synonyms": [
+        "route",
+        "course",
+        "track"
+      ],
+      "de": "der Weg, die Bahn"
+    },
+    "arrive": {
+      "lemma": "arrive",
+      "pos": "verb",
+      "definition": "to reach a place",
+      "synonyms": [
+        "reach",
+        "get to",
+        "come"
+      ],
+      "de": "ankommen"
+    },
+    "distant": {
+      "lemma": "distant",
+      "pos": "adjective",
+      "definition": "far away",
+      "synonyms": [
+        "remote",
+        "far-off",
+        "faraway"
+      ],
+      "de": "entfernt, fern"
+    },
+    "stations": {
+      "lemma": "station",
+      "pos": "noun",
+      "definition": "a place with equipment for measuring something, such as earthquakes",
+      "synonyms": [
+        "post",
+        "base",
+        "observatory"
+      ],
+      "de": "die Station, die Messstation"
+    },
+    "identical": {
+      "lemma": "identical",
+      "pos": "adjective",
+      "definition": "exactly the same in every way",
+      "synonyms": [
+        "the same",
+        "matching",
+        "equal"
+      ],
+      "de": "identisch, gleich"
+    },
+    "travel": {
+      "lemma": "travel",
+      "pos": "noun",
+      "definition": "movement from one place to another",
+      "synonyms": [
+        "passage",
+        "transit",
+        "journey"
+      ],
+      "de": "die Laufzeit (travel time), die Reise"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "how long something takes",
+      "synonyms": [
+        "duration",
+        "period",
+        "span"
+      ],
+      "de": "die Zeit, die Dauer"
+    },
+    "shifted": {
+      "lemma": "shift",
+      "pos": "verb",
+      "definition": "to change slightly",
+      "synonyms": [
+        "change",
+        "vary",
+        "move"
+      ],
+      "de": "sich verschieben, sich verändern"
+    },
+    "subtly": {
+      "lemma": "subtly",
+      "pos": "adverb",
+      "definition": "in a slight way that is hard to notice",
+      "synonyms": [
+        "slightly",
+        "delicately",
+        "faintly"
+      ],
+      "de": "subtil, geringfügig"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "ten-year period"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "suggesting": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to indicate that something is probably true",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "darauf hindeuten"
+    },
+    "turn": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "to rotate; to move in a circle",
+      "synonyms": [
+        "rotate",
+        "spin",
+        "revolve"
+      ],
+      "de": "sich drehen"
+    },
+    "exactly": {
+      "lemma": "exactly",
+      "pos": "adverb",
+      "definition": "precisely; in every detail",
+      "synonyms": [
+        "precisely",
+        "perfectly",
+        "completely"
+      ],
+      "de": "genau"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick from",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahlmöglichkeit, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "rational"
+      ],
+      "de": "logisch"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "der Übergang, das Bindewort"
+    },
+    "moreover": {
+      "lemma": "moreover",
+      "pos": "adverb",
+      "definition": "in addition; used to add a further point",
+      "synonyms": [
+        "furthermore",
+        "besides",
+        "also"
+      ],
+      "de": "außerdem"
+    },
+    "likewise": {
+      "lemma": "likewise",
+      "pos": "adverb",
+      "definition": "in the same way",
+      "synonyms": [
+        "similarly",
+        "equally",
+        "also"
+      ],
+      "de": "ebenso"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative to what was expected",
+      "synonyms": [
+        "rather",
+        "in contrast",
+        "alternatively"
+      ],
+      "de": "stattdessen"
+    },
+    "consequently": {
+      "lemma": "consequently",
+      "pos": "adverb",
+      "definition": "as a result",
+      "synonyms": [
+        "therefore",
+        "thus",
+        "hence"
+      ],
+      "de": "folglich"
+    }
+  }
+}

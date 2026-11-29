@@ -1,0 +1,823 @@
+{
+  "id": "q-roof-seasons",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "Painting roofs white reflects sunlight and is widely promoted as a way to keep buildings cool. Planted \"green\" roofs, covered with a layer of soil and vegetation, also cool buildings, though their surfaces stay slightly warmer than white ones in the sun. Building scientist Amara Lindqvist monitored three test buildings for a full year in a city with hot summers and cold winters. She argues that in such climates, green roofs serve buildings better than white roofs do in both seasons."
+    }
+  ],
+  "table": {
+    "title": "Results for three test roofs",
+    "columns": [
+      "Roof",
+      "Peak summer roof surface temperature (°C)",
+      "Peak summer temperature in top-floor room (°C)",
+      "Winter heating energy (kWh per m²)"
+    ],
+    "rows": [
+      [
+        "Dark (conventional)",
+        "72",
+        "31",
+        "110"
+      ],
+      [
+        "White",
+        "38",
+        "27",
+        "116"
+      ],
+      [
+        "Green",
+        "41",
+        "26",
+        "98"
+      ]
+    ]
+  },
+  "question": "Which choice most effectively uses data from the table to support Lindqvist's argument?",
+  "choices": {
+    "A": "At 38 degrees, the white roof's peak summer surface temperature was 34 degrees lower than the dark roof's and the lowest of the three.",
+    "B": "Green roofs kept the peak summer surface temperature 31 degrees below that of the dark roof, at 41 degrees compared with 72.",
+    "C": "In winter, the building with the white roof needed 6 more kilowatt-hours of heating per square meter than the building with the dark roof did.",
+    "D": "The room under the green roof peaked 1 degree cooler in summer than the room under the white roof, and in winter the green-roofed building needed 18 fewer kilowatt-hours of heating per square meter."
+  },
+  "answer": "D",
+  "explanation": "Lindqvist compares green roofs with white roofs, in summer and in winter. D is the only choice that makes that comparison in both seasons: the room under the green roof peaked at 26 degrees against 27 under the white roof, and the green-roofed building needed 98 kilowatt-hours of heating per square meter against 116.",
+  "why": {
+    "A": "True but works the other way. It praises the white roof, and it compares white with dark rather than green with white.",
+    "B": "True but wrong comparison. It sets the green roof against the dark roof, not the white roof, and covers summer only; on surface temperature the white roof actually did slightly better.",
+    "C": "True but half the comparison. It shows a winter drawback of white roofs compared with dark ones but says nothing about green roofs."
+  },
+  "glossary": {
+    "painting": {
+      "lemma": "paint",
+      "pos": "verb",
+      "definition": "to cover a surface with paint",
+      "synonyms": [
+        "coating",
+        "covering",
+        "colouring"
+      ],
+      "de": "streichen, anstreichen"
+    },
+    "roofs": {
+      "lemma": "roof",
+      "pos": "noun",
+      "definition": "the covering on top of a building",
+      "synonyms": [
+        "rooftops",
+        "coverings",
+        "tops"
+      ],
+      "de": "das Dach"
+    },
+    "white": {
+      "lemma": "white",
+      "pos": "adjective",
+      "definition": "having the color of snow",
+      "synonyms": [
+        "pale",
+        "bright"
+      ],
+      "de": "weiß"
+    },
+    "reflects": {
+      "lemma": "reflect",
+      "pos": "verb",
+      "definition": "to throw back light or heat from a surface",
+      "synonyms": [
+        "bounces back",
+        "throws back",
+        "mirrors"
+      ],
+      "de": "reflektieren"
+    },
+    "sunlight": {
+      "lemma": "sunlight",
+      "pos": "noun",
+      "definition": "light from the sun",
+      "synonyms": [
+        "sunshine",
+        "daylight",
+        "sun"
+      ],
+      "de": "das Sonnenlicht"
+    },
+    "widely": {
+      "lemma": "widely",
+      "pos": "adverb",
+      "definition": "by many people; over a large area",
+      "synonyms": [
+        "broadly",
+        "extensively",
+        "commonly"
+      ],
+      "de": "weithin, vielfach"
+    },
+    "promoted": {
+      "lemma": "promote",
+      "pos": "verb",
+      "definition": "to recommend something and encourage people to use it",
+      "synonyms": [
+        "advocated",
+        "championed",
+        "encouraged"
+      ],
+      "de": "beworben, propagiert"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "a manner or method ('either way' = whichever is chosen)",
+      "synonyms": [
+        "manner",
+        "method",
+        "case"
+      ],
+      "de": "die Weise (so oder so)"
+    },
+    "keep": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to cause something to stay in a certain state",
+      "synonyms": [
+        "maintain",
+        "hold",
+        "leave"
+      ],
+      "de": "halten"
+    },
+    "buildings": {
+      "lemma": "building",
+      "pos": "noun",
+      "definition": "a structure with walls and a roof, such as a house or museum",
+      "synonyms": [
+        "structure",
+        "edifice",
+        "construction"
+      ],
+      "de": "das Gebäude"
+    },
+    "cool": {
+      "lemma": "cool",
+      "pos": "verb",
+      "definition": "to become colder",
+      "synonyms": [
+        "chill",
+        "lose heat"
+      ],
+      "de": "abkühlen"
+    },
+    "planted": {
+      "lemma": "planted",
+      "pos": "adjective",
+      "definition": "with plants growing on it",
+      "synonyms": [
+        "vegetated",
+        "sown",
+        "cultivated"
+      ],
+      "de": "bepflanzt"
+    },
+    "green": {
+      "lemma": "green",
+      "pos": "adjective",
+      "definition": "having the color of grass; here, covered with plants",
+      "synonyms": [
+        "planted",
+        "vegetated",
+        "leafy"
+      ],
+      "de": "grün, begrünt"
+    },
+    "covered": {
+      "lemma": "cover",
+      "pos": "verb",
+      "definition": "to put something over a surface",
+      "synonyms": [
+        "overlay",
+        "coat",
+        "face"
+      ],
+      "de": "bedecken, überziehen"
+    },
+    "layer": {
+      "lemma": "layer",
+      "pos": "noun",
+      "definition": "a level of material lying over or under another",
+      "synonyms": [
+        "stratum",
+        "bed",
+        "level"
+      ],
+      "de": "die Schicht"
+    },
+    "soil": {
+      "lemma": "soil",
+      "pos": "noun",
+      "definition": "the earth in which plants grow",
+      "synonyms": [
+        "earth",
+        "ground",
+        "dirt"
+      ],
+      "de": "der Boden, das Erdreich"
+    },
+    "vegetation": {
+      "lemma": "vegetation",
+      "pos": "noun",
+      "definition": "plants in general",
+      "synonyms": [
+        "plants",
+        "greenery",
+        "plant cover"
+      ],
+      "de": "die Vegetation, der Bewuchs"
+    },
+    "surfaces": {
+      "lemma": "surface",
+      "pos": "noun",
+      "definition": "the outside or top layer of something",
+      "synonyms": [
+        "exterior",
+        "face",
+        "outside"
+      ],
+      "de": "die Oberfläche"
+    },
+    "stay": {
+      "lemma": "stay",
+      "pos": "verb",
+      "definition": "to remain in the same state",
+      "synonyms": [
+        "remain",
+        "continue",
+        "keep"
+      ],
+      "de": "bleiben"
+    },
+    "slightly": {
+      "lemma": "slightly",
+      "pos": "adverb",
+      "definition": "a little",
+      "synonyms": [
+        "a little",
+        "somewhat",
+        "marginally"
+      ],
+      "de": "leicht, etwas"
+    },
+    "warmer": {
+      "lemma": "warm",
+      "pos": "adjective",
+      "definition": "having a higher temperature",
+      "synonyms": [
+        "hotter",
+        "milder",
+        "less cold"
+      ],
+      "de": "wärmer"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used instead of repeating a noun ('white ones' = white roofs)",
+      "synonyms": [
+        "those",
+        "them"
+      ],
+      "de": "diejenigen"
+    },
+    "sun": {
+      "lemma": "sun",
+      "pos": "noun",
+      "definition": "the star that gives the earth light and heat",
+      "synonyms": [
+        "sunshine",
+        "sunlight",
+        "daystar"
+      ],
+      "de": "die Sonne"
+    },
+    "building": {
+      "lemma": "building",
+      "pos": "noun",
+      "definition": "a structure with walls and a roof; 'building scientist' = an expert on how buildings handle heat, air and moisture",
+      "synonyms": [
+        "structure",
+        "construction",
+        "edifice"
+      ],
+      "de": "das Gebäude; Bau- (Bauphysiker)"
+    },
+    "scientist": {
+      "lemma": "scientist",
+      "pos": "noun",
+      "definition": "a person who studies the natural world in a systematic way",
+      "synonyms": [
+        "researcher",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Wissenschaftler, die Wissenschaftlerin"
+    },
+    "amara": {
+      "lemma": "Amara",
+      "pos": "proper noun",
+      "definition": "first name of the building scientist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Bauphysikerin"
+    },
+    "lindqvist": {
+      "lemma": "Lindqvist",
+      "pos": "proper noun",
+      "definition": "family name of the building scientist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Bauphysikerin"
+    },
+    "monitored": {
+      "lemma": "monitor",
+      "pos": "verb",
+      "definition": "to watch and check something over a period of time",
+      "synonyms": [
+        "observed",
+        "tracked",
+        "followed"
+      ],
+      "de": "beobachten, überwachen"
+    },
+    "test": {
+      "lemma": "test",
+      "pos": "noun",
+      "definition": "a trial to find out how well something works; here, used before another noun",
+      "synonyms": [
+        "trial",
+        "experimental",
+        "pilot"
+      ],
+      "de": "der Test; Test-, Versuchs-"
+    },
+    "full": {
+      "lemma": "full",
+      "pos": "adjective",
+      "definition": "complete; whole",
+      "synonyms": [
+        "complete",
+        "entire",
+        "whole"
+      ],
+      "de": "ganz, voll"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "city": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large town",
+      "synonyms": [
+        "town",
+        "metropolis",
+        "municipality"
+      ],
+      "de": "die Stadt"
+    },
+    "hot": {
+      "lemma": "hot",
+      "pos": "adjective",
+      "definition": "having a high temperature",
+      "synonyms": [
+        "scorching",
+        "heated",
+        "burning"
+      ],
+      "de": "heiß"
+    },
+    "summers": {
+      "lemma": "summer",
+      "pos": "noun",
+      "definition": "the warmest season of the year",
+      "synonyms": [
+        "summertimes",
+        "hot seasons"
+      ],
+      "de": "der Sommer"
+    },
+    "cold": {
+      "lemma": "cold",
+      "pos": "adjective",
+      "definition": "having a low temperature",
+      "synonyms": [
+        "chilly",
+        "freezing",
+        "frigid"
+      ],
+      "de": "kalt"
+    },
+    "winters": {
+      "lemma": "winter",
+      "pos": "noun",
+      "definition": "the coldest season of the year",
+      "synonyms": [
+        "wintertimes",
+        "cold seasons"
+      ],
+      "de": "der Winter"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "climates": {
+      "lemma": "climate",
+      "pos": "noun",
+      "definition": "the usual weather conditions of a region",
+      "synonyms": [
+        "regions",
+        "zones",
+        "weather patterns"
+      ],
+      "de": "das Klima"
+    },
+    "serve": {
+      "lemma": "serve",
+      "pos": "verb",
+      "definition": "to function or act as something",
+      "synonyms": [
+        "act",
+        "function",
+        "work"
+      ],
+      "de": "dienen"
+    },
+    "better": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "more successfully or suitably",
+      "synonyms": [
+        "more fully",
+        "more suitably"
+      ],
+      "de": "besser"
+    },
+    "seasons": {
+      "lemma": "season",
+      "pos": "noun",
+      "definition": "one of the periods of the year, such as summer or winter",
+      "synonyms": [
+        "time of year",
+        "period"
+      ],
+      "de": "die Jahreszeit"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and measurements collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "findings"
+      ],
+      "de": "die Daten"
+    },
+    "table": {
+      "lemma": "table",
+      "pos": "noun",
+      "definition": "a set of facts or numbers arranged in rows and columns",
+      "synonyms": [
+        "chart",
+        "grid",
+        "tabulation"
+      ],
+      "de": "die Tabelle"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to provide evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim and the reasons given for believing it",
+      "synonyms": [
+        "case",
+        "claim",
+        "reasoning",
+        "thesis"
+      ],
+      "de": "das Argument, die These"
+    },
+    "degrees": {
+      "lemma": "degree",
+      "pos": "noun",
+      "definition": "a unit for measuring temperature",
+      "synonyms": [
+        "units",
+        "points"
+      ],
+      "de": "das Grad"
+    },
+    "roof": {
+      "lemma": "roof",
+      "pos": "noun",
+      "definition": "the covering on top of a building",
+      "synonyms": [
+        "rooftop",
+        "covering",
+        "top"
+      ],
+      "de": "das Dach"
+    },
+    "peak": {
+      "lemma": "peak",
+      "pos": "adjective",
+      "definition": "greatest or highest; at its maximum",
+      "synonyms": [
+        "maximum",
+        "highest",
+        "top"
+      ],
+      "de": "Spitzen-, höchste(r)"
+    },
+    "summer": {
+      "lemma": "summer",
+      "pos": "noun",
+      "definition": "the warmest season of the year; here, used before another noun",
+      "synonyms": [
+        "summertime",
+        "midyear"
+      ],
+      "de": "der Sommer; Sommer-"
+    },
+    "surface": {
+      "lemma": "surface",
+      "pos": "noun",
+      "definition": "the outside or top layer of something",
+      "synonyms": [
+        "exterior",
+        "face",
+        "outside"
+      ],
+      "de": "die Oberfläche"
+    },
+    "temperature": {
+      "lemma": "temperature",
+      "pos": "noun",
+      "definition": "how hot or cold something is",
+      "synonyms": [
+        "heat",
+        "warmth",
+        "degree"
+      ],
+      "de": "die Temperatur"
+    },
+    "lower": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "small in amount or level (lower = less)",
+      "synonyms": [
+        "colder",
+        "smaller",
+        "reduced"
+      ],
+      "de": "niedrig (niedriger)"
+    },
+    "dark": {
+      "lemma": "dark",
+      "pos": "adjective",
+      "definition": "having little light or a deep, blackish color",
+      "synonyms": [
+        "dim",
+        "black",
+        "shadowy"
+      ],
+      "de": "dunkel"
+    },
+    "lowest": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "small in amount (lowest = smallest)",
+      "synonyms": [
+        "smallest",
+        "least",
+        "minimum"
+      ],
+      "de": "niedrig (am niedrigsten)"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to make something stay in a certain state",
+      "synonyms": [
+        "hold",
+        "maintain",
+        "leave"
+      ],
+      "de": "halten"
+    },
+    "compared": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to look at things to see how they are alike or different",
+      "synonyms": [
+        "contrasted",
+        "set side by side",
+        "weighed"
+      ],
+      "de": "vergleichen"
+    },
+    "winter": {
+      "lemma": "winter",
+      "pos": "noun",
+      "definition": "the coldest season of the year",
+      "synonyms": [
+        "wintertime",
+        "cold season"
+      ],
+      "de": "der Winter"
+    },
+    "needed": {
+      "lemma": "need",
+      "pos": "verb",
+      "definition": "to require something",
+      "synonyms": [
+        "require",
+        "must have",
+        "depend on"
+      ],
+      "de": "brauchen, benötigen"
+    },
+    "kilowatt-hours": {
+      "lemma": "kilowatt-hour",
+      "pos": "noun",
+      "definition": "a unit of energy equal to 1,000 watts used for one hour",
+      "synonyms": [
+        "kWh",
+        "energy units"
+      ],
+      "de": "die Kilowattstunde"
+    },
+    "heating": {
+      "lemma": "heating",
+      "pos": "noun",
+      "definition": "the process of making a building warm",
+      "synonyms": [
+        "warming",
+        "space heating",
+        "heat"
+      ],
+      "de": "die Heizung, das Heizen"
+    },
+    "per": {
+      "lemma": "per",
+      "pos": "preposition",
+      "definition": "for each",
+      "synonyms": [
+        "for each",
+        "for every",
+        "a"
+      ],
+      "de": "pro, je"
+    },
+    "square": {
+      "lemma": "square",
+      "pos": "adjective",
+      "definition": "used with a unit of length to measure area ('square meter')",
+      "synonyms": [
+        "squared",
+        "quadratic"
+      ],
+      "de": "Quadrat-"
+    },
+    "meter": {
+      "lemma": "meter",
+      "pos": "noun",
+      "definition": "a unit of length equal to 100 centimeters",
+      "synonyms": [
+        "metre",
+        "m"
+      ],
+      "de": "der Meter"
+    },
+    "room": {
+      "lemma": "room",
+      "pos": "noun",
+      "definition": "a separate space inside a building",
+      "synonyms": [
+        "chamber",
+        "space",
+        "quarters"
+      ],
+      "de": "das Zimmer, der Raum"
+    },
+    "peaked": {
+      "lemma": "peak",
+      "pos": "verb",
+      "definition": "to reach its highest point",
+      "synonyms": [
+        "topped out",
+        "reached a maximum",
+        "crested"
+      ],
+      "de": "den Höchststand erreichen"
+    },
+    "degree": {
+      "lemma": "degree",
+      "pos": "noun",
+      "definition": "a unit for measuring temperature",
+      "synonyms": [
+        "unit",
+        "point"
+      ],
+      "de": "das Grad"
+    },
+    "cooler": {
+      "lemma": "cool",
+      "pos": "adjective",
+      "definition": "less warm",
+      "synonyms": [
+        "colder",
+        "chillier",
+        "fresher"
+      ],
+      "de": "kühler"
+    },
+    "green-roofed": {
+      "lemma": "green-roofed",
+      "pos": "adjective",
+      "definition": "having a roof covered with plants",
+      "synonyms": [
+        "planted-roof",
+        "vegetated-roof"
+      ],
+      "de": "mit Gründach"
+    },
+    "fewer": {
+      "lemma": "few",
+      "pos": "adjective",
+      "definition": "a smaller number of",
+      "synonyms": [
+        "less",
+        "not as many"
+      ],
+      "de": "weniger"
+    }
+  }
+}

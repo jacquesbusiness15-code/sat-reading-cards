@@ -1,0 +1,537 @@
+{
+  "id": "q-tissot-circles",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "No flat map can show a globe's surface without stretching it somewhere, and in 1859 the French mathematician Nicolas Auguste Tissot proposed a way to see where. Tissot's indicatrix—an array of identical small circles, drawn at regular intervals across a globe and then carried onto the flat sheet by whatever projection the mapmaker has chosen______ at a glance what that projection does to area and shape: circles that swell but stay round mark a map that keeps angles true and sacrifices area."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "chosen—reveals",
+    "B": "chosen, reveals",
+    "C": "chosen; it reveals",
+    "D": "chosen: it reveals"
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "The subject is \"Tissot's indicatrix,\" and its verb is \"reveals.\" Between them sits a long appositive that opens with a dash (\"—an array of identical small circles…\"). An interrupter opened with a dash must close with a dash, so \"chosen—reveals\" is right. The commas inside the appositive (\"circles, drawn…\") belong to the appositive itself and do not change how it closes.",
+  "why": {
+    "B": "The comma inside the appositive makes a closing comma look natural, but the interrupter opened with a dash, so it must close with one. Mixing a dash and a comma leaves the appositive unclosed.",
+    "C": "Adding \"it\" seems to give the second half a subject, but then \"Tissot's indicatrix—an array … chosen\" never gets a verb. A semicolon must follow a complete clause, and this part is a fragment.",
+    "D": "A colon must follow a complete clause. Here everything before it is the subject and an unclosed appositive with no main verb, so the colon leaves a fragment, just as the semicolon does."
+  },
+  "glossary": {
+    "flat": {
+      "lemma": "flat",
+      "pos": "adjective",
+      "definition": "level and smooth, not curved like a ball",
+      "synonyms": [
+        "level",
+        "plane",
+        "even"
+      ],
+      "de": "flach"
+    },
+    "map": {
+      "lemma": "map",
+      "pos": "noun",
+      "definition": "a drawing of the earth or part of it on a flat surface",
+      "synonyms": [
+        "chart",
+        "plan",
+        "atlas page"
+      ],
+      "de": "die Karte, die Landkarte"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to present something so that it can be seen",
+      "synonyms": [
+        "display",
+        "depict",
+        "present"
+      ],
+      "de": "zeigen, darstellen"
+    },
+    "globe": {
+      "lemma": "globe",
+      "pos": "noun",
+      "definition": "a ball with a map of the earth on it",
+      "synonyms": [
+        "sphere",
+        "orb",
+        "ball"
+      ],
+      "de": "der Globus"
+    },
+    "surface": {
+      "lemma": "surface",
+      "pos": "noun",
+      "definition": "the outside or top layer of something",
+      "synonyms": [
+        "exterior",
+        "face",
+        "outside"
+      ],
+      "de": "die Oberfläche"
+    },
+    "stretching": {
+      "lemma": "stretch",
+      "pos": "verb",
+      "definition": "to pull something so that it becomes longer or wider than it really is",
+      "synonyms": [
+        "distorting",
+        "extending",
+        "pulling out"
+      ],
+      "de": "dehnen, strecken"
+    },
+    "somewhere": {
+      "lemma": "somewhere",
+      "pos": "adverb",
+      "definition": "in some place, not named",
+      "synonyms": [
+        "someplace",
+        "in some spot",
+        "at some point"
+      ],
+      "de": "irgendwo"
+    },
+    "french": {
+      "lemma": "French",
+      "pos": "proper noun",
+      "definition": "from France",
+      "synonyms": [
+        "of France"
+      ],
+      "de": "französisch"
+    },
+    "mathematician": {
+      "lemma": "mathematician",
+      "pos": "noun",
+      "definition": "an expert in mathematics",
+      "synonyms": [
+        "math scholar",
+        "arithmetician"
+      ],
+      "de": "der Mathematiker"
+    },
+    "nicolas": {
+      "lemma": "Nicolas",
+      "pos": "proper noun",
+      "definition": "first name of Nicolas Auguste Tissot (1824–1897), a French mathematician",
+      "synonyms": [],
+      "de": "Nicolas (Vorname)"
+    },
+    "auguste": {
+      "lemma": "Auguste",
+      "pos": "proper noun",
+      "definition": "second first name of Nicolas Auguste Tissot",
+      "synonyms": [],
+      "de": "Auguste (Vorname)"
+    },
+    "tissot": {
+      "lemma": "Tissot",
+      "pos": "proper noun",
+      "definition": "Nicolas Auguste Tissot, a French mathematician who studied how maps distort the earth",
+      "synonyms": [],
+      "de": "Tissot"
+    },
+    "proposed": {
+      "lemma": "propose",
+      "pos": "verb",
+      "definition": "to put forward an idea or plan for others to consider",
+      "synonyms": [
+        "suggested",
+        "put forward",
+        "offered"
+      ],
+      "de": "vorschlagen"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "a method of doing something",
+      "synonyms": [
+        "method",
+        "means",
+        "technique"
+      ],
+      "de": "die Art, die Methode"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "definition": "to find out or understand",
+      "synonyms": [
+        "discover",
+        "tell",
+        "make out"
+      ],
+      "de": "sehen, erkennen"
+    },
+    "indicatrix": {
+      "lemma": "indicatrix",
+      "pos": "noun",
+      "definition": "a figure that shows how something changes; \"Tissot's indicatrix\" = small circles that show how a map distorts the earth",
+      "synonyms": [
+        "indicator figure",
+        "distortion diagram",
+        "gauge"
+      ],
+      "de": "die Indikatrix"
+    },
+    "array": {
+      "lemma": "array",
+      "pos": "noun",
+      "definition": "an ordered arrangement of many similar things",
+      "synonyms": [
+        "arrangement",
+        "grid",
+        "set"
+      ],
+      "de": "die Anordnung"
+    },
+    "identical": {
+      "lemma": "identical",
+      "pos": "adjective",
+      "definition": "exactly the same in every way",
+      "synonyms": [
+        "the same",
+        "matching",
+        "equal"
+      ],
+      "de": "identisch, gleich"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "modest"
+      ],
+      "de": "klein"
+    },
+    "circles": {
+      "lemma": "circle",
+      "pos": "noun",
+      "definition": "a perfectly round flat shape",
+      "synonyms": [
+        "ring",
+        "disk",
+        "round"
+      ],
+      "de": "der Kreis"
+    },
+    "drawn": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "to make a picture or line with a pen or pencil",
+      "synonyms": [
+        "sketched",
+        "traced",
+        "marked"
+      ],
+      "de": "zeichnen"
+    },
+    "regular": {
+      "lemma": "regular",
+      "pos": "adjective",
+      "definition": "with the same distance between each one",
+      "synonyms": [
+        "even",
+        "uniform",
+        "fixed"
+      ],
+      "de": "regelmäßig"
+    },
+    "intervals": {
+      "lemma": "interval",
+      "pos": "noun",
+      "definition": "a space between two things (\"at regular intervals\" = with equal spaces between them)",
+      "synonyms": [
+        "gap",
+        "spacing",
+        "distance"
+      ],
+      "de": "der Abstand"
+    },
+    "carried": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to move or transfer something from one place to another",
+      "synonyms": [
+        "transferred",
+        "conveyed",
+        "moved"
+      ],
+      "de": "übertragen, tragen"
+    },
+    "sheet": {
+      "lemma": "sheet",
+      "pos": "noun",
+      "definition": "a flat, thin piece of paper",
+      "synonyms": [
+        "page",
+        "leaf",
+        "paper"
+      ],
+      "de": "das Blatt"
+    },
+    "whatever": {
+      "lemma": "whatever",
+      "pos": "pronoun",
+      "definition": "anything at all that",
+      "synonyms": [
+        "anything that",
+        "everything that"
+      ],
+      "de": "was auch immer, alles was"
+    },
+    "projection": {
+      "lemma": "projection",
+      "pos": "noun",
+      "definition": "in mapmaking, a method of showing the curved surface of the earth on a flat map",
+      "synonyms": [
+        "map scheme",
+        "mapping",
+        "transformation"
+      ],
+      "de": "die Projektion, der Kartennetzentwurf"
+    },
+    "mapmaker": {
+      "lemma": "mapmaker",
+      "pos": "noun",
+      "definition": "a person who draws maps",
+      "synonyms": [
+        "cartographer",
+        "chart maker",
+        "surveyor"
+      ],
+      "de": "der Kartograf"
+    },
+    "chosen": {
+      "lemma": "choose",
+      "pos": "verb",
+      "definition": "to pick from several options",
+      "synonyms": [
+        "picked",
+        "selected",
+        "decided on"
+      ],
+      "de": "wählen, aussuchen"
+    },
+    "glance": {
+      "lemma": "glance",
+      "pos": "noun",
+      "definition": "a quick look (\"at a glance\" = immediately, with one look)",
+      "synonyms": [
+        "quick look",
+        "glimpse",
+        "peek"
+      ],
+      "de": "der Blick (\"auf einen Blick\")"
+    },
+    "area": {
+      "lemma": "area",
+      "pos": "noun",
+      "definition": "the size of a surface, measured in square units",
+      "synonyms": [
+        "size",
+        "extent",
+        "expanse"
+      ],
+      "de": "die Fläche"
+    },
+    "shape": {
+      "lemma": "shape",
+      "pos": "noun",
+      "definition": "the outline or form of something",
+      "synonyms": [
+        "form",
+        "outline",
+        "contour"
+      ],
+      "de": "die Form, die Gestalt"
+    },
+    "swell": {
+      "lemma": "swell",
+      "pos": "verb",
+      "definition": "to grow bigger",
+      "synonyms": [
+        "expand",
+        "enlarge",
+        "grow"
+      ],
+      "de": "anschwellen, größer werden"
+    },
+    "stay": {
+      "lemma": "stay",
+      "pos": "verb",
+      "definition": "to remain in the same state",
+      "synonyms": [
+        "remain",
+        "continue",
+        "keep"
+      ],
+      "de": "bleiben"
+    },
+    "round": {
+      "lemma": "round",
+      "pos": "adjective",
+      "definition": "shaped like a circle",
+      "synonyms": [
+        "circular",
+        "rounded",
+        "ring-shaped"
+      ],
+      "de": "rund"
+    },
+    "mark": {
+      "lemma": "mark",
+      "pos": "verb",
+      "definition": "to show or be a sign of something",
+      "synonyms": [
+        "indicate",
+        "signal",
+        "identify"
+      ],
+      "de": "kennzeichnen, anzeigen"
+    },
+    "keeps": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to make something stay in the same state",
+      "synonyms": [
+        "preserves",
+        "maintains",
+        "retains"
+      ],
+      "de": "erhalten, bewahren"
+    },
+    "angles": {
+      "lemma": "angle",
+      "pos": "noun",
+      "definition": "the space between two lines that meet, measured in degrees",
+      "synonyms": [
+        "corner",
+        "bearing",
+        "inclination"
+      ],
+      "de": "der Winkel"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "definition": "exact; matching the real thing (\"keeps angles true\" = shows angles as they really are)",
+      "synonyms": [
+        "accurate",
+        "exact",
+        "correct"
+      ],
+      "de": "getreu, richtig"
+    },
+    "sacrifices": {
+      "lemma": "sacrifice",
+      "pos": "verb",
+      "definition": "to give up one thing in order to gain another",
+      "synonyms": [
+        "gives up",
+        "surrenders",
+        "forgoes"
+      ],
+      "de": "opfern, aufgeben"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "reveals": {
+      "lemma": "reveal",
+      "pos": "verb",
+      "definition": "to show something that was not easy to see",
+      "synonyms": [
+        "shows",
+        "discloses",
+        "exposes"
+      ],
+      "de": "zeigen, enthüllen"
+    }
+  }
+}

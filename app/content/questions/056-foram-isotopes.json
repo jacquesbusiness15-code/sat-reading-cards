@@ -1,0 +1,783 @@
+{
+  "id": "q-foram-isotopes",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "The ratio of heavy to light oxygen atoms in the shells of foraminifera, tiny marine organisms, is a widely used climate record. The ratio in a shell rises when the water around it is colder, but it also rises when growing ice sheets lock up light oxygen on land, leaving the whole ocean enriched in the heavy form. In one sediment layer, paleoceanographer Lucia Benn found the ratio markedly higher than in the layers just above and below it, and higher by about the same amount in species that lived near the sea surface as in species that lived on the deep seafloor, where the water stays just above freezing. Benn could thus reasonably conclude that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "surface waters cooled by about as much as deep waters did during the period that layer records.",
+    "B": "oxygen ratios in foraminifera shells generally respond more strongly to ice volume than to temperature.",
+    "C": "deep-sea species recorded the growth of land ice, whereas surface species recorded a drop in temperature.",
+    "D": "much of the increase in that layer reflects an expansion of land ice rather than a cooling of the water."
+  },
+  "answer": "D",
+  "explanation": "Growing ice changes \"the whole ocean,\" so it would raise the ratio equally in every species. Cooling would not: water on the deep seafloor \"stays just above freezing\" and cannot cool much further. An equal rise in surface and deep species therefore points to land ice as the main cause, which D says with a cautious \"much of.\"",
+  "why": {
+    "A": "Echoes the data but misreads it. An equal rise in the ratio does not mean equal cooling, and deep water just above freezing could not have cooled by much.",
+    "B": "Overgeneralizes. One layer tells us what caused that particular rise, not how the ratio responds to ice and temperature in general.",
+    "C": "Wrong contrast. Both groups show the same rise, and ice growth affects the whole ocean, so there is no reason to split the causes between them."
+  },
+  "glossary": {
+    "ratio": {
+      "lemma": "ratio",
+      "pos": "noun",
+      "definition": "the relation between two amounts, shown as how many times one contains the other",
+      "synonyms": [
+        "proportion",
+        "relation",
+        "quotient"
+      ],
+      "de": "das Verhältnis"
+    },
+    "heavy": {
+      "lemma": "heavy",
+      "pos": "adjective",
+      "definition": "having more mass; here, an atom with extra neutrons",
+      "synonyms": [
+        "weighty",
+        "massive"
+      ],
+      "de": "schwer"
+    },
+    "light": {
+      "lemma": "light",
+      "pos": "adjective",
+      "definition": "having less mass; here, an atom with fewer neutrons",
+      "synonyms": [
+        "lightweight",
+        "less massive"
+      ],
+      "de": "leicht"
+    },
+    "oxygen": {
+      "lemma": "oxygen",
+      "pos": "noun",
+      "definition": "a chemical element; a gas that is part of air and water",
+      "synonyms": [
+        "O",
+        "gas"
+      ],
+      "de": "der Sauerstoff"
+    },
+    "atoms": {
+      "lemma": "atom",
+      "pos": "noun",
+      "definition": "the smallest unit of a chemical element",
+      "synonyms": [
+        "particle",
+        "unit"
+      ],
+      "de": "das Atom"
+    },
+    "shells": {
+      "lemma": "shell",
+      "pos": "noun",
+      "definition": "the hard outer covering of a small animal",
+      "synonyms": [
+        "casing",
+        "covering",
+        "exoskeleton"
+      ],
+      "de": "die Schale, das Gehäuse"
+    },
+    "foraminifera": {
+      "lemma": "foraminifera",
+      "pos": "noun",
+      "definition": "tiny single-celled sea organisms that build shells",
+      "synonyms": [
+        "forams",
+        "protists"
+      ],
+      "de": "die Foraminiferen"
+    },
+    "tiny": {
+      "lemma": "tiny",
+      "pos": "adjective",
+      "definition": "extremely small",
+      "synonyms": [
+        "minute",
+        "minuscule",
+        "very small"
+      ],
+      "de": "winzig"
+    },
+    "marine": {
+      "lemma": "marine",
+      "pos": "adjective",
+      "definition": "relating to the sea",
+      "synonyms": [
+        "oceanic",
+        "sea",
+        "maritime"
+      ],
+      "de": "marin, Meeres-"
+    },
+    "organisms": {
+      "lemma": "organism",
+      "pos": "noun",
+      "definition": "a living thing",
+      "synonyms": [
+        "creature",
+        "life form",
+        "being"
+      ],
+      "de": "der Organismus"
+    },
+    "widely": {
+      "lemma": "widely",
+      "pos": "adverb",
+      "definition": "by many people; over a large area",
+      "synonyms": [
+        "broadly",
+        "extensively",
+        "commonly"
+      ],
+      "de": "weithin, vielfach"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "utilize"
+      ],
+      "de": "verwenden"
+    },
+    "climate": {
+      "lemma": "climate",
+      "pos": "noun",
+      "definition": "the usual weather conditions of a place over a long time",
+      "synonyms": [
+        "weather patterns",
+        "conditions"
+      ],
+      "de": "das Klima"
+    },
+    "record": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "something that preserves information about the past",
+      "synonyms": [
+        "archive",
+        "account",
+        "register"
+      ],
+      "de": "die Aufzeichnung, das Archiv"
+    },
+    "shell": {
+      "lemma": "shell",
+      "pos": "noun",
+      "definition": "the hard outer covering of a small animal",
+      "synonyms": [
+        "casing",
+        "covering",
+        "exoskeleton"
+      ],
+      "de": "die Schale, das Gehäuse"
+    },
+    "rises": {
+      "lemma": "rise",
+      "pos": "verb",
+      "definition": "to increase in amount",
+      "synonyms": [
+        "increase",
+        "go up",
+        "climb"
+      ],
+      "de": "steigen"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid that forms seas, lakes and rain",
+      "synonyms": [
+        "H2O",
+        "liquid"
+      ],
+      "de": "das Wasser"
+    },
+    "colder": {
+      "lemma": "cold",
+      "pos": "adjective",
+      "definition": "having a low temperature",
+      "synonyms": [
+        "chillier",
+        "cooler",
+        "icier"
+      ],
+      "de": "kälter"
+    },
+    "growing": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to become larger",
+      "synonyms": [
+        "expand",
+        "increase",
+        "spread"
+      ],
+      "de": "wachsen"
+    },
+    "ice": {
+      "lemma": "ice",
+      "pos": "noun",
+      "definition": "water frozen into a solid",
+      "synonyms": [
+        "frozen water",
+        "frost"
+      ],
+      "de": "das Eis"
+    },
+    "sheets": {
+      "lemma": "sheet",
+      "pos": "noun",
+      "definition": "a wide, flat layer; \"ice sheet\" means a huge layer of ice covering land",
+      "synonyms": [
+        "layer",
+        "expanse",
+        "cover"
+      ],
+      "de": "die Decke, die Schicht"
+    },
+    "lock": {
+      "lemma": "lock",
+      "pos": "verb",
+      "definition": "\"lock up\": to hold something so it cannot escape",
+      "synonyms": [
+        "trap",
+        "store",
+        "hold"
+      ],
+      "de": "binden, einschließen"
+    },
+    "land": {
+      "lemma": "land",
+      "pos": "noun",
+      "definition": "the part of Earth not covered by water",
+      "synonyms": [
+        "ground",
+        "continent",
+        "dry land"
+      ],
+      "de": "das Land, das Festland"
+    },
+    "leaving": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to cause something to remain in a certain state",
+      "synonyms": [
+        "make",
+        "render",
+        "cause"
+      ],
+      "de": "zurücklassen"
+    },
+    "whole": {
+      "lemma": "whole",
+      "pos": "adjective",
+      "definition": "entire; all of",
+      "synonyms": [
+        "entire",
+        "complete",
+        "full"
+      ],
+      "de": "ganz, gesamt"
+    },
+    "ocean": {
+      "lemma": "ocean",
+      "pos": "noun",
+      "definition": "the large body of salt water that covers most of Earth",
+      "synonyms": [
+        "sea",
+        "the deep"
+      ],
+      "de": "der Ozean"
+    },
+    "enriched": {
+      "lemma": "enrich",
+      "pos": "verb",
+      "definition": "to increase the amount of a particular substance in something",
+      "synonyms": [
+        "concentrate",
+        "increase",
+        "boost"
+      ],
+      "de": "anreichern"
+    },
+    "form": {
+      "lemma": "form",
+      "pos": "noun",
+      "definition": "a particular version or kind of something",
+      "synonyms": [
+        "version",
+        "variety",
+        "type"
+      ],
+      "de": "die Form"
+    },
+    "sediment": {
+      "lemma": "sediment",
+      "pos": "noun",
+      "definition": "sand, mud and other material that settles at the bottom of water",
+      "synonyms": [
+        "deposit",
+        "silt",
+        "sludge"
+      ],
+      "de": "das Sediment"
+    },
+    "layer": {
+      "lemma": "layer",
+      "pos": "noun",
+      "definition": "a level of material lying over or under another",
+      "synonyms": [
+        "stratum",
+        "bed",
+        "level"
+      ],
+      "de": "die Schicht"
+    },
+    "paleoceanographer": {
+      "lemma": "paleoceanographer",
+      "pos": "noun",
+      "definition": "a scientist who studies the oceans of the distant past",
+      "synonyms": [
+        "ocean historian",
+        "marine geologist"
+      ],
+      "de": "der Paläozeanograph, die Paläozeanographin"
+    },
+    "lucia": {
+      "lemma": "Lucia",
+      "pos": "proper noun",
+      "definition": "first name of Lucia Benn, a scientist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Wissenschaftlerin"
+    },
+    "benn": {
+      "lemma": "Benn",
+      "pos": "proper noun",
+      "definition": "surname of Lucia Benn, a scientist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Wissenschaftlerin"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research or study",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "markedly": {
+      "lemma": "markedly",
+      "pos": "adverb",
+      "definition": "in a clearly noticeable way",
+      "synonyms": [
+        "noticeably",
+        "significantly",
+        "considerably"
+      ],
+      "de": "deutlich, merklich"
+    },
+    "higher": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater in amount",
+      "synonyms": [
+        "greater",
+        "larger",
+        "elevated"
+      ],
+      "de": "höher"
+    },
+    "layers": {
+      "lemma": "layer",
+      "pos": "noun",
+      "definition": "a level of material lying over or under another",
+      "synonyms": [
+        "stratum",
+        "bed",
+        "level"
+      ],
+      "de": "die Schicht"
+    },
+    "amount": {
+      "lemma": "amount",
+      "pos": "noun",
+      "definition": "a quantity",
+      "synonyms": [
+        "quantity",
+        "degree",
+        "measure"
+      ],
+      "de": "der Betrag, die Menge"
+    },
+    "species": {
+      "lemma": "species",
+      "pos": "noun",
+      "definition": "a group of living things of the same kind that can breed together",
+      "synonyms": [
+        "kind",
+        "type",
+        "variety"
+      ],
+      "de": "die Art, die Spezies"
+    },
+    "lived": {
+      "lemma": "live",
+      "pos": "verb",
+      "definition": "to have one's home in a place",
+      "synonyms": [
+        "dwell",
+        "reside",
+        "inhabit"
+      ],
+      "de": "leben"
+    },
+    "sea": {
+      "lemma": "sea",
+      "pos": "noun",
+      "definition": "the salt water that covers most of the earth",
+      "synonyms": [
+        "ocean",
+        "the deep"
+      ],
+      "de": "das Meer, die See"
+    },
+    "surface": {
+      "lemma": "surface",
+      "pos": "noun",
+      "definition": "the outside or top layer of something",
+      "synonyms": [
+        "exterior",
+        "face",
+        "outside"
+      ],
+      "de": "die Oberfläche"
+    },
+    "deep": {
+      "lemma": "deep",
+      "pos": "adjective",
+      "definition": "far below the surface",
+      "synonyms": [
+        "profound",
+        "low-lying",
+        "far down"
+      ],
+      "de": "tief"
+    },
+    "seafloor": {
+      "lemma": "seafloor",
+      "pos": "noun",
+      "definition": "the ground at the bottom of the sea",
+      "synonyms": [
+        "ocean floor",
+        "seabed",
+        "sea bottom"
+      ],
+      "de": "der Meeresboden"
+    },
+    "stays": {
+      "lemma": "stay",
+      "pos": "verb",
+      "definition": "to remain in a certain state",
+      "synonyms": [
+        "remains",
+        "keeps",
+        "continues"
+      ],
+      "de": "bleiben"
+    },
+    "freezing": {
+      "lemma": "freezing",
+      "pos": "noun",
+      "definition": "the temperature at which water turns to ice",
+      "synonyms": [
+        "freezing point",
+        "zero degrees Celsius"
+      ],
+      "de": "der Gefrierpunkt"
+    },
+    "reasonably": {
+      "lemma": "reasonably",
+      "pos": "adverb",
+      "definition": "in a way that is fair and sensible",
+      "synonyms": [
+        "sensibly",
+        "logically",
+        "justifiably"
+      ],
+      "de": "vernünftigerweise"
+    },
+    "conclude": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "to decide something is true after thinking about it",
+      "synonyms": [
+        "infer",
+        "deduce",
+        "determine"
+      ],
+      "de": "schließen, folgern"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick from",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahlmöglichkeit, die Antwortmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "according to the rules of correct reasoning",
+      "synonyms": [
+        "rationally",
+        "sensibly",
+        "reasonably"
+      ],
+      "de": "logisch"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing"
+      ],
+      "de": "der Text"
+    },
+    "waters": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the water of a particular sea or area",
+      "synonyms": [
+        "seas",
+        "depths",
+        "layers"
+      ],
+      "de": "das Gewässer, das Wasser"
+    },
+    "cooled": {
+      "lemma": "cool",
+      "pos": "verb",
+      "definition": "to become or make colder",
+      "synonyms": [
+        "chill",
+        "get colder"
+      ],
+      "de": "abkühlen"
+    },
+    "period": {
+      "lemma": "period",
+      "pos": "noun",
+      "definition": "a particular length of time in history",
+      "synonyms": [
+        "era",
+        "age",
+        "time"
+      ],
+      "de": "der Zeitraum"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to preserve information about something",
+      "synonyms": [
+        "register",
+        "document",
+        "capture"
+      ],
+      "de": "aufzeichnen"
+    },
+    "ratios": {
+      "lemma": "ratio",
+      "pos": "noun",
+      "definition": "the relation between two amounts",
+      "synonyms": [
+        "proportion",
+        "relation",
+        "quotient"
+      ],
+      "de": "das Verhältnis"
+    },
+    "generally": {
+      "lemma": "generally",
+      "pos": "adverb",
+      "definition": "in most cases; as a rule",
+      "synonyms": [
+        "usually",
+        "as a rule",
+        "broadly"
+      ],
+      "de": "im Allgemeinen"
+    },
+    "respond": {
+      "lemma": "respond",
+      "pos": "verb",
+      "definition": "to react or change because of something",
+      "synonyms": [
+        "react",
+        "change",
+        "answer"
+      ],
+      "de": "reagieren"
+    },
+    "strongly": {
+      "lemma": "strongly",
+      "pos": "adverb",
+      "definition": "with great force or intensity",
+      "synonyms": [
+        "powerfully",
+        "intensely",
+        "forcefully"
+      ],
+      "de": "stark"
+    },
+    "volume": {
+      "lemma": "volume",
+      "pos": "noun",
+      "definition": "the amount of space something takes up",
+      "synonyms": [
+        "amount",
+        "quantity",
+        "mass"
+      ],
+      "de": "das Volumen, die Menge"
+    },
+    "temperature": {
+      "lemma": "temperature",
+      "pos": "noun",
+      "definition": "how hot or cold something is",
+      "synonyms": [
+        "heat",
+        "warmth",
+        "degree"
+      ],
+      "de": "die Temperatur"
+    },
+    "deep-sea": {
+      "lemma": "deep-sea",
+      "pos": "adjective",
+      "definition": "living in or relating to the deep parts of the ocean",
+      "synonyms": [
+        "abyssal",
+        "deep-ocean"
+      ],
+      "de": "Tiefsee-"
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to preserve information about something",
+      "synonyms": [
+        "register",
+        "document",
+        "capture"
+      ],
+      "de": "aufzeichnen"
+    },
+    "growth": {
+      "lemma": "growth",
+      "pos": "noun",
+      "definition": "an increase in size",
+      "synonyms": [
+        "expansion",
+        "spread",
+        "enlargement"
+      ],
+      "de": "das Wachstum"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand (shows a contrast)",
+      "synonyms": [
+        "while",
+        "although",
+        "but"
+      ],
+      "de": "während, wohingegen"
+    },
+    "drop": {
+      "lemma": "drop",
+      "pos": "noun",
+      "definition": "a fall to a lower level",
+      "synonyms": [
+        "decrease",
+        "decline",
+        "fall"
+      ],
+      "de": "der Rückgang, das Absinken"
+    },
+    "increase": {
+      "lemma": "increase",
+      "pos": "noun",
+      "definition": "a rise in amount",
+      "synonyms": [
+        "rise",
+        "growth",
+        "gain"
+      ],
+      "de": "der Anstieg"
+    },
+    "reflects": {
+      "lemma": "reflect",
+      "pos": "verb",
+      "definition": "to be a result or sign of something",
+      "synonyms": [
+        "indicate",
+        "show",
+        "express"
+      ],
+      "de": "widerspiegeln"
+    },
+    "expansion": {
+      "lemma": "expansion",
+      "pos": "noun",
+      "definition": "an increase in size or extent",
+      "synonyms": [
+        "growth",
+        "spread",
+        "enlargement"
+      ],
+      "de": "die Ausdehnung"
+    },
+    "cooling": {
+      "lemma": "cooling",
+      "pos": "noun",
+      "definition": "the process of becoming colder",
+      "synonyms": [
+        "chilling",
+        "loss of heat"
+      ],
+      "de": "die Abkühlung"
+    }
+  }
+}

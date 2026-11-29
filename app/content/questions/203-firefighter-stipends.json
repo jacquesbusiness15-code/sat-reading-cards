@@ -1,0 +1,802 @@
+{
+  "id": "q-firefighter-stipends",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Economists have long debated whether paying people for work they once did voluntarily “crowds out” their intrinsic motivation—their willingness to do the work for its own sake. When some rural municipalities in northern Spain began paying volunteer firefighters a small stipend per emergency call in 2009 while neighboring municipalities did not, economist Iker Lasagabaster found that turnout at calls fell by 14 percent in the paying municipalities over the next three years. Members who joined after the stipends began, however, turned out as often as members recruited during the same years in the neighboring towns. ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "Even small payments may thus lead people who are paid for emergency work to turn out less often than unpaid volunteers do.",
+    "B": "Larger stipends would therefore probably have restored turnout among long-serving members to its level before 2009.",
+    "C": "The stipends most likely dampened the zeal of members who had started out unpaid; they did not bring in less dedicated newcomers.",
+    "D": "The stipends apparently drew in less committed recruits, while members who had first served unpaid kept turning out as before."
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "Turnout fell 14 percent in the paying towns, yet the last sentence says the paid newcomers turned out as often as comparable recruits in towns without stipends. So the drop cannot come from the newcomers; it must come from members who had joined before 2009, when the work was unpaid. That rules out a selection story and points to payment eroding the motivation of people who started as volunteers, which is C.",
+  "why": {
+    "A": "Contradicted by the last sentence. The newcomers were paid from the day they joined, yet they turned out as often as unpaid recruits in the neighboring towns, so being paid did not by itself make people turn out less.",
+    "B": "True in the world, perhaps, but not in the text. Every stipend in the study was small; nothing shows what larger payments would have done.",
+    "D": "Reversed on both halves. The paid newcomers turned out as often as recruits in the towns without stipends, so they were not less committed; and since turnout still fell 14 percent, the earlier members cannot have kept turning out as before."
+  },
+  "glossary": {
+    "economists": {
+      "de": "der Ökonom, die Ökonomin",
+      "definition": "experts who study how money, trade and markets work",
+      "lemma": "economist",
+      "pos": "noun",
+      "synonyms": [
+        "economic scholars",
+        "financial analysts"
+      ]
+    },
+    "long": {
+      "de": "seit Langem, lange",
+      "definition": "for a long time",
+      "lemma": "long",
+      "pos": "adverb",
+      "synonyms": [
+        "for ages",
+        "for a long time",
+        "for years"
+      ]
+    },
+    "debated": {
+      "de": "debattieren, streiten mit",
+      "definition": "to argue about a subject with others",
+      "lemma": "debate",
+      "pos": "verb",
+      "synonyms": [
+        "argue with",
+        "dispute",
+        "discuss"
+      ]
+    },
+    "people": {
+      "de": "die Menschen, die Leute",
+      "definition": "persons; human beings",
+      "lemma": "people",
+      "pos": "noun",
+      "synonyms": [
+        "persons",
+        "inhabitants",
+        "population"
+      ]
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "tasks or activities done as a job or duty",
+      "synonyms": [
+        "labor",
+        "duty",
+        "service"
+      ],
+      "de": "die Arbeit"
+    },
+    "motivation": {
+      "de": "die Motivation",
+      "definition": "the desire to do something",
+      "lemma": "motivation",
+      "pos": "noun",
+      "synonyms": [
+        "drive",
+        "incentive",
+        "eagerness"
+      ]
+    },
+    "rural": {
+      "de": "ländlich",
+      "definition": "relating to the countryside",
+      "lemma": "rural",
+      "pos": "adjective",
+      "synonyms": [
+        "country",
+        "agricultural",
+        "pastoral"
+      ]
+    },
+    "northern": {
+      "de": "nördlich, Nord-",
+      "definition": "in or of the north",
+      "lemma": "northern",
+      "pos": "adjective",
+      "synonyms": [
+        "north",
+        "northerly",
+        "boreal"
+      ]
+    },
+    "spain": {
+      "lemma": "Spain",
+      "pos": "proper noun",
+      "definition": "a country in southwestern Europe",
+      "synonyms": [],
+      "de": "Spanien"
+    },
+    "began": {
+      "de": "beginnen, anfangen",
+      "definition": "to start doing something",
+      "lemma": "begin",
+      "pos": "verb",
+      "synonyms": [
+        "start",
+        "commence",
+        "set out"
+      ]
+    },
+    "volunteer": {
+      "de": "ehrenamtlich, freiwillig",
+      "definition": "working without pay, by choice",
+      "lemma": "volunteer",
+      "pos": "adjective",
+      "synonyms": [
+        "unpaid",
+        "voluntary",
+        "amateur"
+      ]
+    },
+    "small": {
+      "de": "klein",
+      "definition": "little in size",
+      "lemma": "small",
+      "pos": "adjective",
+      "synonyms": [
+        "little",
+        "tiny",
+        "modest"
+      ]
+    },
+    "per": {
+      "de": "pro, je",
+      "definition": "for each",
+      "lemma": "per",
+      "pos": "preposition",
+      "synonyms": [
+        "for each",
+        "for every",
+        "a"
+      ]
+    },
+    "call": {
+      "lemma": "call",
+      "pos": "noun",
+      "definition": "a request for help, here for firefighters to come out",
+      "synonyms": [
+        "alarm",
+        "summons",
+        "callout"
+      ],
+      "de": "der Einsatz, der Alarm"
+    },
+    "neighboring": {
+      "de": "benachbart",
+      "definition": "nearby; next to another place",
+      "lemma": "neighboring",
+      "pos": "adjective",
+      "synonyms": [
+        "nearby",
+        "adjacent",
+        "adjoining"
+      ]
+    },
+    "economist": {
+      "de": "der Ökonom, die Ökonomin",
+      "definition": "an expert who studies how money, trade and markets work",
+      "lemma": "economist",
+      "pos": "noun",
+      "synonyms": [
+        "economic scholar",
+        "financial analyst"
+      ]
+    },
+    "found": {
+      "de": "herausfinden, feststellen",
+      "definition": "to discover something through research",
+      "lemma": "find",
+      "pos": "verb",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ]
+    },
+    "calls": {
+      "lemma": "call",
+      "pos": "noun",
+      "definition": "a request for help, here for firefighters to come out",
+      "synonyms": [
+        "alarm",
+        "summons",
+        "callout"
+      ],
+      "de": "der Einsatz, der Alarm"
+    },
+    "fell": {
+      "de": "fielen, sanken",
+      "definition": "to become lower in amount",
+      "lemma": "fall",
+      "pos": "verb",
+      "synonyms": [
+        "dropped",
+        "declined",
+        "decreased"
+      ]
+    },
+    "percent": {
+      "de": "das Prozent",
+      "definition": "parts out of every hundred",
+      "lemma": "percent",
+      "pos": "noun",
+      "synonyms": [
+        "per cent",
+        "percentage"
+      ]
+    },
+    "next": {
+      "de": "nächste(r)",
+      "definition": "coming immediately after",
+      "lemma": "next",
+      "pos": "adjective",
+      "synonyms": [
+        "following",
+        "subsequent",
+        "succeeding"
+      ]
+    },
+    "years": {
+      "de": "das Jahr",
+      "definition": "a period of twelve months",
+      "lemma": "year",
+      "pos": "noun",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ]
+    },
+    "members": {
+      "de": "das Mitglied",
+      "definition": "a person who belongs to a group",
+      "lemma": "member",
+      "pos": "noun",
+      "synonyms": [
+        "insider",
+        "fellow",
+        "associate"
+      ]
+    },
+    "joined": {
+      "de": "beitreten",
+      "definition": "to become a member of a group",
+      "lemma": "join",
+      "pos": "verb",
+      "synonyms": [
+        "entered",
+        "signed up",
+        "enrolled"
+      ]
+    },
+    "however": {
+      "de": "jedoch, allerdings",
+      "definition": "used to introduce a contrasting statement",
+      "lemma": "however",
+      "pos": "adverb",
+      "synonyms": [
+        "but",
+        "nevertheless",
+        "yet"
+      ]
+    },
+    "turned": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "\"turn out\": to come or appear for an event",
+      "synonyms": [
+        "show up",
+        "attend",
+        "appear"
+      ],
+      "de": "erscheinen, ausrücken"
+    },
+    "towns": {
+      "de": "die Stadt",
+      "definition": "settlements larger than villages",
+      "lemma": "town",
+      "pos": "noun",
+      "synonyms": [
+        "municipalities",
+        "boroughs"
+      ]
+    },
+    "choice": {
+      "de": "die Auswahl, die Antwortmöglichkeit",
+      "definition": "one of the possible answers you can pick",
+      "lemma": "choice",
+      "pos": "noun",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ]
+    },
+    "logically": {
+      "de": "logisch, folgerichtig",
+      "definition": "in a way that follows reasonably from what came before",
+      "lemma": "logically",
+      "pos": "adverb",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ]
+    },
+    "completes": {
+      "de": "vervollständigen, ergänzen",
+      "definition": "to add the missing part so that something is whole",
+      "lemma": "complete",
+      "pos": "verb",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ]
+    },
+    "text": {
+      "de": "der Text",
+      "definition": "a piece of writing that you read",
+      "lemma": "text",
+      "pos": "noun",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ]
+    },
+    "larger": {
+      "de": "groß (größer)",
+      "definition": "big (larger = bigger)",
+      "lemma": "large",
+      "pos": "adjective",
+      "synonyms": [
+        "bigger",
+        "greater"
+      ]
+    },
+    "therefore": {
+      "de": "deshalb, daher",
+      "definition": "for that reason; as a result",
+      "lemma": "therefore",
+      "pos": "adverb",
+      "synonyms": [
+        "thus",
+        "consequently",
+        "hence"
+      ]
+    },
+    "probably": {
+      "de": "wahrscheinlich",
+      "definition": "very likely",
+      "lemma": "probably",
+      "pos": "adverb",
+      "synonyms": [
+        "likely",
+        "presumably",
+        "most likely"
+      ]
+    },
+    "level": {
+      "lemma": "level",
+      "pos": "noun",
+      "definition": "an amount or rate on a scale",
+      "synonyms": [
+        "amount",
+        "rate",
+        "degree"
+      ],
+      "de": "das Niveau, der Stand"
+    },
+    "paying": {
+      "lemma": "pay",
+      "pos": "verb",
+      "definition": "to give someone money for work",
+      "synonyms": [
+        "remunerate",
+        "compensate",
+        "reward"
+      ],
+      "de": "bezahlen"
+    },
+    "voluntarily": {
+      "lemma": "voluntarily",
+      "pos": "adverb",
+      "definition": "by free choice and without pay",
+      "synonyms": [
+        "willingly",
+        "freely",
+        "unpaid"
+      ],
+      "de": "freiwillig"
+    },
+    "crowds": {
+      "lemma": "crowd",
+      "pos": "verb",
+      "definition": "\"crowd out\": to push something aside by taking its place",
+      "synonyms": [
+        "displace",
+        "push out",
+        "squeeze out"
+      ],
+      "de": "verdrängen"
+    },
+    "intrinsic": {
+      "lemma": "intrinsic",
+      "pos": "adjective",
+      "definition": "coming from inside oneself, not from outside rewards",
+      "synonyms": [
+        "inner",
+        "internal",
+        "inherent"
+      ],
+      "de": "intrinsisch, innere"
+    },
+    "willingness": {
+      "lemma": "willingness",
+      "pos": "noun",
+      "definition": "readiness to do something",
+      "synonyms": [
+        "readiness",
+        "eagerness",
+        "inclination"
+      ],
+      "de": "die Bereitschaft"
+    },
+    "sake": {
+      "lemma": "sake",
+      "pos": "noun",
+      "definition": "\"for its own sake\": because it is worth doing in itself",
+      "synonyms": [
+        "benefit",
+        "purpose",
+        "account"
+      ],
+      "de": "um ... willen"
+    },
+    "municipalities": {
+      "lemma": "municipality",
+      "pos": "noun",
+      "definition": "a town or district with its own local government",
+      "synonyms": [
+        "town",
+        "borough",
+        "district"
+      ],
+      "de": "die Gemeinde"
+    },
+    "firefighters": {
+      "lemma": "firefighter",
+      "pos": "noun",
+      "definition": "a person whose job is to put out fires",
+      "synonyms": [
+        "fireman",
+        "firewoman",
+        "fire crew"
+      ],
+      "de": "der Feuerwehrmann, die Feuerwehrfrau"
+    },
+    "stipend": {
+      "lemma": "stipend",
+      "pos": "noun",
+      "definition": "a fixed, usually small, payment",
+      "synonyms": [
+        "allowance",
+        "payment",
+        "fee"
+      ],
+      "de": "die Aufwandsentschädigung"
+    },
+    "stipends": {
+      "lemma": "stipend",
+      "pos": "noun",
+      "definition": "a fixed, usually small, payment",
+      "synonyms": [
+        "allowance",
+        "payment",
+        "fee"
+      ],
+      "de": "die Aufwandsentschädigung"
+    },
+    "emergency": {
+      "lemma": "emergency",
+      "pos": "noun",
+      "definition": "a sudden dangerous situation needing quick action",
+      "synonyms": [
+        "crisis",
+        "incident",
+        "disaster"
+      ],
+      "de": "der Notfall"
+    },
+    "iker": {
+      "lemma": "Iker",
+      "pos": "proper noun",
+      "definition": "first name of Iker Lasagabaster, an economist mentioned in the text",
+      "synonyms": [],
+      "de": "Iker (Vorname)"
+    },
+    "lasagabaster": {
+      "lemma": "Lasagabaster",
+      "pos": "proper noun",
+      "definition": "family name of Iker Lasagabaster, an economist mentioned in the text",
+      "synonyms": [],
+      "de": "Lasagabaster (Familienname)"
+    },
+    "turnout": {
+      "lemma": "turnout",
+      "pos": "noun",
+      "definition": "the number of people who come to an event",
+      "synonyms": [
+        "attendance",
+        "participation",
+        "response"
+      ],
+      "de": "die Beteiligung, die Einsatzbeteiligung"
+    },
+    "recruited": {
+      "lemma": "recruit",
+      "pos": "verb",
+      "definition": "to get someone to join a group",
+      "synonyms": [
+        "enlist",
+        "sign up",
+        "enroll"
+      ],
+      "de": "anwerben, rekrutieren"
+    },
+    "volunteers": {
+      "lemma": "volunteer",
+      "pos": "noun",
+      "definition": "a person who works without pay by choice",
+      "synonyms": [
+        "unpaid helper",
+        "helper",
+        "worker"
+      ],
+      "de": "der/die Freiwillige"
+    },
+    "payments": {
+      "lemma": "payment",
+      "pos": "noun",
+      "definition": "an amount of money paid",
+      "synonyms": [
+        "fee",
+        "sum",
+        "remittance"
+      ],
+      "de": "die Zahlung"
+    },
+    "restored": {
+      "lemma": "restore",
+      "pos": "verb",
+      "definition": "to bring something back to an earlier state",
+      "synonyms": [
+        "bring back",
+        "return",
+        "reinstate"
+      ],
+      "de": "wiederherstellen"
+    },
+    "long-serving": {
+      "lemma": "long-serving",
+      "pos": "adjective",
+      "definition": "having been a member for a long time",
+      "synonyms": [
+        "veteran",
+        "longtime",
+        "experienced"
+      ],
+      "de": "langjährig"
+    },
+    "unpaid": {
+      "lemma": "unpaid",
+      "pos": "adjective",
+      "definition": "without being paid",
+      "synonyms": [
+        "voluntary",
+        "unsalaried",
+        "honorary"
+      ],
+      "de": "unbezahlt, ehrenamtlich"
+    },
+    "recruits": {
+      "lemma": "recruit",
+      "pos": "noun",
+      "definition": "a new member of a group",
+      "synonyms": [
+        "newcomer",
+        "new member",
+        "enlistee"
+      ],
+      "de": "der Neuling, das neue Mitglied"
+    },
+    "likely": {
+      "de": "wahrscheinlich",
+      "definition": "probably",
+      "lemma": "likely",
+      "pos": "adverb",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ]
+    },
+    "bring": {
+      "lemma": "bring",
+      "pos": "verb",
+      "definition": "\"bring in\": to attract or recruit",
+      "synonyms": [
+        "attract",
+        "recruit",
+        "draw in"
+      ],
+      "de": "anwerben, hereinholen"
+    },
+    "newcomers": {
+      "de": "der Neuling, der Aufsteiger",
+      "definition": "a person who has recently arrived in a place or group",
+      "lemma": "newcomer",
+      "pos": "noun",
+      "synonyms": [
+        "outsider",
+        "new arrival",
+        "upstart"
+      ]
+    },
+    "apparently": {
+      "de": "offenbar, anscheinend",
+      "definition": "as far as one can tell from the evidence",
+      "lemma": "apparently",
+      "pos": "adverb",
+      "synonyms": [
+        "seemingly",
+        "evidently",
+        "it appears"
+      ]
+    },
+    "dampened": {
+      "lemma": "dampen",
+      "pos": "verb",
+      "definition": "to make a feeling less strong",
+      "synonyms": [
+        "weaken",
+        "cool",
+        "deaden",
+        "diminish"
+      ],
+      "de": "dämpfen"
+    },
+    "zeal": {
+      "lemma": "zeal",
+      "pos": "noun",
+      "definition": "great energy and eagerness for a cause or task",
+      "synonyms": [
+        "enthusiasm",
+        "eagerness",
+        "fervor"
+      ],
+      "de": "der Eifer"
+    },
+    "started": {
+      "lemma": "start",
+      "pos": "verb",
+      "definition": "\"start out\": to begin in a certain way",
+      "synonyms": [
+        "begin",
+        "set out",
+        "commence"
+      ],
+      "de": "anfangen, beginnen"
+    },
+    "dedicated": {
+      "lemma": "dedicated",
+      "pos": "adjective",
+      "definition": "strongly committed to a task",
+      "synonyms": [
+        "devoted",
+        "committed",
+        "loyal"
+      ],
+      "de": "engagiert, hingebungsvoll"
+    },
+    "committed": {
+      "lemma": "committed",
+      "pos": "adjective",
+      "definition": "dedicated to a task or group",
+      "synonyms": [
+        "dedicated",
+        "devoted",
+        "loyal"
+      ],
+      "de": "engagiert"
+    },
+    "lead": {
+      "lemma": "lead",
+      "pos": "verb",
+      "definition": "to cause someone to do something",
+      "synonyms": [
+        "cause",
+        "prompt",
+        "drive"
+      ],
+      "de": "dazu bringen, veranlassen"
+    },
+    "paid": {
+      "lemma": "pay",
+      "pos": "verb",
+      "definition": "to give someone money for work",
+      "synonyms": [
+        "remunerate",
+        "compensate",
+        "reward"
+      ],
+      "de": "bezahlen"
+    },
+    "turn": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "\"turn out\": to come or appear for an event",
+      "synonyms": [
+        "show up",
+        "attend",
+        "appear"
+      ],
+      "de": "erscheinen, ausrücken"
+    },
+    "drew": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "\"draw in\": to attract people",
+      "synonyms": [
+        "attract",
+        "bring in",
+        "lure"
+      ],
+      "de": "anziehen, anlocken"
+    },
+    "served": {
+      "de": "dienen, angehören",
+      "definition": "to hold a position or do a duty in an organization",
+      "lemma": "serve",
+      "pos": "verb",
+      "synonyms": [
+        "sit",
+        "act",
+        "work"
+      ]
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to continue doing something (\"keep turning out\")",
+      "synonyms": [
+        "continue",
+        "go on",
+        "carry on"
+      ],
+      "de": "weiterhin (etwas tun)"
+    },
+    "turning": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "\"turn out\": to come or appear for an event",
+      "synonyms": [
+        "show up",
+        "attend",
+        "appear"
+      ],
+      "de": "erscheinen, ausrücken"
+    }
+  }
+}

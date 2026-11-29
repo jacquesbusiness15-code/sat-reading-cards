@@ -1,0 +1,816 @@
+{
+  "id": "q-comb-scent-guards",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Guard bees at a hive's entrance admit nestmates and turn away bees from other colonies, recognizing them by blends of hydrocarbons, waxy compounds on the insects' bodies. Because a colony's blend reflects in part the genes of its queen, the recognition cue has often been treated as inherited. The wax comb, however, absorbs these compounds and passes them to every bee that walks across it. Entomologist Tomasz Wierzba paired hives so that each pair exchanged half its comb. Within days, guards admitted bees from the partner hive almost as readily as their own nestmates. Bees from hives headed by a sister of the guards' queen, and so carrying similar inherited blends, were turned away as often as bees from unrelated hives unless the two hives had exchanged comb. Wierzba's results suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "guards rely on inherited blends mainly when judging bees from hives headed by queens related to their own.",
+    "B": "what a bee picks up from shared comb may count for more at the entrance than what it inherits.",
+    "C": "wax comb absorbs hydrocarbons from the bees and passes them to every bee that walks across it.",
+    "D": "the genes of a colony's queen probably have little effect on the hydrocarbon blends her workers carry."
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "Two findings point the same way. Exchanging comb made unrelated partner bees almost as acceptable as nestmates, and bees from sister-queen hives, despite \"similar inherited blends\", were rejected as often as unrelated bees \"unless the two hives had exchanged comb\". So the comb-derived part of the scent, more than the inherited part, seems to decide admission, which B states without overreaching.",
+  "why": {
+    "A": "The strongest trap: it sounds like a careful reading of the sister-queen detail, but that detail shows the reverse. Related bees with similar inherited blends gained no advantage; only comb exchange helped.",
+    "C": "The text states this as background; it is the mechanism that made the experiment possible, not what Wierzba's results suggest.",
+    "D": "It reuses the passage's words but contradicts its premise that the blend \"reflects in part the genes of its queen\". The results concern which part of the scent guards respond to, not whether genes shape the blend."
+  },
+  "glossary": {
+    "guard": {
+      "lemma": "guard",
+      "pos": "noun",
+      "definition": "(in \"guard bee\") a bee that watches a hive's entrance and keeps out intruders",
+      "synonyms": [
+        "sentry",
+        "sentinel",
+        "watcher"
+      ],
+      "de": "der Wächter, die Wächterbiene"
+    },
+    "bees": {
+      "lemma": "bee",
+      "pos": "noun",
+      "definition": "a flying insect that collects nectar and pollen and lives in a colony",
+      "synonyms": [
+        "honeybees",
+        "pollinators",
+        "insects"
+      ],
+      "de": "die Biene"
+    },
+    "hive": {
+      "lemma": "hive",
+      "pos": "noun",
+      "definition": "the place where a colony of bees lives",
+      "synonyms": [
+        "beehive",
+        "nest",
+        "colony"
+      ],
+      "de": "der Bienenstock"
+    },
+    "entrance": {
+      "lemma": "entrance",
+      "pos": "noun",
+      "definition": "the opening through which one goes in",
+      "synonyms": [
+        "opening",
+        "doorway",
+        "way in"
+      ],
+      "de": "der Eingang, das Flugloch"
+    },
+    "admit": {
+      "lemma": "admit",
+      "pos": "verb",
+      "definition": "to let someone come in",
+      "synonyms": [
+        "let in",
+        "allow in",
+        "accept"
+      ],
+      "de": "einlassen"
+    },
+    "nestmates": {
+      "lemma": "nestmate",
+      "pos": "noun",
+      "definition": "an animal that lives in the same nest or hive",
+      "synonyms": [
+        "hivemates",
+        "colony members",
+        "sisters"
+      ],
+      "de": "die Nestgenossin"
+    },
+    "turn": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "\"turn away\" = to refuse to let someone in",
+      "synonyms": [
+        "send",
+        "drive",
+        "reject"
+      ],
+      "de": "abweisen (turn away)"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "definition": "in \"turn away\": off, so as not to come in",
+      "synonyms": [
+        "off",
+        "back",
+        "out"
+      ],
+      "de": "weg, ab"
+    },
+    "colonies": {
+      "lemma": "colony",
+      "pos": "noun",
+      "definition": "a group of bees living together in one hive with one queen",
+      "synonyms": [
+        "hives",
+        "swarms",
+        "communities"
+      ],
+      "de": "das Bienenvolk"
+    },
+    "recognizing": {
+      "lemma": "recognize",
+      "pos": "verb",
+      "definition": "to know who someone is from something seen or sensed before",
+      "synonyms": [
+        "identifying",
+        "knowing",
+        "telling"
+      ],
+      "de": "erkennen"
+    },
+    "blends": {
+      "lemma": "blend",
+      "pos": "noun",
+      "definition": "a mixture of different substances",
+      "synonyms": [
+        "mixtures",
+        "combinations",
+        "mixes"
+      ],
+      "de": "die Mischung"
+    },
+    "hydrocarbons": {
+      "lemma": "hydrocarbon",
+      "pos": "noun",
+      "definition": "a chemical compound made only of hydrogen and carbon",
+      "synonyms": [
+        "organic compounds",
+        "waxes",
+        "alkanes"
+      ],
+      "de": "der Kohlenwasserstoff"
+    },
+    "waxy": {
+      "lemma": "waxy",
+      "pos": "adjective",
+      "definition": "like wax: smooth, soft and oily",
+      "synonyms": [
+        "wax-like",
+        "greasy",
+        "oily"
+      ],
+      "de": "wachsartig"
+    },
+    "compounds": {
+      "lemma": "compound",
+      "pos": "noun",
+      "definition": "a chemical substance made of two or more elements",
+      "synonyms": [
+        "chemicals",
+        "substances",
+        "molecules"
+      ],
+      "de": "die Verbindung (chemisch)"
+    },
+    "insects": {
+      "lemma": "insect",
+      "pos": "noun",
+      "definition": "a small animal with six legs and a body in three parts, such as a bee",
+      "synonyms": [
+        "bugs",
+        "arthropods"
+      ],
+      "de": "das Insekt"
+    },
+    "bodies": {
+      "lemma": "body",
+      "pos": "noun",
+      "definition": "the physical form of an animal",
+      "synonyms": [
+        "frames",
+        "forms",
+        "physiques"
+      ],
+      "de": "der Körper"
+    },
+    "colony": {
+      "lemma": "colony",
+      "pos": "noun",
+      "definition": "a group of bees living together in one hive with one queen",
+      "synonyms": [
+        "hive",
+        "swarm",
+        "community"
+      ],
+      "de": "das Bienenvolk"
+    },
+    "blend": {
+      "lemma": "blend",
+      "pos": "noun",
+      "definition": "a mixture of different substances",
+      "synonyms": [
+        "mixture",
+        "combination",
+        "mix"
+      ],
+      "de": "die Mischung"
+    },
+    "reflects": {
+      "lemma": "reflect",
+      "pos": "verb",
+      "definition": "to show or result from something",
+      "synonyms": [
+        "shows",
+        "mirrors",
+        "expresses"
+      ],
+      "de": "widerspiegeln"
+    },
+    "part": {
+      "lemma": "part",
+      "pos": "noun",
+      "definition": "a portion of something; \"in part\" means partly",
+      "synonyms": [
+        "portion",
+        "share",
+        "degree"
+      ],
+      "de": "der Teil; zum Teil"
+    },
+    "genes": {
+      "lemma": "gene",
+      "pos": "noun",
+      "definition": "a unit of DNA, passed from parent to offspring, that controls a feature of a living thing",
+      "synonyms": [
+        "hereditary units",
+        "DNA",
+        "heredity"
+      ],
+      "de": "das Gen"
+    },
+    "queen": {
+      "lemma": "queen",
+      "pos": "noun",
+      "definition": "the one female bee in a colony that lays the eggs",
+      "synonyms": [
+        "queen bee",
+        "egg-layer",
+        "mother bee"
+      ],
+      "de": "die Königin"
+    },
+    "recognition": {
+      "lemma": "recognition",
+      "pos": "noun",
+      "definition": "the act of knowing who someone is from something sensed before",
+      "synonyms": [
+        "identification",
+        "detection",
+        "discrimination"
+      ],
+      "de": "die Erkennung"
+    },
+    "cue": {
+      "lemma": "cue",
+      "pos": "noun",
+      "definition": "a signal that an animal responds to",
+      "synonyms": [
+        "signal",
+        "sign",
+        "prompt"
+      ],
+      "de": "das Signal, der Hinweisreiz"
+    },
+    "treated": {
+      "lemma": "treat",
+      "pos": "verb",
+      "definition": "to regard something in a particular way",
+      "synonyms": [
+        "regarded",
+        "considered",
+        "viewed"
+      ],
+      "de": "betrachten, behandeln"
+    },
+    "inherited": {
+      "lemma": "inherited",
+      "pos": "adjective",
+      "definition": "received from one's parents through the genes",
+      "synonyms": [
+        "hereditary",
+        "innate",
+        "inborn"
+      ],
+      "de": "vererbt, angeboren"
+    },
+    "wax": {
+      "lemma": "wax",
+      "pos": "noun",
+      "definition": "the soft material bees make to build their comb",
+      "synonyms": [
+        "beeswax",
+        "tallow"
+      ],
+      "de": "das Wachs"
+    },
+    "comb": {
+      "lemma": "comb",
+      "pos": "noun",
+      "definition": "the wax structure of six-sided cells in which bees store honey and raise young",
+      "synonyms": [
+        "honeycomb",
+        "wax cells",
+        "brood comb"
+      ],
+      "de": "die Wabe"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to bring in a point that contrasts with what came before",
+      "synonyms": [
+        "nevertheless",
+        "yet",
+        "still"
+      ],
+      "de": "jedoch"
+    },
+    "absorbs": {
+      "lemma": "absorb",
+      "pos": "verb",
+      "definition": "to take in and hold a substance",
+      "synonyms": [
+        "soaks up",
+        "takes in",
+        "draws in"
+      ],
+      "de": "aufnehmen, absorbieren"
+    },
+    "passes": {
+      "lemma": "pass",
+      "pos": "verb",
+      "definition": "to transfer something to someone",
+      "synonyms": [
+        "transfers",
+        "hands on",
+        "conveys"
+      ],
+      "de": "weitergeben, übertragen"
+    },
+    "bee": {
+      "lemma": "bee",
+      "pos": "noun",
+      "definition": "a flying insect that collects nectar and pollen and lives in a colony",
+      "synonyms": [
+        "honeybee",
+        "pollinator",
+        "insect"
+      ],
+      "de": "die Biene"
+    },
+    "walks": {
+      "lemma": "walk",
+      "pos": "verb",
+      "definition": "to move along on foot",
+      "synonyms": [
+        "crawls",
+        "steps",
+        "moves"
+      ],
+      "de": "laufen, gehen"
+    },
+    "entomologist": {
+      "lemma": "entomologist",
+      "pos": "noun",
+      "definition": "a scientist who studies insects",
+      "synonyms": [
+        "insect scientist",
+        "insect biologist"
+      ],
+      "de": "der Entomologe, die Entomologin"
+    },
+    "tomasz": {
+      "lemma": "Tomasz",
+      "pos": "proper noun",
+      "definition": "first name of the entomologist in the text",
+      "synonyms": [],
+      "de": "Tomasz (Vorname)"
+    },
+    "wierzba": {
+      "lemma": "Wierzba",
+      "pos": "proper noun",
+      "definition": "family name of the entomologist in the text",
+      "synonyms": [],
+      "de": "Wierzba (Nachname)"
+    },
+    "paired": {
+      "lemma": "pair",
+      "pos": "verb",
+      "definition": "to put things into groups of two",
+      "synonyms": [
+        "matched",
+        "coupled",
+        "teamed"
+      ],
+      "de": "paaren, zu Paaren zusammenstellen"
+    },
+    "hives": {
+      "lemma": "hive",
+      "pos": "noun",
+      "definition": "the place where a colony of bees lives",
+      "synonyms": [
+        "beehives",
+        "nests",
+        "colonies"
+      ],
+      "de": "der Bienenstock"
+    },
+    "pair": {
+      "lemma": "pair",
+      "pos": "noun",
+      "definition": "a set of two things that belong together",
+      "synonyms": [
+        "couple",
+        "duo",
+        "twosome"
+      ],
+      "de": "das Paar"
+    },
+    "exchanged": {
+      "lemma": "exchange",
+      "pos": "verb",
+      "definition": "to give something and receive something else in return",
+      "synonyms": [
+        "swapped",
+        "traded",
+        "switched"
+      ],
+      "de": "austauschen"
+    },
+    "half": {
+      "lemma": "half",
+      "pos": "noun",
+      "definition": "one of two equal parts",
+      "synonyms": [
+        "fifty percent",
+        "moiety"
+      ],
+      "de": "die Hälfte"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period of 24 hours",
+      "synonyms": [
+        "twenty-four hours",
+        "dates"
+      ],
+      "de": "der Tag"
+    },
+    "guards": {
+      "lemma": "guard",
+      "pos": "noun",
+      "definition": "a bee that watches a hive's entrance and keeps out intruders",
+      "synonyms": [
+        "sentries",
+        "sentinels",
+        "watchers"
+      ],
+      "de": "der Wächter, die Wächterbiene"
+    },
+    "admitted": {
+      "lemma": "admit",
+      "pos": "verb",
+      "definition": "to let someone come in",
+      "synonyms": [
+        "let in",
+        "allowed in",
+        "accepted"
+      ],
+      "de": "einlassen"
+    },
+    "partner": {
+      "lemma": "partner",
+      "pos": "adjective",
+      "definition": "paired with another; here, the hive that a hive exchanged comb with",
+      "synonyms": [
+        "paired",
+        "matched",
+        "twin"
+      ],
+      "de": "Partner-"
+    },
+    "readily": {
+      "lemma": "readily",
+      "pos": "adverb",
+      "definition": "willingly and without hesitation",
+      "synonyms": [
+        "willingly",
+        "freely",
+        "easily"
+      ],
+      "de": "bereitwillig"
+    },
+    "headed": {
+      "lemma": "head",
+      "pos": "verb",
+      "definition": "to lead or be at the head of a group",
+      "synonyms": [
+        "led",
+        "ruled",
+        "run"
+      ],
+      "de": "anführen, leiten"
+    },
+    "sister": {
+      "lemma": "sister",
+      "pos": "noun",
+      "definition": "a female with the same mother as another",
+      "synonyms": [
+        "sibling",
+        "sister queen"
+      ],
+      "de": "die Schwester"
+    },
+    "carrying": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to have a feature or substance on or in the body",
+      "synonyms": [
+        "bearing",
+        "having",
+        "possessing"
+      ],
+      "de": "tragen"
+    },
+    "similar": {
+      "lemma": "similar",
+      "pos": "adjective",
+      "definition": "almost the same but not exactly",
+      "synonyms": [
+        "alike",
+        "comparable",
+        "close"
+      ],
+      "de": "ähnlich"
+    },
+    "turned": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "\"turn away\" = to refuse to let someone in",
+      "synonyms": [
+        "sent",
+        "driven",
+        "rejected"
+      ],
+      "de": "abweisen (turn away)"
+    },
+    "unrelated": {
+      "lemma": "unrelated",
+      "pos": "adjective",
+      "definition": "not belonging to the same family",
+      "synonyms": [
+        "unconnected",
+        "non-kin",
+        "foreign"
+      ],
+      "de": "nicht verwandt"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "what a study finds",
+      "synonyms": [
+        "findings",
+        "outcomes",
+        "data"
+      ],
+      "de": "das Ergebnis"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers to pick from",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahlmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows correct reasoning",
+      "synonyms": [
+        "rationally",
+        "reasonably",
+        "coherently"
+      ],
+      "de": "logisch"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "rely": {
+      "lemma": "rely",
+      "pos": "verb",
+      "definition": "to depend on something (\"rely on\")",
+      "synonyms": [
+        "depend",
+        "count",
+        "lean"
+      ],
+      "de": "sich verlassen (auf)"
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "adverb",
+      "definition": "mostly; more than anything else",
+      "synonyms": [
+        "mostly",
+        "chiefly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "judging": {
+      "lemma": "judge",
+      "pos": "verb",
+      "definition": "to form an opinion about someone or something",
+      "synonyms": [
+        "assessing",
+        "evaluating",
+        "sizing up"
+      ],
+      "de": "beurteilen"
+    },
+    "queens": {
+      "lemma": "queen",
+      "pos": "noun",
+      "definition": "the one female bee in a colony that lays the eggs",
+      "synonyms": [
+        "queen bees",
+        "egg-layers",
+        "mother bees"
+      ],
+      "de": "die Königin"
+    },
+    "related": {
+      "lemma": "related",
+      "pos": "adjective",
+      "definition": "belonging to the same family",
+      "synonyms": [
+        "kin",
+        "akin",
+        "of the same family"
+      ],
+      "de": "verwandt"
+    },
+    "picks": {
+      "lemma": "pick",
+      "pos": "verb",
+      "definition": "\"pick up\" = to get or gather something, often without trying",
+      "synonyms": [
+        "gathers",
+        "acquires",
+        "collects"
+      ],
+      "de": "aufnehmen, aufschnappen"
+    },
+    "shared": {
+      "lemma": "shared",
+      "pos": "adjective",
+      "definition": "used by two or more together",
+      "synonyms": [
+        "common",
+        "joint",
+        "communal"
+      ],
+      "de": "gemeinsam"
+    },
+    "count": {
+      "lemma": "count",
+      "pos": "verb",
+      "definition": "to be important (\"count for more\")",
+      "synonyms": [
+        "matter",
+        "weigh",
+        "signify"
+      ],
+      "de": "zählen, ins Gewicht fallen"
+    },
+    "inherits": {
+      "lemma": "inherit",
+      "pos": "verb",
+      "definition": "to receive a feature from one's parents through the genes",
+      "synonyms": [
+        "receives",
+        "derives",
+        "is born with"
+      ],
+      "de": "erben"
+    },
+    "probably": {
+      "lemma": "probably",
+      "pos": "adverb",
+      "definition": "very likely",
+      "synonyms": [
+        "likely",
+        "presumably",
+        "most likely"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "definition": "not much; only a small amount of",
+      "synonyms": [
+        "scant",
+        "slight",
+        "small"
+      ],
+      "de": "wenig, gering"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a change or result that something causes",
+      "synonyms": [
+        "impact",
+        "influence",
+        "result"
+      ],
+      "de": "die Wirkung, der Effekt"
+    },
+    "hydrocarbon": {
+      "lemma": "hydrocarbon",
+      "pos": "noun",
+      "definition": "(used before a noun) made of compounds of hydrogen and carbon",
+      "synonyms": [
+        "chemical",
+        "organic",
+        "alkane"
+      ],
+      "de": "der Kohlenwasserstoff"
+    },
+    "workers": {
+      "lemma": "worker",
+      "pos": "noun",
+      "definition": "a female bee that does the work of the colony but does not lay eggs",
+      "synonyms": [
+        "worker bees",
+        "drudges",
+        "laborers"
+      ],
+      "de": "die Arbeiterin"
+    },
+    "carry": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to have a substance on the body",
+      "synonyms": [
+        "bear",
+        "have",
+        "hold"
+      ],
+      "de": "tragen"
+    }
+  }
+}

@@ -1,0 +1,696 @@
+{
+  "id": "q-pocket-book-newbery",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "John Newbery was an eighteenth-century London bookseller and publisher."
+    },
+    {
+      "kind": "note",
+      "text": "In 1744 he published A Little Pretty Pocket-Book, one of the first books written to entertain children as well as to instruct them."
+    },
+    {
+      "kind": "note",
+      "text": "The book was sold with a ball for boys or a pincushion for girls."
+    },
+    {
+      "kind": "note",
+      "text": "Before Newbery, most books for children were religious or moral lessons."
+    },
+    {
+      "kind": "note",
+      "text": "Since 1922, the American Library Association has awarded the Newbery Medal to the year's most distinguished American children's book."
+    },
+    {
+      "kind": "note",
+      "text": "Historian Agnes Tull argues that Newbery showed booksellers that children's books could be profitable."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to explain the significance of A Little Pretty Pocket-Book to an audience unfamiliar with John Newbery. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Published in 1744 by London bookseller John Newbery, A Little Pretty Pocket-Book was among the first books meant to entertain children, not just instruct them, when most children's books were religious or moral lessons.",
+    "B": "Newbery's A Little Pretty Pocket-Book (1744) broke with the religious and moral lessons that dominated children's reading by setting out to entertain as well as instruct.",
+    "C": "John Newbery, an eighteenth-century London publisher, is the namesake of the Newbery Medal, awarded since 1922 to the year's most distinguished American children's book.",
+    "D": "Sold with a ball for boys or a pincushion for girls, A Little Pretty Pocket-Book was published in 1744 by John Newbery, a London bookseller."
+  },
+  "answer": "A",
+  "explanation": "The sentence must do two things: identify Newbery for readers who have never heard of him, and show why the book mattered. Choice A identifies him (\"London bookseller John Newbery\") and gives the book's significance: it was among the first meant to entertain children at a time when most children's books were religious or moral lessons.",
+  "why": {
+    "B": "The strongest trap. It states the book's significance well, but it refers to \"Newbery\" as if the reader already knew who he was, which this audience does not.",
+    "C": "Introduces Newbery, but through the medal named for him; it says nothing about the book.",
+    "D": "Introduces Newbery and describes how the book was sold, but a ball or pincushion is a selling detail, not the reason the book was important."
+  },
+  "glossary": {
+    "john": {
+      "lemma": "John",
+      "pos": "proper noun",
+      "definition": "first name of John Newbery (1713–1767), an English publisher",
+      "synonyms": [],
+      "de": "John"
+    },
+    "newbery": {
+      "lemma": "Newbery",
+      "pos": "proper noun",
+      "definition": "John Newbery (1713–1767), a London publisher of books for children",
+      "synonyms": [],
+      "de": "Newbery"
+    },
+    "eighteenth-century": {
+      "lemma": "eighteenth-century",
+      "pos": "adjective",
+      "definition": "from the 1700s",
+      "synonyms": [
+        "1700s",
+        "Enlightenment-era"
+      ],
+      "de": "aus dem 18. Jahrhundert"
+    },
+    "london": {
+      "lemma": "London",
+      "pos": "proper noun",
+      "definition": "the capital of England",
+      "synonyms": [],
+      "de": "Hauptstadt Englands"
+    },
+    "bookseller": {
+      "lemma": "bookseller",
+      "pos": "noun",
+      "definition": "a person who sells books",
+      "synonyms": [
+        "book dealer",
+        "bookshop owner"
+      ],
+      "de": "der Buchhändler"
+    },
+    "publisher": {
+      "lemma": "publisher",
+      "pos": "noun",
+      "definition": "a company or person that prints and sells books",
+      "synonyms": [
+        "press",
+        "publishing house",
+        "printer"
+      ],
+      "de": "der Verlag, der Verleger"
+    },
+    "published": {
+      "lemma": "publish",
+      "pos": "verb",
+      "definition": "to print and distribute a text for the public",
+      "synonyms": [
+        "print",
+        "issue",
+        "release"
+      ],
+      "de": "veröffentlichen"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "definition": "small (part of the title A Little Pretty Pocket-Book)",
+      "synonyms": [
+        "small",
+        "tiny",
+        "wee"
+      ],
+      "de": "klein"
+    },
+    "pretty": {
+      "lemma": "pretty",
+      "pos": "adjective",
+      "definition": "pleasant to look at",
+      "synonyms": [
+        "attractive",
+        "lovely",
+        "charming"
+      ],
+      "de": "hübsch"
+    },
+    "pocket-book": {
+      "lemma": "pocket-book",
+      "pos": "noun",
+      "definition": "a small book that fits in a pocket",
+      "synonyms": [
+        "pocket book",
+        "small book"
+      ],
+      "de": "das Taschenbuch, das Büchlein"
+    },
+    "books": {
+      "lemma": "book",
+      "pos": "noun",
+      "definition": "a written work printed on pages bound together",
+      "synonyms": [
+        "volumes",
+        "publications",
+        "titles"
+      ],
+      "de": "das Buch"
+    },
+    "written": {
+      "lemma": "write",
+      "pos": "verb",
+      "definition": "to create a text",
+      "synonyms": [
+        "composed",
+        "produced",
+        "authored"
+      ],
+      "de": "schreiben"
+    },
+    "entertain": {
+      "lemma": "entertain",
+      "pos": "verb",
+      "definition": "to amuse and give pleasure to",
+      "synonyms": [
+        "amuse",
+        "delight",
+        "divert"
+      ],
+      "de": "unterhalten"
+    },
+    "children": {
+      "lemma": "child",
+      "pos": "noun",
+      "definition": "a young boy or girl",
+      "synonyms": [
+        "kids",
+        "youngsters",
+        "young people"
+      ],
+      "de": "das Kind"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "in addition (\"as well as\" = and also)",
+      "synonyms": [
+        "also",
+        "too"
+      ],
+      "de": "auch (\"as well as\" = sowie)"
+    },
+    "instruct": {
+      "lemma": "instruct",
+      "pos": "verb",
+      "definition": "to teach",
+      "synonyms": [
+        "teach",
+        "educate",
+        "inform"
+      ],
+      "de": "belehren, unterrichten"
+    },
+    "book": {
+      "lemma": "book",
+      "pos": "noun",
+      "definition": "a written work printed on pages bound together",
+      "synonyms": [
+        "volume",
+        "work",
+        "publication"
+      ],
+      "de": "das Buch"
+    },
+    "sold": {
+      "lemma": "sell",
+      "pos": "verb",
+      "definition": "to give something in exchange for money",
+      "synonyms": [
+        "marketed",
+        "offered",
+        "retailed"
+      ],
+      "de": "verkaufen"
+    },
+    "ball": {
+      "lemma": "ball",
+      "pos": "noun",
+      "definition": "a round object used in games",
+      "synonyms": [
+        "sphere",
+        "toy ball"
+      ],
+      "de": "der Ball"
+    },
+    "boys": {
+      "lemma": "boy",
+      "pos": "noun",
+      "definition": "male children",
+      "synonyms": [
+        "lads",
+        "youths",
+        "male children"
+      ],
+      "de": "die Jungen"
+    },
+    "pincushion": {
+      "lemma": "pincushion",
+      "pos": "noun",
+      "definition": "a small pad for keeping sewing pins",
+      "synonyms": [
+        "pin pad",
+        "needle cushion"
+      ],
+      "de": "das Nadelkissen"
+    },
+    "girls": {
+      "lemma": "girl",
+      "pos": "noun",
+      "definition": "female children or young women",
+      "synonyms": [
+        "young women",
+        "lasses"
+      ],
+      "de": "die Mädchen"
+    },
+    "religious": {
+      "lemma": "religious",
+      "pos": "adjective",
+      "definition": "relating to religion or faith",
+      "synonyms": [
+        "spiritual",
+        "sacred",
+        "devotional"
+      ],
+      "de": "religiös"
+    },
+    "moral": {
+      "lemma": "moral",
+      "pos": "adjective",
+      "definition": "relating to right and wrong behavior",
+      "synonyms": [
+        "ethical",
+        "virtuous",
+        "principled"
+      ],
+      "de": "moralisch"
+    },
+    "lessons": {
+      "lemma": "lesson",
+      "pos": "noun",
+      "definition": "something that teaches",
+      "synonyms": [
+        "teachings",
+        "instructions",
+        "morals"
+      ],
+      "de": "die Lehre, die Lektion"
+    },
+    "american": {
+      "lemma": "American",
+      "pos": "adjective",
+      "definition": "from the United States",
+      "synonyms": [
+        "US",
+        "of the United States"
+      ],
+      "de": "amerikanisch"
+    },
+    "library": {
+      "lemma": "library",
+      "pos": "noun",
+      "definition": "a place that keeps books for people to read or borrow",
+      "synonyms": [
+        "book collection",
+        "reading room"
+      ],
+      "de": "die Bibliothek"
+    },
+    "association": {
+      "lemma": "association",
+      "pos": "noun",
+      "definition": "an organization of people with a shared purpose",
+      "synonyms": [
+        "society",
+        "organization",
+        "league"
+      ],
+      "de": "der Verband, die Vereinigung"
+    },
+    "awarded": {
+      "lemma": "award",
+      "pos": "verb",
+      "definition": "to give a prize officially",
+      "synonyms": [
+        "granted",
+        "given",
+        "presented"
+      ],
+      "de": "verleihen"
+    },
+    "medal": {
+      "lemma": "medal",
+      "pos": "noun",
+      "definition": "a metal disk given as a prize",
+      "synonyms": [
+        "award",
+        "prize",
+        "decoration"
+      ],
+      "de": "die Medaille"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelvemonth",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "distinguished": {
+      "lemma": "distinguished",
+      "pos": "adjective",
+      "definition": "excellent and highly respected",
+      "synonyms": [
+        "outstanding",
+        "eminent",
+        "notable"
+      ],
+      "de": "herausragend"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "agnes": {
+      "lemma": "Agnes",
+      "pos": "proper noun",
+      "definition": "first name of Agnes Tull, a historian in the notes",
+      "synonyms": [],
+      "de": "Agnes"
+    },
+    "tull": {
+      "lemma": "Tull",
+      "pos": "proper noun",
+      "definition": "family name of Agnes Tull, a historian in the notes",
+      "synonyms": [],
+      "de": "Tull"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "showed": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove or make clear to someone",
+      "synonyms": [
+        "proved",
+        "demonstrated",
+        "made clear"
+      ],
+      "de": "zeigen, beweisen"
+    },
+    "booksellers": {
+      "lemma": "bookseller",
+      "pos": "noun",
+      "definition": "a person who sells books",
+      "synonyms": [
+        "book dealers",
+        "bookshop owners"
+      ],
+      "de": "der Buchhändler"
+    },
+    "profitable": {
+      "lemma": "profitable",
+      "pos": "adjective",
+      "definition": "bringing in money; producing profit",
+      "synonyms": [
+        "lucrative",
+        "rewarding",
+        "moneymaking"
+      ],
+      "de": "profitabel, gewinnbringend"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "written down",
+        "made",
+        "jotted down"
+      ],
+      "de": "(Notizen) machen, anfertigen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "short pieces of writing that help you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give the reason for something",
+      "synonyms": [
+        "account for",
+        "clarify",
+        "make clear"
+      ],
+      "de": "erklären"
+    },
+    "significance": {
+      "lemma": "significance",
+      "pos": "noun",
+      "definition": "importance or meaning",
+      "synonyms": [
+        "importance",
+        "meaning",
+        "relevance"
+      ],
+      "de": "die Bedeutung, die Tragweite"
+    },
+    "audience": {
+      "lemma": "audience",
+      "pos": "noun",
+      "definition": "the people who read or listen to something",
+      "synonyms": [
+        "readers",
+        "listeners",
+        "public"
+      ],
+      "de": "das Publikum, die Leserschaft"
+    },
+    "unfamiliar": {
+      "lemma": "unfamiliar",
+      "pos": "adjective",
+      "definition": "not knowing about something",
+      "synonyms": [
+        "unacquainted",
+        "new to",
+        "unaware of"
+      ],
+      "de": "nicht vertraut, unbekannt"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "meant": {
+      "lemma": "mean",
+      "pos": "verb",
+      "definition": "to intend (\"meant to\" = intended to)",
+      "synonyms": [
+        "intended",
+        "designed",
+        "planned"
+      ],
+      "de": "bestimmt sein, beabsichtigen"
+    },
+    "broke": {
+      "lemma": "break",
+      "pos": "verb",
+      "definition": "to stop following a tradition (\"break with\")",
+      "synonyms": [
+        "departed",
+        "parted",
+        "split"
+      ],
+      "de": "brechen mit"
+    },
+    "dominated": {
+      "lemma": "dominate",
+      "pos": "verb",
+      "definition": "to be the largest or most important part of something",
+      "synonyms": [
+        "ruled",
+        "controlled",
+        "prevailed in"
+      ],
+      "de": "beherrschen"
+    },
+    "reading": {
+      "lemma": "reading",
+      "pos": "noun",
+      "definition": "the books that people read",
+      "synonyms": [
+        "books",
+        "literature",
+        "texts"
+      ],
+      "de": "die Lektüre"
+    },
+    "setting": {
+      "lemma": "set",
+      "pos": "verb",
+      "definition": "to begin with a goal (\"set out to\")",
+      "synonyms": [
+        "starting",
+        "aiming",
+        "beginning"
+      ],
+      "de": "sich vornehmen (\"set out to\")"
+    },
+    "namesake": {
+      "lemma": "namesake",
+      "pos": "noun",
+      "definition": "a person after whom something is named",
+      "synonyms": [
+        "eponym",
+        "name-giver"
+      ],
+      "de": "der Namensgeber"
+    }
+  }
+}

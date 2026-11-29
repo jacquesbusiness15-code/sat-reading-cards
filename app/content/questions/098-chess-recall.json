@@ -1,0 +1,404 @@
+{
+  "id": "q-chess-recall",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "Chess masters' memory for the game is famously sharp. Glancing for only five seconds at a board taken from a real game, ______. When the pieces are scattered at random, however, their advantage over novices nearly vanishes."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "the positions of nearly every piece can be reconstructed by masters",
+    "B": "nearly every piece's position is recalled correctly by masters",
+    "C": "masters' reconstruction of nearly every piece's position is possible",
+    "D": "masters can reconstruct the positions of nearly every piece"
+  },
+  "answer": "D",
+  "explanation": "The opening phrase \"Glancing for only five seconds at a board…\" describes whoever does the glancing, so the subject right after the comma must be the people who glance: the masters. Only D puts \"masters\" there.",
+  "why": {
+    "A": "Dangling modifier. The phrase would describe \"the positions,\" as if positions glanced at the board.",
+    "B": "Dangling modifier. \"Nearly every piece's position\" becomes the subject, so the position seems to be the one glancing.",
+    "C": "Dangling modifier. The subject is \"reconstruction,\" not the masters; the possessive \"masters'\" does not make them the subject."
+  },
+  "glossary": {
+    "chess": {
+      "lemma": "chess",
+      "pos": "noun",
+      "definition": "a board game for two players with sixty-four squares and sixteen pieces each",
+      "synonyms": [
+        "board game"
+      ],
+      "de": "das Schach"
+    },
+    "masters": {
+      "lemma": "master",
+      "pos": "noun",
+      "definition": "a player of the highest skill",
+      "synonyms": [
+        "experts",
+        "champions",
+        "grandmasters"
+      ],
+      "de": "die Meister"
+    },
+    "memory": {
+      "lemma": "memory",
+      "pos": "noun",
+      "definition": "the mind's ability to store and bring back information",
+      "synonyms": [
+        "recall",
+        "remembrance",
+        "retention"
+      ],
+      "de": "das Gedächtnis"
+    },
+    "game": {
+      "lemma": "game",
+      "pos": "noun",
+      "definition": "one match of a game such as chess",
+      "synonyms": [
+        "match",
+        "contest",
+        "round"
+      ],
+      "de": "die Partie, das Spiel"
+    },
+    "famously": {
+      "lemma": "famously",
+      "pos": "adverb",
+      "definition": "in a way that is widely known",
+      "synonyms": [
+        "notably",
+        "celebratedly",
+        "well-knownly"
+      ],
+      "de": "bekanntermaßen"
+    },
+    "sharp": {
+      "lemma": "sharp",
+      "pos": "adjective",
+      "definition": "quick and accurate",
+      "synonyms": [
+        "keen",
+        "acute",
+        "precise"
+      ],
+      "de": "scharf, ausgezeichnet"
+    },
+    "glancing": {
+      "lemma": "glance",
+      "pos": "verb",
+      "definition": "to look at something quickly",
+      "synonyms": [
+        "peeking",
+        "glimpsing",
+        "looking briefly"
+      ],
+      "de": "einen kurzen Blick werfen"
+    },
+    "seconds": {
+      "lemma": "second",
+      "pos": "noun",
+      "definition": "a very short unit of time; sixty make a minute",
+      "synonyms": [
+        "moments",
+        "instants"
+      ],
+      "de": "die Sekunden"
+    },
+    "board": {
+      "lemma": "board",
+      "pos": "noun",
+      "definition": "the flat surface on which a game like chess is played",
+      "synonyms": [
+        "chessboard",
+        "game board"
+      ],
+      "de": "das Brett"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to get or copy from a source",
+      "synonyms": [
+        "drawn",
+        "copied",
+        "borrowed"
+      ],
+      "de": "entnommen"
+    },
+    "real": {
+      "lemma": "real",
+      "pos": "adjective",
+      "definition": "actually played, not invented",
+      "synonyms": [
+        "actual",
+        "genuine",
+        "authentic"
+      ],
+      "de": "echt, real"
+    },
+    "pieces": {
+      "lemma": "piece",
+      "pos": "noun",
+      "definition": "the figures used to play chess",
+      "synonyms": [
+        "figures",
+        "men",
+        "tokens"
+      ],
+      "de": "die Figuren"
+    },
+    "scattered": {
+      "lemma": "scatter",
+      "pos": "verb",
+      "definition": "to spread things around without order",
+      "synonyms": [
+        "strewn",
+        "spread",
+        "dispersed"
+      ],
+      "de": "verstreuen"
+    },
+    "random": {
+      "lemma": "random",
+      "pos": "noun",
+      "definition": "\"at random\": without any pattern or plan",
+      "synonyms": [
+        "chance",
+        "haphazard"
+      ],
+      "de": "zufällig"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a contrasting statement",
+      "synonyms": [
+        "nevertheless",
+        "yet",
+        "but"
+      ],
+      "de": "jedoch"
+    },
+    "advantage": {
+      "lemma": "advantage",
+      "pos": "noun",
+      "definition": "something that puts one in a better position than others",
+      "synonyms": [
+        "edge",
+        "benefit",
+        "superiority"
+      ],
+      "de": "der Vorteil"
+    },
+    "novices": {
+      "lemma": "novice",
+      "pos": "noun",
+      "definition": "a beginner",
+      "synonyms": [
+        "beginners",
+        "newcomers",
+        "amateurs"
+      ],
+      "de": "die Anfänger"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost",
+      "synonyms": [
+        "almost",
+        "practically",
+        "virtually"
+      ],
+      "de": "fast, beinahe"
+    },
+    "vanishes": {
+      "lemma": "vanish",
+      "pos": "verb",
+      "definition": "to disappear completely",
+      "synonyms": [
+        "disappears",
+        "fades",
+        "evaporates"
+      ],
+      "de": "verschwinden"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing you read and answer questions about",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "complies",
+        "obeys",
+        "matches"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "accepted rules of how language is written",
+      "synonyms": [
+        "rules",
+        "norms",
+        "standards"
+      ],
+      "de": "die Konventionen, die Regeln"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "generally accepted and used as the norm",
+      "synonyms": [
+        "normal",
+        "accepted",
+        "usual"
+      ],
+      "de": "Standard-, üblich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [
+        "English language"
+      ],
+      "de": "das Englisch"
+    },
+    "positions": {
+      "lemma": "position",
+      "pos": "noun",
+      "definition": "the place where something is",
+      "synonyms": [
+        "locations",
+        "places",
+        "spots"
+      ],
+      "de": "die Positionen, die Stellungen"
+    },
+    "piece": {
+      "lemma": "piece",
+      "pos": "noun",
+      "definition": "one of the figures used to play chess",
+      "synonyms": [
+        "figure",
+        "man",
+        "token"
+      ],
+      "de": "die Figur"
+    },
+    "reconstructed": {
+      "lemma": "reconstruct",
+      "pos": "verb",
+      "definition": "to build or form again from memory",
+      "synonyms": [
+        "rebuilt",
+        "recreated",
+        "restored"
+      ],
+      "de": "rekonstruiert"
+    },
+    "position": {
+      "lemma": "position",
+      "pos": "noun",
+      "definition": "the place where something is",
+      "synonyms": [
+        "location",
+        "place",
+        "spot"
+      ],
+      "de": "die Position, die Stellung"
+    },
+    "recalled": {
+      "lemma": "recall",
+      "pos": "verb",
+      "definition": "to bring back into the mind from memory",
+      "synonyms": [
+        "remembered",
+        "retrieved",
+        "recollected"
+      ],
+      "de": "erinnert"
+    },
+    "correctly": {
+      "lemma": "correctly",
+      "pos": "adverb",
+      "definition": "without mistakes",
+      "synonyms": [
+        "accurately",
+        "rightly",
+        "properly"
+      ],
+      "de": "richtig"
+    },
+    "reconstruction": {
+      "lemma": "reconstruction",
+      "pos": "noun",
+      "definition": "the act of building or forming again",
+      "synonyms": [
+        "re-creation",
+        "rebuilding",
+        "restoration"
+      ],
+      "de": "die Rekonstruktion"
+    },
+    "possible": {
+      "lemma": "possible",
+      "pos": "adjective",
+      "definition": "able to be done",
+      "synonyms": [
+        "feasible",
+        "achievable",
+        "doable"
+      ],
+      "de": "möglich"
+    },
+    "reconstruct": {
+      "lemma": "reconstruct",
+      "pos": "verb",
+      "definition": "to build or form again from memory",
+      "synonyms": [
+        "rebuild",
+        "recreate",
+        "restore"
+      ],
+      "de": "rekonstruieren"
+    }
+  }
+}

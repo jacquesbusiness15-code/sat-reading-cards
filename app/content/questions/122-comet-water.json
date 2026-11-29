@@ -1,0 +1,691 @@
+{
+  "id": "q-comet-water",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Whether Earth's oceans were delivered mainly by comets or by asteroids is often tested by comparing the ratio of deuterium, a heavy form of hydrogen, to ordinary hydrogen in their water. Early measurements of comets from the distant Oort cloud found ratios roughly twice that of Earth's oceans, and many researchers concluded that comets could have supplied little of Earth's water. Planetary scientist Rohan Mehta's team later measured the water of three comets from a different reservoir, the so-called Jupiter-family comets, which formed closer to the Sun. Two of the three had ratios matching that of Earth's oceans; the third resembled the Oort cloud comets. Mehta's results therefore imply that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "Jupiter-family comets may have supplied more of the water now found in Earth's oceans than asteroids did.",
+    "B": "the case against comets as a source of Earth's water was based on measurements that did not represent all comets.",
+    "C": "comets of the Oort cloud and Jupiter-family comets may originally have formed in the same region of the early solar system.",
+    "D": "asteroids likely contributed less water to Earth's oceans than many researchers had previously assumed."
+  },
+  "answer": "B",
+  "explanation": "The earlier conclusion rested only on Oort cloud comets. Mehta found that two of three comets from another reservoir match Earth's oceans, so the comets first measured were not representative of every comet. B claims only that, which the measurements establish directly; it says nothing about how much water comets actually delivered.",
+  "why": {
+    "A": "Unsupported comparison. A matching ratio shows these comets could have been a source, but the text gives no data on asteroids, so nothing shows comets supplied more water than they did.",
+    "C": "Contradicts the text, which says Jupiter-family comets formed closer to the Sun, a different reservoir from the distant Oort cloud; the hedge does not rescue it.",
+    "D": "Wrong target. Mehta's results bear on comets; the text reports no asteroid measurements, so nothing about how much asteroids contributed can be inferred."
+  },
+  "glossary": {
+    "earth": {
+      "lemma": "Earth",
+      "pos": "proper noun",
+      "definition": "the planet we live on",
+      "synonyms": [],
+      "de": "die Erde (unser Planet)"
+    },
+    "oceans": {
+      "lemma": "ocean",
+      "pos": "noun",
+      "definition": "one of the large areas of salt water covering the Earth",
+      "synonyms": [
+        "seas",
+        "waters"
+      ],
+      "de": "der Ozean"
+    },
+    "delivered": {
+      "lemma": "deliver",
+      "pos": "verb",
+      "definition": "to bring or carry something to a place",
+      "synonyms": [
+        "supplied",
+        "conveyed",
+        "brought"
+      ],
+      "de": "geliefert, zugeführt"
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "adverb",
+      "definition": "mostly; more than anything else",
+      "synonyms": [
+        "mostly",
+        "chiefly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "comets": {
+      "lemma": "comet",
+      "pos": "noun",
+      "definition": "an icy body that orbits the Sun and grows a glowing tail when near it",
+      "synonyms": [
+        "icy body",
+        "dirty snowball"
+      ],
+      "de": "der Komet"
+    },
+    "asteroids": {
+      "lemma": "asteroid",
+      "pos": "noun",
+      "definition": "a small rocky body that orbits the Sun",
+      "synonyms": [
+        "minor planet",
+        "planetoid"
+      ],
+      "de": "der Asteroid"
+    },
+    "tested": {
+      "lemma": "test",
+      "pos": "verb",
+      "definition": "to check whether an idea or claim is true by examining evidence",
+      "synonyms": [
+        "examine",
+        "check",
+        "assess"
+      ],
+      "de": "prüfen, testen"
+    },
+    "comparing": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to show how things are alike or different",
+      "synonyms": [
+        "contrasting",
+        "measuring",
+        "setting against"
+      ],
+      "de": "vergleichen"
+    },
+    "ratio": {
+      "lemma": "ratio",
+      "pos": "noun",
+      "definition": "the relation between two amounts, shown as how many times one contains the other",
+      "synonyms": [
+        "proportion",
+        "relation",
+        "quotient"
+      ],
+      "de": "das Verhältnis"
+    },
+    "deuterium": {
+      "lemma": "deuterium",
+      "pos": "noun",
+      "definition": "a heavy form of hydrogen whose atoms contain an extra neutron",
+      "synonyms": [
+        "heavy hydrogen",
+        "hydrogen-2"
+      ],
+      "de": "das Deuterium"
+    },
+    "heavy": {
+      "lemma": "heavy",
+      "pos": "adjective",
+      "definition": "having more mass; a 'heavy isotope' has extra neutrons",
+      "synonyms": [
+        "weighty",
+        "massive",
+        "dense"
+      ],
+      "de": "schwer"
+    },
+    "form": {
+      "lemma": "form",
+      "pos": "noun",
+      "definition": "a kind or variety of something",
+      "synonyms": [
+        "kind",
+        "variety",
+        "type"
+      ],
+      "de": "die Form, die Art"
+    },
+    "hydrogen": {
+      "lemma": "hydrogen",
+      "pos": "noun",
+      "definition": "the lightest chemical element, part of water",
+      "synonyms": [
+        "H",
+        "element 1"
+      ],
+      "de": "der Wasserstoff"
+    },
+    "ordinary": {
+      "lemma": "ordinary",
+      "pos": "adjective",
+      "definition": "normal; of the usual kind",
+      "synonyms": [
+        "normal",
+        "common",
+        "regular"
+      ],
+      "de": "gewöhnlich, normal"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid in seas, rivers and living bodies",
+      "synonyms": [
+        "H2O",
+        "liquid",
+        "fluid"
+      ],
+      "de": "das Wasser"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "happening near the beginning of a period or development",
+      "synonyms": [
+        "first",
+        "initial",
+        "pioneering"
+      ],
+      "de": "früh"
+    },
+    "measurements": {
+      "lemma": "measurement",
+      "pos": "noun",
+      "definition": "a number found by measuring something",
+      "synonyms": [
+        "readings",
+        "figures",
+        "data"
+      ],
+      "de": "die Messung"
+    },
+    "distant": {
+      "lemma": "distant",
+      "pos": "adjective",
+      "definition": "far away",
+      "synonyms": [
+        "faraway",
+        "remote",
+        "far-off"
+      ],
+      "de": "fern, entfernt"
+    },
+    "oort": {
+      "lemma": "Oort",
+      "pos": "proper noun",
+      "definition": "part of \"Oort cloud\", a vast shell of icy bodies far beyond the planets, named after Jan Oort",
+      "synonyms": [],
+      "de": "Oort (Oortsche Wolke)"
+    },
+    "cloud": {
+      "lemma": "cloud",
+      "pos": "noun",
+      "definition": "a large spread-out mass of small bodies or particles in space",
+      "synonyms": [
+        "swarm",
+        "mass",
+        "shell"
+      ],
+      "de": "die Wolke"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "ratios": {
+      "lemma": "ratio",
+      "pos": "noun",
+      "definition": "the relation between two amounts",
+      "synonyms": [
+        "proportion",
+        "relation",
+        "quotient"
+      ],
+      "de": "das Verhältnis"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "approximately",
+      "synonyms": [
+        "about",
+        "approximately",
+        "around"
+      ],
+      "de": "ungefähr, etwa"
+    },
+    "twice": {
+      "lemma": "twice",
+      "pos": "adverb",
+      "definition": "two times as much or as many",
+      "synonyms": [
+        "double",
+        "two times",
+        "doubly"
+      ],
+      "de": "doppelt, zweimal"
+    },
+    "researchers": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies something carefully to find out new facts",
+      "synonyms": [
+        "scientist",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Forscher, die Forscherin"
+    },
+    "concluded": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "to decide that something is true after considering evidence",
+      "synonyms": [
+        "inferred",
+        "determined",
+        "judged"
+      ],
+      "de": "folgern, zu dem Schluss kommen"
+    },
+    "supplied": {
+      "lemma": "supply",
+      "pos": "verb",
+      "definition": "to provide something that is needed",
+      "synonyms": [
+        "provide",
+        "furnish",
+        "give"
+      ],
+      "de": "bereitstellen, liefern"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "definition": "not much; only a small amount of",
+      "synonyms": [
+        "scant",
+        "small",
+        "slight"
+      ],
+      "de": "wenig, gering"
+    },
+    "planetary": {
+      "lemma": "planetary",
+      "pos": "adjective",
+      "definition": "having to do with planets",
+      "synonyms": [
+        "planet-related",
+        "astronomical"
+      ],
+      "de": "planetar, Planeten-"
+    },
+    "scientist": {
+      "lemma": "scientist",
+      "pos": "noun",
+      "definition": "a person who studies the natural world in a systematic way",
+      "synonyms": [
+        "researcher",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Wissenschaftler, die Wissenschaftlerin"
+    },
+    "rohan": {
+      "lemma": "Rohan",
+      "pos": "proper noun",
+      "definition": "first name of Rohan Mehta, the planetary scientist in the text",
+      "synonyms": [],
+      "de": "Rohan (Vorname)"
+    },
+    "mehta": {
+      "lemma": "Mehta",
+      "pos": "proper noun",
+      "definition": "surname of Rohan Mehta, the planetary scientist in the text",
+      "synonyms": [],
+      "de": "Mehta (Nachname)"
+    },
+    "team": {
+      "lemma": "team",
+      "pos": "noun",
+      "definition": "a group of people working together",
+      "synonyms": [
+        "group",
+        "crew",
+        "unit"
+      ],
+      "de": "das Team"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "at a time after the one mentioned",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "then"
+      ],
+      "de": "später"
+    },
+    "measured": {
+      "lemma": "measure",
+      "pos": "verb",
+      "definition": "to find the exact size or amount of something",
+      "synonyms": [
+        "calculated",
+        "quantified",
+        "assessed"
+      ],
+      "de": "messen"
+    },
+    "different": {
+      "lemma": "different",
+      "pos": "adjective",
+      "definition": "not the same as another",
+      "synonyms": [
+        "distinct",
+        "various",
+        "separate"
+      ],
+      "de": "verschieden, unterschiedlich"
+    },
+    "reservoir": {
+      "lemma": "reservoir",
+      "pos": "noun",
+      "definition": "a region where a large supply of something is held",
+      "synonyms": [
+        "store",
+        "pool",
+        "source"
+      ],
+      "de": "das Reservoir, der Speicher"
+    },
+    "so-called": {
+      "lemma": "so-called",
+      "pos": "adjective",
+      "definition": "commonly known by this name",
+      "synonyms": [
+        "named",
+        "termed",
+        "known as"
+      ],
+      "de": "sogenannt"
+    },
+    "jupiter-family": {
+      "lemma": "Jupiter-family",
+      "pos": "adjective",
+      "definition": "describing comets with short orbits shaped by Jupiter's gravity",
+      "synonyms": [
+        "short-period",
+        "Jovian"
+      ],
+      "de": "der Jupiter-Familie"
+    },
+    "formed": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come into existence",
+      "synonyms": [
+        "develop",
+        "originate",
+        "arise"
+      ],
+      "de": "entstehen"
+    },
+    "closer": {
+      "lemma": "close",
+      "pos": "adverb",
+      "definition": "near; at a short distance",
+      "synonyms": [
+        "nearer",
+        "near",
+        "nigh"
+      ],
+      "de": "näher"
+    },
+    "sun": {
+      "lemma": "Sun",
+      "pos": "proper noun",
+      "definition": "the star that Earth orbits",
+      "synonyms": [],
+      "de": "die Sonne"
+    },
+    "matching": {
+      "lemma": "match",
+      "pos": "verb",
+      "definition": "to be the same as something",
+      "synonyms": [
+        "equal",
+        "correspond to",
+        "agree with"
+      ],
+      "de": "übereinstimmen mit"
+    },
+    "resembled": {
+      "lemma": "resemble",
+      "pos": "verb",
+      "definition": "to be similar to",
+      "synonyms": [
+        "look like",
+        "be similar to",
+        "mirror"
+      ],
+      "de": "ähneln"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "what is found at the end of an experiment or study",
+      "synonyms": [
+        "findings",
+        "outcomes",
+        "data"
+      ],
+      "de": "das Ergebnis"
+    },
+    "therefore": {
+      "lemma": "therefore",
+      "pos": "adverb",
+      "definition": "for that reason; as a result",
+      "synonyms": [
+        "thus",
+        "consequently",
+        "hence"
+      ],
+      "de": "deshalb, daher"
+    },
+    "imply": {
+      "lemma": "imply",
+      "pos": "verb",
+      "definition": "to suggest something without stating it directly",
+      "synonyms": [
+        "suggest",
+        "indicate",
+        "point to"
+      ],
+      "de": "implizieren, nahelegen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "a decision to pick one option; also one of the possible answers to a question",
+      "synonyms": [
+        "option",
+        "selection",
+        "alternative"
+      ],
+      "de": "die Wahl, die Antwortmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "case": {
+      "lemma": "case",
+      "pos": "noun",
+      "definition": "a set of arguments supporting one side (\"the case against\")",
+      "synonyms": [
+        "argument",
+        "reasoning",
+        "position"
+      ],
+      "de": "die Argumentation, die Beweisführung"
+    },
+    "source": {
+      "lemma": "source",
+      "pos": "noun",
+      "definition": "the place or thing something comes from",
+      "synonyms": [
+        "origin",
+        "cause",
+        "root"
+      ],
+      "de": "die Quelle, der Ursprung"
+    },
+    "based": {
+      "lemma": "base",
+      "pos": "verb",
+      "definition": "used in \"based on\": using something as the reason or starting point",
+      "synonyms": [
+        "founded",
+        "grounded",
+        "relying"
+      ],
+      "de": "basierend (auf), ausgehend (von)"
+    },
+    "represent": {
+      "lemma": "represent",
+      "pos": "verb",
+      "definition": "to be a typical example of a larger group",
+      "synonyms": [
+        "typify",
+        "stand for",
+        "exemplify"
+      ],
+      "de": "repräsentieren, stehen für"
+    },
+    "originally": {
+      "lemma": "originally",
+      "pos": "adverb",
+      "definition": "at first; in the beginning",
+      "synonyms": [
+        "at first",
+        "initially",
+        "first"
+      ],
+      "de": "ursprünglich"
+    },
+    "region": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "an area of land",
+      "synonyms": [
+        "area",
+        "territory",
+        "zone"
+      ],
+      "de": "die Region"
+    },
+    "solar": {
+      "lemma": "solar",
+      "pos": "adjective",
+      "definition": "relating to the Sun",
+      "synonyms": [
+        "sun's",
+        "of the sun"
+      ],
+      "de": "Sonnen-, solar"
+    },
+    "system": {
+      "lemma": "system",
+      "pos": "noun",
+      "definition": "a group of bodies that move together (\"solar system\" = the Sun and everything orbiting it)",
+      "synonyms": [
+        "arrangement",
+        "set",
+        "complex"
+      ],
+      "de": "das System"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "contributed": {
+      "lemma": "contribute",
+      "pos": "verb",
+      "definition": "to give or add something toward a total",
+      "synonyms": [
+        "add",
+        "supply",
+        "provide"
+      ],
+      "de": "beitragen"
+    },
+    "previously": {
+      "lemma": "previously",
+      "pos": "adverb",
+      "definition": "before; earlier",
+      "synonyms": [
+        "formerly",
+        "before",
+        "earlier"
+      ],
+      "de": "zuvor, bisher"
+    },
+    "assumed": {
+      "lemma": "assume",
+      "pos": "verb",
+      "definition": "to believe something is true without proof",
+      "synonyms": [
+        "suppose",
+        "presume",
+        "take for granted"
+      ],
+      "de": "annehmen, voraussetzen"
+    }
+  }
+}

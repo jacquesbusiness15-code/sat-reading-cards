@@ -1,0 +1,624 @@
+{
+  "id": "q-zimbabwe-walls",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Some walls at Great Zimbabwe, the stone capital of a southern African state that flourished from roughly the eleventh to the fifteenth century, rise more than ten meters, yet their builders used no mortar. They relied on granite blocks split into regular shapes and laid in courses so even that the walls' own weight held them in place. ______ a recent survey of the site found that sections that have fallen over the centuries did so mostly where tree roots or later digging disturbed the stones, not where the dry-stone technique itself gave way."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Granted,",
+    "B": "Likewise,",
+    "C": "Indeed,",
+    "D": "Instead,"
+  },
+  "answer": "C",
+  "explanation": "The first two sentences claim that the mortarless walls hold themselves up. The survey strengthens that claim: where walls fell, outside disturbances were to blame, \"not\" the technique. \"Indeed\" introduces a point that reinforces and intensifies what came before.",
+  "why": {
+    "A": "The strongest trap. \"Granted\" concedes a weakness, and the mention of fallen sections looks like one, but the sentence's point is that the technique did not fail, which supports the claim instead of conceding against it.",
+    "B": "\"Likewise\" signals a similar, parallel case. The survey is not a second example of the same thing but evidence for the claim already made.",
+    "D": "\"Instead\" signals a replacement or alternative to what came before. The survey does not replace the builders' method; it backs it up."
+  },
+  "glossary": {
+    "walls": {
+      "lemma": "wall",
+      "pos": "noun",
+      "definition": "a tall structure of stone or brick that encloses an area",
+      "synonyms": [
+        "rampart",
+        "enclosure",
+        "barrier"
+      ],
+      "de": "die Mauer"
+    },
+    "great": {
+      "lemma": "Great",
+      "pos": "proper noun",
+      "definition": "part of the name \"Great Zimbabwe,\" a medieval stone city in southern Africa",
+      "synonyms": [],
+      "de": "Groß- (Groß-Simbabwe)"
+    },
+    "zimbabwe": {
+      "lemma": "Zimbabwe",
+      "pos": "proper noun",
+      "definition": "part of the name \"Great Zimbabwe\"; also the present-day country named after it",
+      "synonyms": [],
+      "de": "Simbabwe"
+    },
+    "stone": {
+      "lemma": "stone",
+      "pos": "noun",
+      "definition": "hard rock used as a building material",
+      "synonyms": [
+        "rock",
+        "masonry",
+        "granite"
+      ],
+      "de": "der Stein"
+    },
+    "capital": {
+      "lemma": "capital",
+      "pos": "noun",
+      "definition": "the city where a state's ruler and government are based",
+      "synonyms": [
+        "seat of government",
+        "chief city",
+        "metropolis"
+      ],
+      "de": "die Hauptstadt"
+    },
+    "southern": {
+      "lemma": "southern",
+      "pos": "adjective",
+      "definition": "in or from the south of a region",
+      "synonyms": [
+        "south",
+        "meridional"
+      ],
+      "de": "südlich, Süd-"
+    },
+    "african": {
+      "lemma": "African",
+      "pos": "adjective",
+      "definition": "from or relating to Africa",
+      "synonyms": [
+        "of Africa",
+        "continental"
+      ],
+      "de": "afrikanisch"
+    },
+    "state": {
+      "lemma": "state",
+      "pos": "noun",
+      "definition": "a territory with its own ruler and government",
+      "synonyms": [
+        "kingdom",
+        "realm",
+        "polity"
+      ],
+      "de": "der Staat"
+    },
+    "flourished": {
+      "lemma": "flourish",
+      "pos": "verb",
+      "definition": "to grow or develop successfully",
+      "synonyms": [
+        "thrive",
+        "prosper",
+        "bloom"
+      ],
+      "de": "blühen, florieren"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "approximately",
+      "synonyms": [
+        "about",
+        "approximately",
+        "around"
+      ],
+      "de": "ungefähr, etwa"
+    },
+    "eleventh": {
+      "lemma": "eleventh",
+      "pos": "adjective",
+      "definition": "coming after ten others in order (the eleventh century = the 1000s)",
+      "synonyms": [
+        "11th"
+      ],
+      "de": "elfte"
+    },
+    "fifteenth": {
+      "lemma": "fifteenth",
+      "pos": "adjective",
+      "definition": "coming after fourteen others in order (the fifteenth century = the 1400s)",
+      "synonyms": [
+        "15th"
+      ],
+      "de": "fünfzehnte"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "age",
+        "era"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "rise": {
+      "lemma": "rise",
+      "pos": "verb",
+      "definition": "to reach a certain height",
+      "synonyms": [
+        "reach",
+        "stand",
+        "tower"
+      ],
+      "de": "aufragen, sich erheben"
+    },
+    "meters": {
+      "lemma": "meter",
+      "pos": "noun",
+      "definition": "a unit of length equal to 100 centimeters",
+      "synonyms": [
+        "metre",
+        "m"
+      ],
+      "de": "der Meter"
+    },
+    "builders": {
+      "lemma": "builder",
+      "pos": "noun",
+      "definition": "a person who constructs buildings or walls",
+      "synonyms": [
+        "constructor",
+        "mason",
+        "craftsman"
+      ],
+      "de": "der Erbauer, der Baumeister"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "utilize",
+        "apply"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "mortar": {
+      "lemma": "mortar",
+      "pos": "noun",
+      "definition": "a mixture of lime, sand and water used to stick stones or bricks together",
+      "synonyms": [
+        "cement",
+        "grout",
+        "binder"
+      ],
+      "de": "der Mörtel"
+    },
+    "relied": {
+      "lemma": "rely",
+      "pos": "verb",
+      "definition": "to depend on something (rely on)",
+      "synonyms": [
+        "depend",
+        "count on",
+        "lean on"
+      ],
+      "de": "sich verlassen, angewiesen sein"
+    },
+    "granite": {
+      "lemma": "granite",
+      "pos": "noun",
+      "definition": "a very hard gray or pink rock",
+      "synonyms": [
+        "rock",
+        "stone",
+        "igneous rock"
+      ],
+      "de": "der Granit"
+    },
+    "blocks": {
+      "lemma": "block",
+      "pos": "noun",
+      "definition": "a large solid piece of stone",
+      "synonyms": [
+        "slab",
+        "brick",
+        "chunk"
+      ],
+      "de": "der Block, der Quader"
+    },
+    "split": {
+      "lemma": "split",
+      "pos": "verb",
+      "definition": "to break something into parts along a line",
+      "synonyms": [
+        "cleave",
+        "break",
+        "divide"
+      ],
+      "de": "spalten"
+    },
+    "regular": {
+      "lemma": "regular",
+      "pos": "adjective",
+      "definition": "even and evenly shaped",
+      "synonyms": [
+        "even",
+        "uniform",
+        "symmetrical"
+      ],
+      "de": "regelmäßig, gleichmäßig"
+    },
+    "shapes": {
+      "lemma": "shape",
+      "pos": "noun",
+      "definition": "the outline or form of something",
+      "synonyms": [
+        "form",
+        "outline",
+        "contour"
+      ],
+      "de": "die Form, die Gestalt"
+    },
+    "laid": {
+      "lemma": "lay",
+      "pos": "verb",
+      "definition": "to put something down in a particular position",
+      "synonyms": [
+        "place",
+        "set",
+        "position"
+      ],
+      "de": "legen, verlegen"
+    },
+    "courses": {
+      "lemma": "course",
+      "pos": "noun",
+      "definition": "a single horizontal row of stones or bricks in a wall",
+      "synonyms": [
+        "layer",
+        "row",
+        "tier"
+      ],
+      "de": "die Lage, die Schicht"
+    },
+    "weight": {
+      "lemma": "weight",
+      "pos": "noun",
+      "definition": "how heavy something is",
+      "synonyms": [
+        "heaviness",
+        "mass",
+        "load"
+      ],
+      "de": "das Gewicht"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to keep something in a fixed position",
+      "synonyms": [
+        "keep",
+        "fix",
+        "secure"
+      ],
+      "de": "halten"
+    },
+    "place": {
+      "lemma": "place",
+      "pos": "noun",
+      "definition": "the right or usual position (\"in place\" = in position)",
+      "synonyms": [
+        "position",
+        "location",
+        "spot"
+      ],
+      "de": "der Platz, die Stelle"
+    },
+    "recent": {
+      "lemma": "recent",
+      "pos": "adjective",
+      "definition": "happening a short time ago",
+      "synonyms": [
+        "new",
+        "latest",
+        "current"
+      ],
+      "de": "neu, jüngst"
+    },
+    "survey": {
+      "lemma": "survey",
+      "pos": "noun",
+      "definition": "a detailed examination and recording of a site or area",
+      "synonyms": [
+        "inspection",
+        "study",
+        "examination"
+      ],
+      "de": "die Untersuchung, die Vermessung"
+    },
+    "site": {
+      "lemma": "site",
+      "pos": "noun",
+      "definition": "a place where something was or where archaeologists dig",
+      "synonyms": [
+        "location",
+        "place",
+        "spot"
+      ],
+      "de": "die Fundstätte, die Stätte"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "sections": {
+      "lemma": "section",
+      "pos": "noun",
+      "definition": "a part of something larger",
+      "synonyms": [
+        "part",
+        "portion",
+        "segment"
+      ],
+      "de": "der Abschnitt, der Teil"
+    },
+    "fallen": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to collapse or come down",
+      "synonyms": [
+        "collapse",
+        "tumble",
+        "give way"
+      ],
+      "de": "einstürzen, fallen"
+    },
+    "centuries": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "ages"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "mostly": {
+      "lemma": "mostly",
+      "pos": "adverb",
+      "definition": "mainly; most of the time",
+      "synonyms": [
+        "mainly",
+        "largely",
+        "chiefly"
+      ],
+      "de": "hauptsächlich, meist"
+    },
+    "tree": {
+      "lemma": "tree",
+      "pos": "noun",
+      "definition": "a tall plant with a wooden trunk and branches",
+      "synonyms": [
+        "timber",
+        "woody plant"
+      ],
+      "de": "der Baum"
+    },
+    "roots": {
+      "lemma": "root",
+      "pos": "noun",
+      "definition": "the part of a plant that grows underground",
+      "synonyms": [
+        "rootlet",
+        "tuber",
+        "rhizome"
+      ],
+      "de": "die Wurzel"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adjective",
+      "definition": "coming at a time after something else",
+      "synonyms": [
+        "subsequent",
+        "following",
+        "more recent"
+      ],
+      "de": "später"
+    },
+    "digging": {
+      "lemma": "digging",
+      "pos": "noun",
+      "definition": "the act of turning up or removing earth",
+      "synonyms": [
+        "excavation",
+        "burrowing",
+        "delving"
+      ],
+      "de": "das Graben"
+    },
+    "disturbed": {
+      "lemma": "disturb",
+      "pos": "verb",
+      "definition": "to move something out of its proper position",
+      "synonyms": [
+        "dislodge",
+        "displace",
+        "unsettle"
+      ],
+      "de": "stören, verschieben"
+    },
+    "stones": {
+      "lemma": "stone",
+      "pos": "noun",
+      "definition": "a piece of rock, especially one shaped for building",
+      "synonyms": [
+        "rock",
+        "block",
+        "boulder"
+      ],
+      "de": "der Stein"
+    },
+    "dry-stone": {
+      "lemma": "dry-stone",
+      "pos": "adjective",
+      "definition": "built from stones fitted together without mortar",
+      "synonyms": [
+        "mortarless",
+        "drystone",
+        "dry-laid"
+      ],
+      "de": "Trockenmauer-, mörtelfrei"
+    },
+    "technique": {
+      "lemma": "technique",
+      "pos": "noun",
+      "definition": "a particular way of doing something skillfully",
+      "synonyms": [
+        "method",
+        "approach",
+        "procedure"
+      ],
+      "de": "die Technik"
+    },
+    "gave": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "\"give way\": to collapse or break under pressure",
+      "synonyms": [
+        "collapse",
+        "yield",
+        "break"
+      ],
+      "de": "nachgeben, einstürzen (give way)"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "used in \"give way\" to mean collapse",
+      "synonyms": [
+        "collapse",
+        "yield"
+      ],
+      "de": "Weg; nachgeben (give way)"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "granted": {
+      "lemma": "granted",
+      "pos": "adverb",
+      "definition": "used to admit that something is true before making a contrasting point",
+      "synonyms": [
+        "admittedly",
+        "true",
+        "certainly"
+      ],
+      "de": "zugegeben"
+    },
+    "likewise": {
+      "lemma": "likewise",
+      "pos": "adverb",
+      "definition": "in the same way",
+      "synonyms": [
+        "similarly",
+        "in the same way",
+        "also"
+      ],
+      "de": "ebenso, gleichermaßen"
+    },
+    "indeed": {
+      "lemma": "indeed",
+      "pos": "adverb",
+      "definition": "used to confirm and strengthen what was just said (\"in fact\")",
+      "synonyms": [
+        "in fact",
+        "certainly",
+        "truly"
+      ],
+      "de": "in der Tat, tatsächlich"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative or replacement",
+      "synonyms": [
+        "rather",
+        "alternatively",
+        "in place of that"
+      ],
+      "de": "stattdessen"
+    }
+  }
+}

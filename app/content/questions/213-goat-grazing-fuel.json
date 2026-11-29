@@ -1,0 +1,790 @@
+{
+  "id": "q-goat-grazing-fuel",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "Prescribed grazing—turning goats or sheep loose on brushy land—is increasingly promoted as a cheap way to reduce the dry vegetation that fuels wildfires. To test how long its effect lasts, rangeland ecologist Tomás Ibarra divided a hillside into plots: some were never grazed, some were grazed by goats every summer for three years, and some were grazed only in the first summer and then left alone. Ibarra concluded that a single season of grazing offers little lasting protection, since its benefit had largely disappeared by the third year."
+    }
+  ],
+  "chart": {
+    "kind": "bar",
+    "title": "Fuel load at the end of each summer",
+    "yLabel": "Tons per hectare",
+    "categories": [
+      "Year 1",
+      "Year 2",
+      "Year 3"
+    ],
+    "series": [
+      {
+        "name": "Never grazed",
+        "values": [
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "name": "Grazed first summer only",
+        "values": [
+          4,
+          8,
+          11
+        ]
+      },
+      {
+        "name": "Grazed every summer",
+        "values": [
+          4,
+          4,
+          4
+        ]
+      }
+    ]
+  },
+  "question": "Which choice most effectively uses data from the graph to support Ibarra's conclusion?",
+  "choices": {
+    "A": "Every year, plots grazed each summer held only 4 tons of fuel per hectare, far less than never-grazed plots held in any year.",
+    "B": "In plots grazed only in the first summer, fuel load nearly tripled over the study, climbing from 4 tons per hectare in year 1 to 11 in year 3.",
+    "C": "Compared with never-grazed plots, those grazed only once held 6 fewer tons of fuel per hectare in year 1 but just 1 fewer ton in year 3.",
+    "D": "By year 3, plots grazed only in the first summer carried almost three times as much fuel per hectare as plots grazed every summer did."
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "The benefit of one season of grazing is how much less fuel the once-grazed plots hold than plots that were never grazed. That gap is 10 − 4 = 6 tons per hectare in year 1 but only 12 − 11 = 1 ton in year 3, so the benefit has largely disappeared. Only C measures the benefit against the never-grazed plots.",
+  "why": {
+    "A": "True but about the wrong treatment. It shows that grazing every summer keeps fuel low, which says nothing about how long a single season's benefit lasts.",
+    "B": "One series only. Fuel also builds up on never-grazed plots (10 to 12), so a rise in the once-grazed plots does not by itself show that their advantage over ungrazed land vanished.",
+    "D": "Wrong comparison. It shows that repeated grazing beats a single season, but the once-grazed plots could still hold far less fuel than ungrazed ones; the claim is about benefit compared with no grazing."
+  },
+  "glossary": {
+    "grazing": {
+      "lemma": "grazing",
+      "pos": "noun",
+      "definition": "the feeding of animals on grassland",
+      "synonyms": [
+        "pasturing",
+        "feeding"
+      ],
+      "de": "das Weiden, die Beweidung"
+    },
+    "turning": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "'turn loose' = to set free",
+      "synonyms": [
+        "setting free",
+        "releasing",
+        "letting out"
+      ],
+      "de": "freilassen (turn loose)"
+    },
+    "loose": {
+      "lemma": "loose",
+      "pos": "adjective",
+      "definition": "not held together; free to move",
+      "synonyms": [
+        "unattached",
+        "free",
+        "unconsolidated"
+      ],
+      "de": "lose"
+    },
+    "land": {
+      "lemma": "land",
+      "pos": "noun",
+      "definition": "the solid surface of the Earth, not the sea",
+      "synonyms": [
+        "ground",
+        "earth",
+        "terra firma"
+      ],
+      "de": "das Land"
+    },
+    "increasingly": {
+      "lemma": "increasingly",
+      "pos": "adverb",
+      "definition": "more and more",
+      "synonyms": [
+        "progressively",
+        "more and more",
+        "ever more"
+      ],
+      "de": "zunehmend"
+    },
+    "promoted": {
+      "lemma": "promote",
+      "pos": "verb",
+      "definition": "to recommend something and encourage people to use it",
+      "synonyms": [
+        "advocated",
+        "championed",
+        "encouraged"
+      ],
+      "de": "beworben, propagiert"
+    },
+    "cheap": {
+      "lemma": "cheap",
+      "pos": "adjective",
+      "definition": "low in price",
+      "synonyms": [
+        "inexpensive",
+        "low-cost",
+        "affordable"
+      ],
+      "de": "billig"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "a method of doing something",
+      "synonyms": [
+        "method",
+        "means",
+        "approach"
+      ],
+      "de": "die Art, der Weg"
+    },
+    "reduce": {
+      "lemma": "reduce",
+      "pos": "verb",
+      "definition": "to make something smaller in amount",
+      "synonyms": [
+        "lower",
+        "decrease",
+        "cut"
+      ],
+      "de": "verringern, senken"
+    },
+    "dry": {
+      "lemma": "dry",
+      "pos": "adjective",
+      "definition": "without water or moisture",
+      "synonyms": [
+        "arid",
+        "parched",
+        "dehydrated"
+      ],
+      "de": "trocken"
+    },
+    "vegetation": {
+      "lemma": "vegetation",
+      "pos": "noun",
+      "definition": "plants in general",
+      "synonyms": [
+        "plants",
+        "greenery",
+        "plant cover"
+      ],
+      "de": "die Vegetation, der Bewuchs"
+    },
+    "test": {
+      "lemma": "test",
+      "pos": "verb",
+      "definition": "to find out by trying",
+      "synonyms": [
+        "check",
+        "examine",
+        "assess"
+      ],
+      "de": "testen, prüfen"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for how much time ('how long')",
+      "synonyms": [
+        "much time",
+        "lengthily"
+      ],
+      "de": "lange (wie lange)"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a change that something causes",
+      "synonyms": [
+        "impact",
+        "influence",
+        "result"
+      ],
+      "de": "die Wirkung, der Effekt"
+    },
+    "lasts": {
+      "lemma": "last",
+      "pos": "verb",
+      "definition": "to continue to exist",
+      "synonyms": [
+        "continues",
+        "endures",
+        "persists"
+      ],
+      "de": "andauern"
+    },
+    "ecologist": {
+      "lemma": "ecologist",
+      "pos": "noun",
+      "definition": "a scientist who studies how living things relate to each other and their environment",
+      "synonyms": [
+        "environmental scientist",
+        "biologist",
+        "naturalist"
+      ],
+      "de": "der Ökologe, die Ökologin"
+    },
+    "tomás": {
+      "lemma": "Tomás",
+      "pos": "proper noun",
+      "definition": "first name of Tomás Ibarra, an ecologist in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Ökologen"
+    },
+    "ibarra": {
+      "lemma": "Ibarra",
+      "pos": "proper noun",
+      "definition": "surname of Tomás Ibarra, an ecologist in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Ökologen"
+    },
+    "plots": {
+      "lemma": "plot",
+      "pos": "noun",
+      "definition": "a small piece of land used for growing plants",
+      "synonyms": [
+        "patch",
+        "bed",
+        "allotment"
+      ],
+      "de": "die Parzelle, das Beet"
+    },
+    "grazed": {
+      "lemma": "graze",
+      "pos": "verb",
+      "definition": "to have the plants on it eaten by animals",
+      "synonyms": [
+        "cropped",
+        "browsed",
+        "fed on"
+      ],
+      "de": "beweiden, abgrasen"
+    },
+    "summer": {
+      "lemma": "summer",
+      "pos": "noun",
+      "definition": "the warmest season of the year",
+      "synonyms": [
+        "summertime",
+        "midyear"
+      ],
+      "de": "der Sommer"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to let something stay as it is",
+      "synonyms": [
+        "kept",
+        "allowed to remain",
+        "retained"
+      ],
+      "de": "(so) lassen"
+    },
+    "alone": {
+      "lemma": "alone",
+      "pos": "adverb",
+      "definition": "'leave alone' = to leave undisturbed",
+      "synonyms": [
+        "undisturbed",
+        "untouched",
+        "in peace"
+      ],
+      "de": "in Ruhe (lassen)"
+    },
+    "concluded": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "to decide that something is true after considering evidence",
+      "synonyms": [
+        "inferred",
+        "determined",
+        "judged"
+      ],
+      "de": "folgern, zu dem Schluss kommen"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "definition": "only one",
+      "synonyms": [
+        "one",
+        "sole",
+        "lone",
+        "individual"
+      ],
+      "de": "einzig, einzeln"
+    },
+    "season": {
+      "lemma": "season",
+      "pos": "noun",
+      "definition": "a part of the year, such as the growing or breeding season",
+      "synonyms": [
+        "period",
+        "time",
+        "spell"
+      ],
+      "de": "die Jahreszeit, die Saison"
+    },
+    "offers": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to give or provide something",
+      "synonyms": [
+        "provide",
+        "give",
+        "present"
+      ],
+      "de": "anbieten, liefern"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "definition": "not much",
+      "synonyms": [
+        "scant",
+        "slight",
+        "minimal"
+      ],
+      "de": "wenig"
+    },
+    "lasting": {
+      "lemma": "lasting",
+      "pos": "adjective",
+      "definition": "continuing for a long time",
+      "synonyms": [
+        "enduring",
+        "durable",
+        "long-term"
+      ],
+      "de": "dauerhaft"
+    },
+    "benefit": {
+      "lemma": "benefit",
+      "pos": "noun",
+      "definition": "an advantage or helpful effect",
+      "synonyms": [
+        "advantage",
+        "gain",
+        "good"
+      ],
+      "de": "der Nutzen, der Vorteil"
+    },
+    "largely": {
+      "lemma": "largely",
+      "pos": "adverb",
+      "definition": "mostly; to a great extent",
+      "synonyms": [
+        "mostly",
+        "mainly",
+        "for the most part"
+      ],
+      "de": "weitgehend, größtenteils"
+    },
+    "disappeared": {
+      "lemma": "disappear",
+      "pos": "verb",
+      "definition": "to stop existing or being noticeable",
+      "synonyms": [
+        "vanish",
+        "fade",
+        "go away"
+      ],
+      "de": "verschwinden"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and numbers collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ],
+      "de": "die Daten"
+    },
+    "graph": {
+      "lemma": "graph",
+      "pos": "noun",
+      "definition": "a drawing that shows numbers as bars or lines",
+      "synonyms": [
+        "chart",
+        "diagram",
+        "plot"
+      ],
+      "de": "das Diagramm"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to provide evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "conclusion": {
+      "lemma": "conclusion",
+      "pos": "noun",
+      "definition": "a judgment reached by reasoning",
+      "synonyms": [
+        "judgment",
+        "inference",
+        "verdict"
+      ],
+      "de": "die Schlussfolgerung"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to contain",
+      "synonyms": [
+        "contained",
+        "carried",
+        "had"
+      ],
+      "de": "enthalten"
+    },
+    "tons": {
+      "lemma": "ton",
+      "pos": "noun",
+      "definition": "a unit of weight (a metric ton is 1,000 kilograms)",
+      "synonyms": [
+        "tonnes"
+      ],
+      "de": "die Tonne"
+    },
+    "fuel": {
+      "lemma": "fuel",
+      "pos": "noun",
+      "definition": "material such as wood that is burned for heat",
+      "synonyms": [
+        "firewood",
+        "kindling",
+        "heating material"
+      ],
+      "de": "das Brennmaterial, das Brennholz"
+    },
+    "per": {
+      "lemma": "per",
+      "pos": "preposition",
+      "definition": "for each",
+      "synonyms": [
+        "for each",
+        "for every",
+        "a"
+      ],
+      "de": "pro, je"
+    },
+    "hectare": {
+      "lemma": "hectare",
+      "pos": "noun",
+      "definition": "a unit of area equal to 10,000 square meters",
+      "synonyms": [
+        "10,000 m²"
+      ],
+      "de": "der Hektar"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "a great deal"
+      ],
+      "de": "weit, viel"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost; not quite",
+      "synonyms": [
+        "almost",
+        "practically",
+        "virtually"
+      ],
+      "de": "fast, beinahe"
+    },
+    "tripled": {
+      "lemma": "triple",
+      "pos": "verb",
+      "definition": "to become three times as large",
+      "synonyms": [
+        "treble",
+        "grow threefold"
+      ],
+      "de": "sich verdreifachen"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a detailed piece of research on a subject",
+      "synonyms": [
+        "research",
+        "investigation",
+        "analysis"
+      ],
+      "de": "die Studie, die Untersuchung"
+    },
+    "climbing": {
+      "lemma": "climb",
+      "pos": "verb",
+      "definition": "to go up",
+      "synonyms": [
+        "mounting",
+        "ascending",
+        "going up"
+      ],
+      "de": "hinaufsteigen"
+    },
+    "compared": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to look at things to see how they are alike or different",
+      "synonyms": [
+        "contrasted",
+        "set side by side",
+        "weighed"
+      ],
+      "de": "vergleichen"
+    },
+    "fewer": {
+      "lemma": "few",
+      "pos": "adjective",
+      "definition": "a smaller number of",
+      "synonyms": [
+        "less",
+        "not as many"
+      ],
+      "de": "weniger"
+    },
+    "ton": {
+      "lemma": "ton",
+      "pos": "noun",
+      "definition": "a unit of weight; a metric ton is 1,000 kilograms",
+      "synonyms": [
+        "tonne",
+        "metric ton"
+      ],
+      "de": "die Tonne"
+    },
+    "carried": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to have or contain",
+      "synonyms": [
+        "held",
+        "contained",
+        "bore"
+      ],
+      "de": "aufweisen, enthalten"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "used after a number to show how much bigger one amount is than another (\"three times as many\")",
+      "synonyms": [
+        "-fold",
+        "multiple"
+      ],
+      "de": "-mal (z. B. dreimal so viele)"
+    },
+    "prescribed": {
+      "lemma": "prescribed",
+      "pos": "adjective",
+      "definition": "planned and carried out on purpose under set rules",
+      "synonyms": [
+        "planned",
+        "deliberate",
+        "controlled"
+      ],
+      "de": "gezielt, vorgeschrieben"
+    },
+    "goats": {
+      "lemma": "goat",
+      "pos": "noun",
+      "definition": "a farm animal with horns that eats grass, leaves and shrubs",
+      "synonyms": [
+        "billies",
+        "nannies",
+        "kids"
+      ],
+      "de": "die Ziege"
+    },
+    "sheep": {
+      "lemma": "sheep",
+      "pos": "noun",
+      "definition": "a farm animal kept for its wool and meat",
+      "synonyms": [
+        "ewes",
+        "rams",
+        "lambs"
+      ],
+      "de": "das Schaf"
+    },
+    "brushy": {
+      "lemma": "brushy",
+      "pos": "adjective",
+      "definition": "covered with shrubs and small bushes",
+      "synonyms": [
+        "scrubby",
+        "bushy",
+        "overgrown"
+      ],
+      "de": "buschig, mit Gestrüpp bewachsen"
+    },
+    "fuels": {
+      "lemma": "fuel",
+      "pos": "verb",
+      "definition": "to provide material that makes a fire burn",
+      "synonyms": [
+        "feeds",
+        "stokes",
+        "drives"
+      ],
+      "de": "anfachen, nähren"
+    },
+    "wildfires": {
+      "lemma": "wildfire",
+      "pos": "noun",
+      "definition": "a large fire that spreads out of control in the countryside",
+      "synonyms": [
+        "bushfires",
+        "forest fires",
+        "brushfires"
+      ],
+      "de": "der Waldbrand, der Flächenbrand"
+    },
+    "rangeland": {
+      "lemma": "rangeland",
+      "pos": "noun",
+      "definition": "open land used for grazing animals; here used before another noun",
+      "synonyms": [
+        "grazing land",
+        "pasture",
+        "range"
+      ],
+      "de": "das Weideland; Weideland-"
+    },
+    "divided": {
+      "lemma": "divide",
+      "pos": "verb",
+      "definition": "to separate into parts",
+      "synonyms": [
+        "split",
+        "partitioned",
+        "separated"
+      ],
+      "de": "aufteilen, einteilen"
+    },
+    "hillside": {
+      "lemma": "hillside",
+      "pos": "noun",
+      "definition": "the sloping side of a hill",
+      "synonyms": [
+        "slope",
+        "hill",
+        "incline"
+      ],
+      "de": "der Hang, der Abhang"
+    },
+    "protection": {
+      "lemma": "protection",
+      "pos": "noun",
+      "definition": "a means of keeping something safe from harm",
+      "synonyms": [
+        "defense",
+        "safeguard",
+        "shelter"
+      ],
+      "de": "der Schutz"
+    },
+    "never-grazed": {
+      "lemma": "never-grazed",
+      "pos": "adjective",
+      "definition": "not eaten down by grazing animals at any time",
+      "synonyms": [
+        "ungrazed",
+        "untouched"
+      ],
+      "de": "nie beweidet"
+    },
+    "load": {
+      "lemma": "load",
+      "pos": "noun",
+      "definition": "the amount of something present in a place",
+      "synonyms": [
+        "amount",
+        "quantity",
+        "mass"
+      ],
+      "de": "die Menge, die Last"
+    }
+  }
+}

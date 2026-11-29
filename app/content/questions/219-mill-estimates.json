@@ -1,0 +1,589 @@
+{
+  "id": "q-mill-estimates",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "The following text is from John Stuart Mill's 1861 book Considerations on Representative Government."
+    },
+    {
+      "text": "There is a radical distinction between controlling the business of government and actually doing it. … It is one question, therefore, what a popular assembly should control, another what it should itself do. … That alone which it can do well it ought to take personally upon itself. With regard to the rest, its proper province is not to do it, but to take means for having it well done by others. For example, the duty which is considered as belonging more peculiarly than any other to an assembly representative of the people is that of voting the taxes. ______ in no country does the representative body undertake, by itself or its delegated officers, to prepare the estimates."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Thus,",
+    "B": "Instead,",
+    "C": "Nevertheless,",
+    "D": "Indeed,"
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "Inside Mill's example, the sentence before the blank says that voting the taxes is the duty that belongs most of all to a representative assembly. One would then expect the assembly to draw up the tax and spending figures itself, yet in no country does it. \"Nevertheless\" marks that result as running against what the previous sentence leads one to expect. (The contrast is what makes the example useful to Mill: even in its own special area, the assembly controls rather than does.)",
+  "why": {
+    "A": "The strongest trap. The last sentence does fit Mill's general principle that an assembly should not do everything itself, so \"Thus\" seems to draw his conclusion. But \"Thus\" links to the sentence just before it, and the fact that taxes are the assembly's most special duty is not a reason for it to leave the estimates to others.",
+    "B": "\"Instead\" signals that one thing replaces another. The assembly still votes the taxes; preparing the estimates is not done in place of that duty.",
+    "D": "\"Indeed\" strengthens the point just made. The last sentence does not strengthen the claim that voting taxes is the assembly's special duty; it shows a limit on that duty."
+  },
+  "glossary": {
+    "following": {
+      "lemma": "following",
+      "pos": "adjective",
+      "definition": "coming next in time",
+      "synonyms": [
+        "next",
+        "subsequent",
+        "succeeding"
+      ],
+      "de": "folgend, nachfolgend"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "john": {
+      "lemma": "John",
+      "pos": "proper noun",
+      "definition": "first name of John Stuart Mill, English philosopher (1806–1873)",
+      "synonyms": [],
+      "de": "John"
+    },
+    "mill": {
+      "lemma": "Mill",
+      "pos": "proper noun",
+      "definition": "John Stuart Mill, English philosopher and economist (1806–1873)",
+      "synonyms": [],
+      "de": "Mill (englischer Philosoph)"
+    },
+    "book": {
+      "lemma": "book",
+      "pos": "noun",
+      "definition": "a written work printed on pages bound together",
+      "synonyms": [
+        "volume",
+        "work",
+        "publication"
+      ],
+      "de": "das Buch"
+    },
+    "representative": {
+      "lemma": "representative",
+      "pos": "adjective",
+      "definition": "acting or speaking for others; 'representative government' = rule by elected members",
+      "synonyms": [
+        "elected",
+        "delegated",
+        "acting for"
+      ],
+      "de": "repräsentativ, vertretend"
+    },
+    "government": {
+      "lemma": "government",
+      "pos": "noun",
+      "definition": "the group of people who rule a country",
+      "synonyms": [
+        "administration",
+        "state",
+        "regime"
+      ],
+      "de": "die Regierung"
+    },
+    "distinction": {
+      "lemma": "distinction",
+      "pos": "noun",
+      "definition": "a difference that is made between two things",
+      "synonyms": [
+        "difference",
+        "contrast",
+        "division",
+        "separation"
+      ],
+      "de": "die Unterscheidung"
+    },
+    "actually": {
+      "lemma": "actually",
+      "pos": "adverb",
+      "definition": "in fact; really",
+      "synonyms": [
+        "really",
+        "in fact",
+        "truly"
+      ],
+      "de": "tatsächlich, wirklich"
+    },
+    "question": {
+      "lemma": "question",
+      "pos": "noun",
+      "definition": "a matter to be decided",
+      "synonyms": [
+        "issue",
+        "matter",
+        "problem"
+      ],
+      "de": "die Frage"
+    },
+    "therefore": {
+      "lemma": "therefore",
+      "pos": "adverb",
+      "definition": "for that reason; as a result",
+      "synonyms": [
+        "thus",
+        "consequently",
+        "hence"
+      ],
+      "de": "deshalb, daher"
+    },
+    "popular": {
+      "lemma": "popular",
+      "pos": "adjective",
+      "definition": "of or chosen by the people",
+      "synonyms": [
+        "elected",
+        "public",
+        "people's"
+      ],
+      "de": "Volks-"
+    },
+    "assembly": {
+      "lemma": "assembly",
+      "pos": "noun",
+      "definition": "a group of people gathered to discuss and decide matters",
+      "synonyms": [
+        "gathering",
+        "council",
+        "body"
+      ],
+      "de": "die Versammlung"
+    },
+    "control": {
+      "lemma": "control",
+      "pos": "verb",
+      "definition": "to have power over and direct",
+      "synonyms": [
+        "direct",
+        "govern",
+        "oversee"
+      ],
+      "de": "kontrollieren, lenken"
+    },
+    "alone": {
+      "lemma": "alone",
+      "pos": "adverb",
+      "definition": "only",
+      "synonyms": [
+        "only",
+        "solely",
+        "exclusively"
+      ],
+      "de": "allein"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "in a good or proper way",
+      "synonyms": [
+        "properly",
+        "skillfully",
+        "competently"
+      ],
+      "de": "gut"
+    },
+    "ought": {
+      "lemma": "ought",
+      "pos": "verb",
+      "definition": "used to say what would be expected (ought to = should)",
+      "synonyms": [
+        "should",
+        "would be expected"
+      ],
+      "de": "sollte (eigentlich)"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "'take upon itself' = to accept as its own task",
+      "synonyms": [
+        "assume",
+        "accept",
+        "adopt"
+      ],
+      "de": "übernehmen"
+    },
+    "regard": {
+      "lemma": "regard",
+      "pos": "noun",
+      "definition": "'with regard to' = concerning",
+      "synonyms": [
+        "respect",
+        "reference",
+        "relation"
+      ],
+      "de": "die Hinsicht ('with regard to' = hinsichtlich)"
+    },
+    "rest": {
+      "lemma": "rest",
+      "pos": "noun",
+      "definition": "what remains; the other things",
+      "synonyms": [
+        "remainder",
+        "others",
+        "balance"
+      ],
+      "de": "der Rest"
+    },
+    "province": {
+      "lemma": "province",
+      "pos": "noun",
+      "definition": "an area of duty or responsibility",
+      "synonyms": [
+        "domain",
+        "sphere",
+        "role"
+      ],
+      "de": "der Aufgabenbereich"
+    },
+    "means": {
+      "lemma": "means",
+      "pos": "noun",
+      "definition": "a method; 'take means' = take steps",
+      "synonyms": [
+        "steps",
+        "measures",
+        "methods"
+      ],
+      "de": "die Mittel, die Maßnahmen"
+    },
+    "others": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "definition": "other people",
+      "synonyms": [
+        "other people",
+        "the rest"
+      ],
+      "de": "andere"
+    },
+    "example": {
+      "lemma": "example",
+      "pos": "noun",
+      "definition": "something that shows what others of the same kind are like ('for example')",
+      "synonyms": [
+        "instance",
+        "case",
+        "illustration"
+      ],
+      "de": "das Beispiel"
+    },
+    "considered": {
+      "lemma": "consider",
+      "pos": "verb",
+      "definition": "to think of something in a certain way",
+      "synonyms": [
+        "regarded",
+        "judged",
+        "deemed"
+      ],
+      "de": "halten für, betrachten"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "definition": "persons; human beings",
+      "synonyms": [
+        "persons",
+        "inhabitants",
+        "population"
+      ],
+      "de": "die Menschen, die Leute"
+    },
+    "country": {
+      "lemma": "country",
+      "pos": "noun",
+      "definition": "a nation with its own government",
+      "synonyms": [
+        "nation",
+        "state",
+        "land"
+      ],
+      "de": "das Land"
+    },
+    "body": {
+      "lemma": "body",
+      "pos": "noun",
+      "definition": "an organized group of people",
+      "synonyms": [
+        "assembly",
+        "group",
+        "council"
+      ],
+      "de": "die Körperschaft"
+    },
+    "officers": {
+      "lemma": "officer",
+      "pos": "noun",
+      "definition": "a person holding a position for an organization",
+      "synonyms": [
+        "officials",
+        "agents",
+        "functionaries"
+      ],
+      "de": "die Beamten, die Bevollmächtigten"
+    },
+    "estimates": {
+      "lemma": "estimate",
+      "pos": "noun",
+      "definition": "a calculation of how much the government will spend and need",
+      "synonyms": [
+        "budget figures",
+        "forecasts",
+        "costings"
+      ],
+      "de": "der Haushaltsvoranschlag"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative; in place of that",
+      "synonyms": [
+        "rather",
+        "alternatively",
+        "in its place"
+      ],
+      "de": "stattdessen"
+    },
+    "nevertheless": {
+      "lemma": "nevertheless",
+      "pos": "adverb",
+      "definition": "in spite of that",
+      "synonyms": [
+        "nonetheless",
+        "even so",
+        "still"
+      ],
+      "de": "dennoch, trotzdem"
+    },
+    "indeed": {
+      "lemma": "indeed",
+      "pos": "adverb",
+      "definition": "used to confirm and strengthen what was just said (\"in fact\")",
+      "synonyms": [
+        "in fact",
+        "certainly",
+        "truly"
+      ],
+      "de": "in der Tat, tatsächlich"
+    },
+    "stuart": {
+      "lemma": "Stuart",
+      "pos": "proper noun",
+      "definition": "middle name of John Stuart Mill",
+      "synonyms": [],
+      "de": "Stuart"
+    },
+    "controlling": {
+      "lemma": "control",
+      "pos": "verb",
+      "definition": "to have power over and direct",
+      "synonyms": [
+        "directing",
+        "governing",
+        "overseeing"
+      ],
+      "de": "kontrollieren, lenken"
+    },
+    "considerations": {
+      "lemma": "consideration",
+      "pos": "noun",
+      "definition": "careful thoughts about a subject (here part of a book title)",
+      "synonyms": [
+        "reflections",
+        "thoughts",
+        "observations"
+      ],
+      "de": "die Betrachtungen"
+    },
+    "radical": {
+      "lemma": "radical",
+      "pos": "adjective",
+      "definition": "basic and very important",
+      "synonyms": [
+        "fundamental",
+        "basic",
+        "deep"
+      ],
+      "de": "grundlegend"
+    },
+    "business": {
+      "lemma": "business",
+      "pos": "noun",
+      "definition": "work or affairs that must be dealt with",
+      "synonyms": [
+        "affairs",
+        "work",
+        "concerns"
+      ],
+      "de": "die Geschäfte, die Angelegenheiten"
+    },
+    "personally": {
+      "lemma": "personally",
+      "pos": "adverb",
+      "definition": "by oneself, not through others",
+      "synonyms": [
+        "directly",
+        "itself",
+        "in person"
+      ],
+      "de": "selbst, persönlich"
+    },
+    "proper": {
+      "lemma": "proper",
+      "pos": "adjective",
+      "definition": "right or suitable",
+      "synonyms": [
+        "rightful",
+        "appropriate",
+        "fitting"
+      ],
+      "de": "eigentlich, angemessen"
+    },
+    "duty": {
+      "lemma": "duty",
+      "pos": "noun",
+      "definition": "a task one is responsible for",
+      "synonyms": [
+        "task",
+        "responsibility",
+        "function"
+      ],
+      "de": "die Pflicht, die Aufgabe"
+    },
+    "belonging": {
+      "lemma": "belong",
+      "pos": "verb",
+      "definition": "to be a proper part or duty of",
+      "synonyms": [
+        "pertaining",
+        "appertaining",
+        "proper"
+      ],
+      "de": "gehören, zukommen"
+    },
+    "peculiarly": {
+      "lemma": "peculiarly",
+      "pos": "adverb",
+      "definition": "especially; as its own particular part",
+      "synonyms": [
+        "especially",
+        "particularly",
+        "specially"
+      ],
+      "de": "besonders, eigentümlich"
+    },
+    "voting": {
+      "lemma": "vote",
+      "pos": "verb",
+      "definition": "to approve by voting",
+      "synonyms": [
+        "approving",
+        "passing",
+        "granting"
+      ],
+      "de": "bewilligen, abstimmen über"
+    },
+    "taxes": {
+      "lemma": "tax",
+      "pos": "noun",
+      "definition": "money that people must pay to a government",
+      "synonyms": [
+        "levies",
+        "duties",
+        "rates"
+      ],
+      "de": "die Steuern"
+    },
+    "undertake": {
+      "lemma": "undertake",
+      "pos": "verb",
+      "definition": "to take on a task",
+      "synonyms": [
+        "take on",
+        "attempt",
+        "assume"
+      ],
+      "de": "übernehmen, unternehmen"
+    },
+    "delegated": {
+      "lemma": "delegate",
+      "pos": "verb",
+      "definition": "to give a task or authority to someone else",
+      "synonyms": [
+        "deputed",
+        "appointed",
+        "authorized"
+      ],
+      "de": "beauftragt, delegiert"
+    },
+    "prepare": {
+      "lemma": "prepare",
+      "pos": "verb",
+      "definition": "to make or draw up",
+      "synonyms": [
+        "draw up",
+        "draft",
+        "compile"
+      ],
+      "de": "aufstellen, ausarbeiten"
+    }
+  }
+}

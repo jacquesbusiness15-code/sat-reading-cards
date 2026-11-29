@@ -1,0 +1,1043 @@
+{
+  "id": "q-sea-star-wasting",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "blocks": [
+    {
+      "text": "Sea star wasting disease, which since 2013 has killed billions of sea stars along the Pacific coast of North America, was long blamed on a virus, yet no pathogen has been found consistently in sick animals. Marine microbiologist Teodora Halvorsen proposes another cause: when plankton blooms load warm coastal water with organic matter, bacteria on the animals' skin multiply and use up the oxygen in the thin film of water at the skin's surface, suffocating the tissue beneath (she attributes the scattered cases seen in years without blooms to other causes). Since sea stars take in much of their oxygen through papulae (tiny gill-like bumps on the skin), she predicts that during blooms the species with the most ridged, papulae-dense surfaces, which hold a thicker film of still water, should suffer most, though she grants that strong currents, by constantly replacing that film, may spare even those species."
+    }
+  ],
+  "question": "Which finding, if true, would most directly weaken Halvorsen's argument?",
+  "choices": {
+    "A": "At sites swept by strong tidal currents, heavily ridged and smooth-skinned species lost similar shares of their populations during a bloom.",
+    "B": "In sheltered coves in a year without a bloom, the few cases of wasting struck ridged and smooth-skinned species at similar rates.",
+    "C": "In sheltered coves during a bloom, smooth-skinned species lost a slightly larger share of their populations than the ridged species beside them.",
+    "D": "During a bloom, sea stars of every species in sheltered coves carried far more bacteria on their skin than those at current-swept sites."
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "Halvorsen predicts that during blooms the ridged, papulae-dense species should suffer most, and she allows two exceptions: sites with strong currents, and years without blooms, whose few cases she puts down to other causes. C falls under neither exception. In sheltered coves during a bloom, where her mechanism should work most clearly, the smooth species did slightly worse than the ridged ones, the reverse of her prediction.",
+  "why": {
+    "A": "Falls under her concession. She grants that strong currents \"may spare even those species\", so finding no difference at current-swept sites is what her argument allows.",
+    "B": "Falls under her other exception. Her prediction is for blooms; she attributes the scattered cases in years without blooms to other causes, so no difference in such a year does not count against her.",
+    "D": "Fits her account. More skin bacteria in still water than in moving water is just what her mechanism expects; it does not weaken it."
+  },
+  "glossary": {
+    "sea": {
+      "lemma": "sea star",
+      "pos": "noun",
+      "definition": "part of 'sea star', a star-shaped sea animal, also called a starfish",
+      "synonyms": [
+        "starfish",
+        "asteroid"
+      ],
+      "de": "der Seestern"
+    },
+    "star": {
+      "lemma": "sea star",
+      "pos": "noun",
+      "definition": "part of 'sea star', a star-shaped sea animal, also called a starfish",
+      "synonyms": [
+        "starfish",
+        "asteroid"
+      ],
+      "de": "der Seestern"
+    },
+    "wasting": {
+      "lemma": "wasting",
+      "pos": "adjective",
+      "definition": "causing the body to waste away (wasting disease = an illness in which the body breaks down)",
+      "synonyms": [
+        "withering",
+        "degenerative",
+        "consuming"
+      ],
+      "de": "auszehrend (Auszehrungs-)"
+    },
+    "disease": {
+      "lemma": "disease",
+      "pos": "noun",
+      "definition": "an illness",
+      "synonyms": [
+        "illness",
+        "sickness",
+        "malady"
+      ],
+      "de": "die Krankheit"
+    },
+    "killed": {
+      "lemma": "kill",
+      "pos": "verb",
+      "definition": "to cause the death of",
+      "synonyms": [
+        "slain",
+        "wiped out",
+        "destroyed"
+      ],
+      "de": "töten"
+    },
+    "billions": {
+      "lemma": "billion",
+      "pos": "number",
+      "definition": "a thousand million (1,000,000,000)",
+      "synonyms": [
+        "thousand million"
+      ],
+      "de": "die Milliarde"
+    },
+    "stars": {
+      "lemma": "sea star",
+      "pos": "noun",
+      "definition": "part of 'sea stars', star-shaped sea animals, also called starfish",
+      "synonyms": [
+        "starfish",
+        "asteroids"
+      ],
+      "de": "die Seesterne"
+    },
+    "pacific": {
+      "lemma": "Pacific",
+      "pos": "proper noun",
+      "definition": "the Pacific Ocean, the largest ocean on Earth",
+      "synonyms": [],
+      "de": "der Pazifik"
+    },
+    "coast": {
+      "lemma": "coast",
+      "pos": "noun",
+      "definition": "the land next to the sea",
+      "synonyms": [
+        "shore",
+        "seaside",
+        "seaboard"
+      ],
+      "de": "die Küste"
+    },
+    "north": {
+      "lemma": "North America",
+      "pos": "proper noun",
+      "definition": "part of the name North America",
+      "synonyms": [],
+      "de": "Nordamerika"
+    },
+    "america": {
+      "lemma": "North America",
+      "pos": "proper noun",
+      "definition": "part of the name North America, the continent with Canada, the United States and Mexico",
+      "synonyms": [],
+      "de": "Nordamerika"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "for years",
+        "lengthily"
+      ],
+      "de": "lange"
+    },
+    "blamed": {
+      "lemma": "blame",
+      "pos": "verb",
+      "definition": "to hold responsible for something bad",
+      "synonyms": [
+        "held responsible",
+        "faulted",
+        "accused"
+      ],
+      "de": "verantwortlich gemacht"
+    },
+    "virus": {
+      "lemma": "virus",
+      "pos": "noun",
+      "definition": "a tiny agent that causes disease and multiplies only inside living cells",
+      "synonyms": [
+        "pathogen",
+        "germ",
+        "bug"
+      ],
+      "de": "das Virus"
+    },
+    "pathogen": {
+      "lemma": "pathogen",
+      "pos": "noun",
+      "definition": "a germ, such as a virus or bacterium, that causes disease",
+      "synonyms": [
+        "germ",
+        "microbe",
+        "infectious agent"
+      ],
+      "de": "der Krankheitserreger"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover by searching",
+      "synonyms": [
+        "detected",
+        "discovered",
+        "located"
+      ],
+      "de": "finden, nachweisen"
+    },
+    "consistently": {
+      "lemma": "consistently",
+      "pos": "adverb",
+      "definition": "always in the same way; regularly",
+      "synonyms": [
+        "regularly",
+        "uniformly",
+        "reliably",
+        "systematically"
+      ],
+      "de": "einheitlich, durchgängig"
+    },
+    "sick": {
+      "lemma": "sick",
+      "pos": "adjective",
+      "definition": "ill; affected by disease",
+      "synonyms": [
+        "ill",
+        "diseased",
+        "ailing"
+      ],
+      "de": "krank"
+    },
+    "animals": {
+      "lemma": "animal",
+      "pos": "noun",
+      "definition": "a living creature that is not a plant or person",
+      "synonyms": [
+        "creatures",
+        "beasts",
+        "fauna"
+      ],
+      "de": "das Tier"
+    },
+    "marine": {
+      "lemma": "marine",
+      "pos": "adjective",
+      "definition": "relating to the sea",
+      "synonyms": [
+        "sea",
+        "ocean",
+        "oceanic"
+      ],
+      "de": "Meeres-, marin"
+    },
+    "microbiologist": {
+      "lemma": "microbiologist",
+      "pos": "noun",
+      "definition": "a scientist who studies very small living things such as bacteria",
+      "synonyms": [
+        "bacteriologist",
+        "microbe scientist"
+      ],
+      "de": "der Mikrobiologe, die Mikrobiologin"
+    },
+    "teodora": {
+      "lemma": "Teodora",
+      "pos": "proper noun",
+      "definition": "first name of Teodora Halvorsen, the marine microbiologist in the text",
+      "synonyms": [],
+      "de": "Teodora"
+    },
+    "halvorsen": {
+      "lemma": "Halvorsen",
+      "pos": "proper noun",
+      "definition": "family name of Teodora Halvorsen, the marine microbiologist in the text",
+      "synonyms": [],
+      "de": "Halvorsen"
+    },
+    "proposes": {
+      "lemma": "propose",
+      "pos": "verb",
+      "definition": "to suggest an idea for others to consider",
+      "synonyms": [
+        "suggest",
+        "put forward",
+        "offer"
+      ],
+      "de": "vorschlagen"
+    },
+    "cause": {
+      "lemma": "cause",
+      "pos": "noun",
+      "definition": "something that makes something else happen",
+      "synonyms": [
+        "reason",
+        "source",
+        "origin"
+      ],
+      "de": "die Ursache"
+    },
+    "plankton": {
+      "lemma": "plankton",
+      "pos": "noun",
+      "definition": "tiny living things that drift in water",
+      "synonyms": [
+        "drifters",
+        "microorganisms"
+      ],
+      "de": "das Plankton"
+    },
+    "blooms": {
+      "lemma": "bloom",
+      "pos": "noun",
+      "definition": "a sudden large growth of tiny plants such as plankton or algae in water",
+      "synonyms": [
+        "outbreaks",
+        "explosions",
+        "surges"
+      ],
+      "de": "die Blüte (Algenblüte)"
+    },
+    "load": {
+      "lemma": "load",
+      "pos": "verb",
+      "definition": "to fill something heavily with",
+      "synonyms": [
+        "fill",
+        "charge",
+        "burden"
+      ],
+      "de": "beladen, anreichern"
+    },
+    "warm": {
+      "lemma": "warm",
+      "pos": "adjective",
+      "definition": "fairly hot",
+      "synonyms": [
+        "hot",
+        "heated",
+        "tepid"
+      ],
+      "de": "warm"
+    },
+    "coastal": {
+      "lemma": "coastal",
+      "pos": "adjective",
+      "definition": "on or near the coast",
+      "synonyms": [
+        "seaside",
+        "shoreline",
+        "littoral"
+      ],
+      "de": "Küsten-, an der Küste"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid in seas, rivers and living bodies",
+      "synonyms": [
+        "H2O",
+        "liquid",
+        "fluid"
+      ],
+      "de": "das Wasser"
+    },
+    "organic": {
+      "lemma": "organic",
+      "pos": "adjective",
+      "definition": "made from living things such as plants or animals",
+      "synonyms": [
+        "natural",
+        "biological",
+        "plant-based"
+      ],
+      "de": "organisch"
+    },
+    "matter": {
+      "lemma": "matter",
+      "pos": "noun",
+      "definition": "material; substance (organic matter = material from living things)",
+      "synonyms": [
+        "material",
+        "substance"
+      ],
+      "de": "die Substanz, das Material"
+    },
+    "bacteria": {
+      "lemma": "bacterium",
+      "pos": "noun",
+      "definition": "very small single-celled organisms, some of which cause disease",
+      "synonyms": [
+        "germs",
+        "microbes",
+        "microorganisms"
+      ],
+      "de": "die Bakterie"
+    },
+    "skin": {
+      "lemma": "skin",
+      "pos": "noun",
+      "definition": "the outer covering of the body",
+      "synonyms": [
+        "dermis",
+        "hide"
+      ],
+      "de": "die Haut"
+    },
+    "multiply": {
+      "lemma": "multiply",
+      "pos": "verb",
+      "definition": "to increase greatly in number",
+      "synonyms": [
+        "increase",
+        "proliferate",
+        "grow"
+      ],
+      "de": "sich vervielfachen"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "use up = to consume all of something",
+      "synonyms": [
+        "consume",
+        "exhaust",
+        "deplete"
+      ],
+      "de": "verbrauchen (aufbrauchen)"
+    },
+    "oxygen": {
+      "lemma": "oxygen",
+      "pos": "noun",
+      "definition": "a chemical element; a gas that is part of air and water",
+      "synonyms": [
+        "O",
+        "gas"
+      ],
+      "de": "der Sauerstoff"
+    },
+    "thin": {
+      "lemma": "thin",
+      "pos": "adjective",
+      "definition": "not thick",
+      "synonyms": [
+        "slender",
+        "slim",
+        "narrow"
+      ],
+      "de": "dünn"
+    },
+    "film": {
+      "lemma": "film",
+      "pos": "noun",
+      "definition": "a very thin layer",
+      "synonyms": [
+        "layer",
+        "coating",
+        "sheet"
+      ],
+      "de": "der Film, die dünne Schicht"
+    },
+    "surface": {
+      "lemma": "surface",
+      "pos": "noun",
+      "definition": "the outside or top layer of something",
+      "synonyms": [
+        "exterior",
+        "face",
+        "outside"
+      ],
+      "de": "die Oberfläche"
+    },
+    "suffocating": {
+      "lemma": "suffocate",
+      "pos": "verb",
+      "definition": "to kill or harm by cutting off oxygen",
+      "synonyms": [
+        "smothering",
+        "stifling",
+        "asphyxiating"
+      ],
+      "de": "ersticken"
+    },
+    "tissue": {
+      "lemma": "tissue",
+      "pos": "noun",
+      "definition": "a group of similar cells forming part of an organ",
+      "synonyms": [
+        "cell mass",
+        "material"
+      ],
+      "de": "das Gewebe"
+    },
+    "beneath": {
+      "lemma": "beneath",
+      "pos": "preposition",
+      "definition": "under; below",
+      "synonyms": [
+        "under",
+        "below",
+        "underneath"
+      ],
+      "de": "unter, unterhalb"
+    },
+    "attributes": {
+      "lemma": "attribute",
+      "pos": "verb",
+      "definition": "to say that something is caused by a particular thing (attribute X to Y)",
+      "synonyms": [
+        "ascribe",
+        "credit",
+        "assign"
+      ],
+      "de": "zuschreiben"
+    },
+    "scattered": {
+      "lemma": "scattered",
+      "pos": "adjective",
+      "definition": "spread far apart",
+      "synonyms": [
+        "dispersed",
+        "spread out",
+        "sparse"
+      ],
+      "de": "verstreut"
+    },
+    "cases": {
+      "lemma": "case",
+      "pos": "noun",
+      "definition": "an instance or example of something",
+      "synonyms": [
+        "instance",
+        "example",
+        "occasion"
+      ],
+      "de": "der Fall"
+    },
+    "seen": {
+      "lemma": "see",
+      "pos": "verb",
+      "definition": "to notice with the eyes",
+      "synonyms": [
+        "observed",
+        "spotted",
+        "witnessed"
+      ],
+      "de": "sehen"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "causes": {
+      "lemma": "cause",
+      "pos": "noun",
+      "definition": "something that makes something else happen",
+      "synonyms": [
+        "reasons",
+        "sources",
+        "origins"
+      ],
+      "de": "die Ursache"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "take in = to absorb",
+      "synonyms": [
+        "absorb",
+        "draw in",
+        "receive"
+      ],
+      "de": "aufnehmen"
+    },
+    "papulae": {
+      "lemma": "papula",
+      "pos": "noun",
+      "definition": "small, thin-walled bumps on a sea star's skin through which it takes in oxygen",
+      "synonyms": [
+        "skin gills",
+        "dermal branchiae"
+      ],
+      "de": "die Papulae, die Hautkiemen"
+    },
+    "tiny": {
+      "lemma": "tiny",
+      "pos": "adjective",
+      "definition": "very small",
+      "synonyms": [
+        "minute",
+        "minuscule",
+        "miniature"
+      ],
+      "de": "winzig"
+    },
+    "gill-like": {
+      "lemma": "gill-like",
+      "pos": "adjective",
+      "definition": "like gills, the organs fish use to breathe in water",
+      "synonyms": [
+        "gill-shaped",
+        "breathing"
+      ],
+      "de": "kiemenartig"
+    },
+    "bumps": {
+      "lemma": "bump",
+      "pos": "noun",
+      "definition": "a small raised area on a surface",
+      "synonyms": [
+        "lumps",
+        "swellings",
+        "knobs"
+      ],
+      "de": "die Erhebung, die Beule"
+    },
+    "predicts": {
+      "lemma": "predict",
+      "pos": "verb",
+      "definition": "to say what will happen",
+      "synonyms": [
+        "forecast",
+        "foretell",
+        "anticipate"
+      ],
+      "de": "vorhersagen"
+    },
+    "species": {
+      "lemma": "species",
+      "pos": "noun",
+      "definition": "a group of plants or animals of the same kind",
+      "synonyms": [
+        "kind",
+        "type",
+        "variety"
+      ],
+      "de": "die Art, die Spezies"
+    },
+    "ridged": {
+      "lemma": "ridged",
+      "pos": "adjective",
+      "definition": "having raised lines or folds on the surface",
+      "synonyms": [
+        "furrowed",
+        "corrugated",
+        "folded"
+      ],
+      "de": "gerippt, gefurcht"
+    },
+    "papulae-dense": {
+      "lemma": "papulae-dense",
+      "pos": "adjective",
+      "definition": "covered with many papulae, the sea star's breathing bumps",
+      "synonyms": [
+        "papulae-rich",
+        "thickly covered"
+      ],
+      "de": "dicht mit Papulae besetzt"
+    },
+    "surfaces": {
+      "lemma": "surface",
+      "pos": "noun",
+      "definition": "the outside or top layer of something",
+      "synonyms": [
+        "exterior",
+        "face",
+        "outside"
+      ],
+      "de": "die Oberfläche"
+    },
+    "hold": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to keep or contain",
+      "synonyms": [
+        "trap",
+        "retain",
+        "keep"
+      ],
+      "de": "halten, festhalten"
+    },
+    "thicker": {
+      "lemma": "thick",
+      "pos": "adjective",
+      "definition": "deep from one surface to the other (thicker = deeper)",
+      "synonyms": [
+        "deeper",
+        "denser",
+        "heavier"
+      ],
+      "de": "dick (dicker)"
+    },
+    "suffer": {
+      "lemma": "suffer",
+      "pos": "verb",
+      "definition": "to be harmed or affected by illness",
+      "synonyms": [
+        "be harmed",
+        "be affected",
+        "decline"
+      ],
+      "de": "leiden"
+    },
+    "grants": {
+      "lemma": "grant",
+      "pos": "verb",
+      "definition": "to admit that something may be true",
+      "synonyms": [
+        "admits",
+        "concedes",
+        "allows"
+      ],
+      "de": "einräumen, zugestehen"
+    },
+    "strong": {
+      "lemma": "strong",
+      "pos": "adjective",
+      "definition": "powerful and intense",
+      "synonyms": [
+        "powerful",
+        "violent",
+        "fierce"
+      ],
+      "de": "stark, heftig"
+    },
+    "currents": {
+      "lemma": "current",
+      "pos": "noun",
+      "definition": "a steady flow of water in one direction",
+      "synonyms": [
+        "flows",
+        "streams",
+        "tides"
+      ],
+      "de": "die Strömung"
+    },
+    "constantly": {
+      "lemma": "constantly",
+      "pos": "adverb",
+      "definition": "all the time",
+      "synonyms": [
+        "always",
+        "continually",
+        "nonstop"
+      ],
+      "de": "ständig"
+    },
+    "replacing": {
+      "lemma": "replace",
+      "pos": "verb",
+      "definition": "to put something new in the place of something",
+      "synonyms": [
+        "renewing",
+        "substituting",
+        "refreshing"
+      ],
+      "de": "ersetzen, erneuern"
+    },
+    "spare": {
+      "lemma": "spare",
+      "pos": "verb",
+      "definition": "to keep from harm",
+      "synonyms": [
+        "protect",
+        "save",
+        "shield"
+      ],
+      "de": "verschonen"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "discovery",
+        "result",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "definition": "in accordance with fact; correct",
+      "synonyms": [
+        "accurate",
+        "correct",
+        "factual"
+      ],
+      "de": "wahr, zutreffend"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "in a clear, immediate way, without anything in between",
+      "synonyms": [
+        "straightforwardly",
+        "immediately",
+        "plainly"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "weaken": {
+      "lemma": "weaken",
+      "pos": "verb",
+      "definition": "to make something less strong or convincing",
+      "synonyms": [
+        "undermine",
+        "diminish",
+        "impair"
+      ],
+      "de": "schwächen, entkräften"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim and the reasons given for believing it",
+      "synonyms": [
+        "case",
+        "claim",
+        "reasoning",
+        "thesis"
+      ],
+      "de": "das Argument, die These"
+    },
+    "sites": {
+      "lemma": "site",
+      "pos": "noun",
+      "definition": "a place where something is studied",
+      "synonyms": [
+        "locations",
+        "places",
+        "spots"
+      ],
+      "de": "der Standort"
+    },
+    "swept": {
+      "lemma": "sweep",
+      "pos": "verb",
+      "definition": "to move steadily and with force across an area",
+      "synonyms": [
+        "scoured",
+        "washed",
+        "raked"
+      ],
+      "de": "überspülen, fegen"
+    },
+    "tidal": {
+      "lemma": "tidal",
+      "pos": "adjective",
+      "definition": "caused by or relating to the tides, the rise and fall of the sea",
+      "synonyms": [
+        "tide-related",
+        "tide-driven"
+      ],
+      "de": "Gezeiten-"
+    },
+    "heavily": {
+      "lemma": "heavily",
+      "pos": "adverb",
+      "definition": "to a great degree; in large amounts",
+      "synonyms": [
+        "substantially",
+        "greatly",
+        "extensively"
+      ],
+      "de": "stark, in großem Umfang"
+    },
+    "smooth-skinned": {
+      "lemma": "smooth-skinned",
+      "pos": "adjective",
+      "definition": "having skin without ridges or bumps",
+      "synonyms": [
+        "sleek",
+        "even-skinned"
+      ],
+      "de": "glatthäutig"
+    },
+    "lost": {
+      "lemma": "lose",
+      "pos": "verb",
+      "definition": "to have fewer of something because some have died",
+      "synonyms": [
+        "shed",
+        "forfeited"
+      ],
+      "de": "verlieren"
+    },
+    "similar": {
+      "lemma": "similar",
+      "pos": "adjective",
+      "definition": "almost the same but not exactly",
+      "synonyms": [
+        "alike",
+        "comparable",
+        "close"
+      ],
+      "de": "ähnlich"
+    },
+    "shares": {
+      "lemma": "share",
+      "pos": "noun",
+      "definition": "a part or proportion of a whole",
+      "synonyms": [
+        "portions",
+        "proportions",
+        "fractions"
+      ],
+      "de": "der Anteil"
+    },
+    "populations": {
+      "lemma": "population",
+      "pos": "noun",
+      "definition": "all the animals of one species living in a place",
+      "synonyms": [
+        "groups",
+        "stocks",
+        "colonies"
+      ],
+      "de": "die Population, der Bestand"
+    },
+    "bloom": {
+      "lemma": "bloom",
+      "pos": "noun",
+      "definition": "a sudden large growth of tiny plants such as plankton or algae in water",
+      "synonyms": [
+        "outbreak",
+        "explosion",
+        "surge"
+      ],
+      "de": "die Blüte (Algenblüte)"
+    },
+    "sheltered": {
+      "lemma": "sheltered",
+      "pos": "adjective",
+      "definition": "protected from wind, waves and strong currents",
+      "synonyms": [
+        "protected",
+        "calm",
+        "shielded"
+      ],
+      "de": "geschützt"
+    },
+    "coves": {
+      "lemma": "cove",
+      "pos": "noun",
+      "definition": "a small, sheltered bay on a coast",
+      "synonyms": [
+        "inlets",
+        "bays",
+        "creeks"
+      ],
+      "de": "die Bucht"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "struck": {
+      "lemma": "strike",
+      "pos": "verb",
+      "definition": "(of illness) to affect suddenly",
+      "synonyms": [
+        "hit",
+        "afflicted",
+        "attacked"
+      ],
+      "de": "befallen, treffen"
+    },
+    "rates": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "proportions measured against a total",
+      "synonyms": [
+        "proportions",
+        "percentages",
+        "ratios"
+      ],
+      "de": "die Raten"
+    },
+    "slightly": {
+      "lemma": "slightly",
+      "pos": "adverb",
+      "definition": "a little",
+      "synonyms": [
+        "a little",
+        "somewhat",
+        "marginally"
+      ],
+      "de": "leicht, etwas"
+    },
+    "larger": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big (larger = bigger)",
+      "synonyms": [
+        "bigger",
+        "greater"
+      ],
+      "de": "groß (größer)"
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "noun",
+      "definition": "a part of something that is divided among several people",
+      "synonyms": [
+        "portion",
+        "part",
+        "cut"
+      ],
+      "de": "der Anteil"
+    },
+    "beside": {
+      "lemma": "beside",
+      "pos": "preposition",
+      "definition": "next to; at the side of",
+      "synonyms": [
+        "next to",
+        "alongside",
+        "by"
+      ],
+      "de": "neben"
+    },
+    "carried": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to have on or in the body",
+      "synonyms": [
+        "bore",
+        "had",
+        "harbored"
+      ],
+      "de": "tragen"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "a great deal"
+      ],
+      "de": "weit, viel"
+    },
+    "current-swept": {
+      "lemma": "current-swept",
+      "pos": "adjective",
+      "definition": "constantly washed by strong water currents",
+      "synonyms": [
+        "current-washed",
+        "exposed"
+      ],
+      "de": "von Strömung umspült"
+    }
+  }
+}

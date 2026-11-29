@@ -1,0 +1,747 @@
+{
+  "id": "q-reserved-dose",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "Text-message reminders modestly raise the share of people who return for a second vaccine dose. Behavioral scientist Tomasz Wrona tested whether wording could add to that effect: some recipients got a generic reminder, others were told that a dose had been \"reserved\" for them, and a third group also received a booked appointment time. Wrona argues that the \"reserved\" wording adds substantially to what a generic reminder achieves, and that this added benefit is larger for recipients under 40 than for older recipients."
+    }
+  ],
+  "chart": {
+    "kind": "bar",
+    "title": "Second-dose completion, by type of reminder",
+    "yLabel": "Completed second dose",
+    "unit": "%",
+    "categories": [
+      "No reminder",
+      "Generic",
+      "\"Reserved\"",
+      "\"Reserved\" + appointment"
+    ],
+    "series": [
+      {
+        "name": "Under 40",
+        "values": [
+          52,
+          60,
+          71,
+          72
+        ]
+      },
+      {
+        "name": "40 and over",
+        "values": [
+          74,
+          79,
+          84,
+          85
+        ]
+      }
+    ]
+  },
+  "question": "Which choice most effectively uses data from the graph to support Wrona's argument?",
+  "choices": {
+    "A": "Compared with a generic reminder, the \"reserved\" wording raised completion from 60 to 71 percent among recipients under 40 but only from 79 to 84 percent among older recipients.",
+    "B": "Recipients aged 40 and over completed their second dose at a higher rate than younger recipients did under every condition shown.",
+    "C": "Among recipients under 40, a generic reminder alone raised completion by 8 points over no reminder at all, from 52 to 60 percent.",
+    "D": "For both age groups, adding an appointment time to the \"reserved\" reminder increased completion by just 1 point, a negligible gain."
+  },
+  "answer": "A",
+  "explanation": "Wrona's argument is about the gain from the \"reserved\" wording over a generic reminder, compared across age groups. A gives that gain for each group: 11 points for those under 40 (60 to 71 percent) and 5 points for those 40 and over (79 to 84 percent).",
+  "why": {
+    "B": "True but irrelevant. Older recipients complete more often in every condition, which says nothing about how much the wording adds for each group.",
+    "C": "True but wrong comparison. It measures a generic reminder against no reminder, not the \"reserved\" wording against a generic reminder.",
+    "D": "True but off target. It concerns the appointment time, not the \"reserved\" wording, and it shows no difference between the age groups."
+  },
+  "glossary": {
+    "text-message": {
+      "lemma": "text-message",
+      "pos": "adjective",
+      "definition": "sent as a short written message to a mobile phone",
+      "synonyms": [
+        "SMS",
+        "texted",
+        "mobile"
+      ],
+      "de": "SMS-"
+    },
+    "reminders": {
+      "lemma": "reminder",
+      "pos": "noun",
+      "definition": "a message that helps someone remember to do something",
+      "synonyms": [
+        "prompts",
+        "nudges",
+        "notices"
+      ],
+      "de": "die Erinnerung"
+    },
+    "modestly": {
+      "lemma": "modestly",
+      "pos": "adverb",
+      "definition": "by a small amount",
+      "synonyms": [
+        "slightly",
+        "moderately",
+        "somewhat"
+      ],
+      "de": "mäßig, leicht"
+    },
+    "raise": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to increase in amount",
+      "synonyms": [
+        "increase",
+        "boost",
+        "lift"
+      ],
+      "de": "erhöhen, steigern"
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "noun",
+      "definition": "a part of something that is divided among several people",
+      "synonyms": [
+        "portion",
+        "part",
+        "cut"
+      ],
+      "de": "der Anteil"
+    },
+    "people": {
+      "lemma": "person",
+      "pos": "noun",
+      "definition": "human beings",
+      "synonyms": [
+        "persons",
+        "individuals",
+        "humans"
+      ],
+      "de": "die Menschen, die Leute"
+    },
+    "return": {
+      "lemma": "return",
+      "pos": "verb",
+      "definition": "to come back to a place",
+      "synonyms": [
+        "come back",
+        "go back",
+        "revisit"
+      ],
+      "de": "zurückkommen"
+    },
+    "vaccine": {
+      "lemma": "vaccine",
+      "pos": "noun",
+      "definition": "a substance given to protect a person against a disease",
+      "synonyms": [
+        "shot",
+        "jab",
+        "inoculation"
+      ],
+      "de": "der Impfstoff"
+    },
+    "dose": {
+      "lemma": "dose",
+      "pos": "noun",
+      "definition": "an amount of a medicine or vaccine taken at one time",
+      "synonyms": [
+        "shot",
+        "jab",
+        "measure"
+      ],
+      "de": "die Dosis"
+    },
+    "behavioral": {
+      "lemma": "behavioral",
+      "pos": "adjective",
+      "definition": "relating to how people actually behave; \"behavioral economists\" study real decision-making",
+      "synonyms": [
+        "conduct-related",
+        "psychological",
+        "decision-making"
+      ],
+      "de": "verhaltens-, Verhaltens-"
+    },
+    "scientist": {
+      "lemma": "scientist",
+      "pos": "noun",
+      "definition": "a person who studies the natural world in a systematic way",
+      "synonyms": [
+        "researcher",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Wissenschaftler, die Wissenschaftlerin"
+    },
+    "tomasz": {
+      "lemma": "Tomasz",
+      "pos": "proper noun",
+      "definition": "first name of the behavioral scientist in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Verhaltensforschers"
+    },
+    "wrona": {
+      "lemma": "Wrona",
+      "pos": "proper noun",
+      "definition": "family name of the behavioral scientist in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Verhaltensforschers"
+    },
+    "tested": {
+      "lemma": "test",
+      "pos": "verb",
+      "definition": "to try something out to see how well it works",
+      "synonyms": [
+        "trialed",
+        "checked",
+        "examined"
+      ],
+      "de": "testen, prüfen"
+    },
+    "wording": {
+      "lemma": "wording",
+      "pos": "noun",
+      "definition": "the exact words used to say something",
+      "synonyms": [
+        "phrasing",
+        "language",
+        "expression"
+      ],
+      "de": "der Wortlaut"
+    },
+    "add": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to put something with something else",
+      "synonyms": [
+        "attach",
+        "include",
+        "append"
+      ],
+      "de": "hinzufügen"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a change that something causes",
+      "synonyms": [
+        "impact",
+        "influence",
+        "result"
+      ],
+      "de": "die Wirkung, der Effekt"
+    },
+    "recipients": {
+      "lemma": "recipient",
+      "pos": "noun",
+      "definition": "a person who receives something",
+      "synonyms": [
+        "receivers",
+        "addressees",
+        "beneficiaries"
+      ],
+      "de": "der Empfänger, die Empfängerin"
+    },
+    "got": {
+      "lemma": "get",
+      "pos": "verb",
+      "definition": "to receive",
+      "synonyms": [
+        "received",
+        "obtained",
+        "were sent"
+      ],
+      "de": "bekommen, erhalten"
+    },
+    "generic": {
+      "lemma": "generic",
+      "pos": "adjective",
+      "definition": "general, not made for a particular person",
+      "synonyms": [
+        "general",
+        "standard",
+        "plain"
+      ],
+      "de": "allgemein, generisch"
+    },
+    "reminder": {
+      "lemma": "reminder",
+      "pos": "noun",
+      "definition": "a message that helps someone remember to do something",
+      "synonyms": [
+        "prompt",
+        "nudge",
+        "notice"
+      ],
+      "de": "die Erinnerung"
+    },
+    "others": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "definition": "other people",
+      "synonyms": [
+        "other people",
+        "the rest"
+      ],
+      "de": "andere"
+    },
+    "told": {
+      "lemma": "tell",
+      "pos": "verb",
+      "definition": "to give information to someone",
+      "synonyms": [
+        "informed",
+        "notified",
+        "advised"
+      ],
+      "de": "mitteilen, sagen"
+    },
+    "reserved": {
+      "lemma": "reserve",
+      "pos": "verb",
+      "definition": "to keep something for a particular person",
+      "synonyms": [
+        "set aside",
+        "held",
+        "kept"
+      ],
+      "de": "reservieren"
+    },
+    "group": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of things considered together",
+      "synonyms": [
+        "set",
+        "cluster",
+        "batch"
+      ],
+      "de": "die Gruppe"
+    },
+    "received": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to be given something",
+      "synonyms": [
+        "got",
+        "obtained",
+        "was sent"
+      ],
+      "de": "erhalten, bekommen"
+    },
+    "booked": {
+      "lemma": "booked",
+      "pos": "adjective",
+      "definition": "arranged in advance",
+      "synonyms": [
+        "scheduled",
+        "reserved",
+        "arranged"
+      ],
+      "de": "gebucht, vereinbart"
+    },
+    "appointment": {
+      "lemma": "appointment",
+      "pos": "noun",
+      "definition": "an arrangement to meet or be seen at a particular time",
+      "synonyms": [
+        "booking",
+        "slot",
+        "engagement"
+      ],
+      "de": "der Termin"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "a particular point in the day",
+      "synonyms": [
+        "slot",
+        "hour",
+        "moment"
+      ],
+      "de": "die Uhrzeit, der Zeitpunkt"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "adds": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to increase something by contributing more",
+      "synonyms": [
+        "contributes",
+        "increases",
+        "supplements"
+      ],
+      "de": "hinzufügen, beitragen"
+    },
+    "substantially": {
+      "lemma": "substantially",
+      "pos": "adverb",
+      "definition": "by a large amount",
+      "synonyms": [
+        "considerably",
+        "significantly",
+        "greatly"
+      ],
+      "de": "erheblich, wesentlich"
+    },
+    "achieves": {
+      "lemma": "achieve",
+      "pos": "verb",
+      "definition": "to bring about a result",
+      "synonyms": [
+        "accomplishes",
+        "attains",
+        "produces"
+      ],
+      "de": "erreichen"
+    },
+    "added": {
+      "lemma": "added",
+      "pos": "adjective",
+      "definition": "extra; in addition",
+      "synonyms": [
+        "extra",
+        "additional",
+        "further"
+      ],
+      "de": "zusätzlich"
+    },
+    "benefit": {
+      "lemma": "benefit",
+      "pos": "noun",
+      "definition": "an advantage or helpful effect",
+      "synonyms": [
+        "advantage",
+        "gain",
+        "good"
+      ],
+      "de": "der Nutzen, der Vorteil"
+    },
+    "larger": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "greater in size or amount",
+      "synonyms": [
+        "big",
+        "great",
+        "sizeable"
+      ],
+      "de": "groß"
+    },
+    "older": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "having lived for many years",
+      "synonyms": [
+        "elder",
+        "aged",
+        "senior"
+      ],
+      "de": "älter"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and measurements collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "findings"
+      ],
+      "de": "die Daten"
+    },
+    "graph": {
+      "lemma": "graph",
+      "pos": "noun",
+      "definition": "a drawing that shows how numbers relate, using lines or bars",
+      "synonyms": [
+        "chart",
+        "diagram",
+        "plot"
+      ],
+      "de": "das Diagramm, die Grafik"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to provide evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim and the reasons given for believing it",
+      "synonyms": [
+        "case",
+        "claim",
+        "reasoning",
+        "thesis"
+      ],
+      "de": "das Argument, die These"
+    },
+    "compared": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to look at things to see how they are alike or different",
+      "synonyms": [
+        "contrasted",
+        "set side by side",
+        "weighed"
+      ],
+      "de": "vergleichen"
+    },
+    "raised": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to make higher",
+      "synonyms": [
+        "lifted",
+        "increased",
+        "boosted"
+      ],
+      "de": "erhöhen, anheben"
+    },
+    "completion": {
+      "lemma": "completion",
+      "pos": "noun",
+      "definition": "the act of finishing something; here, getting the second dose",
+      "synonyms": [
+        "finishing",
+        "fulfillment",
+        "conclusion"
+      ],
+      "de": "der Abschluss"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "definition": "parts out of every hundred",
+      "synonyms": [
+        "per cent",
+        "percentage"
+      ],
+      "de": "das Prozent"
+    },
+    "aged": {
+      "lemma": "aged",
+      "pos": "adjective",
+      "definition": "having a stated age",
+      "synonyms": [
+        "of age",
+        "old"
+      ],
+      "de": "im Alter von"
+    },
+    "completed": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to finish",
+      "synonyms": [
+        "finished",
+        "concluded",
+        "carried out"
+      ],
+      "de": "abschließen"
+    },
+    "higher": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater in amount or strength",
+      "synonyms": [
+        "greater",
+        "stronger",
+        "increased"
+      ],
+      "de": "höher"
+    },
+    "rate": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "how fast something happens",
+      "synonyms": [
+        "pace",
+        "speed",
+        "tempo"
+      ],
+      "de": "die Geschwindigkeit, die Rate"
+    },
+    "younger": {
+      "lemma": "young",
+      "pos": "adjective",
+      "definition": "having lived for fewer years",
+      "synonyms": [
+        "junior",
+        "more youthful"
+      ],
+      "de": "jünger"
+    },
+    "condition": {
+      "lemma": "condition",
+      "pos": "noun",
+      "definition": "one of the set-ups compared in an experiment",
+      "synonyms": [
+        "treatment",
+        "setting",
+        "arm"
+      ],
+      "de": "die Bedingung, die Versuchsbedingung"
+    },
+    "shown": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to display, as in a graph",
+      "synonyms": [
+        "displayed",
+        "presented",
+        "depicted"
+      ],
+      "de": "zeigen, darstellen"
+    },
+    "alone": {
+      "lemma": "alone",
+      "pos": "adverb",
+      "definition": "and nothing else",
+      "synonyms": [
+        "only",
+        "solely",
+        "merely"
+      ],
+      "de": "allein, nur"
+    },
+    "points": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "a unit on a scale; here, one percentage point",
+      "synonyms": [
+        "percentage points",
+        "units"
+      ],
+      "de": "der Prozentpunkt"
+    },
+    "age": {
+      "lemma": "age",
+      "pos": "noun",
+      "definition": "how old someone is",
+      "synonyms": [
+        "years"
+      ],
+      "de": "das Alter"
+    },
+    "groups": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of things considered together",
+      "synonyms": [
+        "set",
+        "cluster",
+        "batch"
+      ],
+      "de": "die Gruppe"
+    },
+    "adding": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to put something with something else",
+      "synonyms": [
+        "include",
+        "attach",
+        "append"
+      ],
+      "de": "hinzufügen"
+    },
+    "increased": {
+      "lemma": "increase",
+      "pos": "verb",
+      "definition": "to make or become larger in amount",
+      "synonyms": [
+        "raise",
+        "boost",
+        "grow"
+      ],
+      "de": "erhöhen, steigern"
+    },
+    "point": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "a unit on a scale; here, one percentage point",
+      "synonyms": [
+        "percentage point",
+        "unit"
+      ],
+      "de": "der Prozentpunkt"
+    },
+    "negligible": {
+      "lemma": "negligible",
+      "pos": "adjective",
+      "definition": "so small that it hardly matters",
+      "synonyms": [
+        "trivial",
+        "insignificant",
+        "minimal"
+      ],
+      "de": "vernachlässigbar"
+    },
+    "gain": {
+      "lemma": "gain",
+      "pos": "noun",
+      "definition": "an increase",
+      "synonyms": [
+        "rise",
+        "increase",
+        "improvement"
+      ],
+      "de": "der Zuwachs, die Steigerung"
+    }
+  }
+}

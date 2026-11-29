@@ -1,0 +1,673 @@
+{
+  "id": "q-figured-bass-notebooks",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "In much Baroque music, the keyboard player was given only a bass line marked with small numerals, or figures, and the figures, not the player, determined which harmonies belonged above each bass note; how those harmonies were turned into actual chords was left open. Scholars have long assumed that players worked out such chords on the spot. But the notebooks of the Dresden organist Gottfried Rauch, studied by musicologist Ilse Brandauer, show him writing out every chord in advance, settling the spacing and rhythm of each while never straying from what the figures prescribed. Brandauer's evidence suggests that Rauch understood his task less as to improvise over a figured bass than to ______ it."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "embellish",
+    "B": "transcribe",
+    "C": "realize",
+    "D": "harmonize"
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "Two details fix the word. First, the figures \"determined which harmonies belonged above each bass note,\" so the player did not choose the harmonies. Second, Rauch's notebooks show him deciding only how to turn those prescribed harmonies into actual chords (spacing and rhythm), carefully and in advance rather than on the spot. To \"realize\" a figured bass, in its musical sense, is exactly this: to make actual what the shorthand only specifies, filling out in real notes the harmonies the figures call for.",
+  "why": {
+    "A": "To embellish is to add ornaments or decoration. The text says Rauch settled the spacing and rhythm of chords and never strayed from the figures; nothing suggests he added decoration, and decoration is not the alternative to improvising that the sentence sets up.",
+    "B": "True to the text in one way (Rauch did write his chords out), but to transcribe is to copy or write down music that already exists in some form. The chords were not written anywhere before Rauch made them; the bass line gave only figures.",
+    "D": "The strongest trap, since Rauch did supply chords above a bass. But to harmonize a line is to choose its harmonies, and the text says the figures, \"not the player,\" determined the harmonies; Rauch only turned harmonies already chosen into chords."
+  },
+  "glossary": {
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate in meaning",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "präzise, genau"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language that has a meaning",
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words that express one idea",
+      "synonyms": [
+        "expression",
+        "wording",
+        "term"
+      ],
+      "de": "die Wendung, der Ausdruck"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "baroque": {
+      "lemma": "Baroque",
+      "pos": "adjective",
+      "definition": "of the style of European music from about 1600 to 1750",
+      "synonyms": [
+        "seventeenth-century",
+        "ornate"
+      ],
+      "de": "barock"
+    },
+    "music": {
+      "lemma": "music",
+      "pos": "noun",
+      "definition": "sounds arranged in a pleasing way by voices or instruments",
+      "synonyms": [
+        "composition",
+        "melody",
+        "tunes"
+      ],
+      "de": "die Musik"
+    },
+    "keyboard": {
+      "lemma": "keyboard",
+      "pos": "noun",
+      "definition": "an instrument played with keys, such as an organ or harpsichord",
+      "synonyms": [
+        "harpsichord",
+        "organ",
+        "clavier"
+      ],
+      "de": "das Tasteninstrument"
+    },
+    "player": {
+      "lemma": "player",
+      "pos": "noun",
+      "definition": "a person who plays a musical instrument",
+      "synonyms": [
+        "performer",
+        "musician",
+        "instrumentalist"
+      ],
+      "de": "der Spieler, die Spielerin"
+    },
+    "given": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "handed or provided",
+      "synonyms": [
+        "handed",
+        "provided",
+        "supplied"
+      ],
+      "de": "geben"
+    },
+    "bass": {
+      "lemma": "bass",
+      "pos": "noun",
+      "definition": "the lowest part in a piece of music; \"bass line\" = the lowest melody",
+      "synonyms": [
+        "bottom part",
+        "low part",
+        "basso"
+      ],
+      "de": "der Bass"
+    },
+    "line": {
+      "lemma": "line",
+      "pos": "noun",
+      "definition": "a single series of musical notes; a melody",
+      "synonyms": [
+        "part",
+        "melody",
+        "voice"
+      ],
+      "de": "die Stimme, die Linie"
+    },
+    "marked": {
+      "lemma": "mark",
+      "pos": "verb",
+      "definition": "given written signs",
+      "synonyms": [
+        "labeled",
+        "annotated",
+        "inscribed"
+      ],
+      "de": "markieren, versehen"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "minor"
+      ],
+      "de": "klein"
+    },
+    "numerals": {
+      "lemma": "numeral",
+      "pos": "noun",
+      "definition": "a written sign for a number",
+      "synonyms": [
+        "number",
+        "figure",
+        "digit"
+      ],
+      "de": "die Ziffer"
+    },
+    "figures": {
+      "lemma": "figure",
+      "pos": "noun",
+      "definition": "numbers written under a bass line to show which harmonies go with it",
+      "synonyms": [
+        "numerals",
+        "digits",
+        "signs"
+      ],
+      "de": "die Ziffern, die Generalbassbezifferung"
+    },
+    "determined": {
+      "lemma": "determine",
+      "pos": "verb",
+      "definition": "decided or fixed",
+      "synonyms": [
+        "fixed",
+        "decided",
+        "dictated"
+      ],
+      "de": "bestimmen, festlegen"
+    },
+    "harmonies": {
+      "lemma": "harmony",
+      "pos": "noun",
+      "definition": "groups of notes sounded together that make the chords of a piece",
+      "synonyms": [
+        "chords",
+        "concords",
+        "harmonics"
+      ],
+      "de": "die Harmonie"
+    },
+    "belonged": {
+      "lemma": "belong",
+      "pos": "verb",
+      "definition": "was rightly placed",
+      "synonyms": [
+        "fitted",
+        "went",
+        "pertained"
+      ],
+      "de": "gehören"
+    },
+    "note": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a single musical sound, or the sign for it",
+      "synonyms": [
+        "tone",
+        "pitch",
+        "sound"
+      ],
+      "de": "die Note, der Ton"
+    },
+    "turned": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "changed into something else",
+      "synonyms": [
+        "changed",
+        "converted",
+        "made"
+      ],
+      "de": "verwandeln"
+    },
+    "actual": {
+      "lemma": "actual",
+      "pos": "adjective",
+      "definition": "real; existing in fact",
+      "synonyms": [
+        "real",
+        "concrete",
+        "genuine"
+      ],
+      "de": "tatsächlich, wirklich"
+    },
+    "chords": {
+      "lemma": "chord",
+      "pos": "noun",
+      "definition": "several musical notes played together",
+      "synonyms": [
+        "harmony",
+        "triad",
+        "combination"
+      ],
+      "de": "der Akkord"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "allowed to remain",
+      "synonyms": [
+        "kept",
+        "let remain"
+      ],
+      "de": "lassen"
+    },
+    "open": {
+      "lemma": "open",
+      "pos": "adjective",
+      "definition": "not yet decided",
+      "synonyms": [
+        "undecided",
+        "unsettled",
+        "free"
+      ],
+      "de": "offen"
+    },
+    "scholars": {
+      "lemma": "scholar",
+      "pos": "noun",
+      "definition": "experts who study a subject",
+      "synonyms": [
+        "academics",
+        "researchers",
+        "experts"
+      ],
+      "de": "der Gelehrte, der Wissenschaftler"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "for ages",
+        "for years"
+      ],
+      "de": "lange"
+    },
+    "assumed": {
+      "lemma": "assume",
+      "pos": "verb",
+      "definition": "believed without proof",
+      "synonyms": [
+        "supposed",
+        "presumed",
+        "took for granted"
+      ],
+      "de": "annehmen"
+    },
+    "players": {
+      "lemma": "player",
+      "pos": "noun",
+      "definition": "people who play musical instruments",
+      "synonyms": [
+        "performers",
+        "musicians",
+        "instrumentalists"
+      ],
+      "de": "die Spieler"
+    },
+    "worked": {
+      "lemma": "work",
+      "pos": "verb",
+      "definition": "\"work out\" = to find or create by thinking",
+      "synonyms": [
+        "figured",
+        "solved"
+      ],
+      "de": "\"work out\" = ausarbeiten"
+    },
+    "spot": {
+      "lemma": "spot",
+      "pos": "noun",
+      "definition": "\"on the spot\" = at once, without preparing",
+      "synonyms": [
+        "moment",
+        "instant",
+        "place"
+      ],
+      "de": "\"on the spot\" = auf der Stelle"
+    },
+    "notebooks": {
+      "lemma": "notebook",
+      "pos": "noun",
+      "definition": "a book of blank pages for writing notes",
+      "synonyms": [
+        "journal",
+        "jotter",
+        "workbook"
+      ],
+      "de": "das Notizbuch"
+    },
+    "dresden": {
+      "lemma": "Dresden",
+      "pos": "proper noun",
+      "definition": "a city in eastern Germany, a musical center in the Baroque age",
+      "synonyms": [],
+      "de": "Dresden"
+    },
+    "organist": {
+      "lemma": "organist",
+      "pos": "noun",
+      "definition": "a person who plays the organ",
+      "synonyms": [
+        "organ player",
+        "keyboardist",
+        "church musician"
+      ],
+      "de": "der Organist"
+    },
+    "gottfried": {
+      "lemma": "Gottfried",
+      "pos": "proper noun",
+      "definition": "first name of Gottfried Rauch, an imaginary organist",
+      "synonyms": [],
+      "de": "Gottfried (Vorname)"
+    },
+    "rauch": {
+      "lemma": "Rauch",
+      "pos": "proper noun",
+      "definition": "surname of Gottfried Rauch, an imaginary organist",
+      "synonyms": [],
+      "de": "Rauch (Nachname)"
+    },
+    "studied": {
+      "lemma": "study",
+      "pos": "verb",
+      "definition": "examined carefully",
+      "synonyms": [
+        "examined",
+        "analyzed",
+        "investigated"
+      ],
+      "de": "untersuchen"
+    },
+    "musicologist": {
+      "lemma": "musicologist",
+      "pos": "noun",
+      "definition": "a scholar who studies music and its history",
+      "synonyms": [
+        "music historian",
+        "music scholar",
+        "theorist"
+      ],
+      "de": "der Musikwissenschaftler"
+    },
+    "ilse": {
+      "lemma": "Ilse",
+      "pos": "proper noun",
+      "definition": "first name of Ilse Brandauer, an imaginary musicologist",
+      "synonyms": [],
+      "de": "Ilse (Vorname)"
+    },
+    "brandauer": {
+      "lemma": "Brandauer",
+      "pos": "proper noun",
+      "definition": "surname of Ilse Brandauer, an imaginary musicologist",
+      "synonyms": [],
+      "de": "Brandauer (Nachname)"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to make clear by evidence",
+      "synonyms": [
+        "reveal",
+        "demonstrate",
+        "display"
+      ],
+      "de": "zeigen"
+    },
+    "writing": {
+      "lemma": "write",
+      "pos": "verb",
+      "definition": "putting down on paper",
+      "synonyms": [
+        "noting",
+        "recording",
+        "setting down"
+      ],
+      "de": "schreiben"
+    },
+    "chord": {
+      "lemma": "chord",
+      "pos": "noun",
+      "definition": "several musical notes played together",
+      "synonyms": [
+        "harmony",
+        "triad",
+        "combination"
+      ],
+      "de": "der Akkord"
+    },
+    "advance": {
+      "lemma": "advance",
+      "pos": "noun",
+      "definition": "\"in advance\" = beforehand",
+      "synonyms": [
+        "beforehand",
+        "ahead",
+        "earlier"
+      ],
+      "de": "\"in advance\" = im Voraus"
+    },
+    "settling": {
+      "lemma": "settle",
+      "pos": "verb",
+      "definition": "deciding firmly",
+      "synonyms": [
+        "deciding",
+        "fixing",
+        "determining"
+      ],
+      "de": "festlegen"
+    },
+    "spacing": {
+      "lemma": "spacing",
+      "pos": "noun",
+      "definition": "how far apart the notes of a chord are placed",
+      "synonyms": [
+        "arrangement",
+        "layout",
+        "distribution"
+      ],
+      "de": "die Lage, der Abstand"
+    },
+    "rhythm": {
+      "lemma": "rhythm",
+      "pos": "noun",
+      "definition": "the pattern of long and short sounds in music",
+      "synonyms": [
+        "beat",
+        "tempo",
+        "meter"
+      ],
+      "de": "der Rhythmus"
+    },
+    "straying": {
+      "lemma": "stray",
+      "pos": "verb",
+      "definition": "moving away from the right course",
+      "synonyms": [
+        "deviating",
+        "departing",
+        "wandering"
+      ],
+      "de": "abweichen"
+    },
+    "prescribed": {
+      "lemma": "prescribe",
+      "pos": "verb",
+      "definition": "laid down as a rule",
+      "synonyms": [
+        "dictated",
+        "specified",
+        "ordained"
+      ],
+      "de": "vorschreiben"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts that show something is true",
+      "synonyms": [
+        "proof",
+        "data",
+        "testimony"
+      ],
+      "de": "die Belege, der Beweis"
+    },
+    "suggests": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "points toward an idea without proving it",
+      "synonyms": [
+        "indicates",
+        "implies",
+        "hints"
+      ],
+      "de": "nahelegen"
+    },
+    "understood": {
+      "lemma": "understand",
+      "pos": "verb",
+      "definition": "saw or interpreted something in a certain way",
+      "synonyms": [
+        "saw",
+        "regarded",
+        "interpreted"
+      ],
+      "de": "verstehen, auffassen"
+    },
+    "task": {
+      "lemma": "task",
+      "pos": "noun",
+      "definition": "a piece of work to be done",
+      "synonyms": [
+        "job",
+        "duty",
+        "assignment"
+      ],
+      "de": "die Aufgabe"
+    },
+    "improvise": {
+      "lemma": "improvise",
+      "pos": "verb",
+      "definition": "to make up music while playing, without preparation",
+      "synonyms": [
+        "extemporize",
+        "ad-lib",
+        "invent"
+      ],
+      "de": "improvisieren"
+    },
+    "figured": {
+      "lemma": "figured",
+      "pos": "adjective",
+      "definition": "(of a bass line) marked with figures showing the harmonies",
+      "synonyms": [
+        "numbered",
+        "annotated",
+        "marked"
+      ],
+      "de": "beziffert"
+    },
+    "embellish": {
+      "lemma": "embellish",
+      "pos": "verb",
+      "definition": "to decorate by adding ornaments",
+      "synonyms": [
+        "ornament",
+        "decorate",
+        "adorn"
+      ],
+      "de": "verzieren"
+    },
+    "transcribe": {
+      "lemma": "transcribe",
+      "pos": "verb",
+      "definition": "to write down or copy music in notation",
+      "synonyms": [
+        "copy",
+        "write out",
+        "notate"
+      ],
+      "de": "transkribieren, abschreiben"
+    },
+    "realize": {
+      "lemma": "realize",
+      "pos": "verb",
+      "definition": "(in music) to work out and play or write the full chords that a figured bass indicates",
+      "synonyms": [
+        "work out",
+        "fill out",
+        "make actual"
+      ],
+      "de": "aussetzen (einen Generalbass)"
+    },
+    "harmonize": {
+      "lemma": "harmonize",
+      "pos": "verb",
+      "definition": "to choose and add harmonies to a melody or bass",
+      "synonyms": [
+        "arrange",
+        "set",
+        "accompany"
+      ],
+      "de": "harmonisieren"
+    }
+  }
+}

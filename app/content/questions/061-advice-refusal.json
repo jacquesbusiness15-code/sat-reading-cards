@@ -1,0 +1,600 @@
+{
+  "id": "q-advice-refusal",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "Economists have often read people's refusal of free financial advice as a symptom of overconfidence. In a field study in Lima, Peru, however, economist Rosa Quintanilla found that participants who turned down advice from bank representatives rated their own financial knowledge no higher than other participants did. Moreover, these participants refused only when told that the representative earned a commission on the recommended product; when the same representatives were described as salaried, the participants accepted advice at the usual rate, and they did so in every round of the study. Their refusals, Quintanilla argues, reflected not overconfidence but a ______ wariness."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "capricious",
+    "B": "categorical",
+    "C": "latent",
+    "D": "discriminating"
+  },
+  "answer": "D",
+  "explanation": "The participants refused advice \"only when\" the representative earned a commission and accepted it when the same people were described as salaried, \"in every round.\" Their wariness drew a consistent distinction between advisers based on incentives, so it was discriminating (able to tell cases apart), here in its neutral sense, not \"prejudiced.\"",
+  "why": {
+    "A": "Capricious means changeable and unpredictable. The wariness did switch on and off, which makes this tempting, but it followed the same cue \"in every round,\" so it was consistent, not whimsical.",
+    "B": "Categorical means absolute and without exceptions. The participants accepted advice from salaried representatives, so their distrust was not applied to all advisers.",
+    "C": "Latent means present but hidden or inactive. The wariness was openly acted on: it produced the refusals the study recorded."
+  },
+  "glossary": {
+    "economists": {
+      "lemma": "economist",
+      "pos": "noun",
+      "definition": "experts who study how money, trade and markets work",
+      "synonyms": [
+        "economic scholars",
+        "financial analysts"
+      ],
+      "de": "der Ökonom, die Ökonomin"
+    },
+    "read": {
+      "lemma": "read",
+      "pos": "verb",
+      "definition": "to interpret or understand something in a particular way",
+      "synonyms": [
+        "interpret",
+        "understand",
+        "take"
+      ],
+      "de": "deuten, auffassen"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "definition": "persons; human beings",
+      "synonyms": [
+        "persons",
+        "individuals",
+        "humans"
+      ],
+      "de": "die Menschen, die Leute"
+    },
+    "refusal": {
+      "lemma": "refusal",
+      "pos": "noun",
+      "definition": "the act of saying no to something that is offered",
+      "synonyms": [
+        "rejection",
+        "declining",
+        "turning down"
+      ],
+      "de": "die Ablehnung, die Weigerung"
+    },
+    "free": {
+      "lemma": "free",
+      "pos": "adjective",
+      "definition": "costing nothing",
+      "synonyms": [
+        "free of charge",
+        "complimentary",
+        "gratis"
+      ],
+      "de": "kostenlos, gratis"
+    },
+    "financial": {
+      "lemma": "financial",
+      "pos": "adjective",
+      "definition": "relating to money and how it is managed",
+      "synonyms": [
+        "monetary",
+        "economic",
+        "fiscal"
+      ],
+      "de": "finanziell, Finanz-"
+    },
+    "advice": {
+      "lemma": "advice",
+      "pos": "noun",
+      "definition": "an opinion someone gives about what another person should do",
+      "synonyms": [
+        "guidance",
+        "counsel",
+        "recommendations"
+      ],
+      "de": "der Rat, die Beratung"
+    },
+    "symptom": {
+      "lemma": "symptom",
+      "pos": "noun",
+      "definition": "a sign that shows an underlying problem or condition exists",
+      "synonyms": [
+        "sign",
+        "indication",
+        "mark"
+      ],
+      "de": "das Symptom, das Anzeichen"
+    },
+    "overconfidence": {
+      "lemma": "overconfidence",
+      "pos": "noun",
+      "definition": "too much belief in one's own knowledge or ability",
+      "synonyms": [
+        "overassurance",
+        "cockiness",
+        "hubris"
+      ],
+      "de": "die Selbstüberschätzung"
+    },
+    "field": {
+      "lemma": "field",
+      "pos": "noun",
+      "definition": "real-world settings outside a laboratory (a \"field study\" or \"field experiment\" takes place there)",
+      "synonyms": [
+        "real-world setting",
+        "natural setting"
+      ],
+      "de": "das Feld (Feldstudie, Feldexperiment)"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a piece of research",
+      "synonyms": [
+        "research",
+        "investigation",
+        "inquiry"
+      ],
+      "de": "die Studie, die Untersuchung"
+    },
+    "lima": {
+      "lemma": "Lima",
+      "pos": "proper noun",
+      "definition": "the capital city of Peru",
+      "synonyms": [],
+      "de": "Lima (Hauptstadt Perus)"
+    },
+    "peru": {
+      "lemma": "Peru",
+      "pos": "proper noun",
+      "definition": "a country on the west coast of South America",
+      "synonyms": [],
+      "de": "Peru"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a contrasting statement",
+      "synonyms": [
+        "but",
+        "nevertheless",
+        "yet"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "economist": {
+      "lemma": "economist",
+      "pos": "noun",
+      "definition": "an expert who studies how money, trade and markets work",
+      "synonyms": [
+        "economic scholar",
+        "financial analyst"
+      ],
+      "de": "der Ökonom, die Ökonomin"
+    },
+    "rosa": {
+      "lemma": "Rosa",
+      "pos": "proper noun",
+      "definition": "first name of Rosa Quintanilla, an economist mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Ökonomin"
+    },
+    "quintanilla": {
+      "lemma": "Quintanilla",
+      "pos": "proper noun",
+      "definition": "surname of Rosa Quintanilla, an economist mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Ökonomin"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "participants": {
+      "lemma": "participant",
+      "pos": "noun",
+      "definition": "a person who takes part in a study or activity",
+      "synonyms": [
+        "subject",
+        "member",
+        "volunteer"
+      ],
+      "de": "der Teilnehmer, die Teilnehmerin"
+    },
+    "turned": {
+      "lemma": "turn down",
+      "pos": "verb",
+      "definition": "to refuse an offer (\"turned down\")",
+      "synonyms": [
+        "reject",
+        "decline",
+        "refuse"
+      ],
+      "de": "ablehnen (turn down)"
+    },
+    "bank": {
+      "lemma": "bank",
+      "pos": "noun",
+      "definition": "a business that keeps, lends and manages money",
+      "synonyms": [
+        "lender",
+        "financial institution"
+      ],
+      "de": "die Bank"
+    },
+    "representatives": {
+      "lemma": "representative",
+      "pos": "noun",
+      "definition": "a person who acts or speaks for a company",
+      "synonyms": [
+        "agent",
+        "spokesperson",
+        "employee"
+      ],
+      "de": "der Vertreter, die Vertreterin"
+    },
+    "rated": {
+      "lemma": "rate",
+      "pos": "verb",
+      "definition": "to judge the level or quality of something",
+      "synonyms": [
+        "judged",
+        "assessed",
+        "ranked"
+      ],
+      "de": "einschätzen, bewerten"
+    },
+    "knowledge": {
+      "lemma": "knowledge",
+      "pos": "noun",
+      "definition": "information and understanding about a subject",
+      "synonyms": [
+        "understanding",
+        "expertise",
+        "know-how"
+      ],
+      "de": "das Wissen, die Kenntnisse"
+    },
+    "higher": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater in amount or level",
+      "synonyms": [
+        "greater",
+        "larger",
+        "stronger"
+      ],
+      "de": "höher"
+    },
+    "moreover": {
+      "lemma": "moreover",
+      "pos": "adverb",
+      "definition": "used to add a further, stronger point",
+      "synonyms": [
+        "furthermore",
+        "besides",
+        "also"
+      ],
+      "de": "außerdem, darüber hinaus"
+    },
+    "refused": {
+      "lemma": "refuse",
+      "pos": "verb",
+      "definition": "to say no to something that is offered",
+      "synonyms": [
+        "declined",
+        "rejected",
+        "turned down"
+      ],
+      "de": "ablehnen"
+    },
+    "told": {
+      "lemma": "tell",
+      "pos": "verb",
+      "definition": "to give information to someone",
+      "synonyms": [
+        "informed",
+        "notified",
+        "advised"
+      ],
+      "de": "sagen, mitteilen"
+    },
+    "representative": {
+      "lemma": "representative",
+      "pos": "noun",
+      "definition": "a person who acts or speaks for a company",
+      "synonyms": [
+        "agent",
+        "spokesperson",
+        "employee"
+      ],
+      "de": "der Vertreter, die Vertreterin"
+    },
+    "earned": {
+      "lemma": "earn",
+      "pos": "verb",
+      "definition": "to receive money as payment for work",
+      "synonyms": [
+        "make",
+        "receive",
+        "gain"
+      ],
+      "de": "verdienen"
+    },
+    "commission": {
+      "lemma": "commission",
+      "pos": "noun",
+      "definition": "money a seller receives for each sale, often a share of the price",
+      "synonyms": [
+        "fee",
+        "sales bonus",
+        "percentage"
+      ],
+      "de": "die Provision"
+    },
+    "recommended": {
+      "lemma": "recommend",
+      "pos": "verb",
+      "definition": "to suggest that someone buy or do something",
+      "synonyms": [
+        "advise",
+        "suggest",
+        "promote"
+      ],
+      "de": "empfehlen"
+    },
+    "product": {
+      "lemma": "product",
+      "pos": "noun",
+      "definition": "something made or offered for sale",
+      "synonyms": [
+        "goods",
+        "item",
+        "merchandise"
+      ],
+      "de": "das Produkt"
+    },
+    "described": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "characterize",
+        "present"
+      ],
+      "de": "beschreiben"
+    },
+    "salaried": {
+      "lemma": "salaried",
+      "pos": "adjective",
+      "definition": "paid a fixed amount regularly rather than per sale",
+      "synonyms": [
+        "fixed-wage",
+        "paid a salary",
+        "on salary"
+      ],
+      "de": "festangestellt, mit festem Gehalt"
+    },
+    "accepted": {
+      "lemma": "accept",
+      "pos": "verb",
+      "definition": "to agree to take something that is offered",
+      "synonyms": [
+        "take",
+        "receive",
+        "welcome"
+      ],
+      "de": "annehmen"
+    },
+    "usual": {
+      "lemma": "usual",
+      "pos": "adjective",
+      "definition": "normal; happening most often",
+      "synonyms": [
+        "normal",
+        "typical",
+        "ordinary"
+      ],
+      "de": "üblich, gewöhnlich"
+    },
+    "rate": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "how often something happens, measured as a share of cases",
+      "synonyms": [
+        "frequency",
+        "proportion",
+        "percentage"
+      ],
+      "de": "die Quote, die Rate"
+    },
+    "round": {
+      "lemma": "round",
+      "pos": "noun",
+      "definition": "one of a series of stages of an activity",
+      "synonyms": [
+        "stage",
+        "session",
+        "phase"
+      ],
+      "de": "die Runde"
+    },
+    "refusals": {
+      "lemma": "refusal",
+      "pos": "noun",
+      "definition": "acts of saying no to something that is offered",
+      "synonyms": [
+        "rejections",
+        "declinings",
+        "denials"
+      ],
+      "de": "die Ablehnung, die Weigerung"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "contend",
+        "maintain",
+        "claim"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "reflected": {
+      "lemma": "reflect",
+      "pos": "verb",
+      "definition": "to show or be a sign of something",
+      "synonyms": [
+        "show",
+        "express",
+        "indicate"
+      ],
+      "de": "widerspiegeln, zeigen"
+    },
+    "wariness": {
+      "lemma": "wariness",
+      "pos": "noun",
+      "definition": "a careful, suspicious attitude toward possible danger or trickery",
+      "synonyms": [
+        "caution",
+        "distrust",
+        "suspicion"
+      ],
+      "de": "die Vorsicht, das Misstrauen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to finish something by adding what is missing",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing",
+      "synonyms": [
+        "passage",
+        "writing",
+        "piece"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "rational",
+        "sensible"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate in meaning",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "präzise, genau"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language that has a meaning",
+      "synonyms": [
+        "term",
+        "expression",
+        "vocable"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words that express one idea",
+      "synonyms": [
+        "expression",
+        "wording",
+        "term"
+      ],
+      "de": "die Wendung, der Ausdruck"
+    },
+    "capricious": {
+      "lemma": "capricious",
+      "pos": "adjective",
+      "definition": "changing suddenly and without a good reason",
+      "synonyms": [
+        "fickle",
+        "erratic",
+        "whimsical"
+      ],
+      "de": "launisch, unberechenbar"
+    },
+    "categorical": {
+      "lemma": "categorical",
+      "pos": "adjective",
+      "definition": "absolute; allowing no exceptions",
+      "synonyms": [
+        "absolute",
+        "unconditional",
+        "total"
+      ],
+      "de": "kategorisch, ausnahmslos"
+    },
+    "latent": {
+      "lemma": "latent",
+      "pos": "adjective",
+      "definition": "present but hidden or not yet active",
+      "synonyms": [
+        "dormant",
+        "hidden",
+        "inactive"
+      ],
+      "de": "latent, verborgen"
+    },
+    "discriminating": {
+      "lemma": "discriminating",
+      "pos": "adjective",
+      "definition": "able to see differences and judge between cases carefully",
+      "synonyms": [
+        "discerning",
+        "selective",
+        "perceptive"
+      ],
+      "de": "unterscheidend, urteilsfähig"
+    }
+  }
+}

@@ -1,0 +1,620 @@
+{
+  "id": "q-birth-postponement",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "A falling birth rate can mean that women are having fewer children over their lifetimes, or merely that they are having them later. Demographer Lucia Ferrer, examining age-specific birth rates in one European country, argues that the country's recent decline is mostly a matter of timing: the drop in births to women in their twenties, she contends, has been largely offset by a rise in births to women in their thirties."
+    }
+  ],
+  "chart": {
+    "kind": "line",
+    "title": "Births per 1,000 women, by age group",
+    "yLabel": "Births per 1,000 women",
+    "categories": [
+      "1995",
+      "2000",
+      "2005",
+      "2010",
+      "2015",
+      "2020"
+    ],
+    "series": [
+      {
+        "name": "Ages 20–29",
+        "values": [
+          120,
+          108,
+          95,
+          84,
+          75,
+          68
+        ]
+      },
+      {
+        "name": "Ages 30–39",
+        "values": [
+          45,
+          55,
+          66,
+          76,
+          83,
+          88
+        ]
+      }
+    ]
+  },
+  "question": "Which choice most effectively uses data from the graph to support Ferrer's argument?",
+  "choices": {
+    "A": "Through 2010, women aged 20 to 29 had a higher birth rate than women aged 30 to 39, but by 2015 the older group's rate was the higher one.",
+    "B": "Births to women aged 30 to 39 nearly doubled between 1995 and 2020, rising from 45 to 88 per 1,000 women.",
+    "C": "Among women aged 20 to 29, the birth rate fell in every five-year period shown, from 120 per 1,000 in 1995 to 68 in 2020.",
+    "D": "Between 1995 and 2020, the birth rate among women aged 20 to 29 fell by 52 births per 1,000, while that among women aged 30 to 39 rose by 43."
+  },
+  "answer": "D",
+  "explanation": "\"Largely offset\" is a comparison of sizes: the rise among women in their thirties must make up most of the fall among women in their twenties. Only D sets the two changes against each other: a fall of 52 (120 to 68) against a rise of 43 (45 to 88).",
+  "why": {
+    "A": "True but irrelevant. Which group had the higher rate, and when the lines crossed, says nothing about whether one change made up for the other.",
+    "B": "Tempting but incomplete. \"Nearly doubled\" sounds large, but it is measured from a low base and is never compared with the size of the fall among women in their twenties.",
+    "C": "True but one-sided. A steady fall in the younger group is the decline itself; without the older group's rise it cannot show an offset."
+  },
+  "glossary": {
+    "falling": {
+      "lemma": "falling",
+      "pos": "adjective",
+      "definition": "becoming lower",
+      "synonyms": [
+        "declining",
+        "dropping",
+        "decreasing"
+      ],
+      "de": "sinkend"
+    },
+    "birth": {
+      "lemma": "birth",
+      "pos": "noun",
+      "definition": "the act of being born ('birth rate' = number of births in a population)",
+      "synonyms": [
+        "childbirth",
+        "delivery",
+        "nativity"
+      ],
+      "de": "die Geburt; Geburten-"
+    },
+    "rate": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "how fast something happens",
+      "synonyms": [
+        "pace",
+        "speed",
+        "tempo"
+      ],
+      "de": "die Geschwindigkeit, die Rate"
+    },
+    "mean": {
+      "lemma": "mean",
+      "pos": "verb",
+      "definition": "to show or signify",
+      "synonyms": [
+        "indicate",
+        "signify",
+        "imply"
+      ],
+      "de": "bedeuten"
+    },
+    "women": {
+      "lemma": "woman",
+      "pos": "noun",
+      "definition": "adult female people",
+      "synonyms": [
+        "ladies",
+        "females"
+      ],
+      "de": "die Frauen"
+    },
+    "fewer": {
+      "lemma": "few",
+      "pos": "adjective",
+      "definition": "a smaller number of",
+      "synonyms": [
+        "less",
+        "not as many"
+      ],
+      "de": "weniger"
+    },
+    "children": {
+      "lemma": "child",
+      "pos": "noun",
+      "definition": "a young human being below the age of full development",
+      "synonyms": [
+        "kid",
+        "youngster",
+        "minor"
+      ],
+      "de": "das Kind"
+    },
+    "lifetimes": {
+      "lemma": "lifetime",
+      "pos": "noun",
+      "definition": "the whole length of a person's life",
+      "synonyms": [
+        "lives",
+        "life spans",
+        "life courses"
+      ],
+      "de": "die Lebenszeit"
+    },
+    "merely": {
+      "lemma": "merely",
+      "pos": "adverb",
+      "definition": "only; nothing more than what is stated",
+      "synonyms": [
+        "only",
+        "just",
+        "simply"
+      ],
+      "de": "bloß, lediglich"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "at a time after the one just mentioned",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "after that"
+      ],
+      "de": "später"
+    },
+    "demographer": {
+      "lemma": "demographer",
+      "pos": "noun",
+      "definition": "a scientist who studies the size and makeup of human populations",
+      "synonyms": [
+        "population scientist",
+        "statistician"
+      ],
+      "de": "der Demograf, die Demografin"
+    },
+    "lucia": {
+      "lemma": "Lucia",
+      "pos": "proper noun",
+      "definition": "first name of the demographer in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Demografin"
+    },
+    "ferrer": {
+      "lemma": "Ferrer",
+      "pos": "proper noun",
+      "definition": "family name of the demographer in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Demografin"
+    },
+    "examining": {
+      "lemma": "examine",
+      "pos": "verb",
+      "definition": "to look at something carefully in order to learn about it",
+      "synonyms": [
+        "studying",
+        "analyzing",
+        "inspecting",
+        "investigating"
+      ],
+      "de": "untersuchen, prüfen"
+    },
+    "age-specific": {
+      "lemma": "age-specific",
+      "pos": "adjective",
+      "definition": "measured separately for each age group",
+      "synonyms": [
+        "age-based",
+        "by age",
+        "age-related"
+      ],
+      "de": "altersspezifisch"
+    },
+    "rates": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "proportions measured against a total",
+      "synonyms": [
+        "proportions",
+        "percentages",
+        "ratios"
+      ],
+      "de": "die Raten"
+    },
+    "european": {
+      "lemma": "European",
+      "pos": "adjective",
+      "definition": "from or relating to Europe",
+      "synonyms": [
+        "Continental",
+        "Western"
+      ],
+      "de": "europäisch"
+    },
+    "country": {
+      "lemma": "country",
+      "pos": "noun",
+      "definition": "a nation with its own government",
+      "synonyms": [
+        "nation",
+        "state",
+        "land"
+      ],
+      "de": "das Land"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "recent": {
+      "lemma": "recent",
+      "pos": "adjective",
+      "definition": "happening a short time ago",
+      "synonyms": [
+        "new",
+        "latest",
+        "current"
+      ],
+      "de": "neu, jüngst"
+    },
+    "decline": {
+      "lemma": "decline",
+      "pos": "noun",
+      "definition": "a decrease in amount or quality",
+      "synonyms": [
+        "decrease",
+        "drop",
+        "fall"
+      ],
+      "de": "der Rückgang"
+    },
+    "mostly": {
+      "lemma": "mostly",
+      "pos": "adverb",
+      "definition": "mainly; most of the time",
+      "synonyms": [
+        "mainly",
+        "largely",
+        "chiefly"
+      ],
+      "de": "hauptsächlich, meist"
+    },
+    "matter": {
+      "lemma": "matter",
+      "pos": "noun",
+      "definition": "a subject or situation that must be dealt with",
+      "synonyms": [
+        "question",
+        "affair",
+        "issue"
+      ],
+      "de": "die Angelegenheit, die Sache"
+    },
+    "timing": {
+      "lemma": "timing",
+      "pos": "noun",
+      "definition": "the choice of when something happens",
+      "synonyms": [
+        "schedule",
+        "scheduling",
+        "time"
+      ],
+      "de": "der Zeitpunkt, das Timing"
+    },
+    "drop": {
+      "lemma": "drop",
+      "pos": "noun",
+      "definition": "a fall to a lower level",
+      "synonyms": [
+        "decrease",
+        "decline",
+        "fall"
+      ],
+      "de": "der Rückgang, das Absinken"
+    },
+    "births": {
+      "lemma": "birth",
+      "pos": "noun",
+      "definition": "the act of a baby being born",
+      "synonyms": [
+        "deliveries",
+        "childbirths",
+        "nativities"
+      ],
+      "de": "die Geburt"
+    },
+    "twenties": {
+      "lemma": "twenties",
+      "pos": "noun",
+      "definition": "the years of a person's life from 20 to 29",
+      "synonyms": [
+        "twentysomething years",
+        "third decade"
+      ],
+      "de": "die Zwanziger"
+    },
+    "contends": {
+      "lemma": "contend",
+      "pos": "verb",
+      "definition": "to argue that something is true",
+      "synonyms": [
+        "argue",
+        "maintain",
+        "claim"
+      ],
+      "de": "behaupten, die Ansicht vertreten"
+    },
+    "largely": {
+      "lemma": "largely",
+      "pos": "adverb",
+      "definition": "for the main part",
+      "synonyms": [
+        "mostly",
+        "mainly",
+        "chiefly"
+      ],
+      "de": "weitgehend, größtenteils"
+    },
+    "offset": {
+      "lemma": "offset",
+      "pos": "verb",
+      "definition": "to balance out with an opposite effect",
+      "synonyms": [
+        "counterbalanced",
+        "compensated",
+        "canceled out"
+      ],
+      "de": "ausgleichen"
+    },
+    "rise": {
+      "lemma": "rise",
+      "pos": "noun",
+      "definition": "an increase in amount",
+      "synonyms": [
+        "increase",
+        "growth",
+        "climb"
+      ],
+      "de": "der Anstieg"
+    },
+    "thirties": {
+      "lemma": "thirties",
+      "pos": "noun",
+      "definition": "the years of a person's life from 30 to 39",
+      "synonyms": [
+        "thirtysomething years",
+        "fourth decade"
+      ],
+      "de": "die Dreißiger"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and measurements collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "findings"
+      ],
+      "de": "die Daten"
+    },
+    "graph": {
+      "lemma": "graph",
+      "pos": "noun",
+      "definition": "a drawing that shows how numbers relate, using lines or bars",
+      "synonyms": [
+        "chart",
+        "diagram",
+        "plot"
+      ],
+      "de": "das Diagramm, die Grafik"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to provide evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim and the reasons given for believing it",
+      "synonyms": [
+        "case",
+        "claim",
+        "reasoning",
+        "thesis"
+      ],
+      "de": "das Argument, die These"
+    },
+    "aged": {
+      "lemma": "aged",
+      "pos": "adjective",
+      "definition": "having a stated age",
+      "synonyms": [
+        "of age",
+        "old"
+      ],
+      "de": "im Alter von"
+    },
+    "higher": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater in amount or strength",
+      "synonyms": [
+        "greater",
+        "stronger",
+        "increased"
+      ],
+      "de": "höher"
+    },
+    "older": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "having lived for many years",
+      "synonyms": [
+        "elder",
+        "aged",
+        "senior"
+      ],
+      "de": "älter"
+    },
+    "group": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of things considered together",
+      "synonyms": [
+        "set",
+        "cluster",
+        "batch"
+      ],
+      "de": "die Gruppe"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost; not quite",
+      "synonyms": [
+        "almost",
+        "practically",
+        "virtually"
+      ],
+      "de": "fast, beinahe"
+    },
+    "doubled": {
+      "lemma": "double",
+      "pos": "verb",
+      "definition": "to make twice as large",
+      "synonyms": [
+        "twofolded",
+        "duplicated"
+      ],
+      "de": "verdoppeln"
+    },
+    "rising": {
+      "lemma": "rising",
+      "pos": "adjective",
+      "definition": "growing higher or greater",
+      "synonyms": [
+        "increasing",
+        "growing",
+        "climbing"
+      ],
+      "de": "steigend"
+    },
+    "per": {
+      "lemma": "per",
+      "pos": "preposition",
+      "definition": "for each",
+      "synonyms": [
+        "for each",
+        "for every",
+        "a"
+      ],
+      "de": "pro, je"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become lower in amount",
+      "synonyms": [
+        "dropped",
+        "declined",
+        "decreased"
+      ],
+      "de": "fielen, sanken"
+    },
+    "five-year": {
+      "lemma": "five-year",
+      "pos": "adjective",
+      "definition": "lasting five years",
+      "synonyms": [
+        "five-year-long",
+        "quinquennial"
+      ],
+      "de": "fünfjährig"
+    },
+    "period": {
+      "lemma": "period",
+      "pos": "noun",
+      "definition": "a length of time",
+      "synonyms": [
+        "span",
+        "stretch",
+        "interval"
+      ],
+      "de": "der Zeitraum"
+    },
+    "shown": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to display, as in a graph",
+      "synonyms": [
+        "displayed",
+        "presented",
+        "depicted"
+      ],
+      "de": "zeigen, darstellen"
+    },
+    "rose": {
+      "lemma": "rise",
+      "pos": "verb",
+      "definition": "to go up in amount",
+      "synonyms": [
+        "increased",
+        "climbed",
+        "went up"
+      ],
+      "de": "steigen"
+    }
+  }
+}

@@ -1,0 +1,963 @@
+{
+  "id": "q-kittiwake-sandeels",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "blocks": [
+    {
+      "text": "Black-legged kittiwakes nesting on North Sea cliffs have raised fewer chicks in recent decades, and most ecologists attribute the decline to a shortage of sand eels, the small fish on which the birds feed their young. A 2021 analysis by marine biologist Sorcha Lindqvist found that in the seasons when commercial fleets landed the smallest sand eel catches, kittiwake chicks fared no better than in other years, a result some have cited against the prevailing view. Those meager landings, though, came in seasons when fishing quotas had been sharply reduced, cuts that regulators imposed only after surveys found sand eel stocks to be unusually depleted."
+    }
+  ],
+  "question": "Which choice best describes the overall structure of the text?",
+  "choices": {
+    "A": "It presents a widely accepted explanation for a decline, describes a result that seems to conflict with that explanation, and then suggests that a regulatory change may better account for the decline.",
+    "B": "It describes a decline in a seabird population, explains how fishing quotas are set, and then argues that regulators acted too late to protect sand eel stocks.",
+    "C": "It explains why sand eel stocks became depleted and then describes how that depletion affected the chicks of birds nesting on North Sea cliffs.",
+    "D": "It presents a widely accepted explanation for a decline, describes a result that seems to conflict with that explanation, and then supplies context indicating that the result may be consistent with it."
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "The first two parts are plain: the accepted explanation (too few sand eels) and Lindqvist's result (chicks did no better when fleets caught the fewest eels), which looks like a problem only if small catches mean more eels were left for the birds. The last sentence never says \"this resolves the problem,\" but it shows that the small catches came from quota cuts made because stocks were already depleted. Small catches therefore marked years of scarce eels, so poor chick survival in those years fits the shortage explanation.",
+  "why": {
+    "A": "The strongest trap: it gets the first two parts right. But the quota cuts are not offered as a cause of the decline; they explain why landings were small, which is what removes the apparent conflict.",
+    "B": "The text never explains how quotas are set in general, and \"only after\" marks the order of events (surveys, then cuts), not a judgment that regulators were too slow.",
+    "C": "The text never says why the stocks became depleted, and it opens with the chicks' decline and the accepted explanation, not with the stocks."
+  },
+  "glossary": {
+    "black-legged": {
+      "lemma": "black-legged",
+      "pos": "adjective",
+      "definition": "having black legs",
+      "synonyms": [
+        "dark-legged"
+      ],
+      "de": "schwarzbeinig"
+    },
+    "kittiwakes": {
+      "lemma": "kittiwake",
+      "pos": "noun",
+      "definition": "a small gull that nests on sea cliffs",
+      "synonyms": [
+        "gull",
+        "seabird"
+      ],
+      "de": "die Dreizehenmöwe"
+    },
+    "nesting": {
+      "lemma": "nest",
+      "pos": "verb",
+      "definition": "to build or live in a nest",
+      "synonyms": [
+        "breed",
+        "roost"
+      ],
+      "de": "nisten"
+    },
+    "north": {
+      "lemma": "North",
+      "pos": "proper noun",
+      "definition": "part of the name North Sea, the sea between Britain and northern Europe",
+      "synonyms": [],
+      "de": "Teil von „Nordsee“"
+    },
+    "sea": {
+      "lemma": "sea",
+      "pos": "noun",
+      "definition": "the salt water that covers most of the earth",
+      "synonyms": [
+        "ocean",
+        "the deep"
+      ],
+      "de": "das Meer, die See"
+    },
+    "cliffs": {
+      "lemma": "cliff",
+      "pos": "noun",
+      "definition": "a high, steep rock face, often by the sea",
+      "synonyms": [
+        "crag",
+        "bluff",
+        "precipice"
+      ],
+      "de": "die Klippe"
+    },
+    "raised": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to bring up young animals until they are grown",
+      "synonyms": [
+        "rear",
+        "bring up",
+        "breed"
+      ],
+      "de": "aufziehen"
+    },
+    "fewer": {
+      "lemma": "few",
+      "pos": "adjective",
+      "definition": "a smaller number of",
+      "synonyms": [
+        "less",
+        "not as many"
+      ],
+      "de": "weniger"
+    },
+    "chicks": {
+      "lemma": "chick",
+      "pos": "noun",
+      "definition": "a baby bird",
+      "synonyms": [
+        "nestling",
+        "fledgling",
+        "hatchling"
+      ],
+      "de": "das Küken"
+    },
+    "recent": {
+      "lemma": "recent",
+      "pos": "adjective",
+      "definition": "happening a short time ago",
+      "synonyms": [
+        "new",
+        "latest",
+        "current"
+      ],
+      "de": "neu, jüngst"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "generation"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "ecologists": {
+      "lemma": "ecologist",
+      "pos": "noun",
+      "definition": "a scientist who studies how living things relate to each other and their environment",
+      "synonyms": [
+        "environmental scientist",
+        "biologist",
+        "naturalist"
+      ],
+      "de": "der Ökologe, die Ökologin"
+    },
+    "attribute": {
+      "lemma": "attribute",
+      "pos": "verb",
+      "definition": "to say that something is caused by something (\"attribute to\")",
+      "synonyms": [
+        "ascribe",
+        "credit",
+        "trace"
+      ],
+      "de": "zuschreiben, zurückführen (auf)"
+    },
+    "decline": {
+      "lemma": "decline",
+      "pos": "noun",
+      "definition": "a decrease in amount or quality",
+      "synonyms": [
+        "decrease",
+        "drop",
+        "fall"
+      ],
+      "de": "der Rückgang"
+    },
+    "shortage": {
+      "lemma": "shortage",
+      "pos": "noun",
+      "definition": "a lack of something needed",
+      "synonyms": [
+        "lack",
+        "deficit",
+        "scarcity"
+      ],
+      "de": "der Mangel"
+    },
+    "sand": {
+      "lemma": "sand",
+      "pos": "noun",
+      "definition": "loose material made of tiny grains of rock",
+      "synonyms": [
+        "grit",
+        "fine gravel"
+      ],
+      "de": "der Sand"
+    },
+    "eels": {
+      "lemma": "eel",
+      "pos": "noun",
+      "definition": "a long, thin, snakelike fish (sand eel = a small fish of sandy seabeds)",
+      "synonyms": [
+        "sand lance",
+        "launce"
+      ],
+      "de": "der Aal (sand eel = der Sandaal)"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "modest"
+      ],
+      "de": "klein"
+    },
+    "fish": {
+      "lemma": "fish",
+      "pos": "noun",
+      "definition": "an animal that lives in water and breathes through gills",
+      "synonyms": [
+        "sea creature",
+        "finfish"
+      ],
+      "de": "der Fisch"
+    },
+    "birds": {
+      "lemma": "bird",
+      "pos": "noun",
+      "definition": "an animal with feathers, a beak and wings",
+      "synonyms": [
+        "fowl",
+        "feathered animal"
+      ],
+      "de": "der Vogel"
+    },
+    "feed": {
+      "lemma": "feed",
+      "pos": "verb",
+      "definition": "to give food to",
+      "synonyms": [
+        "nourish",
+        "provision",
+        "nurture"
+      ],
+      "de": "füttern"
+    },
+    "young": {
+      "lemma": "young",
+      "pos": "noun",
+      "definition": "an animal's babies",
+      "synonyms": [
+        "offspring",
+        "brood",
+        "chicks"
+      ],
+      "de": "die Jungen"
+    },
+    "analysis": {
+      "lemma": "analysis",
+      "pos": "noun",
+      "definition": "a detailed study of something to understand it",
+      "synonyms": [
+        "study",
+        "examination",
+        "investigation"
+      ],
+      "de": "die Analyse, die Untersuchung"
+    },
+    "marine": {
+      "lemma": "marine",
+      "pos": "adjective",
+      "definition": "relating to the sea",
+      "synonyms": [
+        "sea",
+        "ocean",
+        "oceanic"
+      ],
+      "de": "Meeres-, marin"
+    },
+    "biologist": {
+      "lemma": "biologist",
+      "pos": "noun",
+      "definition": "a scientist who studies living things",
+      "synonyms": [
+        "life scientist",
+        "naturalist"
+      ],
+      "de": "der Biologe, die Biologin"
+    },
+    "sorcha": {
+      "lemma": "Sorcha",
+      "pos": "proper noun",
+      "definition": "first name of the marine biologist in the text",
+      "synonyms": [],
+      "de": "Sorcha (Vorname)"
+    },
+    "lindqvist": {
+      "lemma": "Lindqvist",
+      "pos": "proper noun",
+      "definition": "family name of the marine biologist in the text",
+      "synonyms": [],
+      "de": "Lindqvist (Nachname)"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "seasons": {
+      "lemma": "season",
+      "pos": "noun",
+      "definition": "one of the periods of the year, such as summer or winter",
+      "synonyms": [
+        "time of year",
+        "period"
+      ],
+      "de": "die Jahreszeit"
+    },
+    "commercial": {
+      "lemma": "commercial",
+      "pos": "adjective",
+      "definition": "relating to trade and business",
+      "synonyms": [
+        "business",
+        "trade",
+        "mercantile"
+      ],
+      "de": "kaufmännisch, geschäftlich"
+    },
+    "fleets": {
+      "lemma": "fleet",
+      "pos": "noun",
+      "definition": "a group of fishing boats",
+      "synonyms": [
+        "flotilla",
+        "boats",
+        "vessels"
+      ],
+      "de": "die Flotte"
+    },
+    "landed": {
+      "lemma": "land",
+      "pos": "verb",
+      "definition": "to bring fish ashore from a boat",
+      "synonyms": [
+        "catch",
+        "bring ashore",
+        "haul"
+      ],
+      "de": "anlanden"
+    },
+    "smallest": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in amount (smallest = least)",
+      "synonyms": [
+        "least",
+        "lowest",
+        "slightest"
+      ],
+      "de": "klein (smallest = kleinste)"
+    },
+    "eel": {
+      "lemma": "eel",
+      "pos": "noun",
+      "definition": "a long, thin, snakelike fish (sand eel = a small fish of sandy seabeds)",
+      "synonyms": [
+        "sand lance",
+        "launce"
+      ],
+      "de": "der Aal (sand eel = der Sandaal)"
+    },
+    "catches": {
+      "lemma": "catch",
+      "pos": "noun",
+      "definition": "the amount of fish caught",
+      "synonyms": [
+        "haul",
+        "take",
+        "harvest"
+      ],
+      "de": "der Fang"
+    },
+    "kittiwake": {
+      "lemma": "kittiwake",
+      "pos": "noun",
+      "definition": "a small gull that nests on sea cliffs",
+      "synonyms": [
+        "gull",
+        "seabird"
+      ],
+      "de": "die Dreizehenmöwe"
+    },
+    "fared": {
+      "lemma": "fare",
+      "pos": "verb",
+      "definition": "to get on; to do well or badly",
+      "synonyms": [
+        "did",
+        "managed",
+        "got on"
+      ],
+      "de": "abschneiden, ergehen"
+    },
+    "better": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "more successfully or suitably",
+      "synonyms": [
+        "more fully",
+        "more suitably"
+      ],
+      "de": "besser"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "result": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "something found by research",
+      "synonyms": [
+        "finding",
+        "outcome",
+        "conclusion"
+      ],
+      "de": "das Ergebnis"
+    },
+    "cited": {
+      "lemma": "cite",
+      "pos": "verb",
+      "definition": "to mention something as evidence",
+      "synonyms": [
+        "quote",
+        "refer to",
+        "invoke"
+      ],
+      "de": "anführen"
+    },
+    "prevailing": {
+      "lemma": "prevailing",
+      "pos": "adjective",
+      "definition": "most common or widely accepted at a particular time",
+      "synonyms": [
+        "dominant",
+        "current",
+        "accepted"
+      ],
+      "de": "vorherrschend"
+    },
+    "view": {
+      "lemma": "view",
+      "pos": "noun",
+      "definition": "an opinion or way of thinking about something",
+      "synonyms": [
+        "opinion",
+        "position",
+        "belief",
+        "perspective"
+      ],
+      "de": "die Ansicht, die Auffassung"
+    },
+    "meager": {
+      "lemma": "meager",
+      "pos": "adjective",
+      "definition": "small and not enough",
+      "synonyms": [
+        "scant",
+        "sparse",
+        "poor"
+      ],
+      "de": "mager, dürftig"
+    },
+    "landings": {
+      "lemma": "landing",
+      "pos": "noun",
+      "definition": "the amount of fish brought ashore",
+      "synonyms": [
+        "catch",
+        "haul"
+      ],
+      "de": "die Anlandung, die Fangmenge"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to happen at a certain time",
+      "synonyms": [
+        "occur",
+        "fall",
+        "happen"
+      ],
+      "de": "kommen, eintreten"
+    },
+    "fishing": {
+      "lemma": "fishing",
+      "pos": "noun",
+      "definition": "the business of catching fish; used here before a noun",
+      "synonyms": [
+        "fishery",
+        "angling"
+      ],
+      "de": "die Fischerei, Fang-"
+    },
+    "quotas": {
+      "lemma": "quota",
+      "pos": "noun",
+      "definition": "an official limit on how much may be caught or produced",
+      "synonyms": [
+        "limit",
+        "allowance",
+        "cap"
+      ],
+      "de": "die Quote, die Fangquote"
+    },
+    "sharply": {
+      "lemma": "sharply",
+      "pos": "adverb",
+      "definition": "suddenly and by a large amount",
+      "synonyms": [
+        "steeply",
+        "dramatically",
+        "abruptly"
+      ],
+      "de": "stark, steil"
+    },
+    "reduced": {
+      "lemma": "reduce",
+      "pos": "verb",
+      "definition": "to make something smaller in amount or degree",
+      "synonyms": [
+        "decrease",
+        "lessen",
+        "diminish"
+      ],
+      "de": "verringern, reduzieren"
+    },
+    "cuts": {
+      "lemma": "cut",
+      "pos": "noun",
+      "definition": "a reduction",
+      "synonyms": [
+        "reductions",
+        "decreases",
+        "cutbacks"
+      ],
+      "de": "die Kürzungen, die Senkungen"
+    },
+    "regulators": {
+      "lemma": "regulator",
+      "pos": "noun",
+      "definition": "an official who controls an industry through rules",
+      "synonyms": [
+        "authority",
+        "overseer",
+        "watchdog"
+      ],
+      "de": "die Aufsichtsbehörde"
+    },
+    "imposed": {
+      "lemma": "impose",
+      "pos": "verb",
+      "definition": "to make a rule or limit take effect",
+      "synonyms": [
+        "enforce",
+        "introduce",
+        "decree"
+      ],
+      "de": "verhängen, auferlegen"
+    },
+    "surveys": {
+      "lemma": "survey",
+      "pos": "noun",
+      "definition": "a scientific count or study of an area or population",
+      "synonyms": [
+        "census",
+        "assessment",
+        "count"
+      ],
+      "de": "die Bestandsaufnahme, die Erhebung"
+    },
+    "stocks": {
+      "lemma": "stock",
+      "pos": "noun",
+      "definition": "the number of fish of one kind in an area",
+      "synonyms": [
+        "population",
+        "supply",
+        "reserve"
+      ],
+      "de": "der Bestand"
+    },
+    "unusually": {
+      "lemma": "unusually",
+      "pos": "adverb",
+      "definition": "to a greater degree than is common",
+      "synonyms": [
+        "exceptionally",
+        "remarkably",
+        "uncommonly"
+      ],
+      "de": "ungewöhnlich"
+    },
+    "depleted": {
+      "lemma": "depleted",
+      "pos": "adjective",
+      "definition": "greatly reduced in number",
+      "synonyms": [
+        "exhausted",
+        "drained",
+        "diminished"
+      ],
+      "de": "erschöpft, dezimiert"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "describes": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "depict",
+        "characterize"
+      ],
+      "de": "beschreiben"
+    },
+    "overall": {
+      "lemma": "overall",
+      "pos": "adjective",
+      "definition": "taking everything into account",
+      "synonyms": [
+        "general",
+        "total",
+        "complete"
+      ],
+      "de": "gesamt, insgesamt"
+    },
+    "structure": {
+      "lemma": "structure",
+      "pos": "noun",
+      "definition": "the way the parts of something are organized",
+      "synonyms": [
+        "organization",
+        "arrangement",
+        "layout"
+      ],
+      "de": "die Struktur, der Aufbau"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "presents": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to show or offer something for others to consider",
+      "synonyms": [
+        "offer",
+        "put forward",
+        "introduce"
+      ],
+      "de": "präsentieren, vorstellen"
+    },
+    "widely": {
+      "lemma": "widely",
+      "pos": "adverb",
+      "definition": "by many people; over a large area",
+      "synonyms": [
+        "broadly",
+        "extensively",
+        "commonly"
+      ],
+      "de": "weithin, vielfach"
+    },
+    "accepted": {
+      "lemma": "accepted",
+      "pos": "adjective",
+      "definition": "generally believed to be true",
+      "synonyms": [
+        "recognized",
+        "established",
+        "acknowledged"
+      ],
+      "de": "anerkannt"
+    },
+    "explanation": {
+      "lemma": "explanation",
+      "pos": "noun",
+      "definition": "a reason or account that makes something clear",
+      "synonyms": [
+        "account",
+        "reason",
+        "interpretation"
+      ],
+      "de": "die Erklärung"
+    },
+    "seems": {
+      "lemma": "seem",
+      "pos": "verb",
+      "definition": "to appear to be",
+      "synonyms": [
+        "appear",
+        "look",
+        "come across as"
+      ],
+      "de": "scheinen"
+    },
+    "conflict": {
+      "lemma": "conflict",
+      "pos": "verb",
+      "definition": "to disagree; to be incompatible",
+      "synonyms": [
+        "clash",
+        "contradict",
+        "disagree"
+      ],
+      "de": "im Widerspruch stehen"
+    },
+    "suggests": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to indicate that something is probably true",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "regulatory": {
+      "lemma": "regulatory",
+      "pos": "adjective",
+      "definition": "relating to rules made by officials",
+      "synonyms": [
+        "governing",
+        "administrative",
+        "supervisory"
+      ],
+      "de": "regulatorisch"
+    },
+    "change": {
+      "lemma": "change",
+      "pos": "noun",
+      "definition": "an alteration",
+      "synonyms": [
+        "alteration",
+        "modification",
+        "revision"
+      ],
+      "de": "die Änderung"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "verb",
+      "definition": "to explain or be the reason for something (account for)",
+      "synonyms": [
+        "explain",
+        "justify",
+        "clarify"
+      ],
+      "de": "erklären (account for)"
+    },
+    "seabird": {
+      "lemma": "seabird",
+      "pos": "noun",
+      "definition": "a bird that lives near and feeds at sea",
+      "synonyms": [
+        "marine bird",
+        "ocean bird"
+      ],
+      "de": "der Seevogel"
+    },
+    "population": {
+      "lemma": "population",
+      "pos": "noun",
+      "definition": "a group of animals or plants of one species living in a particular area",
+      "synonyms": [
+        "group",
+        "community",
+        "stock"
+      ],
+      "de": "die Population, der Bestand"
+    },
+    "explains": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give a reason for something",
+      "synonyms": [
+        "clarify",
+        "account for",
+        "illustrate"
+      ],
+      "de": "erklären"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "verb",
+      "definition": "to fix or decide an amount",
+      "synonyms": [
+        "fix",
+        "determine",
+        "establish"
+      ],
+      "de": "festlegen"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "acted": {
+      "lemma": "act",
+      "pos": "verb",
+      "definition": "to take action",
+      "synonyms": [
+        "moved",
+        "took action",
+        "responded"
+      ],
+      "de": "handeln"
+    },
+    "late": {
+      "lemma": "late",
+      "pos": "adverb",
+      "definition": "after the right time (too late)",
+      "synonyms": [
+        "belatedly",
+        "tardily"
+      ],
+      "de": "zu spät"
+    },
+    "protect": {
+      "lemma": "protect",
+      "pos": "verb",
+      "definition": "to keep safe from harm",
+      "synonyms": [
+        "shield",
+        "guard",
+        "defend"
+      ],
+      "de": "schützen"
+    },
+    "became": {
+      "lemma": "become",
+      "pos": "verb",
+      "definition": "to begin to be",
+      "synonyms": [
+        "grow",
+        "turn",
+        "come to be"
+      ],
+      "de": "werden"
+    },
+    "depletion": {
+      "lemma": "depletion",
+      "pos": "noun",
+      "definition": "a large reduction in number or amount",
+      "synonyms": [
+        "exhaustion",
+        "reduction",
+        "decline"
+      ],
+      "de": "die Erschöpfung, der Rückgang"
+    },
+    "affected": {
+      "lemma": "affect",
+      "pos": "verb",
+      "definition": "to have an effect on",
+      "synonyms": [
+        "hit",
+        "influence",
+        "strike"
+      ],
+      "de": "betreffen, heimsuchen"
+    },
+    "supplies": {
+      "lemma": "supply",
+      "pos": "verb",
+      "definition": "to provide",
+      "synonyms": [
+        "provides",
+        "gives",
+        "furnishes"
+      ],
+      "de": "liefern, bereitstellen"
+    },
+    "context": {
+      "lemma": "context",
+      "pos": "noun",
+      "definition": "the surrounding facts that help explain something",
+      "synonyms": [
+        "background",
+        "circumstances",
+        "setting"
+      ],
+      "de": "der Kontext"
+    },
+    "indicating": {
+      "lemma": "indicate",
+      "pos": "verb",
+      "definition": "to show or suggest",
+      "synonyms": [
+        "show",
+        "suggest",
+        "signal"
+      ],
+      "de": "anzeigen, darauf hindeuten"
+    },
+    "consistent": {
+      "lemma": "consistent",
+      "pos": "adjective",
+      "definition": "in agreement with something",
+      "synonyms": [
+        "compatible",
+        "in keeping",
+        "in line"
+      ],
+      "de": "vereinbar, übereinstimmend"
+    }
+  }
+}

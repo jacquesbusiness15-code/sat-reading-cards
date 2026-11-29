@@ -1,0 +1,814 @@
+{
+  "id": "q-bipolar-sulfate",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "blocks": [
+    {
+      "label": "Text 1",
+      "text": "Ice cores from both Greenland and Antarctica contain a spike of volcanic sulfate dated to the middle of the thirteenth century. Climatologist Rafael Ortiz takes the presence of that spike at both poles as proof that the eruption responsible was tropical: only an eruption near the equator, he reasons, could inject sulfate into the high-altitude winds that carry it toward both hemispheres."
+    },
+    {
+      "label": "Text 2",
+      "text": "A sulfate spike that appears in records from both poles, geochemist Nadia Hollis cautions, does not by itself identify a single source. Two eruptions a few years apart, one in each hemisphere, would leave the same signature, since ice-core dates for that period can be uncertain by several years."
+    }
+  ],
+  "question": "Based on the texts, how would Hollis (Text 2) most likely respond to Ortiz's reasoning (Text 1)?",
+  "choices": {
+    "A": "She would argue that the sulfate in the Greenland and Antarctic cores was deposited at substantially different times.",
+    "B": "Agreeing that the eruption was tropical, she would question whether it released as much sulfate as Ortiz assumes.",
+    "C": "In her view, sulfate from a tropical eruption could not be carried by winds to both polar regions.",
+    "D": "Hollis would contend that the evidence Ortiz cites is also consistent with an explanation his reasoning does not rule out."
+  },
+  "answer": "D",
+  "explanation": "Ortiz treats the spike at both poles as \"proof\" of one tropical eruption. Hollis points out that \"two eruptions a few years apart, one in each hemisphere, would leave the same signature.\" She is not denying his explanation; she is saying the same evidence fits another one, so it cannot prove his.",
+  "why": {
+    "A": "Overstates. Hollis says the dates can be uncertain by several years, so the deposits might differ in time; she does not claim that they did.",
+    "B": "Half right and unsupported. Hollis never grants that the eruption was tropical, and she says nothing about how much sulfate was released.",
+    "C": "Attacks the wrong target. Hollis does not deny that tropical sulfate can reach both poles; she only says that a two-eruption scenario would look the same."
+  },
+  "glossary": {
+    "ice": {
+      "lemma": "ice",
+      "pos": "noun",
+      "definition": "water frozen into a solid",
+      "synonyms": [
+        "frozen water",
+        "frost"
+      ],
+      "de": "das Eis"
+    },
+    "cores": {
+      "lemma": "core",
+      "pos": "noun",
+      "definition": "a long cylinder of material drilled out of ice, rock or sediment",
+      "synonyms": [
+        "sample",
+        "cylinder",
+        "column"
+      ],
+      "de": "der Bohrkern"
+    },
+    "greenland": {
+      "lemma": "Greenland",
+      "pos": "proper noun",
+      "definition": "a large, ice-covered island in the far North Atlantic",
+      "synonyms": [],
+      "de": "Grönland"
+    },
+    "antarctica": {
+      "lemma": "Antarctica",
+      "pos": "proper noun",
+      "definition": "the ice-covered continent around the South Pole",
+      "synonyms": [],
+      "de": "die Antarktis"
+    },
+    "contain": {
+      "lemma": "contain",
+      "pos": "verb",
+      "definition": "to have something inside",
+      "synonyms": [
+        "hold",
+        "include",
+        "carry"
+      ],
+      "de": "enthalten"
+    },
+    "spike": {
+      "lemma": "spike",
+      "pos": "noun",
+      "definition": "a sharp, short rise in a measured amount",
+      "synonyms": [
+        "peak",
+        "surge",
+        "jump"
+      ],
+      "de": "die Spitze, der Ausschlag"
+    },
+    "volcanic": {
+      "lemma": "volcanic",
+      "pos": "adjective",
+      "definition": "produced by a volcano",
+      "synonyms": [
+        "igneous",
+        "eruptive"
+      ],
+      "de": "vulkanisch"
+    },
+    "sulfate": {
+      "lemma": "sulfate",
+      "pos": "noun",
+      "definition": "a chemical compound containing sulfur and oxygen, released by volcanoes",
+      "synonyms": [
+        "sulfur compound",
+        "sulphate"
+      ],
+      "de": "das Sulfat"
+    },
+    "dated": {
+      "lemma": "date",
+      "pos": "verb",
+      "definition": "to work out the time when something happened",
+      "synonyms": [
+        "time",
+        "place in time",
+        "assign to"
+      ],
+      "de": "datieren"
+    },
+    "middle": {
+      "lemma": "middle",
+      "pos": "noun",
+      "definition": "the central point or part of a period",
+      "synonyms": [
+        "center",
+        "midpoint",
+        "midst"
+      ],
+      "de": "die Mitte"
+    },
+    "thirteenth": {
+      "lemma": "thirteenth",
+      "pos": "adjective",
+      "definition": "coming after twelve others in order; here, the 1200s",
+      "synonyms": [
+        "13th",
+        "one after the twelfth"
+      ],
+      "de": "dreizehnte"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "hundred-year period"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "climatologist": {
+      "lemma": "climatologist",
+      "pos": "noun",
+      "definition": "a scientist who studies climate",
+      "synonyms": [
+        "climate scientist",
+        "meteorologist"
+      ],
+      "de": "der Klimatologe, die Klimatologin"
+    },
+    "rafael": {
+      "lemma": "Rafael",
+      "pos": "proper noun",
+      "definition": "first name of Rafael Ortiz, a scientist in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Wissenschaftlers"
+    },
+    "ortiz": {
+      "lemma": "Ortiz",
+      "pos": "proper noun",
+      "definition": "surname of Rafael Ortiz, a scientist in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Wissenschaftlers"
+    },
+    "takes": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to regard or interpret something in a certain way; \"take as\" means treat as",
+      "synonyms": [
+        "regard",
+        "interpret",
+        "treat"
+      ],
+      "de": "auffassen, ansehen"
+    },
+    "presence": {
+      "lemma": "presence",
+      "pos": "noun",
+      "definition": "the fact of being in a particular place",
+      "synonyms": [
+        "existence",
+        "occurrence",
+        "appearance"
+      ],
+      "de": "das Vorhandensein"
+    },
+    "poles": {
+      "lemma": "pole",
+      "pos": "noun",
+      "definition": "either of the two points at the very top and bottom of Earth",
+      "synonyms": [
+        "North Pole",
+        "South Pole",
+        "polar region"
+      ],
+      "de": "der Pol"
+    },
+    "proof": {
+      "lemma": "proof",
+      "pos": "noun",
+      "definition": "evidence that shows for certain that something is true",
+      "synonyms": [
+        "confirmation",
+        "demonstration",
+        "verification"
+      ],
+      "de": "der Beweis"
+    },
+    "eruption": {
+      "lemma": "eruption",
+      "pos": "noun",
+      "definition": "an event in which a volcano throws out lava, ash and gas",
+      "synonyms": [
+        "outburst",
+        "explosion",
+        "blast"
+      ],
+      "de": "der Ausbruch"
+    },
+    "responsible": {
+      "lemma": "responsible",
+      "pos": "adjective",
+      "definition": "being the cause of something",
+      "synonyms": [
+        "accountable",
+        "causing",
+        "behind"
+      ],
+      "de": "verantwortlich, ursächlich"
+    },
+    "tropical": {
+      "lemma": "tropical",
+      "pos": "adjective",
+      "definition": "from or in the hot regions near the equator",
+      "synonyms": [
+        "equatorial",
+        "torrid"
+      ],
+      "de": "tropisch"
+    },
+    "equator": {
+      "lemma": "equator",
+      "pos": "noun",
+      "definition": "the imaginary line around the middle of Earth, halfway between the poles",
+      "synonyms": [
+        "equatorial line",
+        "midline"
+      ],
+      "de": "der Äquator"
+    },
+    "reasons": {
+      "lemma": "reason",
+      "pos": "verb",
+      "definition": "to think logically and come to a conclusion",
+      "synonyms": [
+        "argue",
+        "infer",
+        "conclude"
+      ],
+      "de": "folgern, argumentieren"
+    },
+    "inject": {
+      "lemma": "inject",
+      "pos": "verb",
+      "definition": "to force something into something else",
+      "synonyms": [
+        "introduce",
+        "insert",
+        "pump"
+      ],
+      "de": "einbringen, injizieren"
+    },
+    "high-altitude": {
+      "lemma": "high-altitude",
+      "pos": "adjective",
+      "definition": "located high above Earth's surface",
+      "synonyms": [
+        "upper-atmosphere",
+        "lofty",
+        "elevated"
+      ],
+      "de": "Höhen-, in großer Höhe"
+    },
+    "winds": {
+      "lemma": "wind",
+      "pos": "noun",
+      "definition": "moving air",
+      "synonyms": [
+        "air currents",
+        "breezes",
+        "gusts"
+      ],
+      "de": "der Wind"
+    },
+    "carry": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to move something from one place to another",
+      "synonyms": [
+        "transport",
+        "convey",
+        "bear"
+      ],
+      "de": "tragen, transportieren"
+    },
+    "hemispheres": {
+      "lemma": "hemisphere",
+      "pos": "noun",
+      "definition": "one half of Earth, north or south of the equator",
+      "synonyms": [
+        "half",
+        "half of the globe"
+      ],
+      "de": "die Hemisphäre, die Erdhalbkugel"
+    },
+    "appears": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to be present or found somewhere",
+      "synonyms": [
+        "occur",
+        "show up",
+        "be found"
+      ],
+      "de": "erscheinen, vorkommen"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "a set of preserved layers or data that tells us about the past",
+      "synonyms": [
+        "archive",
+        "account",
+        "register"
+      ],
+      "de": "die Aufzeichnung, das Archiv"
+    },
+    "geochemist": {
+      "lemma": "geochemist",
+      "pos": "noun",
+      "definition": "a scientist who studies the chemistry of rocks, water and the earth",
+      "synonyms": [
+        "earth chemist",
+        "geoscientist"
+      ],
+      "de": "der Geochemiker, die Geochemikerin"
+    },
+    "nadia": {
+      "lemma": "Nadia",
+      "pos": "proper noun",
+      "definition": "first name of Nadia Hollis, a scientist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Wissenschaftlerin"
+    },
+    "hollis": {
+      "lemma": "Hollis",
+      "pos": "proper noun",
+      "definition": "surname of Nadia Hollis, a scientist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Wissenschaftlerin"
+    },
+    "cautions": {
+      "lemma": "caution",
+      "pos": "verb",
+      "definition": "to warn someone that something may be wrong or risky",
+      "synonyms": [
+        "warn",
+        "advise",
+        "point out"
+      ],
+      "de": "warnen, zu bedenken geben"
+    },
+    "identify": {
+      "lemma": "identify",
+      "pos": "verb",
+      "definition": "to establish who or what something is",
+      "synonyms": [
+        "pinpoint",
+        "determine",
+        "recognize"
+      ],
+      "de": "identifizieren, bestimmen"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "definition": "just one",
+      "synonyms": [
+        "sole",
+        "lone",
+        "individual"
+      ],
+      "de": "einzeln, einzig"
+    },
+    "source": {
+      "lemma": "source",
+      "pos": "noun",
+      "definition": "the place or thing something comes from",
+      "synonyms": [
+        "origin",
+        "cause",
+        "root"
+      ],
+      "de": "die Quelle, der Ursprung"
+    },
+    "eruptions": {
+      "lemma": "eruption",
+      "pos": "noun",
+      "definition": "an event in which a volcano throws out lava, ash and gas",
+      "synonyms": [
+        "outburst",
+        "explosion",
+        "blast"
+      ],
+      "de": "der Ausbruch"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "apart": {
+      "lemma": "apart",
+      "pos": "adverb",
+      "definition": "separated by a certain distance or time",
+      "synonyms": [
+        "away",
+        "separated",
+        "distant"
+      ],
+      "de": "auseinander, voneinander entfernt"
+    },
+    "hemisphere": {
+      "lemma": "hemisphere",
+      "pos": "noun",
+      "definition": "one half of Earth, north or south of the equator",
+      "synonyms": [
+        "half",
+        "half of the globe"
+      ],
+      "de": "die Hemisphäre, die Erdhalbkugel"
+    },
+    "leave": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to cause something to remain behind",
+      "synonyms": [
+        "produce",
+        "deposit",
+        "create"
+      ],
+      "de": "hinterlassen"
+    },
+    "signature": {
+      "lemma": "signature",
+      "pos": "noun",
+      "definition": "a distinctive pattern that identifies something",
+      "synonyms": [
+        "mark",
+        "trace",
+        "fingerprint"
+      ],
+      "de": "die Signatur, das Kennzeichen"
+    },
+    "ice-core": {
+      "lemma": "ice-core",
+      "pos": "adjective",
+      "definition": "relating to cylinders of ice drilled out of glaciers",
+      "synonyms": [
+        "ice-sample",
+        "drilled-ice"
+      ],
+      "de": "Eisbohrkern-"
+    },
+    "dates": {
+      "lemma": "date",
+      "pos": "noun",
+      "definition": "the time when something happened",
+      "synonyms": [
+        "time",
+        "timing",
+        "point in time"
+      ],
+      "de": "das Datum"
+    },
+    "period": {
+      "lemma": "period",
+      "pos": "noun",
+      "definition": "a particular length of time in history",
+      "synonyms": [
+        "era",
+        "age",
+        "time"
+      ],
+      "de": "die Periode, der Zeitraum"
+    },
+    "uncertain": {
+      "lemma": "uncertain",
+      "pos": "adjective",
+      "definition": "not known exactly",
+      "synonyms": [
+        "unclear",
+        "imprecise",
+        "doubtful"
+      ],
+      "de": "unsicher, ungewiss"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not a lot",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere"
+    },
+    "based": {
+      "lemma": "base",
+      "pos": "verb",
+      "definition": "used in \"based on\": using something as the reason or starting point",
+      "synonyms": [
+        "ground",
+        "found",
+        "rest"
+      ],
+      "de": "beruhen, basieren"
+    },
+    "texts": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a written passage",
+      "synonyms": [
+        "passage",
+        "writing"
+      ],
+      "de": "der Text"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing"
+      ],
+      "de": "der Text"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "respond": {
+      "lemma": "respond",
+      "pos": "verb",
+      "definition": "to react or reply to something",
+      "synonyms": [
+        "reply",
+        "react",
+        "answer"
+      ],
+      "de": "antworten, reagieren"
+    },
+    "reasoning": {
+      "lemma": "reasoning",
+      "pos": "noun",
+      "definition": "the process of thinking and drawing conclusions",
+      "synonyms": [
+        "logic",
+        "argument",
+        "thinking"
+      ],
+      "de": "die Argumentation, die Schlussfolgerung"
+    },
+    "argue": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "contend",
+        "maintain",
+        "claim"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "antarctic": {
+      "lemma": "Antarctic",
+      "pos": "adjective",
+      "definition": "relating to Antarctica, the region around the South Pole",
+      "synonyms": [
+        "south polar",
+        "far southern"
+      ],
+      "de": "antarktisch"
+    },
+    "deposited": {
+      "lemma": "deposit",
+      "pos": "verb",
+      "definition": "to leave a layer of something on a surface",
+      "synonyms": [
+        "lay down",
+        "settle",
+        "leave"
+      ],
+      "de": "ablagern"
+    },
+    "substantially": {
+      "lemma": "substantially",
+      "pos": "adverb",
+      "definition": "by a large amount",
+      "synonyms": [
+        "considerably",
+        "significantly",
+        "markedly"
+      ],
+      "de": "wesentlich, erheblich"
+    },
+    "different": {
+      "lemma": "different",
+      "pos": "adjective",
+      "definition": "not the same",
+      "synonyms": [
+        "distinct",
+        "separate",
+        "unlike"
+      ],
+      "de": "unterschiedlich, verschieden"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "a particular moment or point in time",
+      "synonyms": [
+        "moment",
+        "point",
+        "occasion"
+      ],
+      "de": "der Zeitpunkt"
+    },
+    "agreeing": {
+      "lemma": "agree",
+      "pos": "verb",
+      "definition": "to have the same opinion as someone",
+      "synonyms": [
+        "concur",
+        "accept",
+        "grant"
+      ],
+      "de": "zustimmen"
+    },
+    "question": {
+      "lemma": "question",
+      "pos": "verb",
+      "definition": "to express doubt about something",
+      "synonyms": [
+        "doubt",
+        "challenge",
+        "dispute"
+      ],
+      "de": "in Frage stellen, bezweifeln"
+    },
+    "released": {
+      "lemma": "release",
+      "pos": "verb",
+      "definition": "to let a substance escape into the air or surroundings",
+      "synonyms": [
+        "emit",
+        "discharge",
+        "give off"
+      ],
+      "de": "freisetzen"
+    },
+    "assumes": {
+      "lemma": "assume",
+      "pos": "verb",
+      "definition": "to believe something is true without proof",
+      "synonyms": [
+        "suppose",
+        "presume",
+        "take for granted"
+      ],
+      "de": "annehmen, voraussetzen"
+    },
+    "view": {
+      "lemma": "view",
+      "pos": "noun",
+      "definition": "an opinion or way of thinking about something",
+      "synonyms": [
+        "opinion",
+        "judgment",
+        "position"
+      ],
+      "de": "die Ansicht"
+    },
+    "carried": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to move something from one place to another",
+      "synonyms": [
+        "transport",
+        "convey",
+        "bear"
+      ],
+      "de": "tragen, transportieren"
+    },
+    "polar": {
+      "lemma": "polar",
+      "pos": "adjective",
+      "definition": "relating to the areas around the North or South Pole",
+      "synonyms": [
+        "arctic",
+        "antarctic"
+      ],
+      "de": "polar, Polar-"
+    },
+    "regions": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "an area of the world",
+      "synonyms": [
+        "area",
+        "zone",
+        "territory"
+      ],
+      "de": "die Region, das Gebiet"
+    },
+    "contend": {
+      "lemma": "contend",
+      "pos": "verb",
+      "definition": "to argue that something is true",
+      "synonyms": [
+        "maintain",
+        "argue",
+        "assert"
+      ],
+      "de": "behaupten, argumentieren"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show whether something is true",
+      "synonyms": [
+        "proof",
+        "data",
+        "facts"
+      ],
+      "de": "die Belege, das Beweismaterial, die Evidenz"
+    },
+    "cites": {
+      "lemma": "cite",
+      "pos": "verb",
+      "definition": "to mention something as evidence or support",
+      "synonyms": [
+        "quote",
+        "refer to",
+        "mention"
+      ],
+      "de": "anführen, zitieren"
+    },
+    "consistent": {
+      "lemma": "consistent",
+      "pos": "adjective",
+      "definition": "in agreement with something",
+      "synonyms": [
+        "compatible",
+        "in keeping",
+        "in line"
+      ],
+      "de": "vereinbar, übereinstimmend"
+    },
+    "explanation": {
+      "lemma": "explanation",
+      "pos": "noun",
+      "definition": "a reason or account that makes clear why something happens",
+      "synonyms": [
+        "account",
+        "interpretation",
+        "theory"
+      ],
+      "de": "die Erklärung"
+    },
+    "rule": {
+      "lemma": "rule",
+      "pos": "verb",
+      "definition": "\"rule out\": to show that something is not possible",
+      "synonyms": [
+        "exclude",
+        "eliminate",
+        "dismiss"
+      ],
+      "de": "ausschließen"
+    }
+  }
+}

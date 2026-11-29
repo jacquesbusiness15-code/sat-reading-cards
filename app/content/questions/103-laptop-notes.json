@@ -1,0 +1,994 @@
+{
+  "id": "q-laptop-notes",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "blocks": [
+    {
+      "label": "Text 1",
+      "text": "Students who take lecture notes by hand often score higher on conceptual questions than students who type their notes on laptops. Education researcher Paulo Brandt, who documented such a gap among university students in a 2017 study, attributes it to speed: because handwriting is slow, he argues, students must decide what matters and restate it in their own words, whereas fast typists tend to transcribe lectures word for word."
+    },
+    {
+      "label": "Text 2",
+      "text": "In Brandt's study, laptop users could connect to the internet during lectures, and their browsing records show that many spent part of each session on unrelated websites. When education researcher Mi-rae Seo repeated the study with the laptops' wireless connections disabled, the laptop group still recorded lectures more nearly word for word than the handwriting group did, but the difference in conceptual scores largely disappeared."
+    }
+  ],
+  "question": "Based on the texts, how would Seo (Text 2) most likely respond to Brandt's explanation (Text 1)?",
+  "choices": {
+    "A": "She would argue that the gap Brandt documented may owe more to distraction during lectures than to the way students recorded their notes.",
+    "B": "She would dispute Brandt's claim that students using laptops tend to record lectures more nearly word for word than students writing by hand do.",
+    "C": "She would contend that taking notes by hand offers no advantage for any kind of learning that students do in university courses.",
+    "D": "She would agree with Brandt, noting that restating lecture content in one's own words is known to improve conceptual understanding."
+  },
+  "answer": "A",
+  "explanation": "Brandt credits the gap to how notes are taken (word-for-word typing versus restating by hand). Seo kept that difference in place (her laptop group \"still recorded lectures more nearly word for word\") but removed internet access, and the score gap \"largely disappeared\". That points to the browsing on unrelated websites, not note-taking style, as the likelier cause. \"May owe more to\" stays as cautious as the evidence.",
+  "why": {
+    "B": "Contradicted. Seo's own study confirms that laptop users still took notes more nearly word for word; what she challenges is whether that explains the score gap.",
+    "C": "Overgeneralizes. Seo's study concerns conceptual scores in one setting; it says nothing about every kind of learning.",
+    "D": "Half right and true in the world, perhaps, but Seo's result undercuts Brandt: the gap vanished even though the laptop group still did not restate in their own words."
+  },
+  "glossary": {
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "texts": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language; 'word for word' = exactly as said",
+      "synonyms": [
+        "term",
+        "expression",
+        "vocable"
+      ],
+      "de": "das Wort (Wort für Wort)"
+    },
+    "based": {
+      "lemma": "base",
+      "pos": "verb",
+      "definition": "to use something as the source for a judgment (based on)",
+      "synonyms": [
+        "ground",
+        "found",
+        "rest"
+      ],
+      "de": "basieren, stützen (auf)"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "respond": {
+      "lemma": "respond",
+      "pos": "verb",
+      "definition": "to answer or react to something",
+      "synonyms": [
+        "reply",
+        "react",
+        "answer"
+      ],
+      "de": "antworten, reagieren"
+    },
+    "explanation": {
+      "lemma": "explanation",
+      "pos": "noun",
+      "definition": "a reason given for why something happens",
+      "synonyms": [
+        "account",
+        "reason",
+        "interpretation"
+      ],
+      "de": "die Erklärung"
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to write something down so it is kept",
+      "synonyms": [
+        "note",
+        "document",
+        "log"
+      ],
+      "de": "aufzeichnen, festhalten"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "contend",
+        "claim",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "part": {
+      "lemma": "part",
+      "pos": "noun",
+      "definition": "a portion of something; a role",
+      "synonyms": [
+        "portion",
+        "share",
+        "role"
+      ],
+      "de": "der Teil, die Rolle"
+    },
+    "claim": {
+      "lemma": "claim",
+      "pos": "noun",
+      "definition": "a statement that something is true",
+      "synonyms": [
+        "assertion",
+        "contention",
+        "statement"
+      ],
+      "de": "die Behauptung"
+    },
+    "students": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner",
+        "undergraduate"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "'take notes' = write down what one hears",
+      "synonyms": [
+        "write",
+        "jot down",
+        "make"
+      ],
+      "de": "(Notizen) machen"
+    },
+    "lecture": {
+      "lemma": "lecture",
+      "pos": "noun",
+      "definition": "a talk given to teach students",
+      "synonyms": [
+        "talk",
+        "address",
+        "lesson"
+      ],
+      "de": "die Vorlesung"
+    },
+    "lectures": {
+      "lemma": "lecture",
+      "pos": "noun",
+      "definition": "a talk given to teach students",
+      "synonyms": [
+        "talk",
+        "address",
+        "lesson"
+      ],
+      "de": "die Vorlesung"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short written record of something heard or read",
+      "synonyms": [
+        "jotting",
+        "record",
+        "memo"
+      ],
+      "de": "die Notiz"
+    },
+    "hand": {
+      "lemma": "hand",
+      "pos": "noun",
+      "definition": "'by hand' = with a pen or pencil, not a machine",
+      "synonyms": [
+        "manually",
+        "handwritten",
+        "with a pen"
+      ],
+      "de": "die Hand (von Hand)"
+    },
+    "score": {
+      "lemma": "score",
+      "pos": "verb",
+      "definition": "to get a particular result on a test",
+      "synonyms": [
+        "get",
+        "achieve",
+        "earn"
+      ],
+      "de": "(Punkte) erzielen, abschneiden"
+    },
+    "higher": {
+      "lemma": "high",
+      "pos": "adverb",
+      "definition": "at a greater level (higher = at a greater level than others)",
+      "synonyms": [
+        "better",
+        "above",
+        "greater"
+      ],
+      "de": "höher"
+    },
+    "conceptual": {
+      "lemma": "conceptual",
+      "pos": "adjective",
+      "definition": "about understanding ideas, not just remembering facts",
+      "synonyms": [
+        "theoretical",
+        "abstract",
+        "idea-based"
+      ],
+      "de": "konzeptionell, begrifflich"
+    },
+    "questions": {
+      "lemma": "question",
+      "pos": "noun",
+      "definition": "a sentence or task on a test that asks for an answer",
+      "synonyms": [
+        "item",
+        "query",
+        "problem"
+      ],
+      "de": "die Frage"
+    },
+    "type": {
+      "lemma": "type",
+      "pos": "verb",
+      "definition": "to write using a keyboard",
+      "synonyms": [
+        "key in",
+        "keyboard",
+        "enter"
+      ],
+      "de": "tippen"
+    },
+    "laptops": {
+      "lemma": "laptop",
+      "pos": "noun",
+      "definition": "a small portable computer",
+      "synonyms": [
+        "notebook computer",
+        "portable computer",
+        "notebook"
+      ],
+      "de": "der Laptop"
+    },
+    "laptop": {
+      "lemma": "laptop",
+      "pos": "noun",
+      "definition": "a small portable computer",
+      "synonyms": [
+        "notebook computer",
+        "portable computer",
+        "notebook"
+      ],
+      "de": "der Laptop"
+    },
+    "education": {
+      "lemma": "education",
+      "pos": "noun",
+      "definition": "the process of teaching and learning; its study",
+      "synonyms": [
+        "teaching",
+        "schooling",
+        "pedagogy"
+      ],
+      "de": "die Bildung, die Erziehungswissenschaft"
+    },
+    "researcher": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies a subject in detail",
+      "synonyms": [
+        "scholar",
+        "investigator",
+        "scientist"
+      ],
+      "de": "der Forscher, die Forscherin"
+    },
+    "paulo": {
+      "lemma": "Paulo",
+      "pos": "proper noun",
+      "definition": "first name of Paulo Brandt, an education researcher mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Bildungsforschers"
+    },
+    "brandt": {
+      "lemma": "Brandt",
+      "pos": "proper noun",
+      "definition": "surname of Paulo Brandt, an education researcher mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Bildungsforschers"
+    },
+    "documented": {
+      "lemma": "document",
+      "pos": "verb",
+      "definition": "to record and show with evidence",
+      "synonyms": [
+        "record",
+        "establish",
+        "report"
+      ],
+      "de": "dokumentieren, belegen"
+    },
+    "gap": {
+      "lemma": "gap",
+      "pos": "noun",
+      "definition": "a difference between two groups or amounts",
+      "synonyms": [
+        "difference",
+        "disparity",
+        "divide"
+      ],
+      "de": "die Lücke, der Abstand"
+    },
+    "university": {
+      "lemma": "university",
+      "pos": "noun",
+      "definition": "a place of higher education where degrees are earned",
+      "synonyms": [
+        "college",
+        "academy",
+        "institute"
+      ],
+      "de": "die Universität"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a piece of research on a subject",
+      "synonyms": [
+        "research",
+        "investigation",
+        "experiment"
+      ],
+      "de": "die Studie"
+    },
+    "attributes": {
+      "lemma": "attribute",
+      "pos": "verb",
+      "definition": "to say that something is caused by a particular thing (attribute X to Y)",
+      "synonyms": [
+        "ascribe",
+        "credit",
+        "assign"
+      ],
+      "de": "zuschreiben"
+    },
+    "speed": {
+      "lemma": "speed",
+      "pos": "noun",
+      "definition": "how fast something happens",
+      "synonyms": [
+        "pace",
+        "rate",
+        "quickness"
+      ],
+      "de": "die Geschwindigkeit"
+    },
+    "handwriting": {
+      "lemma": "handwriting",
+      "pos": "noun",
+      "definition": "writing done with a pen or pencil",
+      "synonyms": [
+        "penmanship",
+        "script",
+        "longhand"
+      ],
+      "de": "die Handschrift, das Schreiben von Hand"
+    },
+    "slow": {
+      "lemma": "slow",
+      "pos": "adjective",
+      "definition": "taking a long time",
+      "synonyms": [
+        "unhurried",
+        "sluggish",
+        "leisurely"
+      ],
+      "de": "langsam"
+    },
+    "decide": {
+      "lemma": "decide",
+      "pos": "verb",
+      "definition": "to choose after thinking",
+      "synonyms": [
+        "determine",
+        "judge",
+        "choose"
+      ],
+      "de": "entscheiden"
+    },
+    "matters": {
+      "lemma": "matter",
+      "pos": "verb",
+      "definition": "to be important",
+      "synonyms": [
+        "count",
+        "be important",
+        "signify"
+      ],
+      "de": "wichtig sein, zählen"
+    },
+    "restate": {
+      "lemma": "restate",
+      "pos": "verb",
+      "definition": "to say something again in a different way",
+      "synonyms": [
+        "rephrase",
+        "paraphrase",
+        "reword"
+      ],
+      "de": "umformulieren, neu formulieren"
+    },
+    "words": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language; 'in their own words' = in their own way of saying it; 'word for word' = exactly as said",
+      "synonyms": [
+        "terms",
+        "language",
+        "phrasing"
+      ],
+      "de": "das Wort (in eigenen Worten; Wort für Wort)"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand",
+      "synonyms": [
+        "while",
+        "but",
+        "in contrast"
+      ],
+      "de": "wohingegen, während"
+    },
+    "fast": {
+      "lemma": "fast",
+      "pos": "adjective",
+      "definition": "able to work quickly",
+      "synonyms": [
+        "quick",
+        "rapid",
+        "speedy"
+      ],
+      "de": "schnell"
+    },
+    "typists": {
+      "lemma": "typist",
+      "pos": "noun",
+      "definition": "a person who types on a keyboard",
+      "synonyms": [
+        "keyboarder",
+        "typer",
+        "transcriber"
+      ],
+      "de": "der Schreiber (an der Tastatur), die Schreibkraft"
+    },
+    "tend": {
+      "lemma": "tend",
+      "pos": "verb",
+      "definition": "to usually do something",
+      "synonyms": [
+        "be inclined",
+        "be apt",
+        "be prone"
+      ],
+      "de": "dazu neigen"
+    },
+    "transcribe": {
+      "lemma": "transcribe",
+      "pos": "verb",
+      "definition": "to write down exactly what is said",
+      "synonyms": [
+        "copy down",
+        "write out",
+        "record"
+      ],
+      "de": "mitschreiben, transkribieren"
+    },
+    "users": {
+      "lemma": "user",
+      "pos": "noun",
+      "definition": "a person who uses a tool or device",
+      "synonyms": [
+        "operator",
+        "consumer",
+        "owner"
+      ],
+      "de": "der Nutzer, die Nutzerin"
+    },
+    "connect": {
+      "lemma": "connect",
+      "pos": "verb",
+      "definition": "to link a device to a network",
+      "synonyms": [
+        "link",
+        "log on",
+        "hook up"
+      ],
+      "de": "sich verbinden"
+    },
+    "internet": {
+      "lemma": "internet",
+      "pos": "noun",
+      "definition": "the worldwide computer network",
+      "synonyms": [
+        "web",
+        "net",
+        "online network"
+      ],
+      "de": "das Internet"
+    },
+    "browsing": {
+      "lemma": "browsing",
+      "pos": "noun",
+      "definition": "looking at websites on the internet",
+      "synonyms": [
+        "surfing",
+        "web use",
+        "navigation"
+      ],
+      "de": "das Surfen (im Internet)"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "information stored about what happened",
+      "synonyms": [
+        "log",
+        "history",
+        "account"
+      ],
+      "de": "die Aufzeichnung, das Protokoll"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to make clear; prove",
+      "synonyms": [
+        "reveal",
+        "indicate",
+        "demonstrate"
+      ],
+      "de": "zeigen"
+    },
+    "spent": {
+      "lemma": "spend",
+      "pos": "verb",
+      "definition": "to pass time doing something",
+      "synonyms": [
+        "pass",
+        "use",
+        "devote"
+      ],
+      "de": "verbringen"
+    },
+    "session": {
+      "lemma": "session",
+      "pos": "noun",
+      "definition": "a period of time given to an activity, such as one class meeting",
+      "synonyms": [
+        "meeting",
+        "period",
+        "class"
+      ],
+      "de": "die Sitzung"
+    },
+    "unrelated": {
+      "lemma": "unrelated",
+      "pos": "adjective",
+      "definition": "having no connection",
+      "synonyms": [
+        "unconnected",
+        "irrelevant",
+        "separate"
+      ],
+      "de": "ohne Zusammenhang"
+    },
+    "websites": {
+      "lemma": "website",
+      "pos": "noun",
+      "definition": "a set of pages on the internet",
+      "synonyms": [
+        "site",
+        "web page",
+        "online page"
+      ],
+      "de": "die Website"
+    },
+    "mi-rae": {
+      "lemma": "Mi-rae",
+      "pos": "proper noun",
+      "definition": "first name of Mi-rae Seo, an education researcher mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Bildungsforscherin"
+    },
+    "seo": {
+      "lemma": "Seo",
+      "pos": "proper noun",
+      "definition": "surname of Mi-rae Seo, an education researcher mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Bildungsforscherin"
+    },
+    "repeated": {
+      "lemma": "repeat",
+      "pos": "verb",
+      "definition": "to do something again",
+      "synonyms": [
+        "redo",
+        "replicate",
+        "reproduce"
+      ],
+      "de": "wiederholen"
+    },
+    "wireless": {
+      "lemma": "wireless",
+      "pos": "adjective",
+      "definition": "working by radio signals without cables",
+      "synonyms": [
+        "Wi-Fi",
+        "cordless",
+        "radio"
+      ],
+      "de": "drahtlos, WLAN-"
+    },
+    "connections": {
+      "lemma": "connection",
+      "pos": "noun",
+      "definition": "a link to a network",
+      "synonyms": [
+        "link",
+        "access",
+        "hookup"
+      ],
+      "de": "die Verbindung"
+    },
+    "disabled": {
+      "lemma": "disable",
+      "pos": "verb",
+      "definition": "to switch off so it does not work",
+      "synonyms": [
+        "switch off",
+        "deactivate",
+        "turn off"
+      ],
+      "de": "deaktivieren, abschalten"
+    },
+    "group": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of people treated together in a study",
+      "synonyms": [
+        "set",
+        "cohort",
+        "sample"
+      ],
+      "de": "die Gruppe"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost; 'more nearly' = closer to",
+      "synonyms": [
+        "almost",
+        "closely",
+        "approximately"
+      ],
+      "de": "beinahe, nahezu"
+    },
+    "difference": {
+      "lemma": "difference",
+      "pos": "noun",
+      "definition": "the amount by which two things are not the same",
+      "synonyms": [
+        "gap",
+        "disparity",
+        "contrast"
+      ],
+      "de": "der Unterschied"
+    },
+    "scores": {
+      "lemma": "score",
+      "pos": "noun",
+      "definition": "the number of points or the mark earned on a test",
+      "synonyms": [
+        "mark",
+        "grade",
+        "result"
+      ],
+      "de": "die Punktzahl, die Note"
+    },
+    "largely": {
+      "lemma": "largely",
+      "pos": "adverb",
+      "definition": "mostly; to a great extent",
+      "synonyms": [
+        "mostly",
+        "mainly",
+        "for the most part"
+      ],
+      "de": "weitgehend, größtenteils"
+    },
+    "disappeared": {
+      "lemma": "disappear",
+      "pos": "verb",
+      "definition": "to stop existing or being seen",
+      "synonyms": [
+        "vanish",
+        "fade away",
+        "go away"
+      ],
+      "de": "verschwinden"
+    },
+    "argue": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "contend",
+        "claim",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "owe": {
+      "lemma": "owe",
+      "pos": "verb",
+      "definition": "to be caused by ('owe X to Y' = X results from Y)",
+      "synonyms": [
+        "result from",
+        "stem from",
+        "be due to"
+      ],
+      "de": "verdanken, zurückzuführen sein auf"
+    },
+    "distraction": {
+      "lemma": "distraction",
+      "pos": "noun",
+      "definition": "something that takes attention away from what one should be doing",
+      "synonyms": [
+        "diversion",
+        "interruption",
+        "inattention"
+      ],
+      "de": "die Ablenkung"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "a method or manner of doing something",
+      "synonyms": [
+        "manner",
+        "method",
+        "means"
+      ],
+      "de": "die Art, die Weise"
+    },
+    "dispute": {
+      "lemma": "dispute",
+      "pos": "verb",
+      "definition": "to argue that something is not true",
+      "synonyms": [
+        "contest",
+        "challenge",
+        "deny"
+      ],
+      "de": "bestreiten, anfechten"
+    },
+    "using": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to work with a tool or device",
+      "synonyms": [
+        "employ",
+        "operate",
+        "work with"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "record": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to write down so it is kept",
+      "synonyms": [
+        "note",
+        "write down",
+        "log"
+      ],
+      "de": "aufzeichnen, festhalten"
+    },
+    "writing": {
+      "lemma": "write",
+      "pos": "verb",
+      "definition": "to put words on paper or screen",
+      "synonyms": [
+        "pen",
+        "compose",
+        "set down"
+      ],
+      "de": "schreiben"
+    },
+    "contend": {
+      "lemma": "contend",
+      "pos": "verb",
+      "definition": "to state firmly as an argument",
+      "synonyms": [
+        "argue",
+        "maintain",
+        "assert"
+      ],
+      "de": "behaupten, geltend machen"
+    },
+    "taking": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "'take notes' = write down what one hears",
+      "synonyms": [
+        "write",
+        "jot down",
+        "make"
+      ],
+      "de": "(Notizen) machen"
+    },
+    "offers": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to provide or give",
+      "synonyms": [
+        "provide",
+        "give",
+        "furnish"
+      ],
+      "de": "bieten"
+    },
+    "advantage": {
+      "lemma": "advantage",
+      "pos": "noun",
+      "definition": "something that puts one in a better position",
+      "synonyms": [
+        "benefit",
+        "edge",
+        "plus"
+      ],
+      "de": "der Vorteil"
+    },
+    "kind": {
+      "lemma": "kind",
+      "pos": "noun",
+      "definition": "a type or sort",
+      "synonyms": [
+        "type",
+        "sort",
+        "variety"
+      ],
+      "de": "die Art"
+    },
+    "learning": {
+      "lemma": "learning",
+      "pos": "noun",
+      "definition": "the gaining of knowledge or skill",
+      "synonyms": [
+        "study",
+        "education",
+        "acquisition"
+      ],
+      "de": "das Lernen"
+    },
+    "courses": {
+      "lemma": "course",
+      "pos": "noun",
+      "definition": "a series of classes in a subject",
+      "synonyms": [
+        "class",
+        "program",
+        "module"
+      ],
+      "de": "der Kurs, die Lehrveranstaltung"
+    },
+    "agree": {
+      "lemma": "agree",
+      "pos": "verb",
+      "definition": "to have the same opinion",
+      "synonyms": [
+        "concur",
+        "side with",
+        "accept"
+      ],
+      "de": "zustimmen"
+    },
+    "noting": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to mention or point out",
+      "synonyms": [
+        "mention",
+        "observe",
+        "point out"
+      ],
+      "de": "anmerken, darauf hinweisen"
+    },
+    "restating": {
+      "lemma": "restate",
+      "pos": "verb",
+      "definition": "to say something again in a different way",
+      "synonyms": [
+        "rephrasing",
+        "paraphrasing",
+        "rewording"
+      ],
+      "de": "umformulieren"
+    },
+    "content": {
+      "lemma": "content",
+      "pos": "noun",
+      "definition": "the information or ideas in something",
+      "synonyms": [
+        "material",
+        "substance",
+        "subject matter"
+      ],
+      "de": "der Inhalt"
+    },
+    "known": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "to be generally understood or recognized",
+      "synonyms": [
+        "recognized",
+        "established",
+        "acknowledged"
+      ],
+      "de": "bekannt sein"
+    },
+    "improve": {
+      "lemma": "improve",
+      "pos": "verb",
+      "definition": "to make or become better",
+      "synonyms": [
+        "enhance",
+        "boost",
+        "strengthen"
+      ],
+      "de": "verbessern"
+    },
+    "understanding": {
+      "lemma": "understanding",
+      "pos": "noun",
+      "definition": "knowing how or why something works",
+      "synonyms": [
+        "comprehension",
+        "grasp",
+        "insight"
+      ],
+      "de": "das Verständnis"
+    }
+  }
+}

@@ -1,0 +1,909 @@
+{
+  "id": "q-amphora-wrecks",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Because the number of dated Mediterranean shipwrecks rises steeply between 200 BCE and 1 CE and falls in the centuries afterward, historians have often used wreck counts as a measure of the volume of Roman seaborne trade. Maritime archaeologist Livia Costa points out, however, that most ancient wrecks are located by divers who spot mounds of clay amphoras, the storage jars that survive for millennia on the seabed. Written sources indicate that during the first centuries CE, merchants increasingly shipped wine and olive oil in wooden barrels, which rot away and leave little trace. Costa's observation implies that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "Roman seaborne trade probably reached its peak in the third century CE rather than in the period around 1 CE.",
+    "B": "wreck counts may be a reliable measure of Roman trade before 1 CE but provide no useful evidence about trade after it.",
+    "C": "the decline in wreck counts after 1 CE could partly reflect a change in how cargoes were packed, not only a fall in trade.",
+    "D": "merchants likely switched from amphoras to wooden barrels because ships carrying barrels were less likely to sink."
+  },
+  "answer": "C",
+  "explanation": "Wrecks are found mainly through their amphoras. If merchants increasingly used barrels after 1 CE, ships of that period would be harder to find even if just as many sailed and sank, so the drop in wreck counts could partly be an artifact of packing. C keeps \"partly\" and \"not only.\"",
+  "why": {
+    "A": "Unsupported specific. Costa shows the wreck counts may understate later trade, but nothing in the text dates a peak, let alone to the third century.",
+    "B": "Overstates in both directions. Amphora wrecks still exist after 1 CE, and nothing shows the earlier counts are fully reliable.",
+    "D": "Invents a cause. The text gives no reason for the switch to barrels and says nothing about which ships sank more often."
+  },
+  "glossary": {
+    "number": {
+      "lemma": "number",
+      "pos": "noun",
+      "definition": "an amount or total counted",
+      "synonyms": [
+        "count",
+        "quantity",
+        "total"
+      ],
+      "de": "die Anzahl, die Zahl"
+    },
+    "dated": {
+      "lemma": "date",
+      "pos": "verb",
+      "definition": "to work out how old something is or when it was made",
+      "synonyms": [
+        "determine the age of",
+        "time",
+        "place in time"
+      ],
+      "de": "datieren"
+    },
+    "mediterranean": {
+      "lemma": "Mediterranean",
+      "pos": "proper noun",
+      "definition": "the sea between southern Europe and North Africa, and the lands around it",
+      "synonyms": [],
+      "de": "das Mittelmeer, der Mittelmeerraum"
+    },
+    "shipwrecks": {
+      "lemma": "shipwreck",
+      "pos": "noun",
+      "definition": "the remains of a ship that has sunk",
+      "synonyms": [
+        "wreck",
+        "sunken ship",
+        "hulk"
+      ],
+      "de": "das Schiffswrack"
+    },
+    "rises": {
+      "lemma": "rise",
+      "pos": "verb",
+      "definition": "to increase in amount",
+      "synonyms": [
+        "increase",
+        "go up",
+        "climb"
+      ],
+      "de": "steigen"
+    },
+    "steeply": {
+      "lemma": "steeply",
+      "pos": "adverb",
+      "definition": "quickly and by a large amount",
+      "synonyms": [
+        "sharply",
+        "rapidly",
+        "dramatically"
+      ],
+      "de": "steil, stark"
+    },
+    "bce": {
+      "lemma": "BCE",
+      "pos": "abbreviation",
+      "definition": "before the Common Era; used for years before year 1",
+      "synonyms": [
+        "BC",
+        "before Christ"
+      ],
+      "de": "v. u. Z. (vor unserer Zeitrechnung)"
+    },
+    "ce": {
+      "lemma": "CE",
+      "pos": "abbreviation",
+      "definition": "of the Common Era; used for years counted from year 1",
+      "synonyms": [
+        "AD",
+        "anno Domini"
+      ],
+      "de": "n. Chr., u. Z. (unserer Zeitrechnung)"
+    },
+    "falls": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become lower in amount",
+      "synonyms": [
+        "decline",
+        "drop",
+        "decrease"
+      ],
+      "de": "sinken, fallen"
+    },
+    "centuries": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "ages"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "afterward": {
+      "lemma": "afterward",
+      "pos": "adverb",
+      "definition": "at a later time",
+      "synonyms": [
+        "later",
+        "subsequently",
+        "then"
+      ],
+      "de": "danach"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employed",
+        "utilized",
+        "applied"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "wreck": {
+      "lemma": "wreck",
+      "pos": "noun",
+      "definition": "the remains of a sunken ship; used before a noun",
+      "synonyms": [
+        "shipwreck",
+        "hulk",
+        "remains"
+      ],
+      "de": "das Wrack"
+    },
+    "counts": {
+      "lemma": "count",
+      "pos": "noun",
+      "definition": "a total found by counting",
+      "synonyms": [
+        "tally",
+        "total",
+        "number"
+      ],
+      "de": "die Zählung, die Anzahl"
+    },
+    "measure": {
+      "lemma": "measure",
+      "pos": "noun",
+      "definition": "a way of judging or assessing something",
+      "synonyms": [
+        "gauge",
+        "indicator",
+        "yardstick"
+      ],
+      "de": "der Maßstab"
+    },
+    "volume": {
+      "lemma": "volume",
+      "pos": "noun",
+      "definition": "the amount or quantity of something",
+      "synonyms": [
+        "amount",
+        "quantity",
+        "scale"
+      ],
+      "de": "das Volumen, der Umfang"
+    },
+    "roman": {
+      "lemma": "Roman",
+      "pos": "adjective",
+      "definition": "from or relating to ancient Rome and its empire",
+      "synonyms": [
+        "of Rome",
+        "imperial",
+        "Latin"
+      ],
+      "de": "römisch"
+    },
+    "seaborne": {
+      "lemma": "seaborne",
+      "pos": "adjective",
+      "definition": "carried by ship over the sea",
+      "synonyms": [
+        "maritime",
+        "overseas",
+        "shipborne"
+      ],
+      "de": "Seehandels-, auf dem Seeweg"
+    },
+    "trade": {
+      "lemma": "trade",
+      "pos": "noun",
+      "definition": "the buying and selling of goods",
+      "synonyms": [
+        "commerce",
+        "business",
+        "exchange"
+      ],
+      "de": "der Handel"
+    },
+    "maritime": {
+      "lemma": "maritime",
+      "pos": "adjective",
+      "definition": "relating to the sea and ships",
+      "synonyms": [
+        "nautical",
+        "marine",
+        "naval"
+      ],
+      "de": "maritim, See-"
+    },
+    "archaeologist": {
+      "lemma": "archaeologist",
+      "pos": "noun",
+      "definition": "a scientist who studies the human past by digging up and examining remains",
+      "synonyms": [
+        "excavator",
+        "prehistorian",
+        "antiquarian"
+      ],
+      "de": "der Archäologe, die Archäologin"
+    },
+    "livia": {
+      "lemma": "Livia",
+      "pos": "proper noun",
+      "definition": "first name of Livia Costa, the maritime archaeologist in the text",
+      "synonyms": [],
+      "de": "Livia (Vorname)"
+    },
+    "costa": {
+      "lemma": "Costa",
+      "pos": "proper noun",
+      "definition": "surname of Livia Costa, the maritime archaeologist in the text",
+      "synonyms": [],
+      "de": "Costa (Nachname)"
+    },
+    "points": {
+      "lemma": "point",
+      "pos": "verb",
+      "definition": "to direct attention to something (point out = mention)",
+      "synonyms": [
+        "notes",
+        "indicates",
+        "shows"
+      ],
+      "de": "hinweisen (point out)"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a point that contrasts with what came before",
+      "synonyms": [
+        "but",
+        "nevertheless",
+        "yet"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "ancient": {
+      "lemma": "ancient",
+      "pos": "adjective",
+      "definition": "belonging to the very distant past",
+      "synonyms": [
+        "antique",
+        "early",
+        "archaic"
+      ],
+      "de": "antik, alt"
+    },
+    "wrecks": {
+      "lemma": "wreck",
+      "pos": "noun",
+      "definition": "the remains of a sunken ship",
+      "synonyms": [
+        "shipwrecks",
+        "hulks",
+        "remains"
+      ],
+      "de": "das Wrack"
+    },
+    "located": {
+      "lemma": "locate",
+      "pos": "verb",
+      "definition": "to find where something is",
+      "synonyms": [
+        "find",
+        "discover",
+        "pinpoint"
+      ],
+      "de": "orten, finden"
+    },
+    "divers": {
+      "lemma": "diver",
+      "pos": "noun",
+      "definition": "a person who swims underwater with equipment",
+      "synonyms": [
+        "frogman",
+        "underwater swimmer"
+      ],
+      "de": "der Taucher, die Taucherin"
+    },
+    "spot": {
+      "lemma": "spot",
+      "pos": "verb",
+      "definition": "to notice or see something",
+      "synonyms": [
+        "notice",
+        "see",
+        "detect"
+      ],
+      "de": "entdecken, erspähen"
+    },
+    "mounds": {
+      "lemma": "mound",
+      "pos": "noun",
+      "definition": "a raised pile of something",
+      "synonyms": [
+        "heap",
+        "pile",
+        "hill"
+      ],
+      "de": "der Haufen, der Hügel"
+    },
+    "clay": {
+      "lemma": "clay",
+      "pos": "noun",
+      "definition": "soft earth that can be shaped when wet and hardens when dried",
+      "synonyms": [
+        "earth",
+        "mud",
+        "loam"
+      ],
+      "de": "der Ton, der Lehm"
+    },
+    "amphoras": {
+      "lemma": "amphora",
+      "pos": "noun",
+      "definition": "a tall ancient clay jar with two handles, used to carry wine or oil",
+      "synonyms": [
+        "jar",
+        "vessel",
+        "urn"
+      ],
+      "de": "die Amphore"
+    },
+    "storage": {
+      "lemma": "storage",
+      "pos": "noun",
+      "definition": "keeping something for later use; used before a noun",
+      "synonyms": [
+        "keeping",
+        "holding",
+        "stowage"
+      ],
+      "de": "die Lagerung, Vorrats-"
+    },
+    "jars": {
+      "lemma": "jar",
+      "pos": "noun",
+      "definition": "a container with a wide opening",
+      "synonyms": [
+        "pot",
+        "vessel",
+        "urn"
+      ],
+      "de": "das Gefäß, der Krug"
+    },
+    "survive": {
+      "lemma": "survive",
+      "pos": "verb",
+      "definition": "to continue to exist",
+      "synonyms": [
+        "last",
+        "endure",
+        "remain"
+      ],
+      "de": "überdauern"
+    },
+    "millennia": {
+      "lemma": "millennium",
+      "pos": "noun",
+      "definition": "a period of a thousand years (plural: millennia)",
+      "synonyms": [
+        "thousand years",
+        "age",
+        "eon"
+      ],
+      "de": "das Jahrtausend"
+    },
+    "seabed": {
+      "lemma": "seabed",
+      "pos": "noun",
+      "definition": "the ground at the bottom of the sea",
+      "synonyms": [
+        "sea floor",
+        "ocean floor",
+        "bottom"
+      ],
+      "de": "der Meeresboden"
+    },
+    "written": {
+      "lemma": "written",
+      "pos": "adjective",
+      "definition": "set down in writing",
+      "synonyms": [
+        "documentary",
+        "recorded",
+        "textual"
+      ],
+      "de": "schriftlich"
+    },
+    "sources": {
+      "lemma": "source",
+      "pos": "noun",
+      "definition": "a document or text that provides information about the past",
+      "synonyms": [
+        "documents",
+        "records",
+        "references"
+      ],
+      "de": "die Quelle"
+    },
+    "indicate": {
+      "lemma": "indicate",
+      "pos": "verb",
+      "definition": "to show or point out",
+      "synonyms": [
+        "show",
+        "suggest",
+        "signal",
+        "reveal"
+      ],
+      "de": "zeigen, hinweisen auf"
+    },
+    "merchants": {
+      "lemma": "merchant",
+      "pos": "noun",
+      "definition": "a person who buys and sells goods as a business",
+      "synonyms": [
+        "trader",
+        "dealer",
+        "businessman"
+      ],
+      "de": "der Kaufmann, der Händler"
+    },
+    "increasingly": {
+      "lemma": "increasingly",
+      "pos": "adverb",
+      "definition": "more and more",
+      "synonyms": [
+        "progressively",
+        "more and more",
+        "ever more"
+      ],
+      "de": "zunehmend"
+    },
+    "shipped": {
+      "lemma": "ship",
+      "pos": "verb",
+      "definition": "to send goods, especially by sea",
+      "synonyms": [
+        "send",
+        "transport",
+        "dispatch"
+      ],
+      "de": "verschiffen, versenden"
+    },
+    "wine": {
+      "lemma": "wine",
+      "pos": "noun",
+      "definition": "an alcoholic drink made from grapes",
+      "synonyms": [
+        "vintage",
+        "grape wine"
+      ],
+      "de": "der Wein"
+    },
+    "olive": {
+      "lemma": "olive",
+      "pos": "noun",
+      "definition": "a small fruit grown for food and oil (\"olive oil\")",
+      "synonyms": [
+        "olive fruit"
+      ],
+      "de": "die Olive"
+    },
+    "oil": {
+      "lemma": "oil",
+      "pos": "noun",
+      "definition": "a thick liquid made from plants and used in cooking",
+      "synonyms": [
+        "cooking oil",
+        "fat"
+      ],
+      "de": "das Öl"
+    },
+    "wooden": {
+      "lemma": "wooden",
+      "pos": "adjective",
+      "definition": "made of wood",
+      "synonyms": [
+        "timber",
+        "wood",
+        "log"
+      ],
+      "de": "hölzern, Holz-"
+    },
+    "barrels": {
+      "lemma": "barrel",
+      "pos": "noun",
+      "definition": "a large round wooden container",
+      "synonyms": [
+        "cask",
+        "keg",
+        "drum"
+      ],
+      "de": "das Fass"
+    },
+    "rot": {
+      "lemma": "rot",
+      "pos": "verb",
+      "definition": "to decay slowly",
+      "synonyms": [
+        "decay",
+        "decompose",
+        "perish"
+      ],
+      "de": "verrotten"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "definition": "at a distance from a place",
+      "synonyms": [
+        "distant",
+        "off",
+        "removed"
+      ],
+      "de": "entfernt, weg"
+    },
+    "leave": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to let something stay where it is or as it is",
+      "synonyms": [
+        "abandon",
+        "let remain",
+        "drop"
+      ],
+      "de": "(übrig) lassen"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "definition": "not much; only a small amount of",
+      "synonyms": [
+        "scant",
+        "small",
+        "slight"
+      ],
+      "de": "wenig, gering"
+    },
+    "trace": {
+      "lemma": "trace",
+      "pos": "noun",
+      "definition": "a very small amount or sign of something",
+      "synonyms": [
+        "hint",
+        "sign",
+        "vestige"
+      ],
+      "de": "die Spur"
+    },
+    "observation": {
+      "lemma": "observation",
+      "pos": "noun",
+      "definition": "something that someone has noticed or seen",
+      "synonyms": [
+        "finding",
+        "remark",
+        "note"
+      ],
+      "de": "die Beobachtung"
+    },
+    "implies": {
+      "lemma": "imply",
+      "pos": "verb",
+      "definition": "to suggest something without stating it directly",
+      "synonyms": [
+        "suggest",
+        "indicate",
+        "point to"
+      ],
+      "de": "implizieren, nahelegen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "a decision to pick one option; also one of the possible answers to a question",
+      "synonyms": [
+        "option",
+        "selection",
+        "alternative"
+      ],
+      "de": "die Wahl, die Antwortmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "probably": {
+      "lemma": "probably",
+      "pos": "adverb",
+      "definition": "very likely",
+      "synonyms": [
+        "likely",
+        "presumably",
+        "most likely"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "reached": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at a level (\"reach its peak\")",
+      "synonyms": [
+        "attain",
+        "hit",
+        "achieve"
+      ],
+      "de": "erreichen"
+    },
+    "peak": {
+      "lemma": "peak",
+      "pos": "noun",
+      "definition": "the highest point",
+      "synonyms": [
+        "height",
+        "maximum",
+        "high point"
+      ],
+      "de": "der Höhepunkt"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "age",
+        "era"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "period": {
+      "lemma": "period",
+      "pos": "noun",
+      "definition": "a particular length of time in history",
+      "synonyms": [
+        "era",
+        "age",
+        "epoch"
+      ],
+      "de": "die Periode, die Epoche, die Zeit"
+    },
+    "reliable": {
+      "lemma": "reliable",
+      "pos": "adjective",
+      "definition": "able to be trusted to be accurate",
+      "synonyms": [
+        "trustworthy",
+        "dependable",
+        "accurate"
+      ],
+      "de": "zuverlässig, verlässlich"
+    },
+    "provide": {
+      "lemma": "provide",
+      "pos": "verb",
+      "definition": "to give or supply",
+      "synonyms": [
+        "supply",
+        "offer",
+        "furnish"
+      ],
+      "de": "liefern, bieten"
+    },
+    "useful": {
+      "lemma": "useful",
+      "pos": "adjective",
+      "definition": "helpful for a purpose",
+      "synonyms": [
+        "helpful",
+        "valuable",
+        "practical"
+      ],
+      "de": "nützlich, sinnvoll"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show whether something is true",
+      "synonyms": [
+        "proof",
+        "support",
+        "data"
+      ],
+      "de": "der Beweis, die Belege"
+    },
+    "decline": {
+      "lemma": "decline",
+      "pos": "noun",
+      "definition": "a decrease in amount or quality",
+      "synonyms": [
+        "decrease",
+        "drop",
+        "fall"
+      ],
+      "de": "der Rückgang"
+    },
+    "partly": {
+      "lemma": "partly",
+      "pos": "adverb",
+      "definition": "to some extent, not completely",
+      "synonyms": [
+        "partially",
+        "in part",
+        "somewhat"
+      ],
+      "de": "teilweise"
+    },
+    "reflect": {
+      "lemma": "reflect",
+      "pos": "verb",
+      "definition": "to show or be the result of something",
+      "synonyms": [
+        "indicate",
+        "reveal",
+        "stem from"
+      ],
+      "de": "widerspiegeln"
+    },
+    "change": {
+      "lemma": "change",
+      "pos": "noun",
+      "definition": "an alteration",
+      "synonyms": [
+        "alteration",
+        "modification",
+        "revision"
+      ],
+      "de": "die Änderung"
+    },
+    "cargoes": {
+      "lemma": "cargo",
+      "pos": "noun",
+      "definition": "goods carried on a ship",
+      "synonyms": [
+        "freight",
+        "load",
+        "shipment"
+      ],
+      "de": "die Ladung, die Fracht"
+    },
+    "packed": {
+      "lemma": "packed",
+      "pos": "adjective",
+      "definition": "put inside a container for transport",
+      "synonyms": [
+        "loaded",
+        "stowed",
+        "stored"
+      ],
+      "de": "verpackt"
+    },
+    "fall": {
+      "lemma": "fall",
+      "pos": "noun",
+      "definition": "a decrease in amount",
+      "synonyms": [
+        "decline",
+        "drop",
+        "decrease"
+      ],
+      "de": "der Rückgang"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adjective, adverb",
+      "definition": "probable, expected to happen (\"less likely to sink\"); also probably (\"likely switched\")",
+      "synonyms": [
+        "probable",
+        "probably",
+        "apt"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "switched": {
+      "lemma": "switch",
+      "pos": "verb",
+      "definition": "to change from one thing to another",
+      "synonyms": [
+        "changed",
+        "moved",
+        "converted"
+      ],
+      "de": "umgestiegen, gewechselt"
+    },
+    "ships": {
+      "lemma": "ship",
+      "pos": "noun",
+      "definition": "a large boat that carries people or goods by sea",
+      "synonyms": [
+        "vessel",
+        "boat",
+        "craft"
+      ],
+      "de": "das Schiff"
+    },
+    "carrying": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to move something from one place to another",
+      "synonyms": [
+        "conveying",
+        "transporting",
+        "bearing"
+      ],
+      "de": "tragend, führend"
+    },
+    "sink": {
+      "lemma": "sink",
+      "pos": "verb",
+      "definition": "to go down below the surface of water",
+      "synonyms": [
+        "founder",
+        "go down",
+        "submerge"
+      ],
+      "de": "sinken, untergehen"
+    }
+  }
+}

@@ -1,0 +1,874 @@
+{
+  "id": "q-weekend-ozone-transect",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "Ground-level ozone forms when sunlight drives reactions between nitrogen oxides (NOx), emitted largely by diesel trucks, and organic gases. Where air is NOx-saturated, meaning that NOx is so plentiful it consumes the radicals ozone formation needs, a cut in NOx, such as the drop in truck traffic on weekends, raises ozone; where air is NOx-limited, the same cut lowers it. Air moving away from a city is diluted as it travels, so it eventually crosses from the first regime into the second. Regional models have placed that crossing more than 40 kilometers downwind of one Midwestern city, but atmospheric chemist Tamsin Okwuosa, who compared weekday and weekend ozone at four monitoring sites, argues that it lies nearer the city than the models indicate."
+    }
+  ],
+  "chart": {
+    "kind": "bar",
+    "title": "Mean summer afternoon ozone at four sites, by distance downwind of the city",
+    "yLabel": "Ozone",
+    "unit": " ppb",
+    "categories": [
+      "City center",
+      "15 km",
+      "40 km",
+      "80 km"
+    ],
+    "series": [
+      {
+        "name": "Weekdays",
+        "values": [
+          48,
+          58,
+          66,
+          62
+        ]
+      },
+      {
+        "name": "Weekends",
+        "values": [
+          56,
+          63,
+          61,
+          55
+        ]
+      }
+    ]
+  },
+  "question": "Which choice most effectively uses data from the graph to support Okwuosa's argument?",
+  "choices": {
+    "A": "In the city center, ozone averaged 56 ppb on weekends, 8 ppb above the weekday mean, the largest weekend rise at any of the four sites.",
+    "B": "Weekend ozone at the 40 km site averaged 61 ppb, 5 ppb below that site's weekday mean of 66 ppb.",
+    "C": "Of the four sites, the 40 km site recorded the highest weekday ozone, 66 ppb, compared with only 48 ppb in the city center.",
+    "D": "At the 80 km site, ozone fell from a weekday mean of 62 ppb to 55 ppb on weekends, the largest weekend drop at any site."
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "Two steps. First, the text ties each regime to a weekend pattern: weekend ozone above the weekday level means NOx-saturated air; weekend ozone below it means NOx-limited air. Second, the claim is specifically that the crossing lies nearer than the models' \"more than 40 kilometers.\" That is shown only if air at 40 km is already NOx-limited: there ozone is lower on weekends (61 ppb) than on weekdays (66 ppb), so the crossing has happened by 40 km, inside the distance the models gave.",
+  "why": {
+    "A": "True but unresponsive. A weekend rise in the city center shows the air there is NOx-saturated, which the models also expect; it says nothing about where the crossing lies.",
+    "C": "True but irrelevant. The question turns on how weekend ozone compares with weekday ozone at a site, not on which site has the highest weekday level.",
+    "D": "The strongest trap. A weekend drop at 80 km does show NOx-limited air, but the models already place the crossing somewhere beyond 40 km, so NOx-limited air at 80 km fits the models just as well as it fits Okwuosa."
+  },
+  "glossary": {
+    "forms": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come into being",
+      "synonyms": [
+        "develops",
+        "arises",
+        "is produced"
+      ],
+      "de": "sich bilden, entstehen"
+    },
+    "sunlight": {
+      "lemma": "sunlight",
+      "pos": "noun",
+      "definition": "the light from the sun",
+      "synonyms": [
+        "sunshine",
+        "daylight"
+      ],
+      "de": "das Sonnenlicht"
+    },
+    "drives": {
+      "lemma": "drive",
+      "pos": "verb",
+      "definition": "to cause something to happen",
+      "synonyms": [
+        "powers",
+        "propels",
+        "brings about"
+      ],
+      "de": "antreiben"
+    },
+    "reactions": {
+      "lemma": "reaction",
+      "pos": "noun",
+      "definition": "a process in which substances change into different substances",
+      "synonyms": [
+        "processes",
+        "conversions",
+        "transformations"
+      ],
+      "de": "die Reaktionen"
+    },
+    "nitrogen": {
+      "lemma": "nitrogen",
+      "pos": "noun",
+      "definition": "a gas that makes up most of the air; part of the pollutant nitrogen oxide",
+      "synonyms": [
+        "N",
+        "azote"
+      ],
+      "de": "der Stickstoff"
+    },
+    "largely": {
+      "lemma": "largely",
+      "pos": "adverb",
+      "definition": "mostly; to a great extent",
+      "synonyms": [
+        "mostly",
+        "mainly",
+        "for the most part"
+      ],
+      "de": "weitgehend, größtenteils"
+    },
+    "organic": {
+      "lemma": "organic",
+      "pos": "adjective",
+      "definition": "(of chemicals) containing carbon, as in compounds from plants or fuel",
+      "synonyms": [
+        "carbon-based",
+        "carbon-containing"
+      ],
+      "de": "organisch"
+    },
+    "air": {
+      "lemma": "air",
+      "pos": "noun",
+      "definition": "the mixture of gases around the earth that we breathe",
+      "synonyms": [
+        "atmosphere"
+      ],
+      "de": "die Luft"
+    },
+    "meaning": {
+      "lemma": "mean",
+      "pos": "verb",
+      "definition": "\"meaning that\": which is to say that",
+      "synonyms": [
+        "signifying",
+        "indicating",
+        "implying"
+      ],
+      "de": "was bedeutet, dass"
+    },
+    "needs": {
+      "lemma": "need",
+      "pos": "verb",
+      "definition": "to require",
+      "synonyms": [
+        "requires",
+        "uses",
+        "calls for"
+      ],
+      "de": "brauchen, benötigen"
+    },
+    "cut": {
+      "lemma": "cut",
+      "pos": "noun",
+      "definition": "a reduction in an amount",
+      "synonyms": [
+        "reduction",
+        "decrease",
+        "drop"
+      ],
+      "de": "die Senkung, die Kürzung"
+    },
+    "drop": {
+      "lemma": "drop",
+      "pos": "noun",
+      "definition": "a fall to a lower level",
+      "synonyms": [
+        "decrease",
+        "decline",
+        "fall"
+      ],
+      "de": "der Rückgang, das Absinken"
+    },
+    "truck": {
+      "lemma": "truck",
+      "pos": "noun",
+      "definition": "a large road vehicle for carrying goods",
+      "synonyms": [
+        "lorry",
+        "van",
+        "hauler"
+      ],
+      "de": "der Lastwagen"
+    },
+    "traffic": {
+      "lemma": "traffic",
+      "pos": "noun",
+      "definition": "the vehicles, people or goods moving along a route",
+      "synonyms": [
+        "flow",
+        "movement",
+        "vehicles"
+      ],
+      "de": "der Verkehr"
+    },
+    "raises": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to make higher or greater",
+      "synonyms": [
+        "increases",
+        "lifts",
+        "boosts"
+      ],
+      "de": "erhöhen"
+    },
+    "lowers": {
+      "lemma": "lower",
+      "pos": "verb",
+      "definition": "to make something less",
+      "synonyms": [
+        "reduces",
+        "decreases",
+        "brings down"
+      ],
+      "de": "senken"
+    },
+    "moving": {
+      "lemma": "move",
+      "pos": "verb",
+      "definition": "to go from one place to another",
+      "synonyms": [
+        "travelling",
+        "flowing",
+        "drifting"
+      ],
+      "de": "sich bewegen"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "definition": "at a distance from a place",
+      "synonyms": [
+        "distant",
+        "off",
+        "removed"
+      ],
+      "de": "entfernt, weg"
+    },
+    "city": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large and important town",
+      "synonyms": [
+        "town",
+        "metropolis",
+        "urban area"
+      ],
+      "de": "die Stadt"
+    },
+    "travels": {
+      "lemma": "travel",
+      "pos": "verb",
+      "definition": "to move from one place to another",
+      "synonyms": [
+        "moves",
+        "goes",
+        "passes"
+      ],
+      "de": "sich ausbreiten, reisen"
+    },
+    "eventually": {
+      "lemma": "eventually",
+      "pos": "adverb",
+      "definition": "in the end, after some time",
+      "synonyms": [
+        "finally",
+        "ultimately",
+        "in time"
+      ],
+      "de": "schließlich, letztendlich"
+    },
+    "regional": {
+      "lemma": "regional",
+      "pos": "adjective",
+      "definition": "relating to a particular area outside the main center",
+      "synonyms": [
+        "local",
+        "provincial",
+        "area"
+      ],
+      "de": "regional"
+    },
+    "models": {
+      "lemma": "model",
+      "pos": "noun",
+      "definition": "a simplified description, often mathematical, used to explain or predict something",
+      "synonyms": [
+        "simulation",
+        "framework",
+        "representation"
+      ],
+      "de": "das Modell"
+    },
+    "placed": {
+      "lemma": "place",
+      "pos": "verb",
+      "definition": "to put or apply",
+      "synonyms": [
+        "put",
+        "applied",
+        "exerted"
+      ],
+      "de": "ausübte"
+    },
+    "crossing": {
+      "lemma": "crossing",
+      "pos": "noun",
+      "definition": "the point where something passes from one state or zone into another",
+      "synonyms": [
+        "transition",
+        "changeover",
+        "boundary"
+      ],
+      "de": "der Übergang"
+    },
+    "kilometers": {
+      "lemma": "kilometer",
+      "pos": "noun",
+      "definition": "a unit of distance equal to 1,000 meters",
+      "synonyms": [
+        "km"
+      ],
+      "de": "der Kilometer"
+    },
+    "chemist": {
+      "lemma": "chemist",
+      "pos": "noun",
+      "definition": "a scientist who studies substances and how they react",
+      "synonyms": [
+        "chemical scientist",
+        "scientist"
+      ],
+      "de": "der Chemiker, die Chemikerin"
+    },
+    "tamsin": {
+      "lemma": "Tamsin",
+      "pos": "proper noun",
+      "definition": "first name of Tamsin Okwuosa, an atmospheric chemist in the text (an invented scholar)",
+      "synonyms": [],
+      "de": "Tamsin"
+    },
+    "compared": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to look at things to see how they are alike or different",
+      "synonyms": [
+        "contrasted",
+        "set side by side",
+        "weighed"
+      ],
+      "de": "vergleichen"
+    },
+    "monitoring": {
+      "lemma": "monitor",
+      "pos": "verb",
+      "definition": "to watch something closely over time",
+      "synonyms": [
+        "tracking",
+        "observing",
+        "watching"
+      ],
+      "de": "überwachen, beobachten"
+    },
+    "sites": {
+      "lemma": "site",
+      "pos": "noun",
+      "definition": "a place where measurements are taken",
+      "synonyms": [
+        "locations",
+        "stations",
+        "spots"
+      ],
+      "de": "der Standort, die Messstelle"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "lies": {
+      "lemma": "lie",
+      "pos": "verb",
+      "definition": "to be found in a certain place",
+      "synonyms": [
+        "be",
+        "sit",
+        "be located"
+      ],
+      "de": "liegen"
+    },
+    "indicate": {
+      "lemma": "indicate",
+      "pos": "verb",
+      "definition": "to show or point out",
+      "synonyms": [
+        "show",
+        "suggest",
+        "signal",
+        "reveal"
+      ],
+      "de": "zeigen, hinweisen auf"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and numbers collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ],
+      "de": "die Daten"
+    },
+    "graph": {
+      "lemma": "graph",
+      "pos": "noun",
+      "definition": "a drawing that shows numbers as bars or lines",
+      "synonyms": [
+        "chart",
+        "diagram",
+        "plot"
+      ],
+      "de": "das Diagramm"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to agree with and argue in favor of something",
+      "synonyms": [
+        "back",
+        "endorse",
+        "agree with"
+      ],
+      "de": "unterstützen, befürworten"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim and the reasons given for believing it",
+      "synonyms": [
+        "case",
+        "claim",
+        "reasoning",
+        "thesis"
+      ],
+      "de": "das Argument, die These"
+    },
+    "center": {
+      "lemma": "center",
+      "pos": "noun",
+      "definition": "the middle part of a place (\"city center\" = downtown)",
+      "synonyms": [
+        "middle",
+        "core",
+        "heart"
+      ],
+      "de": "das Zentrum"
+    },
+    "averaged": {
+      "lemma": "average",
+      "pos": "verb",
+      "definition": "to have as an average",
+      "synonyms": [
+        "came to",
+        "amounted to",
+        "had a mean of"
+      ],
+      "de": "durchschnittlich haben"
+    },
+    "mean": {
+      "lemma": "mean",
+      "pos": "noun",
+      "definition": "an average",
+      "synonyms": [
+        "average",
+        "norm"
+      ],
+      "de": "der Mittelwert, der Durchschnitt"
+    },
+    "largest": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "biggest of all",
+      "synonyms": [
+        "biggest",
+        "greatest",
+        "most extensive"
+      ],
+      "de": "größte"
+    },
+    "rise": {
+      "lemma": "rise",
+      "pos": "noun",
+      "definition": "an increase",
+      "synonyms": [
+        "increase",
+        "gain",
+        "climb"
+      ],
+      "de": "der Anstieg"
+    },
+    "site": {
+      "lemma": "site",
+      "pos": "noun",
+      "definition": "a place where measurements are taken",
+      "synonyms": [
+        "location",
+        "station",
+        "spot"
+      ],
+      "de": "der Standort, die Messstelle"
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to measure and write down",
+      "synonyms": [
+        "registered",
+        "logged",
+        "measured"
+      ],
+      "de": "messen, verzeichnen"
+    },
+    "highest": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "great in amount (highest = greatest)",
+      "synonyms": [
+        "greatest",
+        "largest",
+        "top"
+      ],
+      "de": "höchste"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become lower in amount",
+      "synonyms": [
+        "dropped",
+        "declined",
+        "decreased"
+      ],
+      "de": "fielen, sanken"
+    },
+    "ground-level": {
+      "lemma": "ground-level",
+      "pos": "adjective",
+      "definition": "at or near the surface of the earth",
+      "synonyms": [
+        "surface",
+        "low-lying",
+        "near-ground"
+      ],
+      "de": "bodennah"
+    },
+    "ozone": {
+      "lemma": "ozone",
+      "pos": "noun",
+      "definition": "a gas made of three oxygen atoms; near the ground, a harmful pollutant",
+      "synonyms": [
+        "O3",
+        "trioxygen"
+      ],
+      "de": "das Ozon"
+    },
+    "oxides": {
+      "lemma": "oxide",
+      "pos": "noun",
+      "definition": "a compound of oxygen with another element",
+      "synonyms": [
+        "oxygen compounds",
+        "compounds"
+      ],
+      "de": "das Oxid"
+    },
+    "nox": {
+      "lemma": "NOx",
+      "pos": "noun",
+      "definition": "short for nitrogen oxides, pollutant gases from engines",
+      "synonyms": [
+        "nitrogen oxides",
+        "NO and NO2"
+      ],
+      "de": "die Stickoxide"
+    },
+    "emitted": {
+      "lemma": "emit",
+      "pos": "verb",
+      "definition": "to send out a gas into the air",
+      "synonyms": [
+        "released",
+        "given off",
+        "discharged"
+      ],
+      "de": "ausstoßen"
+    },
+    "diesel": {
+      "lemma": "diesel",
+      "pos": "noun",
+      "definition": "a heavy fuel oil burned in many truck engines; used here before a noun",
+      "synonyms": [
+        "diesel fuel",
+        "fuel oil"
+      ],
+      "de": "der Diesel"
+    },
+    "trucks": {
+      "lemma": "truck",
+      "pos": "noun",
+      "definition": "a large road vehicle for carrying goods",
+      "synonyms": [
+        "lorries",
+        "vans",
+        "haulers"
+      ],
+      "de": "der Lastwagen"
+    },
+    "gases": {
+      "lemma": "gas",
+      "pos": "noun",
+      "definition": "a substance like air that is neither solid nor liquid",
+      "synonyms": [
+        "vapors",
+        "fumes"
+      ],
+      "de": "das Gas"
+    },
+    "nox-saturated": {
+      "lemma": "NOx-saturated",
+      "pos": "adjective",
+      "definition": "holding so much nitrogen oxide that more of it no longer adds ozone",
+      "synonyms": [
+        "NOx-rich",
+        "NOx-heavy"
+      ],
+      "de": "mit Stickoxiden gesättigt"
+    },
+    "plentiful": {
+      "lemma": "plentiful",
+      "pos": "adjective",
+      "definition": "existing in large amounts",
+      "synonyms": [
+        "abundant",
+        "ample",
+        "copious"
+      ],
+      "de": "reichlich vorhanden"
+    },
+    "consumes": {
+      "lemma": "consume",
+      "pos": "verb",
+      "definition": "to use up",
+      "synonyms": [
+        "uses up",
+        "depletes",
+        "exhausts"
+      ],
+      "de": "verbrauchen"
+    },
+    "radicals": {
+      "lemma": "radical",
+      "pos": "noun",
+      "definition": "a highly reactive molecule with an unpaired electron",
+      "synonyms": [
+        "free radicals",
+        "reactive molecules"
+      ],
+      "de": "das Radikal"
+    },
+    "formation": {
+      "lemma": "formation",
+      "pos": "noun",
+      "definition": "the process of something coming into being",
+      "synonyms": [
+        "production",
+        "creation",
+        "generation"
+      ],
+      "de": "die Bildung, die Entstehung"
+    },
+    "weekends": {
+      "lemma": "weekend",
+      "pos": "noun",
+      "definition": "Saturday and Sunday",
+      "synonyms": [
+        "Saturdays and Sundays",
+        "days off"
+      ],
+      "de": "das Wochenende"
+    },
+    "nox-limited": {
+      "lemma": "NOx-limited",
+      "pos": "adjective",
+      "definition": "having so little nitrogen oxide that the amount of it controls how much ozone forms",
+      "synonyms": [
+        "NOx-poor",
+        "NOx-sensitive"
+      ],
+      "de": "stickoxidbegrenzt"
+    },
+    "diluted": {
+      "lemma": "dilute",
+      "pos": "verb",
+      "definition": "to make thinner or weaker by mixing with more of something else",
+      "synonyms": [
+        "thinned",
+        "weakened",
+        "watered down"
+      ],
+      "de": "verdünnen"
+    },
+    "crosses": {
+      "lemma": "cross",
+      "pos": "verb",
+      "definition": "to pass from one side or state to another",
+      "synonyms": [
+        "passes",
+        "moves",
+        "shifts"
+      ],
+      "de": "übergehen, überqueren"
+    },
+    "regime": {
+      "lemma": "regime",
+      "pos": "noun",
+      "definition": "a set of conditions under which a system behaves in one way",
+      "synonyms": [
+        "state",
+        "mode",
+        "condition"
+      ],
+      "de": "das Regime, der Zustand"
+    },
+    "downwind": {
+      "lemma": "downwind",
+      "pos": "adverb",
+      "definition": "in the direction the wind is blowing toward",
+      "synonyms": [
+        "leeward",
+        "downstream"
+      ],
+      "de": "windabwärts"
+    },
+    "midwestern": {
+      "lemma": "Midwestern",
+      "pos": "adjective",
+      "definition": "in or from the Midwest, the north-central part of the United States",
+      "synonyms": [
+        "Middle Western",
+        "heartland"
+      ],
+      "de": "im Mittleren Westen"
+    },
+    "atmospheric": {
+      "lemma": "atmospheric",
+      "pos": "adjective",
+      "definition": "relating to the air around the earth",
+      "synonyms": [
+        "air",
+        "climatic",
+        "meteorological"
+      ],
+      "de": "atmosphärisch, Atmosphären-"
+    },
+    "okwuosa": {
+      "lemma": "Okwuosa",
+      "pos": "proper noun",
+      "definition": "family name of Tamsin Okwuosa, an atmospheric chemist in the text (an invented scholar)",
+      "synonyms": [],
+      "de": "Okwuosa"
+    },
+    "weekday": {
+      "lemma": "weekday",
+      "pos": "noun",
+      "definition": "any day from Monday to Friday; used here before a noun",
+      "synonyms": [
+        "workday",
+        "working day"
+      ],
+      "de": "der Werktag"
+    },
+    "weekend": {
+      "lemma": "weekend",
+      "pos": "noun",
+      "definition": "Saturday and Sunday; used here before a noun",
+      "synonyms": [
+        "Saturday and Sunday",
+        "days off"
+      ],
+      "de": "das Wochenende"
+    },
+    "nearer": {
+      "lemma": "near",
+      "pos": "adverb",
+      "definition": "at a shorter distance (nearer = closer)",
+      "synonyms": [
+        "closer",
+        "less far"
+      ],
+      "de": "näher"
+    },
+    "ppb": {
+      "lemma": "ppb",
+      "pos": "noun",
+      "definition": "parts per billion, a unit for very small concentrations",
+      "synonyms": [
+        "parts per billion"
+      ],
+      "de": "ppb (Teile pro Milliarde)"
+    },
+    "km": {
+      "lemma": "km",
+      "pos": "noun",
+      "definition": "short for kilometer, 1,000 meters",
+      "synonyms": [
+        "kilometer",
+        "kilometre"
+      ],
+      "de": "der Kilometer"
+    }
+  }
+}

@@ -1,0 +1,821 @@
+{
+  "id": "q-fault-glass",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Pseudotachylyte, a dark glassy rock that forms when friction during an earthquake briefly melts the rock along a fault, has long been treated by geologists as a fossil record of ancient seismic slip: wherever veins of it occur, a fault is assumed to have once slipped rapidly enough to generate such heat. Geologist Ines Varga examined glassy veins in an Alpine fault zone and found that some had formed not by friction but by the slow crushing of rock into an ultrafine powder that later fused during deep burial, a process that requires no earthquake at all. Veins of the two origins look nearly identical in the field and can be told apart only by their microscopic textures. Varga's findings therefore suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "most glassy veins that geologists have attributed to earthquakes in the Alps may in fact have formed during slow burial.",
+    "B": "glassy veins cannot serve as evidence of ancient earthquakes, even when their microscopic textures have been examined.",
+    "C": "faults that form glassy veins by crushing slip more slowly during earthquakes than faults that form them by friction do.",
+    "D": "records of ancient earthquakes based only on field identification of glassy veins may overstate how often some faults slipped rapidly."
+  },
+  "answer": "D",
+  "explanation": "The last two sentences carry the pivot: some glassy veins formed without any earthquake, and in the field they look the same as friction melts. A record built from field identification alone would therefore count some non-seismic veins as earthquakes and could overstate rapid slip. D keeps both qualifiers: \"only on field identification\" and \"some faults.\"",
+  "why": {
+    "A": "Overgeneralizes. Varga found that \"some\" veins formed by crushing; nothing says this is true of most veins in the Alps.",
+    "B": "Overreaches. The text says the two kinds can be told apart by microscopic texture, so a vein examined that way can still be evidence of an earthquake.",
+    "C": "Misreads the process. Veins formed by crushing need \"no earthquake at all,\" so they say nothing about how fast a fault slips during one."
+  },
+  "glossary": {
+    "pseudotachylyte": {
+      "lemma": "pseudotachylyte",
+      "pos": "noun",
+      "definition": "a dark, glassy rock formed when friction during an earthquake melts rock along a fault",
+      "synonyms": [
+        "fault glass",
+        "friction melt"
+      ],
+      "de": "der Pseudotachylit"
+    },
+    "dark": {
+      "lemma": "dark",
+      "pos": "adjective",
+      "definition": "having little light or a deep, blackish color",
+      "synonyms": [
+        "dim",
+        "black",
+        "shadowy"
+      ],
+      "de": "dunkel"
+    },
+    "glassy": {
+      "lemma": "glassy",
+      "pos": "adjective",
+      "definition": "smooth, hard and shiny like glass",
+      "synonyms": [
+        "vitreous",
+        "glasslike",
+        "shiny"
+      ],
+      "de": "glasig, glasartig"
+    },
+    "rock": {
+      "lemma": "rock",
+      "pos": "noun",
+      "definition": "the hard solid material that forms the Earth's crust",
+      "synonyms": [
+        "stone",
+        "bedrock",
+        "mineral"
+      ],
+      "de": "das Gestein, der Fels"
+    },
+    "forms": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come into being or develop; to make or produce",
+      "synonyms": [
+        "develop",
+        "arise",
+        "create"
+      ],
+      "de": "entstehen, bilden"
+    },
+    "friction": {
+      "lemma": "friction",
+      "pos": "noun",
+      "definition": "the force that resists movement when one surface rubs against another",
+      "synonyms": [
+        "resistance",
+        "drag",
+        "rubbing"
+      ],
+      "de": "die Reibung"
+    },
+    "earthquake": {
+      "lemma": "earthquake",
+      "pos": "noun",
+      "definition": "a sudden, violent shaking of the ground caused by movement along a fault",
+      "synonyms": [
+        "quake",
+        "tremor",
+        "seism"
+      ],
+      "de": "das Erdbeben"
+    },
+    "briefly": {
+      "lemma": "briefly",
+      "pos": "adverb",
+      "definition": "for a short time",
+      "synonyms": [
+        "momentarily",
+        "fleetingly",
+        "temporarily"
+      ],
+      "de": "kurz, kurzzeitig"
+    },
+    "melts": {
+      "lemma": "melt",
+      "pos": "verb",
+      "definition": "to turn from a solid into a liquid through heat",
+      "synonyms": [
+        "liquefy",
+        "fuse",
+        "dissolve"
+      ],
+      "de": "schmelzen"
+    },
+    "fault": {
+      "lemma": "fault",
+      "pos": "noun",
+      "definition": "a crack in the Earth's crust along which blocks of rock move",
+      "synonyms": [
+        "fracture",
+        "rift",
+        "break"
+      ],
+      "de": "die Verwerfung, die Störung"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "for ages",
+        "for a long time",
+        "for years"
+      ],
+      "de": "seit Langem, lange"
+    },
+    "treated": {
+      "lemma": "treat",
+      "pos": "verb",
+      "definition": "to regard something in a particular way",
+      "synonyms": [
+        "regard",
+        "consider",
+        "view"
+      ],
+      "de": "behandeln, betrachten"
+    },
+    "geologists": {
+      "lemma": "geologist",
+      "pos": "noun",
+      "definition": "a scientist who studies rocks and the structure of the Earth",
+      "synonyms": [
+        "earth scientist",
+        "rock scientist"
+      ],
+      "de": "der Geologe, die Geologin"
+    },
+    "fossil": {
+      "lemma": "fossil",
+      "pos": "adjective",
+      "definition": "preserved in rock from an ancient time",
+      "synonyms": [
+        "petrified",
+        "ancient",
+        "fossilized"
+      ],
+      "de": "fossil, versteinert"
+    },
+    "record": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "a lasting account of past events",
+      "synonyms": [
+        "archive",
+        "register",
+        "chronicle"
+      ],
+      "de": "die Aufzeichnung, das Archiv"
+    },
+    "ancient": {
+      "lemma": "ancient",
+      "pos": "adjective",
+      "definition": "belonging to the very distant past",
+      "synonyms": [
+        "antique",
+        "early",
+        "archaic"
+      ],
+      "de": "antik, alt"
+    },
+    "seismic": {
+      "lemma": "seismic",
+      "pos": "adjective",
+      "definition": "relating to earthquakes or vibrations of the earth",
+      "synonyms": [
+        "earthquake-related",
+        "tectonic"
+      ],
+      "de": "seismisch"
+    },
+    "slip": {
+      "lemma": "slip",
+      "pos": "noun",
+      "definition": "the sliding movement of rock on one side of a fault past the other",
+      "synonyms": [
+        "sliding",
+        "displacement",
+        "movement"
+      ],
+      "de": "der Versatz, die Verschiebung"
+    },
+    "wherever": {
+      "lemma": "wherever",
+      "pos": "conjunction",
+      "definition": "in any place that",
+      "synonyms": [
+        "anywhere",
+        "in whatever place"
+      ],
+      "de": "wohin auch immer"
+    },
+    "veins": {
+      "lemma": "vein",
+      "pos": "noun",
+      "definition": "a thin layer of one kind of rock or mineral running through another",
+      "synonyms": [
+        "seam",
+        "streak",
+        "lode"
+      ],
+      "de": "die Ader, der Gang"
+    },
+    "occur": {
+      "lemma": "occur",
+      "pos": "verb",
+      "definition": "to happen",
+      "synonyms": [
+        "happen",
+        "take place",
+        "come about"
+      ],
+      "de": "geschehen, stattfinden"
+    },
+    "assumed": {
+      "lemma": "assume",
+      "pos": "verb",
+      "definition": "to believe something is true without proof",
+      "synonyms": [
+        "suppose",
+        "presume",
+        "take for granted"
+      ],
+      "de": "annehmen, voraussetzen"
+    },
+    "slipped": {
+      "lemma": "slip",
+      "pos": "verb",
+      "definition": "(of rock along a fault) to slide suddenly",
+      "synonyms": [
+        "slide",
+        "shift",
+        "move"
+      ],
+      "de": "rutschen, sich verschieben"
+    },
+    "rapidly": {
+      "lemma": "rapidly",
+      "pos": "adverb",
+      "definition": "very quickly",
+      "synonyms": [
+        "quickly",
+        "swiftly",
+        "fast"
+      ],
+      "de": "rasch, schnell"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "adverb",
+      "definition": "to the degree that is needed",
+      "synonyms": [
+        "sufficiently",
+        "adequately",
+        "amply"
+      ],
+      "de": "genug, ausreichend"
+    },
+    "generate": {
+      "lemma": "generate",
+      "pos": "verb",
+      "definition": "to produce",
+      "synonyms": [
+        "produce",
+        "create",
+        "make"
+      ],
+      "de": "erzeugen"
+    },
+    "heat": {
+      "lemma": "heat",
+      "pos": "noun",
+      "definition": "high temperature ('heat wave' = a period of unusually hot weather or water)",
+      "synonyms": [
+        "warmth",
+        "hotness"
+      ],
+      "de": "die Hitze"
+    },
+    "geologist": {
+      "lemma": "geologist",
+      "pos": "noun",
+      "definition": "a scientist who studies rocks and the structure of the Earth",
+      "synonyms": [
+        "earth scientist",
+        "rock scientist"
+      ],
+      "de": "der Geologe, die Geologin"
+    },
+    "ines": {
+      "lemma": "Ines",
+      "pos": "proper noun",
+      "definition": "first name of Ines Varga, the geologist in the text",
+      "synonyms": [],
+      "de": "Ines (Vorname)"
+    },
+    "varga": {
+      "lemma": "Varga",
+      "pos": "proper noun",
+      "definition": "surname of Ines Varga, the geologist in the text",
+      "synonyms": [],
+      "de": "Varga (Nachname)"
+    },
+    "examined": {
+      "lemma": "examine",
+      "pos": "verb",
+      "definition": "to look at something closely in order to study it",
+      "synonyms": [
+        "inspect",
+        "study",
+        "analyze"
+      ],
+      "de": "untersuchen"
+    },
+    "alpine": {
+      "lemma": "Alpine",
+      "pos": "adjective",
+      "definition": "of or in the Alps, the high mountain range of central Europe",
+      "synonyms": [
+        "mountain",
+        "Alps"
+      ],
+      "de": "alpin, Alpen-"
+    },
+    "zone": {
+      "lemma": "zone",
+      "pos": "noun",
+      "definition": "an area with a particular feature",
+      "synonyms": [
+        "area",
+        "region",
+        "belt"
+      ],
+      "de": "die Zone"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "formed": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come into existence",
+      "synonyms": [
+        "develop",
+        "originate",
+        "arise"
+      ],
+      "de": "entstehen"
+    },
+    "slow": {
+      "lemma": "slow",
+      "pos": "adjective",
+      "definition": "taking a long time",
+      "synonyms": [
+        "gradual",
+        "unhurried",
+        "leisurely"
+      ],
+      "de": "langsam"
+    },
+    "crushing": {
+      "lemma": "crushing",
+      "pos": "noun",
+      "definition": "pressing something hard so that it breaks into small pieces",
+      "synonyms": [
+        "grinding",
+        "pulverizing",
+        "squeezing"
+      ],
+      "de": "das Zermahlen, das Zerquetschen"
+    },
+    "ultrafine": {
+      "lemma": "ultrafine",
+      "pos": "adjective",
+      "definition": "made of extremely small particles",
+      "synonyms": [
+        "superfine",
+        "microfine",
+        "powdery"
+      ],
+      "de": "ultrafein, feinstkörnig"
+    },
+    "powder": {
+      "lemma": "powder",
+      "pos": "noun",
+      "definition": "a mass of tiny dry particles",
+      "synonyms": [
+        "dust",
+        "grit",
+        "flour"
+      ],
+      "de": "das Pulver"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "at a time after the one mentioned",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "then"
+      ],
+      "de": "später"
+    },
+    "fused": {
+      "lemma": "fuse",
+      "pos": "verb",
+      "definition": "to join or melt together into one solid mass",
+      "synonyms": [
+        "bond",
+        "weld",
+        "merge"
+      ],
+      "de": "verschmelzen"
+    },
+    "deep": {
+      "lemma": "deep",
+      "pos": "adjective",
+      "definition": "far below the surface",
+      "synonyms": [
+        "profound",
+        "subterranean",
+        "low"
+      ],
+      "de": "tief"
+    },
+    "burial": {
+      "lemma": "burial",
+      "pos": "noun",
+      "definition": "in geology, being covered by more and more layers of rock or sediment",
+      "synonyms": [
+        "covering",
+        "entombment",
+        "submergence"
+      ],
+      "de": "die Versenkung, die Überdeckung"
+    },
+    "process": {
+      "lemma": "process",
+      "pos": "noun",
+      "definition": "a series of natural changes or steps",
+      "synonyms": [
+        "sequence",
+        "mechanism",
+        "course"
+      ],
+      "de": "der Prozess, der Vorgang"
+    },
+    "requires": {
+      "lemma": "require",
+      "pos": "verb",
+      "definition": "to need",
+      "synonyms": [
+        "need",
+        "demand",
+        "call for"
+      ],
+      "de": "erfordern, benötigen"
+    },
+    "origins": {
+      "lemma": "origin",
+      "pos": "noun",
+      "definition": "the way or place in which something begins",
+      "synonyms": [
+        "source",
+        "beginning",
+        "cause"
+      ],
+      "de": "der Ursprung, die Entstehung"
+    },
+    "look": {
+      "lemma": "look",
+      "pos": "verb",
+      "definition": "to seem or appear",
+      "synonyms": [
+        "appear",
+        "seem",
+        "resemble"
+      ],
+      "de": "aussehen"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost; not quite",
+      "synonyms": [
+        "almost",
+        "practically",
+        "virtually"
+      ],
+      "de": "fast, beinahe"
+    },
+    "identical": {
+      "lemma": "identical",
+      "pos": "adjective",
+      "definition": "exactly the same in every way",
+      "synonyms": [
+        "the same",
+        "matching",
+        "equal"
+      ],
+      "de": "identisch, gleich"
+    },
+    "field": {
+      "lemma": "field",
+      "pos": "noun",
+      "definition": "the outdoor places where scientists observe things directly (\"in the field\")",
+      "synonyms": [
+        "outdoors",
+        "site",
+        "terrain"
+      ],
+      "de": "das Gelände (\"im Gelände\")"
+    },
+    "told": {
+      "lemma": "tell",
+      "pos": "verb",
+      "definition": "to recognize a difference (\"tell apart\" = distinguish)",
+      "synonyms": [
+        "distinguish",
+        "differentiate",
+        "discern"
+      ],
+      "de": "unterscheiden (\"auseinanderhalten\")"
+    },
+    "apart": {
+      "lemma": "apart",
+      "pos": "adverb",
+      "definition": "separated by a certain distance or time",
+      "synonyms": [
+        "away",
+        "separated",
+        "distant"
+      ],
+      "de": "auseinander, voneinander entfernt"
+    },
+    "microscopic": {
+      "lemma": "microscopic",
+      "pos": "adjective",
+      "definition": "so small it can be seen only with a microscope",
+      "synonyms": [
+        "tiny",
+        "minute",
+        "infinitesimal"
+      ],
+      "de": "mikroskopisch klein"
+    },
+    "textures": {
+      "lemma": "texture",
+      "pos": "noun",
+      "definition": "the internal structure of a rock, such as the size and arrangement of its grains",
+      "synonyms": [
+        "structure",
+        "fabric",
+        "grain"
+      ],
+      "de": "die Textur, das Gefüge"
+    },
+    "findings": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "result",
+        "discovery",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "therefore": {
+      "lemma": "therefore",
+      "pos": "adverb",
+      "definition": "for that reason; as a result",
+      "synonyms": [
+        "thus",
+        "consequently",
+        "hence"
+      ],
+      "de": "deshalb, daher"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show or point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "a decision to pick one option; also one of the possible answers to a question",
+      "synonyms": [
+        "option",
+        "selection",
+        "alternative"
+      ],
+      "de": "die Wahl, die Antwortmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "attributed": {
+      "lemma": "attribute",
+      "pos": "verb",
+      "definition": "to say that something was caused by a particular thing",
+      "synonyms": [
+        "ascribe",
+        "credit",
+        "assign"
+      ],
+      "de": "zuschreiben"
+    },
+    "earthquakes": {
+      "lemma": "earthquake",
+      "pos": "noun",
+      "definition": "a sudden, violent shaking of the ground",
+      "synonyms": [
+        "quake",
+        "tremor",
+        "seism"
+      ],
+      "de": "das Erdbeben"
+    },
+    "alps": {
+      "lemma": "Alps",
+      "pos": "proper noun",
+      "definition": "the high mountain range in central Europe",
+      "synonyms": [],
+      "de": "die Alpen"
+    },
+    "fact": {
+      "lemma": "fact",
+      "pos": "noun",
+      "definition": "something that is true; \"in fact\" means actually",
+      "synonyms": [
+        "truth",
+        "reality",
+        "actuality"
+      ],
+      "de": "die Tatsache; tatsächlich (in fact)"
+    },
+    "serve": {
+      "lemma": "serve",
+      "pos": "verb",
+      "definition": "to function or act as something",
+      "synonyms": [
+        "act",
+        "function",
+        "work"
+      ],
+      "de": "dienen"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show whether something is true",
+      "synonyms": [
+        "proof",
+        "support",
+        "data"
+      ],
+      "de": "der Beweis, die Belege"
+    },
+    "faults": {
+      "lemma": "fault",
+      "pos": "noun",
+      "definition": "a crack in the Earth's crust along which blocks of rock move",
+      "synonyms": [
+        "fracture",
+        "rift",
+        "break"
+      ],
+      "de": "die Verwerfung, die Störung"
+    },
+    "form": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come into being or develop; to make or produce",
+      "synonyms": [
+        "develop",
+        "arise",
+        "create"
+      ],
+      "de": "entstehen, bilden"
+    },
+    "slowly": {
+      "lemma": "slowly",
+      "pos": "adverb",
+      "definition": "at a low speed",
+      "synonyms": [
+        "gradually",
+        "unhurriedly",
+        "sluggishly"
+      ],
+      "de": "langsam"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "a lasting account or list of past events",
+      "synonyms": [
+        "accounts",
+        "registers",
+        "chronicles"
+      ],
+      "de": "die Aufzeichnung, das Verzeichnis"
+    },
+    "based": {
+      "lemma": "base",
+      "pos": "verb",
+      "definition": "used in \"based on\": using something as the reason or starting point",
+      "synonyms": [
+        "founded",
+        "grounded",
+        "relying"
+      ],
+      "de": "basierend (auf), ausgehend (von)"
+    },
+    "identification": {
+      "lemma": "identification",
+      "pos": "noun",
+      "definition": "recognizing what something is",
+      "synonyms": [
+        "recognition",
+        "determination",
+        "naming"
+      ],
+      "de": "die Bestimmung, die Identifizierung"
+    },
+    "overstate": {
+      "lemma": "overstate",
+      "pos": "verb",
+      "definition": "to make something seem larger or more important than it is",
+      "synonyms": [
+        "exaggerate",
+        "inflate",
+        "overplay"
+      ],
+      "de": "übertreiben, überbewerten"
+    }
+  }
+}

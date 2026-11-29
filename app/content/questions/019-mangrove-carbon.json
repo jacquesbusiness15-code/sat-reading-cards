@@ -1,0 +1,525 @@
+{
+  "id": "q-mangrove-carbon",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "Mangroves are trees that grow in coastal intertidal zones."
+    },
+    {
+      "kind": "note",
+      "text": "A study measured the carbon stored per hectare in several kinds of forest."
+    },
+    {
+      "kind": "note",
+      "text": "Mangrove forests stored an average of 1,020 metric tons of carbon per hectare."
+    },
+    {
+      "kind": "note",
+      "text": "Tropical upland forests stored an average of 240 metric tons of carbon per hectare."
+    },
+    {
+      "kind": "note",
+      "text": "Most of the mangrove carbon was held in waterlogged soils beneath the trees."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to emphasize how much more carbon mangrove forests store than tropical upland forests do and to indicate where that carbon is located. Which choice most effectively uses relevant information from the notes to accomplish these goals?",
+  "choices": {
+    "A": "Mangrove forests store more than four times as much carbon per hectare as tropical upland forests do, with most of it held in the waterlogged soils beneath the trees.",
+    "B": "Mangrove forests, which grow in coastal intertidal zones, stored an average of 1,020 metric tons of carbon per hectare in one study.",
+    "C": "Unlike tropical upland forests, which stored an average of 240 metric tons of carbon per hectare, mangrove forests grow in coastal intertidal zones.",
+    "D": "Mangrove forests store about 780 more metric tons of carbon per hectare than tropical upland forests do, most of it in the trees themselves."
+  },
+  "answer": "A",
+  "explanation": "There are two goals: the size of the difference and where the carbon is. 1,020 ÷ 240 ≈ 4.25, so \"more than four times\" is accurate, and the second clause gives the location (waterlogged soils).",
+  "why": {
+    "B": "Gives the mangrove figure but never compares it with upland forests.",
+    "C": "Sets up a contrast but then compares carbon with location, a mismatch, so it never says how much more mangroves store.",
+    "D": "The strongest trap. The difference (1,020 − 240 = 780) is right, but the notes put most mangrove carbon in the waterlogged soils, not the trees."
+  },
+  "glossary": {
+    "mangroves": {
+      "lemma": "mangrove",
+      "pos": "noun",
+      "definition": "a tropical tree that grows in salty water along coasts",
+      "synonyms": [
+        "mangrove trees",
+        "swamp trees"
+      ],
+      "de": "die Mangrove, der Mangrovenbaum"
+    },
+    "trees": {
+      "lemma": "tree",
+      "pos": "noun",
+      "definition": "a tall plant with a wooden trunk and branches",
+      "synonyms": [
+        "timber",
+        "woody plants"
+      ],
+      "de": "der Baum"
+    },
+    "grow": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to live and develop in a particular place",
+      "synonyms": [
+        "thrive",
+        "develop",
+        "flourish"
+      ],
+      "de": "wachsen"
+    },
+    "coastal": {
+      "lemma": "coastal",
+      "pos": "adjective",
+      "definition": "on or near the coast",
+      "synonyms": [
+        "seaside",
+        "shoreline",
+        "littoral"
+      ],
+      "de": "Küsten-, an der Küste"
+    },
+    "intertidal": {
+      "lemma": "intertidal",
+      "pos": "adjective",
+      "definition": "between the high-tide and low-tide lines, covered by the sea only part of the time",
+      "synonyms": [
+        "tidal",
+        "littoral"
+      ],
+      "de": "im Gezeitenbereich, Gezeiten-"
+    },
+    "zones": {
+      "lemma": "zone",
+      "pos": "noun",
+      "definition": "an area with particular features",
+      "synonyms": [
+        "areas",
+        "regions",
+        "belts"
+      ],
+      "de": "die Zone, der Bereich"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a piece of scientific research",
+      "synonyms": [
+        "investigation",
+        "research project",
+        "survey"
+      ],
+      "de": "die Studie"
+    },
+    "measured": {
+      "lemma": "measure",
+      "pos": "verb",
+      "definition": "to find the exact size or amount of something",
+      "synonyms": [
+        "calculated",
+        "quantified",
+        "assessed"
+      ],
+      "de": "messen"
+    },
+    "carbon": {
+      "lemma": "carbon",
+      "pos": "noun",
+      "definition": "a chemical element found in all living things; stored in plants and soil",
+      "synonyms": [
+        "C"
+      ],
+      "de": "der Kohlenstoff"
+    },
+    "stored": {
+      "lemma": "store",
+      "pos": "verb",
+      "definition": "to hold or keep something",
+      "synonyms": [
+        "held",
+        "kept",
+        "contained"
+      ],
+      "de": "speichern"
+    },
+    "per": {
+      "lemma": "per",
+      "pos": "preposition",
+      "definition": "for each",
+      "synonyms": [
+        "for each",
+        "for every",
+        "a"
+      ],
+      "de": "pro, je"
+    },
+    "hectare": {
+      "lemma": "hectare",
+      "pos": "noun",
+      "definition": "a unit of area equal to 10,000 square meters",
+      "synonyms": [
+        "10,000 m²"
+      ],
+      "de": "der Hektar"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "kinds": {
+      "lemma": "kind",
+      "pos": "noun",
+      "definition": "a type or sort",
+      "synonyms": [
+        "types",
+        "sorts",
+        "varieties"
+      ],
+      "de": "die Art, die Sorte"
+    },
+    "forest": {
+      "lemma": "forest",
+      "pos": "noun",
+      "definition": "a large area covered with trees",
+      "synonyms": [
+        "woodland",
+        "woods",
+        "jungle"
+      ],
+      "de": "der Wald"
+    },
+    "mangrove": {
+      "lemma": "mangrove",
+      "pos": "noun",
+      "definition": "a tropical tree that grows in salty water along coasts (here used before a noun: \"mangrove forests\")",
+      "synonyms": [
+        "mangrove tree",
+        "swamp tree"
+      ],
+      "de": "die Mangrove, Mangroven-"
+    },
+    "forests": {
+      "lemma": "forest",
+      "pos": "noun",
+      "definition": "a large area covered with trees",
+      "synonyms": [
+        "woodlands",
+        "woods",
+        "jungles"
+      ],
+      "de": "der Wald"
+    },
+    "average": {
+      "lemma": "average",
+      "pos": "noun",
+      "definition": "the typical amount, found by adding numbers and dividing by how many there are",
+      "synonyms": [
+        "mean",
+        "norm",
+        "typical amount"
+      ],
+      "de": "der Durchschnitt"
+    },
+    "metric": {
+      "lemma": "metric",
+      "pos": "adjective",
+      "definition": "using the system based on meters and kilograms (\"metric ton\" = 1,000 kg)",
+      "synonyms": [
+        "decimal",
+        "SI"
+      ],
+      "de": "metrisch"
+    },
+    "tons": {
+      "lemma": "ton",
+      "pos": "noun",
+      "definition": "a unit of weight (a metric ton is 1,000 kilograms)",
+      "synonyms": [
+        "tonnes"
+      ],
+      "de": "die Tonne"
+    },
+    "tropical": {
+      "lemma": "tropical",
+      "pos": "adjective",
+      "definition": "from or in the hot regions near the equator",
+      "synonyms": [
+        "equatorial",
+        "hot",
+        "humid"
+      ],
+      "de": "tropisch"
+    },
+    "upland": {
+      "lemma": "upland",
+      "pos": "adjective",
+      "definition": "on higher ground, away from the coast",
+      "synonyms": [
+        "highland",
+        "hill",
+        "inland"
+      ],
+      "de": "Hochland-, im Bergland"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to keep or contain",
+      "synonyms": [
+        "stored",
+        "kept",
+        "contained"
+      ],
+      "de": "halten, speichern"
+    },
+    "waterlogged": {
+      "lemma": "waterlogged",
+      "pos": "adjective",
+      "definition": "completely full of water",
+      "synonyms": [
+        "saturated",
+        "soaked",
+        "sodden"
+      ],
+      "de": "wassergesättigt, durchnässt"
+    },
+    "soils": {
+      "lemma": "soil",
+      "pos": "noun",
+      "definition": "the top layer of earth in which plants grow",
+      "synonyms": [
+        "earth",
+        "ground",
+        "dirt"
+      ],
+      "de": "der Boden, die Erde"
+    },
+    "beneath": {
+      "lemma": "beneath",
+      "pos": "preposition",
+      "definition": "under; below",
+      "synonyms": [
+        "under",
+        "below",
+        "underneath"
+      ],
+      "de": "unter, unterhalb"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "written down",
+        "made",
+        "jotted down"
+      ],
+      "de": "(Notizen) machen, anfertigen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short piece of writing that helps you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "emphasize": {
+      "lemma": "emphasize",
+      "pos": "verb",
+      "definition": "to give special importance to something",
+      "synonyms": [
+        "stress",
+        "highlight",
+        "underline"
+      ],
+      "de": "betonen, hervorheben"
+    },
+    "store": {
+      "lemma": "store",
+      "pos": "verb",
+      "definition": "to hold or keep something",
+      "synonyms": [
+        "hold",
+        "keep",
+        "contain"
+      ],
+      "de": "speichern"
+    },
+    "indicate": {
+      "lemma": "indicate",
+      "pos": "verb",
+      "definition": "to show or point out",
+      "synonyms": [
+        "show",
+        "point out",
+        "state"
+      ],
+      "de": "angeben, zeigen"
+    },
+    "located": {
+      "lemma": "located",
+      "pos": "adjective",
+      "definition": "found in a particular place",
+      "synonyms": [
+        "situated",
+        "found",
+        "placed"
+      ],
+      "de": "gelegen, befindlich"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahlmöglichkeit, die Antwortoption"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that achieves the desired result well",
+      "synonyms": [
+        "successfully",
+        "efficiently",
+        "well"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to do something with a thing for a purpose",
+      "synonyms": [
+        "employs",
+        "applies",
+        "utilizes"
+      ],
+      "de": "verwenden, nutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goals": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aims",
+        "objectives",
+        "purposes"
+      ],
+      "de": "das Ziel"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "used to multiply (in \"four times as much\")",
+      "synonyms": [
+        "-fold",
+        "multiples"
+      ],
+      "de": "-mal (\"viermal so viel\")"
+    },
+    "unlike": {
+      "lemma": "unlike",
+      "pos": "preposition",
+      "definition": "in contrast to; different from",
+      "synonyms": [
+        "in contrast to",
+        "different from",
+        "as opposed to"
+      ],
+      "de": "im Gegensatz zu, anders als"
+    }
+  }
+}

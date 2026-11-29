@@ -1,0 +1,717 @@
+{
+  "id": "q-ev-rebate-dealers",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "When governments subsidize electric vehicles, part of the money can end up with sellers rather than buyers, since dealers may raise prices on eligible cars. Economists expect such capture to be greatest when the subsidy reaches buyers at the moment of sale rather than as a tax credit months later. Two neighboring states adopted subsidies in the same year, State A as a $2,500 rebate deducted at the dealership and State B as a $5,000 tax credit. Comparing eligible electric vehicles with ones priced just above each state's cap, economist Ilse Varga-Holm concludes that dealers captured a larger share of the subsidy in State A."
+    }
+  ],
+  "table": {
+    "title": "Change in average sale price in the year after the subsidies began",
+    "columns": [
+      "State",
+      "Vehicles",
+      "Change in average price"
+    ],
+    "rows": [
+      [
+        "A",
+        "Eligible electric vehicles",
+        "+$1,900"
+      ],
+      [
+        "A",
+        "Electric vehicles priced just above the cap",
+        "+$700"
+      ],
+      [
+        "B",
+        "Eligible electric vehicles",
+        "+$1,800"
+      ],
+      [
+        "B",
+        "Electric vehicles priced just above the cap",
+        "+$400"
+      ]
+    ]
+  },
+  "question": "Which choice most effectively uses data from the table to support Varga-Holm's conclusion?",
+  "choices": {
+    "A": "In State A, eligible vehicles rose $1,200 more in price than vehicles just above the cap, close to half of the state's rebate.",
+    "B": "Eligible vehicles rose $1,900 in price in State A, more than the $1,800 rise in State B, where the subsidy came months later.",
+    "C": "Eligible vehicles' extra price rise over vehicles just above the cap was $1,200 of $2,500 in State A and $1,400 of $5,000 in State B.",
+    "D": "In State B, where buyers waited months for the credit, eligible vehicles' extra price rise over vehicles above the cap was under a third of it."
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "Dealer capture is the extra price rise on eligible cars over cars just above the cap, which face the same market without the subsidy. That extra is 1,900 − 700 = $1,200 in State A and 1,800 − 400 = $1,400 in State B. The conclusion is about share, and the subsidies differ in size: $1,200 is 48 percent of A's $2,500, while $1,400 is 28 percent of B's $5,000. Only C gives both states' extra rise against each subsidy.",
+  "why": {
+    "A": "The strongest trap: it uses the right measure and even turns it into a share, but for State A only. Without State B's share there is no basis for saying A's was larger.",
+    "B": "Raw price changes include each state's general price trend (cars without the subsidy rose $700 in A but only $400 in B) and ignore that B's subsidy was twice as large, so they cannot show which state's dealers took the larger share.",
+    "D": "Half the comparison. A share under a third in State B fits the economists' expectation about delayed credits, but without State A's share it does not show that A's was larger."
+  },
+  "glossary": {
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employs",
+        "applies",
+        "draws on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and numbers collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ],
+      "de": "die Daten"
+    },
+    "table": {
+      "lemma": "table",
+      "pos": "noun",
+      "definition": "a set of facts or numbers arranged in rows and columns",
+      "synonyms": [
+        "chart",
+        "grid",
+        "tabulation"
+      ],
+      "de": "die Tabelle"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to give evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "economist": {
+      "lemma": "economist",
+      "pos": "noun",
+      "definition": "an expert who studies how money, goods and work are produced and shared",
+      "synonyms": [
+        "financial analyst",
+        "political economist"
+      ],
+      "de": "der Ökonom, die Ökonomin"
+    },
+    "economists": {
+      "lemma": "economist",
+      "pos": "noun",
+      "definition": "experts who study how money, goods and work are produced and shared",
+      "synonyms": [
+        "financial analysts",
+        "political economists"
+      ],
+      "de": "die Ökonomen"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used instead of repeating a noun already mentioned",
+      "synonyms": [
+        "those",
+        "the others"
+      ],
+      "de": "die (welche), solche"
+    },
+    "rose": {
+      "lemma": "rise",
+      "pos": "verb",
+      "definition": "to go up in amount",
+      "synonyms": [
+        "increased",
+        "climbed",
+        "went up"
+      ],
+      "de": "stiegen"
+    },
+    "governments": {
+      "lemma": "government",
+      "pos": "noun",
+      "definition": "groups that rule a country or state",
+      "synonyms": [
+        "authorities",
+        "states",
+        "administrations"
+      ],
+      "de": "die Regierungen"
+    },
+    "subsidize": {
+      "lemma": "subsidize",
+      "pos": "verb",
+      "definition": "to pay part of the cost of something with public money",
+      "synonyms": [
+        "fund",
+        "support",
+        "underwrite"
+      ],
+      "de": "subventionieren"
+    },
+    "electric": {
+      "lemma": "electric",
+      "pos": "adjective",
+      "definition": "powered by electricity",
+      "synonyms": [
+        "battery-powered",
+        "electrical"
+      ],
+      "de": "elektrisch"
+    },
+    "vehicles": {
+      "lemma": "vehicle",
+      "pos": "noun",
+      "definition": "cars and other machines for carrying people",
+      "synonyms": [
+        "cars",
+        "automobiles",
+        "motor vehicles"
+      ],
+      "de": "die Fahrzeuge"
+    },
+    "part": {
+      "lemma": "part",
+      "pos": "noun",
+      "definition": "a portion of a whole",
+      "synonyms": [
+        "portion",
+        "share",
+        "fraction"
+      ],
+      "de": "der Teil"
+    },
+    "money": {
+      "lemma": "money",
+      "pos": "noun",
+      "definition": "funds",
+      "synonyms": [
+        "funds",
+        "cash",
+        "payment"
+      ],
+      "de": "das Geld"
+    },
+    "end": {
+      "lemma": "end up",
+      "pos": "phrasal verb",
+      "definition": "'end up' = to finally be somewhere",
+      "synonyms": [
+        "wind up",
+        "land",
+        "finish"
+      ],
+      "de": "landen, schließlich gelangen"
+    },
+    "sellers": {
+      "lemma": "seller",
+      "pos": "noun",
+      "definition": "people or businesses that sell something",
+      "synonyms": [
+        "vendors",
+        "dealers",
+        "merchants"
+      ],
+      "de": "die Verkäufer"
+    },
+    "buyers": {
+      "lemma": "buyer",
+      "pos": "noun",
+      "definition": "people who buy something",
+      "synonyms": [
+        "purchasers",
+        "customers",
+        "shoppers"
+      ],
+      "de": "die Käufer"
+    },
+    "dealers": {
+      "lemma": "dealer",
+      "pos": "noun",
+      "definition": "businesses that sell cars",
+      "synonyms": [
+        "sellers",
+        "car dealerships",
+        "vendors"
+      ],
+      "de": "die Händler"
+    },
+    "raise": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to increase",
+      "synonyms": [
+        "increase",
+        "lift",
+        "push up"
+      ],
+      "de": "erhöhen"
+    },
+    "prices": {
+      "lemma": "price",
+      "pos": "noun",
+      "definition": "amounts of money charged",
+      "synonyms": [
+        "costs",
+        "charges",
+        "rates"
+      ],
+      "de": "die Preise"
+    },
+    "eligible": {
+      "lemma": "eligible",
+      "pos": "adjective",
+      "definition": "meeting the rules to receive something",
+      "synonyms": [
+        "qualifying",
+        "entitled",
+        "qualified"
+      ],
+      "de": "berechtigt, förderfähig"
+    },
+    "cars": {
+      "lemma": "car",
+      "pos": "noun",
+      "definition": "motor vehicles for carrying people",
+      "synonyms": [
+        "automobiles",
+        "vehicles",
+        "autos"
+      ],
+      "de": "die Autos"
+    },
+    "expect": {
+      "lemma": "expect",
+      "pos": "verb",
+      "definition": "to think something will happen",
+      "synonyms": [
+        "predict",
+        "anticipate",
+        "forecast"
+      ],
+      "de": "erwarten"
+    },
+    "capture": {
+      "lemma": "capture",
+      "pos": "noun",
+      "definition": "taking for oneself something meant for others",
+      "synonyms": [
+        "seizure",
+        "appropriation",
+        "taking"
+      ],
+      "de": "die Abschöpfung, die Aneignung"
+    },
+    "greatest": {
+      "lemma": "great",
+      "pos": "adjective",
+      "definition": "largest in amount",
+      "synonyms": [
+        "largest",
+        "biggest",
+        "highest"
+      ],
+      "de": "größte"
+    },
+    "subsidy": {
+      "lemma": "subsidy",
+      "pos": "noun",
+      "definition": "money from the government that pays part of a cost",
+      "synonyms": [
+        "grant",
+        "allowance",
+        "aid"
+      ],
+      "de": "die Subvention, der Zuschuss"
+    },
+    "reaches": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at; to get to",
+      "synonyms": [
+        "gets to",
+        "arrives at",
+        "comes to"
+      ],
+      "de": "erreicht"
+    },
+    "moment": {
+      "lemma": "moment",
+      "pos": "noun",
+      "definition": "a particular point in time",
+      "synonyms": [
+        "instant",
+        "point",
+        "time"
+      ],
+      "de": "der Moment, der Zeitpunkt"
+    },
+    "sale": {
+      "lemma": "sale",
+      "pos": "noun",
+      "definition": "the act of selling something",
+      "synonyms": [
+        "purchase",
+        "transaction",
+        "deal"
+      ],
+      "de": "der Verkauf"
+    },
+    "tax": {
+      "lemma": "tax",
+      "pos": "noun",
+      "definition": "money that people must pay to the government; here used before a noun",
+      "synonyms": [
+        "levy",
+        "duty"
+      ],
+      "de": "die Steuer; Steuer-"
+    },
+    "credit": {
+      "lemma": "credit",
+      "pos": "noun",
+      "definition": "an amount taken off what someone owes ('tax credit')",
+      "synonyms": [
+        "deduction",
+        "allowance",
+        "refund"
+      ],
+      "de": "die Gutschrift"
+    },
+    "price": {
+      "lemma": "price",
+      "pos": "noun",
+      "definition": "the amount of money charged",
+      "synonyms": [
+        "cost",
+        "charge",
+        "sum"
+      ],
+      "de": "der Preis"
+    },
+    "neighboring": {
+      "lemma": "neighboring",
+      "pos": "adjective",
+      "definition": "next to each other",
+      "synonyms": [
+        "adjacent",
+        "bordering",
+        "nearby"
+      ],
+      "de": "benachbart"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "noun",
+      "definition": "regions with their own government within a country",
+      "synonyms": [
+        "provinces",
+        "regions",
+        "territories"
+      ],
+      "de": "die Bundesstaaten"
+    },
+    "b": {
+      "lemma": "B",
+      "pos": "proper noun",
+      "definition": "letter used as the name of the second state in the text",
+      "synonyms": [],
+      "de": "B (Name eines Bundesstaates)"
+    },
+    "adopted": {
+      "lemma": "adopt",
+      "pos": "verb",
+      "definition": "to begin to use a policy",
+      "synonyms": [
+        "introduced",
+        "enacted",
+        "took up"
+      ],
+      "de": "führten ein"
+    },
+    "subsidies": {
+      "lemma": "subsidy",
+      "pos": "noun",
+      "definition": "money from the government that pays part of a cost",
+      "synonyms": [
+        "grants",
+        "allowances",
+        "aid"
+      ],
+      "de": "die Subventionen"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "rebate": {
+      "lemma": "rebate",
+      "pos": "noun",
+      "definition": "an amount taken off a price",
+      "synonyms": [
+        "discount",
+        "reduction",
+        "refund"
+      ],
+      "de": "der Preisnachlass, der Rabatt"
+    },
+    "deducted": {
+      "lemma": "deduct",
+      "pos": "verb",
+      "definition": "to take away an amount",
+      "synonyms": [
+        "subtracted",
+        "taken off",
+        "removed"
+      ],
+      "de": "abgezogen"
+    },
+    "dealership": {
+      "lemma": "dealership",
+      "pos": "noun",
+      "definition": "a business or showroom that sells cars",
+      "synonyms": [
+        "car dealer",
+        "showroom",
+        "auto seller"
+      ],
+      "de": "das Autohaus"
+    },
+    "comparing": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to look at things side by side to find differences",
+      "synonyms": [
+        "contrasting",
+        "setting side by side",
+        "weighing"
+      ],
+      "de": "vergleichen"
+    },
+    "priced": {
+      "lemma": "price",
+      "pos": "verb",
+      "definition": "to set the price of something",
+      "synonyms": [
+        "costed",
+        "valued",
+        "listed"
+      ],
+      "de": "mit einem Preis versehen"
+    },
+    "cap": {
+      "lemma": "cap",
+      "pos": "noun",
+      "definition": "an upper limit",
+      "synonyms": [
+        "limit",
+        "ceiling",
+        "maximum"
+      ],
+      "de": "die Obergrenze"
+    },
+    "ilse": {
+      "lemma": "Ilse",
+      "pos": "proper noun",
+      "definition": "first name of the economist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Ökonomin"
+    },
+    "varga-holm": {
+      "lemma": "Varga-Holm",
+      "pos": "proper noun",
+      "definition": "family name of the economist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Ökonomin"
+    },
+    "concludes": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "to decide after considering evidence",
+      "synonyms": [
+        "infers",
+        "determines",
+        "decides"
+      ],
+      "de": "folgert"
+    },
+    "captured": {
+      "lemma": "capture",
+      "pos": "verb",
+      "definition": "to take for oneself",
+      "synonyms": [
+        "took",
+        "seized",
+        "gained"
+      ],
+      "de": "abschöpften, an sich zogen"
+    },
+    "state": {
+      "lemma": "state",
+      "pos": "noun",
+      "definition": "a region with its own government within a country",
+      "synonyms": [
+        "province",
+        "region",
+        "territory"
+      ],
+      "de": "der Bundesstaat"
+    },
+    "conclusion": {
+      "lemma": "conclusion",
+      "pos": "noun",
+      "definition": "a judgment reached after considering evidence",
+      "synonyms": [
+        "verdict",
+        "inference",
+        "finding"
+      ],
+      "de": "die Schlussfolgerung"
+    },
+    "extra": {
+      "lemma": "extra",
+      "pos": "adjective",
+      "definition": "more than usual; additional",
+      "synonyms": [
+        "additional",
+        "further",
+        "added"
+      ],
+      "de": "zusätzlich"
+    },
+    "rise": {
+      "lemma": "rise",
+      "pos": "noun",
+      "definition": "an increase",
+      "synonyms": [
+        "increase",
+        "climb",
+        "gain"
+      ],
+      "de": "der Anstieg"
+    },
+    "months": {
+      "lemma": "month",
+      "pos": "noun",
+      "definition": "periods of about four weeks",
+      "synonyms": [
+        "four-week periods"
+      ],
+      "de": "die Monate"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "after some time",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "thereafter"
+      ],
+      "de": "später"
+    },
+    "larger": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "bigger",
+      "synonyms": [
+        "bigger",
+        "greater"
+      ],
+      "de": "größer"
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "noun",
+      "definition": "a part of a whole",
+      "synonyms": [
+        "portion",
+        "proportion",
+        "fraction"
+      ],
+      "de": "der Anteil"
+    },
+    "close": {
+      "lemma": "close to",
+      "pos": "phrase",
+      "definition": "'close to' = nearly",
+      "synonyms": [
+        "nearly",
+        "almost",
+        "about"
+      ],
+      "de": "fast, nahezu"
+    },
+    "half": {
+      "lemma": "half",
+      "pos": "noun",
+      "definition": "one of two equal parts",
+      "synonyms": [
+        "fifty percent",
+        "one-half"
+      ],
+      "de": "die Hälfte"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to arrive",
+      "synonyms": [
+        "arrived",
+        "was paid",
+        "reached buyers"
+      ],
+      "de": "kam"
+    },
+    "waited": {
+      "lemma": "wait",
+      "pos": "verb",
+      "definition": "to stay until something happens",
+      "synonyms": [
+        "held on",
+        "stayed",
+        "remained"
+      ],
+      "de": "warteten"
+    }
+  }
+}

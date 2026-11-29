@@ -1,0 +1,717 @@
+{
+  "id": "q-rice-awd",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "In alternate wetting and drying (AWD), a water-management method for rice, farmers let flooded paddies dry out periodically instead of keeping them submerged all season. Because the microbes that produce methane, a potent greenhouse gas, thrive in waterlogged soil, AWD can lower a paddy's emissions. Agronomist Duc Pham, who compared AWD with continuous flooding at four sites, claims that the method can reduce methane emissions substantially without meaningfully lowering grain yields."
+    }
+  ],
+  "table": {
+    "title": "Change under AWD compared with continuous flooding",
+    "columns": [
+      "Site",
+      "Water use (% change)",
+      "Methane emissions (% change)",
+      "Grain yield (% change)"
+    ],
+    "rows": [
+      [
+        "1",
+        "−22",
+        "−8",
+        "0.0"
+      ],
+      [
+        "2",
+        "−38",
+        "−52",
+        "−9.4"
+      ],
+      [
+        "3",
+        "−30",
+        "−48",
+        "−0.6"
+      ],
+      [
+        "4",
+        "−35",
+        "−11",
+        "+1.2"
+      ]
+    ]
+  },
+  "question": "Which choice most effectively uses data from the table to support Pham's claim?",
+  "choices": {
+    "A": "At Site 2, methane emissions fell by 52 percent, the largest reduction at any of the four sites.",
+    "B": "Using 35 percent less water than continuous flooding did, Site 4 produced 1.2 percent more grain.",
+    "C": "Methane emissions at Site 3 fell by 48 percent, while grain yield there declined by less than 1 percent.",
+    "D": "Grain yield at Site 1 was unchanged under AWD, and methane emissions there declined as well."
+  },
+  "answer": "C",
+  "explanation": "Pham's claim has two parts: a substantial cut in methane and no meaningful loss of yield. Site 3 shows both: methane −48% and yield only −0.6%.",
+  "why": {
+    "A": "True but half the claim. Site 2's methane cut is the largest, but its yield fell 9.4%, a meaningful loss, so it actually works against Pham's claim.",
+    "B": "True but off target. The claim is about methane and yield; water use is not part of it, and Site 4's methane figure is not cited.",
+    "D": "True but too weak. Site 1's yield held steady, but its methane fell only 8%, not the substantial reduction the claim requires."
+  },
+  "glossary": {
+    "alternate": {
+      "lemma": "alternate",
+      "pos": "adjective",
+      "definition": "happening by turns, first one and then the other",
+      "synonyms": [
+        "alternating",
+        "rotating",
+        "successive"
+      ],
+      "de": "abwechselnd"
+    },
+    "wetting": {
+      "lemma": "wetting",
+      "pos": "noun",
+      "definition": "making something wet",
+      "synonyms": [
+        "soaking",
+        "flooding",
+        "watering"
+      ],
+      "de": "das Befeuchten, das Fluten"
+    },
+    "drying": {
+      "lemma": "drying",
+      "pos": "noun",
+      "definition": "making or becoming dry",
+      "synonyms": [
+        "draining",
+        "desiccation"
+      ],
+      "de": "das Trocknen"
+    },
+    "awd": {
+      "lemma": "AWD",
+      "pos": "proper noun",
+      "definition": "short for alternate wetting and drying, a way of watering rice",
+      "synonyms": [],
+      "de": "AWD (abwechselndes Fluten und Trocknen)"
+    },
+    "water-management": {
+      "lemma": "water-management",
+      "pos": "adjective",
+      "definition": "relating to how water is used and controlled",
+      "synonyms": [
+        "irrigation",
+        "water-control"
+      ],
+      "de": "Wasserbewirtschaftungs-"
+    },
+    "method": {
+      "lemma": "method",
+      "pos": "noun",
+      "definition": "a way of doing something",
+      "synonyms": [
+        "technique",
+        "approach",
+        "system"
+      ],
+      "de": "die Methode"
+    },
+    "rice": {
+      "lemma": "rice",
+      "pos": "noun",
+      "definition": "a grain grown in flooded fields",
+      "synonyms": [
+        "paddy",
+        "grain"
+      ],
+      "de": "der Reis"
+    },
+    "farmers": {
+      "lemma": "farmer",
+      "pos": "noun",
+      "definition": "a person who grows crops or raises animals",
+      "synonyms": [
+        "grower",
+        "cultivator",
+        "agriculturalist"
+      ],
+      "de": "der Landwirt, die Landwirtin"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "definition": "to allow",
+      "synonyms": [
+        "allow",
+        "permit"
+      ],
+      "de": "lassen"
+    },
+    "flooded": {
+      "lemma": "flooded",
+      "pos": "adjective",
+      "definition": "covered with water",
+      "synonyms": [
+        "submerged",
+        "waterlogged",
+        "inundated"
+      ],
+      "de": "überflutet"
+    },
+    "paddies": {
+      "lemma": "paddy",
+      "pos": "noun",
+      "definition": "a flooded field where rice is grown",
+      "synonyms": [
+        "rice fields",
+        "paddy fields"
+      ],
+      "de": "das Reisfeld"
+    },
+    "dry": {
+      "lemma": "dry",
+      "pos": "adjective",
+      "definition": "without water (dry out = become dry)",
+      "synonyms": [
+        "parched",
+        "drained",
+        "arid"
+      ],
+      "de": "trocken"
+    },
+    "periodically": {
+      "lemma": "periodically",
+      "pos": "adverb",
+      "definition": "from time to time, at intervals",
+      "synonyms": [
+        "occasionally",
+        "at intervals",
+        "regularly"
+      ],
+      "de": "periodisch, zeitweise"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "in place of something else",
+      "synonyms": [
+        "rather",
+        "alternatively"
+      ],
+      "de": "stattdessen"
+    },
+    "keeping": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to make something stay in a certain state",
+      "synonyms": [
+        "maintaining",
+        "holding",
+        "leaving"
+      ],
+      "de": "halten"
+    },
+    "submerged": {
+      "lemma": "submerged",
+      "pos": "adjective",
+      "definition": "under water",
+      "synonyms": [
+        "flooded",
+        "underwater",
+        "immersed"
+      ],
+      "de": "unter Wasser"
+    },
+    "season": {
+      "lemma": "season",
+      "pos": "noun",
+      "definition": "the period of the year when a crop is grown",
+      "synonyms": [
+        "growing period",
+        "crop cycle"
+      ],
+      "de": "die Saison, die Vegetationsperiode"
+    },
+    "microbes": {
+      "lemma": "microbe",
+      "pos": "noun",
+      "definition": "a living thing too small to see without a microscope",
+      "synonyms": [
+        "microorganism",
+        "bacterium",
+        "germ"
+      ],
+      "de": "die Mikrobe"
+    },
+    "produce": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to make or give off",
+      "synonyms": [
+        "generate",
+        "release",
+        "emit"
+      ],
+      "de": "erzeugen"
+    },
+    "methane": {
+      "lemma": "methane",
+      "pos": "noun",
+      "definition": "a gas without color or smell that traps heat in the atmosphere",
+      "synonyms": [
+        "natural gas",
+        "CH4"
+      ],
+      "de": "das Methan"
+    },
+    "potent": {
+      "lemma": "potent",
+      "pos": "adjective",
+      "definition": "very strong in effect",
+      "synonyms": [
+        "powerful",
+        "strong",
+        "forceful"
+      ],
+      "de": "stark, wirksam"
+    },
+    "greenhouse": {
+      "lemma": "greenhouse",
+      "pos": "noun",
+      "definition": "a glass building for plants; a greenhouse gas traps heat in the atmosphere",
+      "synonyms": [
+        "glasshouse",
+        "hothouse"
+      ],
+      "de": "das Treibhaus"
+    },
+    "gas": {
+      "lemma": "gas",
+      "pos": "noun",
+      "definition": "a substance like air that is neither solid nor liquid",
+      "synonyms": [
+        "vapor",
+        "fume"
+      ],
+      "de": "das Gas"
+    },
+    "thrive": {
+      "lemma": "thrive",
+      "pos": "verb",
+      "definition": "to grow and do well",
+      "synonyms": [
+        "flourish",
+        "prosper",
+        "grow"
+      ],
+      "de": "gedeihen"
+    },
+    "waterlogged": {
+      "lemma": "waterlogged",
+      "pos": "adjective",
+      "definition": "completely full of water",
+      "synonyms": [
+        "saturated",
+        "soaked",
+        "sodden"
+      ],
+      "de": "wassergesättigt"
+    },
+    "soil": {
+      "lemma": "soil",
+      "pos": "noun",
+      "definition": "the top layer of earth in which plants grow",
+      "synonyms": [
+        "earth",
+        "ground",
+        "mud"
+      ],
+      "de": "der Boden"
+    },
+    "lower": {
+      "lemma": "lower",
+      "pos": "verb",
+      "definition": "to make less",
+      "synonyms": [
+        "reduce",
+        "cut",
+        "decrease"
+      ],
+      "de": "senken"
+    },
+    "paddy": {
+      "lemma": "paddy",
+      "pos": "noun",
+      "definition": "a flooded field where rice is grown",
+      "synonyms": [
+        "rice field",
+        "paddy field"
+      ],
+      "de": "das Reisfeld"
+    },
+    "emissions": {
+      "lemma": "emission",
+      "pos": "noun",
+      "definition": "a gas sent out into the air",
+      "synonyms": [
+        "discharges",
+        "releases",
+        "output"
+      ],
+      "de": "die Emission, der Ausstoß"
+    },
+    "agronomist": {
+      "lemma": "agronomist",
+      "pos": "noun",
+      "definition": "a scientist who studies soil and how to grow crops",
+      "synonyms": [
+        "crop scientist",
+        "agricultural scientist"
+      ],
+      "de": "der Agronom, die Agronomin"
+    },
+    "duc": {
+      "lemma": "Duc",
+      "pos": "proper noun",
+      "definition": "first name of Duc Pham, an agronomist in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Agronomen"
+    },
+    "pham": {
+      "lemma": "Pham",
+      "pos": "proper noun",
+      "definition": "surname of Duc Pham, an agronomist in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Agronomen"
+    },
+    "compared": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to examine things to see how they are alike or different",
+      "synonyms": [
+        "contrasted",
+        "weighed",
+        "tested against"
+      ],
+      "de": "verglichen"
+    },
+    "continuous": {
+      "lemma": "continuous",
+      "pos": "adjective",
+      "definition": "going on without stopping",
+      "synonyms": [
+        "constant",
+        "uninterrupted",
+        "permanent"
+      ],
+      "de": "ständig, durchgehend"
+    },
+    "flooding": {
+      "lemma": "flooding",
+      "pos": "noun",
+      "definition": "covering land with water",
+      "synonyms": [
+        "inundation",
+        "submersion",
+        "watering"
+      ],
+      "de": "die Flutung, das Überfluten"
+    },
+    "sites": {
+      "lemma": "site",
+      "pos": "noun",
+      "definition": "a place where something is located or tested",
+      "synonyms": [
+        "locations",
+        "places",
+        "plots"
+      ],
+      "de": "der Standort"
+    },
+    "claims": {
+      "lemma": "claim",
+      "pos": "verb",
+      "definition": "to state that something is true",
+      "synonyms": [
+        "asserts",
+        "maintains",
+        "contends"
+      ],
+      "de": "behauptet"
+    },
+    "reduce": {
+      "lemma": "reduce",
+      "pos": "verb",
+      "definition": "to make smaller in amount",
+      "synonyms": [
+        "lower",
+        "cut",
+        "decrease"
+      ],
+      "de": "senken, verringern"
+    },
+    "substantially": {
+      "lemma": "substantially",
+      "pos": "adverb",
+      "definition": "by a large amount",
+      "synonyms": [
+        "considerably",
+        "significantly",
+        "greatly"
+      ],
+      "de": "erheblich, wesentlich"
+    },
+    "meaningfully": {
+      "lemma": "meaningfully",
+      "pos": "adverb",
+      "definition": "by an amount large enough to matter",
+      "synonyms": [
+        "significantly",
+        "noticeably",
+        "appreciably"
+      ],
+      "de": "nennenswert, merklich"
+    },
+    "lowering": {
+      "lemma": "lower",
+      "pos": "verb",
+      "definition": "to make less",
+      "synonyms": [
+        "reducing",
+        "cutting",
+        "decreasing"
+      ],
+      "de": "senken"
+    },
+    "grain": {
+      "lemma": "grain",
+      "pos": "noun",
+      "definition": "the seeds of a cereal crop such as rice",
+      "synonyms": [
+        "cereal",
+        "seed",
+        "crop"
+      ],
+      "de": "das Korn, das Getreide"
+    },
+    "yields": {
+      "lemma": "yield",
+      "pos": "noun",
+      "definition": "the amount of a crop produced",
+      "synonyms": [
+        "harvests",
+        "output",
+        "production"
+      ],
+      "de": "der Ertrag"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that achieves the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "well"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employs",
+        "applies",
+        "draws on"
+      ],
+      "de": "verwendet, nutzt"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and numbers collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ],
+      "de": "die Daten"
+    },
+    "table": {
+      "lemma": "table",
+      "pos": "noun",
+      "definition": "a set of facts or numbers arranged in rows and columns",
+      "synonyms": [
+        "chart",
+        "grid",
+        "tabulation"
+      ],
+      "de": "die Tabelle"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to give evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "confirm"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "claim": {
+      "lemma": "claim",
+      "pos": "noun",
+      "definition": "a statement that something is true",
+      "synonyms": [
+        "assertion",
+        "contention",
+        "argument"
+      ],
+      "de": "die Behauptung"
+    },
+    "site": {
+      "lemma": "site",
+      "pos": "noun",
+      "definition": "a place where something is located or tested",
+      "synonyms": [
+        "location",
+        "place",
+        "plot"
+      ],
+      "de": "der Standort"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become less in amount",
+      "synonyms": [
+        "dropped",
+        "declined",
+        "decreased"
+      ],
+      "de": "fielen, sanken"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "definition": "parts in every hundred",
+      "synonyms": [
+        "%",
+        "per cent"
+      ],
+      "de": "das Prozent"
+    },
+    "largest": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "greatest in size or amount (largest = the greatest)",
+      "synonyms": [
+        "biggest",
+        "greatest",
+        "highest"
+      ],
+      "de": "größte"
+    },
+    "reduction": {
+      "lemma": "reduction",
+      "pos": "noun",
+      "definition": "a decrease in amount",
+      "synonyms": [
+        "decrease",
+        "cut",
+        "decline"
+      ],
+      "de": "die Verringerung"
+    },
+    "using": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "consuming",
+        "employing",
+        "drawing on"
+      ],
+      "de": "verbrauchend, verwendend"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid used to flood rice fields",
+      "synonyms": [
+        "H2O",
+        "fluid"
+      ],
+      "de": "das Wasser"
+    },
+    "produced": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to grow or make",
+      "synonyms": [
+        "yielded",
+        "grew",
+        "harvested"
+      ],
+      "de": "produzierte"
+    },
+    "yield": {
+      "lemma": "yield",
+      "pos": "noun",
+      "definition": "the amount of a crop produced",
+      "synonyms": [
+        "harvest",
+        "output",
+        "production"
+      ],
+      "de": "der Ertrag"
+    },
+    "declined": {
+      "lemma": "decline",
+      "pos": "verb",
+      "definition": "to become less",
+      "synonyms": [
+        "fell",
+        "dropped",
+        "decreased"
+      ],
+      "de": "sank, ging zurück"
+    },
+    "unchanged": {
+      "lemma": "unchanged",
+      "pos": "adjective",
+      "definition": "not different from before",
+      "synonyms": [
+        "the same",
+        "steady",
+        "unaltered"
+      ],
+      "de": "unverändert"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "also (as well = too)",
+      "synonyms": [
+        "too",
+        "also",
+        "besides"
+      ],
+      "de": "ebenfalls"
+    }
+  }
+}

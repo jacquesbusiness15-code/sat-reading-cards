@@ -1,0 +1,684 @@
+{
+  "id": "q-tongue-tip-cues",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "In a tip-of-the-tongue state, a speaker is sure of knowing a word yet cannot produce it. According to one prominent account, the word's meaning is fully activated in such states but its connections to the word's sounds are too weak, so hearing some of those sounds should help a speaker retrieve the word. Psychologist Daniel Ferreira tested this prediction by reading a cue word aloud to participants in tip-of-the-tongue states. Cues sharing the target's first syllable led to the target far more often than unrelated cues did. Cues sharing the target's final syllable, however, helped no more than unrelated cues, even though they had as many sounds in common with the target. Ferreira's results therefore suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "the account linking tip-of-the-tongue states to weak connections between meaning and sound should be abandoned.",
+    "B": "speakers in tip-of-the-tongue states can usually recall a word's final syllable but not its first one.",
+    "C": "cues sharing a word's first syllable work mainly by strengthening the activation of the word's meaning.",
+    "D": "some parts of a word's sound may be much more useful than others in resolving a tip-of-the-tongue state."
+  },
+  "answer": "D",
+  "explanation": "The pivot is the last result: final-syllable cues shared just as many sounds as first-syllable cues but did not help. So the amount of shared sound is not what matters; where in the word it falls does. D draws that conclusion and no more.",
+  "why": {
+    "A": "Overreaches. First-syllable cues did help, which fits the account; the results refine it rather than refute it.",
+    "B": "Unsupported. The study tested which cues helped, not which parts of the word speakers could already recall.",
+    "C": "Unsupported and at odds with the account. The cues share sounds, and nothing suggests they act on meaning, which is said to be fully active already."
+  },
+  "glossary": {
+    "state": {
+      "lemma": "state",
+      "pos": "noun",
+      "definition": "the condition someone is in at a particular time",
+      "synonyms": [
+        "condition",
+        "situation",
+        "mode"
+      ],
+      "de": "der Zustand"
+    },
+    "knowing": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "to be sure about something",
+      "synonyms": [
+        "be sure",
+        "understand",
+        "be aware"
+      ],
+      "de": "wissen"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language that has a meaning",
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "de": "das Wort"
+    },
+    "produce": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to make or create something",
+      "synonyms": [
+        "make",
+        "create",
+        "generate"
+      ],
+      "de": "erzeugen, hervorbringen"
+    },
+    "prominent": {
+      "lemma": "prominent",
+      "pos": "adjective",
+      "definition": "important and well known",
+      "synonyms": [
+        "eminent",
+        "distinguished",
+        "respected"
+      ],
+      "de": "prominent, angesehen"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "noun",
+      "definition": "an explanation or theory of how something happens",
+      "synonyms": [
+        "explanation",
+        "theory",
+        "model"
+      ],
+      "de": "die Erklärung, das Modell"
+    },
+    "meaning": {
+      "lemma": "meaning",
+      "pos": "noun",
+      "definition": "the idea or sense that something expresses",
+      "synonyms": [
+        "sense",
+        "significance",
+        "message"
+      ],
+      "de": "die Bedeutung, der Sinn"
+    },
+    "fully": {
+      "lemma": "fully",
+      "pos": "adverb",
+      "definition": "completely",
+      "synonyms": [
+        "completely",
+        "entirely",
+        "totally"
+      ],
+      "de": "vollständig, völlig"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "noun",
+      "definition": "the condition someone is in at a particular time",
+      "synonyms": [
+        "condition",
+        "situation",
+        "mode"
+      ],
+      "de": "der Zustand"
+    },
+    "connections": {
+      "lemma": "connection",
+      "pos": "noun",
+      "definition": "a link between two things",
+      "synonyms": [
+        "link",
+        "association",
+        "tie"
+      ],
+      "de": "die Verbindung"
+    },
+    "help": {
+      "lemma": "help",
+      "pos": "verb",
+      "definition": "to make something easier or better",
+      "synonyms": [
+        "aid",
+        "assist",
+        "benefit"
+      ],
+      "de": "helfen"
+    },
+    "retrieve": {
+      "lemma": "retrieve",
+      "pos": "verb",
+      "definition": "to bring information back from memory",
+      "synonyms": [
+        "recall",
+        "recover",
+        "access"
+      ],
+      "de": "abrufen"
+    },
+    "psychologist": {
+      "lemma": "psychologist",
+      "pos": "noun",
+      "definition": "an expert who studies the mind and behavior",
+      "synonyms": [
+        "behavioral scientist",
+        "mind researcher"
+      ],
+      "de": "der Psychologe, die Psychologin"
+    },
+    "daniel": {
+      "lemma": "Daniel",
+      "pos": "proper noun",
+      "definition": "first name of Daniel Ferreira, a psychologist in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Psychologen"
+    },
+    "tested": {
+      "lemma": "test",
+      "pos": "verb",
+      "definition": "to examine something scientifically to find out what it contains",
+      "synonyms": [
+        "analyze",
+        "examine",
+        "check"
+      ],
+      "de": "testen, untersuchen"
+    },
+    "prediction": {
+      "lemma": "prediction",
+      "pos": "noun",
+      "definition": "a statement about what will happen",
+      "synonyms": [
+        "forecast",
+        "projection",
+        "expectation"
+      ],
+      "de": "die Vorhersage, die Prognose"
+    },
+    "reading": {
+      "lemma": "read",
+      "pos": "verb",
+      "definition": "to say written words out loud (\"read aloud\")",
+      "synonyms": [
+        "recite",
+        "speak",
+        "voice"
+      ],
+      "de": "vorlesen"
+    },
+    "participants": {
+      "lemma": "participant",
+      "pos": "noun",
+      "definition": "a person who takes part in a study or activity",
+      "synonyms": [
+        "subject",
+        "member",
+        "volunteer"
+      ],
+      "de": "der Teilnehmer, die Teilnehmerin"
+    },
+    "led": {
+      "lemma": "lead",
+      "pos": "verb",
+      "definition": "to cause someone to do something",
+      "synonyms": [
+        "cause",
+        "prompt",
+        "drive"
+      ],
+      "de": "veranlassen, führen zu"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "a great deal"
+      ],
+      "de": "weit, viel"
+    },
+    "unrelated": {
+      "lemma": "unrelated",
+      "pos": "adjective",
+      "definition": "having no connection",
+      "synonyms": [
+        "unconnected",
+        "irrelevant",
+        "separate"
+      ],
+      "de": "ohne Zusammenhang"
+    },
+    "final": {
+      "lemma": "final",
+      "pos": "adjective",
+      "definition": "coming at the end; last",
+      "synonyms": [
+        "last",
+        "closing",
+        "concluding"
+      ],
+      "de": "letzte, abschließend"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a contrast with what was said before",
+      "synonyms": [
+        "but",
+        "yet",
+        "nevertheless"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "common": {
+      "lemma": "common",
+      "pos": "adjective",
+      "definition": "shared (\"in common\" = shared by both)",
+      "synonyms": [
+        "shared",
+        "mutual",
+        "joint"
+      ],
+      "de": "gemeinsam"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "what is found at the end of an experiment or study",
+      "synonyms": [
+        "findings",
+        "outcomes",
+        "data"
+      ],
+      "de": "das Ergebnis"
+    },
+    "therefore": {
+      "lemma": "therefore",
+      "pos": "adverb",
+      "definition": "for that reason; as a result of this",
+      "synonyms": [
+        "so",
+        "thus",
+        "consequently"
+      ],
+      "de": "daher, deshalb, folglich"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show or point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "linking": {
+      "lemma": "linking",
+      "pos": "adjective",
+      "definition": "connecting one part with another",
+      "synonyms": [
+        "connecting",
+        "joining",
+        "bridging"
+      ],
+      "de": "verbindend"
+    },
+    "sound": {
+      "lemma": "sound",
+      "pos": "noun",
+      "definition": "what is heard when something is said (\"by sound\" = phonetically)",
+      "synonyms": [
+        "pronunciation",
+        "phonetics",
+        "noise"
+      ],
+      "de": "der Laut, der Klang"
+    },
+    "abandoned": {
+      "lemma": "abandon",
+      "pos": "verb",
+      "definition": "to give up an idea or plan completely",
+      "synonyms": [
+        "give up",
+        "drop",
+        "discard"
+      ],
+      "de": "aufgeben, verwerfen"
+    },
+    "speakers": {
+      "lemma": "speaker",
+      "pos": "noun",
+      "definition": "a person who is speaking or trying to speak",
+      "synonyms": [
+        "talker",
+        "voice",
+        "utterer"
+      ],
+      "de": "der Sprecher, die Sprecherin"
+    },
+    "usually": {
+      "lemma": "usually",
+      "pos": "adverb",
+      "definition": "in most cases",
+      "synonyms": [
+        "normally",
+        "generally",
+        "typically"
+      ],
+      "de": "gewöhnlich, meistens"
+    },
+    "recall": {
+      "lemma": "recall",
+      "pos": "verb",
+      "definition": "to remember something",
+      "synonyms": [
+        "remember",
+        "recollect",
+        "call to mind"
+      ],
+      "de": "sich erinnern an"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "verb",
+      "definition": "to have the intended effect",
+      "synonyms": [
+        "function",
+        "operate",
+        "succeed"
+      ],
+      "de": "wirken, funktionieren"
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "adverb",
+      "definition": "mostly; more than anything else",
+      "synonyms": [
+        "mostly",
+        "chiefly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "useful": {
+      "lemma": "useful",
+      "pos": "adjective",
+      "definition": "helpful for a purpose",
+      "synonyms": [
+        "helpful",
+        "valuable",
+        "practical"
+      ],
+      "de": "nützlich, sinnvoll"
+    },
+    "others": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "definition": "other people",
+      "synonyms": [
+        "other people",
+        "the rest"
+      ],
+      "de": "andere"
+    },
+    "tip-of-the-tongue": {
+      "lemma": "tip-of-the-tongue",
+      "pos": "adjective",
+      "definition": "describing the feeling of knowing a word but being unable to say it",
+      "synonyms": [
+        "on the tip of one's tongue",
+        "almost recalled"
+      ],
+      "de": "Auf-der-Zunge-liegend"
+    },
+    "speaker": {
+      "lemma": "speaker",
+      "pos": "noun",
+      "definition": "a person who is speaking or trying to speak",
+      "synonyms": [
+        "talker",
+        "voice",
+        "utterer"
+      ],
+      "de": "der Sprecher, die Sprecherin"
+    },
+    "sure": {
+      "lemma": "sure",
+      "pos": "adjective",
+      "definition": "completely certain",
+      "synonyms": [
+        "certain",
+        "confident",
+        "positive"
+      ],
+      "de": "sicher"
+    },
+    "according": {
+      "lemma": "according",
+      "pos": "adverb",
+      "definition": "as stated by (\"according to\")",
+      "synonyms": [
+        "as stated by",
+        "in the view of",
+        "per"
+      ],
+      "de": "laut, gemäß"
+    },
+    "activated": {
+      "lemma": "activate",
+      "pos": "verb",
+      "definition": "to make something start working (here, to bring something to mind)",
+      "synonyms": [
+        "trigger",
+        "stimulate",
+        "switch on"
+      ],
+      "de": "aktivieren"
+    },
+    "sounds": {
+      "lemma": "sound",
+      "pos": "noun",
+      "definition": "a single unit of spoken language, such as \"b\" or \"ar\"",
+      "synonyms": [
+        "phoneme",
+        "speech sound",
+        "noise"
+      ],
+      "de": "der Laut"
+    },
+    "weak": {
+      "lemma": "weak",
+      "pos": "adjective",
+      "definition": "not strong; easily broken or not working well",
+      "synonyms": [
+        "feeble",
+        "faint",
+        "frail"
+      ],
+      "de": "schwach"
+    },
+    "hearing": {
+      "lemma": "hear",
+      "pos": "verb",
+      "definition": "to notice sounds with the ears",
+      "synonyms": [
+        "listen to",
+        "catch",
+        "perceive"
+      ],
+      "de": "hören"
+    },
+    "ferreira": {
+      "lemma": "Ferreira",
+      "pos": "proper noun",
+      "definition": "surname of Daniel Ferreira, a psychologist in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Psychologen"
+    },
+    "cue": {
+      "lemma": "cue",
+      "pos": "noun",
+      "definition": "a signal or hint that helps someone remember or act",
+      "synonyms": [
+        "prompt",
+        "hint",
+        "signal"
+      ],
+      "de": "der Hinweisreiz, das Stichwort"
+    },
+    "aloud": {
+      "lemma": "aloud",
+      "pos": "adverb",
+      "definition": "in a voice that others can hear",
+      "synonyms": [
+        "out loud",
+        "audibly",
+        "vocally"
+      ],
+      "de": "laut"
+    },
+    "cues": {
+      "lemma": "cue",
+      "pos": "noun",
+      "definition": "a signal or hint that helps someone remember or act",
+      "synonyms": [
+        "prompt",
+        "hint",
+        "signal"
+      ],
+      "de": "der Hinweisreiz, das Stichwort"
+    },
+    "sharing": {
+      "lemma": "share",
+      "pos": "verb",
+      "definition": "to have something in common with another",
+      "synonyms": [
+        "have in common",
+        "match",
+        "overlap"
+      ],
+      "de": "teilen, gemeinsam haben"
+    },
+    "target": {
+      "lemma": "target",
+      "pos": "noun",
+      "definition": "the thing someone is trying to reach (here, the word being searched for)",
+      "synonyms": [
+        "goal",
+        "aim",
+        "object"
+      ],
+      "de": "das Ziel, das Zielwort"
+    },
+    "syllable": {
+      "lemma": "syllable",
+      "pos": "noun",
+      "definition": "a unit of a word with one vowel sound, such as \"pen\" in \"pencil\"",
+      "synonyms": [
+        "sound unit",
+        "beat"
+      ],
+      "de": "die Silbe"
+    },
+    "helped": {
+      "lemma": "help",
+      "pos": "verb",
+      "definition": "to make something easier",
+      "synonyms": [
+        "assist",
+        "aid",
+        "support"
+      ],
+      "de": "helfen"
+    },
+    "strengthening": {
+      "lemma": "strengthen",
+      "pos": "verb",
+      "definition": "to make something stronger",
+      "synonyms": [
+        "reinforce",
+        "boost",
+        "intensify"
+      ],
+      "de": "verstärken"
+    },
+    "activation": {
+      "lemma": "activation",
+      "pos": "noun",
+      "definition": "the process of making something active",
+      "synonyms": [
+        "stimulation",
+        "arousal",
+        "triggering"
+      ],
+      "de": "die Aktivierung"
+    },
+    "parts": {
+      "lemma": "part",
+      "pos": "noun",
+      "definition": "a piece or section of a whole",
+      "synonyms": [
+        "portion",
+        "section",
+        "piece"
+      ],
+      "de": "der Teil"
+    },
+    "resolving": {
+      "lemma": "resolve",
+      "pos": "verb",
+      "definition": "to end a problem or difficulty",
+      "synonyms": [
+        "settle",
+        "end",
+        "overcome"
+      ],
+      "de": "lösen, auflösen"
+    }
+  }
+}

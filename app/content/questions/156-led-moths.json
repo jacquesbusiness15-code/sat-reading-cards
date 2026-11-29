@@ -1,0 +1,737 @@
+{
+  "id": "q-led-moths",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "Artificial light at night draws moths away from feeding and breeding, and many towns have recently replaced orange sodium streetlights with white LEDs, which emit more of the short-wavelength light that moths are drawn to. Surveying three kinds of sites in one region, entomologist Priya Raghunathan found that moth numbers fell sharply after some lit sites switched to LEDs in 2018. She concludes that the LEDs themselves, rather than streetlighting in general or region-wide causes such as weather, drove the decline."
+    }
+  ],
+  "chart": {
+    "kind": "line",
+    "title": "Average number of moths caught per trap night",
+    "yLabel": "Moths per trap night",
+    "categories": [
+      "2014",
+      "2016",
+      "2018",
+      "2020",
+      "2022"
+    ],
+    "series": [
+      {
+        "name": "Sites switched to LEDs in 2018",
+        "values": [
+          100,
+          98,
+          96,
+          70,
+          52
+        ]
+      },
+      {
+        "name": "Sites that kept sodium lights",
+        "values": [
+          80,
+          78,
+          77,
+          76,
+          74
+        ]
+      },
+      {
+        "name": "Unlit sites",
+        "values": [
+          120,
+          118,
+          121,
+          119,
+          117
+        ]
+      }
+    ]
+  },
+  "question": "Which choice most effectively uses data from the graph to support Raghunathan's conclusion?",
+  "choices": {
+    "A": "In every survey year, unlit sites had more moths per trap night than either kind of lit site did.",
+    "B": "From 2018 to 2022, moth numbers at LED sites fell from 96 to 52, while those at sodium-lit and unlit sites changed by only a few moths.",
+    "C": "Moth numbers at the sites switched to LEDs fell by nearly half between 2014 and 2022.",
+    "D": "By 2022, sites with LEDs averaged fewer moths per trap night (52) than sites with sodium lights (74)."
+  },
+  "answer": "B",
+  "explanation": "The conclusion rules out two rivals: lighting in general (the sodium sites) and region-wide causes (the unlit sites). B shows the steep fall only where LEDs were installed, after 2018, while both comparison groups barely changed (77 → 74, 121 → 117).",
+  "why": {
+    "A": "Supports the wrong claim. It shows that light in general reduces moths, which is the rival explanation Raghunathan sets aside.",
+    "C": "One series only. A fall at LED sites alone could reflect weather or another regional cause; without the other sites nothing is ruled out.",
+    "D": "Level, not change. LED sites started with more moths than sodium sites (100 vs 80), so a 2022 snapshot does not show what the switch did."
+  },
+  "glossary": {
+    "artificial": {
+      "lemma": "artificial",
+      "pos": "adjective",
+      "definition": "made by people, not natural",
+      "synonyms": [
+        "man-made",
+        "synthetic",
+        "manufactured"
+      ],
+      "de": "künstlich"
+    },
+    "light": {
+      "lemma": "light",
+      "pos": "noun",
+      "definition": "the energy from the sun or a lamp that makes things visible",
+      "synonyms": [
+        "illumination",
+        "brightness",
+        "radiance"
+      ],
+      "de": "das Licht"
+    },
+    "night": {
+      "lemma": "night",
+      "pos": "noun",
+      "definition": "the time of darkness between evening and morning",
+      "synonyms": [
+        "nighttime",
+        "darkness"
+      ],
+      "de": "die Nacht"
+    },
+    "draws": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "to pull or attract",
+      "synonyms": [
+        "pulls",
+        "lures",
+        "attracts"
+      ],
+      "de": "ziehen, locken"
+    },
+    "moths": {
+      "lemma": "moth",
+      "pos": "noun",
+      "definition": "a night-flying insect related to butterflies",
+      "synonyms": [
+        "night butterflies",
+        "lepidopterans"
+      ],
+      "de": "die Nachtfalter, die Motten"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "definition": "at a distance from a place",
+      "synonyms": [
+        "distant",
+        "off",
+        "removed"
+      ],
+      "de": "entfernt, weg"
+    },
+    "feeding": {
+      "lemma": "feed",
+      "pos": "verb",
+      "definition": "to eat",
+      "synonyms": [
+        "eating",
+        "foraging",
+        "grazing"
+      ],
+      "de": "das Fressen"
+    },
+    "breeding": {
+      "lemma": "breed",
+      "pos": "verb",
+      "definition": "to mate and produce young",
+      "synonyms": [
+        "reproducing",
+        "mating",
+        "spawning"
+      ],
+      "de": "die Fortpflanzung"
+    },
+    "towns": {
+      "lemma": "town",
+      "pos": "noun",
+      "definition": "settlements larger than villages",
+      "synonyms": [
+        "municipalities",
+        "boroughs"
+      ],
+      "de": "die Stadt"
+    },
+    "recently": {
+      "lemma": "recently",
+      "pos": "adverb",
+      "definition": "not long ago",
+      "synonyms": [
+        "lately",
+        "newly",
+        "of late"
+      ],
+      "de": "kürzlich"
+    },
+    "replaced": {
+      "lemma": "replace",
+      "pos": "verb",
+      "definition": "to take the place of something",
+      "synonyms": [
+        "succeed",
+        "supersede",
+        "substitute for"
+      ],
+      "de": "ersetzen"
+    },
+    "orange": {
+      "lemma": "orange",
+      "pos": "adjective",
+      "definition": "of the color between red and yellow",
+      "synonyms": [
+        "amber",
+        "yellowish-red"
+      ],
+      "de": "orange"
+    },
+    "sodium": {
+      "lemma": "sodium",
+      "pos": "noun",
+      "definition": "a chemical element found mainly in salt",
+      "synonyms": [
+        "salt",
+        "Na"
+      ],
+      "de": "das Natrium"
+    },
+    "streetlights": {
+      "lemma": "streetlight",
+      "pos": "noun",
+      "definition": "a lamp on a post that lights a street",
+      "synonyms": [
+        "street lamps",
+        "lampposts"
+      ],
+      "de": "die Straßenlaternen"
+    },
+    "white": {
+      "lemma": "white",
+      "pos": "adjective",
+      "definition": "having the color of snow",
+      "synonyms": [
+        "pale",
+        "bright"
+      ],
+      "de": "weiß"
+    },
+    "leds": {
+      "lemma": "LED",
+      "pos": "noun",
+      "definition": "a light-emitting diode, an energy-saving electric light",
+      "synonyms": [
+        "diode lights",
+        "LED lamps"
+      ],
+      "de": "die LEDs"
+    },
+    "emit": {
+      "lemma": "emit",
+      "pos": "verb",
+      "definition": "to give off",
+      "synonyms": [
+        "give off",
+        "send out",
+        "radiate"
+      ],
+      "de": "ausstrahlen"
+    },
+    "short-wavelength": {
+      "lemma": "short-wavelength",
+      "pos": "adjective",
+      "definition": "having short waves, such as blue light",
+      "synonyms": [
+        "bluish",
+        "high-frequency"
+      ],
+      "de": "kurzwellig"
+    },
+    "drawn": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "'drawn to' = attracted by",
+      "synonyms": [
+        "attracted",
+        "pulled",
+        "lured"
+      ],
+      "de": "angezogen"
+    },
+    "surveying": {
+      "lemma": "survey",
+      "pos": "verb",
+      "definition": "to count and record in a study",
+      "synonyms": [
+        "studying",
+        "sampling",
+        "monitoring"
+      ],
+      "de": "untersuchen, erfassen"
+    },
+    "kinds": {
+      "lemma": "kind",
+      "pos": "noun",
+      "definition": "a type or sort",
+      "synonyms": [
+        "types",
+        "sorts",
+        "varieties"
+      ],
+      "de": "die Art, die Sorte"
+    },
+    "sites": {
+      "lemma": "site",
+      "pos": "noun",
+      "definition": "a place where a study is carried out",
+      "synonyms": [
+        "locations",
+        "places",
+        "spots"
+      ],
+      "de": "die Standorte"
+    },
+    "region": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "an area of land",
+      "synonyms": [
+        "area",
+        "territory",
+        "zone"
+      ],
+      "de": "die Region"
+    },
+    "entomologist": {
+      "lemma": "entomologist",
+      "pos": "noun",
+      "definition": "a scientist who studies insects",
+      "synonyms": [
+        "insect scientist",
+        "bug expert"
+      ],
+      "de": "der Entomologe, die Entomologin"
+    },
+    "priya": {
+      "lemma": "Priya",
+      "pos": "proper noun",
+      "definition": "first name of the entomologist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Entomologin"
+    },
+    "raghunathan": {
+      "lemma": "Raghunathan",
+      "pos": "proper noun",
+      "definition": "family name of the entomologist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Entomologin"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "moth": {
+      "lemma": "moth",
+      "pos": "noun",
+      "definition": "a night-flying insect related to butterflies; here used before a noun",
+      "synonyms": [
+        "night butterfly",
+        "lepidopteran"
+      ],
+      "de": "der Nachtfalter; Nachtfalter-"
+    },
+    "numbers": {
+      "lemma": "number",
+      "pos": "noun",
+      "definition": "the count of animals in a group",
+      "synonyms": [
+        "counts",
+        "totals",
+        "populations"
+      ],
+      "de": "die Anzahl"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become lower in amount",
+      "synonyms": [
+        "dropped",
+        "declined",
+        "decreased"
+      ],
+      "de": "fielen, sanken"
+    },
+    "sharply": {
+      "lemma": "sharply",
+      "pos": "adverb",
+      "definition": "suddenly and by a large amount",
+      "synonyms": [
+        "steeply",
+        "dramatically",
+        "abruptly"
+      ],
+      "de": "stark, steil"
+    },
+    "lit": {
+      "lemma": "lit",
+      "pos": "adjective",
+      "definition": "having lights; lighted",
+      "synonyms": [
+        "illuminated",
+        "lighted",
+        "bright"
+      ],
+      "de": "beleuchtet"
+    },
+    "switched": {
+      "lemma": "switch",
+      "pos": "verb",
+      "definition": "to change from one thing to another",
+      "synonyms": [
+        "changed",
+        "moved",
+        "converted"
+      ],
+      "de": "umgestiegen, gewechselt"
+    },
+    "concludes": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "to decide something is true after thinking about the evidence",
+      "synonyms": [
+        "infer",
+        "deduce",
+        "determine"
+      ],
+      "de": "schlussfolgern, folgern"
+    },
+    "streetlighting": {
+      "lemma": "streetlighting",
+      "pos": "noun",
+      "definition": "the lighting of streets with lamps",
+      "synonyms": [
+        "street lamps",
+        "public lighting"
+      ],
+      "de": "die Straßenbeleuchtung"
+    },
+    "general": {
+      "lemma": "general",
+      "pos": "adjective",
+      "definition": "widespread; not limited to one case",
+      "synonyms": [
+        "overall",
+        "broad",
+        "usual"
+      ],
+      "de": "allgemein"
+    },
+    "region-wide": {
+      "lemma": "region-wide",
+      "pos": "adjective",
+      "definition": "affecting a whole region",
+      "synonyms": [
+        "regional",
+        "widespread",
+        "area-wide"
+      ],
+      "de": "regionsweit"
+    },
+    "causes": {
+      "lemma": "cause",
+      "pos": "noun",
+      "definition": "something that makes something happen",
+      "synonyms": [
+        "reasons",
+        "sources",
+        "drivers"
+      ],
+      "de": "die Ursachen"
+    },
+    "weather": {
+      "lemma": "weather",
+      "pos": "noun",
+      "definition": "conditions of the air such as heat, wind and rain",
+      "synonyms": [
+        "climate",
+        "conditions",
+        "elements"
+      ],
+      "de": "das Wetter"
+    },
+    "drove": {
+      "lemma": "drive",
+      "pos": "verb",
+      "definition": "to cause or push forward",
+      "synonyms": [
+        "caused",
+        "produced",
+        "fueled"
+      ],
+      "de": "verursachen, antreiben"
+    },
+    "decline": {
+      "lemma": "decline",
+      "pos": "noun",
+      "definition": "a decrease in amount or quality",
+      "synonyms": [
+        "decrease",
+        "drop",
+        "fall"
+      ],
+      "de": "der Rückgang"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and numbers collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ],
+      "de": "die Daten"
+    },
+    "graph": {
+      "lemma": "graph",
+      "pos": "noun",
+      "definition": "a drawing that shows numbers as bars or lines",
+      "synonyms": [
+        "chart",
+        "diagram",
+        "plot"
+      ],
+      "de": "das Diagramm"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to give evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "conclusion": {
+      "lemma": "conclusion",
+      "pos": "noun",
+      "definition": "a judgment reached by reasoning",
+      "synonyms": [
+        "judgment",
+        "inference",
+        "verdict"
+      ],
+      "de": "die Schlussfolgerung"
+    },
+    "survey": {
+      "lemma": "survey",
+      "pos": "noun",
+      "definition": "a count and record made in a study",
+      "synonyms": [
+        "census",
+        "count",
+        "study"
+      ],
+      "de": "die Erhebung"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "unlit": {
+      "lemma": "unlit",
+      "pos": "adjective",
+      "definition": "without lights",
+      "synonyms": [
+        "dark",
+        "unlighted"
+      ],
+      "de": "unbeleuchtet"
+    },
+    "per": {
+      "lemma": "per",
+      "pos": "preposition",
+      "definition": "for each",
+      "synonyms": [
+        "for each",
+        "for every",
+        "a"
+      ],
+      "de": "pro, je"
+    },
+    "trap": {
+      "lemma": "trap",
+      "pos": "noun",
+      "definition": "a device for catching animals; here used before a noun",
+      "synonyms": [
+        "snare",
+        "net",
+        "catcher"
+      ],
+      "de": "die Falle; Fallen-"
+    },
+    "kind": {
+      "lemma": "kind",
+      "pos": "noun",
+      "definition": "a type or sort",
+      "synonyms": [
+        "type",
+        "sort",
+        "variety"
+      ],
+      "de": "die Art"
+    },
+    "site": {
+      "lemma": "site",
+      "pos": "noun",
+      "definition": "a place where a study is carried out",
+      "synonyms": [
+        "location",
+        "place",
+        "spot"
+      ],
+      "de": "der Standort"
+    },
+    "led": {
+      "lemma": "LED",
+      "pos": "noun",
+      "definition": "a light-emitting diode, an energy-saving electric light; here used before a noun",
+      "synonyms": [
+        "diode light",
+        "LED lamp"
+      ],
+      "de": "die LED; LED-"
+    },
+    "sodium-lit": {
+      "lemma": "sodium-lit",
+      "pos": "adjective",
+      "definition": "lit with sodium lamps",
+      "synonyms": [
+        "sodium-lighted",
+        "orange-lit"
+      ],
+      "de": "mit Natriumlampen beleuchtet"
+    },
+    "changed": {
+      "lemma": "change",
+      "pos": "verb",
+      "definition": "to become different",
+      "synonyms": [
+        "shifted",
+        "varied",
+        "moved"
+      ],
+      "de": "sich verändern"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost; not quite",
+      "synonyms": [
+        "almost",
+        "practically",
+        "virtually"
+      ],
+      "de": "fast, beinahe"
+    },
+    "half": {
+      "lemma": "half",
+      "pos": "noun",
+      "definition": "one of two equal parts",
+      "synonyms": [
+        "fifty percent",
+        "fraction"
+      ],
+      "de": "die Hälfte"
+    },
+    "averaged": {
+      "lemma": "average",
+      "pos": "verb",
+      "definition": "to have as an average",
+      "synonyms": [
+        "came to",
+        "amounted to",
+        "had a mean of"
+      ],
+      "de": "durchschnittlich haben"
+    },
+    "fewer": {
+      "lemma": "few",
+      "pos": "adjective",
+      "definition": "a smaller number of",
+      "synonyms": [
+        "less",
+        "not as many"
+      ],
+      "de": "weniger"
+    },
+    "lights": {
+      "lemma": "light",
+      "pos": "noun",
+      "definition": "a lamp",
+      "synonyms": [
+        "lamps",
+        "bulbs",
+        "lanterns"
+      ],
+      "de": "die Lampen"
+    }
+  }
+}

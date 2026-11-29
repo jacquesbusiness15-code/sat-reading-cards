@@ -1,0 +1,702 @@
+{
+  "id": "q-tobacco-volatiles",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Many plants defend themselves against herbivorous insects by releasing volatile compounds—airborne chemicals that attract the insects' predators. Studying wild tobacco in the Utah desert, ecologist Ravi Menon found that plants whose leaves had been damaged by caterpillars released these compounds in large quantities only during daylight hours. Menon also observed that the predatory bugs that eat those caterpillars hunt by sight and are rarely found on the plants after dusk, whereas the caterpillars themselves feed mostly at night. These observations suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "wild tobacco plants are unable to detect leaf damage that caterpillars cause at night.",
+    "B": "the caterpillars feed at night primarily to avoid exposure to the plants' volatile compounds.",
+    "C": "the timing of the plants' release of volatile compounds may be tied to when predators are active rather than to when damage occurs.",
+    "D": "volatile compounds released at night would be more effective at reducing caterpillar damage than those released during the day."
+  },
+  "answer": "C",
+  "explanation": "The decisive detail is in the last sentence: the predators hunt by sight and are rarely on the plants after dusk, so they are active by day, while the damage happens at night. Release happens by day, when it can draw predators, not when the caterpillars feed. The hedged \"may be tied to\" is as far as the evidence goes.",
+  "why": {
+    "A": "Contradicted. The plants were damaged by the night-feeding caterpillars and did respond, just in daylight. Delayed response is not failure to detect.",
+    "B": "Plausible in the real world, unsupported here. Nothing in the text explains why the caterpillars feed at night.",
+    "D": "Reverses the logic. The predators are rarely on the plants after dusk, so compounds released at night would attract almost no one."
+  },
+  "glossary": {
+    "plants": {
+      "lemma": "plant",
+      "pos": "noun",
+      "definition": "a living thing that grows in the ground, such as a flower or tree",
+      "synonyms": [
+        "flora",
+        "vegetation",
+        "herb"
+      ],
+      "de": "die Pflanze"
+    },
+    "defend": {
+      "lemma": "defend",
+      "pos": "verb",
+      "definition": "to protect against attack or harm",
+      "synonyms": [
+        "protect",
+        "guard",
+        "shield"
+      ],
+      "de": "verteidigen, schützen"
+    },
+    "herbivorous": {
+      "lemma": "herbivorous",
+      "pos": "adjective",
+      "definition": "feeding on plants",
+      "synonyms": [
+        "plant-eating",
+        "leaf-eating",
+        "vegetarian"
+      ],
+      "de": "pflanzenfressend"
+    },
+    "insects": {
+      "lemma": "insect",
+      "pos": "noun",
+      "definition": "a small animal with six legs and a body in three parts, such as a fly or beetle",
+      "synonyms": [
+        "bug",
+        "arthropod"
+      ],
+      "de": "das Insekt"
+    },
+    "releasing": {
+      "lemma": "release",
+      "pos": "verb",
+      "definition": "to let a substance escape into the air or surroundings",
+      "synonyms": [
+        "emit",
+        "give off",
+        "discharge"
+      ],
+      "de": "freisetzen, abgeben"
+    },
+    "volatile": {
+      "lemma": "volatile",
+      "pos": "adjective",
+      "definition": "(of a chemical) easily turning into a gas and spreading through the air",
+      "synonyms": [
+        "vaporous",
+        "evaporative",
+        "airborne"
+      ],
+      "de": "flüchtig (chemisch)"
+    },
+    "compounds": {
+      "lemma": "compound",
+      "pos": "noun",
+      "definition": "a chemical substance made of two or more elements",
+      "synonyms": [
+        "chemical",
+        "substance",
+        "molecule"
+      ],
+      "de": "die Verbindung (chemisch)"
+    },
+    "airborne": {
+      "lemma": "airborne",
+      "pos": "adjective",
+      "definition": "carried through the air",
+      "synonyms": [
+        "in the air",
+        "floating",
+        "wind-borne"
+      ],
+      "de": "in der Luft befindlich, über die Luft verbreitet"
+    },
+    "chemicals": {
+      "lemma": "chemical",
+      "pos": "noun",
+      "definition": "a substance produced by or used in chemistry",
+      "synonyms": [
+        "substance",
+        "compound",
+        "agent"
+      ],
+      "de": "die Chemikalie, der chemische Stoff"
+    },
+    "attract": {
+      "lemma": "attract",
+      "pos": "verb",
+      "definition": "to cause an animal to come near",
+      "synonyms": [
+        "draw",
+        "lure",
+        "entice"
+      ],
+      "de": "anlocken, anziehen"
+    },
+    "predators": {
+      "lemma": "predator",
+      "pos": "noun",
+      "definition": "an animal that hunts and eats other animals",
+      "synonyms": [
+        "hunter",
+        "killer",
+        "carnivore"
+      ],
+      "de": "der Fressfeind, das Raubtier"
+    },
+    "studying": {
+      "lemma": "study",
+      "pos": "verb",
+      "definition": "to examine something carefully in order to learn about it",
+      "synonyms": [
+        "investigate",
+        "examine",
+        "research"
+      ],
+      "de": "untersuchen, erforschen"
+    },
+    "wild": {
+      "lemma": "wild",
+      "pos": "adjective",
+      "definition": "growing in nature, not planted or farmed by people",
+      "synonyms": [
+        "uncultivated",
+        "native",
+        "natural"
+      ],
+      "de": "wild, wild wachsend"
+    },
+    "tobacco": {
+      "lemma": "tobacco",
+      "pos": "noun",
+      "definition": "a plant with large leaves, related to the tomato",
+      "synonyms": [
+        "Nicotiana"
+      ],
+      "de": "der Tabak, die Tabakpflanze"
+    },
+    "utah": {
+      "lemma": "Utah",
+      "pos": "proper noun",
+      "definition": "a state in the western United States",
+      "synonyms": [],
+      "de": "Bundesstaat im Westen der USA"
+    },
+    "desert": {
+      "lemma": "desert",
+      "pos": "noun",
+      "definition": "a dry area with very little rain and few plants",
+      "synonyms": [
+        "wasteland",
+        "arid region",
+        "wilderness"
+      ],
+      "de": "die Wüste"
+    },
+    "ecologist": {
+      "lemma": "ecologist",
+      "pos": "noun",
+      "definition": "a scientist who studies how living things relate to each other and to their environment",
+      "synonyms": [
+        "environmental scientist",
+        "biologist",
+        "naturalist"
+      ],
+      "de": "der Ökologe, die Ökologin"
+    },
+    "ravi": {
+      "lemma": "Ravi",
+      "pos": "proper noun",
+      "definition": "first name of the ecologist in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Ökologen"
+    },
+    "menon": {
+      "lemma": "Menon",
+      "pos": "proper noun",
+      "definition": "family name of the ecologist in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Ökologen"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover a fact through research",
+      "synonyms": [
+        "discover",
+        "learn",
+        "determine"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "leaves": {
+      "lemma": "leaf",
+      "pos": "noun",
+      "definition": "one of the flat green parts of a plant that grow from a stem",
+      "synonyms": [
+        "foliage",
+        "blade",
+        "frond"
+      ],
+      "de": "das Blatt"
+    },
+    "damaged": {
+      "lemma": "damage",
+      "pos": "verb",
+      "definition": "to harm or injure something",
+      "synonyms": [
+        "harm",
+        "injure",
+        "impair"
+      ],
+      "de": "beschädigen, schädigen"
+    },
+    "caterpillars": {
+      "lemma": "caterpillar",
+      "pos": "noun",
+      "definition": "the worm-like young form of a butterfly or moth, which eats leaves",
+      "synonyms": [
+        "larva",
+        "grub"
+      ],
+      "de": "die Raupe"
+    },
+    "released": {
+      "lemma": "release",
+      "pos": "verb",
+      "definition": "to let a substance escape into the air or surroundings",
+      "synonyms": [
+        "emit",
+        "give off",
+        "discharge"
+      ],
+      "de": "freisetzen, abgeben"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big in size or amount",
+      "synonyms": [
+        "big",
+        "great",
+        "substantial"
+      ],
+      "de": "groß"
+    },
+    "quantities": {
+      "lemma": "quantity",
+      "pos": "noun",
+      "definition": "an amount of something",
+      "synonyms": [
+        "amount",
+        "volume",
+        "measure"
+      ],
+      "de": "die Menge"
+    },
+    "daylight": {
+      "lemma": "daylight",
+      "pos": "noun",
+      "definition": "the natural light of the day",
+      "synonyms": [
+        "daytime",
+        "sunlight",
+        "day"
+      ],
+      "de": "das Tageslicht"
+    },
+    "hours": {
+      "lemma": "hour",
+      "pos": "noun",
+      "definition": "a period of sixty minutes; in the plural, a part of the day",
+      "synonyms": [
+        "period",
+        "time"
+      ],
+      "de": "die Stunde"
+    },
+    "observed": {
+      "lemma": "observe",
+      "pos": "verb",
+      "definition": "to see and notice something, especially in a scientific study",
+      "synonyms": [
+        "see",
+        "notice",
+        "note",
+        "detect"
+      ],
+      "de": "beobachten, feststellen"
+    },
+    "predatory": {
+      "lemma": "predatory",
+      "pos": "adjective",
+      "definition": "(of an animal) living by hunting and eating other animals",
+      "synonyms": [
+        "preying",
+        "hunting",
+        "carnivorous"
+      ],
+      "de": "räuberisch"
+    },
+    "bugs": {
+      "lemma": "bug",
+      "pos": "noun",
+      "definition": "an insect, especially a true bug with mouthparts for piercing and sucking",
+      "synonyms": [
+        "insect",
+        "beetle"
+      ],
+      "de": "die Wanze, das Insekt"
+    },
+    "eat": {
+      "lemma": "eat",
+      "pos": "verb",
+      "definition": "to take in food",
+      "synonyms": [
+        "consume",
+        "devour",
+        "feed on"
+      ],
+      "de": "fressen, essen"
+    },
+    "hunt": {
+      "lemma": "hunt",
+      "pos": "verb",
+      "definition": "to chase and catch animals for food",
+      "synonyms": [
+        "prey",
+        "stalk",
+        "pursue"
+      ],
+      "de": "jagen"
+    },
+    "sight": {
+      "lemma": "sight",
+      "pos": "noun",
+      "definition": "the ability to see",
+      "synonyms": [
+        "vision",
+        "eyesight",
+        "seeing"
+      ],
+      "de": "das Sehen, die Sicht"
+    },
+    "rarely": {
+      "lemma": "rarely",
+      "pos": "adverb",
+      "definition": "not often",
+      "synonyms": [
+        "seldom",
+        "infrequently",
+        "hardly ever"
+      ],
+      "de": "selten"
+    },
+    "dusk": {
+      "lemma": "dusk",
+      "pos": "noun",
+      "definition": "the time of evening when it is getting dark",
+      "synonyms": [
+        "twilight",
+        "nightfall",
+        "sunset"
+      ],
+      "de": "die Abenddämmerung"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "used to compare two facts and show that they are different",
+      "synonyms": [
+        "while",
+        "but",
+        "by contrast"
+      ],
+      "de": "wohingegen, während"
+    },
+    "feed": {
+      "lemma": "feed",
+      "pos": "verb",
+      "definition": "(of an animal) to eat",
+      "synonyms": [
+        "eat",
+        "graze",
+        "dine"
+      ],
+      "de": "fressen, sich ernähren"
+    },
+    "mostly": {
+      "lemma": "mostly",
+      "pos": "adverb",
+      "definition": "mainly; most of the time",
+      "synonyms": [
+        "mainly",
+        "largely",
+        "chiefly"
+      ],
+      "de": "hauptsächlich, meist"
+    },
+    "night": {
+      "lemma": "night",
+      "pos": "noun",
+      "definition": "the time when it is dark, between evening and morning",
+      "synonyms": [
+        "nighttime",
+        "dark",
+        "darkness"
+      ],
+      "de": "die Nacht"
+    },
+    "observations": {
+      "lemma": "observation",
+      "pos": "noun",
+      "definition": "something noticed or recorded by watching carefully",
+      "synonyms": [
+        "finding",
+        "record",
+        "note"
+      ],
+      "de": "die Beobachtung"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show that something is probably true",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to finish something by adding what is missing",
+      "synonyms": [
+        "finish",
+        "conclude",
+        "fill in"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "unable": {
+      "lemma": "unable",
+      "pos": "adjective",
+      "definition": "not able to do something",
+      "synonyms": [
+        "incapable",
+        "powerless",
+        "not able"
+      ],
+      "de": "unfähig, nicht in der Lage"
+    },
+    "detect": {
+      "lemma": "detect",
+      "pos": "verb",
+      "definition": "to notice or sense something that is not obvious",
+      "synonyms": [
+        "sense",
+        "notice",
+        "perceive",
+        "discover"
+      ],
+      "de": "erkennen, wahrnehmen"
+    },
+    "leaf": {
+      "lemma": "leaf",
+      "pos": "noun",
+      "definition": "one of the flat green parts of a plant that grow from a stem",
+      "synonyms": [
+        "foliage",
+        "blade",
+        "frond"
+      ],
+      "de": "das Blatt"
+    },
+    "damage": {
+      "lemma": "damage",
+      "pos": "noun",
+      "definition": "physical harm that makes something less healthy or whole",
+      "synonyms": [
+        "harm",
+        "injury",
+        "destruction"
+      ],
+      "de": "der Schaden, die Schädigung"
+    },
+    "cause": {
+      "lemma": "cause",
+      "pos": "verb",
+      "definition": "to make something happen",
+      "synonyms": [
+        "produce",
+        "bring about",
+        "create"
+      ],
+      "de": "verursachen"
+    },
+    "primarily": {
+      "lemma": "primarily",
+      "pos": "adverb",
+      "definition": "mainly; for the most important part",
+      "synonyms": [
+        "mainly",
+        "chiefly",
+        "mostly"
+      ],
+      "de": "hauptsächlich, vor allem"
+    },
+    "avoid": {
+      "lemma": "avoid",
+      "pos": "verb",
+      "definition": "to stay away from something",
+      "synonyms": [
+        "evade",
+        "escape",
+        "steer clear of"
+      ],
+      "de": "vermeiden, meiden"
+    },
+    "exposure": {
+      "lemma": "exposure",
+      "pos": "noun",
+      "definition": "the state of being in contact with something harmful",
+      "synonyms": [
+        "contact",
+        "subjection",
+        "vulnerability"
+      ],
+      "de": "die Exposition, das Ausgesetztsein"
+    },
+    "timing": {
+      "lemma": "timing",
+      "pos": "noun",
+      "definition": "the choice of when something happens",
+      "synonyms": [
+        "schedule",
+        "scheduling",
+        "time"
+      ],
+      "de": "der Zeitpunkt, das Timing"
+    },
+    "release": {
+      "lemma": "release",
+      "pos": "noun",
+      "definition": "the act of letting a substance escape into the air",
+      "synonyms": [
+        "emission",
+        "discharge",
+        "giving off"
+      ],
+      "de": "die Freisetzung, die Abgabe"
+    },
+    "tied": {
+      "lemma": "tie",
+      "pos": "verb",
+      "definition": "to be closely connected to something (\"tied to\")",
+      "synonyms": [
+        "linked",
+        "connected",
+        "related"
+      ],
+      "de": "gebunden, verknüpft (mit)"
+    },
+    "active": {
+      "lemma": "active",
+      "pos": "adjective",
+      "definition": "moving around and doing things such as hunting or feeding",
+      "synonyms": [
+        "busy",
+        "lively",
+        "on the move"
+      ],
+      "de": "aktiv"
+    },
+    "occurs": {
+      "lemma": "occur",
+      "pos": "verb",
+      "definition": "to happen",
+      "synonyms": [
+        "happen",
+        "take place",
+        "arise"
+      ],
+      "de": "auftreten, geschehen"
+    },
+    "effective": {
+      "lemma": "effective",
+      "pos": "adjective",
+      "definition": "producing the desired result",
+      "synonyms": [
+        "successful",
+        "useful",
+        "potent"
+      ],
+      "de": "wirksam, effektiv"
+    },
+    "reducing": {
+      "lemma": "reduce",
+      "pos": "verb",
+      "definition": "to make something smaller in amount",
+      "synonyms": [
+        "decrease",
+        "lessen",
+        "limit",
+        "cut"
+      ],
+      "de": "verringern, reduzieren"
+    },
+    "caterpillar": {
+      "lemma": "caterpillar",
+      "pos": "noun",
+      "definition": "the worm-like young form of a butterfly or moth, which eats leaves",
+      "synonyms": [
+        "larva",
+        "grub"
+      ],
+      "de": "die Raupe"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "the time when it is light, between sunrise and sunset",
+      "synonyms": [
+        "daytime",
+        "daylight"
+      ],
+      "de": "der Tag"
+    }
+  }
+}

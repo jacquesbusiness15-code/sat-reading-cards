@@ -1,0 +1,842 @@
+{
+  "id": "q-scn-signal",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Cells throughout the body keep time with internal clocks, coordinated by the suprachiasmatic nucleus (SCN), a small region of the brain's hypothalamus. Isolated SCN neurons keep a rhythm of about one day for weeks in a dish, whereas isolated liver cells, though each retains its own clock, drift out of step with one another within days, so the tissue's collective rhythm fades. Neuroscientist Kwame Asante found that liver cells periodically bathed in fluid in which SCN tissue had been grown stayed synchronized for weeks; when that fluid was first heated enough to break down proteins, the liver cells drifted apart as usual. Taken together, these findings suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "liver cells cannot generate daily rhythms of their own unless they receive signals from the SCN.",
+    "B": "a heat-sensitive substance released by SCN tissue may help keep the clocks of liver cells aligned with one another.",
+    "C": "the SCN coordinates clocks throughout the body only through substances it secretes, not through its nerve connections.",
+    "D": "heating the fluid damaged the clocks of the SCN neurons themselves, so they could no longer send a regular signal."
+  },
+  "answer": "B",
+  "explanation": "Fluid in which SCN tissue had grown kept liver cells in step, so the SCN put something into that fluid. Heating the fluid, which breaks down proteins, removed the effect, so that something is sensitive to heat. B states this cautiously (\"may help\").",
+  "why": {
+    "A": "Contradicts the text. Each isolated liver cell \"retains its own clock\"; the cells lose synchrony, not their rhythms.",
+    "C": "Overstates. The study shows a secreted substance can do the job; it says nothing about nerve connections and cannot show this is the \"only\" route.",
+    "D": "Misreads the setup. Only the fluid was heated, after the SCN tissue had grown in it; the SCN neurons were never heated."
+  },
+  "glossary": {
+    "cells": {
+      "lemma": "cell",
+      "pos": "noun",
+      "definition": "the smallest unit of a living thing",
+      "synonyms": [
+        "units",
+        "building blocks"
+      ],
+      "de": "die Zellen"
+    },
+    "throughout": {
+      "lemma": "throughout",
+      "pos": "preposition",
+      "definition": "in every part of",
+      "synonyms": [
+        "all over",
+        "across",
+        "everywhere in"
+      ],
+      "de": "überall in"
+    },
+    "body": {
+      "lemma": "body",
+      "pos": "noun",
+      "definition": "the whole physical structure of a person",
+      "synonyms": [
+        "physique",
+        "organism",
+        "frame"
+      ],
+      "de": "der Körper"
+    },
+    "keep": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "\"keep time\": to measure time; \"keep a rhythm\": to maintain it",
+      "synonyms": [
+        "maintain",
+        "hold",
+        "track"
+      ],
+      "de": "halten, messen"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "the passing of hours and days",
+      "synonyms": [
+        "hours",
+        "timing"
+      ],
+      "de": "die Zeit"
+    },
+    "internal": {
+      "lemma": "internal",
+      "pos": "adjective",
+      "definition": "inside the body or the cell",
+      "synonyms": [
+        "inner",
+        "inside",
+        "built-in"
+      ],
+      "de": "inner, intern"
+    },
+    "clocks": {
+      "lemma": "clock",
+      "pos": "noun",
+      "definition": "in biology, a system inside a cell that keeps a daily rhythm",
+      "synonyms": [
+        "timekeepers",
+        "pacemakers",
+        "oscillators"
+      ],
+      "de": "die Uhren (innere Uhren)"
+    },
+    "coordinated": {
+      "lemma": "coordinate",
+      "pos": "verb",
+      "definition": "to make different parts work together",
+      "synonyms": [
+        "synchronized",
+        "organized",
+        "aligned"
+      ],
+      "de": "koordinieren, abstimmen"
+    },
+    "suprachiasmatic": {
+      "lemma": "suprachiasmatic",
+      "pos": "adjective",
+      "definition": "located just above the point where the optic nerves cross",
+      "synonyms": [
+        "above the optic chiasm"
+      ],
+      "de": "suprachiasmatisch"
+    },
+    "nucleus": {
+      "lemma": "nucleus",
+      "pos": "noun",
+      "definition": "in the brain, a cluster of nerve cells with a particular job",
+      "synonyms": [
+        "cluster",
+        "center",
+        "core"
+      ],
+      "de": "der Kern, der Nucleus"
+    },
+    "scn": {
+      "lemma": "SCN",
+      "pos": "noun",
+      "definition": "short for suprachiasmatic nucleus, the brain's master clock",
+      "synonyms": [
+        "suprachiasmatic nucleus",
+        "master clock"
+      ],
+      "de": "der SCN, der Nucleus suprachiasmaticus"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "minor"
+      ],
+      "de": "klein"
+    },
+    "region": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "a part of an organ such as the brain",
+      "synonyms": [
+        "area",
+        "part",
+        "zone"
+      ],
+      "de": "die Region, der Bereich"
+    },
+    "brain": {
+      "lemma": "brain",
+      "pos": "noun",
+      "definition": "the organ inside the head that controls thought and the body",
+      "synonyms": [
+        "mind",
+        "cerebrum"
+      ],
+      "de": "das Gehirn"
+    },
+    "hypothalamus": {
+      "lemma": "hypothalamus",
+      "pos": "noun",
+      "definition": "a small part of the brain that controls body temperature, hunger, sleep and hormones",
+      "synonyms": [
+        "brain region"
+      ],
+      "de": "der Hypothalamus"
+    },
+    "isolated": {
+      "lemma": "isolated",
+      "pos": "adjective",
+      "definition": "separated from the rest of the body and kept on its own",
+      "synonyms": [
+        "separated",
+        "detached",
+        "removed"
+      ],
+      "de": "isoliert"
+    },
+    "neurons": {
+      "lemma": "neuron",
+      "pos": "noun",
+      "definition": "a nerve cell that carries signals in the brain and body",
+      "synonyms": [
+        "nerve cells",
+        "brain cells"
+      ],
+      "de": "die Neuronen, die Nervenzellen"
+    },
+    "rhythm": {
+      "lemma": "rhythm",
+      "pos": "noun",
+      "definition": "a regular repeated pattern over time",
+      "synonyms": [
+        "cycle",
+        "pattern",
+        "beat"
+      ],
+      "de": "der Rhythmus"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period of twenty-four hours",
+      "synonyms": [
+        "twenty-four hours",
+        "date"
+      ],
+      "de": "der Tag"
+    },
+    "weeks": {
+      "lemma": "week",
+      "pos": "noun",
+      "definition": "a period of seven days",
+      "synonyms": [
+        "seven-day periods"
+      ],
+      "de": "die Wochen"
+    },
+    "dish": {
+      "lemma": "dish",
+      "pos": "noun",
+      "definition": "a shallow container used to grow cells in a laboratory",
+      "synonyms": [
+        "petri dish",
+        "culture dish",
+        "container"
+      ],
+      "de": "die Schale, die Petrischale"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand",
+      "synonyms": [
+        "while",
+        "although",
+        "but"
+      ],
+      "de": "wohingegen, während"
+    },
+    "liver": {
+      "lemma": "liver",
+      "pos": "noun",
+      "definition": "a large organ that cleans the blood and helps digestion",
+      "synonyms": [
+        "hepatic organ"
+      ],
+      "de": "die Leber"
+    },
+    "retains": {
+      "lemma": "retain",
+      "pos": "verb",
+      "definition": "to keep",
+      "synonyms": [
+        "keeps",
+        "holds",
+        "preserves"
+      ],
+      "de": "behalten, beibehalten"
+    },
+    "clock": {
+      "lemma": "clock",
+      "pos": "noun",
+      "definition": "in biology, a system inside a cell that keeps a daily rhythm",
+      "synonyms": [
+        "timekeeper",
+        "pacemaker",
+        "oscillator"
+      ],
+      "de": "die Uhr (innere Uhr)"
+    },
+    "drift": {
+      "lemma": "drift",
+      "pos": "verb",
+      "definition": "to move slowly away from a position without control",
+      "synonyms": [
+        "wander",
+        "slip",
+        "stray"
+      ],
+      "de": "abdriften"
+    },
+    "step": {
+      "lemma": "step",
+      "pos": "noun",
+      "definition": "\"out of step\": not in time with others",
+      "synonyms": [
+        "time",
+        "sync",
+        "line"
+      ],
+      "de": "der Gleichschritt, der Takt"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "periods of twenty-four hours",
+      "synonyms": [
+        "twenty-four-hour periods"
+      ],
+      "de": "die Tage"
+    },
+    "tissue": {
+      "lemma": "tissue",
+      "pos": "noun",
+      "definition": "a group of similar cells forming part of an organ",
+      "synonyms": [
+        "cell mass",
+        "material"
+      ],
+      "de": "das Gewebe"
+    },
+    "collective": {
+      "lemma": "collective",
+      "pos": "adjective",
+      "definition": "shared by all members of a group",
+      "synonyms": [
+        "shared",
+        "combined",
+        "joint"
+      ],
+      "de": "gemeinsam, kollektiv"
+    },
+    "fades": {
+      "lemma": "fade",
+      "pos": "verb",
+      "definition": "to slowly become weaker and disappear",
+      "synonyms": [
+        "weakens",
+        "dies away",
+        "dwindles"
+      ],
+      "de": "verblassen, abklingen"
+    },
+    "neuroscientist": {
+      "lemma": "neuroscientist",
+      "pos": "noun",
+      "definition": "a scientist who studies the brain and nervous system",
+      "synonyms": [
+        "brain scientist",
+        "neurobiologist"
+      ],
+      "de": "der Neurowissenschaftler, die Neurowissenschaftlerin"
+    },
+    "kwame": {
+      "lemma": "Kwame",
+      "pos": "proper noun",
+      "definition": "first name of the neuroscientist in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Neurowissenschaftlers"
+    },
+    "asante": {
+      "lemma": "Asante",
+      "pos": "proper noun",
+      "definition": "family name of the neuroscientist in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Neurowissenschaftlers"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discovered",
+        "determined",
+        "learned"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "periodically": {
+      "lemma": "periodically",
+      "pos": "adverb",
+      "definition": "at regular intervals",
+      "synonyms": [
+        "regularly",
+        "repeatedly",
+        "at intervals"
+      ],
+      "de": "regelmäßig, periodisch"
+    },
+    "bathed": {
+      "lemma": "bathe",
+      "pos": "verb",
+      "definition": "to cover or soak in a liquid",
+      "synonyms": [
+        "soaked",
+        "immersed",
+        "washed"
+      ],
+      "de": "baden, umspülen"
+    },
+    "fluid": {
+      "lemma": "fluid",
+      "pos": "noun",
+      "definition": "a liquid",
+      "synonyms": [
+        "liquid",
+        "medium",
+        "solution"
+      ],
+      "de": "die Flüssigkeit"
+    },
+    "grown": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to keep living cells alive and multiplying in a laboratory",
+      "synonyms": [
+        "cultured",
+        "raised",
+        "cultivated"
+      ],
+      "de": "züchten, kultivieren"
+    },
+    "stayed": {
+      "lemma": "stay",
+      "pos": "verb",
+      "definition": "to continue to be in a certain state",
+      "synonyms": [
+        "remained",
+        "kept",
+        "continued"
+      ],
+      "de": "bleiben"
+    },
+    "synchronized": {
+      "lemma": "synchronized",
+      "pos": "adjective",
+      "definition": "happening at the same time and rate",
+      "synonyms": [
+        "in step",
+        "aligned",
+        "coordinated"
+      ],
+      "de": "synchronisiert"
+    },
+    "heated": {
+      "lemma": "heat",
+      "pos": "verb",
+      "definition": "to make hot",
+      "synonyms": [
+        "warmed",
+        "boiled",
+        "cooked"
+      ],
+      "de": "erhitzen"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "adverb",
+      "definition": "to the necessary degree",
+      "synonyms": [
+        "sufficiently",
+        "adequately"
+      ],
+      "de": "genug"
+    },
+    "break": {
+      "lemma": "break",
+      "pos": "verb",
+      "definition": "\"break down\": to destroy the structure of something",
+      "synonyms": [
+        "destroy",
+        "decompose",
+        "degrade"
+      ],
+      "de": "abbauen, zerstören"
+    },
+    "proteins": {
+      "lemma": "protein",
+      "pos": "noun",
+      "definition": "a large molecule that does much of the work in cells",
+      "synonyms": [
+        "macromolecules",
+        "enzymes"
+      ],
+      "de": "die Proteine, die Eiweiße"
+    },
+    "drifted": {
+      "lemma": "drift",
+      "pos": "verb",
+      "definition": "to move slowly apart without control",
+      "synonyms": [
+        "wandered",
+        "slipped",
+        "strayed"
+      ],
+      "de": "auseinanderdriften"
+    },
+    "apart": {
+      "lemma": "apart",
+      "pos": "adverb",
+      "definition": "away from each other",
+      "synonyms": [
+        "asunder",
+        "separately",
+        "away"
+      ],
+      "de": "auseinander"
+    },
+    "usual": {
+      "lemma": "usual",
+      "pos": "adjective",
+      "definition": "normal; what typically happens",
+      "synonyms": [
+        "normal",
+        "typical",
+        "customary"
+      ],
+      "de": "üblich, gewöhnlich"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "\"taken together\": considered as a group",
+      "synonyms": [
+        "considered",
+        "viewed",
+        "regarded"
+      ],
+      "de": "zusammengenommen"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "definition": "with each other; combined",
+      "synonyms": [
+        "jointly",
+        "collectively",
+        "in combination"
+      ],
+      "de": "zusammen"
+    },
+    "findings": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "a result discovered through research",
+      "synonyms": [
+        "results",
+        "discoveries",
+        "conclusions"
+      ],
+      "de": "die Ergebnisse, die Befunde"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to put forward an idea for consideration or to point to it as likely",
+      "synonyms": [
+        "propose",
+        "imply",
+        "indicate"
+      ],
+      "de": "nahelegen, vorschlagen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows sensibly from what comes before",
+      "synonyms": [
+        "reasonably",
+        "sensibly",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing you read and answer questions about",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "generate": {
+      "lemma": "generate",
+      "pos": "verb",
+      "definition": "to produce",
+      "synonyms": [
+        "produce",
+        "create",
+        "make"
+      ],
+      "de": "erzeugen"
+    },
+    "daily": {
+      "lemma": "daily",
+      "pos": "adjective",
+      "definition": "happening every day",
+      "synonyms": [
+        "everyday",
+        "day-to-day",
+        "diurnal"
+      ],
+      "de": "täglich"
+    },
+    "rhythms": {
+      "lemma": "rhythm",
+      "pos": "noun",
+      "definition": "regular repeated patterns over time",
+      "synonyms": [
+        "cycles",
+        "patterns",
+        "beats"
+      ],
+      "de": "die Rhythmen"
+    },
+    "receive": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to get something sent",
+      "synonyms": [
+        "get",
+        "obtain",
+        "take in"
+      ],
+      "de": "empfangen, erhalten"
+    },
+    "signals": {
+      "lemma": "signal",
+      "pos": "noun",
+      "definition": "messages or impulses sent from one place to another",
+      "synonyms": [
+        "messages",
+        "impulses",
+        "cues"
+      ],
+      "de": "die Signale"
+    },
+    "heat-sensitive": {
+      "lemma": "heat-sensitive",
+      "pos": "adjective",
+      "definition": "easily damaged or changed by heat",
+      "synonyms": [
+        "heat-labile",
+        "heat-vulnerable"
+      ],
+      "de": "hitzeempfindlich"
+    },
+    "substance": {
+      "lemma": "substance",
+      "pos": "noun",
+      "definition": "a particular kind of matter",
+      "synonyms": [
+        "material",
+        "chemical",
+        "compound"
+      ],
+      "de": "die Substanz, der Stoff"
+    },
+    "released": {
+      "lemma": "release",
+      "pos": "verb",
+      "definition": "to let a substance out",
+      "synonyms": [
+        "given off",
+        "secreted",
+        "emitted"
+      ],
+      "de": "freisetzen, abgeben"
+    },
+    "help": {
+      "lemma": "help",
+      "pos": "verb",
+      "definition": "to make something easier or better",
+      "synonyms": [
+        "aid",
+        "assist",
+        "benefit"
+      ],
+      "de": "helfen"
+    },
+    "aligned": {
+      "lemma": "aligned",
+      "pos": "adjective",
+      "definition": "in agreement or in step with one another",
+      "synonyms": [
+        "synchronized",
+        "in step",
+        "coordinated"
+      ],
+      "de": "abgestimmt, im Gleichtakt"
+    },
+    "coordinates": {
+      "lemma": "coordinate",
+      "pos": "verb",
+      "definition": "to make different parts work together",
+      "synonyms": [
+        "synchronizes",
+        "organizes",
+        "aligns"
+      ],
+      "de": "koordinieren"
+    },
+    "substances": {
+      "lemma": "substance",
+      "pos": "noun",
+      "definition": "particular kinds of matter",
+      "synonyms": [
+        "materials",
+        "chemicals",
+        "compounds"
+      ],
+      "de": "die Substanzen, die Stoffe"
+    },
+    "secretes": {
+      "lemma": "secrete",
+      "pos": "verb",
+      "definition": "to produce and give off a substance",
+      "synonyms": [
+        "releases",
+        "discharges",
+        "emits"
+      ],
+      "de": "absondern, sezernieren"
+    },
+    "nerve": {
+      "lemma": "nerve",
+      "pos": "noun",
+      "definition": "a fiber that carries signals between the brain and the body; here used before another noun",
+      "synonyms": [
+        "neural",
+        "neuronal"
+      ],
+      "de": "der Nerv; Nerven-"
+    },
+    "connections": {
+      "lemma": "connection",
+      "pos": "noun",
+      "definition": "a link between things",
+      "synonyms": [
+        "links",
+        "pathways",
+        "ties"
+      ],
+      "de": "die Verbindungen"
+    },
+    "heating": {
+      "lemma": "heat",
+      "pos": "verb",
+      "definition": "to make hot",
+      "synonyms": [
+        "warming",
+        "boiling",
+        "cooking"
+      ],
+      "de": "erhitzen"
+    },
+    "damaged": {
+      "lemma": "damage",
+      "pos": "verb",
+      "definition": "to harm or break",
+      "synonyms": [
+        "harmed",
+        "impaired",
+        "injured"
+      ],
+      "de": "beschädigen"
+    },
+    "longer": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "\"no longer\": not any more",
+      "synonyms": [
+        "any more",
+        "anymore"
+      ],
+      "de": "(nicht) mehr"
+    },
+    "send": {
+      "lemma": "send",
+      "pos": "verb",
+      "definition": "to cause something to go somewhere",
+      "synonyms": [
+        "transmit",
+        "emit",
+        "dispatch"
+      ],
+      "de": "senden"
+    },
+    "regular": {
+      "lemma": "regular",
+      "pos": "adjective",
+      "definition": "happening at even intervals",
+      "synonyms": [
+        "steady",
+        "rhythmic",
+        "periodic"
+      ],
+      "de": "regelmäßig"
+    },
+    "signal": {
+      "lemma": "signal",
+      "pos": "noun",
+      "definition": "a message or impulse sent from one place to another",
+      "synonyms": [
+        "message",
+        "impulse",
+        "cue"
+      ],
+      "de": "das Signal"
+    }
+  }
+}

@@ -1,0 +1,969 @@
+{
+  "id": "q-cuticle-surgeon",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "blocks": [
+    {
+      "text": "White-Jacket is an 1850 novel by Herman Melville. Its narrator, a sailor on a United States warship, describes Cadwallader Cuticle, the chief surgeon of the fleet, a man devoted to the study of disease. The narrator suggests that Cuticle is unmoved by the suffering of the people he treats, and that the only thing able to disturb his composure is his fascination with the medical work itself."
+    }
+  ],
+  "question": "Which quotation from White-Jacket most effectively illustrates the claim?",
+  "choices": {
+    "A": "“It is not to be imagined even that Cuticle would have harmed a fly, unless he could procure a microscope powerful enough to assist him in experimenting on the minute vitals of the creature.”",
+    "B": "“But no pang of pain, not the slightest touch of concern, ever crossed the bosom of Cuticle when he looked on this cast. It was immovably fixed to a bracket, against the partition of his state-room …”",
+    "C": "“But the knife once in his hand, the compassionless surgeon himself, undisguised, stood before you. Such was Cadwallader Cuticle, our Surgeon of the Fleet.”",
+    "D": "“… he yet maintained a countenance almost supernaturally calm; and unless the intense interest of the operation flushed his wan face with a momentary tinge of professional enthusiasm, he toiled away, untouched by the keenest misery coming under a fleet-surgeon’s eye.”"
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "The claim has two parts, and both concern Cuticle's patients: he is untouched by their suffering, and only his absorption in the work can break his calm. D gives both. During an operation he is \"untouched by the keenest misery coming under a fleet-surgeon’s eye\", and his \"almost supernaturally calm\" face changes only when \"the intense interest of the operation\" flushes it with \"professional enthusiasm.\"",
+  "why": {
+    "A": "Wrong object. It does show that cold detachment gives way only to scientific curiosity, but the creature is an imagined fly, not a person in his care, so it says nothing about how he treats suffering patients.",
+    "B": "Wrong object. His lack of concern is real, but what he is looking at is a plaster cast of a deformed head in his collection (\"this cast\"), not someone he is treating, and nothing here disturbs his composure.",
+    "C": "Only half. \"Compassionless\" with the knife in hand does show him unmoved by his patients, but nothing in it shows his composure being broken, by fascination or anything else."
+  },
+  "glossary": {
+    "white-jacket": {
+      "lemma": "White-Jacket",
+      "pos": "proper noun",
+      "definition": "part of the title White-Jacket, Herman Melville's 1850 novel about life on a navy warship",
+      "synonyms": [],
+      "de": "White-Jacket"
+    },
+    "novel": {
+      "lemma": "novel",
+      "pos": "noun",
+      "definition": "a long written story about imaginary people and events",
+      "synonyms": [
+        "fiction",
+        "story",
+        "narrative"
+      ],
+      "de": "der Roman"
+    },
+    "herman": {
+      "lemma": "Herman",
+      "pos": "proper noun",
+      "definition": "first name of Herman Melville (1819–1891), American novelist",
+      "synonyms": [],
+      "de": "Herman"
+    },
+    "melville": {
+      "lemma": "Melville",
+      "pos": "proper noun",
+      "definition": "Herman Melville (1819–1891), American novelist who served as a sailor",
+      "synonyms": [],
+      "de": "Melville"
+    },
+    "narrator": {
+      "de": "der Erzähler",
+      "definition": "the person or voice that tells a story",
+      "lemma": "narrator",
+      "pos": "noun",
+      "synonyms": [
+        "storyteller",
+        "teller",
+        "speaker"
+      ]
+    },
+    "sailor": {
+      "lemma": "sailor",
+      "pos": "noun",
+      "definition": "a person who works on a ship",
+      "synonyms": [
+        "seaman",
+        "mariner",
+        "seafarer"
+      ],
+      "de": "der Matrose, der Seemann"
+    },
+    "united": {
+      "lemma": "United States",
+      "pos": "proper noun",
+      "definition": "part of the name United States",
+      "synonyms": [],
+      "de": "die Vereinigten Staaten"
+    },
+    "states": {
+      "lemma": "United States",
+      "pos": "proper noun",
+      "definition": "part of the name United States",
+      "synonyms": [],
+      "de": "die Vereinigten Staaten"
+    },
+    "warship": {
+      "lemma": "warship",
+      "pos": "noun",
+      "definition": "a ship built and armed for fighting at sea",
+      "synonyms": [
+        "man-of-war",
+        "battleship",
+        "naval vessel"
+      ],
+      "de": "das Kriegsschiff"
+    },
+    "describes": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "depict",
+        "characterize"
+      ],
+      "de": "beschreiben"
+    },
+    "cadwallader": {
+      "lemma": "Cadwallader",
+      "pos": "proper noun",
+      "definition": "first name of Cadwallader Cuticle, the ship's surgeon in the novel",
+      "synonyms": [],
+      "de": "Cadwallader"
+    },
+    "cuticle": {
+      "lemma": "Cuticle",
+      "pos": "proper noun",
+      "definition": "Cadwallader Cuticle, the fleet's chief surgeon in the novel (a cuticle is the outer layer of skin)",
+      "synonyms": [],
+      "de": "Cuticle"
+    },
+    "chief": {
+      "lemma": "chief",
+      "pos": "adjective",
+      "definition": "most important; main",
+      "synonyms": [
+        "main",
+        "principal",
+        "primary"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "surgeon": {
+      "lemma": "surgeon",
+      "pos": "noun",
+      "definition": "a doctor who treats injuries and illness by operating on the body",
+      "synonyms": [
+        "doctor",
+        "physician",
+        "operator"
+      ],
+      "de": "der Chirurg, die Chirurgin"
+    },
+    "fleet": {
+      "lemma": "fleet",
+      "pos": "noun",
+      "definition": "a group of navy ships under one command",
+      "synonyms": [
+        "squadron",
+        "navy",
+        "flotilla"
+      ],
+      "de": "die Flotte"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "definition": "an adult male person",
+      "synonyms": [
+        "person",
+        "individual",
+        "candidate"
+      ],
+      "de": "der Mann"
+    },
+    "devoted": {
+      "lemma": "devote",
+      "pos": "verb",
+      "definition": "to give over entirely to a purpose",
+      "synonyms": [
+        "dedicate",
+        "give",
+        "assign"
+      ],
+      "de": "widmen"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "the activity of learning about a subject in detail",
+      "synonyms": [
+        "investigation",
+        "research",
+        "examination"
+      ],
+      "de": "das Studium, die Erforschung"
+    },
+    "disease": {
+      "lemma": "disease",
+      "pos": "noun",
+      "definition": "an illness",
+      "synonyms": [
+        "illness",
+        "sickness",
+        "malady"
+      ],
+      "de": "die Krankheit"
+    },
+    "suggests": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to indicate that something is probably true",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "unmoved": {
+      "lemma": "unmoved",
+      "pos": "adjective",
+      "definition": "not feeling pity or sympathy",
+      "synonyms": [
+        "untouched",
+        "indifferent",
+        "unaffected"
+      ],
+      "de": "ungerührt, unbewegt"
+    },
+    "suffering": {
+      "lemma": "suffering",
+      "pos": "noun",
+      "definition": "pain or distress",
+      "synonyms": [
+        "pain",
+        "anguish",
+        "distress"
+      ],
+      "de": "das Leiden"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "definition": "persons; human beings",
+      "synonyms": [
+        "persons",
+        "inhabitants",
+        "population"
+      ],
+      "de": "die Menschen, die Leute"
+    },
+    "treats": {
+      "lemma": "treat",
+      "pos": "verb",
+      "definition": "to give medical care to",
+      "synonyms": [
+        "tends",
+        "doctors",
+        "cares for"
+      ],
+      "de": "behandeln"
+    },
+    "thing": {
+      "lemma": "thing",
+      "pos": "noun",
+      "definition": "an object, fact or force not named exactly",
+      "synonyms": [
+        "factor",
+        "element",
+        "matter"
+      ],
+      "de": "die Sache, das Ding"
+    },
+    "able": {
+      "lemma": "able",
+      "pos": "adjective",
+      "definition": "having the power to do something",
+      "synonyms": [
+        "capable",
+        "fit",
+        "equipped"
+      ],
+      "de": "fähig, in der Lage"
+    },
+    "disturb": {
+      "lemma": "disturb",
+      "pos": "verb",
+      "definition": "to break the calm or order of something",
+      "synonyms": [
+        "upset",
+        "unsettle",
+        "ruffle"
+      ],
+      "de": "stören, erschüttern"
+    },
+    "composure": {
+      "lemma": "composure",
+      "pos": "noun",
+      "definition": "a calm state in which one's feelings are under control",
+      "synonyms": [
+        "calm",
+        "self-control",
+        "poise"
+      ],
+      "de": "die Fassung, die Gelassenheit"
+    },
+    "fascination": {
+      "lemma": "fascination",
+      "pos": "noun",
+      "definition": "a very strong interest that holds one's attention",
+      "synonyms": [
+        "absorption",
+        "captivation",
+        "enthrallment"
+      ],
+      "de": "die Faszination"
+    },
+    "medical": {
+      "lemma": "medical",
+      "pos": "adjective",
+      "definition": "relating to medicine and the treatment of illness",
+      "synonyms": [
+        "clinical",
+        "health",
+        "healthcare"
+      ],
+      "de": "medizinisch, ärztlich"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "the tasks of a job; here, surgery",
+      "synonyms": [
+        "job",
+        "labor",
+        "task"
+      ],
+      "de": "die Arbeit"
+    },
+    "quotation": {
+      "lemma": "quotation",
+      "pos": "noun",
+      "definition": "words repeated exactly from a book or speech",
+      "synonyms": [
+        "quote",
+        "excerpt",
+        "citation"
+      ],
+      "de": "das Zitat"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "illustrates": {
+      "lemma": "illustrate",
+      "pos": "verb",
+      "definition": "to explain or support something with an example",
+      "synonyms": [
+        "exemplifies",
+        "demonstrates",
+        "shows"
+      ],
+      "de": "veranschaulicht"
+    },
+    "claim": {
+      "lemma": "claim",
+      "pos": "noun",
+      "definition": "a statement that something is true",
+      "synonyms": [
+        "assertion",
+        "statement",
+        "contention"
+      ],
+      "de": "die Behauptung"
+    },
+    "imagined": {
+      "lemma": "imagine",
+      "pos": "verb",
+      "definition": "pictured in the mind; supposed",
+      "synonyms": [
+        "supposed",
+        "pictured",
+        "fancied"
+      ],
+      "de": "sich vorstellen, vermuten"
+    },
+    "harmed": {
+      "lemma": "harm",
+      "pos": "verb",
+      "definition": "to hurt or injure",
+      "synonyms": [
+        "hurt",
+        "injured",
+        "damaged"
+      ],
+      "de": "verletzen, Schaden zufügen"
+    },
+    "fly": {
+      "lemma": "fly",
+      "pos": "noun",
+      "definition": "a small flying insect with two wings",
+      "synonyms": [
+        "housefly",
+        "insect",
+        "gnat"
+      ],
+      "de": "die Fliege"
+    },
+    "procure": {
+      "lemma": "procure",
+      "pos": "verb",
+      "definition": "to obtain, especially with effort",
+      "synonyms": [
+        "obtain",
+        "acquire",
+        "get hold of"
+      ],
+      "de": "beschaffen"
+    },
+    "microscope": {
+      "lemma": "microscope",
+      "pos": "noun",
+      "definition": "an instrument that makes very small things look larger",
+      "synonyms": [
+        "magnifier",
+        "lens",
+        "scope"
+      ],
+      "de": "das Mikroskop"
+    },
+    "powerful": {
+      "lemma": "powerful",
+      "pos": "adjective",
+      "definition": "having a strong effect",
+      "synonyms": [
+        "strong",
+        "potent",
+        "forceful"
+      ],
+      "de": "stark, mächtig"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "adverb",
+      "definition": "to the degree that is needed",
+      "synonyms": [
+        "sufficiently",
+        "adequately",
+        "amply"
+      ],
+      "de": "genug, ausreichend"
+    },
+    "assist": {
+      "lemma": "assist",
+      "pos": "verb",
+      "definition": "to help",
+      "synonyms": [
+        "help",
+        "aid",
+        "support"
+      ],
+      "de": "helfen, unterstützen"
+    },
+    "experimenting": {
+      "lemma": "experiment",
+      "pos": "verb",
+      "definition": "to carry out scientific tests",
+      "synonyms": [
+        "testing",
+        "investigating",
+        "probing"
+      ],
+      "de": "experimentieren"
+    },
+    "minute": {
+      "lemma": "minute",
+      "pos": "adjective",
+      "definition": "extremely small",
+      "synonyms": [
+        "tiny",
+        "microscopic",
+        "minuscule"
+      ],
+      "de": "winzig"
+    },
+    "vitals": {
+      "lemma": "vitals",
+      "pos": "noun",
+      "definition": "the organs inside the body needed for life",
+      "synonyms": [
+        "organs",
+        "innards",
+        "entrails"
+      ],
+      "de": "die lebenswichtigen Organe"
+    },
+    "creature": {
+      "lemma": "creature",
+      "pos": "noun",
+      "definition": "a living animal",
+      "synonyms": [
+        "animal",
+        "being",
+        "organism"
+      ],
+      "de": "das Geschöpf, das Lebewesen"
+    },
+    "pang": {
+      "lemma": "pang",
+      "pos": "noun",
+      "definition": "a sudden sharp feeling of pain or emotion",
+      "synonyms": [
+        "twinge",
+        "stab",
+        "spasm"
+      ],
+      "de": "der Stich, der Anflug"
+    },
+    "pain": {
+      "lemma": "pain",
+      "pos": "noun",
+      "definition": "suffering of the mind or body",
+      "synonyms": [
+        "suffering",
+        "anguish",
+        "distress"
+      ],
+      "de": "der Schmerz"
+    },
+    "slightest": {
+      "lemma": "slight",
+      "pos": "adjective",
+      "definition": "very small in degree (the slightest = even the smallest)",
+      "synonyms": [
+        "smallest",
+        "faintest",
+        "least"
+      ],
+      "de": "gering (der geringste)"
+    },
+    "touch": {
+      "lemma": "touch",
+      "pos": "noun",
+      "definition": "a small amount or trace",
+      "synonyms": [
+        "trace",
+        "hint",
+        "tinge"
+      ],
+      "de": "der Hauch, die Spur"
+    },
+    "concern": {
+      "lemma": "concern",
+      "pos": "noun",
+      "definition": "a matter that causes worry",
+      "synonyms": [
+        "worry",
+        "problem",
+        "issue"
+      ],
+      "de": "das Problem, die Sorge"
+    },
+    "crossed": {
+      "lemma": "cross",
+      "pos": "verb",
+      "definition": "(of a feeling) to pass through someone's mind or heart",
+      "synonyms": [
+        "passed through",
+        "entered",
+        "touched"
+      ],
+      "de": "durchfahren, berühren"
+    },
+    "bosom": {
+      "lemma": "bosom",
+      "pos": "noun",
+      "definition": "(literary) the chest, thought of as the seat of feelings",
+      "synonyms": [
+        "breast",
+        "heart",
+        "chest"
+      ],
+      "de": "die Brust, das Herz"
+    },
+    "looked": {
+      "lemma": "look",
+      "pos": "verb",
+      "definition": "to turn one's eyes toward someone",
+      "synonyms": [
+        "gazed",
+        "stared",
+        "glanced"
+      ],
+      "de": "schauen, blicken"
+    },
+    "cast": {
+      "lemma": "cast",
+      "pos": "noun",
+      "definition": "a copy of something made by pouring plaster or wax into a mold",
+      "synonyms": [
+        "model",
+        "mold",
+        "replica"
+      ],
+      "de": "der Abguss"
+    },
+    "immovably": {
+      "lemma": "immovably",
+      "pos": "adverb",
+      "definition": "so firmly that it cannot be moved",
+      "synonyms": [
+        "firmly",
+        "fixedly",
+        "rigidly"
+      ],
+      "de": "unbeweglich, fest"
+    },
+    "fixed": {
+      "lemma": "fixed",
+      "pos": "adjective",
+      "definition": "fastened firmly in place",
+      "synonyms": [
+        "fastened",
+        "attached",
+        "mounted"
+      ],
+      "de": "befestigt"
+    },
+    "bracket": {
+      "lemma": "bracket",
+      "pos": "noun",
+      "definition": "a support fixed to a wall to hold something up",
+      "synonyms": [
+        "shelf",
+        "support",
+        "mount"
+      ],
+      "de": "die Konsole, die Halterung"
+    },
+    "partition": {
+      "lemma": "partition",
+      "pos": "noun",
+      "definition": "a thin wall that divides a room or space",
+      "synonyms": [
+        "divider",
+        "screen",
+        "wall"
+      ],
+      "de": "die Trennwand"
+    },
+    "state-room": {
+      "lemma": "state-room",
+      "pos": "noun",
+      "definition": "a private cabin on a ship",
+      "synonyms": [
+        "cabin",
+        "berth",
+        "quarters"
+      ],
+      "de": "die Kabine, die Kajüte"
+    },
+    "knife": {
+      "lemma": "knife",
+      "pos": "noun",
+      "definition": "a blade for cutting; here, a surgeon's scalpel",
+      "synonyms": [
+        "scalpel",
+        "blade",
+        "lancet"
+      ],
+      "de": "das Messer, das Skalpell"
+    },
+    "hand": {
+      "lemma": "hand",
+      "pos": "noun",
+      "definition": "the part of the arm at the end used for holding; (here) a person",
+      "synonyms": [
+        "person",
+        "worker",
+        "fingers"
+      ],
+      "de": "die Hand"
+    },
+    "compassionless": {
+      "lemma": "compassionless",
+      "pos": "adjective",
+      "definition": "without pity for others' suffering",
+      "synonyms": [
+        "pitiless",
+        "heartless",
+        "unfeeling"
+      ],
+      "de": "mitleidlos, gefühllos"
+    },
+    "undisguised": {
+      "lemma": "undisguised",
+      "pos": "adjective",
+      "definition": "openly shown; not hidden",
+      "synonyms": [
+        "unconcealed",
+        "open",
+        "unmasked"
+      ],
+      "de": "unverhüllt, unverstellt"
+    },
+    "stood": {
+      "lemma": "stand",
+      "pos": "verb",
+      "definition": "to be upright in a place",
+      "synonyms": [
+        "was",
+        "appeared",
+        "remained"
+      ],
+      "de": "stehen"
+    },
+    "maintained": {
+      "lemma": "maintain",
+      "pos": "verb",
+      "definition": "to keep something unchanged",
+      "synonyms": [
+        "kept",
+        "preserved",
+        "sustained"
+      ],
+      "de": "bewahren, beibehalten"
+    },
+    "countenance": {
+      "lemma": "countenance",
+      "pos": "noun",
+      "definition": "a person's face or its expression",
+      "synonyms": [
+        "face",
+        "expression",
+        "features"
+      ],
+      "de": "das Antlitz, die Miene"
+    },
+    "supernaturally": {
+      "lemma": "supernaturally",
+      "pos": "adverb",
+      "definition": "beyond what is natural or normal for a human",
+      "synonyms": [
+        "unnaturally",
+        "uncannily",
+        "eerily"
+      ],
+      "de": "übernatürlich"
+    },
+    "calm": {
+      "lemma": "calm",
+      "pos": "adjective",
+      "definition": "not showing nervousness or strong feeling",
+      "synonyms": [
+        "composed",
+        "serene",
+        "unruffled",
+        "placid"
+      ],
+      "de": "ruhig, gelassen"
+    },
+    "intense": {
+      "lemma": "intense",
+      "pos": "adjective",
+      "definition": "very strong",
+      "synonyms": [
+        "powerful",
+        "severe",
+        "fierce"
+      ],
+      "de": "heftig, stark"
+    },
+    "interest": {
+      "lemma": "interest",
+      "pos": "noun",
+      "definition": "the quality that makes something fascinating",
+      "synonyms": [
+        "fascination",
+        "appeal",
+        "absorption"
+      ],
+      "de": "der Reiz, das Interesse"
+    },
+    "operation": {
+      "lemma": "operation",
+      "pos": "noun",
+      "definition": "an act of surgery on a patient",
+      "synonyms": [
+        "surgery",
+        "procedure"
+      ],
+      "de": "die Operation"
+    },
+    "flushed": {
+      "lemma": "flush",
+      "pos": "verb",
+      "definition": "to make the face turn red",
+      "synonyms": [
+        "reddened",
+        "colored",
+        "suffused"
+      ],
+      "de": "röten, erröten lassen"
+    },
+    "wan": {
+      "lemma": "wan",
+      "pos": "adjective",
+      "definition": "pale and tired-looking",
+      "synonyms": [
+        "pale",
+        "pallid",
+        "ashen",
+        "sickly"
+      ],
+      "de": "fahl, bleich"
+    },
+    "face": {
+      "lemma": "face",
+      "pos": "noun",
+      "definition": "the front of the head",
+      "synonyms": [
+        "countenance",
+        "visage",
+        "features"
+      ],
+      "de": "das Gesicht"
+    },
+    "momentary": {
+      "lemma": "momentary",
+      "pos": "adjective",
+      "definition": "lasting only a moment",
+      "synonyms": [
+        "brief",
+        "fleeting",
+        "passing"
+      ],
+      "de": "kurz, flüchtig"
+    },
+    "tinge": {
+      "lemma": "tinge",
+      "pos": "noun",
+      "definition": "a slight trace of color or feeling",
+      "synonyms": [
+        "tint",
+        "touch",
+        "trace",
+        "hint"
+      ],
+      "de": "der Anflug, der Hauch"
+    },
+    "professional": {
+      "lemma": "professional",
+      "pos": "adjective",
+      "definition": "relating to one's profession or job",
+      "synonyms": [
+        "vocational",
+        "occupational",
+        "expert"
+      ],
+      "de": "beruflich"
+    },
+    "enthusiasm": {
+      "lemma": "enthusiasm",
+      "pos": "noun",
+      "definition": "strong eagerness and enjoyment",
+      "synonyms": [
+        "eagerness",
+        "zeal",
+        "passion",
+        "ardor"
+      ],
+      "de": "die Begeisterung"
+    },
+    "toiled": {
+      "lemma": "toil",
+      "pos": "verb",
+      "definition": "to work hard and steadily",
+      "synonyms": [
+        "labored",
+        "worked",
+        "slogged"
+      ],
+      "de": "sich abmühen, schuften"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "definition": "continuously (toil away = keep working without stopping)",
+      "synonyms": [
+        "steadily",
+        "on",
+        "continuously"
+      ],
+      "de": "unablässig, drauflos"
+    },
+    "untouched": {
+      "lemma": "untouched",
+      "pos": "adjective",
+      "definition": "not affected emotionally",
+      "synonyms": [
+        "unmoved",
+        "unaffected",
+        "indifferent"
+      ],
+      "de": "unberührt, ungerührt"
+    },
+    "keenest": {
+      "lemma": "keen",
+      "pos": "adjective",
+      "definition": "very strong or sharp (keenest = sharpest, most intense)",
+      "synonyms": [
+        "sharpest",
+        "most intense",
+        "most acute"
+      ],
+      "de": "heftig, scharf (am heftigsten)"
+    },
+    "misery": {
+      "lemma": "misery",
+      "pos": "noun",
+      "definition": "great suffering or unhappiness",
+      "synonyms": [
+        "suffering",
+        "wretchedness",
+        "distress"
+      ],
+      "de": "das Elend"
+    },
+    "coming": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "come under someone's eye = to be seen by them",
+      "synonyms": [
+        "falling",
+        "passing",
+        "appearing"
+      ],
+      "de": "kommen, geraten"
+    },
+    "fleet-surgeon": {
+      "lemma": "fleet-surgeon",
+      "pos": "noun",
+      "definition": "the chief doctor of a group of navy ships",
+      "synonyms": [
+        "naval surgeon",
+        "ship's doctor"
+      ],
+      "de": "der Flottenarzt"
+    },
+    "eye": {
+      "lemma": "eye",
+      "pos": "noun",
+      "definition": "sight or view (under one's eye = in one's sight)",
+      "synonyms": [
+        "sight",
+        "view",
+        "gaze"
+      ],
+      "de": "das Auge, der Blick"
+    }
+  }
+}

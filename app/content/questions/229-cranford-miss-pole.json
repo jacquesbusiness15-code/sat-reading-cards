@@ -1,0 +1,640 @@
+{
+  "id": "q-cranford-miss-pole",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "The following text is from Elizabeth Gaskell's 1853 novel Cranford. The narrator is describing Miss Pole, one of the ladies of the small English town of Cranford."
+    },
+    {
+      "text": "Miss Pole was always the person, in the trio of Cranford ladies now assembled, to have had adventures. She was in the habit of spending the morning in rambling from shop to shop, not to purchase anything (except an occasional reel of cotton or a piece of tape), but to see the new articles and report upon them, and to collect all the stray pieces of ______ in the town. She had a way, too, of demurely popping hither and thither into all sorts of places to gratify her curiosity on any point…"
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "intelligence",
+    "B": "merchandise",
+    "C": "erudition",
+    "D": "wit"
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "Miss Pole goes from shop to shop not to buy but to \"see the new articles and report upon them,\" and she pops into places \"to gratify her curiosity on any point.\" What she collects, then, is news to pass on. \"Intelligence\" here has its older sense of news or information, not cleverness.",
+  "why": {
+    "B": "The strongest trap, because the sentence is about shops and new articles. But she goes \"not to purchase anything\" beyond cotton or tape, so she cannot be collecting goods; she looks at the articles and reports on them.",
+    "C": "\"Erudition\" is deep scholarly learning. Her curiosity is about the town's news and shops, not about scholarship.",
+    "D": "\"Wit\" means clever, amusing remarks. Nothing in the text concerns humor; she reports what she has seen and satisfies her curiosity, which is about information."
+  },
+  "glossary": {
+    "following": {
+      "lemma": "following",
+      "pos": "adjective",
+      "definition": "coming next in time",
+      "synonyms": [
+        "next",
+        "subsequent",
+        "succeeding"
+      ],
+      "de": "folgend, nachfolgend"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "elizabeth": {
+      "lemma": "Elizabeth Gaskell",
+      "pos": "proper noun",
+      "definition": "first name of the English novelist Elizabeth Gaskell (1810–1865)",
+      "synonyms": [],
+      "de": "Elizabeth (Vorname)"
+    },
+    "gaskell": {
+      "lemma": "Gaskell",
+      "pos": "proper noun",
+      "definition": "Elizabeth Gaskell, English novelist (1810–1865)",
+      "synonyms": [],
+      "de": "Gaskell (Nachname)"
+    },
+    "novel": {
+      "lemma": "novel",
+      "pos": "noun",
+      "definition": "a long written story about imaginary people and events",
+      "synonyms": [
+        "fiction",
+        "story",
+        "narrative"
+      ],
+      "de": "der Roman"
+    },
+    "cranford": {
+      "lemma": "Cranford",
+      "pos": "proper noun",
+      "definition": "the small English town in Gaskell's novel, and the novel's title",
+      "synonyms": [],
+      "de": "Cranford"
+    },
+    "narrator": {
+      "lemma": "narrator",
+      "pos": "noun",
+      "definition": "the person who tells the story in a novel",
+      "synonyms": [
+        "storyteller",
+        "teller",
+        "voice"
+      ],
+      "de": "der Erzähler, die Erzählerin"
+    },
+    "describing": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "saying what someone or something is like",
+      "synonyms": [
+        "portraying",
+        "depicting",
+        "characterizing"
+      ],
+      "de": "beschreiben"
+    },
+    "miss": {
+      "lemma": "Miss",
+      "pos": "noun",
+      "definition": "a title used before the name of an unmarried woman",
+      "synonyms": [
+        "Ms.",
+        "mademoiselle"
+      ],
+      "de": "Fräulein"
+    },
+    "pole": {
+      "lemma": "Pole",
+      "pos": "proper noun",
+      "definition": "family name of Miss Pole, a character in the novel",
+      "synonyms": [],
+      "de": "Pole (Nachname)"
+    },
+    "ladies": {
+      "lemma": "lady",
+      "pos": "noun",
+      "definition": "a woman, especially a polite or well-born one",
+      "synonyms": [
+        "women",
+        "gentlewomen",
+        "dames"
+      ],
+      "de": "die Dame"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "minor"
+      ],
+      "de": "klein"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "adjective",
+      "definition": "of or from England",
+      "synonyms": [
+        "British"
+      ],
+      "de": "englisch"
+    },
+    "town": {
+      "lemma": "town",
+      "pos": "noun",
+      "definition": "a place with houses and shops, larger than a village",
+      "synonyms": [
+        "township",
+        "borough"
+      ],
+      "de": "die Stadt, das Städtchen"
+    },
+    "person": {
+      "lemma": "person",
+      "pos": "noun",
+      "definition": "a human being; here, the one who usually did something",
+      "synonyms": [
+        "individual",
+        "one",
+        "figure"
+      ],
+      "de": "die Person"
+    },
+    "trio": {
+      "lemma": "trio",
+      "pos": "noun",
+      "definition": "a group of three",
+      "synonyms": [
+        "threesome",
+        "triad",
+        "three"
+      ],
+      "de": "das Trio, das Dreigespann"
+    },
+    "assembled": {
+      "lemma": "assemble",
+      "pos": "verb",
+      "definition": "to come together in one place",
+      "synonyms": [
+        "gathered",
+        "met",
+        "collected"
+      ],
+      "de": "sich versammeln"
+    },
+    "adventures": {
+      "lemma": "adventure",
+      "pos": "noun",
+      "definition": "an unusual or exciting experience",
+      "synonyms": [
+        "exploits",
+        "escapades",
+        "experiences"
+      ],
+      "de": "das Abenteuer"
+    },
+    "habit": {
+      "lemma": "habit",
+      "pos": "noun",
+      "definition": "something you do regularly",
+      "synonyms": [
+        "custom",
+        "practice",
+        "routine"
+      ],
+      "de": "die Gewohnheit"
+    },
+    "spending": {
+      "lemma": "spend",
+      "pos": "verb",
+      "definition": "passing time doing something",
+      "synonyms": [
+        "passing",
+        "using",
+        "occupying"
+      ],
+      "de": "verbringen"
+    },
+    "morning": {
+      "lemma": "morning",
+      "pos": "noun",
+      "definition": "the early part of the day, before noon",
+      "synonyms": [
+        "forenoon",
+        "a.m."
+      ],
+      "de": "der Morgen, der Vormittag"
+    },
+    "rambling": {
+      "lemma": "ramble",
+      "pos": "verb",
+      "definition": "walking about without a fixed plan",
+      "synonyms": [
+        "wandering",
+        "strolling",
+        "roaming"
+      ],
+      "de": "umherschlendern, bummeln"
+    },
+    "shop": {
+      "lemma": "shop",
+      "pos": "noun",
+      "definition": "a building where goods are sold",
+      "synonyms": [
+        "store",
+        "boutique"
+      ],
+      "de": "der Laden, das Geschäft"
+    },
+    "purchase": {
+      "lemma": "purchase",
+      "pos": "verb",
+      "definition": "to buy",
+      "synonyms": [
+        "buy",
+        "acquire",
+        "obtain"
+      ],
+      "de": "kaufen"
+    },
+    "anything": {
+      "lemma": "anything",
+      "pos": "pronoun",
+      "definition": "any thing at all",
+      "synonyms": [
+        "something",
+        "whatever"
+      ],
+      "de": "irgendetwas"
+    },
+    "except": {
+      "lemma": "except",
+      "pos": "preposition",
+      "definition": "apart from; not including",
+      "synonyms": [
+        "apart from",
+        "but",
+        "save"
+      ],
+      "de": "außer"
+    },
+    "occasional": {
+      "lemma": "occasional",
+      "pos": "adjective",
+      "definition": "happening now and then",
+      "synonyms": [
+        "infrequent",
+        "sporadic",
+        "odd"
+      ],
+      "de": "gelegentlich"
+    },
+    "reel": {
+      "lemma": "reel",
+      "pos": "noun",
+      "definition": "a small roller on which thread is wound",
+      "synonyms": [
+        "spool",
+        "bobbin"
+      ],
+      "de": "die Spule, die Rolle"
+    },
+    "cotton": {
+      "lemma": "cotton",
+      "pos": "noun",
+      "definition": "thread made from the cotton plant",
+      "synonyms": [
+        "thread",
+        "yarn"
+      ],
+      "de": "das Baumwollgarn"
+    },
+    "piece": {
+      "lemma": "piece",
+      "pos": "noun",
+      "definition": "a length or bit of something",
+      "synonyms": [
+        "bit",
+        "length",
+        "scrap"
+      ],
+      "de": "das Stück"
+    },
+    "tape": {
+      "lemma": "tape",
+      "pos": "noun",
+      "definition": "a narrow strip of cloth used for tying or trimming",
+      "synonyms": [
+        "ribbon",
+        "braid",
+        "band"
+      ],
+      "de": "das Band, das Zierband"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "definition": "to look at",
+      "synonyms": [
+        "look at",
+        "view",
+        "inspect"
+      ],
+      "de": "ansehen"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "recently made or just arrived",
+      "synonyms": [
+        "recent",
+        "fresh",
+        "latest"
+      ],
+      "de": "neu"
+    },
+    "articles": {
+      "lemma": "article",
+      "pos": "noun",
+      "definition": "a particular item for sale",
+      "synonyms": [
+        "items",
+        "goods",
+        "wares"
+      ],
+      "de": "der Artikel, die Ware"
+    },
+    "report": {
+      "lemma": "report",
+      "pos": "verb",
+      "definition": "to tell others about something",
+      "synonyms": [
+        "tell",
+        "relate",
+        "describe"
+      ],
+      "de": "berichten"
+    },
+    "collect": {
+      "lemma": "collect",
+      "pos": "verb",
+      "definition": "to gather things from various places",
+      "synonyms": [
+        "gather",
+        "pick up",
+        "amass"
+      ],
+      "de": "sammeln"
+    },
+    "stray": {
+      "lemma": "stray",
+      "pos": "adjective",
+      "definition": "scattered here and there; coming by chance",
+      "synonyms": [
+        "scattered",
+        "random",
+        "odd"
+      ],
+      "de": "vereinzelt, verstreut"
+    },
+    "pieces": {
+      "lemma": "piece",
+      "pos": "noun",
+      "definition": "a single bit or item of something",
+      "synonyms": [
+        "bits",
+        "scraps",
+        "items"
+      ],
+      "de": "das Stück"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "a habit or manner of behaving",
+      "synonyms": [
+        "manner",
+        "habit",
+        "knack"
+      ],
+      "de": "die Art, die Angewohnheit"
+    },
+    "demurely": {
+      "lemma": "demurely",
+      "pos": "adverb",
+      "definition": "in a quiet, modest and proper-looking way",
+      "synonyms": [
+        "modestly",
+        "primly",
+        "quietly"
+      ],
+      "de": "sittsam, zurückhaltend"
+    },
+    "popping": {
+      "lemma": "pop",
+      "pos": "verb",
+      "definition": "going somewhere quickly and briefly",
+      "synonyms": [
+        "darting",
+        "nipping",
+        "dropping in"
+      ],
+      "de": "kurz hineinschauen, huschen"
+    },
+    "hither": {
+      "lemma": "hither",
+      "pos": "adverb",
+      "definition": "(old) to this place; \"hither and thither\" means here and there",
+      "synonyms": [
+        "here",
+        "this way"
+      ],
+      "de": "hierhin"
+    },
+    "thither": {
+      "lemma": "thither",
+      "pos": "adverb",
+      "definition": "(old) to that place; \"hither and thither\" means here and there",
+      "synonyms": [
+        "there",
+        "that way"
+      ],
+      "de": "dorthin"
+    },
+    "sorts": {
+      "lemma": "sort",
+      "pos": "noun",
+      "definition": "a kind or type",
+      "synonyms": [
+        "kinds",
+        "types",
+        "varieties"
+      ],
+      "de": "die Art, die Sorte"
+    },
+    "places": {
+      "lemma": "place",
+      "pos": "noun",
+      "definition": "particular spots or buildings",
+      "synonyms": [
+        "spots",
+        "locations",
+        "premises"
+      ],
+      "de": "der Ort"
+    },
+    "gratify": {
+      "lemma": "gratify",
+      "pos": "verb",
+      "definition": "to satisfy a wish or desire",
+      "synonyms": [
+        "satisfy",
+        "indulge",
+        "fulfil"
+      ],
+      "de": "befriedigen, stillen"
+    },
+    "curiosity": {
+      "lemma": "curiosity",
+      "pos": "noun",
+      "definition": "a strong wish to know about something",
+      "synonyms": [
+        "inquisitiveness",
+        "interest",
+        "nosiness"
+      ],
+      "de": "die Neugier"
+    },
+    "point": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "a particular matter or detail",
+      "synonyms": [
+        "matter",
+        "subject",
+        "question"
+      ],
+      "de": "der Punkt, die Angelegenheit"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to finish something by adding the missing part",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate in meaning",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "präzise, genau"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language that has a meaning",
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words that express one idea",
+      "synonyms": [
+        "expression",
+        "wording",
+        "term"
+      ],
+      "de": "die Wendung, der Ausdruck"
+    },
+    "intelligence": {
+      "lemma": "intelligence",
+      "pos": "noun",
+      "definition": "(old sense, used here) news or information",
+      "synonyms": [
+        "news",
+        "information",
+        "tidings"
+      ],
+      "de": "die Nachricht, die Neuigkeit"
+    },
+    "merchandise": {
+      "lemma": "merchandise",
+      "pos": "noun",
+      "definition": "goods that are bought and sold",
+      "synonyms": [
+        "goods",
+        "wares",
+        "stock"
+      ],
+      "de": "die Ware"
+    },
+    "erudition": {
+      "lemma": "erudition",
+      "pos": "noun",
+      "definition": "deep knowledge gained from study",
+      "synonyms": [
+        "learning",
+        "scholarship",
+        "knowledge"
+      ],
+      "de": "die Gelehrsamkeit"
+    },
+    "wit": {
+      "lemma": "wit",
+      "pos": "noun",
+      "definition": "clever and amusing remarks",
+      "synonyms": [
+        "humor",
+        "wordplay",
+        "banter"
+      ],
+      "de": "der Witz, der Esprit"
+    }
+  }
+}

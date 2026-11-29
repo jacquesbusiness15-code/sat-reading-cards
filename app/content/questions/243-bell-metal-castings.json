@@ -1,0 +1,702 @@
+{
+  "id": "q-bell-metal-castings",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "Bell metal is a bronze unusually rich in tin, roughly one part tin to four of copper. The tin is what gives a bell its ring, but medieval founders' manuals, historian of technology Mirela Danciu notes, prize it chiefly for another property: it lowers the alloy's melting point and keeps the molten metal fluid long enough to reach every recess of the mold before it freezes, so that no hidden cavities are left inside the bell. The same tin, however, makes the cooled metal brittle. As Danciu reconstructs their reasoning, founders had to balance a metal fluid enough to yield ______ castings against one tough enough to survive centuries of being struck."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "sound",
+    "B": "resonant",
+    "C": "lustrous",
+    "D": "hardened"
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "The blank names what the tin's fluidity buys. The text says it earlier, in the middle of a long sentence: fluid metal reaches \"every recess of the mold before it freezes, so that no hidden cavities are left inside the bell.\" A casting with no hidden cavities is a sound one, in the sense of free from flaws and structurally whole (as in \"a sound timber\" or \"a sound foundation\"). The balance is then between two kinds of structural soundness: freedom from internal voids (more tin) and toughness under striking (less tin).",
+  "why": {
+    "B": "The strongest trap, and true of the text: tin \"is what gives a bell its ring.\" But the sentence with the blank is about what fluidity achieves, and the text pointedly says the manuals value tin \"chiefly for another property\" than its ring, namely filling the mold without cavities.",
+    "C": "True in the world (tin-rich bronze is pale and bright), but the text never mentions the metal's shine; nothing links fluidity to luster.",
+    "D": "Reverses the trade-off. The text says tin makes the cooled metal \"brittle,\" the opposite pole from toughness, and nothing says that a fluid melt produces hardened castings; hardness is not what fluidity is valued for."
+  },
+  "glossary": {
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate in meaning",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "präzise, genau"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language that has a meaning",
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words that express one idea",
+      "synonyms": [
+        "expression",
+        "wording",
+        "term"
+      ],
+      "de": "die Wendung, der Ausdruck"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "no matter how; to whatever degree",
+      "synonyms": [
+        "no matter how",
+        "regardless of how"
+      ],
+      "de": "wie ... auch immer, egal wie"
+    },
+    "bell": {
+      "lemma": "bell",
+      "pos": "noun",
+      "definition": "a hollow metal object that rings when struck",
+      "synonyms": [
+        "chime",
+        "gong",
+        "carillon"
+      ],
+      "de": "die Glocke"
+    },
+    "metal": {
+      "lemma": "metal",
+      "pos": "noun",
+      "definition": "a hard, shiny material such as iron, copper or bronze",
+      "synonyms": [
+        "alloy",
+        "ore"
+      ],
+      "de": "das Metall"
+    },
+    "bronze": {
+      "lemma": "bronze",
+      "pos": "noun",
+      "definition": "a metal made by mixing copper with tin",
+      "synonyms": [
+        "alloy",
+        "brass",
+        "gunmetal"
+      ],
+      "de": "die Bronze"
+    },
+    "unusually": {
+      "lemma": "unusually",
+      "pos": "adverb",
+      "definition": "more than is common",
+      "synonyms": [
+        "exceptionally",
+        "uncommonly",
+        "remarkably"
+      ],
+      "de": "ungewöhnlich"
+    },
+    "rich": {
+      "lemma": "rich",
+      "pos": "adjective",
+      "definition": "containing a large amount of something",
+      "synonyms": [
+        "abundant",
+        "high",
+        "plentiful"
+      ],
+      "de": "reich"
+    },
+    "tin": {
+      "lemma": "tin",
+      "pos": "noun",
+      "definition": "a soft, silver-white metal often mixed with copper",
+      "synonyms": [
+        "stannum",
+        "white metal"
+      ],
+      "de": "das Zinn"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "about; not exactly",
+      "synonyms": [
+        "approximately",
+        "about",
+        "around"
+      ],
+      "de": "ungefähr, etwa"
+    },
+    "part": {
+      "lemma": "part",
+      "pos": "noun",
+      "definition": "a share in a mixture",
+      "synonyms": [
+        "portion",
+        "share",
+        "measure"
+      ],
+      "de": "der Teil"
+    },
+    "copper": {
+      "lemma": "copper",
+      "pos": "noun",
+      "definition": "a soft reddish-brown metal",
+      "synonyms": [
+        "cuprum",
+        "red metal"
+      ],
+      "de": "das Kupfer"
+    },
+    "gives": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to provide or produce a quality",
+      "synonyms": [
+        "provides",
+        "lends",
+        "imparts"
+      ],
+      "de": "geben, verleihen"
+    },
+    "ring": {
+      "lemma": "ring",
+      "pos": "noun",
+      "definition": "the clear sound a bell makes when struck",
+      "synonyms": [
+        "peal",
+        "chime",
+        "toll"
+      ],
+      "de": "der Klang, das Läuten"
+    },
+    "medieval": {
+      "lemma": "medieval",
+      "pos": "adjective",
+      "definition": "from the Middle Ages (about 500 to 1500)",
+      "synonyms": [
+        "Middle Ages",
+        "feudal"
+      ],
+      "de": "mittelalterlich"
+    },
+    "founders": {
+      "lemma": "founder",
+      "pos": "noun",
+      "definition": "a person who makes objects by melting metal and pouring it into molds",
+      "synonyms": [
+        "caster",
+        "metalworker",
+        "smelter"
+      ],
+      "de": "der Gießer, der Glockengießer"
+    },
+    "manuals": {
+      "lemma": "manual",
+      "pos": "noun",
+      "definition": "a book of instructions for a craft",
+      "synonyms": [
+        "handbook",
+        "guide",
+        "instruction book"
+      ],
+      "de": "das Handbuch"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "an expert who studies the past",
+      "synonyms": [
+        "chronicler",
+        "scholar",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "technology": {
+      "lemma": "technology",
+      "pos": "noun",
+      "definition": "the practical methods and tools people use to make things",
+      "synonyms": [
+        "engineering",
+        "technique",
+        "craft"
+      ],
+      "de": "die Technik"
+    },
+    "mirela": {
+      "lemma": "Mirela",
+      "pos": "proper noun",
+      "definition": "first name of Mirela Danciu, an imaginary historian",
+      "synonyms": [],
+      "de": "Mirela (Vorname)"
+    },
+    "danciu": {
+      "lemma": "Danciu",
+      "pos": "proper noun",
+      "definition": "surname of Mirela Danciu, an imaginary historian",
+      "synonyms": [],
+      "de": "Danciu (Nachname)"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "points out",
+      "synonyms": [
+        "observes",
+        "remarks",
+        "points out"
+      ],
+      "de": "bemerken, feststellen"
+    },
+    "prize": {
+      "lemma": "prize",
+      "pos": "verb",
+      "definition": "to value highly",
+      "synonyms": [
+        "value",
+        "treasure",
+        "esteem"
+      ],
+      "de": "schätzen"
+    },
+    "chiefly": {
+      "lemma": "chiefly",
+      "pos": "adverb",
+      "definition": "mainly; above all",
+      "synonyms": [
+        "mainly",
+        "mostly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "property": {
+      "lemma": "property",
+      "pos": "noun",
+      "definition": "a quality that a material has",
+      "synonyms": [
+        "quality",
+        "trait",
+        "characteristic"
+      ],
+      "de": "die Eigenschaft"
+    },
+    "makes": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "causes something to become",
+      "synonyms": [
+        "renders",
+        "turns",
+        "leaves"
+      ],
+      "de": "machen"
+    },
+    "lowers": {
+      "lemma": "lower",
+      "pos": "verb",
+      "definition": "makes less or lower",
+      "synonyms": [
+        "reduces",
+        "decreases",
+        "brings down"
+      ],
+      "de": "senken"
+    },
+    "alloy": {
+      "lemma": "alloy",
+      "pos": "noun",
+      "definition": "a metal made by mixing two or more metals",
+      "synonyms": [
+        "blend",
+        "compound",
+        "mixture"
+      ],
+      "de": "die Legierung"
+    },
+    "melting": {
+      "lemma": "melting",
+      "pos": "noun",
+      "definition": "the change from solid to liquid; \"melting point\" = the temperature at which this happens",
+      "synonyms": [
+        "fusion",
+        "liquefaction"
+      ],
+      "de": "das Schmelzen; \"melting point\" = der Schmelzpunkt"
+    },
+    "point": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "a particular level or temperature",
+      "synonyms": [
+        "level",
+        "degree",
+        "threshold"
+      ],
+      "de": "der Punkt"
+    },
+    "keeps": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "makes something stay in a certain state",
+      "synonyms": [
+        "maintains",
+        "holds",
+        "leaves"
+      ],
+      "de": "halten"
+    },
+    "molten": {
+      "lemma": "molten",
+      "pos": "adjective",
+      "definition": "melted; made liquid by heat",
+      "synonyms": [
+        "melted",
+        "liquid",
+        "liquefied"
+      ],
+      "de": "geschmolzen"
+    },
+    "fluid": {
+      "lemma": "fluid",
+      "pos": "adjective",
+      "definition": "able to flow easily",
+      "synonyms": [
+        "liquid",
+        "runny",
+        "flowing"
+      ],
+      "de": "flüssig, fließfähig"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a great amount of time",
+      "synonyms": [
+        "lengthily",
+        "for a while"
+      ],
+      "de": "lange"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "adverb",
+      "definition": "as much as is needed",
+      "synonyms": [
+        "sufficiently",
+        "adequately"
+      ],
+      "de": "genug"
+    },
+    "reach": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to get as far as",
+      "synonyms": [
+        "get to",
+        "arrive at",
+        "fill"
+      ],
+      "de": "erreichen"
+    },
+    "recess": {
+      "lemma": "recess",
+      "pos": "noun",
+      "definition": "a small hollow or hidden space set back in something",
+      "synonyms": [
+        "hollow",
+        "niche",
+        "nook"
+      ],
+      "de": "die Vertiefung, der Winkel"
+    },
+    "mold": {
+      "lemma": "mold",
+      "pos": "noun",
+      "definition": "a hollow container that gives shape to liquid metal poured into it",
+      "synonyms": [
+        "cast",
+        "form",
+        "matrix"
+      ],
+      "de": "die Gussform"
+    },
+    "freezes": {
+      "lemma": "freeze",
+      "pos": "verb",
+      "definition": "(of molten metal) becomes solid as it cools",
+      "synonyms": [
+        "solidifies",
+        "sets",
+        "hardens"
+      ],
+      "de": "erstarren"
+    },
+    "hidden": {
+      "lemma": "hidden",
+      "pos": "adjective",
+      "definition": "not able to be seen",
+      "synonyms": [
+        "concealed",
+        "invisible",
+        "buried"
+      ],
+      "de": "verborgen"
+    },
+    "cavities": {
+      "lemma": "cavity",
+      "pos": "noun",
+      "definition": "an empty space inside a solid object",
+      "synonyms": [
+        "hollows",
+        "holes",
+        "voids"
+      ],
+      "de": "der Hohlraum"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to let something remain",
+      "synonyms": [
+        "remain",
+        "stay",
+        "be left behind"
+      ],
+      "de": "zurücklassen"
+    },
+    "inside": {
+      "lemma": "inside",
+      "pos": "preposition",
+      "definition": "within; in the inner part of",
+      "synonyms": [
+        "within",
+        "in",
+        "inward of"
+      ],
+      "de": "innerhalb, im Inneren"
+    },
+    "cooled": {
+      "lemma": "cooled",
+      "pos": "adjective",
+      "definition": "having become cold or less hot",
+      "synonyms": [
+        "chilled",
+        "set",
+        "solidified"
+      ],
+      "de": "abgekühlt"
+    },
+    "brittle": {
+      "lemma": "brittle",
+      "pos": "adjective",
+      "definition": "hard but easily broken or cracked",
+      "synonyms": [
+        "fragile",
+        "breakable",
+        "crumbly"
+      ],
+      "de": "spröde"
+    },
+    "reconstructs": {
+      "lemma": "reconstruct",
+      "pos": "verb",
+      "definition": "works out how something was, from the evidence",
+      "synonyms": [
+        "rebuilds",
+        "pieces together",
+        "re-creates"
+      ],
+      "de": "rekonstruieren"
+    },
+    "reasoning": {
+      "lemma": "reasoning",
+      "pos": "noun",
+      "definition": "the way someone thinks about a problem",
+      "synonyms": [
+        "thinking",
+        "logic",
+        "argument"
+      ],
+      "de": "die Überlegung, die Argumentation"
+    },
+    "balance": {
+      "lemma": "balance",
+      "pos": "verb",
+      "definition": "to weigh two things against each other to find a middle",
+      "synonyms": [
+        "weigh",
+        "offset",
+        "trade off"
+      ],
+      "de": "abwägen"
+    },
+    "yield": {
+      "lemma": "yield",
+      "pos": "verb",
+      "definition": "to produce or give as a result",
+      "synonyms": [
+        "produce",
+        "give",
+        "deliver"
+      ],
+      "de": "hervorbringen, ergeben"
+    },
+    "castings": {
+      "lemma": "casting",
+      "pos": "noun",
+      "definition": "an object made by pouring molten metal into a mold",
+      "synonyms": [
+        "cast",
+        "molding",
+        "founding"
+      ],
+      "de": "der Guss, das Gussstück"
+    },
+    "tough": {
+      "lemma": "tough",
+      "pos": "adjective",
+      "definition": "strong and not easily broken",
+      "synonyms": [
+        "strong",
+        "durable",
+        "resilient"
+      ],
+      "de": "zäh, widerstandsfähig"
+    },
+    "survive": {
+      "lemma": "survive",
+      "pos": "verb",
+      "definition": "to continue to exist through something",
+      "synonyms": [
+        "endure",
+        "withstand",
+        "outlast"
+      ],
+      "de": "überstehen, überleben"
+    },
+    "centuries": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of a hundred years",
+      "synonyms": [
+        "hundred years",
+        "age"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "struck": {
+      "lemma": "strike",
+      "pos": "verb",
+      "definition": "to hit",
+      "synonyms": [
+        "hit",
+        "beaten",
+        "rung"
+      ],
+      "de": "schlagen, anschlagen"
+    },
+    "sound": {
+      "lemma": "sound",
+      "pos": "adjective",
+      "definition": "free from flaws or damage; whole and solid",
+      "synonyms": [
+        "flawless",
+        "solid",
+        "intact"
+      ],
+      "de": "fehlerfrei, einwandfrei, solide"
+    },
+    "resonant": {
+      "lemma": "resonant",
+      "pos": "adjective",
+      "definition": "producing a deep, clear, long-lasting sound",
+      "synonyms": [
+        "ringing",
+        "reverberant",
+        "sonorous"
+      ],
+      "de": "klangvoll, resonant"
+    },
+    "lustrous": {
+      "lemma": "lustrous",
+      "pos": "adjective",
+      "definition": "shining with a soft light",
+      "synonyms": [
+        "shiny",
+        "gleaming",
+        "glossy"
+      ],
+      "de": "glänzend"
+    },
+    "hardened": {
+      "lemma": "hardened",
+      "pos": "adjective",
+      "definition": "made hard or harder",
+      "synonyms": [
+        "toughened",
+        "stiffened",
+        "tempered"
+      ],
+      "de": "gehärtet"
+    }
+  }
+}

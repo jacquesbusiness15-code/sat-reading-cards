@@ -1,0 +1,769 @@
+{
+  "id": "q-warehouse-heat-rule",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "Heat is a well-documented hazard for outdoor workers, but its effect inside large warehouses, many of which lack air-conditioning, has received less study. In one region, a rule adopted in 2021 requires warehouse employers to shorten shifts whenever the outdoor temperature exceeds 32 degrees Celsius, which cuts the total hours worked on the hottest days. Drawing on injury reports and payroll records from 2020 and 2022, labor economist Hyun-woo Baek argues that even under the rule, hot days remain riskier for warehouse workers than cooler days."
+    }
+  ],
+  "table": {
+    "title": "Warehouse injuries in the region",
+    "columns": [
+      "Year",
+      "Day type",
+      "Injuries reported per day",
+      "Injuries per 100,000 hours worked"
+    ],
+    "rows": [
+      [
+        "2020",
+        "Cooler (32°C or below)",
+        "31",
+        "3.1"
+      ],
+      [
+        "2020",
+        "Hot (above 32°C)",
+        "42",
+        "4.2"
+      ],
+      [
+        "2022",
+        "Cooler (32°C or below)",
+        "30",
+        "3.0"
+      ],
+      [
+        "2022",
+        "Hot (above 32°C)",
+        "28",
+        "3.5"
+      ]
+    ]
+  },
+  "question": "Which choice most effectively uses data from the table to support Baek's argument?",
+  "choices": {
+    "A": "Before the rule took effect, warehouses recorded 4.2 injuries per 100,000 hours worked on hot days, well above the 3.1 on cooler days.",
+    "B": "After the rule took effect, warehouses reported 28 injuries on an average hot day, down from 42 on such days before it.",
+    "C": "On hot days, the injury rate per 100,000 hours worked fell from 4.2 before the rule to 3.5 after the rule took effect.",
+    "D": "In 2022, every 100,000 hours of warehouse work yielded 3.5 injuries on hot days, compared with 3.0 on cooler days."
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "The argument is about hot days \"even under the rule,\" which was adopted in 2021, so only the 2022 rows count. Because the rule \"cuts the total hours worked on the hottest days,\" raw injury counts understate the danger: in 2022 hot days had fewer injuries in total (28 against 30) only because fewer hours were worked. Per hour, the risk was still higher on hot days, 3.5 injuries per 100,000 hours against 3.0, which is what D says.",
+  "why": {
+    "A": "The strongest trap: it makes the right comparison, hot against cooler days per hour worked, but for 2020, before the rule existed. The argument is that hot days stay riskier under the rule.",
+    "B": "True but about the rule's effect on counts, and counts fell partly because fewer hours were worked. A drop from 42 to 28 does not compare hot days with cooler ones.",
+    "C": "True but answers a different question. It shows the rule made hot days safer than they had been, not that they are still riskier than cooler days."
+  },
+  "glossary": {
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employs",
+        "applies",
+        "draws on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and numbers collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ],
+      "de": "die Daten"
+    },
+    "table": {
+      "lemma": "table",
+      "pos": "noun",
+      "definition": "a set of facts or numbers arranged in rows and columns",
+      "synonyms": [
+        "chart",
+        "grid",
+        "tabulation"
+      ],
+      "de": "die Tabelle"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to give evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim backed by reasons",
+      "synonyms": [
+        "case",
+        "contention",
+        "position"
+      ],
+      "de": "das Argument, die These"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to claim and give reasons for",
+      "synonyms": [
+        "contends",
+        "maintains",
+        "claims"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "economist": {
+      "lemma": "economist",
+      "pos": "noun",
+      "definition": "an expert who studies how money, goods and work are produced and shared",
+      "synonyms": [
+        "financial analyst",
+        "political economist"
+      ],
+      "de": "der Ökonom, die Ökonomin"
+    },
+    "compared": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to set side by side to see differences ('compared with' = measured against)",
+      "synonyms": [
+        "measured against",
+        "set against",
+        "contrasted"
+      ],
+      "de": "verglichen (mit)"
+    },
+    "per": {
+      "lemma": "per",
+      "pos": "preposition",
+      "definition": "for each",
+      "synonyms": [
+        "for each",
+        "for every",
+        "a"
+      ],
+      "de": "pro, je"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to go down in amount",
+      "synonyms": [
+        "dropped",
+        "declined",
+        "decreased"
+      ],
+      "de": "fielen, sanken"
+    },
+    "heat": {
+      "lemma": "heat",
+      "pos": "noun",
+      "definition": "high temperature",
+      "synonyms": [
+        "hotness",
+        "warmth",
+        "high temperature"
+      ],
+      "de": "die Hitze"
+    },
+    "well-documented": {
+      "lemma": "well-documented",
+      "pos": "adjective",
+      "definition": "shown by much evidence",
+      "synonyms": [
+        "well-established",
+        "well-recorded",
+        "proven"
+      ],
+      "de": "gut belegt"
+    },
+    "hazard": {
+      "lemma": "hazard",
+      "pos": "noun",
+      "definition": "a danger",
+      "synonyms": [
+        "danger",
+        "risk",
+        "threat"
+      ],
+      "de": "die Gefahr"
+    },
+    "outdoor": {
+      "lemma": "outdoor",
+      "pos": "adjective",
+      "definition": "working or done outside",
+      "synonyms": [
+        "outside",
+        "open-air",
+        "exterior"
+      ],
+      "de": "im Freien"
+    },
+    "workers": {
+      "lemma": "worker",
+      "pos": "noun",
+      "definition": "people who work for pay",
+      "synonyms": [
+        "employees",
+        "laborers",
+        "staff"
+      ],
+      "de": "die Arbeiter, die Beschäftigten"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a change caused by something",
+      "synonyms": [
+        "impact",
+        "influence",
+        "result"
+      ],
+      "de": "die Wirkung"
+    },
+    "inside": {
+      "lemma": "inside",
+      "pos": "preposition",
+      "definition": "within",
+      "synonyms": [
+        "within",
+        "in",
+        "indoors at"
+      ],
+      "de": "in, innerhalb"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big",
+      "synonyms": [
+        "big",
+        "huge",
+        "sizable"
+      ],
+      "de": "groß"
+    },
+    "warehouses": {
+      "lemma": "warehouse",
+      "pos": "noun",
+      "definition": "large buildings where goods are stored before being sent out",
+      "synonyms": [
+        "depots",
+        "storehouses",
+        "distribution centers"
+      ],
+      "de": "die Lagerhallen"
+    },
+    "lack": {
+      "lemma": "lack",
+      "pos": "verb",
+      "definition": "to be without",
+      "synonyms": [
+        "are without",
+        "miss",
+        "need"
+      ],
+      "de": "fehlen, nicht haben"
+    },
+    "air-conditioning": {
+      "lemma": "air-conditioning",
+      "pos": "noun",
+      "definition": "a system that cools the air in a building",
+      "synonyms": [
+        "cooling",
+        "AC",
+        "climate control"
+      ],
+      "de": "die Klimaanlage"
+    },
+    "received": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to get",
+      "synonyms": [
+        "gotten",
+        "been given",
+        "attracted"
+      ],
+      "de": "erhalten"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "careful research",
+      "synonyms": [
+        "research",
+        "investigation",
+        "attention"
+      ],
+      "de": "die Untersuchung, die Forschung"
+    },
+    "region": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "an area of a country",
+      "synonyms": [
+        "area",
+        "district",
+        "zone"
+      ],
+      "de": "die Region"
+    },
+    "rule": {
+      "lemma": "rule",
+      "pos": "noun",
+      "definition": "an official regulation",
+      "synonyms": [
+        "regulation",
+        "requirement",
+        "law"
+      ],
+      "de": "die Vorschrift, die Regel"
+    },
+    "adopted": {
+      "lemma": "adopt",
+      "pos": "verb",
+      "definition": "to accept and begin to use a policy",
+      "synonyms": [
+        "introduced",
+        "enacted",
+        "passed"
+      ],
+      "de": "eingeführt, verabschiedet"
+    },
+    "requires": {
+      "lemma": "require",
+      "pos": "verb",
+      "definition": "to make necessary by rule",
+      "synonyms": [
+        "obliges",
+        "compels",
+        "demands"
+      ],
+      "de": "verlangt, schreibt vor"
+    },
+    "warehouse": {
+      "lemma": "warehouse",
+      "pos": "noun",
+      "definition": "a large building where goods are stored; here used before a noun",
+      "synonyms": [
+        "depot",
+        "storehouse",
+        "distribution center"
+      ],
+      "de": "das Lager; Lager-"
+    },
+    "employers": {
+      "lemma": "employer",
+      "pos": "noun",
+      "definition": "companies that pay people to work",
+      "synonyms": [
+        "companies",
+        "firms",
+        "bosses"
+      ],
+      "de": "die Arbeitgeber"
+    },
+    "shorten": {
+      "lemma": "shorten",
+      "pos": "verb",
+      "definition": "to make shorter",
+      "synonyms": [
+        "cut",
+        "reduce",
+        "curtail"
+      ],
+      "de": "verkürzen"
+    },
+    "shifts": {
+      "lemma": "shift",
+      "pos": "noun",
+      "definition": "set periods of work",
+      "synonyms": [
+        "work periods",
+        "turns",
+        "stints"
+      ],
+      "de": "die Schichten"
+    },
+    "whenever": {
+      "lemma": "whenever",
+      "pos": "conjunction",
+      "definition": "every time that",
+      "synonyms": [
+        "every time",
+        "each time",
+        "any time"
+      ],
+      "de": "wann immer, jedes Mal wenn"
+    },
+    "temperature": {
+      "lemma": "temperature",
+      "pos": "noun",
+      "definition": "how hot or cold something is",
+      "synonyms": [
+        "heat level",
+        "warmth",
+        "reading"
+      ],
+      "de": "die Temperatur"
+    },
+    "exceeds": {
+      "lemma": "exceed",
+      "pos": "verb",
+      "definition": "to be greater than",
+      "synonyms": [
+        "surpasses",
+        "goes above",
+        "tops"
+      ],
+      "de": "übersteigt"
+    },
+    "degrees": {
+      "lemma": "degree",
+      "pos": "noun",
+      "definition": "units for measuring temperature",
+      "synonyms": [
+        "units"
+      ],
+      "de": "die Grad"
+    },
+    "celsius": {
+      "lemma": "Celsius",
+      "pos": "proper noun",
+      "definition": "the temperature scale on which water freezes at 0 and boils at 100",
+      "synonyms": [],
+      "de": "Celsius"
+    },
+    "cuts": {
+      "lemma": "cut",
+      "pos": "verb",
+      "definition": "to reduce",
+      "synonyms": [
+        "reduces",
+        "lowers",
+        "trims"
+      ],
+      "de": "verringert, kürzt"
+    },
+    "total": {
+      "lemma": "total",
+      "pos": "adjective",
+      "definition": "whole; complete",
+      "synonyms": [
+        "whole",
+        "overall",
+        "entire"
+      ],
+      "de": "gesamt"
+    },
+    "hours": {
+      "lemma": "hour",
+      "pos": "noun",
+      "definition": "periods of sixty minutes",
+      "synonyms": [
+        "periods",
+        "sixty minutes"
+      ],
+      "de": "die Stunden"
+    },
+    "worked": {
+      "lemma": "work",
+      "pos": "verb",
+      "definition": "to do a job",
+      "synonyms": [
+        "labored",
+        "put in",
+        "spent working"
+      ],
+      "de": "gearbeitet"
+    },
+    "hottest": {
+      "lemma": "hot",
+      "pos": "adjective",
+      "definition": "having the highest temperature",
+      "synonyms": [
+        "warmest",
+        "most scorching"
+      ],
+      "de": "heißeste"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "periods of 24 hours",
+      "synonyms": [
+        "dates",
+        "24-hour periods"
+      ],
+      "de": "die Tage"
+    },
+    "drawing": {
+      "lemma": "draw on",
+      "pos": "phrasal verb",
+      "definition": "'drawing on' = using as a source",
+      "synonyms": [
+        "using",
+        "relying on",
+        "consulting"
+      ],
+      "de": "stützen auf, heranziehen"
+    },
+    "injury": {
+      "lemma": "injury",
+      "pos": "noun",
+      "definition": "harm done to the body; here used before a noun",
+      "synonyms": [
+        "harm",
+        "wound",
+        "accident"
+      ],
+      "de": "die Verletzung; Unfall-"
+    },
+    "reports": {
+      "lemma": "report",
+      "pos": "noun",
+      "definition": "official written accounts",
+      "synonyms": [
+        "records",
+        "accounts",
+        "statements"
+      ],
+      "de": "die Berichte, die Meldungen"
+    },
+    "payroll": {
+      "lemma": "payroll",
+      "pos": "noun",
+      "definition": "a company's list of workers and what they are paid; here used before a noun",
+      "synonyms": [
+        "pay records",
+        "wage list",
+        "salary roll"
+      ],
+      "de": "die Lohnabrechnung; Lohn-"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "written information kept for later use",
+      "synonyms": [
+        "files",
+        "documents",
+        "logs"
+      ],
+      "de": "die Unterlagen, die Aufzeichnungen"
+    },
+    "labor": {
+      "lemma": "labor",
+      "pos": "noun",
+      "definition": "work and workers; here used before a noun",
+      "synonyms": [
+        "work",
+        "employment",
+        "workforce"
+      ],
+      "de": "die Arbeit; Arbeits-"
+    },
+    "hyun-woo": {
+      "lemma": "Hyun-woo",
+      "pos": "proper noun",
+      "definition": "first name of the economist in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Ökonomen"
+    },
+    "baek": {
+      "lemma": "Baek",
+      "pos": "proper noun",
+      "definition": "family name of the economist in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Ökonomen"
+    },
+    "hot": {
+      "lemma": "hot",
+      "pos": "adjective",
+      "definition": "having a high temperature",
+      "synonyms": [
+        "warm",
+        "scorching",
+        "sweltering"
+      ],
+      "de": "heiß"
+    },
+    "remain": {
+      "lemma": "remain",
+      "pos": "verb",
+      "definition": "to continue to be",
+      "synonyms": [
+        "stay",
+        "continue",
+        "persist"
+      ],
+      "de": "bleiben"
+    },
+    "riskier": {
+      "lemma": "risky",
+      "pos": "adjective",
+      "definition": "more dangerous",
+      "synonyms": [
+        "more dangerous",
+        "more hazardous",
+        "less safe"
+      ],
+      "de": "riskanter, gefährlicher"
+    },
+    "cooler": {
+      "lemma": "cool",
+      "pos": "adjective",
+      "definition": "less hot",
+      "synonyms": [
+        "milder",
+        "colder",
+        "less hot"
+      ],
+      "de": "kühler"
+    },
+    "took": {
+      "lemma": "take effect",
+      "pos": "phrase",
+      "definition": "'took effect' = began to apply",
+      "synonyms": [
+        "came into force",
+        "began",
+        "started"
+      ],
+      "de": "trat in Kraft"
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to note officially",
+      "synonyms": [
+        "documented",
+        "logged",
+        "registered"
+      ],
+      "de": "verzeichneten"
+    },
+    "injuries": {
+      "lemma": "injury",
+      "pos": "noun",
+      "definition": "harm done to the body",
+      "synonyms": [
+        "harms",
+        "wounds",
+        "accidents"
+      ],
+      "de": "die Verletzungen"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "by a large amount ('well above')",
+      "synonyms": [
+        "far",
+        "considerably",
+        "much"
+      ],
+      "de": "deutlich, weit"
+    },
+    "reported": {
+      "lemma": "report",
+      "pos": "verb",
+      "definition": "to give an official account of",
+      "synonyms": [
+        "recorded",
+        "logged",
+        "declared"
+      ],
+      "de": "meldeten"
+    },
+    "average": {
+      "lemma": "average",
+      "pos": "adjective",
+      "definition": "typical; found by dividing a total by the number of cases",
+      "synonyms": [
+        "typical",
+        "mean",
+        "ordinary"
+      ],
+      "de": "durchschnittlich"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period of 24 hours",
+      "synonyms": [
+        "date",
+        "24 hours"
+      ],
+      "de": "der Tag"
+    },
+    "rate": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "the number of times something happens per unit",
+      "synonyms": [
+        "frequency",
+        "ratio",
+        "incidence"
+      ],
+      "de": "die Rate, die Quote"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "a job; labor",
+      "synonyms": [
+        "labor",
+        "employment",
+        "toil"
+      ],
+      "de": "die Arbeit"
+    },
+    "yielded": {
+      "lemma": "yield",
+      "pos": "verb",
+      "definition": "to produce",
+      "synonyms": [
+        "produced",
+        "gave",
+        "resulted in"
+      ],
+      "de": "ergaben"
+    }
+  }
+}

@@ -1,0 +1,449 @@
+{
+  "id": "q-lisbon-astrolabe",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "In 2014, archaeologists excavating the cellar of a seventeenth-century instrument maker's workshop in Lisbon catalogued hundreds of objects. One of them, a wooden case of brass dividers, rulers, and sighting vanes that the maker apparently hid behind a false wall when creditors seized his tools in 1631, ______ historians more about his methods since its discovery than any surviving document."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "have told",
+    "B": "tells",
+    "C": "has told",
+    "D": "had told"
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "The subject is \"One,\" singular; \"of them\" and the long appositive full of plurals (\"dividers, rulers, and sighting vanes\", \"his tools\") come between it and the verb. \"Since its discovery\" describes a span reaching up to now, which calls for the present perfect. Only \"has told\" is both singular and present perfect.",
+  "why": {
+    "A": "Plural. It agrees with the nearby plurals (\"vanes,\" \"tools\") instead of the subject \"One.\"",
+    "B": "Singular, but the simple present cannot go with \"since its discovery,\" which needs the present perfect.",
+    "D": "The past perfect places the telling before some other past event, but \"since its discovery\" runs up to the present."
+  },
+  "glossary": {
+    "archaeologists": {
+      "lemma": "archaeologist",
+      "pos": "noun",
+      "definition": "a scientist who studies the past by digging up old objects and buildings",
+      "synonyms": [
+        "excavator",
+        "antiquarian",
+        "prehistorian"
+      ],
+      "de": "der Archäologe, die Archäologin"
+    },
+    "excavating": {
+      "lemma": "excavate",
+      "pos": "verb",
+      "definition": "to dig carefully in the ground to find old objects",
+      "synonyms": [
+        "dig",
+        "unearth",
+        "dig up"
+      ],
+      "de": "ausgraben"
+    },
+    "cellar": {
+      "lemma": "cellar",
+      "pos": "noun",
+      "definition": "a room under a building",
+      "synonyms": [
+        "basement",
+        "vault",
+        "crypt"
+      ],
+      "de": "der Keller"
+    },
+    "seventeenth-century": {
+      "lemma": "seventeenth-century",
+      "pos": "adjective",
+      "definition": "from the years 1601 to 1700",
+      "synonyms": [
+        "1600s",
+        "early modern",
+        "baroque-era"
+      ],
+      "de": "aus dem 17. Jahrhundert"
+    },
+    "instrument": {
+      "lemma": "instrument",
+      "pos": "noun",
+      "definition": "a tool for measuring, such as one used in navigation or astronomy",
+      "synonyms": [
+        "device",
+        "tool",
+        "apparatus"
+      ],
+      "de": "das Instrument"
+    },
+    "maker": {
+      "lemma": "maker",
+      "pos": "noun",
+      "definition": "a person who makes things",
+      "synonyms": [
+        "builder",
+        "manufacturer",
+        "craftsman"
+      ],
+      "de": "der Hersteller, der Bauer"
+    },
+    "workshop": {
+      "lemma": "workshop",
+      "pos": "noun",
+      "definition": "a room or building where things are made by hand",
+      "synonyms": [
+        "studio",
+        "atelier",
+        "shop"
+      ],
+      "de": "die Werkstatt"
+    },
+    "lisbon": {
+      "lemma": "Lisbon",
+      "pos": "proper noun",
+      "definition": "the capital of Portugal",
+      "synonyms": [],
+      "de": "Lissabon"
+    },
+    "catalogued": {
+      "lemma": "catalogue",
+      "pos": "verb",
+      "definition": "to make a list of things with details about each",
+      "synonyms": [
+        "list",
+        "record",
+        "inventory"
+      ],
+      "de": "katalogisieren, verzeichnen"
+    },
+    "hundreds": {
+      "lemma": "hundred",
+      "pos": "noun",
+      "definition": "used in \"hundreds of\": a large number, between about 200 and 999",
+      "synonyms": [
+        "scores",
+        "many",
+        "a great number"
+      ],
+      "de": "Hunderte"
+    },
+    "objects": {
+      "lemma": "object",
+      "pos": "noun",
+      "definition": "a thing that can be seen and touched",
+      "synonyms": [
+        "item",
+        "article",
+        "thing"
+      ],
+      "de": "der Gegenstand"
+    },
+    "tools": {
+      "lemma": "tool",
+      "pos": "noun",
+      "definition": "a thing held in the hand to do a job",
+      "synonyms": [
+        "implement",
+        "instrument",
+        "utensil"
+      ],
+      "de": "das Werkzeug"
+    },
+    "brass": {
+      "lemma": "brass",
+      "pos": "noun",
+      "definition": "a yellow metal made of copper and zinc",
+      "synonyms": [
+        "copper alloy",
+        "yellow metal"
+      ],
+      "de": "das Messing"
+    },
+    "dividers": {
+      "lemma": "dividers",
+      "pos": "noun",
+      "definition": "a measuring tool with two pointed legs joined at the top",
+      "synonyms": [
+        "compasses",
+        "callipers",
+        "measuring compass"
+      ],
+      "de": "der Stechzirkel"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "wooden": {
+      "lemma": "wooden",
+      "pos": "adjective",
+      "definition": "made of wood",
+      "synonyms": [
+        "timber",
+        "wood",
+        "oaken"
+      ],
+      "de": "hölzern, Holz-"
+    },
+    "case": {
+      "lemma": "case",
+      "pos": "noun",
+      "definition": "a box for keeping or carrying things",
+      "synonyms": [
+        "box",
+        "container",
+        "chest"
+      ],
+      "de": "der Kasten, das Etui"
+    },
+    "rulers": {
+      "lemma": "ruler",
+      "pos": "noun",
+      "definition": "a straight strip for measuring length and drawing lines",
+      "synonyms": [
+        "measuring stick",
+        "rule",
+        "straightedge"
+      ],
+      "de": "das Lineal"
+    },
+    "sighting": {
+      "lemma": "sighting",
+      "pos": "adjective",
+      "definition": "used for aiming at a distant object to measure its direction or angle",
+      "synonyms": [
+        "aiming",
+        "viewing",
+        "targeting"
+      ],
+      "de": "Visier-"
+    },
+    "vanes": {
+      "lemma": "vane",
+      "pos": "noun",
+      "definition": "a small flat plate with a slit or hole, used on an instrument to aim at a star or landmark",
+      "synonyms": [
+        "sight",
+        "plate",
+        "blade"
+      ],
+      "de": "das Diopter, die Visierplatte"
+    },
+    "apparently": {
+      "lemma": "apparently",
+      "pos": "adverb",
+      "definition": "as it seems from the evidence",
+      "synonyms": [
+        "seemingly",
+        "evidently",
+        "it seems"
+      ],
+      "de": "anscheinend"
+    },
+    "hid": {
+      "lemma": "hide",
+      "pos": "verb",
+      "definition": "to put something where others cannot find it",
+      "synonyms": [
+        "conceal",
+        "stash",
+        "secrete"
+      ],
+      "de": "verstecken"
+    },
+    "false": {
+      "lemma": "false",
+      "pos": "adjective",
+      "definition": "not real; made to look like something else",
+      "synonyms": [
+        "fake",
+        "sham",
+        "dummy"
+      ],
+      "de": "falsch, Schein-"
+    },
+    "wall": {
+      "lemma": "wall",
+      "pos": "noun",
+      "definition": "a side of a room or building",
+      "synonyms": [
+        "partition",
+        "screen",
+        "barrier"
+      ],
+      "de": "die Wand"
+    },
+    "creditors": {
+      "lemma": "creditor",
+      "pos": "noun",
+      "definition": "a person to whom money is owed",
+      "synonyms": [
+        "lender",
+        "moneylender",
+        "claimant"
+      ],
+      "de": "der Gläubiger"
+    },
+    "seized": {
+      "lemma": "seize",
+      "pos": "verb",
+      "definition": "to take property by legal force, for example to pay a debt",
+      "synonyms": [
+        "confiscate",
+        "impound",
+        "take"
+      ],
+      "de": "beschlagnahmen, pfänden"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "methods": {
+      "lemma": "method",
+      "pos": "noun",
+      "definition": "a way of doing something",
+      "synonyms": [
+        "technique",
+        "procedure",
+        "practice"
+      ],
+      "de": "die Methode, das Verfahren"
+    },
+    "discovery": {
+      "lemma": "discovery",
+      "pos": "noun",
+      "definition": "the act of finding something",
+      "synonyms": [
+        "finding",
+        "uncovering",
+        "unearthing"
+      ],
+      "de": "die Entdeckung"
+    },
+    "surviving": {
+      "lemma": "surviving",
+      "pos": "adjective",
+      "definition": "still existing after a long time",
+      "synonyms": [
+        "extant",
+        "remaining",
+        "preserved"
+      ],
+      "de": "erhalten, überliefert"
+    },
+    "document": {
+      "lemma": "document",
+      "pos": "noun",
+      "definition": "a paper with written information",
+      "synonyms": [
+        "record",
+        "paper",
+        "manuscript"
+      ],
+      "de": "das Dokument"
+    },
+    "told": {
+      "lemma": "tell",
+      "pos": "verb",
+      "definition": "to give someone information",
+      "synonyms": [
+        "inform",
+        "reveal",
+        "teach"
+      ],
+      "de": "erzählen, mitteilen"
+    },
+    "tells": {
+      "lemma": "tell",
+      "pos": "verb",
+      "definition": "to give someone information",
+      "synonyms": [
+        "informs",
+        "reveals",
+        "teaches"
+      ],
+      "de": "erzählt, teilt mit"
+    }
+  }
+}

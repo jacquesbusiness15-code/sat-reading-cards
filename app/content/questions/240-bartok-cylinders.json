@@ -1,0 +1,365 @@
+{
+  "id": "q-bartok-cylinders",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "Having spent much of the decade after 1906 recording peasant songs on wax cylinders in villages across Hungary, Slovakia, and Romania, ______ irregular rhythms and modes that Western concert music had largely ignored."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "Béla Bartók's later piano and string works absorbed the",
+    "B": "Béla Bartók absorbed into his later piano and string works the",
+    "C": "the later piano and string works of Béla Bartók absorbed the",
+    "D": "there were, in Béla Bartók's later piano and string works, the"
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "The opening phrase \"Having spent much of the decade after 1906 recording peasant songs\" describes a person, so the person who did the recording must come right after the comma. Only B places \"Béla Bartók\" there; his works did not record anything.",
+  "why": {
+    "A": "Dangling modifier. The subject is \"works,\" not Bartók; the possessive \"Bartók's\" names him but does not make him the subject, so the works seem to have recorded the songs.",
+    "C": "Dangling modifier. The subject is \"the later piano and string works,\" which could not have spent a decade recording songs.",
+    "D": "Dangling modifier. After the comma comes \"there,\" so the opening phrase describes no one in the main clause."
+  },
+  "glossary": {
+    "spent": {
+      "lemma": "spend",
+      "pos": "verb",
+      "definition": "to use time doing something",
+      "synonyms": [
+        "pass",
+        "devote",
+        "occupy"
+      ],
+      "de": "verbringen"
+    },
+    "decade": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "decennium"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "recording": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to store sounds so that they can be played again",
+      "synonyms": [
+        "capture",
+        "tape",
+        "document"
+      ],
+      "de": "aufnehmen"
+    },
+    "peasant": {
+      "lemma": "peasant",
+      "pos": "noun",
+      "definition": "used before a noun: of poor farmers who live in the countryside",
+      "synonyms": [
+        "rural",
+        "village",
+        "folk"
+      ],
+      "de": "der Bauer; Bauern-"
+    },
+    "songs": {
+      "lemma": "song",
+      "pos": "noun",
+      "definition": "a short piece of music with words, for singing",
+      "synonyms": [
+        "tune",
+        "melody",
+        "air"
+      ],
+      "de": "das Lied"
+    },
+    "wax": {
+      "lemma": "wax",
+      "pos": "noun",
+      "definition": "a soft material made by bees or from oil, used here to record sound",
+      "synonyms": [
+        "beeswax",
+        "paraffin"
+      ],
+      "de": "das Wachs"
+    },
+    "cylinders": {
+      "lemma": "cylinder",
+      "pos": "noun",
+      "definition": "a tube-shaped object; here an early device for recording sound",
+      "synonyms": [
+        "drum",
+        "roll",
+        "phonograph record"
+      ],
+      "de": "die Walze, der Zylinder"
+    },
+    "villages": {
+      "lemma": "village",
+      "pos": "noun",
+      "definition": "a very small town in the countryside",
+      "synonyms": [
+        "hamlet",
+        "settlement",
+        "community"
+      ],
+      "de": "das Dorf"
+    },
+    "hungary": {
+      "lemma": "Hungary",
+      "pos": "proper noun",
+      "definition": "a country in central Europe",
+      "synonyms": [],
+      "de": "Ungarn"
+    },
+    "slovakia": {
+      "lemma": "Slovakia",
+      "pos": "proper noun",
+      "definition": "a country in central Europe",
+      "synonyms": [],
+      "de": "die Slowakei"
+    },
+    "romania": {
+      "lemma": "Romania",
+      "pos": "proper noun",
+      "definition": "a country in southeastern Europe",
+      "synonyms": [],
+      "de": "Rumänien"
+    },
+    "irregular": {
+      "lemma": "irregular",
+      "pos": "adjective",
+      "definition": "not following a regular, even pattern",
+      "synonyms": [
+        "uneven",
+        "asymmetrical",
+        "unconventional"
+      ],
+      "de": "unregelmäßig"
+    },
+    "rhythms": {
+      "lemma": "rhythm",
+      "pos": "noun",
+      "definition": "a regular or irregular pattern of beats in music",
+      "synonyms": [
+        "beat",
+        "meter",
+        "cadence"
+      ],
+      "de": "der Rhythmus"
+    },
+    "modes": {
+      "lemma": "mode",
+      "pos": "noun",
+      "definition": "in music, a type of scale, a set of notes a melody is built from",
+      "synonyms": [
+        "scale",
+        "key",
+        "tonality"
+      ],
+      "de": "der Modus, die Tonart"
+    },
+    "western": {
+      "lemma": "Western",
+      "pos": "adjective",
+      "definition": "of Europe and North America",
+      "synonyms": [
+        "European",
+        "Occidental",
+        "Euro-American"
+      ],
+      "de": "westlich, abendländisch"
+    },
+    "concert": {
+      "lemma": "concert",
+      "pos": "noun",
+      "definition": "used before \"music\": music written to be performed in concert halls",
+      "synonyms": [
+        "classical",
+        "art",
+        "formal"
+      ],
+      "de": "das Konzert; Konzert-"
+    },
+    "music": {
+      "lemma": "music",
+      "pos": "noun",
+      "definition": "sounds arranged to be pleasant or expressive",
+      "synonyms": [
+        "composition",
+        "melody",
+        "tunes"
+      ],
+      "de": "die Musik"
+    },
+    "largely": {
+      "lemma": "largely",
+      "pos": "adverb",
+      "definition": "mostly; to a great extent",
+      "synonyms": [
+        "mostly",
+        "mainly",
+        "chiefly"
+      ],
+      "de": "weitgehend"
+    },
+    "ignored": {
+      "lemma": "ignore",
+      "pos": "verb",
+      "definition": "to pay no attention to something",
+      "synonyms": [
+        "disregard",
+        "neglect",
+        "overlook"
+      ],
+      "de": "ignorieren, übergehen"
+    },
+    "béla": {
+      "lemma": "Béla",
+      "pos": "proper noun",
+      "definition": "first name of Béla Bartók (1881–1945), Hungarian composer",
+      "synonyms": [],
+      "de": "Béla (Vorname)"
+    },
+    "bartók": {
+      "lemma": "Bartók",
+      "pos": "proper noun",
+      "definition": "Béla Bartók (1881–1945), Hungarian composer and collector of folk music",
+      "synonyms": [],
+      "de": "Bartók"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adjective",
+      "definition": "coming at a later time",
+      "synonyms": [
+        "subsequent",
+        "following",
+        "mature"
+      ],
+      "de": "später"
+    },
+    "piano": {
+      "lemma": "piano",
+      "pos": "noun",
+      "definition": "used before a noun: for a large keyboard instrument",
+      "synonyms": [
+        "keyboard",
+        "pianoforte"
+      ],
+      "de": "das Klavier; Klavier-"
+    },
+    "string": {
+      "lemma": "string",
+      "pos": "noun",
+      "definition": "used before \"works\": for violins, violas and cellos",
+      "synonyms": [
+        "bowed",
+        "chamber",
+        "violin"
+      ],
+      "de": "die Saite; Streich-"
+    },
+    "works": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "a piece of music, writing or art",
+      "synonyms": [
+        "composition",
+        "piece",
+        "opus"
+      ],
+      "de": "das Werk"
+    },
+    "absorbed": {
+      "lemma": "absorb",
+      "pos": "verb",
+      "definition": "to take something in and make it part of oneself or one's work",
+      "synonyms": [
+        "assimilate",
+        "incorporate",
+        "take in"
+      ],
+      "de": "aufnehmen, einverleiben"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    }
+  }
+}

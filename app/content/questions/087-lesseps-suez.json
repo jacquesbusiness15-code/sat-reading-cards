@@ -1,0 +1,311 @@
+{
+  "id": "q-lesseps-suez",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "Ferdinand de Lesseps, the French diplomat who obtained the concession to build the Suez Canal from Egypt's viceroy, Said Pasha, and then spent years raising money for the project______ had no formal training in engineering."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "project;",
+    "B": "project",
+    "C": "project,",
+    "D": "project—"
+  },
+  "answer": "C",
+  "explanation": "The long description beginning \"the French diplomat who…\" is an appositive that the text opens with a comma after \"Lesseps,\" so it must close with a comma before the main verb: \"Ferdinand de Lesseps … had no formal training in engineering.\" (The commas around \"Said Pasha\" set off a smaller appositive inside it.)",
+  "why": {
+    "A": "A semicolon would cut the subject (\"Lesseps\") off from its verb (\"had\"), leaving two fragments.",
+    "B": "Leaves the appositive unclosed, so \"the project had no formal training\" seems to describe the project.",
+    "D": "Mismatched punctuation. An appositive opened with a comma cannot be closed with a dash."
+  },
+  "glossary": {
+    "ferdinand": {
+      "lemma": "Ferdinand",
+      "pos": "proper noun",
+      "definition": "first name of Ferdinand de Lesseps (1805–1894), French diplomat who promoted the Suez Canal",
+      "synonyms": [],
+      "de": "Vorname von Ferdinand de Lesseps"
+    },
+    "de": {
+      "lemma": "de",
+      "pos": "proper noun",
+      "definition": "part of the family name de Lesseps (\"of\")",
+      "synonyms": [],
+      "de": "Namensteil „de“ (von)"
+    },
+    "lesseps": {
+      "lemma": "Lesseps",
+      "pos": "proper noun",
+      "definition": "Ferdinand de Lesseps (1805–1894), French diplomat who promoted and organized the building of the Suez Canal",
+      "synonyms": [],
+      "de": "Ferdinand de Lesseps, französischer Diplomat"
+    },
+    "french": {
+      "lemma": "French",
+      "pos": "proper noun",
+      "definition": "from France",
+      "synonyms": [
+        "of France"
+      ],
+      "de": "französisch"
+    },
+    "diplomat": {
+      "lemma": "diplomat",
+      "pos": "noun",
+      "definition": "an official who represents a country in its dealings with other countries",
+      "synonyms": [
+        "envoy",
+        "ambassador",
+        "emissary"
+      ],
+      "de": "der Diplomat"
+    },
+    "obtained": {
+      "lemma": "obtain",
+      "pos": "verb",
+      "definition": "to get or acquire",
+      "synonyms": [
+        "secured",
+        "acquired",
+        "gained"
+      ],
+      "de": "erhielt"
+    },
+    "concession": {
+      "lemma": "concession",
+      "pos": "noun",
+      "definition": "a right granted by a government to carry out a project or business",
+      "synonyms": [
+        "grant",
+        "franchise",
+        "license"
+      ],
+      "de": "die Konzession"
+    },
+    "build": {
+      "lemma": "build",
+      "pos": "verb",
+      "definition": "to construct",
+      "synonyms": [
+        "construct",
+        "erect",
+        "make"
+      ],
+      "de": "bauen"
+    },
+    "suez": {
+      "lemma": "Suez",
+      "pos": "proper noun",
+      "definition": "a town in Egypt that gives the Suez Canal its name",
+      "synonyms": [],
+      "de": "Suez"
+    },
+    "canal": {
+      "lemma": "canal",
+      "pos": "noun",
+      "definition": "an artificial waterway for ships",
+      "synonyms": [
+        "waterway",
+        "channel",
+        "watercourse"
+      ],
+      "de": "der Kanal"
+    },
+    "egypt": {
+      "lemma": "Egypt",
+      "pos": "proper noun",
+      "definition": "a country in northeastern Africa",
+      "synonyms": [],
+      "de": "Ägypten"
+    },
+    "viceroy": {
+      "lemma": "viceroy",
+      "pos": "noun",
+      "definition": "a ruler governing a country on behalf of a higher sovereign",
+      "synonyms": [
+        "governor",
+        "regent",
+        "deputy ruler"
+      ],
+      "de": "der Vizekönig"
+    },
+    "said": {
+      "lemma": "Said",
+      "pos": "proper noun",
+      "definition": "first part of the name Said Pasha (1822–1863), viceroy of Egypt",
+      "synonyms": [],
+      "de": "Said (Pascha), Vizekönig von Ägypten"
+    },
+    "pasha": {
+      "lemma": "Pasha",
+      "pos": "proper noun",
+      "definition": "an Ottoman title of high rank; here part of the name Said Pasha",
+      "synonyms": [],
+      "de": "Pascha (Titel)"
+    },
+    "spent": {
+      "lemma": "spend",
+      "pos": "verb",
+      "definition": "to use time doing something",
+      "synonyms": [
+        "passed",
+        "devoted",
+        "used"
+      ],
+      "de": "verbrachte"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "periods of twelve months",
+      "synonyms": [
+        "twelvemonths",
+        "annums"
+      ],
+      "de": "die Jahre"
+    },
+    "raising": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to collect money for a purpose",
+      "synonyms": [
+        "collecting",
+        "gathering",
+        "securing"
+      ],
+      "de": "beschaffen, sammeln"
+    },
+    "money": {
+      "lemma": "money",
+      "pos": "noun",
+      "definition": "funds; capital",
+      "synonyms": [
+        "funds",
+        "capital",
+        "finance"
+      ],
+      "de": "das Geld"
+    },
+    "project": {
+      "lemma": "project",
+      "pos": "noun",
+      "definition": "a planned undertaking",
+      "synonyms": [
+        "undertaking",
+        "venture",
+        "scheme"
+      ],
+      "de": "das Projekt"
+    },
+    "formal": {
+      "lemma": "formal",
+      "pos": "adjective",
+      "definition": "received through official schooling",
+      "synonyms": [
+        "official",
+        "academic",
+        "professional"
+      ],
+      "de": "formell"
+    },
+    "training": {
+      "lemma": "training",
+      "pos": "noun",
+      "definition": "instruction in a skill or profession",
+      "synonyms": [
+        "instruction",
+        "education",
+        "schooling"
+      ],
+      "de": "die Ausbildung"
+    },
+    "engineering": {
+      "lemma": "engineering",
+      "pos": "noun",
+      "definition": "the design and building of structures and machines",
+      "synonyms": [
+        "construction science",
+        "technical design"
+      ],
+      "de": "das Ingenieurwesen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers offered",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Wahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so the text is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigt"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a written passage",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "complies",
+        "agrees",
+        "matches"
+      ],
+      "de": "entspricht"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule of how something, such as writing, is done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "practice"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "generally accepted as correct and normal",
+      "synonyms": [
+        "accepted",
+        "established",
+        "conventional"
+      ],
+      "de": "Standard-, maßgeblich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language; also, from England",
+      "synonyms": [
+        "English language"
+      ],
+      "de": "Englisch; englisch"
+    }
+  }
+}

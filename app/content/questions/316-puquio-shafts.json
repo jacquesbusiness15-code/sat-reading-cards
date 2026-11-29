@@ -1,0 +1,552 @@
+{
+  "id": "q-puquio-shafts",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "Across the dry valleys of Peru's Nazca region, farmers still draw water from puquios, stone-lined channels that tap groundwater beneath seasonal riverbeds. At intervals along each channel sit ojos (Spanish for \"eyes\"), funnel-shaped shafts that spiral down to the conduit. These shafts—built of river cobbles, wide at the surface, and tapering sharply as they ______ have let wind force air into the channels below, pressure that would have helped push the water toward the fields."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "descend, may",
+    "B": "descend—may",
+    "C": "descend; may",
+    "D": "descend may"
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "The subject \"These shafts\" is followed by a long interrupter that opens with a dash: \"—built of river cobbles, wide at the surface, and tapering sharply as they descend.\" An interrupter opened with a dash must be closed with a dash, and then the verb \"may have let\" follows. The commas inside the interrupter only separate its three descriptions; they do not end it. Only B closes the pair correctly.",
+  "why": {
+    "A": "The comma looks like it continues the series of commas inside the interrupter, but the interrupter opened with a dash, so it must close with a dash. A comma here leaves the dash unmatched.",
+    "C": "A semicolon separates two independent clauses. Here it would cut the subject \"These shafts\" off from its verb \"may have let.\"",
+    "D": "With no punctuation, the interrupter that opened with a dash is never closed, and \"descend may have let\" runs the modifier into the main verb."
+  },
+  "glossary": {
+    "air": {
+      "lemma": "air",
+      "pos": "noun",
+      "definition": "the gas around the earth that we breathe",
+      "synonyms": [
+        "atmosphere",
+        "breeze",
+        "oxygen"
+      ],
+      "de": "die Luft"
+    },
+    "beneath": {
+      "lemma": "beneath",
+      "pos": "preposition",
+      "definition": "under; lower than",
+      "synonyms": [
+        "under",
+        "below",
+        "underneath"
+      ],
+      "de": "unter, unterhalb"
+    },
+    "built": {
+      "lemma": "build",
+      "pos": "verb",
+      "definition": "to make something by putting parts together",
+      "synonyms": [
+        "construct",
+        "make",
+        "assemble"
+      ],
+      "de": "bauen"
+    },
+    "channel": {
+      "lemma": "channel",
+      "pos": "noun",
+      "definition": "a long narrow passage that water flows along",
+      "synonyms": [
+        "conduit",
+        "duct",
+        "canal"
+      ],
+      "de": "der Kanal"
+    },
+    "channels": {
+      "lemma": "channel",
+      "pos": "noun",
+      "definition": "a long narrow passage that water flows along",
+      "synonyms": [
+        "conduit",
+        "duct",
+        "canal"
+      ],
+      "de": "der Kanal"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "cobbles": {
+      "lemma": "cobble",
+      "pos": "noun",
+      "definition": "a smooth round stone, bigger than a pebble",
+      "synonyms": [
+        "cobblestone",
+        "stone",
+        "rock"
+      ],
+      "de": "der Kopfstein, der Flusskiesel"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "conduit": {
+      "lemma": "conduit",
+      "pos": "noun",
+      "definition": "a channel or pipe that carries water",
+      "synonyms": [
+        "channel",
+        "duct",
+        "pipe"
+      ],
+      "de": "die Leitung, der Kanal"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "descend": {
+      "lemma": "descend",
+      "pos": "verb",
+      "definition": "to go down",
+      "synonyms": [
+        "go down",
+        "sink",
+        "drop"
+      ],
+      "de": "hinabführen, absteigen"
+    },
+    "draw": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "to take water from a well or other source",
+      "synonyms": [
+        "take",
+        "extract",
+        "pump"
+      ],
+      "de": "schöpfen, entnehmen"
+    },
+    "dry": {
+      "lemma": "dry",
+      "pos": "adjective",
+      "definition": "having very little rain or water",
+      "synonyms": [
+        "arid",
+        "parched",
+        "waterless"
+      ],
+      "de": "trocken"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "eyes": {
+      "lemma": "eye",
+      "pos": "noun",
+      "definition": "the body part you see with",
+      "synonyms": [
+        "eyeball",
+        "optic",
+        "peeper"
+      ],
+      "de": "das Auge"
+    },
+    "farmers": {
+      "lemma": "farmer",
+      "pos": "noun",
+      "definition": "a person who grows crops or keeps animals",
+      "synonyms": [
+        "grower",
+        "cultivator",
+        "agriculturalist"
+      ],
+      "de": "der Bauer, der Landwirt"
+    },
+    "fields": {
+      "lemma": "field",
+      "pos": "noun",
+      "definition": "an area of land used for crops",
+      "synonyms": [
+        "farmland",
+        "plot",
+        "acre"
+      ],
+      "de": "das Feld"
+    },
+    "force": {
+      "lemma": "force",
+      "pos": "verb",
+      "definition": "to push something somewhere with strength",
+      "synonyms": [
+        "drive",
+        "push",
+        "press"
+      ],
+      "de": "drücken, treiben"
+    },
+    "funnel-shaped": {
+      "lemma": "funnel-shaped",
+      "pos": "adjective",
+      "definition": "wide at the top and narrow at the bottom, like a funnel",
+      "synonyms": [
+        "conical",
+        "tapering",
+        "cone-shaped"
+      ],
+      "de": "trichterförmig"
+    },
+    "groundwater": {
+      "lemma": "groundwater",
+      "pos": "noun",
+      "definition": "water held underground in soil and rock",
+      "synonyms": [
+        "subsurface water",
+        "aquifer water",
+        "underground water"
+      ],
+      "de": "das Grundwasser"
+    },
+    "helped": {
+      "lemma": "help",
+      "pos": "verb",
+      "definition": "to make something easier to happen",
+      "synonyms": [
+        "aid",
+        "assist",
+        "support"
+      ],
+      "de": "helfen"
+    },
+    "intervals": {
+      "lemma": "interval",
+      "pos": "noun",
+      "definition": "a space between two things (\"at intervals\" = here and there, with spaces between)",
+      "synonyms": [
+        "gap",
+        "space",
+        "distance"
+      ],
+      "de": "der Abstand"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "definition": "to allow something to happen",
+      "synonyms": [
+        "allow",
+        "enable",
+        "permit"
+      ],
+      "de": "lassen, ermöglichen"
+    },
+    "nazca": {
+      "lemma": "Nazca",
+      "pos": "proper noun",
+      "definition": "a dry region of southern Peru, named after the people who lived there about 2,000 years ago",
+      "synonyms": [],
+      "de": "Nazca"
+    },
+    "ojos": {
+      "lemma": "ojo",
+      "pos": "noun",
+      "definition": "Spanish for \"eye\"; one of the spiral shafts leading down to a puquio",
+      "synonyms": [
+        "shaft",
+        "opening",
+        "vent"
+      ],
+      "de": "das Auge (hier: Schacht)"
+    },
+    "peru": {
+      "lemma": "Peru",
+      "pos": "proper noun",
+      "definition": "a country on the Pacific coast of South America",
+      "synonyms": [],
+      "de": "Peru"
+    },
+    "pressure": {
+      "lemma": "pressure",
+      "pos": "noun",
+      "definition": "the force of a gas or liquid pressing on something",
+      "synonyms": [
+        "force",
+        "compression",
+        "thrust"
+      ],
+      "de": "der Druck"
+    },
+    "puquios": {
+      "lemma": "puquio",
+      "pos": "noun",
+      "definition": "an old underground water channel in the Nazca region of Peru",
+      "synonyms": [
+        "aqueduct",
+        "underground channel",
+        "conduit"
+      ],
+      "de": "der Puquio (unterirdischer Wasserkanal)"
+    },
+    "push": {
+      "lemma": "push",
+      "pos": "verb",
+      "definition": "to move something forward by pressing on it",
+      "synonyms": [
+        "drive",
+        "propel",
+        "shove"
+      ],
+      "de": "schieben, drücken"
+    },
+    "region": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "a large area of a country",
+      "synonyms": [
+        "area",
+        "district",
+        "zone"
+      ],
+      "de": "die Region, das Gebiet"
+    },
+    "river": {
+      "lemma": "river",
+      "pos": "noun",
+      "definition": "a large natural stream of water",
+      "synonyms": [
+        "stream",
+        "watercourse",
+        "waterway"
+      ],
+      "de": "der Fluss"
+    },
+    "riverbeds": {
+      "lemma": "riverbed",
+      "pos": "noun",
+      "definition": "the ground at the bottom of a river",
+      "synonyms": [
+        "channel",
+        "streambed",
+        "watercourse"
+      ],
+      "de": "das Flussbett"
+    },
+    "seasonal": {
+      "lemma": "seasonal",
+      "pos": "adjective",
+      "definition": "happening only at certain times of the year (here: rivers that flow only in the wet season)",
+      "synonyms": [
+        "periodic",
+        "intermittent",
+        "occasional"
+      ],
+      "de": "saisonal, zeitweise"
+    },
+    "shafts": {
+      "lemma": "shaft",
+      "pos": "noun",
+      "definition": "a long narrow hole that goes down into the ground",
+      "synonyms": [
+        "pit",
+        "well",
+        "passage"
+      ],
+      "de": "der Schacht"
+    },
+    "sharply": {
+      "lemma": "sharply",
+      "pos": "adverb",
+      "definition": "suddenly and strongly",
+      "synonyms": [
+        "steeply",
+        "abruptly",
+        "markedly"
+      ],
+      "de": "stark, steil"
+    },
+    "sit": {
+      "lemma": "sit",
+      "pos": "verb",
+      "definition": "to be placed in a certain position",
+      "synonyms": [
+        "lie",
+        "stand",
+        "rest"
+      ],
+      "de": "sich befinden, liegen"
+    },
+    "spanish": {
+      "lemma": "Spanish",
+      "pos": "proper noun",
+      "definition": "the Spanish language",
+      "synonyms": [],
+      "de": "Spanisch"
+    },
+    "spiral": {
+      "lemma": "spiral",
+      "pos": "verb",
+      "definition": "to wind round and round while moving down or up",
+      "synonyms": [
+        "coil",
+        "wind",
+        "twist"
+      ],
+      "de": "sich spiralförmig winden"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "stone-lined": {
+      "lemma": "stone-lined",
+      "pos": "adjective",
+      "definition": "having walls covered with stones",
+      "synonyms": [
+        "stone-walled",
+        "stone-faced",
+        "masonry-lined"
+      ],
+      "de": "mit Steinen ausgekleidet"
+    },
+    "surface": {
+      "lemma": "surface",
+      "pos": "noun",
+      "definition": "the top level of the ground",
+      "synonyms": [
+        "top",
+        "ground level",
+        "face"
+      ],
+      "de": "die Oberfläche"
+    },
+    "tap": {
+      "lemma": "tap",
+      "pos": "verb",
+      "definition": "to reach a supply and draw from it",
+      "synonyms": [
+        "draw on",
+        "access",
+        "exploit"
+      ],
+      "de": "anzapfen, erschließen"
+    },
+    "tapering": {
+      "lemma": "taper",
+      "pos": "verb",
+      "definition": "to become gradually narrower toward one end",
+      "synonyms": [
+        "narrow",
+        "thin",
+        "contract"
+      ],
+      "de": "sich verjüngen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "valleys": {
+      "lemma": "valley",
+      "pos": "noun",
+      "definition": "a long low area of land between hills or mountains",
+      "synonyms": [
+        "vale",
+        "dale",
+        "basin"
+      ],
+      "de": "das Tal"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid of rain, rivers and wells",
+      "synonyms": [
+        "H2O",
+        "moisture",
+        "fluid"
+      ],
+      "de": "das Wasser"
+    },
+    "wide": {
+      "lemma": "wide",
+      "pos": "adjective",
+      "definition": "large from side to side",
+      "synonyms": [
+        "broad",
+        "spacious",
+        "open"
+      ],
+      "de": "breit, weit"
+    },
+    "wind": {
+      "lemma": "wind",
+      "pos": "noun",
+      "definition": "air moving across the earth",
+      "synonyms": [
+        "breeze",
+        "gust",
+        "draft"
+      ],
+      "de": "der Wind"
+    }
+  }
+}

@@ -1,0 +1,670 @@
+{
+  "id": "q-hallam-toy-books",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "In Victorian Britain, \"toy books\" were thin, inexpensive picture books with color illustrations."
+    },
+    {
+      "kind": "note",
+      "text": "Printer Joseph Hallam produced toy books by color wood engraving, printing each color from a separate carved block."
+    },
+    {
+      "kind": "note",
+      "text": "Hallam's own first toy books, issued in 1865, were printed in runs of 3,000 copies."
+    },
+    {
+      "kind": "note",
+      "text": "Later, Hallam printed each of his toy books in a run of 10,000 copies; other printers typically issued a toy book in a run of about 2,000 copies."
+    },
+    {
+      "kind": "note",
+      "text": "Hallam issued about 40 toy-book titles a year, while most other printers issued fewer than 10."
+    },
+    {
+      "kind": "note",
+      "text": "Most toy books of the period were printed in three or four colors; Hallam's used as many as twelve."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to emphasize the size of Hallam's print runs relative to those of other printers. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Hallam issued about 40 toy-book titles a year, far more than most other printers, who each issued fewer than 10.",
+    "B": "Compared with his first toy books, printed in runs of 3,000 copies, Hallam's later runs of 10,000 copies were more than three times as large.",
+    "C": "Whereas most toy books of the period were printed in three or four colors, Hallam's used as many as twelve.",
+    "D": "Hallam's runs of 10,000 copies were five times the roughly 2,000 copies in which other printers typically issued a toy book."
+  },
+  "answer": "D",
+  "explanation": "The goal is a comparison of run sizes between Hallam and other printers. Choice D gives both figures and states the relation between them: 10,000 copies is \"five times\" the roughly 2,000 that other printers typically printed.",
+  "why": {
+    "A": "Compares Hallam with other printers, but on the number of titles a year, a related output figure, not the size of each print run.",
+    "B": "The strongest trap. It compares print-run sizes, but with Hallam's own earlier runs, not with those of other printers.",
+    "C": "Compares Hallam with other printers, but on the number of colors, not the size of print runs."
+  },
+  "glossary": {
+    "victorian": {
+      "lemma": "Victorian",
+      "pos": "adjective",
+      "definition": "from the time when Victoria was queen of Britain (1837–1901)",
+      "synonyms": [
+        "nineteenth-century",
+        "of Victoria's reign"
+      ],
+      "de": "viktorianisch"
+    },
+    "britain": {
+      "lemma": "Britain",
+      "pos": "proper noun",
+      "definition": "the island made up of England, Scotland and Wales",
+      "synonyms": [],
+      "de": "Großbritannien"
+    },
+    "toy": {
+      "lemma": "toy",
+      "pos": "noun",
+      "definition": "an object for children to play with (\"toy book\" = a cheap picture book)",
+      "synonyms": [
+        "plaything",
+        "game"
+      ],
+      "de": "das Spielzeug (\"toy book\" = Bilderbuch)"
+    },
+    "books": {
+      "lemma": "book",
+      "pos": "noun",
+      "definition": "a written work printed on pages bound together",
+      "synonyms": [
+        "volumes",
+        "publications",
+        "titles"
+      ],
+      "de": "das Buch"
+    },
+    "thin": {
+      "lemma": "thin",
+      "pos": "adjective",
+      "definition": "not thick",
+      "synonyms": [
+        "slender",
+        "slim",
+        "narrow"
+      ],
+      "de": "dünn"
+    },
+    "inexpensive": {
+      "lemma": "inexpensive",
+      "pos": "adjective",
+      "definition": "not costing much",
+      "synonyms": [
+        "cheap",
+        "affordable",
+        "low-cost"
+      ],
+      "de": "preiswert, billig"
+    },
+    "picture": {
+      "lemma": "picture",
+      "pos": "noun",
+      "definition": "a drawing or painting (\"picture book\")",
+      "synonyms": [
+        "image",
+        "illustration",
+        "drawing"
+      ],
+      "de": "das Bild"
+    },
+    "color": {
+      "lemma": "color",
+      "pos": "noun",
+      "definition": "the quality of looking red, blue, green and so on",
+      "synonyms": [
+        "hue",
+        "tint",
+        "shade"
+      ],
+      "de": "die Farbe"
+    },
+    "illustrations": {
+      "lemma": "illustration",
+      "pos": "noun",
+      "definition": "a picture in a book",
+      "synonyms": [
+        "pictures",
+        "images",
+        "plates"
+      ],
+      "de": "die Illustration, die Abbildung"
+    },
+    "printer": {
+      "lemma": "printer",
+      "pos": "noun",
+      "definition": "a person whose business is printing books",
+      "synonyms": [
+        "typographer",
+        "press owner"
+      ],
+      "de": "der Drucker"
+    },
+    "joseph": {
+      "lemma": "Joseph",
+      "pos": "proper noun",
+      "definition": "first name of Joseph Hallam, a printer in the notes",
+      "synonyms": [],
+      "de": "Joseph"
+    },
+    "hallam": {
+      "lemma": "Hallam",
+      "pos": "proper noun",
+      "definition": "family name of Joseph Hallam, a printer in the notes",
+      "synonyms": [],
+      "de": "Hallam"
+    },
+    "produced": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to make",
+      "synonyms": [
+        "made",
+        "created",
+        "manufactured"
+      ],
+      "de": "herstellen"
+    },
+    "wood": {
+      "lemma": "wood",
+      "pos": "noun",
+      "definition": "the hard material that trees are made of",
+      "synonyms": [
+        "timber",
+        "lumber"
+      ],
+      "de": "das Holz"
+    },
+    "engraving": {
+      "lemma": "engraving",
+      "pos": "noun",
+      "definition": "the art of cutting a picture into wood or metal to print from",
+      "synonyms": [
+        "carving",
+        "etching",
+        "incising"
+      ],
+      "de": "die Gravur, der Holzstich"
+    },
+    "printing": {
+      "lemma": "printing",
+      "pos": "noun",
+      "definition": "the process of producing books and papers with a machine; 'printing press' is that machine",
+      "synonyms": [
+        "typography",
+        "publishing"
+      ],
+      "de": "der Buchdruck, das Drucken"
+    },
+    "separate": {
+      "lemma": "separate",
+      "pos": "adjective",
+      "definition": "different and not joined together",
+      "synonyms": [
+        "distinct",
+        "different",
+        "independent"
+      ],
+      "de": "getrennt, verschieden"
+    },
+    "carved": {
+      "lemma": "carve",
+      "pos": "verb",
+      "definition": "to cut shapes into wood",
+      "synonyms": [
+        "cut",
+        "engraved",
+        "chiseled"
+      ],
+      "de": "schnitzen"
+    },
+    "block": {
+      "lemma": "block",
+      "pos": "noun",
+      "definition": "a solid piece of wood used for printing",
+      "synonyms": [
+        "slab",
+        "piece",
+        "woodblock"
+      ],
+      "de": "der Druckstock, der Block"
+    },
+    "issued": {
+      "lemma": "issue",
+      "pos": "verb",
+      "definition": "to publish or put out something",
+      "synonyms": [
+        "published",
+        "released",
+        "put out"
+      ],
+      "de": "herausgeben, veröffentlichen"
+    },
+    "printed": {
+      "lemma": "printed",
+      "pos": "adjective",
+      "definition": "produced by a printing machine",
+      "synonyms": [
+        "published",
+        "typeset"
+      ],
+      "de": "gedruckt"
+    },
+    "runs": {
+      "lemma": "run",
+      "pos": "noun",
+      "definition": "the number of copies printed at one time (\"print run\")",
+      "synonyms": [
+        "printings",
+        "editions",
+        "batches"
+      ],
+      "de": "die Auflage"
+    },
+    "copies": {
+      "lemma": "copy",
+      "pos": "noun",
+      "definition": "a single example of a book",
+      "synonyms": [
+        "examples",
+        "prints",
+        "specimens"
+      ],
+      "de": "das Exemplar"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adjective",
+      "definition": "coming at a time after something else",
+      "synonyms": [
+        "subsequent",
+        "following",
+        "more recent"
+      ],
+      "de": "später"
+    },
+    "run": {
+      "lemma": "run",
+      "pos": "noun",
+      "definition": "the number of copies printed at one time (\"print run\")",
+      "synonyms": [
+        "printing",
+        "edition",
+        "batch"
+      ],
+      "de": "die Auflage"
+    },
+    "printers": {
+      "lemma": "printer",
+      "pos": "noun",
+      "definition": "a person whose business is printing books and papers",
+      "synonyms": [
+        "typographer",
+        "publisher"
+      ],
+      "de": "der Drucker, der Buchdrucker"
+    },
+    "typically": {
+      "lemma": "typically",
+      "pos": "adverb",
+      "definition": "usually; in most cases",
+      "synonyms": [
+        "usually",
+        "normally",
+        "generally"
+      ],
+      "de": "typischerweise, üblicherweise"
+    },
+    "book": {
+      "lemma": "book",
+      "pos": "noun",
+      "definition": "a written work printed on pages bound together",
+      "synonyms": [
+        "volume",
+        "work",
+        "publication"
+      ],
+      "de": "das Buch"
+    },
+    "toy-book": {
+      "lemma": "toy-book",
+      "pos": "adjective",
+      "definition": "of toy books, cheap Victorian picture books",
+      "synonyms": [
+        "picture-book"
+      ],
+      "de": "Bilderbuch-"
+    },
+    "titles": {
+      "lemma": "title",
+      "pos": "noun",
+      "definition": "a word showing a person's rank or office",
+      "synonyms": [
+        "rank",
+        "designation",
+        "position"
+      ],
+      "de": "der Titel"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "fewer": {
+      "lemma": "few",
+      "pos": "adjective",
+      "definition": "a smaller number of",
+      "synonyms": [
+        "less",
+        "not as many"
+      ],
+      "de": "weniger"
+    },
+    "period": {
+      "lemma": "period",
+      "pos": "noun",
+      "definition": "a length of time in history",
+      "synonyms": [
+        "era",
+        "age",
+        "time"
+      ],
+      "de": "die Zeit, die Epoche"
+    },
+    "colors": {
+      "lemma": "color",
+      "pos": "noun",
+      "definition": "the appearance of something such as red, blue or green",
+      "synonyms": [
+        "hues",
+        "shades",
+        "tints"
+      ],
+      "de": "die Farbe"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employed",
+        "utilized",
+        "applied"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "twelve": {
+      "lemma": "twelve",
+      "pos": "number",
+      "definition": "the number 12",
+      "synonyms": [
+        "a dozen",
+        "dozen"
+      ],
+      "de": "zwölf"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "written down",
+        "made",
+        "jotted down"
+      ],
+      "de": "(Notizen) machen, anfertigen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "short pieces of writing that help you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "emphasize": {
+      "lemma": "emphasize",
+      "pos": "verb",
+      "definition": "to give special importance to something",
+      "synonyms": [
+        "stress",
+        "highlight",
+        "underline"
+      ],
+      "de": "betonen, hervorheben"
+    },
+    "size": {
+      "lemma": "size",
+      "pos": "noun",
+      "definition": "how big something is",
+      "synonyms": [
+        "area",
+        "dimensions",
+        "extent"
+      ],
+      "de": "die Größe"
+    },
+    "print": {
+      "lemma": "print",
+      "pos": "noun",
+      "definition": "printed copies (\"print run\")",
+      "synonyms": [
+        "printing",
+        "press",
+        "edition"
+      ],
+      "de": "der Druck"
+    },
+    "relative": {
+      "lemma": "relative",
+      "pos": "adjective",
+      "definition": "compared with something else (\"relative to\")",
+      "synonyms": [
+        "compared",
+        "in comparison",
+        "proportionate"
+      ],
+      "de": "im Verhältnis (zu)"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "a great deal"
+      ],
+      "de": "weit, viel"
+    },
+    "compared": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to look at things to see how they are alike or different",
+      "synonyms": [
+        "contrasted",
+        "set side by side",
+        "weighed"
+      ],
+      "de": "vergleichen"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "used after a number to show how much bigger one amount is than another (\"three times as many\")",
+      "synonyms": [
+        "-fold",
+        "multiple"
+      ],
+      "de": "-mal (z. B. dreimal so viele)"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big in size or amount",
+      "synonyms": [
+        "big",
+        "great",
+        "considerable"
+      ],
+      "de": "groß"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand (shows a contrast)",
+      "synonyms": [
+        "while",
+        "although",
+        "but"
+      ],
+      "de": "während, wohingegen"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "approximately",
+      "synonyms": [
+        "about",
+        "approximately",
+        "around"
+      ],
+      "de": "ungefähr, etwa"
+    }
+  }
+}

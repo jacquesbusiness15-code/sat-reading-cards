@@ -1,0 +1,364 @@
+{
+  "id": "q-atacama-soils",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "The Atacama Desert in northern Chile receives so little rain that some of its weather stations have never recorded measurable precipitation. Its soils, ______ are not entirely lifeless: microbial communities survive within crusts of salt, drawing moisture directly from the air."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "however",
+    "B": "however;",
+    "C": "however:",
+    "D": "however,"
+  },
+  "answer": "D",
+  "explanation": "\"However\" is an interrupting word placed inside the clause \"Its soils … are not entirely lifeless\". An interrupter takes a comma on both sides. The opening comma is already there, so the blank needs the closing one.",
+  "why": {
+    "A": "Leaves the interrupter unclosed: \"Its soils, however are …\" has a comma before but none after.",
+    "B": "A semicolon must join two independent clauses. \"Its soils, however\" is not a complete clause.",
+    "C": "A colon must follow a complete clause. \"Its soils, however\" is not one."
+  },
+  "glossary": {
+    "atacama": {
+      "lemma": "Atacama",
+      "pos": "proper noun",
+      "definition": "a desert in northern Chile, one of the driest places on Earth",
+      "synonyms": [],
+      "de": "Atacama (Wüste im Norden Chiles)"
+    },
+    "desert": {
+      "lemma": "desert",
+      "pos": "noun",
+      "definition": "a dry area with very little rain and few plants",
+      "synonyms": [
+        "wasteland",
+        "arid region",
+        "wilderness"
+      ],
+      "de": "die Wüste"
+    },
+    "northern": {
+      "lemma": "northern",
+      "pos": "adjective",
+      "definition": "in or of the north",
+      "synonyms": [
+        "north",
+        "northerly",
+        "boreal"
+      ],
+      "de": "nördlich, Nord-"
+    },
+    "chile": {
+      "lemma": "Chile",
+      "pos": "proper noun",
+      "definition": "a long, narrow country on the west coast of South America",
+      "synonyms": [],
+      "de": "Chile (Land in Südamerika)"
+    },
+    "receives": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to get or be given something",
+      "synonyms": [
+        "get",
+        "obtain",
+        "be given"
+      ],
+      "de": "erhalten, bekommen"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "definition": "only a small amount of",
+      "synonyms": [
+        "scant",
+        "minimal",
+        "meager"
+      ],
+      "de": "wenig"
+    },
+    "rain": {
+      "lemma": "rain",
+      "pos": "noun",
+      "definition": "water that falls from clouds in drops",
+      "synonyms": [
+        "rainfall",
+        "precipitation",
+        "showers"
+      ],
+      "de": "der Regen"
+    },
+    "weather": {
+      "lemma": "weather",
+      "pos": "noun",
+      "definition": "conditions of the air such as heat, wind and rain; here, used to describe stations that measure them",
+      "synonyms": [
+        "climate",
+        "meteorological conditions"
+      ],
+      "de": "das Wetter; Wetter-"
+    },
+    "stations": {
+      "lemma": "station",
+      "pos": "noun",
+      "definition": "a building or place with equipment for a particular purpose, such as measuring weather",
+      "synonyms": [
+        "post",
+        "facility",
+        "installation"
+      ],
+      "de": "die Station"
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to measure and write down information",
+      "synonyms": [
+        "register",
+        "log",
+        "document",
+        "measure"
+      ],
+      "de": "aufzeichnen, messen"
+    },
+    "measurable": {
+      "lemma": "measurable",
+      "pos": "adjective",
+      "definition": "large enough to be measured",
+      "synonyms": [
+        "detectable",
+        "appreciable",
+        "quantifiable"
+      ],
+      "de": "messbar"
+    },
+    "precipitation": {
+      "lemma": "precipitation",
+      "pos": "noun",
+      "definition": "water that falls from the sky, such as rain or snow",
+      "synonyms": [
+        "rainfall",
+        "rain",
+        "snowfall"
+      ],
+      "de": "der Niederschlag"
+    },
+    "soils": {
+      "lemma": "soil",
+      "pos": "noun",
+      "definition": "the top layer of the earth in which plants grow",
+      "synonyms": [
+        "earth",
+        "ground",
+        "dirt"
+      ],
+      "de": "der Boden, die Erde"
+    },
+    "entirely": {
+      "lemma": "entirely",
+      "pos": "adverb",
+      "definition": "completely",
+      "synonyms": [
+        "completely",
+        "wholly",
+        "totally"
+      ],
+      "de": "völlig, gänzlich"
+    },
+    "lifeless": {
+      "lemma": "lifeless",
+      "pos": "adjective",
+      "definition": "having no living things",
+      "synonyms": [
+        "barren",
+        "sterile",
+        "dead"
+      ],
+      "de": "leblos"
+    },
+    "microbial": {
+      "lemma": "microbial",
+      "pos": "adjective",
+      "definition": "relating to microbes, living things too small to be seen without a microscope",
+      "synonyms": [
+        "microorganismal",
+        "bacterial"
+      ],
+      "de": "mikrobiell"
+    },
+    "communities": {
+      "lemma": "community",
+      "pos": "noun",
+      "definition": "in biology, a group of different organisms living together in one place",
+      "synonyms": [
+        "population",
+        "colony",
+        "assemblage"
+      ],
+      "de": "die Gemeinschaft, die Lebensgemeinschaft"
+    },
+    "survive": {
+      "lemma": "survive",
+      "pos": "verb",
+      "definition": "to continue to live, especially in difficult conditions",
+      "synonyms": [
+        "persist",
+        "endure",
+        "live on"
+      ],
+      "de": "überleben"
+    },
+    "crusts": {
+      "lemma": "crust",
+      "pos": "noun",
+      "definition": "a hard outer layer on the surface of something",
+      "synonyms": [
+        "layer",
+        "coating",
+        "shell"
+      ],
+      "de": "die Kruste"
+    },
+    "salt": {
+      "lemma": "salt",
+      "pos": "noun",
+      "definition": "a white mineral substance found in the ground and in seawater",
+      "synonyms": [
+        "sodium chloride",
+        "mineral"
+      ],
+      "de": "das Salz"
+    },
+    "drawing": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "to take or pull something in from a source",
+      "synonyms": [
+        "take in",
+        "extract",
+        "absorb",
+        "pull"
+      ],
+      "de": "beziehen, aufnehmen"
+    },
+    "moisture": {
+      "lemma": "moisture",
+      "pos": "noun",
+      "definition": "a small amount of water in the air or in a substance",
+      "synonyms": [
+        "water",
+        "humidity",
+        "dampness"
+      ],
+      "de": "die Feuchtigkeit"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "straight from a source, without anything in between",
+      "synonyms": [
+        "straight",
+        "immediately"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "air": {
+      "lemma": "air",
+      "pos": "noun",
+      "definition": "the mixture of gases around the earth that we breathe",
+      "synonyms": [
+        "atmosphere"
+      ],
+      "de": "die Luft"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to finish something by adding what is missing",
+      "synonyms": [
+        "finish",
+        "conclude",
+        "fill in"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a contrast with what was said before",
+      "synonyms": [
+        "but",
+        "nevertheless",
+        "yet"
+      ],
+      "de": "jedoch, allerdings"
+    }
+  }
+}

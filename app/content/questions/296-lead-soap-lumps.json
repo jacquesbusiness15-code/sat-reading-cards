@@ -1,0 +1,741 @@
+{
+  "id": "q-lead-soap-lumps",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Over the past three decades, conservators have catalogued small whitish lumps erupting through the surfaces of Old Master paintings. The lumps are lead soaps, compounds that form when lead-based pigments react with fatty acids in the oil that binds the paint. Because the first examples were recorded on canvases that had been relined (backed with a second canvas using heat and pressure) during the twentieth century, many conservators blamed that treatment. Chemist Ines Varga then examined forty-two seventeenth-century Dutch paintings on canvas that had never been relined and found lead soap lumps on thirty of them. On average, though, those lumps were less than half the size of the ones on relined canvases of the same age. ______ heat from relining probably enlarged lumps that were already forming rather than creating them, Varga argues."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Even so,",
+    "B": "Similarly,",
+    "C": "Taken together,",
+    "D": "Instead,"
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "The last sentence draws a conclusion from two findings at once. Lumps on canvases that were never relined show that relining does not create them (\"rather than creating them\"); the smaller size of those lumps shows that relining does make them bigger (\"enlarged\"). \"Taken together\" introduces a conclusion that combines both findings.",
+  "why": {
+    "A": "The strongest trap. The sentence just before the blank (smaller lumps without relining) seems to support the old view that relining is to blame, so a reader may expect a push-back. But the last sentence does not resist that finding: \"enlarged\" is exactly what the size difference shows. \"Even so\" would set the conclusion against its own evidence.",
+    "B": "\"Similarly\" introduces a second case that is like the first. The last sentence is not another example parallel to the size finding; it is the conclusion drawn from the findings.",
+    "D": "\"Instead\" signals that one thing replaces another. The conclusion does not replace the size finding before it; it is built on it."
+  },
+  "glossary": {
+    "past": {
+      "lemma": "past",
+      "pos": "adjective",
+      "definition": "just gone by; most recent",
+      "synonyms": [
+        "last",
+        "recent",
+        "preceding"
+      ],
+      "de": "vergangen, letzt"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "decennia"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "conservators": {
+      "lemma": "conservator",
+      "pos": "noun",
+      "definition": "an expert who repairs and protects works of art",
+      "synonyms": [
+        "restorers",
+        "art restorers",
+        "preservers"
+      ],
+      "de": "die Restauratoren"
+    },
+    "catalogued": {
+      "lemma": "catalogue",
+      "pos": "verb",
+      "definition": "to list and describe things in an organized record",
+      "synonyms": [
+        "listed",
+        "recorded",
+        "documented"
+      ],
+      "de": "katalogisieren, erfassen"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "minor"
+      ],
+      "de": "klein"
+    },
+    "whitish": {
+      "lemma": "whitish",
+      "pos": "adjective",
+      "definition": "almost white; pale",
+      "synonyms": [
+        "pale",
+        "off-white",
+        "milky"
+      ],
+      "de": "weißlich"
+    },
+    "lumps": {
+      "lemma": "lump",
+      "pos": "noun",
+      "definition": "a small hard mass with no regular shape",
+      "synonyms": [
+        "bumps",
+        "nodules",
+        "clumps"
+      ],
+      "de": "der Klumpen, die Beule"
+    },
+    "erupting": {
+      "lemma": "erupt",
+      "pos": "verb",
+      "definition": "to break out suddenly through a surface",
+      "synonyms": [
+        "breaking out",
+        "bursting",
+        "pushing through"
+      ],
+      "de": "hervorbrechen, aufbrechen"
+    },
+    "surfaces": {
+      "lemma": "surface",
+      "pos": "noun",
+      "definition": "the outside or top layer of something",
+      "synonyms": [
+        "faces",
+        "exteriors",
+        "tops"
+      ],
+      "de": "die Oberfläche"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "\"Old Master\" = a great European painter from about 1300 to 1800, or a painting by one",
+      "synonyms": [
+        "classic",
+        "historic",
+        "early"
+      ],
+      "de": "alt (\"Old Master\" = der Alte Meister)"
+    },
+    "master": {
+      "lemma": "master",
+      "pos": "noun",
+      "definition": "a great artist; \"Old Master\" = a great European painter from about 1300 to 1800",
+      "synonyms": [
+        "great artist",
+        "virtuoso",
+        "maestro"
+      ],
+      "de": "der Meister (\"Old Master\" = der Alte Meister)"
+    },
+    "paintings": {
+      "lemma": "painting",
+      "pos": "noun",
+      "definition": "a picture made with paint",
+      "synonyms": [
+        "pictures",
+        "artworks",
+        "canvases"
+      ],
+      "de": "das Gemälde"
+    },
+    "lead": {
+      "lemma": "lead",
+      "pos": "noun",
+      "definition": "a soft, heavy gray metal, used in old paints; here used before a noun",
+      "synonyms": [
+        "Pb",
+        "plumbum"
+      ],
+      "de": "das Blei; Blei-"
+    },
+    "soaps": {
+      "lemma": "soap",
+      "pos": "noun",
+      "definition": "a compound of a metal and a fatty acid (household soap is one kind)",
+      "synonyms": [
+        "metal soaps",
+        "fatty-acid salts",
+        "saponified compounds"
+      ],
+      "de": "die Seife (hier: Metallseife)"
+    },
+    "soap": {
+      "lemma": "soap",
+      "pos": "noun",
+      "definition": "a compound of a metal and a fatty acid; here used before a noun",
+      "synonyms": [
+        "metal soap",
+        "fatty-acid salt"
+      ],
+      "de": "die Seife; Seifen-"
+    },
+    "compounds": {
+      "lemma": "compound",
+      "pos": "noun",
+      "definition": "a chemical substance made of two or more elements joined together",
+      "synonyms": [
+        "substances",
+        "chemicals",
+        "combinations"
+      ],
+      "de": "die Verbindung (chemisch)"
+    },
+    "form": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come into being; to develop",
+      "synonyms": [
+        "develop",
+        "arise",
+        "take shape"
+      ],
+      "de": "sich bilden, entstehen"
+    },
+    "lead-based": {
+      "lemma": "lead-based",
+      "pos": "adjective",
+      "definition": "made with lead as the main ingredient",
+      "synonyms": [
+        "lead-containing",
+        "lead-bearing"
+      ],
+      "de": "bleihaltig, auf Bleibasis"
+    },
+    "pigments": {
+      "lemma": "pigment",
+      "pos": "noun",
+      "definition": "a powder that gives paint its color",
+      "synonyms": [
+        "colorants",
+        "dyes",
+        "tints"
+      ],
+      "de": "das Pigment, der Farbstoff"
+    },
+    "react": {
+      "lemma": "react",
+      "pos": "verb",
+      "definition": "(of chemicals) to change by combining with another substance",
+      "synonyms": [
+        "combine",
+        "interact",
+        "bond"
+      ],
+      "de": "reagieren"
+    },
+    "fatty": {
+      "lemma": "fatty",
+      "pos": "adjective",
+      "definition": "containing or made of fat; \"fatty acid\" = an acid found in fats and oils",
+      "synonyms": [
+        "oily",
+        "greasy",
+        "lipid"
+      ],
+      "de": "fett, Fett- (\"fatty acid\" = die Fettsäure)"
+    },
+    "acids": {
+      "lemma": "acid",
+      "pos": "noun",
+      "definition": "a chemical substance of a type that reacts with metals and other compounds",
+      "synonyms": [
+        "acidic compounds",
+        "corrosives"
+      ],
+      "de": "die Säure"
+    },
+    "oil": {
+      "lemma": "oil",
+      "pos": "noun",
+      "definition": "a thick liquid from plants (here linseed oil) used to make paint",
+      "synonyms": [
+        "linseed oil",
+        "binder",
+        "medium"
+      ],
+      "de": "das Öl"
+    },
+    "binds": {
+      "lemma": "bind",
+      "pos": "verb",
+      "definition": "to hold particles together in one mass",
+      "synonyms": [
+        "holds together",
+        "joins",
+        "fastens"
+      ],
+      "de": "binden"
+    },
+    "paint": {
+      "lemma": "paint",
+      "pos": "noun",
+      "definition": "a colored liquid put on a surface to make a picture",
+      "synonyms": [
+        "color",
+        "pigment",
+        "coating"
+      ],
+      "de": "die Farbe"
+    },
+    "examples": {
+      "lemma": "example",
+      "pos": "noun",
+      "definition": "a case of something; one thing of the kind being discussed",
+      "synonyms": [
+        "cases",
+        "instances",
+        "specimens"
+      ],
+      "de": "das Beispiel, der Fall"
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to write down as a lasting account",
+      "synonyms": [
+        "noted",
+        "documented",
+        "logged"
+      ],
+      "de": "verzeichnen, festhalten"
+    },
+    "canvases": {
+      "lemma": "canvas",
+      "pos": "noun",
+      "definition": "a piece of strong cloth on which a picture is painted; a painting on it",
+      "synonyms": [
+        "paintings",
+        "pictures",
+        "cloths"
+      ],
+      "de": "die Leinwand"
+    },
+    "relined": {
+      "lemma": "reline",
+      "pos": "verb",
+      "definition": "to strengthen an old painting by gluing a second canvas to its back",
+      "synonyms": [
+        "backed",
+        "reinforced",
+        "lined again"
+      ],
+      "de": "doublieren (ein Gemälde)"
+    },
+    "backed": {
+      "lemma": "back",
+      "pos": "verb",
+      "definition": "to support by fixing something to the back",
+      "synonyms": [
+        "supported",
+        "reinforced",
+        "lined"
+      ],
+      "de": "hinterlegen, unterlegen"
+    },
+    "canvas": {
+      "lemma": "canvas",
+      "pos": "noun",
+      "definition": "a piece of strong cloth on which a picture is painted",
+      "synonyms": [
+        "cloth",
+        "fabric",
+        "painting surface"
+      ],
+      "de": "die Leinwand"
+    },
+    "using": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to do something with the help of",
+      "synonyms": [
+        "employing",
+        "applying",
+        "with"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "heat": {
+      "lemma": "heat",
+      "pos": "noun",
+      "definition": "high temperature; warmth",
+      "synonyms": [
+        "warmth",
+        "high temperature",
+        "hotness"
+      ],
+      "de": "die Hitze, die Wärme"
+    },
+    "pressure": {
+      "lemma": "pressure",
+      "pos": "noun",
+      "definition": "the force of pressing on something",
+      "synonyms": [
+        "force",
+        "compression",
+        "weight"
+      ],
+      "de": "der Druck"
+    },
+    "twentieth": {
+      "lemma": "twentieth",
+      "pos": "adjective",
+      "definition": "number 20 in order; \"twentieth century\" = the years 1901 to 2000",
+      "synonyms": [
+        "20th"
+      ],
+      "de": "zwanzigste"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of 100 years",
+      "synonyms": [
+        "hundred years",
+        "era",
+        "age"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "blamed": {
+      "lemma": "blame",
+      "pos": "verb",
+      "definition": "to say that someone or something caused a problem",
+      "synonyms": [
+        "held responsible",
+        "faulted",
+        "accused"
+      ],
+      "de": "die Schuld geben, verantwortlich machen"
+    },
+    "treatment": {
+      "lemma": "treatment",
+      "pos": "noun",
+      "definition": "something done to a work of art to repair or preserve it",
+      "synonyms": [
+        "procedure",
+        "process",
+        "intervention"
+      ],
+      "de": "die Behandlung"
+    },
+    "chemist": {
+      "lemma": "chemist",
+      "pos": "noun",
+      "definition": "a scientist who studies chemistry",
+      "synonyms": [
+        "chemical scientist",
+        "analyst",
+        "researcher"
+      ],
+      "de": "der Chemiker, die Chemikerin"
+    },
+    "ines": {
+      "lemma": "Ines",
+      "pos": "proper noun",
+      "definition": "first name of the chemist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Chemikerin"
+    },
+    "varga": {
+      "lemma": "Varga",
+      "pos": "proper noun",
+      "definition": "family name of the chemist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Chemikerin"
+    },
+    "examined": {
+      "lemma": "examine",
+      "pos": "verb",
+      "definition": "to look at something closely to learn about it",
+      "synonyms": [
+        "inspected",
+        "studied",
+        "analyzed"
+      ],
+      "de": "untersuchen"
+    },
+    "forty-two": {
+      "lemma": "forty-two",
+      "pos": "number",
+      "definition": "the number 42",
+      "synonyms": [
+        "42"
+      ],
+      "de": "zweiundvierzig"
+    },
+    "seventeenth-century": {
+      "lemma": "seventeenth-century",
+      "pos": "adjective",
+      "definition": "from the years 1601 to 1700",
+      "synonyms": [
+        "1600s",
+        "baroque-era"
+      ],
+      "de": "aus dem 17. Jahrhundert"
+    },
+    "dutch": {
+      "lemma": "Dutch",
+      "pos": "proper adjective",
+      "definition": "from the Netherlands",
+      "synonyms": [
+        "Netherlandish",
+        "of the Netherlands"
+      ],
+      "de": "niederländisch"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover by looking or studying",
+      "synonyms": [
+        "discovered",
+        "detected",
+        "observed"
+      ],
+      "de": "finden, feststellen"
+    },
+    "thirty": {
+      "lemma": "thirty",
+      "pos": "number",
+      "definition": "the number 30",
+      "synonyms": [
+        "30"
+      ],
+      "de": "dreißig"
+    },
+    "average": {
+      "lemma": "average",
+      "pos": "noun",
+      "definition": "\"on average\" = taken as a typical figure, adding all and dividing by the number",
+      "synonyms": [
+        "mean",
+        "norm",
+        "typical value"
+      ],
+      "de": "der Durchschnitt (\"on average\" = im Durchschnitt)"
+    },
+    "half": {
+      "lemma": "half",
+      "pos": "noun",
+      "definition": "one of two equal parts",
+      "synonyms": [
+        "fifty percent",
+        "one part in two"
+      ],
+      "de": "die Hälfte"
+    },
+    "size": {
+      "lemma": "size",
+      "pos": "noun",
+      "definition": "how big something is",
+      "synonyms": [
+        "dimensions",
+        "extent",
+        "magnitude"
+      ],
+      "de": "die Größe"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used instead of a noun already mentioned (here: lumps)",
+      "synonyms": [
+        "those",
+        "the lumps"
+      ],
+      "de": "die (hier: die Klumpen)"
+    },
+    "age": {
+      "lemma": "age",
+      "pos": "noun",
+      "definition": "how old something is",
+      "synonyms": [
+        "vintage",
+        "period",
+        "date"
+      ],
+      "de": "das Alter"
+    },
+    "relining": {
+      "lemma": "relining",
+      "pos": "noun",
+      "definition": "the treatment of gluing a second canvas to the back of an old painting",
+      "synonyms": [
+        "lining",
+        "backing",
+        "reinforcement"
+      ],
+      "de": "die Doublierung"
+    },
+    "probably": {
+      "lemma": "probably",
+      "pos": "adverb",
+      "definition": "very likely",
+      "synonyms": [
+        "likely",
+        "presumably",
+        "most likely"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "enlarged": {
+      "lemma": "enlarge",
+      "pos": "verb",
+      "definition": "to make bigger",
+      "synonyms": [
+        "expanded",
+        "increased",
+        "magnified"
+      ],
+      "de": "vergrößern"
+    },
+    "forming": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come into being; to develop",
+      "synonyms": [
+        "developing",
+        "arising",
+        "taking shape"
+      ],
+      "de": "sich bilden, entstehen"
+    },
+    "creating": {
+      "lemma": "create",
+      "pos": "verb",
+      "definition": "to cause to exist; to make",
+      "synonyms": [
+        "producing",
+        "generating",
+        "causing"
+      ],
+      "de": "erzeugen, schaffen"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to state as an opinion and give reasons for it",
+      "synonyms": [
+        "contends",
+        "maintains",
+        "claims"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "\"taken together\" = considered as a whole, side by side",
+      "synonyms": [
+        "considered",
+        "viewed",
+        "combined"
+      ],
+      "de": "nehmen (\"taken together\" = zusammengenommen)"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "definition": "\"taken together\" = considered as a whole, side by side",
+      "synonyms": [
+        "jointly",
+        "in combination",
+        "as a whole"
+      ],
+      "de": "zusammen (\"taken together\" = zusammengenommen)"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative; in place of that",
+      "synonyms": [
+        "rather",
+        "alternatively",
+        "in its place"
+      ],
+      "de": "stattdessen"
+    },
+    "similarly": {
+      "lemma": "similarly",
+      "pos": "adverb",
+      "definition": "in the same way; used to introduce a parallel case",
+      "synonyms": [
+        "likewise",
+        "in the same way",
+        "correspondingly"
+      ],
+      "de": "ebenso, in ähnlicher Weise"
+    }
+  }
+}

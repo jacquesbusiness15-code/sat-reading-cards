@@ -1,0 +1,679 @@
+{
+  "id": "q-stop-press-witness",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "Paper was the costliest part of hand-press printing, so a printer who spotted an error partway through a run seldom threw away the sheets already pulled: the press was halted, the type corrected, and the earlier sheets were bound up alongside the later ones. Hence no two copies of a single edition, such as a 1609 quarto of verse, are quite alike. To bibliographer Ines Varga, this makes each surviving copy a ______ in its own right. In the quarto she examined, several uncorrected readings agree with the author's surviving draft where the \"corrected\" ones do not, the shop's corrector having trusted his own ear rather than the manuscript."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "rarity",
+    "B": "curiosity",
+    "C": "edition",
+    "D": "witness"
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "Varga's point is shown by the sentence after the blank: uncorrected readings in some copies \"agree with the author's surviving draft\" where the corrected ones do not. Each copy can therefore give its own evidence of what the author wrote. \"Witness\" has exactly that sense here: a copy that testifies to a text's reading. The student needs both the fact that copies differ (earlier sentences) and the fact that the differences carry evidence about the draft (final sentence).",
+  "why": {
+    "A": "The text does say \"no two copies … are quite alike,\" so each copy is unique. But rarity does not explain the final sentence: what makes a copy valuable to Varga is what its readings reveal about the draft, not how scarce it is.",
+    "B": "Half right: a copy with odd variant readings is interesting. But \"curiosity\" suggests an oddity worth looking at, while the final sentence treats the copies as serious evidence of what the author wrote.",
+    "C": "The strongest trap, since each copy differs and \"in its own right\" seems to invite it. But the text calls the copies copies \"of a single edition\": they all come from one printing, so no copy is an edition of its own. The variants arise within one edition."
+  },
+  "glossary": {
+    "paper": {
+      "lemma": "paper",
+      "pos": "noun",
+      "definition": "the material that books are printed on",
+      "synonyms": [
+        "stock",
+        "sheets",
+        "leaves"
+      ],
+      "de": "das Papier"
+    },
+    "costliest": {
+      "lemma": "costly",
+      "pos": "adjective",
+      "definition": "most expensive",
+      "synonyms": [
+        "dearest",
+        "priciest",
+        "most expensive"
+      ],
+      "de": "am teuersten"
+    },
+    "part": {
+      "lemma": "part",
+      "pos": "noun",
+      "definition": "a piece or element of a whole",
+      "synonyms": [
+        "portion",
+        "element",
+        "component"
+      ],
+      "de": "der Teil"
+    },
+    "hand-press": {
+      "lemma": "hand-press",
+      "pos": "adjective",
+      "definition": "done on a press worked by hand, as before the 1800s",
+      "synonyms": [
+        "manual",
+        "pre-industrial",
+        "handworked"
+      ],
+      "de": "Handpressen-"
+    },
+    "printing": {
+      "lemma": "printing",
+      "pos": "noun",
+      "definition": "the making of books and papers by pressing inked type onto paper",
+      "synonyms": [
+        "typography",
+        "press work",
+        "publishing"
+      ],
+      "de": "der Buchdruck, das Drucken"
+    },
+    "printer": {
+      "lemma": "printer",
+      "pos": "noun",
+      "definition": "a person whose trade is printing books",
+      "synonyms": [
+        "typographer",
+        "pressman",
+        "publisher"
+      ],
+      "de": "der Drucker"
+    },
+    "spotted": {
+      "lemma": "spot",
+      "pos": "verb",
+      "definition": "noticed",
+      "synonyms": [
+        "noticed",
+        "detected",
+        "saw"
+      ],
+      "de": "bemerkte, entdeckte"
+    },
+    "error": {
+      "lemma": "error",
+      "pos": "noun",
+      "definition": "a mistake",
+      "synonyms": [
+        "mistake",
+        "misprint",
+        "slip"
+      ],
+      "de": "der Fehler"
+    },
+    "partway": {
+      "lemma": "partway",
+      "pos": "adverb",
+      "definition": "some of the way, before the end",
+      "synonyms": [
+        "midway",
+        "halfway",
+        "part of the way"
+      ],
+      "de": "mittendrin, teilweise"
+    },
+    "run": {
+      "lemma": "run",
+      "pos": "noun",
+      "definition": "the number of copies printed at one time",
+      "synonyms": [
+        "print run",
+        "impression",
+        "batch"
+      ],
+      "de": "die Auflage, der Druckgang"
+    },
+    "seldom": {
+      "lemma": "seldom",
+      "pos": "adverb",
+      "definition": "rarely, not often",
+      "synonyms": [
+        "rarely",
+        "infrequently",
+        "hardly ever"
+      ],
+      "de": "selten"
+    },
+    "threw": {
+      "lemma": "throw",
+      "pos": "verb",
+      "definition": "in \"threw away\": got rid of",
+      "synonyms": [
+        "discarded",
+        "tossed",
+        "scrapped"
+      ],
+      "de": "warf (weg)"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "definition": "in \"threw away\": so as to be got rid of",
+      "synonyms": [
+        "off",
+        "aside",
+        "out"
+      ],
+      "de": "weg"
+    },
+    "sheets": {
+      "lemma": "sheet",
+      "pos": "noun",
+      "definition": "large single pieces of printed paper, later folded into pages",
+      "synonyms": [
+        "leaves",
+        "pages",
+        "folios"
+      ],
+      "de": "der Bogen"
+    },
+    "pulled": {
+      "lemma": "pull",
+      "pos": "verb",
+      "definition": "printed by pulling the bar of a hand press",
+      "synonyms": [
+        "printed",
+        "impressed",
+        "run off"
+      ],
+      "de": "abgezogen, gedruckt"
+    },
+    "press": {
+      "lemma": "press",
+      "pos": "noun",
+      "definition": "the machine that presses inked type onto paper",
+      "synonyms": [
+        "printing press",
+        "machine",
+        "apparatus"
+      ],
+      "de": "die Druckpresse"
+    },
+    "halted": {
+      "lemma": "halt",
+      "pos": "verb",
+      "definition": "stopped",
+      "synonyms": [
+        "stopped",
+        "paused",
+        "arrested"
+      ],
+      "de": "angehalten"
+    },
+    "type": {
+      "lemma": "type",
+      "pos": "noun",
+      "definition": "the small metal blocks with raised letters used in printing",
+      "synonyms": [
+        "letters",
+        "characters",
+        "font"
+      ],
+      "de": "die Lettern, die Drucktypen"
+    },
+    "corrected": {
+      "lemma": "correct",
+      "pos": "verb",
+      "definition": "changed to remove a mistake",
+      "synonyms": [
+        "fixed",
+        "amended",
+        "emended"
+      ],
+      "de": "korrigiert"
+    },
+    "earlier": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "made before the others",
+      "synonyms": [
+        "previous",
+        "prior",
+        "former"
+      ],
+      "de": "früher"
+    },
+    "bound": {
+      "lemma": "bind",
+      "pos": "verb",
+      "definition": "sewn together with others into a book",
+      "synonyms": [
+        "stitched",
+        "assembled",
+        "fastened"
+      ],
+      "de": "gebunden"
+    },
+    "alongside": {
+      "lemma": "alongside",
+      "pos": "preposition",
+      "definition": "together with",
+      "synonyms": [
+        "beside",
+        "next to",
+        "together with"
+      ],
+      "de": "neben, zusammen mit"
+    },
+    "later": {
+      "lemma": "late",
+      "pos": "adjective",
+      "definition": "made after the others",
+      "synonyms": [
+        "subsequent",
+        "following",
+        "succeeding"
+      ],
+      "de": "später"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used instead of repeating a noun (here, sheets)",
+      "synonyms": [
+        "items",
+        "examples",
+        "those"
+      ],
+      "de": "die (anderen)"
+    },
+    "hence": {
+      "lemma": "hence",
+      "pos": "adverb",
+      "definition": "for this reason",
+      "synonyms": [
+        "therefore",
+        "consequently",
+        "thus"
+      ],
+      "de": "daher, folglich"
+    },
+    "copies": {
+      "lemma": "copy",
+      "pos": "noun",
+      "definition": "single printed examples of a book",
+      "synonyms": [
+        "exemplars",
+        "specimens",
+        "volumes"
+      ],
+      "de": "das Exemplar"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "definition": "only one",
+      "synonyms": [
+        "one",
+        "sole",
+        "individual"
+      ],
+      "de": "einzig, einzeln"
+    },
+    "edition": {
+      "lemma": "edition",
+      "pos": "noun",
+      "definition": "all the copies of a book printed from one setting of type",
+      "synonyms": [
+        "printing",
+        "impression",
+        "issue"
+      ],
+      "de": "die Ausgabe, die Auflage"
+    },
+    "quarto": {
+      "lemma": "quarto",
+      "pos": "noun",
+      "definition": "a book whose printed sheets were folded twice, making four leaves; a common size for plays and poems",
+      "synonyms": [
+        "small book",
+        "volume",
+        "booklet"
+      ],
+      "de": "das Quartformat, der Quartband"
+    },
+    "verse": {
+      "lemma": "verse",
+      "pos": "noun",
+      "definition": "poetry",
+      "synonyms": [
+        "poetry",
+        "poems",
+        "rhyme"
+      ],
+      "de": "die Dichtung, die Verse"
+    },
+    "alike": {
+      "lemma": "alike",
+      "pos": "adjective",
+      "definition": "the same as each other",
+      "synonyms": [
+        "identical",
+        "similar",
+        "uniform"
+      ],
+      "de": "gleich"
+    },
+    "bibliographer": {
+      "lemma": "bibliographer",
+      "pos": "noun",
+      "definition": "a scholar who studies books as physical objects and how they were made",
+      "synonyms": [
+        "book historian",
+        "textual scholar",
+        "book scholar"
+      ],
+      "de": "der Bibliograf, die Bibliografin"
+    },
+    "ines": {
+      "lemma": "Ines Varga",
+      "pos": "proper noun",
+      "definition": "first name of the invented bibliographer Ines Varga",
+      "synonyms": [],
+      "de": "Ines (Vorname)"
+    },
+    "varga": {
+      "lemma": "Varga",
+      "pos": "proper noun",
+      "definition": "Ines Varga, an invented bibliographer",
+      "synonyms": [],
+      "de": "Varga (Nachname)"
+    },
+    "makes": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "causes to be",
+      "synonyms": [
+        "renders",
+        "turns",
+        "causes to be"
+      ],
+      "de": "macht"
+    },
+    "surviving": {
+      "lemma": "surviving",
+      "pos": "adjective",
+      "definition": "still existing today",
+      "synonyms": [
+        "extant",
+        "remaining",
+        "existing"
+      ],
+      "de": "erhalten, überliefert"
+    },
+    "copy": {
+      "lemma": "copy",
+      "pos": "noun",
+      "definition": "a single printed example of a book",
+      "synonyms": [
+        "exemplar",
+        "specimen",
+        "volume"
+      ],
+      "de": "das Exemplar"
+    },
+    "right": {
+      "lemma": "right",
+      "pos": "noun",
+      "definition": "in \"in its own right\": by its own qualities, independently",
+      "synonyms": [
+        "standing",
+        "claim",
+        "merit"
+      ],
+      "de": "(aus eigenem) Recht"
+    },
+    "examined": {
+      "lemma": "examine",
+      "pos": "verb",
+      "definition": "looked at closely",
+      "synonyms": [
+        "inspected",
+        "studied",
+        "scrutinized"
+      ],
+      "de": "untersuchte"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a number of",
+        "various",
+        "some"
+      ],
+      "de": "mehrere"
+    },
+    "uncorrected": {
+      "lemma": "uncorrected",
+      "pos": "adjective",
+      "definition": "left without the corrections made later",
+      "synonyms": [
+        "unrevised",
+        "unamended",
+        "original"
+      ],
+      "de": "unkorrigiert"
+    },
+    "readings": {
+      "lemma": "reading",
+      "pos": "noun",
+      "definition": "versions of a word or line as they appear in a particular copy",
+      "synonyms": [
+        "versions",
+        "wordings",
+        "variants"
+      ],
+      "de": "die Lesart"
+    },
+    "agree": {
+      "lemma": "agree",
+      "pos": "verb",
+      "definition": "match, are the same as",
+      "synonyms": [
+        "match",
+        "correspond",
+        "tally"
+      ],
+      "de": "übereinstimmen"
+    },
+    "author": {
+      "lemma": "author",
+      "pos": "noun",
+      "definition": "the writer of a book",
+      "synonyms": [
+        "writer",
+        "poet",
+        "creator"
+      ],
+      "de": "der Autor, die Autorin"
+    },
+    "draft": {
+      "lemma": "draft",
+      "pos": "noun",
+      "definition": "an early written version of a work",
+      "synonyms": [
+        "manuscript",
+        "version",
+        "sketch"
+      ],
+      "de": "der Entwurf"
+    },
+    "shop": {
+      "lemma": "shop",
+      "pos": "noun",
+      "definition": "the printer's workshop",
+      "synonyms": [
+        "workshop",
+        "printing house",
+        "works"
+      ],
+      "de": "die Werkstatt, die Druckerei"
+    },
+    "corrector": {
+      "lemma": "corrector",
+      "pos": "noun",
+      "definition": "the worker in a print shop who checked proofs for mistakes",
+      "synonyms": [
+        "proofreader",
+        "reader",
+        "checker"
+      ],
+      "de": "der Korrektor"
+    },
+    "trusted": {
+      "lemma": "trust",
+      "pos": "verb",
+      "definition": "relied on",
+      "synonyms": [
+        "relied on",
+        "depended on",
+        "believed"
+      ],
+      "de": "vertraute"
+    },
+    "ear": {
+      "lemma": "ear",
+      "pos": "noun",
+      "definition": "a sense of how language should sound",
+      "synonyms": [
+        "feel",
+        "instinct",
+        "sense"
+      ],
+      "de": "das Gehör, das Sprachgefühl"
+    },
+    "manuscript": {
+      "lemma": "manuscript",
+      "pos": "noun",
+      "definition": "the handwritten text the printer was setting from",
+      "synonyms": [
+        "handwritten copy",
+        "original",
+        "autograph"
+      ],
+      "de": "das Manuskript"
+    },
+    "rarity": {
+      "lemma": "rarity",
+      "pos": "noun",
+      "definition": "something unusual and hard to find",
+      "synonyms": [
+        "curio",
+        "scarcity",
+        "rare item"
+      ],
+      "de": "die Rarität"
+    },
+    "curiosity": {
+      "lemma": "curiosity",
+      "pos": "noun",
+      "definition": "a strange or unusual object, interesting mainly because it is odd",
+      "synonyms": [
+        "oddity",
+        "novelty",
+        "curio"
+      ],
+      "de": "die Kuriosität"
+    },
+    "witness": {
+      "lemma": "witness",
+      "pos": "noun",
+      "definition": "a copy or document that gives evidence of what a text said",
+      "synonyms": [
+        "testimony",
+        "evidence",
+        "attestation"
+      ],
+      "de": "der Textzeuge, das Zeugnis"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "fills in the missing part so that it is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigt"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "genau, präzise"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language",
+      "synonyms": [
+        "term",
+        "expression",
+        "vocable"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words that belong together",
+      "synonyms": [
+        "expression",
+        "wording",
+        "locution"
+      ],
+      "de": "der Ausdruck, die Wendung"
+    }
+  }
+}

@@ -1,0 +1,1143 @@
+{
+  "id": "q-downtown-activity-spaces",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "blocks": [
+    {
+      "text": "Studies of urban segregation have traditionally measured how unevenly groups are distributed across residential neighborhoods, on the assumption that where people live largely determines whom they encounter. Location data from mobile phones now let researchers trace activity spaces—the full set of places a person visits in a day—and several such studies have found that workplaces and shopping districts draw residents of segregated neighborhoods into shared areas, making daytime exposure far more mixed than residential maps suggest. [[Analyzing phone data from Chicago, sociologist Teodora Vasquez-Lind found that visitors from different neighborhoods who entered the same downtown district tended to cluster in different blocks and establishments within it.]] Measures computed for whole districts, she notes, would score these visitors as mixing."
+    }
+  ],
+  "question": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+  "choices": {
+    "A": "It suggests that activity-space data, though more detailed than residential maps, cannot show where within a district people actually go.",
+    "B": "It presents evidence that the daytime mixing reported in earlier studies may partly reflect the size of the areas over which exposure was calculated.",
+    "C": "By giving an example of a shared downtown destination, it supports the earlier finding that such places bring residents of segregated neighborhoods together.",
+    "D": "Residential measures, it implies, capture whom city dwellers encounter more accurately than the newer activity-space measures do."
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "On its own, the underlined sentence only reports that visitors to the same downtown district clustered in different blocks and establishments. Its function becomes clear from the last sentence: measures \"computed for whole districts\" would \"score these visitors as mixing.\" Put together, the two sentences suggest that the mixing found by the earlier phone studies (shared \"shopping districts\") may come partly from measuring exposure over areas too large to show that groups stay apart inside them. That is B.",
+  "why": {
+    "A": "The strongest trap: it sounds like a careful limitation of the new method. But Vasquez-Lind's finding comes from phone data, which did show the blocks and establishments people entered; the problem the text names is the scale of the measures (\"whole districts\"), not the data.",
+    "C": "Half right: the visitors did enter the same downtown district, which the earlier studies would count as shared. But they clustered apart within it, so the sentence questions that finding rather than supporting it.",
+    "D": "Not established. The sentence uses activity-space data itself; it questions how such data are summarized, not whether residential measures are better, and the text never compares the two on accuracy."
+  },
+  "glossary": {
+    "studies": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a piece of research into a subject",
+      "synonyms": [
+        "research",
+        "investigation",
+        "analysis"
+      ],
+      "de": "die Studie, die Untersuchung"
+    },
+    "urban": {
+      "lemma": "urban",
+      "pos": "adjective",
+      "definition": "living in or connected with towns and cities",
+      "synonyms": [
+        "city",
+        "town",
+        "metropolitan"
+      ],
+      "de": "städtisch"
+    },
+    "segregation": {
+      "lemma": "segregation",
+      "pos": "noun",
+      "definition": "the separation of social groups, especially in where they live",
+      "synonyms": [
+        "separation",
+        "division",
+        "isolation"
+      ],
+      "de": "die Segregation, die Trennung"
+    },
+    "traditionally": {
+      "lemma": "traditionally",
+      "pos": "adverb",
+      "definition": "in the usual way that has existed for a long time",
+      "synonyms": [
+        "customarily",
+        "conventionally",
+        "usually"
+      ],
+      "de": "traditionell, herkömmlicherweise"
+    },
+    "measured": {
+      "lemma": "measure",
+      "pos": "verb",
+      "definition": "to find the exact size or amount of something",
+      "synonyms": [
+        "calculated",
+        "quantified",
+        "assessed"
+      ],
+      "de": "messen"
+    },
+    "unevenly": {
+      "lemma": "unevenly",
+      "pos": "adverb",
+      "definition": "not in equal amounts everywhere",
+      "synonyms": [
+        "unequally",
+        "irregularly",
+        "disproportionately"
+      ],
+      "de": "ungleichmäßig"
+    },
+    "groups": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a set of people who share a race, class or origin",
+      "synonyms": [
+        "communities",
+        "populations",
+        "categories"
+      ],
+      "de": "die Gruppe"
+    },
+    "distributed": {
+      "lemma": "distribute",
+      "pos": "verb",
+      "definition": "to spread over an area",
+      "synonyms": [
+        "spread",
+        "dispersed",
+        "allocated"
+      ],
+      "de": "verteilen"
+    },
+    "residential": {
+      "lemma": "residential",
+      "pos": "adjective",
+      "definition": "relating to where people live",
+      "synonyms": [
+        "housing",
+        "home",
+        "domestic"
+      ],
+      "de": "Wohn-"
+    },
+    "neighborhoods": {
+      "lemma": "neighborhood",
+      "pos": "noun",
+      "definition": "an area of a town where people live",
+      "synonyms": [
+        "district",
+        "area",
+        "quarter"
+      ],
+      "de": "das Viertel, die Nachbarschaft"
+    },
+    "assumption": {
+      "lemma": "assumption",
+      "pos": "noun",
+      "definition": "something believed to be true without proof",
+      "synonyms": [
+        "belief",
+        "premise",
+        "supposition"
+      ],
+      "de": "die Annahme"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "definition": "human beings; persons",
+      "synonyms": [
+        "persons",
+        "individuals",
+        "humans"
+      ],
+      "de": "die Leute, die Menschen"
+    },
+    "live": {
+      "lemma": "live",
+      "pos": "verb",
+      "definition": "to have one's home in a place",
+      "synonyms": [
+        "reside",
+        "dwell",
+        "stay"
+      ],
+      "de": "wohnen"
+    },
+    "largely": {
+      "lemma": "largely",
+      "pos": "adverb",
+      "definition": "mostly; to a great extent",
+      "synonyms": [
+        "mostly",
+        "mainly",
+        "chiefly"
+      ],
+      "de": "weitgehend"
+    },
+    "determines": {
+      "lemma": "determine",
+      "pos": "verb",
+      "definition": "to control or decide the result of something",
+      "synonyms": [
+        "control",
+        "decide",
+        "govern"
+      ],
+      "de": "bestimmen"
+    },
+    "encounter": {
+      "lemma": "encounter",
+      "pos": "verb",
+      "definition": "to meet, often by chance",
+      "synonyms": [
+        "meet",
+        "come across",
+        "run into"
+      ],
+      "de": "begegnen, treffen"
+    },
+    "location": {
+      "lemma": "location",
+      "pos": "noun",
+      "definition": "the place where someone is",
+      "synonyms": [
+        "position",
+        "whereabouts",
+        "place"
+      ],
+      "de": "der Standort"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and numbers collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ],
+      "de": "die Daten"
+    },
+    "mobile": {
+      "lemma": "mobile",
+      "pos": "adjective",
+      "definition": "able to be carried about (\"mobile phone\" = cell phone)",
+      "synonyms": [
+        "portable",
+        "cellular",
+        "handheld"
+      ],
+      "de": "mobil (\"Handy\")"
+    },
+    "phones": {
+      "lemma": "phone",
+      "pos": "noun",
+      "definition": "a telephone, especially a mobile one",
+      "synonyms": [
+        "telephones",
+        "cell phones",
+        "handsets"
+      ],
+      "de": "das Telefon, das Handy"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "definition": "to allow something to happen",
+      "synonyms": [
+        "allow",
+        "enable",
+        "permit"
+      ],
+      "de": "lassen, ermöglichen"
+    },
+    "researchers": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies something carefully to find out new facts",
+      "synonyms": [
+        "scientist",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Forscher, die Forscherin"
+    },
+    "trace": {
+      "lemma": "trace",
+      "pos": "verb",
+      "definition": "to follow the path of something",
+      "synonyms": [
+        "track",
+        "follow",
+        "map"
+      ],
+      "de": "verfolgen, nachzeichnen"
+    },
+    "activity": {
+      "lemma": "activity",
+      "pos": "noun",
+      "definition": "things a person does in daily life (\"activity space\")",
+      "synonyms": [
+        "action",
+        "doing",
+        "pursuit"
+      ],
+      "de": "die Aktivität"
+    },
+    "spaces": {
+      "lemma": "space",
+      "pos": "noun",
+      "definition": "an area within which something happens",
+      "synonyms": [
+        "areas",
+        "zones",
+        "ranges"
+      ],
+      "de": "der Raum"
+    },
+    "full": {
+      "lemma": "full",
+      "pos": "adjective",
+      "definition": "complete; whole",
+      "synonyms": [
+        "complete",
+        "entire",
+        "whole"
+      ],
+      "de": "ganz, voll"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "noun",
+      "definition": "a group of things that belong together",
+      "synonyms": [
+        "collection",
+        "group",
+        "array"
+      ],
+      "de": "die Menge, die Gesamtheit"
+    },
+    "places": {
+      "lemma": "place",
+      "pos": "noun",
+      "definition": "a particular area or spot",
+      "synonyms": [
+        "location",
+        "spot",
+        "site"
+      ],
+      "de": "der Ort, die Stelle"
+    },
+    "person": {
+      "lemma": "person",
+      "pos": "noun",
+      "definition": "a human being",
+      "synonyms": [
+        "individual",
+        "human",
+        "someone"
+      ],
+      "de": "die Person, der Mensch"
+    },
+    "visits": {
+      "lemma": "visit",
+      "pos": "noun",
+      "definition": "an occasion of going to a place",
+      "synonyms": [
+        "calls",
+        "trips",
+        "approaches"
+      ],
+      "de": "der Besuch"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period of 24 hours",
+      "synonyms": [
+        "24 hours",
+        "date"
+      ],
+      "de": "der Tag"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "adjective",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "some",
+        "a few",
+        "various"
+      ],
+      "de": "mehrere"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover by research",
+      "synonyms": [
+        "discovered",
+        "observed",
+        "detected"
+      ],
+      "de": "finden, feststellen"
+    },
+    "workplaces": {
+      "lemma": "workplace",
+      "pos": "noun",
+      "definition": "a place where people work",
+      "synonyms": [
+        "offices",
+        "worksites",
+        "jobs"
+      ],
+      "de": "der Arbeitsplatz, die Arbeitsstätte"
+    },
+    "shopping": {
+      "lemma": "shopping",
+      "pos": "noun",
+      "definition": "buying things in shops",
+      "synonyms": [
+        "buying",
+        "purchasing",
+        "retail"
+      ],
+      "de": "das Einkaufen"
+    },
+    "districts": {
+      "lemma": "district",
+      "pos": "noun",
+      "definition": "an area of a city with a particular character or use",
+      "synonyms": [
+        "quarters",
+        "areas",
+        "zones"
+      ],
+      "de": "das Viertel, der Bezirk"
+    },
+    "draw": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "to attract or bring people to a place",
+      "synonyms": [
+        "attract",
+        "pull",
+        "bring"
+      ],
+      "de": "anziehen, locken"
+    },
+    "residents": {
+      "de": "der Bewohner, die Einwohnerin",
+      "definition": "a person who lives in a particular place",
+      "lemma": "resident",
+      "pos": "noun",
+      "synonyms": [
+        "inhabitant",
+        "local",
+        "dweller"
+      ]
+    },
+    "segregated": {
+      "lemma": "segregated",
+      "pos": "adjective",
+      "definition": "kept apart from other groups",
+      "synonyms": [
+        "separated",
+        "divided",
+        "isolated"
+      ],
+      "de": "segregiert, getrennt"
+    },
+    "shared": {
+      "lemma": "shared",
+      "pos": "adjective",
+      "definition": "used by two or more together",
+      "synonyms": [
+        "common",
+        "joint",
+        "communal"
+      ],
+      "de": "gemeinsam"
+    },
+    "areas": {
+      "lemma": "area",
+      "pos": "noun",
+      "definition": "a part of a city or region",
+      "synonyms": [
+        "zones",
+        "places",
+        "spaces"
+      ],
+      "de": "das Gebiet, der Bereich"
+    },
+    "making": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or create something",
+      "synonyms": [
+        "produce",
+        "create",
+        "shoot"
+      ],
+      "de": "machen, drehen"
+    },
+    "daytime": {
+      "lemma": "daytime",
+      "pos": "noun",
+      "definition": "the hours of the day when it is light",
+      "synonyms": [
+        "day",
+        "daylight hours"
+      ],
+      "de": "der Tag, tagsüber"
+    },
+    "exposure": {
+      "lemma": "exposure",
+      "pos": "noun",
+      "definition": "contact with people of other groups",
+      "synonyms": [
+        "contact",
+        "mixing",
+        "interaction"
+      ],
+      "de": "der Kontakt"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "much; by a large amount",
+      "synonyms": [
+        "much",
+        "considerably",
+        "greatly"
+      ],
+      "de": "weit, viel"
+    },
+    "mixed": {
+      "lemma": "mixed",
+      "pos": "adjective",
+      "definition": "made up of different kinds of people",
+      "synonyms": [
+        "diverse",
+        "integrated",
+        "varied"
+      ],
+      "de": "gemischt"
+    },
+    "maps": {
+      "lemma": "map",
+      "pos": "noun",
+      "definition": "drawings of an area showing its features",
+      "synonyms": [
+        "charts",
+        "plans"
+      ],
+      "de": "die Karte"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to indicate or give an impression",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "show"
+      ],
+      "de": "nahelegen, andeuten"
+    },
+    "analyzing": {
+      "lemma": "analyze",
+      "pos": "verb",
+      "definition": "to examine something in detail",
+      "synonyms": [
+        "examine",
+        "study",
+        "evaluate"
+      ],
+      "de": "analysieren"
+    },
+    "phone": {
+      "lemma": "phone",
+      "pos": "noun",
+      "definition": "a telephone, especially a mobile one",
+      "synonyms": [
+        "telephone",
+        "mobile",
+        "cell phone"
+      ],
+      "de": "das Telefon, das Handy"
+    },
+    "chicago": {
+      "lemma": "Chicago",
+      "pos": "proper noun",
+      "definition": "a large city in the U.S. state of Illinois",
+      "synonyms": [],
+      "de": "Chicago"
+    },
+    "sociologist": {
+      "lemma": "sociologist",
+      "pos": "noun",
+      "definition": "an expert who studies human society and social groups",
+      "synonyms": [
+        "social scientist",
+        "social researcher"
+      ],
+      "de": "der Soziologe, die Soziologin"
+    },
+    "teodora": {
+      "lemma": "Teodora Vasquez-Lind",
+      "pos": "proper noun",
+      "definition": "first name of Teodora Vasquez-Lind, a sociologist in the text",
+      "synonyms": [],
+      "de": "Teodora (Vorname)"
+    },
+    "vasquez-lind": {
+      "lemma": "Vasquez-Lind",
+      "pos": "proper noun",
+      "definition": "family name of the sociologist in the text",
+      "synonyms": [],
+      "de": "Vasquez-Lind (Nachname)"
+    },
+    "visitors": {
+      "lemma": "visitor",
+      "pos": "noun",
+      "definition": "a person who comes to see a place",
+      "synonyms": [
+        "tourists",
+        "sightseers",
+        "travelers"
+      ],
+      "de": "der Besucher"
+    },
+    "different": {
+      "lemma": "different",
+      "pos": "adjective",
+      "definition": "not the same as another",
+      "synonyms": [
+        "distinct",
+        "various",
+        "separate"
+      ],
+      "de": "verschieden, unterschiedlich"
+    },
+    "entered": {
+      "lemma": "enter",
+      "pos": "verb",
+      "definition": "to go into a place",
+      "synonyms": [
+        "went into",
+        "came into",
+        "visited"
+      ],
+      "de": "betreten"
+    },
+    "downtown": {
+      "lemma": "downtown",
+      "pos": "adjective",
+      "definition": "in the central business area of a city",
+      "synonyms": [
+        "central",
+        "city-center",
+        "midtown"
+      ],
+      "de": "Innenstadt-"
+    },
+    "district": {
+      "lemma": "district",
+      "pos": "noun",
+      "definition": "an area of a city with a particular character or use",
+      "synonyms": [
+        "quarter",
+        "area",
+        "zone"
+      ],
+      "de": "das Viertel, der Bezirk"
+    },
+    "tended": {
+      "lemma": "tend",
+      "pos": "verb",
+      "definition": "to usually do something",
+      "synonyms": [
+        "inclined",
+        "were apt",
+        "were likely"
+      ],
+      "de": "dazu neigen"
+    },
+    "cluster": {
+      "lemma": "cluster",
+      "pos": "verb",
+      "definition": "to gather close together in a group",
+      "synonyms": [
+        "gather",
+        "bunch",
+        "concentrate"
+      ],
+      "de": "sich häufen, sich ballen"
+    },
+    "blocks": {
+      "lemma": "block",
+      "pos": "noun",
+      "definition": "a group of buildings with streets on all sides",
+      "synonyms": [
+        "city block",
+        "square",
+        "quarter"
+      ],
+      "de": "der Häuserblock"
+    },
+    "establishments": {
+      "lemma": "establishment",
+      "pos": "noun",
+      "definition": "a business such as a shop, restaurant or office",
+      "synonyms": [
+        "businesses",
+        "premises",
+        "venues"
+      ],
+      "de": "der Betrieb, das Lokal"
+    },
+    "measures": {
+      "lemma": "measure",
+      "pos": "noun",
+      "definition": "a way of calculating an amount or degree",
+      "synonyms": [
+        "indices",
+        "metrics",
+        "gauges"
+      ],
+      "de": "das Maß"
+    },
+    "computed": {
+      "lemma": "compute",
+      "pos": "verb",
+      "definition": "to calculate",
+      "synonyms": [
+        "calculated",
+        "worked out",
+        "figured"
+      ],
+      "de": "berechnen"
+    },
+    "whole": {
+      "lemma": "whole",
+      "pos": "adjective",
+      "definition": "entire; complete",
+      "synonyms": [
+        "entire",
+        "complete",
+        "full"
+      ],
+      "de": "ganz"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to mention or point out",
+      "synonyms": [
+        "observes",
+        "remarks",
+        "points out"
+      ],
+      "de": "bemerken, anmerken"
+    },
+    "score": {
+      "lemma": "score",
+      "pos": "verb",
+      "definition": "to rate or count in a certain way",
+      "synonyms": [
+        "rate",
+        "count",
+        "classify"
+      ],
+      "de": "bewerten, einstufen"
+    },
+    "mixing": {
+      "lemma": "mix",
+      "pos": "verb",
+      "definition": "to meet and spend time with other people",
+      "synonyms": [
+        "mingling",
+        "socializing",
+        "integrating"
+      ],
+      "de": "sich mischen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "describes": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "depict",
+        "characterize"
+      ],
+      "de": "beschreiben"
+    },
+    "function": {
+      "lemma": "function",
+      "pos": "noun",
+      "definition": "the purpose or role something has",
+      "synonyms": [
+        "role",
+        "purpose",
+        "job"
+      ],
+      "de": "die Funktion"
+    },
+    "underlined": {
+      "lemma": "underlined",
+      "pos": "adjective",
+      "definition": "with a line drawn under it",
+      "synonyms": [
+        "underscored",
+        "marked",
+        "highlighted"
+      ],
+      "de": "unterstrichen"
+    },
+    "sentence": {
+      "lemma": "sentence",
+      "pos": "noun",
+      "definition": "a group of words that expresses a complete thought",
+      "synonyms": [
+        "statement",
+        "clause",
+        "line"
+      ],
+      "de": "der Satz"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "suggests": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to put forward an idea cautiously",
+      "synonyms": [
+        "proposes",
+        "implies",
+        "hints"
+      ],
+      "de": "andeuten, vorschlagen"
+    },
+    "activity-space": {
+      "lemma": "activity space",
+      "pos": "noun",
+      "definition": "the full set of places a person visits in a day (used as an adjective here)",
+      "synonyms": [
+        "mobility",
+        "movement-based"
+      ],
+      "de": "Aktionsraum-"
+    },
+    "detailed": {
+      "lemma": "detailed",
+      "pos": "adjective",
+      "definition": "including many small facts or parts",
+      "synonyms": [
+        "thorough",
+        "precise",
+        "full"
+      ],
+      "de": "detailliert, ausführlich"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to make clear; to reveal",
+      "synonyms": [
+        "reveal",
+        "indicate",
+        "display"
+      ],
+      "de": "zeigen"
+    },
+    "actually": {
+      "lemma": "actually",
+      "pos": "adverb",
+      "definition": "in fact, really (not just possibly)",
+      "synonyms": [
+        "really",
+        "in fact",
+        "truly"
+      ],
+      "de": "tatsächlich, wirklich"
+    },
+    "go": {
+      "lemma": "go",
+      "pos": "verb",
+      "definition": "to move or travel somewhere",
+      "synonyms": [
+        "travel",
+        "move",
+        "head"
+      ],
+      "de": "gehen"
+    },
+    "presents": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to show or offer something for others to consider",
+      "synonyms": [
+        "offer",
+        "put forward",
+        "introduce"
+      ],
+      "de": "präsentieren, vorstellen"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show whether something is true",
+      "synonyms": [
+        "proof",
+        "support",
+        "data"
+      ],
+      "de": "der Beweis, die Belege"
+    },
+    "reported": {
+      "lemma": "report",
+      "pos": "verb",
+      "definition": "to state a result in published research",
+      "synonyms": [
+        "described",
+        "stated",
+        "documented"
+      ],
+      "de": "berichten"
+    },
+    "earlier": {
+      "lemma": "earlier",
+      "pos": "adjective",
+      "definition": "happening before something else",
+      "synonyms": [
+        "previous",
+        "prior",
+        "former"
+      ],
+      "de": "früher"
+    },
+    "partly": {
+      "lemma": "partly",
+      "pos": "adverb",
+      "definition": "to some extent, not completely",
+      "synonyms": [
+        "partially",
+        "in part",
+        "somewhat"
+      ],
+      "de": "teilweise"
+    },
+    "reflect": {
+      "lemma": "reflect",
+      "pos": "verb",
+      "definition": "to show or be the result of something",
+      "synonyms": [
+        "indicate",
+        "reveal",
+        "stem from"
+      ],
+      "de": "widerspiegeln"
+    },
+    "size": {
+      "lemma": "size",
+      "pos": "noun",
+      "definition": "how big something is",
+      "synonyms": [
+        "area",
+        "dimensions",
+        "extent"
+      ],
+      "de": "die Größe"
+    },
+    "calculated": {
+      "lemma": "calculate",
+      "pos": "verb",
+      "definition": "to work out a number using mathematics",
+      "synonyms": [
+        "computed",
+        "worked out",
+        "figured"
+      ],
+      "de": "berechnen"
+    },
+    "giving": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to provide someone with something",
+      "synonyms": [
+        "providing",
+        "offering",
+        "granting"
+      ],
+      "de": "geben, verschaffen"
+    },
+    "example": {
+      "lemma": "example",
+      "pos": "noun",
+      "definition": "one case that shows what a group is like (\"for example\" = as one case)",
+      "synonyms": [
+        "instance",
+        "case",
+        "illustration"
+      ],
+      "de": "das Beispiel (\"zum Beispiel\")"
+    },
+    "destination": {
+      "lemma": "destination",
+      "pos": "noun",
+      "definition": "the place someone is travelling to",
+      "synonyms": [
+        "goal",
+        "end point",
+        "journey's end"
+      ],
+      "de": "das Ziel, der Zielort"
+    },
+    "supports": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to give evidence that helps show something is true",
+      "synonyms": [
+        "back up",
+        "confirm",
+        "bolster"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "discovery",
+        "result",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "bring": {
+      "lemma": "bring",
+      "pos": "verb",
+      "definition": "to cause people to come to a place",
+      "synonyms": [
+        "draw",
+        "lead",
+        "attract"
+      ],
+      "de": "bringen"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "definition": "into one group or place",
+      "synonyms": [
+        "jointly",
+        "into contact",
+        "side by side"
+      ],
+      "de": "zusammen"
+    },
+    "implies": {
+      "lemma": "imply",
+      "pos": "verb",
+      "definition": "to suggest something without stating it directly",
+      "synonyms": [
+        "suggest",
+        "indicate",
+        "point to"
+      ],
+      "de": "implizieren, nahelegen"
+    },
+    "capture": {
+      "lemma": "capture",
+      "pos": "verb",
+      "definition": "to record or represent something accurately",
+      "synonyms": [
+        "record",
+        "reflect",
+        "represent"
+      ],
+      "de": "erfassen"
+    },
+    "city": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large town",
+      "synonyms": [
+        "town",
+        "metropolis",
+        "municipality"
+      ],
+      "de": "die Stadt"
+    },
+    "dwellers": {
+      "lemma": "dweller",
+      "pos": "noun",
+      "definition": "a person who lives in a particular place",
+      "synonyms": [
+        "residents",
+        "inhabitants",
+        "occupants"
+      ],
+      "de": "der Bewohner"
+    },
+    "accurately": {
+      "lemma": "accurately",
+      "pos": "adverb",
+      "definition": "correctly and exactly",
+      "synonyms": [
+        "precisely",
+        "correctly",
+        "exactly"
+      ],
+      "de": "genau, korrekt"
+    },
+    "newer": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "recently developed (newer = more recent)",
+      "synonyms": [
+        "more recent",
+        "later",
+        "modern"
+      ],
+      "de": "neu (neuer)"
+    }
+  }
+}

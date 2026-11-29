@@ -1,0 +1,416 @@
+{
+  "id": "q-mercury-superconductor",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "Heike Kamerlingh Onnes's 1911 discovery of superconductivity drew on three advances made in his laboratory in Leiden: a method for liquefying helium, first achieved there in 1908; a way of purifying mercury through repeated distillation, which removed impurities that might have masked the ______ sensitive instruments for measuring electrical resistance only a few degrees above absolute zero."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "effect, and",
+    "B": "effect; and",
+    "C": "effect: and",
+    "D": "effect and"
+  },
+  "answer": "B",
+  "explanation": "The list after the colon has three items, and the items contain commas of their own (\"a method for liquefying helium, first achieved...\"). In such a list, semicolons separate the items, as one already does after \"1908.\" The last item must be set off the same way: \"effect; and sensitive instruments.\"",
+  "why": {
+    "A": "Inconsistent. The items are separated by semicolons because they contain commas; switching to a comma before the last item makes it look like part of the mercury item.",
+    "C": "A colon cannot separate items in a list; the sentence already uses a colon to introduce the list.",
+    "D": "No punctuation at all, so \"sensitive instruments\" reads as something the impurities might have masked."
+  },
+  "glossary": {
+    "heike": {
+      "lemma": "Heike",
+      "pos": "proper noun",
+      "definition": "first name of Heike Kamerlingh Onnes (1853–1926), a Dutch physicist",
+      "synonyms": [],
+      "de": "Vorname eines niederländischen Physikers"
+    },
+    "kamerlingh": {
+      "lemma": "Kamerlingh",
+      "pos": "proper noun",
+      "definition": "part of the surname of Heike Kamerlingh Onnes, a Dutch physicist",
+      "synonyms": [],
+      "de": "Teil des Nachnamens eines niederländischen Physikers"
+    },
+    "onnes": {
+      "lemma": "Onnes",
+      "pos": "proper noun",
+      "definition": "part of the surname of Heike Kamerlingh Onnes, a Dutch physicist",
+      "synonyms": [],
+      "de": "Teil des Nachnamens eines niederländischen Physikers"
+    },
+    "discovery": {
+      "lemma": "discovery",
+      "pos": "noun",
+      "definition": "the act of finding something not known before",
+      "synonyms": [
+        "finding",
+        "detection",
+        "breakthrough"
+      ],
+      "de": "die Entdeckung"
+    },
+    "superconductivity": {
+      "lemma": "superconductivity",
+      "pos": "noun",
+      "definition": "the ability of some materials, when very cold, to carry electric current with no resistance",
+      "synonyms": [
+        "zero resistance",
+        "superconduction"
+      ],
+      "de": "die Supraleitung"
+    },
+    "drew": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "\"draw on\": to make use of",
+      "synonyms": [
+        "use",
+        "rely",
+        "build"
+      ],
+      "de": "zurückgreifen auf"
+    },
+    "advances": {
+      "lemma": "advance",
+      "pos": "noun",
+      "definition": "a step forward in knowledge or technology",
+      "synonyms": [
+        "breakthrough",
+        "development",
+        "progress"
+      ],
+      "de": "der Fortschritt"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to bring something into being",
+      "synonyms": [
+        "create",
+        "produce",
+        "bring about"
+      ],
+      "de": "hervorbringen, schaffen"
+    },
+    "laboratory": {
+      "lemma": "laboratory",
+      "pos": "noun",
+      "definition": "a room or building for scientific experiments",
+      "synonyms": [
+        "lab",
+        "research facility"
+      ],
+      "de": "das Labor"
+    },
+    "leiden": {
+      "lemma": "Leiden",
+      "pos": "proper noun",
+      "definition": "a university city in the Netherlands",
+      "synonyms": [],
+      "de": "Leiden"
+    },
+    "method": {
+      "lemma": "method",
+      "pos": "noun",
+      "definition": "a particular way of doing something",
+      "synonyms": [
+        "way",
+        "approach",
+        "technique"
+      ],
+      "de": "die Methode, das Verfahren"
+    },
+    "liquefying": {
+      "lemma": "liquefy",
+      "pos": "verb",
+      "definition": "to turn a gas or solid into a liquid",
+      "synonyms": [
+        "condense",
+        "melt",
+        "liquidize"
+      ],
+      "de": "verflüssigen"
+    },
+    "helium": {
+      "lemma": "helium",
+      "pos": "noun",
+      "definition": "a very light gas that becomes liquid only at extremely low temperatures",
+      "synonyms": [
+        "He",
+        "noble gas"
+      ],
+      "de": "das Helium"
+    },
+    "achieved": {
+      "lemma": "achieve",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "accomplish",
+        "attain",
+        "manage"
+      ],
+      "de": "erreichen, erzielen"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "a method of doing something",
+      "synonyms": [
+        "method",
+        "means",
+        "technique"
+      ],
+      "de": "die Methode, der Weg"
+    },
+    "purifying": {
+      "lemma": "purify",
+      "pos": "verb",
+      "definition": "to make something pure by removing other substances",
+      "synonyms": [
+        "refine",
+        "clean",
+        "cleanse"
+      ],
+      "de": "reinigen"
+    },
+    "mercury": {
+      "lemma": "mercury",
+      "pos": "noun",
+      "definition": "a silvery metal that is liquid at room temperature",
+      "synonyms": [
+        "quicksilver",
+        "Hg"
+      ],
+      "de": "das Quecksilber"
+    },
+    "repeated": {
+      "lemma": "repeated",
+      "pos": "adjective",
+      "definition": "done or said many times",
+      "synonyms": [
+        "frequent",
+        "recurring",
+        "constant"
+      ],
+      "de": "wiederholt"
+    },
+    "distillation": {
+      "lemma": "distillation",
+      "pos": "noun",
+      "definition": "purifying a liquid by boiling it and collecting the vapor as it cools",
+      "synonyms": [
+        "refining",
+        "purification"
+      ],
+      "de": "die Destillation"
+    },
+    "removed": {
+      "lemma": "remove",
+      "pos": "verb",
+      "definition": "to take something away",
+      "synonyms": [
+        "eliminate",
+        "take out",
+        "clear"
+      ],
+      "de": "entfernen"
+    },
+    "impurities": {
+      "lemma": "impurity",
+      "pos": "noun",
+      "definition": "an unwanted substance mixed into something",
+      "synonyms": [
+        "contaminant",
+        "pollutant",
+        "adulterant"
+      ],
+      "de": "die Verunreinigung"
+    },
+    "masked": {
+      "lemma": "mask",
+      "pos": "verb",
+      "definition": "to hide something so it cannot be noticed",
+      "synonyms": [
+        "hide",
+        "obscure",
+        "conceal"
+      ],
+      "de": "verdecken, überdecken"
+    },
+    "sensitive": {
+      "lemma": "sensitive",
+      "pos": "adjective",
+      "definition": "able to detect very small changes",
+      "synonyms": [
+        "precise",
+        "responsive",
+        "delicate"
+      ],
+      "de": "empfindlich"
+    },
+    "instruments": {
+      "lemma": "instrument",
+      "pos": "noun",
+      "definition": "a tool used for careful scientific work or measuring",
+      "synonyms": [
+        "tool",
+        "device",
+        "apparatus"
+      ],
+      "de": "das Instrument, das Messgerät"
+    },
+    "measuring": {
+      "lemma": "measure",
+      "pos": "verb",
+      "definition": "to find the exact size or amount of something",
+      "synonyms": [
+        "gauge",
+        "determine",
+        "quantify"
+      ],
+      "de": "messen"
+    },
+    "electrical": {
+      "lemma": "electrical",
+      "pos": "adjective",
+      "definition": "relating to electricity",
+      "synonyms": [
+        "electric",
+        "power-related"
+      ],
+      "de": "elektrisch"
+    },
+    "resistance": {
+      "lemma": "resistance",
+      "pos": "noun",
+      "definition": "how strongly a material opposes the flow of electric current",
+      "synonyms": [
+        "impedance",
+        "opposition"
+      ],
+      "de": "der Widerstand"
+    },
+    "degrees": {
+      "lemma": "degree",
+      "pos": "noun",
+      "definition": "a unit for measuring temperature",
+      "synonyms": [
+        "unit",
+        "increment"
+      ],
+      "de": "der Grad"
+    },
+    "absolute": {
+      "lemma": "absolute",
+      "pos": "adjective",
+      "definition": "\"absolute zero\": the lowest possible temperature",
+      "synonyms": [
+        "total",
+        "utter"
+      ],
+      "de": "absolut"
+    },
+    "zero": {
+      "lemma": "zero",
+      "pos": "noun",
+      "definition": "the number 0; nothing at all",
+      "synonyms": [
+        "nothing",
+        "nil",
+        "none"
+      ],
+      "de": "die Null"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick from",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahlmöglichkeit, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "agree",
+        "fit"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "accepted",
+        "correct",
+        "formal"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [
+        "English language"
+      ],
+      "de": "das Englisch"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a change that something causes",
+      "synonyms": [
+        "impact",
+        "influence",
+        "result"
+      ],
+      "de": "die Wirkung, der Effekt"
+    }
+  }
+}

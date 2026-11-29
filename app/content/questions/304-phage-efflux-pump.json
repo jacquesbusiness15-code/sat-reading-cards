@@ -1,0 +1,714 @@
+{
+  "id": "q-phage-efflux-pump",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Much of the antibiotic tolerance of Pseudomonas aeruginosa comes from efflux pumps, protein channels that expel drugs from the cell before they can act. Phage therapy, which treats infections with viruses that kill bacteria, has been hampered by the speed with which bacteria evolve resistance, typically by ceasing to make whatever surface protein a virus uses to attach. Microbiologist Arjun Tessaro has sought to turn that habit against the bacterium. The phage his team uses attaches to OprM, a protein that forms the outer end of one of those pumps. ______ mutants that escape this phage are left with a crippled pump, and in Tessaro's trials they were several times more susceptible to ciprofloxacin than their ancestors were."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Nevertheless,",
+    "B": "Specifically,",
+    "C": "Alternatively,",
+    "D": "Consequently,"
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "Two earlier details have to be combined. First, bacteria usually escape a phage \"by ceasing to make whatever surface protein a virus uses to attach.\" Second, this phage attaches to OprM, which is part of one of the drug-expelling pumps. So a mutant that escapes the phage stops making OprM and is left with a broken pump. The sentence after the blank states this result, and the drug test confirms it, so \"Consequently\" is the logical transition.",
+  "why": {
+    "A": "The strongest trap. \"Escape\" and \"crippled\" look like a contrast: the mutant wins against the phage but loses its pump. But the crippled pump is no surprise given the sentence before the blank. It follows from how resistance works, which is the point of Tessaro's strategy.",
+    "B": "Would make the sentence spell out details of the previous statement. The sentence before the blank is already specific (the phage attaches to OprM); the next sentence draws a new consequence from it rather than detailing it.",
+    "C": "Would offer a different option from the one just described. The mutants and their crippled pump are not another option; they follow from the OprM strategy itself."
+  },
+  "glossary": {
+    "antibiotic": {
+      "lemma": "antibiotic",
+      "pos": "adjective",
+      "definition": "of a medicine that kills bacteria or stops them growing",
+      "synonyms": [
+        "antibacterial",
+        "bactericidal"
+      ],
+      "de": "antibiotisch, Antibiotika-"
+    },
+    "tolerance": {
+      "lemma": "tolerance",
+      "pos": "noun",
+      "definition": "the ability to survive a drug or poison",
+      "synonyms": [
+        "resistance",
+        "endurance",
+        "hardiness"
+      ],
+      "de": "die Toleranz, die Widerstandsfähigkeit"
+    },
+    "pseudomonas": {
+      "lemma": "Pseudomonas",
+      "pos": "proper noun",
+      "definition": "a kind of rod-shaped bacterium (Pseudomonas aeruginosa causes hard-to-treat infections)",
+      "synonyms": [],
+      "de": "Pseudomonas"
+    },
+    "aeruginosa": {
+      "lemma": "aeruginosa",
+      "pos": "proper noun",
+      "definition": "the species name in Pseudomonas aeruginosa, a bacterium that causes infections",
+      "synonyms": [],
+      "de": "aeruginosa"
+    },
+    "comes": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to have its origin in (\"comes from\")",
+      "synonyms": [
+        "derives",
+        "stems",
+        "originates"
+      ],
+      "de": "stammen, herkommen"
+    },
+    "efflux": {
+      "lemma": "efflux",
+      "pos": "noun",
+      "definition": "an outward flow (here before a noun: \"efflux pump\" = a pump that pushes substances out)",
+      "synonyms": [
+        "outflow",
+        "outpouring",
+        "discharge"
+      ],
+      "de": "der Efflux, der Ausstrom"
+    },
+    "pumps": {
+      "lemma": "pump",
+      "pos": "noun",
+      "definition": "a device that moves substances from one place to another",
+      "synonyms": [
+        "pistons",
+        "siphons",
+        "drivers"
+      ],
+      "de": "die Pumpe"
+    },
+    "protein": {
+      "lemma": "protein",
+      "pos": "noun",
+      "definition": "a large molecule that does work in a living cell",
+      "synonyms": [
+        "enzyme",
+        "polypeptide"
+      ],
+      "de": "das Protein, das Eiweiß"
+    },
+    "channels": {
+      "lemma": "channel",
+      "pos": "noun",
+      "definition": "a passage through which something flows",
+      "synonyms": [
+        "passages",
+        "tubes",
+        "conduits"
+      ],
+      "de": "der Kanal"
+    },
+    "expel": {
+      "lemma": "expel",
+      "pos": "verb",
+      "definition": "to push or force out",
+      "synonyms": [
+        "eject",
+        "discharge",
+        "throw out"
+      ],
+      "de": "ausstoßen, hinauspumpen"
+    },
+    "drugs": {
+      "lemma": "drug",
+      "pos": "noun",
+      "definition": "a medicine",
+      "synonyms": [
+        "medicines",
+        "medications",
+        "remedies"
+      ],
+      "de": "das Medikament, der Wirkstoff"
+    },
+    "cell": {
+      "lemma": "cell",
+      "pos": "noun",
+      "definition": "the smallest unit of a living thing; here, a single bacterium",
+      "synonyms": [
+        "microbe",
+        "organism",
+        "unit"
+      ],
+      "de": "die Zelle"
+    },
+    "act": {
+      "lemma": "act",
+      "pos": "verb",
+      "definition": "to have an effect",
+      "synonyms": [
+        "work",
+        "take effect",
+        "operate"
+      ],
+      "de": "wirken"
+    },
+    "phage": {
+      "lemma": "phage",
+      "pos": "noun",
+      "definition": "a virus that infects and kills bacteria (short for bacteriophage)",
+      "synonyms": [
+        "bacteriophage",
+        "bacterial virus"
+      ],
+      "de": "der Phage, der Bakteriophage"
+    },
+    "therapy": {
+      "lemma": "therapy",
+      "pos": "noun",
+      "definition": "treatment of a disease",
+      "synonyms": [
+        "treatment",
+        "remedy",
+        "cure"
+      ],
+      "de": "die Therapie"
+    },
+    "treats": {
+      "lemma": "treat",
+      "pos": "verb",
+      "definition": "to give medical care to cure a disease",
+      "synonyms": [
+        "cures",
+        "heals",
+        "remedies"
+      ],
+      "de": "behandeln"
+    },
+    "infections": {
+      "lemma": "infection",
+      "pos": "noun",
+      "definition": "a disease caused by germs entering the body",
+      "synonyms": [
+        "diseases",
+        "illnesses",
+        "contaminations"
+      ],
+      "de": "die Infektion"
+    },
+    "viruses": {
+      "lemma": "virus",
+      "pos": "noun",
+      "definition": "a tiny germ that multiplies inside the cells of other living things",
+      "synonyms": [
+        "germs",
+        "pathogens"
+      ],
+      "de": "das Virus"
+    },
+    "kill": {
+      "lemma": "kill",
+      "pos": "verb",
+      "definition": "to make something die",
+      "synonyms": [
+        "destroy",
+        "wipe out",
+        "eliminate"
+      ],
+      "de": "töten, abtöten"
+    },
+    "bacteria": {
+      "lemma": "bacterium",
+      "pos": "noun",
+      "definition": "very small living things made of one cell, some of which cause disease",
+      "synonyms": [
+        "microbes",
+        "germs",
+        "microorganisms"
+      ],
+      "de": "die Bakterien (Plural)"
+    },
+    "hampered": {
+      "lemma": "hamper",
+      "pos": "verb",
+      "definition": "to slow down or make difficult",
+      "synonyms": [
+        "hindered",
+        "impeded",
+        "held back"
+      ],
+      "de": "behindern, erschweren"
+    },
+    "speed": {
+      "lemma": "speed",
+      "pos": "noun",
+      "definition": "how fast something happens",
+      "synonyms": [
+        "rapidity",
+        "pace",
+        "quickness"
+      ],
+      "de": "die Geschwindigkeit"
+    },
+    "evolve": {
+      "lemma": "evolve",
+      "pos": "verb",
+      "definition": "to change over generations through natural selection",
+      "synonyms": [
+        "develop",
+        "adapt",
+        "acquire"
+      ],
+      "de": "entwickeln, evolvieren"
+    },
+    "resistance": {
+      "lemma": "resistance",
+      "pos": "noun",
+      "definition": "the ability of a germ to survive a treatment",
+      "synonyms": [
+        "immunity",
+        "tolerance",
+        "defense"
+      ],
+      "de": "die Resistenz"
+    },
+    "typically": {
+      "lemma": "typically",
+      "pos": "adverb",
+      "definition": "usually, in most cases",
+      "synonyms": [
+        "usually",
+        "normally",
+        "generally"
+      ],
+      "de": "typischerweise"
+    },
+    "ceasing": {
+      "lemma": "cease",
+      "pos": "verb",
+      "definition": "to stop doing something",
+      "synonyms": [
+        "stopping",
+        "quitting",
+        "halting"
+      ],
+      "de": "aufhören"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce",
+      "synonyms": [
+        "produce",
+        "build",
+        "create"
+      ],
+      "de": "herstellen, bilden"
+    },
+    "whatever": {
+      "lemma": "whatever",
+      "pos": "determiner",
+      "definition": "any at all, no matter which",
+      "synonyms": [
+        "whichever",
+        "any",
+        "no matter what"
+      ],
+      "de": "welches auch immer"
+    },
+    "surface": {
+      "lemma": "surface",
+      "pos": "noun",
+      "definition": "the outside layer of something (here before a noun: on the outside of the cell)",
+      "synonyms": [
+        "exterior",
+        "outside",
+        "face"
+      ],
+      "de": "die Oberfläche"
+    },
+    "virus": {
+      "lemma": "virus",
+      "pos": "noun",
+      "definition": "a tiny germ that multiplies inside the cells of other living things",
+      "synonyms": [
+        "germ",
+        "pathogen"
+      ],
+      "de": "das Virus"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employs",
+        "utilizes",
+        "relies on"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "attach": {
+      "lemma": "attach",
+      "pos": "verb",
+      "definition": "to fasten or stick onto something",
+      "synonyms": [
+        "fasten",
+        "bind",
+        "latch on"
+      ],
+      "de": "sich anheften, andocken"
+    },
+    "microbiologist": {
+      "lemma": "microbiologist",
+      "pos": "noun",
+      "definition": "a scientist who studies very small living things such as bacteria",
+      "synonyms": [
+        "bacteriologist",
+        "microbe scientist"
+      ],
+      "de": "der Mikrobiologe, die Mikrobiologin"
+    },
+    "arjun": {
+      "lemma": "Arjun",
+      "pos": "proper noun",
+      "definition": "a first name (Arjun Tessaro, an invented microbiologist)",
+      "synonyms": [],
+      "de": "Arjun"
+    },
+    "tessaro": {
+      "lemma": "Tessaro",
+      "pos": "proper noun",
+      "definition": "a family name (Arjun Tessaro, an invented microbiologist)",
+      "synonyms": [],
+      "de": "Tessaro"
+    },
+    "sought": {
+      "lemma": "seek",
+      "pos": "verb",
+      "definition": "to try to do something",
+      "synonyms": [
+        "tried",
+        "attempted",
+        "aimed"
+      ],
+      "de": "versuchen, anstreben"
+    },
+    "turn": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "to use something against the one it normally helps (\"turn against\")",
+      "synonyms": [
+        "redirect",
+        "use",
+        "convert"
+      ],
+      "de": "wenden, kehren (gegen)"
+    },
+    "habit": {
+      "lemma": "habit",
+      "pos": "noun",
+      "definition": "a usual way of behaving",
+      "synonyms": [
+        "tendency",
+        "pattern",
+        "practice"
+      ],
+      "de": "die Gewohnheit, die Neigung"
+    },
+    "bacterium": {
+      "lemma": "bacterium",
+      "pos": "noun",
+      "definition": "a single very small living thing made of one cell",
+      "synonyms": [
+        "microbe",
+        "germ",
+        "microorganism"
+      ],
+      "de": "das Bakterium"
+    },
+    "team": {
+      "lemma": "team",
+      "pos": "noun",
+      "definition": "a group of people working together",
+      "synonyms": [
+        "group",
+        "crew",
+        "unit"
+      ],
+      "de": "das Team"
+    },
+    "attaches": {
+      "lemma": "attach",
+      "pos": "verb",
+      "definition": "to fasten or stick onto something",
+      "synonyms": [
+        "binds",
+        "latches",
+        "fastens"
+      ],
+      "de": "sich anheften, andocken"
+    },
+    "oprm": {
+      "lemma": "OprM",
+      "pos": "proper noun",
+      "definition": "a protein in the outer wall of Pseudomonas that forms part of a drug pump",
+      "synonyms": [],
+      "de": "OprM"
+    },
+    "forms": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to make up or be a part of",
+      "synonyms": [
+        "makes up",
+        "constitutes",
+        "composes"
+      ],
+      "de": "bilden"
+    },
+    "outer": {
+      "lemma": "outer",
+      "pos": "adjective",
+      "definition": "on the outside",
+      "synonyms": [
+        "external",
+        "exterior",
+        "outside"
+      ],
+      "de": "äußere"
+    },
+    "end": {
+      "lemma": "end",
+      "pos": "noun",
+      "definition": "the last part or tip of something",
+      "synonyms": [
+        "tip",
+        "extremity",
+        "terminal"
+      ],
+      "de": "das Ende"
+    },
+    "mutants": {
+      "lemma": "mutant",
+      "pos": "noun",
+      "definition": "an organism whose genes have changed",
+      "synonyms": [
+        "variants",
+        "strains",
+        "mutations"
+      ],
+      "de": "die Mutante"
+    },
+    "escape": {
+      "lemma": "escape",
+      "pos": "verb",
+      "definition": "to get away from or avoid",
+      "synonyms": [
+        "evade",
+        "avoid",
+        "elude"
+      ],
+      "de": "entkommen"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to cause to stay in a certain state (\"left with\" = ending up with)",
+      "synonyms": [
+        "stuck",
+        "saddled",
+        "remaining"
+      ],
+      "de": "zurückgelassen, übrig behalten"
+    },
+    "crippled": {
+      "lemma": "crippled",
+      "pos": "adjective",
+      "definition": "badly damaged so that it cannot work properly",
+      "synonyms": [
+        "disabled",
+        "broken",
+        "impaired"
+      ],
+      "de": "lahmgelegt, beschädigt"
+    },
+    "pump": {
+      "lemma": "pump",
+      "pos": "noun",
+      "definition": "a device that moves substances from one place to another",
+      "synonyms": [
+        "siphon",
+        "driver",
+        "piston"
+      ],
+      "de": "die Pumpe"
+    },
+    "trials": {
+      "lemma": "trial",
+      "pos": "noun",
+      "definition": "a test of how well something works",
+      "synonyms": [
+        "tests",
+        "experiments",
+        "studies"
+      ],
+      "de": "der Versuch, die Studie"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "used to say how many times bigger or smaller something is (\"a thousand times higher\")",
+      "synonyms": [
+        "fold",
+        "multiples"
+      ],
+      "de": "-mal (\"tausendmal höher\")"
+    },
+    "susceptible": {
+      "lemma": "susceptible",
+      "pos": "adjective",
+      "definition": "easily affected or harmed by something",
+      "synonyms": [
+        "vulnerable",
+        "sensitive",
+        "prone"
+      ],
+      "de": "anfällig, empfindlich"
+    },
+    "ciprofloxacin": {
+      "lemma": "ciprofloxacin",
+      "pos": "noun",
+      "definition": "a common antibiotic drug made of small molecules",
+      "synonyms": [
+        "cipro",
+        "antibiotic"
+      ],
+      "de": "das Ciprofloxacin"
+    },
+    "ancestors": {
+      "lemma": "ancestor",
+      "pos": "noun",
+      "definition": "an earlier form from which a living thing is descended",
+      "synonyms": [
+        "forebears",
+        "predecessors",
+        "progenitors"
+      ],
+      "de": "der Vorfahr"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "nevertheless": {
+      "lemma": "nevertheless",
+      "pos": "adverb",
+      "definition": "in spite of what has just been said",
+      "synonyms": [
+        "nonetheless",
+        "even so",
+        "all the same"
+      ],
+      "de": "trotzdem, dennoch"
+    },
+    "specifically": {
+      "lemma": "specifically",
+      "pos": "adverb",
+      "definition": "used to give the exact details of something said in general terms",
+      "synonyms": [
+        "precisely",
+        "namely",
+        "to be exact"
+      ],
+      "de": "genauer gesagt, konkret"
+    },
+    "alternatively": {
+      "lemma": "alternatively",
+      "pos": "adverb",
+      "definition": "used to offer another possibility",
+      "synonyms": [
+        "instead",
+        "otherwise",
+        "as another option"
+      ],
+      "de": "alternativ, andernfalls"
+    },
+    "consequently": {
+      "lemma": "consequently",
+      "pos": "adverb",
+      "definition": "as a result",
+      "synonyms": [
+        "therefore",
+        "as a result",
+        "hence"
+      ],
+      "de": "folglich, infolgedessen"
+    }
+  }
+}

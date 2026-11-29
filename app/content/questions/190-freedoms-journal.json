@@ -1,0 +1,645 @@
+{
+  "id": "q-freedoms-journal",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "Freedom's Journal was published weekly in New York City from 1827 to 1829."
+    },
+    {
+      "kind": "note",
+      "text": "It was founded by Samuel Cornish and John B. Russwurm."
+    },
+    {
+      "kind": "note",
+      "text": "It was the first newspaper in the United States owned and operated by African Americans."
+    },
+    {
+      "kind": "note",
+      "text": "Its first editorial declared, \"We wish to plead our own cause. Too long have others spoken for us.\""
+    },
+    {
+      "kind": "note",
+      "text": "Copies circulated in eleven states as well as in Haiti and Canada."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to emphasize the significance of the newspaper's ownership by connecting it to the aim stated in its first editorial. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Freedom's Journal, the first US newspaper owned and operated by African Americans, was published weekly in New York City, and its first editorial declared, \"We wish to plead our own cause.\"",
+    "B": "In its first editorial, Freedom's Journal, founded by Samuel Cornish and John B. Russwurm, declared, \"We wish to plead our own cause. Too long have others spoken for us.\"",
+    "C": "As the first US newspaper owned and operated by African Americans, Freedom's Journal reached readers far beyond New York, circulating in eleven states as well as in Haiti and Canada.",
+    "D": "As the first US newspaper owned and operated by African Americans, Freedom's Journal was itself a means of doing what its first editorial promised: \"We wish to plead our own cause.\""
+  },
+  "answer": "D",
+  "explanation": "The goal is not just to mention the ownership and the editorial but to connect them, using the aim to show why the ownership mattered. D does this: a paper run by African Americans was itself the way to \"plead our own cause\" instead of having others speak for them.",
+  "why": {
+    "A": "The strongest trap: it contains both the ownership and the editorial's aim, but it only lists them side by side (\"and\"), alongside the publishing schedule, without showing how one bears on the other.",
+    "B": "Gives the full statement of the aim and the founders' names, but never says the paper was the first owned and operated by African Americans, so there is no ownership to connect.",
+    "C": "Uses the ownership to introduce the paper's significance, but connects it to the paper's reach rather than to the aim stated in its first editorial."
+  },
+  "glossary": {
+    "freedom": {
+      "lemma": "freedom",
+      "pos": "noun",
+      "definition": "the power to act, speak or choose without being controlled by others",
+      "synonyms": [
+        "liberty",
+        "right",
+        "independence"
+      ],
+      "de": "die Freiheit"
+    },
+    "journal": {
+      "lemma": "journal",
+      "pos": "noun",
+      "definition": "a newspaper or magazine (here part of a newspaper's name)",
+      "synonyms": [
+        "newspaper",
+        "paper",
+        "gazette"
+      ],
+      "de": "die Zeitung, das Journal"
+    },
+    "published": {
+      "lemma": "publish",
+      "pos": "verb",
+      "definition": "to print and distribute a text for the public",
+      "synonyms": [
+        "print",
+        "issue",
+        "release"
+      ],
+      "de": "veröffentlichen"
+    },
+    "weekly": {
+      "lemma": "weekly",
+      "pos": "adverb",
+      "definition": "once a week",
+      "synonyms": [
+        "every week",
+        "once a week"
+      ],
+      "de": "wöchentlich"
+    },
+    "new": {
+      "lemma": "New",
+      "pos": "proper noun",
+      "definition": "part of the name New York",
+      "synonyms": [],
+      "de": "Teil von New York"
+    },
+    "york": {
+      "lemma": "York",
+      "pos": "proper noun",
+      "definition": "part of the name New York, the largest city in the USA",
+      "synonyms": [],
+      "de": "Teil von New York, größte Stadt der USA"
+    },
+    "city": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large town",
+      "synonyms": [
+        "town",
+        "metropolis",
+        "municipality"
+      ],
+      "de": "die Stadt"
+    },
+    "founded": {
+      "lemma": "found",
+      "pos": "verb",
+      "definition": "to start an organization",
+      "synonyms": [
+        "established",
+        "started",
+        "launched"
+      ],
+      "de": "gründen"
+    },
+    "samuel": {
+      "lemma": "Samuel",
+      "pos": "proper noun",
+      "definition": "first name of Samuel Cornish, a cofounder of Freedom's Journal",
+      "synonyms": [],
+      "de": "Samuel"
+    },
+    "cornish": {
+      "lemma": "Cornish",
+      "pos": "proper noun",
+      "definition": "family name of Samuel Cornish, a minister and editor, cofounder of Freedom's Journal",
+      "synonyms": [],
+      "de": "Cornish"
+    },
+    "john": {
+      "lemma": "John",
+      "pos": "proper noun",
+      "definition": "first name of John B. Russwurm, a cofounder of Freedom's Journal",
+      "synonyms": [],
+      "de": "John"
+    },
+    "b": {
+      "lemma": "B.",
+      "pos": "proper noun",
+      "definition": "middle initial of John B. Russwurm",
+      "synonyms": [],
+      "de": "B."
+    },
+    "russwurm": {
+      "lemma": "Russwurm",
+      "pos": "proper noun",
+      "definition": "family name of John B. Russwurm, a cofounder of Freedom's Journal",
+      "synonyms": [],
+      "de": "Russwurm"
+    },
+    "newspaper": {
+      "lemma": "newspaper",
+      "pos": "noun",
+      "definition": "a printed publication with news, usually daily or weekly",
+      "synonyms": [
+        "paper",
+        "press",
+        "daily"
+      ],
+      "de": "die Zeitung"
+    },
+    "united": {
+      "lemma": "United",
+      "pos": "proper noun",
+      "definition": "part of the name United States",
+      "synonyms": [],
+      "de": "Vereinigt (Vereinigte Staaten)"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "noun",
+      "definition": "one of the political regions of the US (\"the United States\" = the country)",
+      "synonyms": [
+        "regions",
+        "provinces",
+        "territories"
+      ],
+      "de": "der Staat, der Bundesstaat"
+    },
+    "owned": {
+      "lemma": "own",
+      "pos": "verb",
+      "definition": "to have something as your property",
+      "synonyms": [
+        "possessed",
+        "held",
+        "controlled"
+      ],
+      "de": "besitzen"
+    },
+    "operated": {
+      "lemma": "operate",
+      "pos": "verb",
+      "definition": "to run a business",
+      "synonyms": [
+        "ran",
+        "managed",
+        "directed"
+      ],
+      "de": "betreiben, führen"
+    },
+    "african": {
+      "lemma": "African",
+      "pos": "adjective",
+      "definition": "from or relating to Africa",
+      "synonyms": [
+        "of Africa",
+        "continental"
+      ],
+      "de": "afrikanisch"
+    },
+    "americans": {
+      "lemma": "American",
+      "pos": "noun",
+      "definition": "a person from the United States (\"African Americans\")",
+      "synonyms": [
+        "US citizens",
+        "people of the US"
+      ],
+      "de": "der Amerikaner"
+    },
+    "editorial": {
+      "lemma": "editorial",
+      "pos": "noun",
+      "definition": "an article giving a newspaper's own opinion",
+      "synonyms": [
+        "opinion piece",
+        "leading article",
+        "leader"
+      ],
+      "de": "der Leitartikel"
+    },
+    "declared": {
+      "lemma": "declare",
+      "pos": "verb",
+      "definition": "to say something firmly and publicly",
+      "synonyms": [
+        "announced",
+        "proclaimed",
+        "stated"
+      ],
+      "de": "erklären, verkünden"
+    },
+    "wish": {
+      "lemma": "wish",
+      "pos": "verb",
+      "definition": "to want",
+      "synonyms": [
+        "want",
+        "desire",
+        "hope"
+      ],
+      "de": "wünschen"
+    },
+    "plead": {
+      "lemma": "plead",
+      "pos": "verb",
+      "definition": "to argue for something in public (\"plead a cause\")",
+      "synonyms": [
+        "argue",
+        "advocate",
+        "make the case for"
+      ],
+      "de": "vertreten, eintreten für"
+    },
+    "cause": {
+      "lemma": "cause",
+      "pos": "noun",
+      "definition": "a goal or set of interests that a group supports",
+      "synonyms": [
+        "interests",
+        "case",
+        "mission"
+      ],
+      "de": "die Sache, das Anliegen"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "for ages",
+        "for a long time",
+        "for years"
+      ],
+      "de": "seit Langem, lange"
+    },
+    "others": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "definition": "other people",
+      "synonyms": [
+        "other people",
+        "the rest"
+      ],
+      "de": "andere"
+    },
+    "spoken": {
+      "lemma": "speak",
+      "pos": "verb",
+      "definition": "to talk (\"speak for\" = to speak on someone's behalf)",
+      "synonyms": [
+        "talked",
+        "argued",
+        "represented"
+      ],
+      "de": "sprechen (für)"
+    },
+    "copies": {
+      "lemma": "copy",
+      "pos": "noun",
+      "definition": "a single printed issue of a newspaper",
+      "synonyms": [
+        "issues",
+        "prints",
+        "editions"
+      ],
+      "de": "das Exemplar"
+    },
+    "circulated": {
+      "lemma": "circulate",
+      "pos": "verb",
+      "definition": "to pass from person to person",
+      "synonyms": [
+        "spread",
+        "went around",
+        "was distributed"
+      ],
+      "de": "zirkulieren, sich verbreiten"
+    },
+    "eleven": {
+      "lemma": "eleven",
+      "pos": "numeral",
+      "definition": "the number 11",
+      "synonyms": [
+        "11"
+      ],
+      "de": "elf"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "also (as well = too)",
+      "synonyms": [
+        "too",
+        "also",
+        "besides"
+      ],
+      "de": "ebenfalls"
+    },
+    "haiti": {
+      "lemma": "Haiti",
+      "pos": "proper noun",
+      "definition": "a country in the Caribbean, sharing an island with the Dominican Republic",
+      "synonyms": [],
+      "de": "Haiti"
+    },
+    "canada": {
+      "lemma": "Canada",
+      "pos": "proper noun",
+      "definition": "the country north of the United States",
+      "synonyms": [],
+      "de": "Canada"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "written down",
+        "made",
+        "jotted down"
+      ],
+      "de": "(Notizen) machen, anfertigen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short piece of writing that helps you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "emphasize": {
+      "lemma": "emphasize",
+      "pos": "verb",
+      "definition": "to give special importance to something",
+      "synonyms": [
+        "stress",
+        "highlight",
+        "underline"
+      ],
+      "de": "betonen, hervorheben"
+    },
+    "significance": {
+      "lemma": "significance",
+      "pos": "noun",
+      "definition": "importance or meaning",
+      "synonyms": [
+        "importance",
+        "meaning",
+        "relevance"
+      ],
+      "de": "die Bedeutung, die Tragweite"
+    },
+    "ownership": {
+      "lemma": "ownership",
+      "pos": "noun",
+      "definition": "the fact of owning something",
+      "synonyms": [
+        "possession",
+        "control",
+        "proprietorship"
+      ],
+      "de": "der Besitz, die Eigentümerschaft"
+    },
+    "connecting": {
+      "lemma": "connect",
+      "pos": "verb",
+      "definition": "to show a link between things",
+      "synonyms": [
+        "linking",
+        "relating",
+        "associating"
+      ],
+      "de": "verbinden"
+    },
+    "aim": {
+      "lemma": "aim",
+      "pos": "noun",
+      "definition": "the purpose of something",
+      "synonyms": [
+        "goal",
+        "purpose",
+        "objective"
+      ],
+      "de": "das Ziel"
+    },
+    "stated": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to express in words (\"as stated\": in exactly the form given)",
+      "synonyms": [
+        "expressed",
+        "put",
+        "declared"
+      ],
+      "de": "darlegen, formulieren"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "reached": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to get as far as; to be read by",
+      "synonyms": [
+        "got to",
+        "arrived at",
+        "extended to"
+      ],
+      "de": "erreichen"
+    },
+    "readers": {
+      "lemma": "reader",
+      "pos": "noun",
+      "definition": "a person who reads, especially regularly reads a publication",
+      "synonyms": [
+        "audience member",
+        "subscriber",
+        "follower"
+      ],
+      "de": "der Leser, die Leserin"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "a great deal"
+      ],
+      "de": "weit, viel"
+    },
+    "circulating": {
+      "lemma": "circulate",
+      "pos": "verb",
+      "definition": "to pass from person to person or place to place",
+      "synonyms": [
+        "spreading",
+        "being distributed",
+        "going around"
+      ],
+      "de": "zirkulieren, verbreitet werden"
+    },
+    "means": {
+      "lemma": "means",
+      "pos": "noun",
+      "definition": "a way of achieving something",
+      "synonyms": [
+        "way",
+        "method",
+        "instrument"
+      ],
+      "de": "das Mittel"
+    },
+    "promised": {
+      "lemma": "promise",
+      "pos": "verb",
+      "definition": "to say that one will definitely do something",
+      "synonyms": [
+        "pledged",
+        "vowed",
+        "committed"
+      ],
+      "de": "versprechen"
+    }
+  }
+}

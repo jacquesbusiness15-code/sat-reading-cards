@@ -1,0 +1,358 @@
+{
+  "id": "q-periodic-radio-burst",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "Fast radio bursts are flashes of radio energy that last only milliseconds, and most have been detected just once. Far more puzzling than their brevity, or even than their power, which can rival what the Sun emits over several ______ the behavior of the source designated FRB 180916: its bursts arrive only during a window of a few days that recurs every 16.35 days."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "days is",
+    "B": "days; is",
+    "C": "days—is",
+    "D": "days, is"
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "The sentence is inverted: its subject, \"the behavior of the source,\" comes after the verb \"is,\" and everything before the blank is the complement (\"Far more puzzling than their brevity …\"). Inside that complement, \", or even than their power, which can rival what the Sun emits over several days\" is an interrupter that opens with a comma after \"brevity.\" It must close with a matching comma before the verb, so D is right.",
+  "why": {
+    "A": "This looks right because normally no comma separates a sentence's opening from its verb. But the interrupter opened with a comma after \"brevity,\" and without a closing comma it is never ended.",
+    "B": "A semicolon must join two independent clauses. The words before the blank have no verb of their own, so the semicolon cuts the sentence in two fragments.",
+    "C": "The interrupter opened with a comma after \"brevity,\" so a dash cannot close it; the punctuation around an interrupter must match."
+  },
+  "glossary": {
+    "arrive": {
+      "lemma": "arrive",
+      "pos": "verb",
+      "definition": "to reach a place; here, to be received on Earth",
+      "synonyms": [
+        "come",
+        "reach us",
+        "appear"
+      ],
+      "de": "ankommen, eintreffen"
+    },
+    "behavior": {
+      "lemma": "behavior",
+      "pos": "noun",
+      "definition": "the way something acts over time",
+      "synonyms": [
+        "conduct",
+        "activity",
+        "pattern"
+      ],
+      "de": "das Verhalten"
+    },
+    "brevity": {
+      "lemma": "brevity",
+      "pos": "noun",
+      "definition": "the quality of lasting only a short time",
+      "synonyms": [
+        "shortness",
+        "briefness",
+        "transience"
+      ],
+      "de": "die Kürze"
+    },
+    "bursts": {
+      "lemma": "burst",
+      "pos": "noun",
+      "definition": "a short, sudden outbreak of energy",
+      "synonyms": [
+        "flash",
+        "outburst",
+        "pulse"
+      ],
+      "de": "der Ausbruch"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period of 24 hours",
+      "synonyms": [
+        "24 hours",
+        "date",
+        "daytime"
+      ],
+      "de": "der Tag"
+    },
+    "designated": {
+      "lemma": "designate",
+      "pos": "verb",
+      "definition": "to give something an official name",
+      "synonyms": [
+        "name",
+        "label",
+        "call"
+      ],
+      "de": "bezeichnen"
+    },
+    "detected": {
+      "lemma": "detect",
+      "pos": "verb",
+      "definition": "to notice or find with an instrument",
+      "synonyms": [
+        "discover",
+        "observe",
+        "pick up"
+      ],
+      "de": "entdecken, nachweisen"
+    },
+    "emits": {
+      "lemma": "emit",
+      "pos": "verb",
+      "definition": "to send out light, heat or other energy",
+      "synonyms": [
+        "give off",
+        "radiate",
+        "release"
+      ],
+      "de": "aussenden, abgeben"
+    },
+    "energy": {
+      "lemma": "energy",
+      "pos": "noun",
+      "definition": "power given off as light, radio waves or heat",
+      "synonyms": [
+        "power",
+        "radiation",
+        "force"
+      ],
+      "de": "die Energie"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount (\"far more\" = much more)",
+      "synonyms": [
+        "much",
+        "considerably",
+        "greatly"
+      ],
+      "de": "weit, viel"
+    },
+    "fast": {
+      "lemma": "fast",
+      "pos": "adjective",
+      "definition": "happening quickly (\"fast radio burst\" = a very short flash of radio waves from space)",
+      "synonyms": [
+        "quick",
+        "rapid",
+        "swift"
+      ],
+      "de": "schnell"
+    },
+    "flashes": {
+      "lemma": "flash",
+      "pos": "noun",
+      "definition": "a sudden, very short burst of light or energy",
+      "synonyms": [
+        "burst",
+        "flare",
+        "blaze"
+      ],
+      "de": "der Blitz, das Aufblitzen"
+    },
+    "frb": {
+      "lemma": "FRB",
+      "pos": "proper noun",
+      "definition": "short for \"fast radio burst\", used in the catalogue names of these sources",
+      "synonyms": [],
+      "de": "FRB (schneller Radioblitz)"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "verb",
+      "definition": "to go on for a certain time",
+      "synonyms": [
+        "continue",
+        "endure",
+        "persist"
+      ],
+      "de": "dauern"
+    },
+    "milliseconds": {
+      "lemma": "millisecond",
+      "pos": "noun",
+      "definition": "one thousandth of a second",
+      "synonyms": [
+        "ms",
+        "thousandth of a second",
+        "instant"
+      ],
+      "de": "die Millisekunde"
+    },
+    "power": {
+      "lemma": "power",
+      "pos": "noun",
+      "definition": "the amount of energy given off",
+      "synonyms": [
+        "strength",
+        "intensity",
+        "output"
+      ],
+      "de": "die Stärke, die Leistung"
+    },
+    "puzzling": {
+      "lemma": "puzzling",
+      "pos": "adjective",
+      "definition": "hard to understand or explain",
+      "synonyms": [
+        "baffling",
+        "perplexing",
+        "mysterious"
+      ],
+      "de": "rätselhaft"
+    },
+    "radio": {
+      "lemma": "radio",
+      "pos": "noun",
+      "definition": "electromagnetic waves of long wavelength, as used for broadcasting and studied by astronomers",
+      "synonyms": [
+        "radio waves",
+        "wireless",
+        "broadcast signal"
+      ],
+      "de": "das Radio, die Radiowellen"
+    },
+    "recurs": {
+      "lemma": "recur",
+      "pos": "verb",
+      "definition": "to happen again, regularly",
+      "synonyms": [
+        "repeat",
+        "return",
+        "come back"
+      ],
+      "de": "wiederkehren"
+    },
+    "rival": {
+      "lemma": "rival",
+      "pos": "verb",
+      "definition": "to be as great as something else",
+      "synonyms": [
+        "match",
+        "equal",
+        "compete with"
+      ],
+      "de": "es aufnehmen mit, gleichkommen"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "adjective",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "various",
+        "some"
+      ],
+      "de": "mehrere"
+    },
+    "source": {
+      "lemma": "source",
+      "pos": "noun",
+      "definition": "the object in space that sends out the signal",
+      "synonyms": [
+        "origin",
+        "emitter",
+        "object"
+      ],
+      "de": "die Quelle"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "sun": {
+      "lemma": "Sun",
+      "pos": "proper noun",
+      "definition": "the star that Earth moves around",
+      "synonyms": [],
+      "de": "die Sonne"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "window": {
+      "lemma": "window",
+      "pos": "noun",
+      "definition": "a limited period of time during which something can happen",
+      "synonyms": [
+        "period",
+        "interval",
+        "span"
+      ],
+      "de": "das Zeitfenster"
+    }
+  }
+}

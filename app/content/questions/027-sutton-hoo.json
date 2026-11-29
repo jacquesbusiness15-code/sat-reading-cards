@@ -1,0 +1,408 @@
+{
+  "id": "q-sutton-hoo",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "The Sutton Hoo ship burial, excavated in eastern England in 1939, held an extraordinary range of objects: an iron helmet, its face mask covered with decorated bronze panels; a gold belt buckle, hollow and weighing more than 400 grams______ and a set of silver bowls made in the eastern Mediterranean."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "grams, and",
+    "B": "grams; and",
+    "C": "grams: and",
+    "D": "grams and"
+  },
+  "answer": "B",
+  "explanation": "The colon introduces a list whose items contain internal commas (\"an iron helmet, its face mask...\"; \"a gold belt buckle, hollow and...\"). In such a list the items are separated by semicolons, and the first item already ends with one, so the second must too: \"grams; and.\"",
+  "why": {
+    "A": "The tempting choice. A comma is normal in a simple list, but here the items contain commas of their own, so a comma would blur where one item ends; the series is already using semicolons.",
+    "C": "A colon introduces what follows; it cannot separate items in a list, and the sentence already has its colon.",
+    "D": "With no punctuation, the buckle item runs straight into the next one, breaking the semicolon pattern of the series."
+  },
+  "glossary": {
+    "excavated": {
+      "lemma": "excavate",
+      "pos": "verb",
+      "definition": "to dig in the ground carefully to find ancient objects or remains",
+      "synonyms": [
+        "dig up",
+        "unearth",
+        "exhume"
+      ],
+      "de": "ausgraben"
+    },
+    "ship": {
+      "lemma": "ship",
+      "pos": "noun",
+      "definition": "a large boat",
+      "synonyms": [
+        "vessel",
+        "boat",
+        "craft"
+      ],
+      "de": "das Schiff"
+    },
+    "burial": {
+      "lemma": "burial",
+      "pos": "noun",
+      "definition": "a grave, or the act of putting a dead body in the ground",
+      "synonyms": [
+        "grave",
+        "tomb",
+        "interment"
+      ],
+      "de": "die Bestattung, das Grab"
+    },
+    "sutton": {
+      "lemma": "Sutton",
+      "pos": "proper noun",
+      "definition": "part of \"Sutton Hoo,\" an Anglo-Saxon burial site in Suffolk, England",
+      "synonyms": [],
+      "de": "Sutton (Hoo)"
+    },
+    "hoo": {
+      "lemma": "Hoo",
+      "pos": "proper noun",
+      "definition": "part of \"Sutton Hoo,\" an Anglo-Saxon burial site in Suffolk, England",
+      "synonyms": [],
+      "de": "(Sutton) Hoo"
+    },
+    "eastern": {
+      "lemma": "eastern",
+      "pos": "adjective",
+      "definition": "in or from the east of a region",
+      "synonyms": [
+        "east",
+        "easterly"
+      ],
+      "de": "östlich, Ost-"
+    },
+    "england": {
+      "lemma": "England",
+      "pos": "proper noun",
+      "definition": "the largest country in the United Kingdom",
+      "synonyms": [],
+      "de": "England"
+    },
+    "iron": {
+      "lemma": "iron",
+      "pos": "noun",
+      "definition": "a strong, hard metal",
+      "synonyms": [
+        "metal",
+        "ironware"
+      ],
+      "de": "das Eisen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to contain",
+      "synonyms": [
+        "contain",
+        "house",
+        "include"
+      ],
+      "de": "enthalten"
+    },
+    "extraordinary": {
+      "lemma": "extraordinary",
+      "pos": "adjective",
+      "definition": "very unusual and remarkable",
+      "synonyms": [
+        "remarkable",
+        "exceptional",
+        "astonishing"
+      ],
+      "de": "außergewöhnlich"
+    },
+    "range": {
+      "lemma": "range",
+      "pos": "noun",
+      "definition": "a variety of different things of the same general type",
+      "synonyms": [
+        "variety",
+        "assortment",
+        "array"
+      ],
+      "de": "die Bandbreite, die Vielfalt"
+    },
+    "objects": {
+      "lemma": "object",
+      "pos": "noun",
+      "definition": "a thing that can be seen and touched",
+      "synonyms": [
+        "item",
+        "article",
+        "artifact"
+      ],
+      "de": "der Gegenstand"
+    },
+    "helmet": {
+      "lemma": "helmet",
+      "pos": "noun",
+      "definition": "a hard hat worn to protect the head",
+      "synonyms": [
+        "headpiece",
+        "casque",
+        "helm"
+      ],
+      "de": "der Helm"
+    },
+    "face": {
+      "lemma": "face",
+      "pos": "noun",
+      "definition": "the front of the head; \"face mask\" = a covering for the face",
+      "synonyms": [
+        "visage",
+        "countenance"
+      ],
+      "de": "das Gesicht"
+    },
+    "mask": {
+      "lemma": "mask",
+      "pos": "noun",
+      "definition": "a covering for the face",
+      "synonyms": [
+        "visor",
+        "face guard",
+        "covering"
+      ],
+      "de": "die Maske"
+    },
+    "covered": {
+      "lemma": "cover",
+      "pos": "verb",
+      "definition": "to put something over a surface",
+      "synonyms": [
+        "overlay",
+        "coat",
+        "face"
+      ],
+      "de": "bedecken, überziehen"
+    },
+    "decorated": {
+      "lemma": "decorated",
+      "pos": "adjective",
+      "definition": "made attractive with patterns or images",
+      "synonyms": [
+        "ornamented",
+        "adorned",
+        "embellished"
+      ],
+      "de": "verziert"
+    },
+    "bronze": {
+      "lemma": "bronze",
+      "pos": "noun",
+      "definition": "a brown metal made mostly of copper and tin",
+      "synonyms": [
+        "copper alloy",
+        "brass"
+      ],
+      "de": "die Bronze"
+    },
+    "panels": {
+      "lemma": "panel",
+      "pos": "noun",
+      "definition": "a flat, usually rectangular piece of material forming part of a surface",
+      "synonyms": [
+        "plate",
+        "sheet",
+        "plaque"
+      ],
+      "de": "die Platte, das Paneel"
+    },
+    "gold": {
+      "lemma": "gold",
+      "pos": "noun",
+      "definition": "a valuable yellow metal",
+      "synonyms": [
+        "precious metal",
+        "bullion"
+      ],
+      "de": "das Gold"
+    },
+    "belt": {
+      "lemma": "belt",
+      "pos": "noun",
+      "definition": "a strip of leather or cloth worn around the waist",
+      "synonyms": [
+        "girdle",
+        "strap",
+        "band"
+      ],
+      "de": "der Gürtel"
+    },
+    "buckle": {
+      "lemma": "buckle",
+      "pos": "noun",
+      "definition": "a metal fastener for a belt",
+      "synonyms": [
+        "clasp",
+        "fastener",
+        "catch"
+      ],
+      "de": "die Schnalle"
+    },
+    "hollow": {
+      "lemma": "hollow",
+      "pos": "adjective",
+      "definition": "empty inside",
+      "synonyms": [
+        "empty",
+        "void",
+        "unfilled"
+      ],
+      "de": "hohl"
+    },
+    "weighing": {
+      "lemma": "weigh",
+      "pos": "verb",
+      "definition": "to have a particular weight",
+      "synonyms": [
+        "measure",
+        "tip the scales at",
+        "come to"
+      ],
+      "de": "wiegen"
+    },
+    "grams": {
+      "lemma": "gram",
+      "pos": "noun",
+      "definition": "a small unit of weight; 1,000 grams = 1 kilogram",
+      "synonyms": [
+        "g",
+        "gramme"
+      ],
+      "de": "das Gramm"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "noun",
+      "definition": "a group of things that belong together",
+      "synonyms": [
+        "collection",
+        "group",
+        "series"
+      ],
+      "de": "der Satz, das Set"
+    },
+    "silver": {
+      "lemma": "silver",
+      "pos": "noun",
+      "definition": "a valuable shiny gray-white metal; used before a noun: made of silver",
+      "synonyms": [
+        "precious metal",
+        "sterling"
+      ],
+      "de": "das Silber"
+    },
+    "bowls": {
+      "lemma": "bowl",
+      "pos": "noun",
+      "definition": "a round, deep dish",
+      "synonyms": [
+        "dish",
+        "basin",
+        "vessel"
+      ],
+      "de": "die Schale, die Schüssel"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or create something",
+      "synonyms": [
+        "produce",
+        "create",
+        "manufacture"
+      ],
+      "de": "herstellen, machen"
+    },
+    "mediterranean": {
+      "lemma": "Mediterranean",
+      "pos": "proper noun",
+      "definition": "the sea between southern Europe and North Africa, and the lands around it",
+      "synonyms": [],
+      "de": "das Mittelmeer, der Mittelmeerraum"
+    }
+  }
+}

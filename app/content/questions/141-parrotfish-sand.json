@@ -1,0 +1,869 @@
+{
+  "id": "q-parrotfish-sand",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "blocks": [
+    {
+      "text": "Parrotfish, which scrape algae from coral with beaklike teeth, are often credited with producing much of the white sand on Caribbean beaches: the coral fragments they swallow pass through their guts and emerge as fine sediment. Marine ecologist Hana Liebig confirmed that a single large parrotfish can excrete several hundred kilograms of sediment a year. Yet when she traced the grains on three Bahamian beaches to their sources, parrotfish sediment made up less than a fifth of the sand; most of it consisted of the skeletons of foraminifera (single-celled marine organisms) and of calcifying algae. Liebig notes that parrotfish may matter more on coasts where those organisms are scarce, but she concludes that the fish's reputation as a sand maker rests more on its striking output than on studies of what beaches are actually made of."
+    }
+  ],
+  "question": "Which choice best states the main idea of the text?",
+  "choices": {
+    "A": "Because foraminifera and calcifying algae outcompete parrotfish for food on reefs, parrotfish now produce less sediment than they once did.",
+    "B": "Liebig's research confirms earlier estimates that a single large parrotfish can excrete several hundred kilograms of fine sediment over the course of a year.",
+    "C": "Most of the sand on Caribbean beaches consists of the skeletons of foraminifera and calcifying algae rather than of the sediment that parrotfish excrete.",
+    "D": "Although parrotfish produce large amounts of sediment, Liebig's findings suggest that they may contribute less to beach sand than is commonly assumed."
+  },
+  "answer": "D",
+  "explanation": "The text sets up a common belief (parrotfish make much of the beach sand), grants the fact behind it (huge output per fish), and then gives Liebig's measurement: on the beaches she studied, parrotfish sediment was under a fifth of the sand. Her conclusion is that the reputation outruns the evidence. D captures both the concession and the main point, and its \"may be\" respects her caution that parrotfish could matter more on other coasts.",
+  "why": {
+    "A": "Invents a cause and a change over time. The text says nothing about competition for food or about parrotfish producing less than they used to.",
+    "B": "A supporting detail, not the main idea. The text grants the parrotfish's output only to set up the finding that turns against its reputation.",
+    "C": "Overgeneralizes. Liebig sampled three Bahamian beaches and says parrotfish may matter more elsewhere, so the data do not cover \"most of the sand on Caribbean beaches\"."
+  },
+  "glossary": {
+    "parrotfish": {
+      "lemma": "parrotfish",
+      "pos": "noun",
+      "definition": "a brightly colored reef fish with teeth joined into a beak",
+      "synonyms": [
+        "reef fish"
+      ],
+      "de": "der Papageifisch"
+    },
+    "scrape": {
+      "lemma": "scrape",
+      "pos": "verb",
+      "definition": "to remove something from a surface by rubbing a hard edge over it",
+      "synonyms": [
+        "scratch off",
+        "rasp",
+        "grate"
+      ],
+      "de": "abschaben, abkratzen"
+    },
+    "algae": {
+      "lemma": "alga",
+      "pos": "noun",
+      "definition": "simple plantlike organisms that live in water and make food from sunlight",
+      "synonyms": [
+        "seaweed",
+        "phytoplankton"
+      ],
+      "de": "die Alge"
+    },
+    "coral": {
+      "lemma": "coral",
+      "pos": "noun",
+      "definition": "a small sea animal that builds reefs; used before a noun ('coral ecologist')",
+      "synonyms": [
+        "reef animal",
+        "polyp"
+      ],
+      "de": "die Koralle, Korallen-"
+    },
+    "beaklike": {
+      "lemma": "beaklike",
+      "pos": "adjective",
+      "definition": "shaped like a bird's beak",
+      "synonyms": [
+        "beak-shaped",
+        "hooked",
+        "bill-like"
+      ],
+      "de": "schnabelartig"
+    },
+    "teeth": {
+      "lemma": "tooth",
+      "pos": "noun",
+      "definition": "one of the hard white parts in the mouth used for biting",
+      "synonyms": [
+        "fang",
+        "tusk"
+      ],
+      "de": "der Zahn"
+    },
+    "credited": {
+      "lemma": "credit",
+      "pos": "verb",
+      "definition": "to say that someone is responsible for something",
+      "synonyms": [
+        "attribute",
+        "ascribe",
+        "assign"
+      ],
+      "de": "zuschreiben"
+    },
+    "producing": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to make or create something",
+      "synonyms": [
+        "making",
+        "creating",
+        "generating"
+      ],
+      "de": "erzeugen, produzieren"
+    },
+    "white": {
+      "lemma": "white",
+      "pos": "adjective",
+      "definition": "having the color of snow",
+      "synonyms": [
+        "pale",
+        "bright"
+      ],
+      "de": "weiß"
+    },
+    "sand": {
+      "lemma": "sand",
+      "pos": "noun",
+      "definition": "loose material made of tiny grains of rock",
+      "synonyms": [
+        "grit",
+        "fine gravel"
+      ],
+      "de": "der Sand"
+    },
+    "caribbean": {
+      "lemma": "Caribbean",
+      "pos": "proper noun",
+      "definition": "the sea and islands southeast of North America",
+      "synonyms": [],
+      "de": "die Karibik"
+    },
+    "beaches": {
+      "lemma": "beach",
+      "pos": "noun",
+      "definition": "an area of sand or small stones beside the sea",
+      "synonyms": [
+        "shore",
+        "strand",
+        "seashore"
+      ],
+      "de": "der Strand"
+    },
+    "fragments": {
+      "lemma": "fragment",
+      "pos": "noun",
+      "definition": "a small piece broken off something",
+      "synonyms": [
+        "piece",
+        "shard",
+        "chip",
+        "scrap"
+      ],
+      "de": "das Bruchstück, das Fragment"
+    },
+    "swallow": {
+      "lemma": "swallow",
+      "pos": "verb",
+      "definition": "to make food go down the throat into the stomach",
+      "synonyms": [
+        "ingest",
+        "gulp",
+        "consume"
+      ],
+      "de": "verschlucken, schlucken"
+    },
+    "pass": {
+      "lemma": "pass",
+      "pos": "verb",
+      "definition": "to go across or through something",
+      "synonyms": [
+        "cross",
+        "travel",
+        "go"
+      ],
+      "de": "passieren, queren"
+    },
+    "guts": {
+      "lemma": "gut",
+      "pos": "noun",
+      "definition": "the tube in an animal's body through which food passes and is digested",
+      "synonyms": [
+        "intestine",
+        "bowel",
+        "digestive tract"
+      ],
+      "de": "der Darm"
+    },
+    "emerge": {
+      "lemma": "emerge",
+      "pos": "verb",
+      "definition": "to come out of something",
+      "synonyms": [
+        "come out",
+        "issue",
+        "appear"
+      ],
+      "de": "herauskommen, austreten"
+    },
+    "fine": {
+      "lemma": "fine",
+      "pos": "adjective",
+      "definition": "made of very small grains",
+      "synonyms": [
+        "powdery",
+        "minute",
+        "small-grained"
+      ],
+      "de": "fein"
+    },
+    "sediment": {
+      "lemma": "sediment",
+      "pos": "noun",
+      "definition": "sand, mud and other material that settles at the bottom of water",
+      "synonyms": [
+        "deposit",
+        "silt",
+        "sludge"
+      ],
+      "de": "das Sediment"
+    },
+    "marine": {
+      "lemma": "marine",
+      "pos": "adjective",
+      "definition": "relating to the sea",
+      "synonyms": [
+        "sea",
+        "ocean",
+        "oceanic"
+      ],
+      "de": "Meeres-, marin"
+    },
+    "ecologist": {
+      "lemma": "ecologist",
+      "pos": "noun",
+      "definition": "a scientist who studies how living things relate to each other and their environment",
+      "synonyms": [
+        "environmental scientist",
+        "biologist",
+        "naturalist"
+      ],
+      "de": "der Ökologe, die Ökologin"
+    },
+    "hana": {
+      "lemma": "Hana",
+      "pos": "proper noun",
+      "definition": "first name of Hana Liebig, a marine ecologist in the text",
+      "synonyms": [],
+      "de": "Hana (Vorname)"
+    },
+    "liebig": {
+      "lemma": "Liebig",
+      "pos": "proper noun",
+      "definition": "surname of Hana Liebig, a marine ecologist in the text",
+      "synonyms": [],
+      "de": "Liebig (Nachname)"
+    },
+    "confirmed": {
+      "lemma": "confirm",
+      "pos": "verb",
+      "definition": "to show that something is true",
+      "synonyms": [
+        "verified",
+        "corroborated",
+        "supported"
+      ],
+      "de": "bestätigen"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "definition": "only one",
+      "synonyms": [
+        "one",
+        "sole",
+        "lone",
+        "individual"
+      ],
+      "de": "einzig, einzeln"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big in size or amount",
+      "synonyms": [
+        "big",
+        "great",
+        "considerable"
+      ],
+      "de": "groß"
+    },
+    "excrete": {
+      "lemma": "excrete",
+      "pos": "verb",
+      "definition": "to pass waste matter out of the body",
+      "synonyms": [
+        "discharge",
+        "expel",
+        "eliminate"
+      ],
+      "de": "ausscheiden"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "hundred": {
+      "lemma": "hundred",
+      "pos": "number",
+      "definition": "the number 100",
+      "synonyms": [
+        "one hundred",
+        "century"
+      ],
+      "de": "hundert"
+    },
+    "kilograms": {
+      "lemma": "kilogram",
+      "pos": "noun",
+      "definition": "a unit of weight equal to 1,000 grams",
+      "synonyms": [
+        "kilo",
+        "kg"
+      ],
+      "de": "das Kilogramm"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "traced": {
+      "lemma": "trace",
+      "pos": "verb",
+      "definition": "to find out where something came from",
+      "synonyms": [
+        "track down",
+        "follow back",
+        "identify"
+      ],
+      "de": "zurückverfolgen"
+    },
+    "grains": {
+      "lemma": "grain",
+      "pos": "noun",
+      "definition": "very small, hard pieces of a substance such as sand or dust",
+      "synonyms": [
+        "particles",
+        "granules",
+        "specks"
+      ],
+      "de": "das Korn, das Körnchen"
+    },
+    "bahamian": {
+      "lemma": "Bahamian",
+      "pos": "proper noun",
+      "definition": "of the Bahamas, a group of islands in the Atlantic southeast of Florida",
+      "synonyms": [],
+      "de": "bahamaisch, auf den Bahamas"
+    },
+    "sources": {
+      "lemma": "source",
+      "pos": "noun",
+      "definition": "the place or thing something comes from",
+      "synonyms": [
+        "origin",
+        "root",
+        "provenance"
+      ],
+      "de": "die Quelle, die Herkunft"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or create something from a material",
+      "synonyms": [
+        "produce",
+        "create",
+        "fashion"
+      ],
+      "de": "herstellen, machen"
+    },
+    "fifth": {
+      "lemma": "fifth",
+      "pos": "noun",
+      "definition": "one of five equal parts of something",
+      "synonyms": [
+        "20 percent",
+        "one in five"
+      ],
+      "de": "das Fünftel"
+    },
+    "consisted": {
+      "lemma": "consist",
+      "pos": "verb",
+      "definition": "to be made up of something",
+      "synonyms": [
+        "comprised",
+        "was made up",
+        "contained"
+      ],
+      "de": "bestehen (aus)"
+    },
+    "skeletons": {
+      "lemma": "skeleton",
+      "pos": "noun",
+      "definition": "the hard frame or shell that supports or protects an organism's body",
+      "synonyms": [
+        "frame",
+        "shell",
+        "framework"
+      ],
+      "de": "das Skelett"
+    },
+    "foraminifera": {
+      "lemma": "foraminifera",
+      "pos": "noun",
+      "definition": "tiny single-celled sea organisms that build shells",
+      "synonyms": [
+        "forams",
+        "protists"
+      ],
+      "de": "die Foraminiferen"
+    },
+    "single-celled": {
+      "lemma": "single-celled",
+      "pos": "adjective",
+      "definition": "made up of only one cell",
+      "synonyms": [
+        "unicellular",
+        "one-celled"
+      ],
+      "de": "einzellig"
+    },
+    "organisms": {
+      "lemma": "organism",
+      "pos": "noun",
+      "definition": "a living thing",
+      "synonyms": [
+        "creatures",
+        "life forms",
+        "beings"
+      ],
+      "de": "der Organismus, das Lebewesen"
+    },
+    "calcifying": {
+      "lemma": "calcify",
+      "pos": "verb",
+      "definition": "to build hard parts out of calcium carbonate (chalky mineral)",
+      "synonyms": [
+        "harden",
+        "mineralize",
+        "ossify"
+      ],
+      "de": "verkalken, Kalk bilden"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to mention or point out",
+      "synonyms": [
+        "observe",
+        "remark",
+        "point out"
+      ],
+      "de": "bemerken, feststellen"
+    },
+    "matter": {
+      "lemma": "matter",
+      "pos": "verb",
+      "definition": "to be important or have an effect",
+      "synonyms": [
+        "count",
+        "make a difference",
+        "be important"
+      ],
+      "de": "von Bedeutung sein, eine Rolle spielen"
+    },
+    "coasts": {
+      "lemma": "coast",
+      "pos": "noun",
+      "definition": "the land beside the sea",
+      "synonyms": [
+        "shore",
+        "coastline",
+        "seaboard"
+      ],
+      "de": "die Küste"
+    },
+    "scarce": {
+      "lemma": "scarce",
+      "pos": "adjective",
+      "definition": "present only in small numbers or amounts",
+      "synonyms": [
+        "rare",
+        "sparse",
+        "few",
+        "lacking"
+      ],
+      "de": "selten, knapp"
+    },
+    "concludes": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "to decide something is true after thinking about the evidence",
+      "synonyms": [
+        "infer",
+        "deduce",
+        "determine"
+      ],
+      "de": "schlussfolgern, folgern"
+    },
+    "fish": {
+      "lemma": "fish",
+      "pos": "noun",
+      "definition": "an animal that lives in water and breathes through gills",
+      "synonyms": [
+        "sea creature",
+        "finfish"
+      ],
+      "de": "der Fisch"
+    },
+    "reputation": {
+      "lemma": "reputation",
+      "pos": "noun",
+      "definition": "what people generally think of someone",
+      "synonyms": [
+        "standing",
+        "renown",
+        "fame"
+      ],
+      "de": "der Ruf, das Ansehen"
+    },
+    "maker": {
+      "lemma": "maker",
+      "pos": "noun",
+      "definition": "a person or thing that makes something",
+      "synonyms": [
+        "producer",
+        "creator",
+        "source"
+      ],
+      "de": "der Hersteller, der Erzeuger"
+    },
+    "rests": {
+      "lemma": "rest",
+      "pos": "verb",
+      "definition": "\"rest on\": to depend on or be based on",
+      "synonyms": [
+        "depends",
+        "relies",
+        "is based"
+      ],
+      "de": "beruhen"
+    },
+    "striking": {
+      "lemma": "striking",
+      "pos": "adjective",
+      "definition": "very noticeable and impressive",
+      "synonyms": [
+        "remarkable",
+        "impressive",
+        "conspicuous",
+        "dramatic"
+      ],
+      "de": "auffällig, beeindruckend"
+    },
+    "output": {
+      "lemma": "output",
+      "pos": "noun",
+      "definition": "the amount that something produces",
+      "synonyms": [
+        "production",
+        "yield",
+        "amount produced"
+      ],
+      "de": "die Produktion, der Ausstoß"
+    },
+    "studies": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a piece of research",
+      "synonyms": [
+        "research",
+        "investigation",
+        "inquiry"
+      ],
+      "de": "die Studie"
+    },
+    "actually": {
+      "lemma": "actually",
+      "pos": "adverb",
+      "definition": "in fact; really",
+      "synonyms": [
+        "really",
+        "in fact",
+        "truly"
+      ],
+      "de": "tatsächlich, wirklich"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to express something clearly in words",
+      "synonyms": [
+        "express",
+        "declare",
+        "say"
+      ],
+      "de": "darlegen, angeben"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or point being expressed",
+      "synonyms": [
+        "point",
+        "concept",
+        "message"
+      ],
+      "de": "die Idee, der Gedanke"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "outcompete": {
+      "lemma": "outcompete",
+      "pos": "verb",
+      "definition": "to do better than another organism in getting food or space",
+      "synonyms": [
+        "outdo",
+        "outmatch",
+        "beat"
+      ],
+      "de": "verdrängen, überflügeln"
+    },
+    "food": {
+      "lemma": "food",
+      "pos": "noun",
+      "definition": "something that living things eat",
+      "synonyms": [
+        "nourishment",
+        "nutrition",
+        "fare"
+      ],
+      "de": "die Nahrung"
+    },
+    "reefs": {
+      "lemma": "reef",
+      "pos": "noun",
+      "definition": "a ridge of coral or rock just below the surface of the sea",
+      "synonyms": [
+        "coral reef",
+        "bank",
+        "shoal"
+      ],
+      "de": "das Riff"
+    },
+    "produce": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to make or create something",
+      "synonyms": [
+        "make",
+        "create",
+        "generate"
+      ],
+      "de": "erzeugen, hervorbringen"
+    },
+    "research": {
+      "lemma": "research",
+      "pos": "noun",
+      "definition": "careful study to discover new facts",
+      "synonyms": [
+        "investigation",
+        "study",
+        "inquiry"
+      ],
+      "de": "die Forschung"
+    },
+    "confirms": {
+      "lemma": "confirm",
+      "pos": "verb",
+      "definition": "to show that something is true",
+      "synonyms": [
+        "verifies",
+        "supports",
+        "proves"
+      ],
+      "de": "bestätigen"
+    },
+    "earlier": {
+      "lemma": "earlier",
+      "pos": "adjective",
+      "definition": "happening before something else",
+      "synonyms": [
+        "previous",
+        "prior",
+        "former"
+      ],
+      "de": "früher"
+    },
+    "estimates": {
+      "lemma": "estimate",
+      "pos": "noun",
+      "definition": "a careful guess about an amount",
+      "synonyms": [
+        "calculations",
+        "approximations",
+        "assessments"
+      ],
+      "de": "die Schätzung"
+    },
+    "course": {
+      "lemma": "course",
+      "pos": "noun",
+      "definition": "'over the course of': during the whole of a period",
+      "synonyms": [
+        "duration",
+        "span",
+        "length"
+      ],
+      "de": "der Verlauf"
+    },
+    "consists": {
+      "lemma": "consist",
+      "pos": "verb",
+      "definition": "to be made up of something ('consist of')",
+      "synonyms": [
+        "comprise",
+        "be composed",
+        "be made up"
+      ],
+      "de": "bestehen (aus)"
+    },
+    "amounts": {
+      "lemma": "amount",
+      "pos": "noun",
+      "definition": "a quantity of something",
+      "synonyms": [
+        "quantity",
+        "measure",
+        "volume"
+      ],
+      "de": "die Menge"
+    },
+    "findings": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "result",
+        "discovery",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show or point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "contribute": {
+      "lemma": "contribute",
+      "pos": "verb",
+      "definition": "to add to something or help to cause it",
+      "synonyms": [
+        "add",
+        "supply",
+        "give"
+      ],
+      "de": "beitragen"
+    },
+    "beach": {
+      "lemma": "beach",
+      "pos": "noun",
+      "definition": "an area of sand beside the sea; used before a noun ('beach sand')",
+      "synonyms": [
+        "shore",
+        "seashore",
+        "strand"
+      ],
+      "de": "der Strand, Strand-"
+    },
+    "commonly": {
+      "lemma": "commonly",
+      "pos": "adverb",
+      "definition": "by many people; usually",
+      "synonyms": [
+        "widely",
+        "generally",
+        "usually"
+      ],
+      "de": "allgemein, gewöhnlich"
+    },
+    "assumed": {
+      "lemma": "assume",
+      "pos": "verb",
+      "definition": "to believe something is true without proof",
+      "synonyms": [
+        "suppose",
+        "presume",
+        "take for granted"
+      ],
+      "de": "annehmen, voraussetzen"
+    }
+  }
+}

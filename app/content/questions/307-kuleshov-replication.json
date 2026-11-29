@@ -1,0 +1,985 @@
+{
+  "id": "q-kuleshov-replication",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "Around 1920, Soviet filmmaker Lev Kuleshov reportedly cut the same close-up of an actor's expressionless face together with shots of a bowl of soup, a child in a coffin and a woman on a sofa."
+    },
+    {
+      "kind": "note",
+      "text": "Audiences were said to have praised the actor's subtle expressions of hunger, grief and desire, though his face never changed."
+    },
+    {
+      "kind": "note",
+      "text": "Kuleshov's original footage is lost, and accounts of the experiment differ."
+    },
+    {
+      "kind": "note",
+      "text": "In a 2016 replication, psychologist Imogen Vey showed 36 viewers close-ups of several different actors rather than a single one, each paired with an emotional scene."
+    },
+    {
+      "kind": "note",
+      "text": "Vey's viewers rated the faces as more emotional when they followed emotional scenes, though the effect was strong after sad scenes and almost absent after scenes suggesting hunger."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to emphasize how the replication's results differed from the results reported for Kuleshov's original experiment. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Kuleshov reportedly used one actor's face, whereas Vey used faces of several actors; even so, her 36 viewers, like his audiences, rated the faces as more emotional after emotional scenes.",
+    "B": "The hunger Kuleshov's audiences reportedly saw in an unchanging face scarcely appeared in Vey's study, though her viewers did read emotion into faces that followed sad scenes.",
+    "C": "Kuleshov's results survive only in differing accounts of lost footage, while Vey's were measured directly: her 36 viewers rated faces as more emotional after emotional scenes.",
+    "D": "In Vey's 2016 replication, the effect of an emotional scene on how viewers rated a face was strong when the scene was sad but almost absent when it suggested hunger."
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "The goal asks for a difference between two sets of results: the reported original results and Vey's. B sets them side by side on the one point where they part: the original audiences reportedly saw hunger in the actor's face (note 2), while in Vey's study scenes suggesting hunger had almost no effect (note 5). The closing clause notes where the results agreed, but the weight of the sentence is on the difference.",
+  "why": {
+    "A": "It names a difference, but in method (one actor versus several), and the result it reports is a similarity: both sets of viewers read emotion into the faces.",
+    "C": "It contrasts how the two sets of results are documented (differing accounts of lost footage versus direct measurement), not what the results were; the result it gives for Vey matches the original.",
+    "D": "The strongest trap: it reports the very result that departs from the original, but it compares sad and hungry scenes within Vey's study and never mentions the original audiences, who reportedly saw hunger (note 2), so no difference from the original results is shown."
+  },
+  "glossary": {
+    "soviet": {
+      "lemma": "Soviet",
+      "pos": "adjective",
+      "definition": "of the Soviet Union, the state that grew out of the Russian Revolution",
+      "synonyms": [
+        "Communist Russian",
+        "USSR"
+      ],
+      "de": "sowjetisch"
+    },
+    "filmmaker": {
+      "lemma": "filmmaker",
+      "pos": "noun",
+      "definition": "a person who directs or makes films",
+      "synonyms": [
+        "director",
+        "moviemaker"
+      ],
+      "de": "der Filmemacher"
+    },
+    "lev": {
+      "lemma": "Lev Kuleshov",
+      "pos": "proper noun",
+      "definition": "first name of Lev Kuleshov (1899–1970), a Soviet film director",
+      "synonyms": [],
+      "de": "Lew (Vorname)"
+    },
+    "kuleshov": {
+      "lemma": "Kuleshov",
+      "pos": "proper noun",
+      "definition": "Lev Kuleshov, Soviet filmmaker and film theorist",
+      "synonyms": [],
+      "de": "Kuleschow"
+    },
+    "reportedly": {
+      "lemma": "reportedly",
+      "pos": "adverb",
+      "definition": "according to what people say, without proof",
+      "synonyms": [
+        "supposedly",
+        "allegedly",
+        "by some accounts"
+      ],
+      "de": "angeblich, Berichten zufolge"
+    },
+    "cut": {
+      "lemma": "cut",
+      "pos": "verb",
+      "definition": "(of film) to join shots together by editing",
+      "synonyms": [
+        "edited",
+        "spliced",
+        "joined"
+      ],
+      "de": "schneiden, montieren"
+    },
+    "close-up": {
+      "lemma": "close-up",
+      "pos": "noun",
+      "definition": "a film shot taken from very near, showing a face in detail",
+      "synonyms": [
+        "closeup",
+        "close shot",
+        "detail shot"
+      ],
+      "de": "die Großaufnahme"
+    },
+    "actor": {
+      "lemma": "actor",
+      "pos": "noun",
+      "definition": "a person who performs roles in films or plays",
+      "synonyms": [
+        "performer",
+        "player"
+      ],
+      "de": "der Schauspieler"
+    },
+    "expressionless": {
+      "lemma": "expressionless",
+      "pos": "adjective",
+      "definition": "showing no feeling",
+      "synonyms": [
+        "blank",
+        "impassive",
+        "deadpan"
+      ],
+      "de": "ausdruckslos"
+    },
+    "face": {
+      "lemma": "face",
+      "pos": "noun",
+      "definition": "the front of the head, with the eyes, nose and mouth",
+      "synonyms": [
+        "countenance",
+        "features",
+        "visage"
+      ],
+      "de": "das Gesicht"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "definition": "as a whole; in combination",
+      "synonyms": [
+        "combined",
+        "jointly",
+        "collectively"
+      ],
+      "de": "zusammen"
+    },
+    "shots": {
+      "lemma": "shot",
+      "pos": "noun",
+      "definition": "a continuous piece of film taken by one camera",
+      "synonyms": [
+        "take",
+        "sequence",
+        "frame"
+      ],
+      "de": "die Einstellung, die Aufnahme"
+    },
+    "bowl": {
+      "lemma": "bowl",
+      "pos": "noun",
+      "definition": "a round deep dish",
+      "synonyms": [
+        "dish",
+        "basin"
+      ],
+      "de": "die Schüssel"
+    },
+    "soup": {
+      "lemma": "soup",
+      "pos": "noun",
+      "definition": "a hot liquid food",
+      "synonyms": [
+        "broth",
+        "stew"
+      ],
+      "de": "die Suppe"
+    },
+    "child": {
+      "lemma": "child",
+      "pos": "noun",
+      "definition": "a young human being",
+      "synonyms": [
+        "kid",
+        "youngster",
+        "minor"
+      ],
+      "de": "das Kind"
+    },
+    "coffin": {
+      "lemma": "coffin",
+      "pos": "noun",
+      "definition": "a box in which a dead body is buried",
+      "synonyms": [
+        "casket",
+        "box"
+      ],
+      "de": "der Sarg"
+    },
+    "woman": {
+      "lemma": "woman",
+      "pos": "noun",
+      "definition": "an adult female person",
+      "synonyms": [
+        "lady",
+        "female"
+      ],
+      "de": "die Frau"
+    },
+    "sofa": {
+      "lemma": "sofa",
+      "pos": "noun",
+      "definition": "a long soft seat for several people",
+      "synonyms": [
+        "couch",
+        "settee"
+      ],
+      "de": "das Sofa"
+    },
+    "audiences": {
+      "lemma": "audience",
+      "pos": "noun",
+      "definition": "the people watching a performance",
+      "synonyms": [
+        "spectators",
+        "viewers",
+        "public"
+      ],
+      "de": "das Publikum"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "definition": "to state; \"were said to\": were reported to",
+      "synonyms": [
+        "reported",
+        "claimed",
+        "stated"
+      ],
+      "de": "sagen; es hieß, dass"
+    },
+    "praised": {
+      "lemma": "praise",
+      "pos": "verb",
+      "definition": "to express approval or admiration",
+      "synonyms": [
+        "acclaimed",
+        "commended",
+        "applauded"
+      ],
+      "de": "loben"
+    },
+    "subtle": {
+      "lemma": "subtle",
+      "pos": "adjective",
+      "definition": "delicate and hard to notice",
+      "synonyms": [
+        "fine",
+        "delicate",
+        "nuanced"
+      ],
+      "de": "subtil, fein"
+    },
+    "expressions": {
+      "lemma": "expression",
+      "pos": "noun",
+      "definition": "the look on someone's face that shows a feeling",
+      "synonyms": [
+        "look",
+        "countenance",
+        "air"
+      ],
+      "de": "der Gesichtsausdruck"
+    },
+    "hunger": {
+      "lemma": "hunger",
+      "pos": "noun",
+      "definition": "the feeling of needing food",
+      "synonyms": [
+        "appetite",
+        "starvation",
+        "craving"
+      ],
+      "de": "der Hunger"
+    },
+    "grief": {
+      "lemma": "grief",
+      "pos": "noun",
+      "definition": "deep sorrow, especially over a loss or a harm",
+      "synonyms": [
+        "sorrow",
+        "anguish",
+        "distress"
+      ],
+      "de": "der Kummer, die Trauer"
+    },
+    "desire": {
+      "lemma": "desire",
+      "pos": "noun",
+      "definition": "a strong wish for someone or something",
+      "synonyms": [
+        "longing",
+        "yearning",
+        "passion"
+      ],
+      "de": "das Verlangen, die Begierde"
+    },
+    "changed": {
+      "lemma": "change",
+      "pos": "verb",
+      "definition": "to become different",
+      "synonyms": [
+        "altered",
+        "grown different",
+        "transformed"
+      ],
+      "de": "sich verändern"
+    },
+    "original": {
+      "lemma": "original",
+      "pos": "adjective",
+      "definition": "existing at first, before any change",
+      "synonyms": [
+        "initial",
+        "first",
+        "earlier"
+      ],
+      "de": "ursprünglich"
+    },
+    "footage": {
+      "lemma": "footage",
+      "pos": "noun",
+      "definition": "film that has been shot",
+      "synonyms": [
+        "film",
+        "reels",
+        "recording"
+      ],
+      "de": "das Filmmaterial"
+    },
+    "lost": {
+      "lemma": "lose",
+      "pos": "verb",
+      "definition": "to no longer have something",
+      "synonyms": [
+        "forfeit",
+        "be deprived of",
+        "miss"
+      ],
+      "de": "verlieren"
+    },
+    "accounts": {
+      "lemma": "account",
+      "pos": "noun",
+      "definition": "a written description or history of events",
+      "synonyms": [
+        "history",
+        "narrative",
+        "description"
+      ],
+      "de": "die Darstellung, der Bericht"
+    },
+    "experiment": {
+      "lemma": "experiment",
+      "pos": "noun",
+      "definition": "a test done to discover something",
+      "synonyms": [
+        "trial",
+        "test",
+        "study"
+      ],
+      "de": "das Experiment"
+    },
+    "differ": {
+      "lemma": "differ",
+      "pos": "verb",
+      "definition": "to be not the same",
+      "synonyms": [
+        "vary",
+        "diverge",
+        "contrast"
+      ],
+      "de": "sich unterscheiden"
+    },
+    "replication": {
+      "lemma": "replication",
+      "pos": "noun",
+      "definition": "a repeat of an experiment to see whether the results hold",
+      "synonyms": [
+        "repetition",
+        "rerun",
+        "reproduction"
+      ],
+      "de": "die Replikation, die Wiederholung"
+    },
+    "psychologist": {
+      "lemma": "psychologist",
+      "pos": "noun",
+      "definition": "an expert who studies the mind and behavior",
+      "synonyms": [
+        "behavioral scientist",
+        "mind researcher"
+      ],
+      "de": "der Psychologe, die Psychologin"
+    },
+    "imogen": {
+      "lemma": "Imogen Vey",
+      "pos": "proper noun",
+      "definition": "first name of Imogen Vey, a psychologist in the notes (an invented scholar)",
+      "synonyms": [],
+      "de": "Imogen (Vorname)"
+    },
+    "vey": {
+      "lemma": "Vey",
+      "pos": "proper noun",
+      "definition": "family name of Imogen Vey, a psychologist in the notes",
+      "synonyms": [],
+      "de": "Vey (Nachname)"
+    },
+    "showed": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to have or display something that can be seen or measured",
+      "synonyms": [
+        "displayed",
+        "exhibited",
+        "revealed"
+      ],
+      "de": "zeigen, aufweisen"
+    },
+    "viewers": {
+      "lemma": "viewer",
+      "pos": "noun",
+      "definition": "a person who looks at something, such as a picture",
+      "synonyms": [
+        "observer",
+        "onlooker",
+        "spectator"
+      ],
+      "de": "der Betrachter, die Betrachterin"
+    },
+    "close-ups": {
+      "lemma": "close-up",
+      "pos": "noun",
+      "definition": "film shots taken from very near, showing faces in detail",
+      "synonyms": [
+        "closeups",
+        "close shots",
+        "detail shots"
+      ],
+      "de": "die Großaufnahme"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "different": {
+      "lemma": "different",
+      "pos": "adjective",
+      "definition": "not the same as another",
+      "synonyms": [
+        "distinct",
+        "various",
+        "separate"
+      ],
+      "de": "verschieden, unterschiedlich"
+    },
+    "actors": {
+      "lemma": "actor",
+      "pos": "noun",
+      "definition": "people who perform roles in films or plays",
+      "synonyms": [
+        "performers",
+        "players"
+      ],
+      "de": "der Schauspieler"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "definition": "only one",
+      "synonyms": [
+        "one",
+        "sole",
+        "lone",
+        "individual"
+      ],
+      "de": "einzig, einzeln"
+    },
+    "paired": {
+      "lemma": "pair",
+      "pos": "verb",
+      "definition": "to put one thing together with another",
+      "synonyms": [
+        "matched",
+        "coupled",
+        "combined"
+      ],
+      "de": "paaren, kombinieren"
+    },
+    "emotional": {
+      "lemma": "emotional",
+      "pos": "adjective",
+      "definition": "relating to feelings",
+      "synonyms": [
+        "psychological",
+        "affective",
+        "inner"
+      ],
+      "de": "emotional, seelisch"
+    },
+    "scene": {
+      "lemma": "scene",
+      "pos": "noun",
+      "definition": "a part of a film showing events in one place",
+      "synonyms": [
+        "shot",
+        "sequence",
+        "episode"
+      ],
+      "de": "die Szene"
+    },
+    "rated": {
+      "lemma": "rate",
+      "pos": "verb",
+      "definition": "to judge the level or quality of something",
+      "synonyms": [
+        "judged",
+        "assessed",
+        "ranked"
+      ],
+      "de": "einschätzen, bewerten"
+    },
+    "faces": {
+      "lemma": "face",
+      "pos": "noun",
+      "definition": "the front of the head, with the eyes, nose and mouth",
+      "synonyms": [
+        "countenance",
+        "features",
+        "visage"
+      ],
+      "de": "das Gesicht"
+    },
+    "followed": {
+      "lemma": "follow",
+      "pos": "verb",
+      "definition": "to come after something in time",
+      "synonyms": [
+        "succeed",
+        "come after",
+        "ensue"
+      ],
+      "de": "folgen"
+    },
+    "scenes": {
+      "lemma": "scene",
+      "pos": "noun",
+      "definition": "a part of a film in which events happen in one place",
+      "synonyms": [
+        "sequence",
+        "episode",
+        "segment"
+      ],
+      "de": "die Szene"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a change that something causes",
+      "synonyms": [
+        "impact",
+        "influence",
+        "result"
+      ],
+      "de": "die Wirkung, der Effekt"
+    },
+    "strong": {
+      "lemma": "strong",
+      "pos": "adjective",
+      "definition": "powerful and intense",
+      "synonyms": [
+        "powerful",
+        "violent",
+        "fierce"
+      ],
+      "de": "stark, heftig"
+    },
+    "sad": {
+      "lemma": "sad",
+      "pos": "adjective",
+      "definition": "showing or causing sorrow",
+      "synonyms": [
+        "sorrowful",
+        "mournful",
+        "unhappy"
+      ],
+      "de": "traurig"
+    },
+    "absent": {
+      "lemma": "absent",
+      "pos": "adjective",
+      "definition": "not present",
+      "synonyms": [
+        "missing",
+        "lacking",
+        "nonexistent"
+      ],
+      "de": "abwesend, fehlend"
+    },
+    "suggesting": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to bring an idea or feeling to mind",
+      "synonyms": [
+        "evoking",
+        "implying",
+        "hinting at"
+      ],
+      "de": "andeuten, nahelegen"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "written down",
+        "made",
+        "jotted down"
+      ],
+      "de": "(Notizen) machen, anfertigen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "short pieces of writing that help you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "emphasize": {
+      "lemma": "emphasize",
+      "pos": "verb",
+      "definition": "to give special importance to something",
+      "synonyms": [
+        "stress",
+        "highlight",
+        "underline"
+      ],
+      "de": "betonen, hervorheben"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "what is found at the end of an experiment or study",
+      "synonyms": [
+        "findings",
+        "outcomes",
+        "data"
+      ],
+      "de": "das Ergebnis"
+    },
+    "differed": {
+      "lemma": "differ",
+      "pos": "verb",
+      "definition": "to be unlike something else",
+      "synonyms": [
+        "varied",
+        "contrasted",
+        "departed"
+      ],
+      "de": "sich unterscheiden"
+    },
+    "reported": {
+      "lemma": "report",
+      "pos": "verb",
+      "definition": "to tell people about something that happened",
+      "synonyms": [
+        "tell",
+        "describe",
+        "relate"
+      ],
+      "de": "berichten, schildern"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employed",
+        "utilized",
+        "applied"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand (shows a contrast)",
+      "synonyms": [
+        "while",
+        "although",
+        "but"
+      ],
+      "de": "während, wohingegen"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "definition": "similar to",
+      "synonyms": [
+        "similar to",
+        "resembling",
+        "akin to"
+      ],
+      "de": "ähnlich, wie"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "definition": "to notice or perceive something",
+      "synonyms": [
+        "perceived",
+        "noticed",
+        "detected"
+      ],
+      "de": "sehen, erkennen"
+    },
+    "unchanging": {
+      "lemma": "unchanging",
+      "pos": "adjective",
+      "definition": "staying the same",
+      "synonyms": [
+        "fixed",
+        "constant",
+        "unvarying"
+      ],
+      "de": "unverändert, gleichbleibend"
+    },
+    "scarcely": {
+      "lemma": "scarcely",
+      "pos": "adverb",
+      "definition": "almost not",
+      "synonyms": [
+        "barely",
+        "hardly"
+      ],
+      "de": "kaum"
+    },
+    "appeared": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to be shown or present somewhere",
+      "synonyms": [
+        "show",
+        "feature",
+        "be displayed"
+      ],
+      "de": "erscheinen, stehen"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a detailed piece of research on a subject",
+      "synonyms": [
+        "research",
+        "investigation",
+        "analysis"
+      ],
+      "de": "die Studie, die Untersuchung"
+    },
+    "read": {
+      "lemma": "read",
+      "pos": "verb",
+      "definition": "(\"read into\") to see a meaning in something that may not be there",
+      "synonyms": [
+        "interpreted",
+        "saw",
+        "found"
+      ],
+      "de": "hineinlesen, deuten"
+    },
+    "emotion": {
+      "lemma": "emotion",
+      "pos": "noun",
+      "definition": "a strong feeling such as grief or joy",
+      "synonyms": [
+        "feeling",
+        "sentiment",
+        "passion"
+      ],
+      "de": "das Gefühl, die Emotion"
+    },
+    "survive": {
+      "lemma": "survive",
+      "pos": "verb",
+      "definition": "to continue to exist",
+      "synonyms": [
+        "remain",
+        "endure",
+        "persist"
+      ],
+      "de": "überdauern, erhalten sein"
+    },
+    "differing": {
+      "lemma": "differing",
+      "pos": "adjective",
+      "definition": "not the same as each other",
+      "synonyms": [
+        "conflicting",
+        "varying",
+        "divergent"
+      ],
+      "de": "voneinander abweichend"
+    },
+    "measured": {
+      "lemma": "measure",
+      "pos": "verb",
+      "definition": "to find the size or amount of something with tests or tools",
+      "synonyms": [
+        "recorded",
+        "quantified",
+        "gauged"
+      ],
+      "de": "messen"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "in a clear, immediate way, without anything in between",
+      "synonyms": [
+        "straightforwardly",
+        "immediately",
+        "plainly"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "suggested": {
+      "lemma": "suggested",
+      "pos": "adjective",
+      "definition": "put forward as an idea",
+      "synonyms": [
+        "proposed",
+        "recommended",
+        "offered"
+      ],
+      "de": "vorgeschlagen"
+    }
+  }
+}

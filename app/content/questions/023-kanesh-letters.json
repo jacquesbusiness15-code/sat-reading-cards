@@ -1,0 +1,1042 @@
+{
+  "id": "q-kanesh-letters",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "blocks": [
+    {
+      "label": "Text 1",
+      "text": "Cuneiform, the wedge-shaped script of ancient Mesopotamia, used several hundred signs, many with more than one reading. Mastering it took years of schooling, historian Ruth Calloway notes, and so she concludes that reading and writing in Mesopotamia remained the preserve of professional scribes, whom everyone else hired when a letter or contract was needed."
+    },
+    {
+      "label": "Text 2",
+      "text": "Thousands of clay tablets found in merchants' houses at Kanesh, an Assyrian trading colony in Anatolia active around 1900 BCE, include letters that merchants and their relatives apparently wrote themselves. Assyriologist Daniel Ostrander observes that these writers relied on a pared-down repertoire of roughly two hundred signs, spelling words mostly by sound, and that their handwriting often lacks the polish of trained scribes."
+    }
+  ],
+  "question": "Based on the texts, how would Ostrander (Text 2) most likely respond to Calloway's conclusion (Text 1)?",
+  "choices": {
+    "A": "He would agree with it, since the letters from Kanesh show that merchants depended on hired scribes for their correspondence.",
+    "B": "He would suggest that it may not apply to every group, since some nonspecialists evidently wrote using a limited set of signs.",
+    "C": "He would argue that cuneiform was in fact a simple script that required no lengthy training to master.",
+    "D": "He would claim that the Kanesh tablets prove most people in Mesopotamia could read and write."
+  },
+  "answer": "B",
+  "explanation": "Calloway concludes that writing was confined to professional scribes. Ostrander describes merchants and relatives who \"apparently wrote themselves\" with a \"pared-down repertoire\" of signs and untrained handwriting. That is a counterexample from one community, so he would qualify her conclusion rather than reject cuneiform's difficulty.",
+  "why": {
+    "A": "Contradicts Text 2. Ostrander's point is that the letters were not written by trained scribes.",
+    "C": "Overgeneralizes. The merchants used a reduced set of signs; that does not make the full script simple, and Ostrander does not dispute that it had hundreds of signs.",
+    "D": "Scope error. Evidence from merchant families in one trading colony cannot show that most people throughout Mesopotamia were literate."
+  },
+  "glossary": {
+    "cuneiform": {
+      "lemma": "cuneiform",
+      "pos": "noun",
+      "definition": "the ancient writing system of Mesopotamia, made of wedge-shaped marks pressed into clay",
+      "synonyms": [
+        "wedge script",
+        "wedge writing"
+      ],
+      "de": "die Keilschrift"
+    },
+    "wedge-shaped": {
+      "lemma": "wedge-shaped",
+      "pos": "adjective",
+      "definition": "thick at one end and pointed at the other, like a wedge",
+      "synonyms": [
+        "tapered",
+        "triangular",
+        "cuneate"
+      ],
+      "de": "keilförmig"
+    },
+    "script": {
+      "lemma": "script",
+      "pos": "noun",
+      "definition": "a system of written characters",
+      "synonyms": [
+        "writing system",
+        "alphabet",
+        "characters"
+      ],
+      "de": "die Schrift"
+    },
+    "ancient": {
+      "lemma": "ancient",
+      "pos": "adjective",
+      "definition": "belonging to the very distant past",
+      "synonyms": [
+        "antique",
+        "early",
+        "archaic"
+      ],
+      "de": "antik, alt"
+    },
+    "mesopotamia": {
+      "lemma": "Mesopotamia",
+      "pos": "proper noun",
+      "definition": "the ancient region between the Tigris and Euphrates rivers, mostly in present-day Iraq",
+      "synonyms": [],
+      "de": "Mesopotamien"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "utilize",
+        "apply"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "hundred": {
+      "lemma": "hundred",
+      "pos": "number",
+      "definition": "the number 100",
+      "synonyms": [
+        "one hundred",
+        "century"
+      ],
+      "de": "hundert"
+    },
+    "signs": {
+      "lemma": "sign",
+      "pos": "noun",
+      "definition": "a written mark that stands for a word or sound",
+      "synonyms": [
+        "character",
+        "symbol",
+        "glyph"
+      ],
+      "de": "das Zeichen, das Schriftzeichen"
+    },
+    "reading": {
+      "lemma": "reading",
+      "pos": "noun",
+      "definition": "a way a written sign can be pronounced or understood",
+      "synonyms": [
+        "value",
+        "pronunciation",
+        "interpretation"
+      ],
+      "de": "die Lesung, der Lautwert"
+    },
+    "mastering": {
+      "lemma": "master",
+      "pos": "verb",
+      "definition": "to learn a skill completely",
+      "synonyms": [
+        "learn",
+        "grasp",
+        "acquire"
+      ],
+      "de": "beherrschen, meistern"
+    },
+    "took": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to need or require (time)",
+      "synonyms": [
+        "require",
+        "need",
+        "demand"
+      ],
+      "de": "dauern, erfordern"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "schooling": {
+      "lemma": "schooling",
+      "pos": "noun",
+      "definition": "education received at a school",
+      "synonyms": [
+        "education",
+        "instruction",
+        "training"
+      ],
+      "de": "die Schulbildung, die Ausbildung"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "ruth": {
+      "lemma": "Ruth",
+      "pos": "proper noun",
+      "definition": "first name of Ruth Calloway, a historian in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Historikerin"
+    },
+    "calloway": {
+      "lemma": "Calloway",
+      "pos": "proper noun",
+      "definition": "surname of Ruth Calloway, a historian in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Historikerin"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to mention or point out",
+      "synonyms": [
+        "observe",
+        "remark",
+        "point out"
+      ],
+      "de": "bemerken, feststellen"
+    },
+    "concludes": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "to decide something is true after thinking about the evidence",
+      "synonyms": [
+        "infer",
+        "deduce",
+        "determine"
+      ],
+      "de": "schlussfolgern, folgern"
+    },
+    "writing": {
+      "lemma": "writing",
+      "pos": "noun",
+      "definition": "the activity of putting words on a surface",
+      "synonyms": [
+        "penmanship",
+        "composition",
+        "inscription"
+      ],
+      "de": "das Schreiben"
+    },
+    "remained": {
+      "lemma": "remain",
+      "pos": "verb",
+      "definition": "to stay in the same state",
+      "synonyms": [
+        "stay",
+        "continue",
+        "persist"
+      ],
+      "de": "bleiben"
+    },
+    "preserve": {
+      "lemma": "preserve",
+      "pos": "noun",
+      "definition": "an activity reserved for one particular group",
+      "synonyms": [
+        "domain",
+        "province",
+        "monopoly"
+      ],
+      "de": "die Domäne, das Vorrecht"
+    },
+    "professional": {
+      "lemma": "professional",
+      "pos": "adjective",
+      "definition": "doing something as a paid job that needs special training",
+      "synonyms": [
+        "trained",
+        "expert",
+        "career"
+      ],
+      "de": "professionell, Berufs-"
+    },
+    "scribes": {
+      "lemma": "scribe",
+      "pos": "noun",
+      "definition": "a person whose job was to write documents by hand",
+      "synonyms": [
+        "copyist",
+        "writer",
+        "clerk"
+      ],
+      "de": "der Schreiber"
+    },
+    "everyone": {
+      "lemma": "everyone",
+      "pos": "pronoun",
+      "definition": "every person",
+      "synonyms": [
+        "everybody",
+        "all",
+        "each person"
+      ],
+      "de": "jeder, alle"
+    },
+    "else": {
+      "lemma": "else",
+      "pos": "adverb",
+      "definition": "other; in addition",
+      "synonyms": [
+        "other",
+        "besides",
+        "apart from that"
+      ],
+      "de": "sonst, andere"
+    },
+    "hired": {
+      "lemma": "hire",
+      "pos": "verb",
+      "definition": "to pay someone to do a job",
+      "synonyms": [
+        "employ",
+        "engage",
+        "take on"
+      ],
+      "de": "anheuern, beauftragen"
+    },
+    "letter": {
+      "lemma": "letter",
+      "pos": "noun",
+      "definition": "a written message sent to someone",
+      "synonyms": [
+        "message",
+        "note",
+        "missive"
+      ],
+      "de": "der Brief"
+    },
+    "contract": {
+      "lemma": "contract",
+      "pos": "noun",
+      "definition": "a formal legal agreement between two or more people",
+      "synonyms": [
+        "agreement",
+        "deal",
+        "compact"
+      ],
+      "de": "der Vertrag"
+    },
+    "needed": {
+      "lemma": "need",
+      "pos": "verb",
+      "definition": "to require something",
+      "synonyms": [
+        "require",
+        "must have",
+        "depend on"
+      ],
+      "de": "brauchen, benötigen"
+    },
+    "thousands": {
+      "lemma": "thousand",
+      "pos": "noun",
+      "definition": "the number 1,000; \"thousands\" means a very large number",
+      "synonyms": [
+        "many",
+        "scores",
+        "multitudes"
+      ],
+      "de": "das Tausend; Tausende"
+    },
+    "clay": {
+      "lemma": "clay",
+      "pos": "noun",
+      "definition": "soft earth that can be shaped when wet and hardens when dried",
+      "synonyms": [
+        "earth",
+        "mud",
+        "loam"
+      ],
+      "de": "der Ton, der Lehm"
+    },
+    "tablets": {
+      "lemma": "tablet",
+      "pos": "noun",
+      "definition": "a flat slab of clay or stone with writing on it",
+      "synonyms": [
+        "slab",
+        "tablet of clay",
+        "plaque"
+      ],
+      "de": "die Tafel, die Tontafel"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something",
+      "synonyms": [
+        "discover",
+        "uncover",
+        "come across"
+      ],
+      "de": "finden, entdecken"
+    },
+    "merchants": {
+      "lemma": "merchant",
+      "pos": "noun",
+      "definition": "a person who buys and sells goods as a business",
+      "synonyms": [
+        "trader",
+        "dealer",
+        "businessman"
+      ],
+      "de": "der Kaufmann, der Händler"
+    },
+    "houses": {
+      "lemma": "house",
+      "pos": "noun",
+      "definition": "a building where people live",
+      "synonyms": [
+        "home",
+        "dwelling",
+        "residence"
+      ],
+      "de": "das Haus"
+    },
+    "kanesh": {
+      "lemma": "Kanesh",
+      "pos": "proper noun",
+      "definition": "an ancient city in Anatolia (present-day Turkey), site of an Assyrian trading colony",
+      "synonyms": [],
+      "de": "Kanesch"
+    },
+    "assyrian": {
+      "lemma": "Assyrian",
+      "pos": "adjective",
+      "definition": "from or relating to Assyria, an ancient state in northern Mesopotamia",
+      "synonyms": [
+        "of Assyria",
+        "Mesopotamian"
+      ],
+      "de": "assyrisch"
+    },
+    "trading": {
+      "lemma": "trading",
+      "pos": "adjective",
+      "definition": "relating to buying and selling goods",
+      "synonyms": [
+        "commercial",
+        "mercantile",
+        "trade"
+      ],
+      "de": "Handels-"
+    },
+    "colony": {
+      "lemma": "colony",
+      "pos": "noun",
+      "definition": "a community of people from one place settled in another",
+      "synonyms": [
+        "settlement",
+        "outpost",
+        "enclave"
+      ],
+      "de": "die Kolonie, die Niederlassung"
+    },
+    "anatolia": {
+      "lemma": "Anatolia",
+      "pos": "proper noun",
+      "definition": "the large peninsula that forms most of present-day Turkey",
+      "synonyms": [],
+      "de": "Anatolien"
+    },
+    "active": {
+      "lemma": "active",
+      "pos": "adjective",
+      "definition": "operating; doing business",
+      "synonyms": [
+        "operating",
+        "functioning",
+        "in use"
+      ],
+      "de": "aktiv, tätig"
+    },
+    "bce": {
+      "lemma": "BCE",
+      "pos": "abbreviation",
+      "definition": "before the Common Era; used for years before year 1",
+      "synonyms": [
+        "BC",
+        "before Christ"
+      ],
+      "de": "v. u. Z. (vor unserer Zeitrechnung)"
+    },
+    "include": {
+      "lemma": "include",
+      "pos": "verb",
+      "definition": "to contain something as a part",
+      "synonyms": [
+        "contain",
+        "comprise",
+        "incorporate"
+      ],
+      "de": "enthalten, umfassen"
+    },
+    "letters": {
+      "lemma": "letter",
+      "pos": "noun",
+      "definition": "a written message sent to someone",
+      "synonyms": [
+        "correspondence",
+        "messages",
+        "epistles"
+      ],
+      "de": "der Brief"
+    },
+    "relatives": {
+      "lemma": "relative",
+      "pos": "noun",
+      "definition": "a member of one's family",
+      "synonyms": [
+        "family member",
+        "kin",
+        "relation"
+      ],
+      "de": "der/die Verwandte"
+    },
+    "apparently": {
+      "lemma": "apparently",
+      "pos": "adverb",
+      "definition": "as far as one can tell from the evidence",
+      "synonyms": [
+        "seemingly",
+        "evidently",
+        "it appears"
+      ],
+      "de": "offenbar, anscheinend"
+    },
+    "wrote": {
+      "lemma": "write",
+      "pos": "verb",
+      "definition": "to put words on a surface",
+      "synonyms": [
+        "pen",
+        "put down",
+        "compose"
+      ],
+      "de": "schreiben"
+    },
+    "assyriologist": {
+      "lemma": "Assyriologist",
+      "pos": "noun",
+      "definition": "a scholar who studies the languages and history of ancient Mesopotamia",
+      "synonyms": [
+        "Mesopotamia scholar",
+        "cuneiformist",
+        "orientalist"
+      ],
+      "de": "der Assyriologe, die Assyriologin"
+    },
+    "daniel": {
+      "lemma": "Daniel",
+      "pos": "proper noun",
+      "definition": "first name of Daniel Ostrander, an Assyriologist in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Assyriologen"
+    },
+    "ostrander": {
+      "lemma": "Ostrander",
+      "pos": "proper noun",
+      "definition": "surname of Daniel Ostrander, an Assyriologist in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Assyriologen"
+    },
+    "observes": {
+      "lemma": "observe",
+      "pos": "verb",
+      "definition": "to make a remark or point out",
+      "synonyms": [
+        "remark",
+        "note",
+        "point out"
+      ],
+      "de": "bemerken, feststellen"
+    },
+    "writers": {
+      "lemma": "writer",
+      "pos": "noun",
+      "definition": "a person who writes something, such as a letter",
+      "synonyms": [
+        "author",
+        "correspondent",
+        "penman"
+      ],
+      "de": "der Schreiber, der Verfasser"
+    },
+    "relied": {
+      "lemma": "rely",
+      "pos": "verb",
+      "definition": "to depend on something (rely on)",
+      "synonyms": [
+        "depend",
+        "count on",
+        "lean on"
+      ],
+      "de": "sich verlassen, angewiesen sein"
+    },
+    "pared-down": {
+      "lemma": "pared-down",
+      "pos": "adjective",
+      "definition": "reduced to only what is necessary",
+      "synonyms": [
+        "stripped-down",
+        "reduced",
+        "simplified"
+      ],
+      "de": "reduziert, abgespeckt"
+    },
+    "repertoire": {
+      "lemma": "repertoire",
+      "pos": "noun",
+      "definition": "the whole set of things a person uses or can do",
+      "synonyms": [
+        "range",
+        "stock",
+        "inventory"
+      ],
+      "de": "das Repertoire"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "approximately",
+      "synonyms": [
+        "about",
+        "approximately",
+        "around"
+      ],
+      "de": "ungefähr, etwa"
+    },
+    "spelling": {
+      "lemma": "spell",
+      "pos": "verb",
+      "definition": "to write a word with its letters or signs",
+      "synonyms": [
+        "write out",
+        "render",
+        "transcribe"
+      ],
+      "de": "buchstabieren, schreiben"
+    },
+    "words": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language that has a meaning",
+      "synonyms": [
+        "terms",
+        "expressions"
+      ],
+      "de": "das Wort"
+    },
+    "mostly": {
+      "lemma": "mostly",
+      "pos": "adverb",
+      "definition": "mainly; most of the time",
+      "synonyms": [
+        "mainly",
+        "largely",
+        "chiefly"
+      ],
+      "de": "hauptsächlich, meist"
+    },
+    "sound": {
+      "lemma": "sound",
+      "pos": "noun",
+      "definition": "what is heard when something is said (\"by sound\" = phonetically)",
+      "synonyms": [
+        "pronunciation",
+        "phonetics",
+        "noise"
+      ],
+      "de": "der Laut, der Klang"
+    },
+    "handwriting": {
+      "lemma": "handwriting",
+      "pos": "noun",
+      "definition": "the way a person writes by hand",
+      "synonyms": [
+        "script",
+        "penmanship",
+        "hand"
+      ],
+      "de": "die Handschrift"
+    },
+    "lacks": {
+      "lemma": "lack",
+      "pos": "verb",
+      "definition": "to be without something",
+      "synonyms": [
+        "miss",
+        "want",
+        "be without"
+      ],
+      "de": "fehlen, entbehren"
+    },
+    "polish": {
+      "lemma": "polish",
+      "pos": "noun",
+      "definition": "a refined, skilled quality",
+      "synonyms": [
+        "refinement",
+        "finish",
+        "elegance"
+      ],
+      "de": "der Schliff, die Eleganz"
+    },
+    "trained": {
+      "lemma": "trained",
+      "pos": "adjective",
+      "definition": "taught the skills of a profession",
+      "synonyms": [
+        "schooled",
+        "qualified",
+        "skilled"
+      ],
+      "de": "ausgebildet, geschult"
+    },
+    "based": {
+      "lemma": "base",
+      "pos": "verb",
+      "definition": "used in \"based on\": using something as the reason or starting point",
+      "synonyms": [
+        "founded",
+        "grounded",
+        "relying"
+      ],
+      "de": "basierend (auf), ausgehend (von)"
+    },
+    "texts": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a written passage",
+      "synonyms": [
+        "passages",
+        "writings",
+        "excerpts"
+      ],
+      "de": "der Text"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "respond": {
+      "lemma": "respond",
+      "pos": "verb",
+      "definition": "to react or reply to something",
+      "synonyms": [
+        "reply",
+        "react",
+        "answer"
+      ],
+      "de": "reagieren, antworten"
+    },
+    "conclusion": {
+      "lemma": "conclusion",
+      "pos": "noun",
+      "definition": "a judgment reached by reasoning",
+      "synonyms": [
+        "judgment",
+        "inference",
+        "verdict"
+      ],
+      "de": "die Schlussfolgerung"
+    },
+    "agree": {
+      "lemma": "agree",
+      "pos": "verb",
+      "definition": "to have the same opinion",
+      "synonyms": [
+        "concur",
+        "accept",
+        "go along with"
+      ],
+      "de": "zustimmen"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove or make clear",
+      "synonyms": [
+        "demonstrate",
+        "prove",
+        "reveal"
+      ],
+      "de": "zeigen, belegen"
+    },
+    "depended": {
+      "lemma": "depend",
+      "pos": "verb",
+      "definition": "to need something in order to function (\"depend on\")",
+      "synonyms": [
+        "rely",
+        "count",
+        "lean"
+      ],
+      "de": "abhängen (von), angewiesen sein (auf)"
+    },
+    "correspondence": {
+      "lemma": "correspondence",
+      "pos": "noun",
+      "definition": "letters sent and received",
+      "synonyms": [
+        "letters",
+        "mail",
+        "communication"
+      ],
+      "de": "die Korrespondenz, der Briefwechsel"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to put forward an idea for consideration",
+      "synonyms": [
+        "propose",
+        "put forward",
+        "hint"
+      ],
+      "de": "nahelegen, andeuten"
+    },
+    "apply": {
+      "lemma": "apply",
+      "pos": "verb",
+      "definition": "to be relevant or true for someone or something",
+      "synonyms": [
+        "hold",
+        "be relevant",
+        "pertain"
+      ],
+      "de": "gelten, zutreffen"
+    },
+    "group": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of people considered together",
+      "synonyms": [
+        "community",
+        "set",
+        "body"
+      ],
+      "de": "die Gruppe"
+    },
+    "nonspecialists": {
+      "lemma": "nonspecialist",
+      "pos": "noun",
+      "definition": "a person without special training in a field",
+      "synonyms": [
+        "layperson",
+        "amateur",
+        "nonexpert"
+      ],
+      "de": "der Laie, der Nichtfachmann"
+    },
+    "evidently": {
+      "lemma": "evidently",
+      "pos": "adverb",
+      "definition": "in a way that is clear from the evidence",
+      "synonyms": [
+        "clearly",
+        "apparently",
+        "plainly"
+      ],
+      "de": "offensichtlich, offenbar"
+    },
+    "using": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "applying",
+        "employing",
+        "drawing on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "limited": {
+      "lemma": "limited",
+      "pos": "adjective",
+      "definition": "restricted in size or amount",
+      "synonyms": [
+        "restricted",
+        "small",
+        "reduced"
+      ],
+      "de": "begrenzt, eingeschränkt"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "noun",
+      "definition": "a group of things that belong together",
+      "synonyms": [
+        "collection",
+        "group",
+        "series"
+      ],
+      "de": "der Satz, die Menge"
+    },
+    "argue": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "fact": {
+      "lemma": "fact",
+      "pos": "noun",
+      "definition": "something that is true; \"in fact\" means actually",
+      "synonyms": [
+        "truth",
+        "reality",
+        "actuality"
+      ],
+      "de": "die Tatsache; tatsächlich (in fact)"
+    },
+    "simple": {
+      "lemma": "simple",
+      "pos": "adjective",
+      "definition": "easy to understand or use",
+      "synonyms": [
+        "easy",
+        "uncomplicated",
+        "basic"
+      ],
+      "de": "einfach"
+    },
+    "required": {
+      "lemma": "require",
+      "pos": "verb",
+      "definition": "to need something",
+      "synonyms": [
+        "need",
+        "demand",
+        "call for"
+      ],
+      "de": "erfordern, benötigen"
+    },
+    "lengthy": {
+      "lemma": "lengthy",
+      "pos": "adjective",
+      "definition": "lasting a long time",
+      "synonyms": [
+        "long",
+        "extended",
+        "prolonged"
+      ],
+      "de": "langwierig, lang"
+    },
+    "training": {
+      "lemma": "training",
+      "pos": "noun",
+      "definition": "the process of learning the skills for a job",
+      "synonyms": [
+        "instruction",
+        "schooling",
+        "education"
+      ],
+      "de": "die Ausbildung"
+    },
+    "master": {
+      "lemma": "master",
+      "pos": "verb",
+      "definition": "to learn a skill completely",
+      "synonyms": [
+        "learn",
+        "grasp",
+        "acquire"
+      ],
+      "de": "beherrschen, meistern"
+    },
+    "claim": {
+      "lemma": "claim",
+      "pos": "verb",
+      "definition": "to say that something is true",
+      "synonyms": [
+        "assert",
+        "maintain",
+        "contend"
+      ],
+      "de": "behaupten"
+    },
+    "prove": {
+      "lemma": "prove",
+      "pos": "verb",
+      "definition": "to show that something is definitely true",
+      "synonyms": [
+        "demonstrate",
+        "establish",
+        "confirm"
+      ],
+      "de": "beweisen"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "definition": "persons; human beings",
+      "synonyms": [
+        "persons",
+        "inhabitants",
+        "population"
+      ],
+      "de": "die Menschen, die Leute"
+    },
+    "read": {
+      "lemma": "read",
+      "pos": "verb",
+      "definition": "to look at and understand written words",
+      "synonyms": [
+        "peruse",
+        "decipher",
+        "look at"
+      ],
+      "de": "lesen"
+    },
+    "write": {
+      "lemma": "write",
+      "pos": "verb",
+      "definition": "to put words on a surface",
+      "synonyms": [
+        "pen",
+        "inscribe",
+        "compose"
+      ],
+      "de": "schreiben"
+    }
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "id": "q-whale-pulse-speed",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "Because sound in seawater travels at roughly 1,500 meters per second, a speed more than four times greater than ______, the low-frequency pulses of a blue whale, which can exceed 180 decibels, may reach a hydrophone hundreds of kilometers away in a few minutes."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "air",
+    "B": "sound in air",
+    "C": "those in air",
+    "D": "that in air"
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "The appositive compares \"a speed\" with something, so the other side must also be a speed. \"That in air\" means \"the speed in air\": \"that\" is singular, matching \"speed.\"",
+  "why": {
+    "A": "Illogical comparison. It compares a speed with air itself, not with the speed of sound in air.",
+    "B": "Illogical comparison. It compares a speed (\"a speed more than four times greater\") with sound, not with the speed of sound in air; the sentence needs a speed on both sides.",
+    "C": "Pronoun agreement error. \"Those\" is plural, but it stands for the singular \"speed\"; there is only one speed of sound in air."
+  },
+  "glossary": {
+    "sound": {
+      "lemma": "sound",
+      "pos": "noun",
+      "definition": "vibrations that travel through air or water and can be heard",
+      "synonyms": [
+        "noise",
+        "acoustic waves",
+        "tone"
+      ],
+      "de": "der Schall, der Ton"
+    },
+    "seawater": {
+      "lemma": "seawater",
+      "pos": "noun",
+      "definition": "salt water from the sea",
+      "synonyms": [
+        "salt water",
+        "brine",
+        "ocean water"
+      ],
+      "de": "das Meerwasser"
+    },
+    "travels": {
+      "lemma": "travel",
+      "pos": "verb",
+      "definition": "to move from one place to another",
+      "synonyms": [
+        "moves",
+        "goes",
+        "passes"
+      ],
+      "de": "sich ausbreiten, reisen"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "about; not exactly",
+      "synonyms": [
+        "approximately",
+        "about",
+        "around"
+      ],
+      "de": "ungefähr"
+    },
+    "meters": {
+      "lemma": "meter",
+      "pos": "noun",
+      "definition": "a unit of length, about 39 inches",
+      "synonyms": [
+        "metre",
+        "m"
+      ],
+      "de": "der Meter"
+    },
+    "per": {
+      "lemma": "per",
+      "pos": "preposition",
+      "definition": "for each",
+      "synonyms": [
+        "each",
+        "a",
+        "every"
+      ],
+      "de": "pro"
+    },
+    "speed": {
+      "lemma": "speed",
+      "pos": "noun",
+      "definition": "how fast something moves",
+      "synonyms": [
+        "velocity",
+        "rate",
+        "pace"
+      ],
+      "de": "die Geschwindigkeit"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "used for multiplying (\"four times\" = multiplied by four)",
+      "synonyms": [
+        "fold",
+        "multiple"
+      ],
+      "de": "-mal"
+    },
+    "greater": {
+      "lemma": "great",
+      "pos": "adjective",
+      "definition": "large in amount (\"greater\" = larger)",
+      "synonyms": [
+        "larger",
+        "higher",
+        "bigger"
+      ],
+      "de": "größer"
+    },
+    "low-frequency": {
+      "lemma": "low-frequency",
+      "pos": "adjective",
+      "definition": "with few vibrations per second, so deep in pitch",
+      "synonyms": [
+        "deep",
+        "low-pitched",
+        "bass"
+      ],
+      "de": "niederfrequent, tieffrequent"
+    },
+    "pulses": {
+      "lemma": "pulse",
+      "pos": "noun",
+      "definition": "a short burst of sound",
+      "synonyms": [
+        "burst",
+        "beat",
+        "call"
+      ],
+      "de": "der Impuls"
+    },
+    "blue": {
+      "lemma": "blue whale",
+      "pos": "noun",
+      "definition": "used with \"whale\": the largest animal on Earth",
+      "synonyms": [
+        "rorqual",
+        "baleen whale"
+      ],
+      "de": "der Blauwal"
+    },
+    "whale": {
+      "lemma": "whale",
+      "pos": "noun",
+      "definition": "a very large sea mammal",
+      "synonyms": [
+        "cetacean",
+        "leviathan",
+        "rorqual"
+      ],
+      "de": "der Wal"
+    },
+    "exceed": {
+      "lemma": "exceed",
+      "pos": "verb",
+      "definition": "to be more than",
+      "synonyms": [
+        "surpass",
+        "top",
+        "go beyond"
+      ],
+      "de": "überschreiten"
+    },
+    "decibels": {
+      "lemma": "decibel",
+      "pos": "noun",
+      "definition": "a unit that measures how loud a sound is",
+      "synonyms": [
+        "dB",
+        "loudness unit"
+      ],
+      "de": "das Dezibel"
+    },
+    "reach": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at",
+      "synonyms": [
+        "arrive at",
+        "get to",
+        "attain"
+      ],
+      "de": "erreichen"
+    },
+    "hydrophone": {
+      "lemma": "hydrophone",
+      "pos": "noun",
+      "definition": "a microphone for listening under water",
+      "synonyms": [
+        "underwater microphone",
+        "sonar receiver"
+      ],
+      "de": "das Hydrofon"
+    },
+    "hundreds": {
+      "lemma": "hundred",
+      "pos": "noun",
+      "definition": "the number 100 (\"hundreds of\" = many hundred)",
+      "synonyms": [
+        "century",
+        "many"
+      ],
+      "de": "das Hundert"
+    },
+    "kilometers": {
+      "lemma": "kilometer",
+      "pos": "noun",
+      "definition": "a unit of length equal to 1,000 meters",
+      "synonyms": [
+        "km",
+        "kilometre"
+      ],
+      "de": "der Kilometer"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "definition": "at a distance",
+      "synonyms": [
+        "distant",
+        "off",
+        "removed"
+      ],
+      "de": "entfernt"
+    },
+    "minutes": {
+      "lemma": "minute",
+      "pos": "noun",
+      "definition": "a period of sixty seconds",
+      "synonyms": [
+        "min",
+        "moment"
+      ],
+      "de": "die Minute"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "air": {
+      "lemma": "air",
+      "pos": "noun",
+      "definition": "the mixture of gases around the earth",
+      "synonyms": [
+        "atmosphere",
+        "sky",
+        "ether"
+      ],
+      "de": "die Luft"
+    }
+  }
+}

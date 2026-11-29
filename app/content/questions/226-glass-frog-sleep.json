@@ -1,0 +1,915 @@
+{
+  "id": "q-glass-frog-sleep",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "Glass frogs are small tree frogs of Central and South America."
+    },
+    {
+      "kind": "note",
+      "text": "Their skin and muscles are largely translucent, but red blood cells, which strongly absorb and scatter light, would ordinarily make their blood vessels visible."
+    },
+    {
+      "kind": "note",
+      "text": "Biologist Mireya Calderón and her team observed the frogs using photoacoustic imaging, a technique that detects sound waves produced when tissue absorbs light."
+    },
+    {
+      "kind": "note",
+      "text": "While the frogs slept, nearly 90% of their red blood cells were packed into the liver, and the frogs became two to three times more transparent."
+    },
+    {
+      "kind": "note",
+      "text": "When the frogs were awake and active or under anesthesia, the cells returned to circulation."
+    },
+    {
+      "kind": "note",
+      "text": "Packing so many red cells together would normally cause dangerous blood clots, which the frogs somehow avoid."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to explain why glass frogs are most transparent while asleep, to an audience unfamiliar with glass frogs. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Glass frogs, small tree frogs of Central and South America, become two to three times more transparent while they sleep than while they are awake and active.",
+    "B": "During sleep, glass frogs pack nearly 90% of their red blood cells into the liver, clearing their vessels of the cells that would otherwise absorb and scatter light.",
+    "C": "Glass frogs, tree frogs with largely see-through skin and muscles, are clearest asleep because they then move nearly 90% of their light-absorbing red blood cells into the liver.",
+    "D": "Glass frogs, tree frogs with largely translucent skin and muscles, somehow avoid the dangerous clots that packing nearly 90% of their red blood cells together would normally cause."
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "The goal has two parts: explain why sleep makes the frogs most transparent, and do it for readers who do not know glass frogs. C introduces the frogs (tree frogs with see-through skin and muscles) and gives the reason: during sleep the red blood cells, which absorb light, are moved into the liver (notes 2 and 4).",
+  "why": {
+    "A": "It introduces glass frogs and states that they are more transparent asleep, but it reports the result without explaining why.",
+    "B": "The strongest trap: it gives the right explanation, but it never says what glass frogs are, so it assumes knowledge this audience lacks.",
+    "D": "It introduces the frogs and mentions the packed red cells, but it explains a different puzzle, how the frogs avoid blood clots, not why sleep makes them transparent."
+  },
+  "glossary": {
+    "glass": {
+      "lemma": "glass frog",
+      "pos": "noun",
+      "definition": "(in \"glass frog\") a small tree frog whose body can be partly seen through",
+      "synonyms": [
+        "see-through frog",
+        "centrolenid"
+      ],
+      "de": "der Glasfrosch"
+    },
+    "frogs": {
+      "lemma": "frog",
+      "pos": "noun",
+      "definition": "a small jumping animal with smooth skin that lives near water or in trees",
+      "synonyms": [
+        "amphibians",
+        "anurans"
+      ],
+      "de": "der Frosch"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "minor"
+      ],
+      "de": "klein"
+    },
+    "tree": {
+      "lemma": "tree",
+      "pos": "noun",
+      "definition": "a tall plant with a wooden trunk; here, \"tree frog\" means a frog that lives in trees",
+      "synonyms": [
+        "arboreal",
+        "tree-dwelling"
+      ],
+      "de": "der Baum"
+    },
+    "central": {
+      "lemma": "Central America",
+      "pos": "proper noun",
+      "definition": "(in \"Central America\") the narrow land between Mexico and South America",
+      "synonyms": [],
+      "de": "Mittelamerika"
+    },
+    "south": {
+      "lemma": "South America",
+      "pos": "proper noun",
+      "definition": "(in \"South America\") the continent south of Central America",
+      "synonyms": [],
+      "de": "Südamerika"
+    },
+    "america": {
+      "lemma": "America",
+      "pos": "proper noun",
+      "definition": "part of the names \"Central America\" and \"South America\"",
+      "synonyms": [],
+      "de": "Amerika"
+    },
+    "skin": {
+      "lemma": "skin",
+      "pos": "noun",
+      "definition": "the outer covering of an animal's body",
+      "synonyms": [
+        "hide",
+        "integument"
+      ],
+      "de": "die Haut"
+    },
+    "muscles": {
+      "lemma": "muscle",
+      "pos": "noun",
+      "definition": "the body tissue that tightens and relaxes to make the body move",
+      "synonyms": [
+        "muscle tissue",
+        "sinews",
+        "flesh"
+      ],
+      "de": "der Muskel"
+    },
+    "largely": {
+      "lemma": "largely",
+      "pos": "adverb",
+      "definition": "mostly; to a great extent",
+      "synonyms": [
+        "mostly",
+        "mainly",
+        "chiefly"
+      ],
+      "de": "weitgehend, größtenteils"
+    },
+    "translucent": {
+      "lemma": "translucent",
+      "pos": "adjective",
+      "definition": "letting light pass through, so that things behind can be partly seen",
+      "synonyms": [
+        "see-through",
+        "clear",
+        "transparent"
+      ],
+      "de": "durchscheinend, lichtdurchlässig"
+    },
+    "red": {
+      "lemma": "red",
+      "pos": "adjective",
+      "definition": "of the colour of blood",
+      "synonyms": [
+        "scarlet",
+        "crimson"
+      ],
+      "de": "rot"
+    },
+    "blood": {
+      "lemma": "blood",
+      "pos": "noun",
+      "definition": "the red liquid that flows through the body",
+      "synonyms": [
+        "lifeblood",
+        "gore"
+      ],
+      "de": "das Blut"
+    },
+    "cells": {
+      "lemma": "cell",
+      "pos": "noun",
+      "definition": "the smallest living unit of a body; \"red blood cells\" carry oxygen in the blood",
+      "synonyms": [
+        "corpuscles",
+        "units"
+      ],
+      "de": "die Zelle"
+    },
+    "strongly": {
+      "lemma": "strongly",
+      "pos": "adverb",
+      "definition": "to a great degree",
+      "synonyms": [
+        "powerfully",
+        "intensely",
+        "greatly"
+      ],
+      "de": "stark"
+    },
+    "absorb": {
+      "lemma": "absorb",
+      "pos": "verb",
+      "definition": "to take in light instead of letting it pass",
+      "synonyms": [
+        "take in",
+        "soak up",
+        "retain"
+      ],
+      "de": "absorbieren, aufnehmen"
+    },
+    "scatter": {
+      "lemma": "scatter",
+      "pos": "verb",
+      "definition": "to send light off in many directions",
+      "synonyms": [
+        "disperse",
+        "diffuse",
+        "spread"
+      ],
+      "de": "streuen"
+    },
+    "light": {
+      "lemma": "light",
+      "pos": "noun",
+      "definition": "the energy that makes things visible",
+      "synonyms": [
+        "illumination",
+        "radiance"
+      ],
+      "de": "das Licht"
+    },
+    "ordinarily": {
+      "lemma": "ordinarily",
+      "pos": "adverb",
+      "definition": "usually; in the normal case",
+      "synonyms": [
+        "usually",
+        "normally",
+        "as a rule"
+      ],
+      "de": "gewöhnlich, normalerweise"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause something to be or become",
+      "synonyms": [
+        "render",
+        "cause to be"
+      ],
+      "de": "machen, lassen"
+    },
+    "vessels": {
+      "lemma": "vessel",
+      "pos": "noun",
+      "definition": "a tube that carries blood through the body",
+      "synonyms": [
+        "veins",
+        "arteries",
+        "blood tubes"
+      ],
+      "de": "das Gefäß, das Blutgefäß"
+    },
+    "visible": {
+      "lemma": "visible",
+      "pos": "adjective",
+      "definition": "able to be seen",
+      "synonyms": [
+        "noticeable",
+        "observable",
+        "apparent"
+      ],
+      "de": "sichtbar"
+    },
+    "biologist": {
+      "lemma": "biologist",
+      "pos": "noun",
+      "definition": "a scientist who studies living things",
+      "synonyms": [
+        "life scientist",
+        "naturalist"
+      ],
+      "de": "der Biologe, die Biologin"
+    },
+    "mireya": {
+      "lemma": "Mireya Calderón",
+      "pos": "proper noun",
+      "definition": "first name of the biologist in the notes (an invented researcher)",
+      "synonyms": [],
+      "de": "Mireya (Vorname)"
+    },
+    "calderón": {
+      "lemma": "Calderón",
+      "pos": "proper noun",
+      "definition": "family name of the biologist in the notes",
+      "synonyms": [],
+      "de": "Calderón (Nachname)"
+    },
+    "team": {
+      "lemma": "team",
+      "pos": "noun",
+      "definition": "a group of people working together",
+      "synonyms": [
+        "group",
+        "crew",
+        "unit"
+      ],
+      "de": "das Team"
+    },
+    "observed": {
+      "lemma": "observe",
+      "pos": "verb",
+      "definition": "to watch something carefully in order to study it",
+      "synonyms": [
+        "watched",
+        "studied",
+        "monitored"
+      ],
+      "de": "beobachten"
+    },
+    "using": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to work with a tool or method for a purpose",
+      "synonyms": [
+        "employing",
+        "applying",
+        "with"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "photoacoustic": {
+      "lemma": "photoacoustic",
+      "pos": "adjective",
+      "definition": "using sound waves that are produced when light is absorbed",
+      "synonyms": [
+        "optoacoustic",
+        "light-and-sound"
+      ],
+      "de": "photoakustisch"
+    },
+    "imaging": {
+      "lemma": "imaging",
+      "pos": "noun",
+      "definition": "making pictures of the inside of a body or object",
+      "synonyms": [
+        "scanning",
+        "visualization"
+      ],
+      "de": "die Bildgebung"
+    },
+    "technique": {
+      "lemma": "technique",
+      "pos": "noun",
+      "definition": "a particular way of doing something, especially in science",
+      "synonyms": [
+        "method",
+        "procedure",
+        "approach"
+      ],
+      "de": "die Technik, das Verfahren"
+    },
+    "detects": {
+      "lemma": "detect",
+      "pos": "verb",
+      "definition": "to notice or measure something that is hard to see",
+      "synonyms": [
+        "senses",
+        "picks up",
+        "registers"
+      ],
+      "de": "erfassen, nachweisen"
+    },
+    "sound": {
+      "lemma": "sound",
+      "pos": "noun",
+      "definition": "vibrations that travel through air, water or tissue",
+      "synonyms": [
+        "noise",
+        "acoustic energy"
+      ],
+      "de": "der Schall"
+    },
+    "waves": {
+      "lemma": "wave",
+      "pos": "noun",
+      "definition": "a movement of energy that travels in a repeating pattern",
+      "synonyms": [
+        "vibrations",
+        "pulses",
+        "oscillations"
+      ],
+      "de": "die Welle"
+    },
+    "produced": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to cause to come into being",
+      "synonyms": [
+        "generated",
+        "created",
+        "made"
+      ],
+      "de": "erzeugen"
+    },
+    "tissue": {
+      "lemma": "tissue",
+      "pos": "noun",
+      "definition": "the material that a part of a body is made of",
+      "synonyms": [
+        "body matter",
+        "flesh"
+      ],
+      "de": "das Gewebe"
+    },
+    "absorbs": {
+      "lemma": "absorb",
+      "pos": "verb",
+      "definition": "to take in light instead of letting it pass",
+      "synonyms": [
+        "takes in",
+        "soaks up"
+      ],
+      "de": "absorbieren"
+    },
+    "slept": {
+      "lemma": "sleep",
+      "pos": "verb",
+      "definition": "to rest with the eyes closed and the mind unconscious",
+      "synonyms": [
+        "dozed",
+        "rested",
+        "slumbered"
+      ],
+      "de": "schlafen"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost",
+      "synonyms": [
+        "almost",
+        "close to",
+        "practically"
+      ],
+      "de": "fast, beinahe"
+    },
+    "packed": {
+      "lemma": "pack",
+      "pos": "verb",
+      "definition": "to press many things closely together into a space",
+      "synonyms": [
+        "crammed",
+        "stored",
+        "crowded"
+      ],
+      "de": "zusammendrängen, packen"
+    },
+    "liver": {
+      "lemma": "liver",
+      "pos": "noun",
+      "definition": "a large organ in the body that cleans the blood and stores substances",
+      "synonyms": [
+        "hepatic organ"
+      ],
+      "de": "die Leber"
+    },
+    "became": {
+      "lemma": "become",
+      "pos": "verb",
+      "definition": "to start to be",
+      "synonyms": [
+        "grew",
+        "turned",
+        "got"
+      ],
+      "de": "werden"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "used to multiply (in \"two to three times more\")",
+      "synonyms": [
+        "-fold",
+        "multiples"
+      ],
+      "de": "-mal"
+    },
+    "transparent": {
+      "lemma": "transparent",
+      "pos": "adjective",
+      "definition": "clear enough that you can see through it",
+      "synonyms": [
+        "see-through",
+        "clear",
+        "translucent"
+      ],
+      "de": "durchsichtig, transparent"
+    },
+    "awake": {
+      "lemma": "awake",
+      "pos": "adjective",
+      "definition": "not sleeping",
+      "synonyms": [
+        "conscious",
+        "alert",
+        "wakeful"
+      ],
+      "de": "wach"
+    },
+    "active": {
+      "lemma": "active",
+      "pos": "adjective",
+      "definition": "moving around and doing things",
+      "synonyms": [
+        "lively",
+        "moving",
+        "busy"
+      ],
+      "de": "aktiv"
+    },
+    "anesthesia": {
+      "lemma": "anesthesia",
+      "pos": "noun",
+      "definition": "a state of not feeling anything, caused by a drug, as in an operation",
+      "synonyms": [
+        "sedation",
+        "narcosis"
+      ],
+      "de": "die Narkose, die Betäubung"
+    },
+    "returned": {
+      "lemma": "return",
+      "pos": "verb",
+      "definition": "to go back to a place",
+      "synonyms": [
+        "went back",
+        "came back"
+      ],
+      "de": "zurückkehren"
+    },
+    "circulation": {
+      "lemma": "circulation",
+      "pos": "noun",
+      "definition": "the movement of blood around the body",
+      "synonyms": [
+        "bloodstream",
+        "blood flow"
+      ],
+      "de": "der Blutkreislauf"
+    },
+    "packing": {
+      "lemma": "pack",
+      "pos": "verb",
+      "definition": "pressing many things closely together into a space",
+      "synonyms": [
+        "cramming",
+        "crowding",
+        "storing"
+      ],
+      "de": "das Zusammendrängen"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "definition": "close to each other",
+      "synonyms": [
+        "jointly",
+        "side by side",
+        "collectively"
+      ],
+      "de": "zusammen"
+    },
+    "normally": {
+      "lemma": "normally",
+      "pos": "adverb",
+      "definition": "usually; in most cases",
+      "synonyms": [
+        "usually",
+        "ordinarily",
+        "typically"
+      ],
+      "de": "normalerweise"
+    },
+    "cause": {
+      "lemma": "cause",
+      "pos": "verb",
+      "definition": "to make something happen",
+      "synonyms": [
+        "bring about",
+        "lead to",
+        "produce"
+      ],
+      "de": "verursachen"
+    },
+    "dangerous": {
+      "lemma": "dangerous",
+      "pos": "adjective",
+      "definition": "likely to cause harm",
+      "synonyms": [
+        "harmful",
+        "hazardous",
+        "risky"
+      ],
+      "de": "gefährlich"
+    },
+    "clots": {
+      "lemma": "clot",
+      "pos": "noun",
+      "definition": "a thick lump that forms when blood becomes solid",
+      "synonyms": [
+        "clumps",
+        "thromboses",
+        "lumps"
+      ],
+      "de": "das Blutgerinnsel"
+    },
+    "somehow": {
+      "lemma": "somehow",
+      "pos": "adverb",
+      "definition": "in some way that is not known",
+      "synonyms": [
+        "in some way",
+        "by some means"
+      ],
+      "de": "irgendwie"
+    },
+    "avoid": {
+      "lemma": "avoid",
+      "pos": "verb",
+      "definition": "to keep something from happening",
+      "synonyms": [
+        "escape",
+        "prevent",
+        "evade"
+      ],
+      "de": "vermeiden"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "written down",
+        "made",
+        "jotted down"
+      ],
+      "de": "(Notizen) machen, anfertigen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short piece of writing that helps you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "audience": {
+      "lemma": "audience",
+      "pos": "noun",
+      "definition": "the people who read or hear something",
+      "synonyms": [
+        "readers",
+        "listeners",
+        "public"
+      ],
+      "de": "das Publikum, die Leserschaft"
+    },
+    "unfamiliar": {
+      "lemma": "unfamiliar",
+      "pos": "adjective",
+      "definition": "not known; not having knowledge of something",
+      "synonyms": [
+        "unacquainted",
+        "new to",
+        "uninformed"
+      ],
+      "de": "nicht vertraut, unbekannt"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "become": {
+      "lemma": "become",
+      "pos": "verb",
+      "definition": "to start to be",
+      "synonyms": [
+        "grow",
+        "turn",
+        "get"
+      ],
+      "de": "werden"
+    },
+    "see-through": {
+      "lemma": "see-through",
+      "pos": "adjective",
+      "definition": "clear enough that you can see through it",
+      "synonyms": [
+        "transparent",
+        "translucent",
+        "clear"
+      ],
+      "de": "durchsichtig"
+    },
+    "clearest": {
+      "lemma": "clear",
+      "pos": "adjective",
+      "definition": "easy to see through (superlative: most see-through)",
+      "synonyms": [
+        "most transparent",
+        "most see-through"
+      ],
+      "de": "am durchsichtigsten"
+    },
+    "asleep": {
+      "lemma": "asleep",
+      "pos": "adjective",
+      "definition": "sleeping",
+      "synonyms": [
+        "sleeping",
+        "dozing",
+        "slumbering"
+      ],
+      "de": "schlafend"
+    },
+    "sleep": {
+      "lemma": "sleep",
+      "pos": "verb",
+      "definition": "to rest with the eyes closed and the mind unconscious",
+      "synonyms": [
+        "doze",
+        "rest",
+        "slumber"
+      ],
+      "de": "schlafen"
+    },
+    "pack": {
+      "lemma": "pack",
+      "pos": "verb",
+      "definition": "to be pressed closely together into a space",
+      "synonyms": [
+        "cram",
+        "crowd",
+        "squeeze"
+      ],
+      "de": "sich zusammendrängen"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to make clear why something happens",
+      "synonyms": [
+        "account for",
+        "clarify",
+        "make clear"
+      ],
+      "de": "erklären"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "clearing": {
+      "lemma": "clear",
+      "pos": "verb",
+      "definition": "removing things from a place so it is empty",
+      "synonyms": [
+        "emptying",
+        "ridding",
+        "freeing"
+      ],
+      "de": "befreien, leeren"
+    },
+    "otherwise": {
+      "lemma": "otherwise",
+      "pos": "adverb",
+      "definition": "in other circumstances; if this did not happen",
+      "synonyms": [
+        "else",
+        "under other conditions"
+      ],
+      "de": "sonst, andernfalls"
+    },
+    "move": {
+      "lemma": "move",
+      "pos": "verb",
+      "definition": "to put something in a different place",
+      "synonyms": [
+        "shift",
+        "transfer",
+        "relocate"
+      ],
+      "de": "verlagern, bewegen"
+    },
+    "light-absorbing": {
+      "lemma": "light-absorbing",
+      "pos": "adjective",
+      "definition": "taking in light instead of letting it pass",
+      "synonyms": [
+        "light-blocking",
+        "opaque"
+      ],
+      "de": "lichtabsorbierend"
+    }
+  }
+}

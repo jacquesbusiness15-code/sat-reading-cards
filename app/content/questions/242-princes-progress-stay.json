@@ -1,0 +1,678 @@
+{
+  "id": "q-princes-progress-stay",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "The following text is from Christina Rossetti's 1866 poem \"The Prince's Progress.\" A prince has at last set out, after many delays, on the journey to the bride who has waited years for him. Distant voices sing of her condition."
+    },
+    {
+      "text": "'Is there life?—the lamp burns low; / Is there hope?—the coming is slow: / The promise promised so long ago, / The long promise, has not been kept. / Does she live?—does she die?—she slumbers so / Who so oft has wept. / 'Does she live?—does she die?—she languisheth / As a lily drooping to death, / As a drought-worn bird with failing breath, / As a lovely vine without a [[stay]], / As a tree whereof the owner saith, / \"Hew it down to-day.\"'"
+    }
+  ],
+  "question": "As used in the text, what does the word \"stay\" most nearly mean?",
+  "choices": {
+    "A": "reprieve",
+    "B": "support",
+    "C": "shelter",
+    "D": "restraint"
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "All three senses offered in A, B and D are real meanings of \"stay,\" so the choice depends on what the simile needs. The line belongs to a list that spells out how the bride \"languisheth\": a lily \"drooping to death,\" a bird in drought \"with failing breath.\" Each image is of something sinking and wasting away. A vine is a climbing plant that cannot hold itself up; without a prop to climb, it collapses, sprawls and withers, which is exactly a drooping, languishing death. \"Stay\" here therefore means a support or prop (the sense in the \"stays\" that hold up a ship's mast). The image also fits the stanza: the bride wastes away because the one she leans on has not come.",
+  "why": {
+    "A": "The strongest trap. A \"stay\" can mean a postponement of a sentence (a stay of execution), and the very next line has an owner ordering a tree to be cut down \"to-day,\" with no reprieve. But that is the tree's own simile. The vine line, like the lily and the bird, illustrates how the bride \"languisheth,\" slowly drooping; a missing reprieve explains being cut down, not wilting, and only a missing prop explains why a vine would droop.",
+    "C": "Tempting because the neighbouring images are of drought (\"drought-worn,\" \"failing breath\"), and a vine without shelter might wither. But \"shelter\" is not a meaning of \"stay\"; the choice fits the setting of the stanza, not the word.",
+    "D": "\"Stay\" can mean a check or restraint, and a \"lovely vine\" might seem to need trimming. But a vine without restraint would grow unchecked and rampant, the opposite of the drooping, wasting images the list builds; the simile describes collapse, not excess."
+  },
+  "glossary": {
+    "following": {
+      "lemma": "following",
+      "pos": "adjective",
+      "definition": "coming next in time",
+      "synonyms": [
+        "next",
+        "subsequent",
+        "succeeding"
+      ],
+      "de": "folgend, nachfolgend"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "christina": {
+      "lemma": "Christina",
+      "pos": "proper noun",
+      "definition": "first name of Christina Rossetti, English poet (1830–1894)",
+      "synonyms": [],
+      "de": "Christina (Vorname)"
+    },
+    "rossetti": {
+      "lemma": "Rossetti",
+      "pos": "proper noun",
+      "definition": "surname of Christina Rossetti, English poet (1830–1894)",
+      "synonyms": [],
+      "de": "Rossetti (Nachname)"
+    },
+    "poem": {
+      "lemma": "poem",
+      "pos": "noun",
+      "definition": "a piece of writing in verse",
+      "synonyms": [
+        "verse",
+        "lyric",
+        "ode"
+      ],
+      "de": "das Gedicht"
+    },
+    "prince": {
+      "lemma": "prince",
+      "pos": "noun",
+      "definition": "the son of a king or queen; a royal man",
+      "synonyms": [
+        "royal",
+        "heir",
+        "nobleman"
+      ],
+      "de": "der Prinz"
+    },
+    "progress": {
+      "lemma": "progress",
+      "pos": "noun",
+      "definition": "a journey forward, especially a slow or ceremonial one",
+      "synonyms": [
+        "journey",
+        "advance",
+        "procession"
+      ],
+      "de": "die Reise, der Fortschritt"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "noun",
+      "definition": "\"at last\" = finally, after a long time",
+      "synonyms": [
+        "finally",
+        "eventually",
+        "at length"
+      ],
+      "de": "\"at last\" = endlich"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "verb",
+      "definition": "\"set out\" = started a journey",
+      "synonyms": [
+        "started",
+        "departed",
+        "embarked"
+      ],
+      "de": "\"set out\" = aufbrechen"
+    },
+    "delays": {
+      "lemma": "delay",
+      "pos": "noun",
+      "definition": "times when something is made late or put off",
+      "synonyms": [
+        "holdups",
+        "postponements",
+        "lags"
+      ],
+      "de": "die Verzögerung"
+    },
+    "journey": {
+      "lemma": "journey",
+      "pos": "noun",
+      "definition": "a trip from one place to another",
+      "synonyms": [
+        "trip",
+        "voyage",
+        "travels"
+      ],
+      "de": "die Reise"
+    },
+    "bride": {
+      "lemma": "bride",
+      "pos": "noun",
+      "definition": "a woman about to be married",
+      "synonyms": [
+        "fiancée",
+        "betrothed",
+        "bride-to-be"
+      ],
+      "de": "die Braut"
+    },
+    "waited": {
+      "lemma": "wait",
+      "pos": "verb",
+      "definition": "stayed until someone came",
+      "synonyms": [
+        "waited on",
+        "expected",
+        "stayed"
+      ],
+      "de": "warten"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "periods of twelve months",
+      "synonyms": [
+        "twelvemonths",
+        "seasons"
+      ],
+      "de": "das Jahr"
+    },
+    "distant": {
+      "lemma": "distant",
+      "pos": "adjective",
+      "definition": "far away",
+      "synonyms": [
+        "faraway",
+        "remote",
+        "far-off"
+      ],
+      "de": "fern"
+    },
+    "voices": {
+      "lemma": "voice",
+      "pos": "noun",
+      "definition": "the sounds of people speaking or singing",
+      "synonyms": [
+        "singers",
+        "speakers",
+        "calls"
+      ],
+      "de": "die Stimme"
+    },
+    "sing": {
+      "lemma": "sing",
+      "pos": "verb",
+      "definition": "to make music with the voice",
+      "synonyms": [
+        "chant",
+        "chorus",
+        "intone"
+      ],
+      "de": "singen"
+    },
+    "condition": {
+      "lemma": "condition",
+      "pos": "noun",
+      "definition": "the state someone is in, especially of health",
+      "synonyms": [
+        "state",
+        "health",
+        "plight"
+      ],
+      "de": "der Zustand"
+    },
+    "life": {
+      "lemma": "life",
+      "pos": "noun",
+      "definition": "the state of being alive",
+      "synonyms": [
+        "existence",
+        "being alive",
+        "vitality"
+      ],
+      "de": "das Leben"
+    },
+    "lamp": {
+      "lemma": "lamp",
+      "pos": "noun",
+      "definition": "a device that gives light, here one burning oil",
+      "synonyms": [
+        "lantern",
+        "light",
+        "oil lamp"
+      ],
+      "de": "die Lampe"
+    },
+    "burns": {
+      "lemma": "burn",
+      "pos": "verb",
+      "definition": "(of a flame) gives light by burning",
+      "synonyms": [
+        "glows",
+        "flickers",
+        "flames"
+      ],
+      "de": "brennen"
+    },
+    "low": {
+      "lemma": "low",
+      "pos": "adverb",
+      "definition": "weakly, with only a small flame",
+      "synonyms": [
+        "dimly",
+        "faintly",
+        "weakly"
+      ],
+      "de": "schwach, niedrig"
+    },
+    "hope": {
+      "lemma": "hope",
+      "pos": "noun",
+      "definition": "the feeling that something good may happen",
+      "synonyms": [
+        "expectation",
+        "optimism",
+        "prospect"
+      ],
+      "de": "die Hoffnung"
+    },
+    "coming": {
+      "lemma": "coming",
+      "pos": "noun",
+      "definition": "the arrival of someone",
+      "synonyms": [
+        "arrival",
+        "approach",
+        "advent"
+      ],
+      "de": "das Kommen, die Ankunft"
+    },
+    "slow": {
+      "lemma": "slow",
+      "pos": "adjective",
+      "definition": "taking a long time",
+      "synonyms": [
+        "delayed",
+        "tardy",
+        "sluggish"
+      ],
+      "de": "langsam"
+    },
+    "promise": {
+      "lemma": "promise",
+      "pos": "noun",
+      "definition": "a statement that you will certainly do something",
+      "synonyms": [
+        "pledge",
+        "vow",
+        "word"
+      ],
+      "de": "das Versprechen"
+    },
+    "promised": {
+      "lemma": "promise",
+      "pos": "verb",
+      "definition": "stated that something would certainly happen",
+      "synonyms": [
+        "pledged",
+        "vowed",
+        "assured"
+      ],
+      "de": "versprechen"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "a great amount of time",
+      "synonyms": [
+        "far back",
+        "for ages"
+      ],
+      "de": "lange"
+    },
+    "ago": {
+      "lemma": "ago",
+      "pos": "adverb",
+      "definition": "before now",
+      "synonyms": [
+        "back",
+        "earlier",
+        "since"
+      ],
+      "de": "vor (zeitlich)"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "(of a promise) done what was promised",
+      "synonyms": [
+        "fulfilled",
+        "honored",
+        "carried out"
+      ],
+      "de": "halten (ein Versprechen)"
+    },
+    "live": {
+      "lemma": "live",
+      "pos": "verb",
+      "definition": "to be alive",
+      "synonyms": [
+        "survive",
+        "exist",
+        "breathe"
+      ],
+      "de": "leben"
+    },
+    "die": {
+      "lemma": "die",
+      "pos": "verb",
+      "definition": "to stop living",
+      "synonyms": [
+        "perish",
+        "pass away",
+        "expire"
+      ],
+      "de": "sterben"
+    },
+    "slumbers": {
+      "lemma": "slumber",
+      "pos": "verb",
+      "definition": "sleeps (literary)",
+      "synonyms": [
+        "sleeps",
+        "dozes",
+        "rests"
+      ],
+      "de": "schlummern"
+    },
+    "oft": {
+      "lemma": "oft",
+      "pos": "adverb",
+      "definition": "often (old or poetic)",
+      "synonyms": [
+        "often",
+        "frequently",
+        "many a time"
+      ],
+      "de": "oft"
+    },
+    "wept": {
+      "lemma": "weep",
+      "pos": "verb",
+      "definition": "cried; shed tears",
+      "synonyms": [
+        "cried",
+        "sobbed",
+        "shed tears"
+      ],
+      "de": "weinen"
+    },
+    "languisheth": {
+      "lemma": "languish",
+      "pos": "verb",
+      "definition": "(old form of \"languishes\") grows weak and loses strength",
+      "synonyms": [
+        "weakens",
+        "wilts",
+        "pines"
+      ],
+      "de": "dahinsiechen, schmachten"
+    },
+    "lily": {
+      "lemma": "lily",
+      "pos": "noun",
+      "definition": "a tall plant with large, often white flowers",
+      "synonyms": [
+        "flower",
+        "bloom",
+        "lilium"
+      ],
+      "de": "die Lilie"
+    },
+    "drooping": {
+      "lemma": "droop",
+      "pos": "verb",
+      "definition": "bending or hanging down from weakness",
+      "synonyms": [
+        "sagging",
+        "wilting",
+        "hanging"
+      ],
+      "de": "welken, herabhängen"
+    },
+    "death": {
+      "lemma": "death",
+      "pos": "noun",
+      "definition": "the end of life",
+      "synonyms": [
+        "dying",
+        "demise",
+        "end"
+      ],
+      "de": "der Tod"
+    },
+    "drought-worn": {
+      "lemma": "drought-worn",
+      "pos": "adjective",
+      "definition": "weakened by a long period without rain",
+      "synonyms": [
+        "parched",
+        "drought-stricken",
+        "thirst-worn"
+      ],
+      "de": "von Dürre erschöpft"
+    },
+    "bird": {
+      "lemma": "bird",
+      "pos": "noun",
+      "definition": "an animal with feathers and wings",
+      "synonyms": [
+        "fowl",
+        "songbird",
+        "fledgling"
+      ],
+      "de": "der Vogel"
+    },
+    "failing": {
+      "lemma": "failing",
+      "pos": "adjective",
+      "definition": "becoming weaker",
+      "synonyms": [
+        "weakening",
+        "fading",
+        "declining"
+      ],
+      "de": "schwindend, versagend"
+    },
+    "breath": {
+      "lemma": "breath",
+      "pos": "noun",
+      "definition": "the air taken into and let out of the lungs",
+      "synonyms": [
+        "breathing",
+        "respiration",
+        "gasp"
+      ],
+      "de": "der Atem"
+    },
+    "lovely": {
+      "lemma": "lovely",
+      "pos": "adjective",
+      "definition": "beautiful; very pleasing",
+      "synonyms": [
+        "beautiful",
+        "pretty",
+        "charming"
+      ],
+      "de": "lieblich, schön"
+    },
+    "vine": {
+      "lemma": "vine",
+      "pos": "noun",
+      "definition": "a climbing plant, such as the plant grapes grow on",
+      "synonyms": [
+        "creeper",
+        "climber",
+        "grapevine"
+      ],
+      "de": "die Rebe, die Kletterpflanze"
+    },
+    "stay": {
+      "lemma": "stay",
+      "pos": "noun",
+      "definition": "(older sense) a support or prop that holds something up",
+      "synonyms": [
+        "support",
+        "prop",
+        "brace"
+      ],
+      "de": "die Stütze"
+    },
+    "tree": {
+      "lemma": "tree",
+      "pos": "noun",
+      "definition": "a tall plant with a wooden trunk",
+      "synonyms": [
+        "timber",
+        "sapling",
+        "trunk"
+      ],
+      "de": "der Baum"
+    },
+    "whereof": {
+      "lemma": "whereof",
+      "pos": "adverb",
+      "definition": "of which (old)",
+      "synonyms": [
+        "of which",
+        "about which"
+      ],
+      "de": "wovon, dessen"
+    },
+    "owner": {
+      "lemma": "owner",
+      "pos": "noun",
+      "definition": "the person something belongs to",
+      "synonyms": [
+        "proprietor",
+        "possessor",
+        "holder"
+      ],
+      "de": "der Besitzer"
+    },
+    "saith": {
+      "lemma": "say",
+      "pos": "verb",
+      "definition": "(old form of \"says\") says",
+      "synonyms": [
+        "says",
+        "declares",
+        "states"
+      ],
+      "de": "sagt (alt)"
+    },
+    "hew": {
+      "lemma": "hew",
+      "pos": "verb",
+      "definition": "to cut with blows of an axe",
+      "synonyms": [
+        "chop",
+        "cut",
+        "fell"
+      ],
+      "de": "fällen, hauen"
+    },
+    "to-day": {
+      "lemma": "to-day",
+      "pos": "adverb",
+      "definition": "today (old spelling)",
+      "synonyms": [
+        "today",
+        "this day",
+        "now"
+      ],
+      "de": "heute"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "employed; put to work",
+      "synonyms": [
+        "employed",
+        "applied",
+        "put to use"
+      ],
+      "de": "verwenden, gebrauchen"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language that has a meaning",
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "de": "das Wort"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "\"most nearly\" = most closely",
+      "synonyms": [
+        "closely",
+        "almost",
+        "approximately"
+      ],
+      "de": "am ehesten"
+    },
+    "mean": {
+      "lemma": "mean",
+      "pos": "verb",
+      "definition": "to have as its sense",
+      "synonyms": [
+        "signify",
+        "denote",
+        "express"
+      ],
+      "de": "bedeuten"
+    },
+    "reprieve": {
+      "lemma": "reprieve",
+      "pos": "noun",
+      "definition": "a delay or cancellation of a punishment",
+      "synonyms": [
+        "respite",
+        "stay of execution",
+        "pardon"
+      ],
+      "de": "der Aufschub, die Begnadigung"
+    },
+    "shelter": {
+      "lemma": "shelter",
+      "pos": "noun",
+      "definition": "protection from weather or danger",
+      "synonyms": [
+        "cover",
+        "protection",
+        "refuge"
+      ],
+      "de": "der Schutz, der Unterschlupf"
+    },
+    "restraint": {
+      "lemma": "restraint",
+      "pos": "noun",
+      "definition": "something that holds back or checks",
+      "synonyms": [
+        "check",
+        "curb",
+        "control"
+      ],
+      "de": "die Beschränkung, der Zügel"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "noun",
+      "definition": "something that holds something else up",
+      "synonyms": [
+        "prop",
+        "brace",
+        "stay"
+      ],
+      "de": "die Stütze"
+    }
+  }
+}

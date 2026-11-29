@@ -1,0 +1,2102 @@
+{
+  "id": "exaptation",
+  "title": "Borrowed Functions",
+  "subject": "Evolutionary biology",
+  "paragraphs": [
+    "Few habits of thought are more seductive to the student of living things than the inference from present utility to historical origin. Confronted with a structure exquisitely suited to its task, we are disposed to conclude that natural selection fashioned it for that task, and to construe its every contour as testimony to the exigencies it now meets. The inference is not fatuous; adaptation is a genuine and pervasive phenomenon, and the congruence of organism and environment remains among the most conspicuous facts that biology is obliged to explain. But as a universal presumption it is specious, for it conflates what a trait does with why the trait exists.",
+    "The term exaptation, proposed by the palaeontologists Gould and Vrba, designates a feature that was shaped by selection for one role, or arose for none, and was subsequently co-opted for another. Feathers furnish the canonical illustration. Fossils of dinosaurs manifestly incapable of flight bear filamentous plumage, which suggests that feathers were initially retained for insulation or display, and that their aerodynamic service was a belated appropriation of material already at hand. Likewise, the diminutive bones of the mammalian middle ear are derived from elements that, in ancestral lineages, articulated the jaw. In neither case does current employment disclose the circumstances of inception.",
+    "A skeptic might demur that the distinction is merely terminological, a pedantic quibble over chronology, since a co-opted feature is ordinarily refined by subsequent selection and so becomes, in its modified particulars, an adaptation after all. The rejoinder has merit, and no judicious account would deny that the wings of modern birds have been honed for flight. Nor should exaptation become a licence for the opposite vice, in which any inconvenient trait is glibly dismissed as an accident of history.",
+    "Yet the concession leaves the central admonition intact. To posit an adaptive rationale for every trait, and then to adduce the trait's usefulness as corroboration, is to reason in a circle whose plausibility is spurious; such narratives are facile to concoct and arduous to falsify. Exaptation enjoins a more austere discipline: hypotheses about origin must be substantiated by independent evidence, whether from the fossil record, from comparative anatomy, or from developmental genetics, rather than extrapolated from present function. It also intimates something profound about evolution itself, which proceeds less like an engineer drafting to specification than like a tinkerer, improvising with whatever contingent inheritance lies to hand. The provenance of a structure and its present vocation are separate questions, and the temptation to conflate them, however venerable, must be resisted."
+  ],
+  "glossary": {
+    "habits": {
+      "lemma": "habit",
+      "pos": "noun",
+      "definition": "a settled way of acting or thinking that is repeated without effort",
+      "synonyms": [
+        "custom",
+        "tendency",
+        "routine"
+      ],
+      "de": "die Gewohnheit"
+    },
+    "thought": {
+      "lemma": "thought",
+      "pos": "noun",
+      "definition": "the activity of thinking and reasoning",
+      "synonyms": [
+        "thinking",
+        "reasoning",
+        "reflection"
+      ],
+      "de": "das Denken"
+    },
+    "seductive": {
+      "lemma": "seductive",
+      "pos": "adjective",
+      "definition": "very tempting and attractive, often misleadingly so",
+      "synonyms": [
+        "tempting",
+        "alluring",
+        "attractive"
+      ],
+      "de": "verführerisch, verlockend"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who studies a subject carefully",
+      "synonyms": [
+        "scholar",
+        "researcher",
+        "investigator"
+      ],
+      "de": "der Forscher, der Erforscher"
+    },
+    "living": {
+      "lemma": "living",
+      "pos": "adjective",
+      "definition": "alive; having life",
+      "synonyms": [
+        "alive",
+        "animate",
+        "breathing"
+      ],
+      "de": "lebend, lebendig"
+    },
+    "things": {
+      "lemma": "thing",
+      "pos": "noun",
+      "definition": "an object or being of any kind",
+      "synonyms": [
+        "object",
+        "entity",
+        "being"
+      ],
+      "de": "das Ding, das Wesen"
+    },
+    "inference": {
+      "lemma": "inference",
+      "pos": "noun",
+      "definition": "a conclusion reached by reasoning from what is known",
+      "synonyms": [
+        "conclusion",
+        "deduction",
+        "reasoning"
+      ],
+      "de": "der Schluss, die Schlussfolgerung"
+    },
+    "present": {
+      "lemma": "present",
+      "pos": "adjective",
+      "definition": "existing or happening now",
+      "synonyms": [
+        "current",
+        "existing",
+        "today's"
+      ],
+      "de": "gegenwärtig, heutig"
+    },
+    "utility": {
+      "lemma": "utility",
+      "pos": "noun",
+      "definition": "the quality of being useful",
+      "synonyms": [
+        "usefulness",
+        "benefit",
+        "value"
+      ],
+      "de": "die Nützlichkeit, der Nutzen"
+    },
+    "historical": {
+      "lemma": "historical",
+      "pos": "adjective",
+      "definition": "belonging to the past and how events unfolded",
+      "synonyms": [
+        "past",
+        "earlier",
+        "bygone"
+      ],
+      "de": "historisch, geschichtlich"
+    },
+    "origin": {
+      "lemma": "origin",
+      "pos": "noun",
+      "definition": "the point or way in which something first began",
+      "synonyms": [
+        "beginning",
+        "source",
+        "start"
+      ],
+      "de": "der Ursprung, die Entstehung"
+    },
+    "confronted": {
+      "lemma": "confront",
+      "pos": "verb",
+      "definition": "to bring someone face to face with something",
+      "synonyms": [
+        "face",
+        "present",
+        "bring face to face"
+      ],
+      "de": "konfrontieren, gegenüberstellen"
+    },
+    "structure": {
+      "lemma": "structure",
+      "pos": "noun",
+      "definition": "a body part built in a particular way",
+      "synonyms": [
+        "body part",
+        "organ",
+        "formation"
+      ],
+      "de": "die Struktur, das Gebilde"
+    },
+    "exquisitely": {
+      "lemma": "exquisitely",
+      "pos": "adverb",
+      "definition": "in an extremely fine and precise way",
+      "synonyms": [
+        "finely",
+        "precisely",
+        "perfectly"
+      ],
+      "de": "vorzüglich, äußerst fein"
+    },
+    "suited": {
+      "lemma": "suited",
+      "pos": "adjective",
+      "definition": "right or fitting for a particular purpose",
+      "synonyms": [
+        "fit",
+        "appropriate",
+        "adapted"
+      ],
+      "de": "geeignet, passend"
+    },
+    "task": {
+      "lemma": "task",
+      "pos": "noun",
+      "definition": "a piece of work that has to be done",
+      "synonyms": [
+        "job",
+        "function",
+        "duty"
+      ],
+      "de": "die Aufgabe"
+    },
+    "disposed": {
+      "lemma": "disposed",
+      "pos": "adjective",
+      "definition": "inclined or likely to do something",
+      "synonyms": [
+        "inclined",
+        "likely",
+        "tempted"
+      ],
+      "de": "geneigt"
+    },
+    "conclude": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "to decide something is true after thinking about it",
+      "synonyms": [
+        "decide",
+        "infer",
+        "deduce"
+      ],
+      "de": "schließen, folgern"
+    },
+    "natural": {
+      "lemma": "natural",
+      "pos": "adjective",
+      "definition": "belonging to the living world, not made or planned by people",
+      "synonyms": [
+        "organic",
+        "of nature",
+        "unplanned"
+      ],
+      "de": "natürlich"
+    },
+    "selection": {
+      "lemma": "selection",
+      "pos": "noun",
+      "definition": "the process by which better-fitted living things survive and breed more",
+      "synonyms": [
+        "choice",
+        "sorting",
+        "weeding out"
+      ],
+      "de": "die Selektion, die Auslese"
+    },
+    "fashioned": {
+      "lemma": "fashion",
+      "pos": "verb",
+      "definition": "to make or shape something",
+      "synonyms": [
+        "make",
+        "shape",
+        "form"
+      ],
+      "de": "formen, gestalten"
+    },
+    "construe": {
+      "lemma": "construe",
+      "pos": "verb",
+      "definition": "to understand or interpret something in a particular way",
+      "synonyms": [
+        "interpret",
+        "understand",
+        "read"
+      ],
+      "de": "auslegen, deuten"
+    },
+    "contour": {
+      "lemma": "contour",
+      "pos": "noun",
+      "definition": "the outline or shape of something",
+      "synonyms": [
+        "outline",
+        "shape",
+        "form"
+      ],
+      "de": "die Kontur, der Umriss"
+    },
+    "testimony": {
+      "lemma": "testimony",
+      "pos": "noun",
+      "definition": "evidence that something is true",
+      "synonyms": [
+        "evidence",
+        "proof",
+        "witness"
+      ],
+      "de": "das Zeugnis, der Beweis"
+    },
+    "exigencies": {
+      "lemma": "exigency",
+      "pos": "noun",
+      "definition": "an urgent need or demand that has to be met",
+      "synonyms": [
+        "demand",
+        "need",
+        "requirement"
+      ],
+      "de": "das Erfordernis, die Anforderung"
+    },
+    "meets": {
+      "lemma": "meet",
+      "pos": "verb",
+      "definition": "to satisfy a need or demand",
+      "synonyms": [
+        "satisfy",
+        "fulfil",
+        "answer"
+      ],
+      "de": "erfüllen, gerecht werden"
+    },
+    "fatuous": {
+      "lemma": "fatuous",
+      "pos": "adjective",
+      "definition": "silly and pointless",
+      "synonyms": [
+        "foolish",
+        "silly",
+        "inane"
+      ],
+      "de": "albern, töricht"
+    },
+    "adaptation": {
+      "lemma": "adaptation",
+      "pos": "noun",
+      "definition": "a feature that evolved because it helped with the job it now does",
+      "synonyms": [
+        "adjustment",
+        "evolved feature",
+        "modification"
+      ],
+      "de": "die Anpassung, die Adaptation"
+    },
+    "genuine": {
+      "lemma": "genuine",
+      "pos": "adjective",
+      "definition": "real; truly what it is said to be",
+      "synonyms": [
+        "real",
+        "true",
+        "authentic"
+      ],
+      "de": "echt, wirklich"
+    },
+    "pervasive": {
+      "lemma": "pervasive",
+      "pos": "adjective",
+      "definition": "found everywhere; spread throughout",
+      "synonyms": [
+        "widespread",
+        "prevalent",
+        "ubiquitous"
+      ],
+      "de": "allgegenwärtig, weit verbreitet"
+    },
+    "phenomenon": {
+      "lemma": "phenomenon",
+      "pos": "noun",
+      "definition": "a fact or event that can be observed",
+      "synonyms": [
+        "occurrence",
+        "event",
+        "fact"
+      ],
+      "de": "das Phänomen, die Erscheinung"
+    },
+    "congruence": {
+      "lemma": "congruence",
+      "pos": "noun",
+      "definition": "a close fit or agreement between two things",
+      "synonyms": [
+        "fit",
+        "match",
+        "agreement"
+      ],
+      "de": "die Übereinstimmung, die Kongruenz"
+    },
+    "organism": {
+      "lemma": "organism",
+      "pos": "noun",
+      "definition": "an individual living thing, such as an animal or plant",
+      "synonyms": [
+        "living thing",
+        "creature",
+        "being"
+      ],
+      "de": "der Organismus, das Lebewesen"
+    },
+    "environment": {
+      "lemma": "environment",
+      "pos": "noun",
+      "definition": "the surroundings and conditions in which something lives",
+      "synonyms": [
+        "surroundings",
+        "habitat",
+        "setting"
+      ],
+      "de": "die Umwelt, die Umgebung"
+    },
+    "remains": {
+      "lemma": "remain",
+      "pos": "verb",
+      "definition": "to continue to be",
+      "synonyms": [
+        "stay",
+        "continue to be",
+        "persist"
+      ],
+      "de": "bleiben"
+    },
+    "conspicuous": {
+      "lemma": "conspicuous",
+      "pos": "adjective",
+      "definition": "easy to notice; standing out clearly",
+      "synonyms": [
+        "obvious",
+        "noticeable",
+        "striking"
+      ],
+      "de": "auffällig, augenfällig"
+    },
+    "facts": {
+      "lemma": "fact",
+      "pos": "noun",
+      "definition": "a thing that is known to be true",
+      "synonyms": [
+        "truth",
+        "reality",
+        "certainty"
+      ],
+      "de": "die Tatsache"
+    },
+    "biology": {
+      "lemma": "biology",
+      "pos": "noun",
+      "definition": "the science of living things",
+      "synonyms": [
+        "life science",
+        "study of life"
+      ],
+      "de": "die Biologie"
+    },
+    "obliged": {
+      "lemma": "oblige",
+      "pos": "verb",
+      "definition": "to make it necessary for someone to do something",
+      "synonyms": [
+        "require",
+        "compel",
+        "force"
+      ],
+      "de": "verpflichten, zwingen"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to make clear how or why something is so",
+      "synonyms": [
+        "clarify",
+        "account for",
+        "make clear"
+      ],
+      "de": "erklären"
+    },
+    "universal": {
+      "lemma": "universal",
+      "pos": "adjective",
+      "definition": "applying to every case without exception",
+      "synonyms": [
+        "general",
+        "all-embracing",
+        "blanket"
+      ],
+      "de": "allgemeingültig, universell"
+    },
+    "presumption": {
+      "lemma": "presumption",
+      "pos": "noun",
+      "definition": "a belief taken as true before it has been proved",
+      "synonyms": [
+        "assumption",
+        "supposition",
+        "belief"
+      ],
+      "de": "die Annahme, die Vermutung"
+    },
+    "specious": {
+      "lemma": "specious",
+      "pos": "adjective",
+      "definition": "seeming right or reasonable but actually false",
+      "synonyms": [
+        "misleading",
+        "deceptive",
+        "false"
+      ],
+      "de": "trügerisch, scheinbar plausibel"
+    },
+    "conflates": {
+      "lemma": "conflate",
+      "pos": "verb",
+      "definition": "to mix two separate things together as if they were one",
+      "synonyms": [
+        "confuse",
+        "mix up",
+        "merge"
+      ],
+      "de": "vermengen, in einen Topf werfen"
+    },
+    "conflate": {
+      "lemma": "conflate",
+      "pos": "verb",
+      "definition": "to mix two separate things together as if they were one",
+      "synonyms": [
+        "confuse",
+        "mix up",
+        "merge"
+      ],
+      "de": "vermengen, in einen Topf werfen"
+    },
+    "trait": {
+      "lemma": "trait",
+      "pos": "noun",
+      "definition": "an inherited feature of a living thing",
+      "synonyms": [
+        "characteristic",
+        "feature",
+        "attribute"
+      ],
+      "de": "das Merkmal"
+    },
+    "exists": {
+      "lemma": "exist",
+      "pos": "verb",
+      "definition": "to be real or present in the world",
+      "synonyms": [
+        "be",
+        "occur",
+        "be present"
+      ],
+      "de": "existieren, bestehen"
+    },
+    "term": {
+      "lemma": "term",
+      "pos": "noun",
+      "definition": "a word or name with a special meaning in some field",
+      "synonyms": [
+        "word",
+        "name",
+        "expression"
+      ],
+      "de": "der Begriff, der Fachausdruck"
+    },
+    "exaptation": {
+      "lemma": "exaptation",
+      "pos": "noun",
+      "definition": "a feature now used for a job other than the one it first arose for",
+      "synonyms": [
+        "co-option",
+        "repurposed feature",
+        "borrowed function"
+      ],
+      "de": "die Exaptation, der Funktionswechsel"
+    },
+    "proposed": {
+      "lemma": "propose",
+      "pos": "verb",
+      "definition": "to put forward an idea for others to consider",
+      "synonyms": [
+        "suggest",
+        "put forward",
+        "introduce"
+      ],
+      "de": "vorschlagen"
+    },
+    "palaeontologists": {
+      "lemma": "palaeontologist",
+      "pos": "noun",
+      "definition": "a scientist who studies ancient life through the remains left in rock",
+      "synonyms": [
+        "fossil scientist",
+        "fossil expert"
+      ],
+      "de": "der Paläontologe"
+    },
+    "gould": {
+      "lemma": "Gould",
+      "pos": "proper noun",
+      "definition": "Stephen Jay Gould, American scientist who wrote widely on evolution",
+      "synonyms": [],
+      "de": "amerikanischer Evolutionsbiologe"
+    },
+    "vrba": {
+      "lemma": "Vrba",
+      "pos": "proper noun",
+      "definition": "Elisabeth Vrba, scientist of ancient life who named the idea with Gould",
+      "synonyms": [],
+      "de": "Paläontologin, Mitautorin Goulds"
+    },
+    "designates": {
+      "lemma": "designate",
+      "pos": "verb",
+      "definition": "to be the name or label for something",
+      "synonyms": [
+        "denote",
+        "name",
+        "refer to"
+      ],
+      "de": "bezeichnen"
+    },
+    "feature": {
+      "lemma": "feature",
+      "pos": "noun",
+      "definition": "a distinct part or quality of a living thing",
+      "synonyms": [
+        "characteristic",
+        "trait",
+        "attribute"
+      ],
+      "de": "das Merkmal, die Eigenschaft"
+    },
+    "shaped": {
+      "lemma": "shape",
+      "pos": "verb",
+      "definition": "to give something its form over time",
+      "synonyms": [
+        "form",
+        "mould",
+        "fashion"
+      ],
+      "de": "formen, prägen"
+    },
+    "role": {
+      "lemma": "role",
+      "pos": "noun",
+      "definition": "the job that something does",
+      "synonyms": [
+        "function",
+        "job",
+        "purpose"
+      ],
+      "de": "die Rolle, die Aufgabe"
+    },
+    "arose": {
+      "lemma": "arise",
+      "pos": "verb",
+      "definition": "to come into being",
+      "synonyms": [
+        "emerge",
+        "appear",
+        "originate"
+      ],
+      "de": "entstehen"
+    },
+    "none": {
+      "lemma": "none",
+      "pos": "pronoun",
+      "definition": "not any; in this case, no purpose at all",
+      "synonyms": [
+        "not any",
+        "nothing",
+        "no purpose"
+      ],
+      "de": "keine, gar keine"
+    },
+    "subsequently": {
+      "lemma": "subsequently",
+      "pos": "adverb",
+      "definition": "at a later time; afterwards",
+      "synonyms": [
+        "later",
+        "afterwards",
+        "then"
+      ],
+      "de": "später, anschließend"
+    },
+    "co-opted": {
+      "lemma": "co-opt",
+      "pos": "verb",
+      "definition": "to take something over and use it for a new purpose",
+      "synonyms": [
+        "take over",
+        "repurpose",
+        "adopt"
+      ],
+      "de": "umfunktionieren, übernehmen"
+    },
+    "feathers": {
+      "lemma": "feather",
+      "pos": "noun",
+      "definition": "one of the light, soft growths that cover a bird's body",
+      "synonyms": [
+        "plume",
+        "quill"
+      ],
+      "de": "die Feder"
+    },
+    "furnish": {
+      "lemma": "furnish",
+      "pos": "verb",
+      "definition": "to supply or provide something",
+      "synonyms": [
+        "provide",
+        "supply",
+        "offer"
+      ],
+      "de": "liefern, bieten"
+    },
+    "canonical": {
+      "lemma": "canonical",
+      "pos": "adjective",
+      "definition": "accepted as the standard, best-known example",
+      "synonyms": [
+        "standard",
+        "classic",
+        "textbook"
+      ],
+      "de": "klassisch, mustergültig"
+    },
+    "illustration": {
+      "lemma": "illustration",
+      "pos": "noun",
+      "definition": "an example that makes an idea clear",
+      "synonyms": [
+        "example",
+        "instance",
+        "case"
+      ],
+      "de": "das Beispiel, die Veranschaulichung"
+    },
+    "fossils": {
+      "lemma": "fossil",
+      "pos": "noun",
+      "definition": "the remains or trace of an ancient living thing preserved in rock",
+      "synonyms": [
+        "petrified remains",
+        "preserved remains",
+        "relic"
+      ],
+      "de": "das Fossil, die Versteinerung"
+    },
+    "fossil": {
+      "lemma": "fossil",
+      "pos": "noun",
+      "definition": "the remains or trace of an ancient living thing preserved in rock",
+      "synonyms": [
+        "petrified remains",
+        "preserved remains",
+        "relic"
+      ],
+      "de": "das Fossil, die Versteinerung"
+    },
+    "dinosaurs": {
+      "lemma": "dinosaur",
+      "pos": "noun",
+      "definition": "one of a group of reptiles that lived many millions of years ago",
+      "synonyms": [
+        "prehistoric reptile",
+        "ancient reptile"
+      ],
+      "de": "der Dinosaurier"
+    },
+    "manifestly": {
+      "lemma": "manifestly",
+      "pos": "adverb",
+      "definition": "clearly and obviously",
+      "synonyms": [
+        "clearly",
+        "obviously",
+        "plainly"
+      ],
+      "de": "offenkundig, offensichtlich"
+    },
+    "incapable": {
+      "lemma": "incapable",
+      "pos": "adjective",
+      "definition": "not able to do something",
+      "synonyms": [
+        "unable",
+        "not able",
+        "unfit"
+      ],
+      "de": "unfähig"
+    },
+    "flight": {
+      "lemma": "flight",
+      "pos": "noun",
+      "definition": "the act of moving through the air on wings",
+      "synonyms": [
+        "flying",
+        "soaring",
+        "aviation"
+      ],
+      "de": "der Flug, das Fliegen"
+    },
+    "bear": {
+      "lemma": "bear",
+      "pos": "verb",
+      "definition": "to carry or show something as a visible mark",
+      "synonyms": [
+        "carry",
+        "show",
+        "display"
+      ],
+      "de": "tragen, aufweisen"
+    },
+    "filamentous": {
+      "lemma": "filamentous",
+      "pos": "adjective",
+      "definition": "made up of fine threads",
+      "synonyms": [
+        "thread-like",
+        "stringy",
+        "fibrous"
+      ],
+      "de": "fadenförmig, faserig"
+    },
+    "plumage": {
+      "lemma": "plumage",
+      "pos": "noun",
+      "definition": "the covering of soft growths on a bird or similar animal",
+      "synonyms": [
+        "feathers",
+        "feathering",
+        "down"
+      ],
+      "de": "das Gefieder, das Federkleid"
+    },
+    "suggests": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to make something seem likely",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen, hindeuten auf"
+    },
+    "initially": {
+      "lemma": "initially",
+      "pos": "adverb",
+      "definition": "at the beginning",
+      "synonyms": [
+        "at first",
+        "originally",
+        "to begin with"
+      ],
+      "de": "anfangs, ursprünglich"
+    },
+    "retained": {
+      "lemma": "retain",
+      "pos": "verb",
+      "definition": "to keep something and not lose it",
+      "synonyms": [
+        "keep",
+        "preserve",
+        "hold on to"
+      ],
+      "de": "beibehalten, bewahren"
+    },
+    "insulation": {
+      "lemma": "insulation",
+      "pos": "noun",
+      "definition": "a covering that keeps heat from escaping",
+      "synonyms": [
+        "heat retention",
+        "thermal protection",
+        "warmth"
+      ],
+      "de": "die Wärmedämmung, die Isolierung"
+    },
+    "display": {
+      "lemma": "display",
+      "pos": "noun",
+      "definition": "a show put on by an animal to attract a mate or warn rivals",
+      "synonyms": [
+        "show",
+        "exhibition",
+        "courtship show"
+      ],
+      "de": "die Zurschaustellung, die Balz"
+    },
+    "aerodynamic": {
+      "lemma": "aerodynamic",
+      "pos": "adjective",
+      "definition": "relating to the way air moves around a body in motion",
+      "synonyms": [
+        "flight-related",
+        "airflow-related"
+      ],
+      "de": "aerodynamisch"
+    },
+    "service": {
+      "lemma": "service",
+      "pos": "noun",
+      "definition": "the work that something does for a purpose",
+      "synonyms": [
+        "function",
+        "use",
+        "work"
+      ],
+      "de": "der Dienst, die Funktion"
+    },
+    "belated": {
+      "lemma": "belated",
+      "pos": "adjective",
+      "definition": "coming later than might be expected",
+      "synonyms": [
+        "late",
+        "delayed",
+        "overdue"
+      ],
+      "de": "nachträglich, verspätet"
+    },
+    "appropriation": {
+      "lemma": "appropriation",
+      "pos": "noun",
+      "definition": "the taking of something for a new use",
+      "synonyms": [
+        "takeover",
+        "adoption",
+        "seizure"
+      ],
+      "de": "die Aneignung, die Übernahme"
+    },
+    "material": {
+      "lemma": "material",
+      "pos": "noun",
+      "definition": "the stuff out of which something can be made",
+      "synonyms": [
+        "substance",
+        "matter",
+        "stuff"
+      ],
+      "de": "das Material, der Stoff"
+    },
+    "hand": {
+      "lemma": "hand",
+      "pos": "noun",
+      "definition": "easy reach; the place where something is ready to be used",
+      "synonyms": [
+        "reach",
+        "disposal"
+      ],
+      "de": "die Reichweite, die Hand (zur Hand)"
+    },
+    "likewise": {
+      "lemma": "likewise",
+      "pos": "adverb",
+      "definition": "in the same way",
+      "synonyms": [
+        "similarly",
+        "in the same way",
+        "also"
+      ],
+      "de": "ebenso, gleichermaßen"
+    },
+    "diminutive": {
+      "lemma": "diminutive",
+      "pos": "adjective",
+      "definition": "extremely small",
+      "synonyms": [
+        "tiny",
+        "minute",
+        "very small"
+      ],
+      "de": "winzig"
+    },
+    "bones": {
+      "lemma": "bone",
+      "pos": "noun",
+      "definition": "one of the hard pieces that make up an animal's skeleton",
+      "synonyms": [
+        "ossicle",
+        "skeletal part"
+      ],
+      "de": "der Knochen"
+    },
+    "mammalian": {
+      "lemma": "mammalian",
+      "pos": "adjective",
+      "definition": "belonging to the warm-blooded animals that feed their young on milk",
+      "synonyms": [
+        "of mammals",
+        "mammal"
+      ],
+      "de": "der Säugetiere, säugetierartig"
+    },
+    "middle": {
+      "lemma": "middle",
+      "pos": "adjective",
+      "definition": "placed between the outer and inner parts",
+      "synonyms": [
+        "central",
+        "intermediate",
+        "mid"
+      ],
+      "de": "mittlere, Mittel-"
+    },
+    "ear": {
+      "lemma": "ear",
+      "pos": "noun",
+      "definition": "the organ of the body used for hearing",
+      "synonyms": [
+        "hearing organ",
+        "organ of hearing"
+      ],
+      "de": "das Ohr"
+    },
+    "derived": {
+      "lemma": "derive",
+      "pos": "verb",
+      "definition": "to come or develop from an earlier source",
+      "synonyms": [
+        "originate",
+        "stem",
+        "descend"
+      ],
+      "de": "abstammen, sich herleiten"
+    },
+    "elements": {
+      "lemma": "element",
+      "pos": "noun",
+      "definition": "one of the separate parts that make up a whole",
+      "synonyms": [
+        "part",
+        "component",
+        "piece"
+      ],
+      "de": "das Element, der Bestandteil"
+    },
+    "ancestral": {
+      "lemma": "ancestral",
+      "pos": "adjective",
+      "definition": "belonging to earlier forms from which later ones are descended",
+      "synonyms": [
+        "ancient",
+        "earlier",
+        "inherited"
+      ],
+      "de": "der Vorfahren, ursprünglich"
+    },
+    "lineages": {
+      "lemma": "lineage",
+      "pos": "noun",
+      "definition": "a line of descent running from earlier forms to later ones",
+      "synonyms": [
+        "line of descent",
+        "ancestry",
+        "family line"
+      ],
+      "de": "die Abstammungslinie, die Stammlinie"
+    },
+    "articulated": {
+      "lemma": "articulate",
+      "pos": "verb",
+      "definition": "to form the joint at which a body part moves",
+      "synonyms": [
+        "joint",
+        "hinge",
+        "connect"
+      ],
+      "de": "gelenkig verbinden, das Gelenk bilden"
+    },
+    "jaw": {
+      "lemma": "jaw",
+      "pos": "noun",
+      "definition": "the bony part of the mouth that opens, closes and holds the teeth",
+      "synonyms": [
+        "jawbone",
+        "mandible"
+      ],
+      "de": "der Kiefer"
+    },
+    "case": {
+      "lemma": "case",
+      "pos": "noun",
+      "definition": "a particular example of something",
+      "synonyms": [
+        "instance",
+        "example",
+        "situation"
+      ],
+      "de": "der Fall"
+    },
+    "current": {
+      "lemma": "current",
+      "pos": "adjective",
+      "definition": "belonging to the time now; happening today",
+      "synonyms": [
+        "present",
+        "present-day",
+        "existing"
+      ],
+      "de": "gegenwärtig, aktuell"
+    },
+    "employment": {
+      "lemma": "employment",
+      "pos": "noun",
+      "definition": "the use to which something is put",
+      "synonyms": [
+        "use",
+        "application",
+        "function"
+      ],
+      "de": "die Verwendung, der Gebrauch"
+    },
+    "disclose": {
+      "lemma": "disclose",
+      "pos": "verb",
+      "definition": "to make something hidden known",
+      "synonyms": [
+        "reveal",
+        "show",
+        "uncover"
+      ],
+      "de": "offenbaren, enthüllen"
+    },
+    "circumstances": {
+      "lemma": "circumstance",
+      "pos": "noun",
+      "definition": "the conditions surrounding an event",
+      "synonyms": [
+        "condition",
+        "situation",
+        "context"
+      ],
+      "de": "der Umstand"
+    },
+    "inception": {
+      "lemma": "inception",
+      "pos": "noun",
+      "definition": "the beginning or first appearance of something",
+      "synonyms": [
+        "beginning",
+        "origin",
+        "start"
+      ],
+      "de": "die Entstehung, der Anfang"
+    },
+    "skeptic": {
+      "lemma": "skeptic",
+      "pos": "noun",
+      "definition": "a person who doubts what others accept",
+      "synonyms": [
+        "doubter",
+        "questioner",
+        "critic"
+      ],
+      "de": "der Skeptiker, der Zweifler"
+    },
+    "demur": {
+      "lemma": "demur",
+      "pos": "verb",
+      "definition": "to raise a doubt or mild disagreement",
+      "synonyms": [
+        "object",
+        "protest",
+        "raise doubts"
+      ],
+      "de": "einwenden, Bedenken äußern"
+    },
+    "distinction": {
+      "lemma": "distinction",
+      "pos": "noun",
+      "definition": "a difference drawn between two similar things",
+      "synonyms": [
+        "difference",
+        "contrast",
+        "differentiation"
+      ],
+      "de": "die Unterscheidung"
+    },
+    "merely": {
+      "lemma": "merely",
+      "pos": "adverb",
+      "definition": "simply; nothing more than",
+      "synonyms": [
+        "only",
+        "simply",
+        "just"
+      ],
+      "de": "bloß, lediglich"
+    },
+    "terminological": {
+      "lemma": "terminological",
+      "pos": "adjective",
+      "definition": "concerning only the words chosen to name things",
+      "synonyms": [
+        "verbal",
+        "semantic",
+        "about wording"
+      ],
+      "de": "terminologisch, begrifflich"
+    },
+    "pedantic": {
+      "lemma": "pedantic",
+      "pos": "adjective",
+      "definition": "too fussy about small details and rules",
+      "synonyms": [
+        "fussy",
+        "nitpicking",
+        "hair-splitting"
+      ],
+      "de": "pedantisch, kleinlich"
+    },
+    "quibble": {
+      "lemma": "quibble",
+      "pos": "noun",
+      "definition": "a small, unimportant complaint or argument",
+      "synonyms": [
+        "petty objection",
+        "nitpick",
+        "minor complaint"
+      ],
+      "de": "die Haarspalterei, die Spitzfindigkeit"
+    },
+    "chronology": {
+      "lemma": "chronology",
+      "pos": "noun",
+      "definition": "the order in time in which events happened",
+      "synonyms": [
+        "time order",
+        "sequence",
+        "timeline"
+      ],
+      "de": "die Chronologie, die zeitliche Abfolge"
+    },
+    "ordinarily": {
+      "lemma": "ordinarily",
+      "pos": "adverb",
+      "definition": "usually; in most cases",
+      "synonyms": [
+        "usually",
+        "normally",
+        "generally"
+      ],
+      "de": "gewöhnlich, normalerweise"
+    },
+    "refined": {
+      "lemma": "refine",
+      "pos": "verb",
+      "definition": "to improve something by many small changes",
+      "synonyms": [
+        "improve",
+        "polish",
+        "perfect"
+      ],
+      "de": "verfeinern"
+    },
+    "subsequent": {
+      "lemma": "subsequent",
+      "pos": "adjective",
+      "definition": "coming later; following",
+      "synonyms": [
+        "later",
+        "following",
+        "ensuing"
+      ],
+      "de": "nachfolgend, später"
+    },
+    "becomes": {
+      "lemma": "become",
+      "pos": "verb",
+      "definition": "to change into something; to come to be",
+      "synonyms": [
+        "turn into",
+        "grow into",
+        "come to be"
+      ],
+      "de": "werden"
+    },
+    "become": {
+      "lemma": "become",
+      "pos": "verb",
+      "definition": "to change into something; to come to be",
+      "synonyms": [
+        "turn into",
+        "grow into",
+        "come to be"
+      ],
+      "de": "werden"
+    },
+    "modified": {
+      "lemma": "modified",
+      "pos": "adjective",
+      "definition": "changed somewhat from its earlier form",
+      "synonyms": [
+        "altered",
+        "changed",
+        "adjusted"
+      ],
+      "de": "abgewandelt, verändert"
+    },
+    "particulars": {
+      "lemma": "particular",
+      "pos": "noun",
+      "definition": "an individual detail of something",
+      "synonyms": [
+        "detail",
+        "specific",
+        "feature"
+      ],
+      "de": "die Einzelheit, das Detail"
+    },
+    "rejoinder": {
+      "lemma": "rejoinder",
+      "pos": "noun",
+      "definition": "a reply, especially an answer to a criticism",
+      "synonyms": [
+        "reply",
+        "retort",
+        "response"
+      ],
+      "de": "die Erwiderung, die Entgegnung"
+    },
+    "merit": {
+      "lemma": "merit",
+      "pos": "noun",
+      "definition": "real worth; the quality of deserving to be taken seriously",
+      "synonyms": [
+        "worth",
+        "value",
+        "validity"
+      ],
+      "de": "die Berechtigung, der Wert"
+    },
+    "judicious": {
+      "lemma": "judicious",
+      "pos": "adjective",
+      "definition": "showing careful and sensible judgment",
+      "synonyms": [
+        "sensible",
+        "wise",
+        "careful"
+      ],
+      "de": "besonnen, umsichtig"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "noun",
+      "definition": "a description or explanation of something",
+      "synonyms": [
+        "explanation",
+        "description",
+        "report"
+      ],
+      "de": "die Darstellung, die Erklärung"
+    },
+    "deny": {
+      "lemma": "deny",
+      "pos": "verb",
+      "definition": "to say that something is not true",
+      "synonyms": [
+        "dispute",
+        "contradict",
+        "reject"
+      ],
+      "de": "bestreiten, leugnen"
+    },
+    "wings": {
+      "lemma": "wing",
+      "pos": "noun",
+      "definition": "one of the limbs a bird uses for flying",
+      "synonyms": [
+        "flight limb",
+        "pinion"
+      ],
+      "de": "der Flügel"
+    },
+    "modern": {
+      "lemma": "modern",
+      "pos": "adjective",
+      "definition": "living or existing now, not long ago",
+      "synonyms": [
+        "present-day",
+        "contemporary",
+        "current"
+      ],
+      "de": "heutig, modern"
+    },
+    "birds": {
+      "lemma": "bird",
+      "pos": "noun",
+      "definition": "an animal with feathers, a beak and wings",
+      "synonyms": [
+        "fowl",
+        "feathered animal"
+      ],
+      "de": "der Vogel"
+    },
+    "honed": {
+      "lemma": "hone",
+      "pos": "verb",
+      "definition": "to sharpen or perfect something over time",
+      "synonyms": [
+        "sharpen",
+        "perfect",
+        "refine"
+      ],
+      "de": "schärfen, vervollkommnen"
+    },
+    "licence": {
+      "lemma": "licence",
+      "pos": "noun",
+      "definition": "freedom to do something, taken as an excuse",
+      "synonyms": [
+        "permission",
+        "excuse",
+        "free rein"
+      ],
+      "de": "der Freibrief"
+    },
+    "opposite": {
+      "lemma": "opposite",
+      "pos": "adjective",
+      "definition": "completely different; at the other extreme",
+      "synonyms": [
+        "contrary",
+        "reverse",
+        "opposing"
+      ],
+      "de": "entgegengesetzt"
+    },
+    "vice": {
+      "lemma": "vice",
+      "pos": "noun",
+      "definition": "a bad habit or fault",
+      "synonyms": [
+        "fault",
+        "failing",
+        "bad habit"
+      ],
+      "de": "die Untugend, das Laster"
+    },
+    "inconvenient": {
+      "lemma": "inconvenient",
+      "pos": "adjective",
+      "definition": "awkward because it does not fit what one wants",
+      "synonyms": [
+        "awkward",
+        "troublesome",
+        "unwelcome"
+      ],
+      "de": "unbequem, unpassend"
+    },
+    "glibly": {
+      "lemma": "glibly",
+      "pos": "adverb",
+      "definition": "in a smooth, easy way that shows little real thought",
+      "synonyms": [
+        "slickly",
+        "smoothly",
+        "thoughtlessly"
+      ],
+      "de": "leichtfertig, vorschnell"
+    },
+    "dismissed": {
+      "lemma": "dismiss",
+      "pos": "verb",
+      "definition": "to reject something as not worth considering",
+      "synonyms": [
+        "reject",
+        "brush aside",
+        "write off"
+      ],
+      "de": "abtun, verwerfen"
+    },
+    "accident": {
+      "lemma": "accident",
+      "pos": "noun",
+      "definition": "something that happens by chance, without design",
+      "synonyms": [
+        "chance",
+        "fluke",
+        "coincidence"
+      ],
+      "de": "der Zufall"
+    },
+    "history": {
+      "lemma": "history",
+      "pos": "noun",
+      "definition": "the whole course of past events",
+      "synonyms": [
+        "the past",
+        "past events"
+      ],
+      "de": "die Geschichte"
+    },
+    "concession": {
+      "lemma": "concession",
+      "pos": "noun",
+      "definition": "a point one admits to be true in an argument",
+      "synonyms": [
+        "admission",
+        "acknowledgement",
+        "allowance"
+      ],
+      "de": "das Zugeständnis"
+    },
+    "leaves": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to let something stay in a certain state",
+      "synonyms": [
+        "keep",
+        "let stay",
+        "allow to remain"
+      ],
+      "de": "lassen, belassen"
+    },
+    "central": {
+      "lemma": "central",
+      "pos": "adjective",
+      "definition": "most important; main",
+      "synonyms": [
+        "main",
+        "key",
+        "core"
+      ],
+      "de": "zentral, wesentlich"
+    },
+    "admonition": {
+      "lemma": "admonition",
+      "pos": "noun",
+      "definition": "a firm warning or piece of cautionary advice",
+      "synonyms": [
+        "warning",
+        "caution",
+        "reminder"
+      ],
+      "de": "die Mahnung, die Ermahnung"
+    },
+    "intact": {
+      "lemma": "intact",
+      "pos": "adjective",
+      "definition": "whole and undamaged",
+      "synonyms": [
+        "whole",
+        "undamaged",
+        "unharmed"
+      ],
+      "de": "unversehrt, unangetastet"
+    },
+    "posit": {
+      "lemma": "posit",
+      "pos": "verb",
+      "definition": "to put forward something as true as a basis for argument",
+      "synonyms": [
+        "assume",
+        "propose",
+        "suppose"
+      ],
+      "de": "postulieren, annehmen"
+    },
+    "adaptive": {
+      "lemma": "adaptive",
+      "pos": "adjective",
+      "definition": "helping a living thing survive and breed in its surroundings",
+      "synonyms": [
+        "beneficial",
+        "advantageous",
+        "survival-aiding"
+      ],
+      "de": "adaptiv, anpassungsbedingt"
+    },
+    "rationale": {
+      "lemma": "rationale",
+      "pos": "noun",
+      "definition": "the set of reasons that explain why something is so",
+      "synonyms": [
+        "reasoning",
+        "explanation",
+        "justification"
+      ],
+      "de": "die Begründung"
+    },
+    "adduce": {
+      "lemma": "adduce",
+      "pos": "verb",
+      "definition": "to offer something as evidence or proof",
+      "synonyms": [
+        "cite",
+        "offer",
+        "put forward"
+      ],
+      "de": "anführen, vorbringen"
+    },
+    "usefulness": {
+      "lemma": "usefulness",
+      "pos": "noun",
+      "definition": "the quality of serving a practical purpose well",
+      "synonyms": [
+        "utility",
+        "value",
+        "benefit"
+      ],
+      "de": "die Nützlichkeit, der Nutzen"
+    },
+    "corroboration": {
+      "lemma": "corroboration",
+      "pos": "noun",
+      "definition": "evidence that supports and confirms a claim",
+      "synonyms": [
+        "confirmation",
+        "support",
+        "proof"
+      ],
+      "de": "die Bestätigung, die Bekräftigung"
+    },
+    "reason": {
+      "lemma": "reason",
+      "pos": "verb",
+      "definition": "to think and argue in a logical way",
+      "synonyms": [
+        "think",
+        "argue",
+        "deduce"
+      ],
+      "de": "schlussfolgern, argumentieren"
+    },
+    "circle": {
+      "lemma": "circle",
+      "pos": "noun",
+      "definition": "an argument that assumes the very thing it is trying to prove",
+      "synonyms": [
+        "loop",
+        "roundabout argument",
+        "self-proving argument"
+      ],
+      "de": "der Zirkelschluss, der Kreis"
+    },
+    "plausibility": {
+      "lemma": "plausibility",
+      "pos": "noun",
+      "definition": "the quality of seeming likely to be true",
+      "synonyms": [
+        "credibility",
+        "believability",
+        "likelihood"
+      ],
+      "de": "die Plausibilität, die Glaubwürdigkeit"
+    },
+    "spurious": {
+      "lemma": "spurious",
+      "pos": "adjective",
+      "definition": "false, though appearing to be real or sound",
+      "synonyms": [
+        "false",
+        "fake",
+        "bogus"
+      ],
+      "de": "falsch, trügerisch"
+    },
+    "narratives": {
+      "lemma": "narrative",
+      "pos": "noun",
+      "definition": "a story or account of how something happened",
+      "synonyms": [
+        "story",
+        "account",
+        "tale"
+      ],
+      "de": "die Erzählung, die Geschichte"
+    },
+    "facile": {
+      "lemma": "facile",
+      "pos": "adjective",
+      "definition": "done too easily, without real effort or depth",
+      "synonyms": [
+        "easy",
+        "effortless",
+        "simplistic"
+      ],
+      "de": "leicht, mühelos"
+    },
+    "concoct": {
+      "lemma": "concoct",
+      "pos": "verb",
+      "definition": "to make up a story or explanation",
+      "synonyms": [
+        "invent",
+        "make up",
+        "fabricate"
+      ],
+      "de": "sich ausdenken, erfinden"
+    },
+    "arduous": {
+      "lemma": "arduous",
+      "pos": "adjective",
+      "definition": "needing a great deal of hard effort",
+      "synonyms": [
+        "hard",
+        "difficult",
+        "laborious"
+      ],
+      "de": "mühsam, beschwerlich"
+    },
+    "falsify": {
+      "lemma": "falsify",
+      "pos": "verb",
+      "definition": "to show by testing that a claim is wrong",
+      "synonyms": [
+        "disprove",
+        "refute",
+        "prove wrong"
+      ],
+      "de": "widerlegen, falsifizieren"
+    },
+    "enjoins": {
+      "lemma": "enjoin",
+      "pos": "verb",
+      "definition": "to urge or order someone firmly to do something",
+      "synonyms": [
+        "urge",
+        "command",
+        "instruct"
+      ],
+      "de": "auferlegen, vorschreiben"
+    },
+    "austere": {
+      "lemma": "austere",
+      "pos": "adjective",
+      "definition": "strict and severe, allowing no easy comforts",
+      "synonyms": [
+        "strict",
+        "severe",
+        "stern"
+      ],
+      "de": "streng, nüchtern"
+    },
+    "discipline": {
+      "lemma": "discipline",
+      "pos": "noun",
+      "definition": "a strict, controlled way of working or thinking",
+      "synonyms": [
+        "rigour",
+        "self-control",
+        "strictness"
+      ],
+      "de": "die Disziplin, die Strenge"
+    },
+    "hypotheses": {
+      "lemma": "hypothesis",
+      "pos": "noun",
+      "definition": "a proposed explanation that still has to be tested",
+      "synonyms": [
+        "theory",
+        "proposal",
+        "assumption"
+      ],
+      "de": "die Hypothese, die Annahme"
+    },
+    "substantiated": {
+      "lemma": "substantiate",
+      "pos": "verb",
+      "definition": "to support a claim with proof",
+      "synonyms": [
+        "support",
+        "prove",
+        "back up"
+      ],
+      "de": "belegen, untermauern"
+    },
+    "independent": {
+      "lemma": "independent",
+      "pos": "adjective",
+      "definition": "coming from a separate source, not relying on the claim itself",
+      "synonyms": [
+        "separate",
+        "unrelated",
+        "outside"
+      ],
+      "de": "unabhängig"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show whether something is true",
+      "synonyms": [
+        "proof",
+        "data",
+        "signs"
+      ],
+      "de": "der Beweis, der Beleg"
+    },
+    "record": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "the body of preserved remains that tells us about the past",
+      "synonyms": [
+        "archive",
+        "documentation",
+        "register"
+      ],
+      "de": "die Überlieferung, der Fossilbericht"
+    },
+    "comparative": {
+      "lemma": "comparative",
+      "pos": "adjective",
+      "definition": "working by studying how different things are alike and unlike",
+      "synonyms": [
+        "contrastive",
+        "cross-species",
+        "side-by-side"
+      ],
+      "de": "vergleichend"
+    },
+    "anatomy": {
+      "lemma": "anatomy",
+      "pos": "noun",
+      "definition": "the study of the bodily parts of living things",
+      "synonyms": [
+        "body structure",
+        "study of the body",
+        "morphology"
+      ],
+      "de": "die Anatomie"
+    },
+    "developmental": {
+      "lemma": "developmental",
+      "pos": "adjective",
+      "definition": "concerning how a living thing grows from egg to adult",
+      "synonyms": [
+        "growth-related",
+        "embryonic",
+        "formative"
+      ],
+      "de": "entwicklungsbiologisch, Entwicklungs-"
+    },
+    "genetics": {
+      "lemma": "genetics",
+      "pos": "noun",
+      "definition": "the study of how features are passed from parents to offspring",
+      "synonyms": [
+        "heredity",
+        "study of genes",
+        "science of inheritance"
+      ],
+      "de": "die Genetik, die Vererbungslehre"
+    },
+    "extrapolated": {
+      "lemma": "extrapolate",
+      "pos": "verb",
+      "definition": "to guess something unknown by extending what is already known",
+      "synonyms": [
+        "infer",
+        "project",
+        "deduce"
+      ],
+      "de": "ableiten, extrapolieren"
+    },
+    "function": {
+      "lemma": "function",
+      "pos": "noun",
+      "definition": "the job that something does",
+      "synonyms": [
+        "role",
+        "purpose",
+        "job"
+      ],
+      "de": "die Funktion, die Aufgabe"
+    },
+    "intimates": {
+      "lemma": "intimate",
+      "pos": "verb",
+      "definition": "to hint at something indirectly",
+      "synonyms": [
+        "hint",
+        "suggest",
+        "imply"
+      ],
+      "de": "andeuten"
+    },
+    "something": {
+      "lemma": "something",
+      "pos": "pronoun",
+      "definition": "a thing that is not named",
+      "synonyms": [
+        "a thing",
+        "an unnamed thing"
+      ],
+      "de": "etwas"
+    },
+    "profound": {
+      "lemma": "profound",
+      "pos": "adjective",
+      "definition": "very deep and important",
+      "synonyms": [
+        "deep",
+        "important",
+        "fundamental"
+      ],
+      "de": "tiefgründig, tiefgreifend"
+    },
+    "evolution": {
+      "lemma": "evolution",
+      "pos": "noun",
+      "definition": "the slow change of living things over many generations",
+      "synonyms": [
+        "development",
+        "gradual change",
+        "natural development"
+      ],
+      "de": "die Evolution"
+    },
+    "proceeds": {
+      "lemma": "proceed",
+      "pos": "verb",
+      "definition": "to go forward or carry on in a certain way",
+      "synonyms": [
+        "advance",
+        "go on",
+        "operate"
+      ],
+      "de": "vorgehen, verfahren"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "definition": "in the same way as; similar to",
+      "synonyms": [
+        "similar to",
+        "in the manner of",
+        "as"
+      ],
+      "de": "wie"
+    },
+    "engineer": {
+      "lemma": "engineer",
+      "pos": "noun",
+      "definition": "a person who designs machines or buildings",
+      "synonyms": [
+        "designer",
+        "builder",
+        "technician"
+      ],
+      "de": "der Ingenieur"
+    },
+    "drafting": {
+      "lemma": "draft",
+      "pos": "verb",
+      "definition": "to draw up a plan or design",
+      "synonyms": [
+        "design",
+        "plan",
+        "draw up"
+      ],
+      "de": "entwerfen"
+    },
+    "specification": {
+      "lemma": "specification",
+      "pos": "noun",
+      "definition": "an exact statement of what is required in a design",
+      "synonyms": [
+        "exact requirements",
+        "blueprint",
+        "design brief"
+      ],
+      "de": "die Vorgabe, die Spezifikation"
+    },
+    "tinkerer": {
+      "lemma": "tinkerer",
+      "pos": "noun",
+      "definition": "a person who makes or mends things casually with whatever parts are around",
+      "synonyms": [
+        "fiddler",
+        "handyman",
+        "dabbler"
+      ],
+      "de": "der Bastler, der Tüftler"
+    },
+    "improvising": {
+      "lemma": "improvise",
+      "pos": "verb",
+      "definition": "to make or do something without a plan, using what is available",
+      "synonyms": [
+        "make do",
+        "ad-lib",
+        "wing it"
+      ],
+      "de": "improvisieren"
+    },
+    "whatever": {
+      "lemma": "whatever",
+      "pos": "determiner",
+      "definition": "any at all that",
+      "synonyms": [
+        "any",
+        "whichever",
+        "no matter what"
+      ],
+      "de": "welche auch immer, jegliche"
+    },
+    "contingent": {
+      "lemma": "contingent",
+      "pos": "adjective",
+      "definition": "dependent on chance; such that it could have been otherwise",
+      "synonyms": [
+        "chance",
+        "accidental",
+        "unplanned"
+      ],
+      "de": "zufällig, kontingent"
+    },
+    "inheritance": {
+      "lemma": "inheritance",
+      "pos": "noun",
+      "definition": "what is passed down from earlier generations",
+      "synonyms": [
+        "legacy",
+        "heritage",
+        "endowment"
+      ],
+      "de": "das Erbe"
+    },
+    "lies": {
+      "lemma": "lie",
+      "pos": "verb",
+      "definition": "to be found in a certain place",
+      "synonyms": [
+        "be",
+        "sit",
+        "be located"
+      ],
+      "de": "liegen"
+    },
+    "provenance": {
+      "lemma": "provenance",
+      "pos": "noun",
+      "definition": "the place or source that something came from",
+      "synonyms": [
+        "origin",
+        "source",
+        "background"
+      ],
+      "de": "die Herkunft"
+    },
+    "vocation": {
+      "lemma": "vocation",
+      "pos": "noun",
+      "definition": "the work or purpose that something is given to",
+      "synonyms": [
+        "purpose",
+        "function",
+        "calling"
+      ],
+      "de": "die Bestimmung, die Aufgabe"
+    },
+    "separate": {
+      "lemma": "separate",
+      "pos": "adjective",
+      "definition": "different and not joined together",
+      "synonyms": [
+        "distinct",
+        "different",
+        "independent"
+      ],
+      "de": "getrennt, verschieden"
+    },
+    "questions": {
+      "lemma": "question",
+      "pos": "noun",
+      "definition": "a matter that needs to be answered or settled",
+      "synonyms": [
+        "issue",
+        "matter",
+        "problem"
+      ],
+      "de": "die Frage"
+    },
+    "temptation": {
+      "lemma": "temptation",
+      "pos": "noun",
+      "definition": "a strong wish to do something unwise",
+      "synonyms": [
+        "urge",
+        "lure",
+        "pull"
+      ],
+      "de": "die Versuchung"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "no matter how",
+      "synonyms": [
+        "no matter how",
+        "to whatever degree"
+      ],
+      "de": "wie auch immer, so sehr auch"
+    },
+    "venerable": {
+      "lemma": "venerable",
+      "pos": "adjective",
+      "definition": "respected because of great age",
+      "synonyms": [
+        "time-honoured",
+        "respected",
+        "ancient"
+      ],
+      "de": "altehrwürdig, ehrwürdig"
+    },
+    "resisted": {
+      "lemma": "resist",
+      "pos": "verb",
+      "definition": "to refuse to give in to something",
+      "synonyms": [
+        "withstand",
+        "fight",
+        "refuse"
+      ],
+      "de": "widerstehen"
+    }
+  }
+}

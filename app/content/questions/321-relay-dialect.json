@@ -1,0 +1,495 @@
+{
+  "id": "q-relay-dialect",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "Many nineteenth-century English readers met Russian fiction only through relay translations, versions made not from the Russian but from French intermediaries. The cost of that detour, translation historian Miriam Tolland argues, is plainest in passages of dialect: a peasant's speech that the French translator had already recast in polished Parisian idiom—and that the English translator, working from the French______ reached London readers twice removed from its original voice."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "alone, could hardly have restored—",
+    "B": "alone could hardly have restored—",
+    "C": "alone, could hardly have restored,",
+    "D": "alone, could hardly have restored"
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "Two interrupters are open when the blank begins. The phrase \"working from the French alone\" opened with a comma after \"translator,\" so it must close with a comma after \"alone.\" The larger aside \"and that the English translator … could hardly have restored\" opened with a dash after \"idiom,\" so it must close with a dash before the main verb \"reached\" (the subject is \"a peasant's speech\"). Only A closes both, each with its own mark.",
+  "why": {
+    "B": "The dash is right, but the comma pair around \"working from the French alone\" is never closed, so the phrase runs straight into its verb \"could.\"",
+    "C": "Looks balanced, but the aside opened with a dash after \"idiom,\" and a dash pair cannot be closed with a comma.",
+    "D": "The comma after \"alone\" is right, but the dash after \"idiom\" is left open, so the aside never ends before the main verb \"reached.\""
+  },
+  "glossary": {
+    "nineteenth-century": {
+      "lemma": "nineteenth-century",
+      "pos": "adjective",
+      "definition": "of the years 1801 to 1900",
+      "synonyms": [
+        "1800s",
+        "Victorian-era"
+      ],
+      "de": "des 19. Jahrhunderts"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language; also, of England or written in English",
+      "synonyms": [],
+      "de": "Englisch; englisch"
+    },
+    "readers": {
+      "lemma": "reader",
+      "pos": "noun",
+      "definition": "a person who reads books",
+      "synonyms": [
+        "audience member",
+        "book lover",
+        "reading public"
+      ],
+      "de": "der Leser"
+    },
+    "met": {
+      "lemma": "meet",
+      "pos": "verb",
+      "definition": "to come into contact with something for the first time",
+      "synonyms": [
+        "encounter",
+        "come across",
+        "get to know"
+      ],
+      "de": "kennenlernen, begegnen"
+    },
+    "russian": {
+      "lemma": "Russian",
+      "pos": "proper noun",
+      "definition": "the Russian language; of Russia",
+      "synonyms": [],
+      "de": "Russisch; russisch"
+    },
+    "fiction": {
+      "lemma": "fiction",
+      "pos": "noun",
+      "definition": "novels and stories about invented people and events",
+      "synonyms": [
+        "novels",
+        "stories",
+        "narrative"
+      ],
+      "de": "die Belletristik, die erzählende Literatur"
+    },
+    "relay": {
+      "lemma": "relay",
+      "pos": "noun",
+      "definition": "a passing on from one stage to the next (\"relay translation\" = a translation made from another translation, not from the original)",
+      "synonyms": [
+        "passing on",
+        "handover",
+        "transfer"
+      ],
+      "de": "die Weitergabe, Relais-"
+    },
+    "translations": {
+      "lemma": "translation",
+      "pos": "noun",
+      "definition": "a version of a text in another language",
+      "synonyms": [
+        "rendering",
+        "version",
+        "rendition"
+      ],
+      "de": "die Übersetzung"
+    },
+    "versions": {
+      "lemma": "version",
+      "pos": "noun",
+      "definition": "one particular form of a text, here a translation",
+      "synonyms": [
+        "rendering",
+        "edition",
+        "form"
+      ],
+      "de": "die Fassung, die Version"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or create something",
+      "synonyms": [
+        "produce",
+        "create",
+        "form"
+      ],
+      "de": "machen, herstellen, anfertigen"
+    },
+    "french": {
+      "lemma": "French",
+      "pos": "proper noun",
+      "definition": "the French language; of France",
+      "synonyms": [],
+      "de": "Französisch; französisch"
+    },
+    "intermediaries": {
+      "lemma": "intermediary",
+      "pos": "noun",
+      "definition": "something that stands in between two others and connects them; here, a French translation used as a step between Russian and English",
+      "synonyms": [
+        "go-between",
+        "middle step",
+        "medium"
+      ],
+      "de": "der Vermittler, die Zwischenstufe"
+    },
+    "cost": {
+      "lemma": "cost",
+      "pos": "noun",
+      "definition": "a loss or harm that comes with doing something",
+      "synonyms": [
+        "price",
+        "loss",
+        "penalty",
+        "drawback"
+      ],
+      "de": "der Preis, der Nachteil"
+    },
+    "detour": {
+      "lemma": "detour",
+      "pos": "noun",
+      "definition": "an indirect route taken instead of the direct one",
+      "synonyms": [
+        "roundabout way",
+        "diversion",
+        "indirect route"
+      ],
+      "de": "der Umweg"
+    },
+    "translation": {
+      "lemma": "translation",
+      "pos": "noun",
+      "definition": "the act or study of putting a text into another language",
+      "synonyms": [
+        "rendering",
+        "interpretation",
+        "conversion"
+      ],
+      "de": "die Übersetzung"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a scholar who studies the past",
+      "synonyms": [
+        "chronicler",
+        "scholar of history",
+        "annalist"
+      ],
+      "de": "der Historiker"
+    },
+    "miriam": {
+      "lemma": "Miriam",
+      "pos": "proper noun",
+      "definition": "a woman's first name",
+      "synonyms": [],
+      "de": "Miriam (Vorname)"
+    },
+    "tolland": {
+      "lemma": "Tolland",
+      "pos": "proper noun",
+      "definition": "a family name",
+      "synonyms": [],
+      "de": "Tolland (Nachname)"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons for a view",
+      "synonyms": [
+        "contend",
+        "maintain",
+        "claim"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "plainest": {
+      "lemma": "plain",
+      "pos": "adjective",
+      "definition": "easy to see; obvious (\"plainest\" = most clearly visible)",
+      "synonyms": [
+        "clearest",
+        "most evident",
+        "most obvious"
+      ],
+      "de": "am deutlichsten"
+    },
+    "passages": {
+      "lemma": "passage",
+      "pos": "noun",
+      "definition": "a short section of a book",
+      "synonyms": [
+        "section",
+        "extract",
+        "excerpt"
+      ],
+      "de": "die Passage, die Textstelle"
+    },
+    "dialect": {
+      "lemma": "dialect",
+      "pos": "noun",
+      "definition": "the way a language is spoken in one region or by one social group",
+      "synonyms": [
+        "vernacular",
+        "regional speech",
+        "idiom"
+      ],
+      "de": "der Dialekt, die Mundart"
+    },
+    "peasant": {
+      "lemma": "peasant",
+      "pos": "noun",
+      "definition": "a poor farm worker or small farmer, especially in old Europe",
+      "synonyms": [
+        "farmhand",
+        "villager",
+        "rustic"
+      ],
+      "de": "der Bauer"
+    },
+    "speech": {
+      "lemma": "speech",
+      "pos": "noun",
+      "definition": "the way a person talks; here, a character's spoken words",
+      "synonyms": [
+        "talk",
+        "utterance",
+        "words"
+      ],
+      "de": "die Rede, die Sprechweise"
+    },
+    "translator": {
+      "lemma": "translator",
+      "pos": "noun",
+      "definition": "a person who puts texts into another language",
+      "synonyms": [
+        "interpreter",
+        "renderer",
+        "linguist"
+      ],
+      "de": "der Übersetzer"
+    },
+    "recast": {
+      "lemma": "recast",
+      "pos": "verb",
+      "definition": "to put something into a different form",
+      "synonyms": [
+        "rework",
+        "reshape",
+        "rephrase"
+      ],
+      "de": "umformen, umgestalten"
+    },
+    "polished": {
+      "lemma": "polished",
+      "pos": "adjective",
+      "definition": "refined and elegant",
+      "synonyms": [
+        "refined",
+        "elegant",
+        "cultivated"
+      ],
+      "de": "geschliffen, gepflegt"
+    },
+    "parisian": {
+      "lemma": "Parisian",
+      "pos": "proper noun",
+      "definition": "of Paris, the capital of France",
+      "synonyms": [],
+      "de": "Pariser"
+    },
+    "idiom": {
+      "lemma": "idiom",
+      "pos": "noun",
+      "definition": "the typical way of speaking of a place or group",
+      "synonyms": [
+        "parlance",
+        "usage",
+        "vernacular"
+      ],
+      "de": "die Ausdrucksweise, das Idiom"
+    },
+    "working": {
+      "lemma": "work",
+      "pos": "verb",
+      "definition": "to do a task using certain material (\"working from\" = using as a source)",
+      "synonyms": [
+        "operating",
+        "proceeding",
+        "laboring"
+      ],
+      "de": "arbeiten"
+    },
+    "reached": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at someone or somewhere",
+      "synonyms": [
+        "arrive at",
+        "get to",
+        "come to"
+      ],
+      "de": "erreichen"
+    },
+    "london": {
+      "lemma": "London",
+      "pos": "proper noun",
+      "definition": "the capital of England",
+      "synonyms": [],
+      "de": "London"
+    },
+    "twice": {
+      "lemma": "twice",
+      "pos": "adverb",
+      "definition": "two times",
+      "synonyms": [
+        "two times",
+        "doubly"
+      ],
+      "de": "zweimal"
+    },
+    "removed": {
+      "lemma": "remove",
+      "pos": "verb",
+      "definition": "to take away from; \"twice removed from\" = separated by two steps from",
+      "synonyms": [
+        "distanced",
+        "separated",
+        "taken away"
+      ],
+      "de": "entfernt"
+    },
+    "original": {
+      "lemma": "original",
+      "pos": "adjective",
+      "definition": "existing first, before any copies or translations",
+      "synonyms": [
+        "first",
+        "initial",
+        "authentic"
+      ],
+      "de": "ursprünglich, Original-"
+    },
+    "voice": {
+      "lemma": "voice",
+      "pos": "noun",
+      "definition": "a character's or author's own way of speaking",
+      "synonyms": [
+        "tone",
+        "style",
+        "manner of speech"
+      ],
+      "de": "die Stimme"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "alone": {
+      "lemma": "alone",
+      "pos": "adverb",
+      "definition": "only, with nothing else",
+      "synonyms": [
+        "only",
+        "solely",
+        "exclusively"
+      ],
+      "de": "allein"
+    },
+    "hardly": {
+      "lemma": "hardly",
+      "pos": "adverb",
+      "definition": "almost not; only with great difficulty",
+      "synonyms": [
+        "scarcely",
+        "barely",
+        "only just"
+      ],
+      "de": "kaum"
+    },
+    "restored": {
+      "lemma": "restore",
+      "pos": "verb",
+      "definition": "to bring something back to its original state",
+      "synonyms": [
+        "recover",
+        "reinstate",
+        "bring back"
+      ],
+      "de": "wiederherstellen"
+    }
+  }
+}

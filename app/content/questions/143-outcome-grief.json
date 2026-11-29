@@ -1,0 +1,885 @@
+{
+  "id": "q-outcome-grief",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "blocks": [
+    {
+      "text": "Many philosophers hold that a person can rightly be blamed only for what lies within their control: two drivers who are equally careless deserve equal blame, even if only one of them happens to strike a pedestrian who steps into the road. Philosopher Ines Varga accepts this principle where blame is concerned but argues that it overlooks a different response, which she calls outcome grief. The driver who struck the pedestrian, she observes, rightly feels a distinctive anguish, and we would think less of him if he felt no more than the driver who arrived home without incident. For Varga, this shows not that the unlucky driver is more blameworthy but that our moral lives include fitting feelings that reach beyond the limits of our responsibility."
+    }
+  ],
+  "question": "Which choice best states the main idea of the text?",
+  "choices": {
+    "A": "Outcomes also shape how blameworthy a person is, Varga argues, so she rejects the view that people should be blamed only for what they control.",
+    "B": "In Varga's view, feelings such as outcome grief, unlike blame, cannot be judged as fitting or unfitting by others.",
+    "C": "Varga agrees that blame should track only what a person controls but holds that some fitting moral emotions respond to outcomes beyond it.",
+    "D": "According to Varga, a driver who strikes a pedestrian deserves more blame than an equally careless driver who arrives home safely."
+  },
+  "answer": "C",
+  "explanation": "Varga keeps the control principle for blame (\"accepts this principle where blame is concerned\") but adds that outcome grief is a fitting response to what actually happened, even though the outcome lay outside the driver's control. C states both the concession and her claim.",
+  "why": {
+    "A": "Reverses her position. Varga accepts the control principle for blame; she only denies that blame is the whole of our moral response.",
+    "B": "Contradicts the text. \"We would think less of him\" if he felt no more anguish means the feeling can be judged, and Varga calls such feelings \"fitting\".",
+    "D": "States the view Varga explicitly denies: the case shows \"not that the unlucky driver is more blameworthy\"."
+  },
+  "glossary": {
+    "philosophers": {
+      "lemma": "philosopher",
+      "pos": "noun",
+      "definition": "a person who studies basic questions about knowledge, reality and ethics",
+      "synonyms": [
+        "thinker",
+        "theorist",
+        "sage"
+      ],
+      "de": "der Philosoph, die Philosophin"
+    },
+    "hold": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to believe or claim that something is true",
+      "synonyms": [
+        "believe",
+        "maintain",
+        "claim",
+        "contend"
+      ],
+      "de": "die Ansicht vertreten, behaupten"
+    },
+    "person": {
+      "lemma": "person",
+      "pos": "noun",
+      "definition": "a human being; an individual",
+      "synonyms": [
+        "individual",
+        "human",
+        "someone"
+      ],
+      "de": "die Person, der Mensch"
+    },
+    "rightly": {
+      "lemma": "rightly",
+      "pos": "adverb",
+      "definition": "in a correct or accurate way",
+      "synonyms": [
+        "correctly",
+        "properly",
+        "accurately"
+      ],
+      "de": "richtig, recht"
+    },
+    "blamed": {
+      "lemma": "blame",
+      "pos": "verb",
+      "definition": "to hold someone responsible for something bad",
+      "synonyms": [
+        "hold responsible",
+        "censure",
+        "fault"
+      ],
+      "de": "beschuldigen, verantwortlich machen"
+    },
+    "lies": {
+      "lemma": "lie",
+      "pos": "verb",
+      "definition": "to be found in a certain place",
+      "synonyms": [
+        "be",
+        "sit",
+        "be located"
+      ],
+      "de": "liegen"
+    },
+    "control": {
+      "lemma": "control",
+      "pos": "noun",
+      "definition": "the power to decide or direct what happens",
+      "synonyms": [
+        "power",
+        "command",
+        "influence"
+      ],
+      "de": "die Kontrolle"
+    },
+    "drivers": {
+      "lemma": "driver",
+      "pos": "noun",
+      "definition": "a person who drives a car",
+      "synonyms": [
+        "motorist",
+        "operator"
+      ],
+      "de": "der Fahrer, die Fahrerin"
+    },
+    "equally": {
+      "lemma": "equally",
+      "pos": "adverb",
+      "definition": "to the same degree",
+      "synonyms": [
+        "evenly",
+        "alike",
+        "just as much"
+      ],
+      "de": "gleichermaßen"
+    },
+    "careless": {
+      "lemma": "careless",
+      "pos": "adjective",
+      "definition": "not giving enough attention to avoid harm or mistakes",
+      "synonyms": [
+        "negligent",
+        "reckless",
+        "inattentive"
+      ],
+      "de": "unvorsichtig, fahrlässig"
+    },
+    "deserve": {
+      "lemma": "deserve",
+      "pos": "verb",
+      "definition": "to be worthy of something because of what one has done",
+      "synonyms": [
+        "merit",
+        "warrant",
+        "earn"
+      ],
+      "de": "verdienen"
+    },
+    "equal": {
+      "lemma": "equal",
+      "pos": "adjective",
+      "definition": "the same in size or amount",
+      "synonyms": [
+        "identical",
+        "matching",
+        "equivalent"
+      ],
+      "de": "gleich"
+    },
+    "blame": {
+      "lemma": "blame",
+      "pos": "noun",
+      "definition": "responsibility for something bad, and the judgment that a person is at fault",
+      "synonyms": [
+        "censure",
+        "fault",
+        "reproach"
+      ],
+      "de": "die Schuld, der Tadel"
+    },
+    "happens": {
+      "lemma": "happen",
+      "pos": "verb",
+      "definition": "to do something by chance ('happen to')",
+      "synonyms": [
+        "chance",
+        "turn out"
+      ],
+      "de": "zufällig (etwas tun)"
+    },
+    "strike": {
+      "lemma": "strike",
+      "pos": "verb",
+      "definition": "to hit someone or something",
+      "synonyms": [
+        "hit",
+        "knock down",
+        "run into"
+      ],
+      "de": "anfahren, treffen"
+    },
+    "pedestrian": {
+      "lemma": "pedestrian",
+      "pos": "noun",
+      "definition": "a person walking along a road",
+      "synonyms": [
+        "walker",
+        "person on foot"
+      ],
+      "de": "der Fußgänger, die Fußgängerin"
+    },
+    "steps": {
+      "lemma": "step",
+      "pos": "verb",
+      "definition": "to move by lifting the foot and putting it down",
+      "synonyms": [
+        "walks",
+        "moves",
+        "treads"
+      ],
+      "de": "treten, gehen"
+    },
+    "road": {
+      "lemma": "road",
+      "pos": "noun",
+      "definition": "a way for vehicles to travel along",
+      "synonyms": [
+        "route",
+        "way",
+        "highway"
+      ],
+      "de": "die Straße"
+    },
+    "philosopher": {
+      "lemma": "philosopher",
+      "pos": "noun",
+      "definition": "a person who studies basic questions about knowledge, reality and ethics",
+      "synonyms": [
+        "thinker",
+        "sage",
+        "theorist"
+      ],
+      "de": "der Philosoph"
+    },
+    "ines": {
+      "lemma": "Ines",
+      "pos": "proper noun",
+      "definition": "first name of Ines Varga, a philosopher in the text",
+      "synonyms": [],
+      "de": "Ines (Vorname)"
+    },
+    "varga": {
+      "lemma": "Varga",
+      "pos": "proper noun",
+      "definition": "surname of Ines Varga, a philosopher in the text",
+      "synonyms": [],
+      "de": "Varga (Nachname)"
+    },
+    "accepts": {
+      "lemma": "accept",
+      "pos": "verb",
+      "definition": "to agree that something is true or correct",
+      "synonyms": [
+        "agrees with",
+        "endorses",
+        "grants"
+      ],
+      "de": "akzeptieren, anerkennen"
+    },
+    "principle": {
+      "lemma": "principle",
+      "pos": "noun",
+      "definition": "a basic rule or belief that guides judgment",
+      "synonyms": [
+        "rule",
+        "tenet",
+        "standard",
+        "doctrine"
+      ],
+      "de": "das Prinzip, der Grundsatz"
+    },
+    "concerned": {
+      "lemma": "concerned",
+      "pos": "adjective",
+      "definition": "'where X is concerned': as far as X goes",
+      "synonyms": [
+        "involved",
+        "at issue",
+        "in question"
+      ],
+      "de": "betreffend ('was ... betrifft')"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "overlooks": {
+      "lemma": "overlook",
+      "pos": "verb",
+      "definition": "to fail to notice or consider something",
+      "synonyms": [
+        "misses",
+        "neglects",
+        "ignores"
+      ],
+      "de": "übersehen"
+    },
+    "different": {
+      "lemma": "different",
+      "pos": "adjective",
+      "definition": "not the same as another",
+      "synonyms": [
+        "distinct",
+        "various",
+        "separate"
+      ],
+      "de": "verschieden, unterschiedlich"
+    },
+    "response": {
+      "lemma": "response",
+      "pos": "noun",
+      "definition": "a reaction to something",
+      "synonyms": [
+        "reaction",
+        "answer",
+        "reply"
+      ],
+      "de": "die Reaktion, die Antwort"
+    },
+    "calls": {
+      "lemma": "call",
+      "pos": "verb",
+      "definition": "to give something a particular name",
+      "synonyms": [
+        "name",
+        "term",
+        "label"
+      ],
+      "de": "nennen, bezeichnen"
+    },
+    "outcome": {
+      "lemma": "outcome",
+      "pos": "noun",
+      "definition": "the result of an action or event",
+      "synonyms": [
+        "result",
+        "consequence",
+        "upshot"
+      ],
+      "de": "das Ergebnis, der Ausgang"
+    },
+    "grief": {
+      "lemma": "grief",
+      "pos": "noun",
+      "definition": "deep sorrow, especially over a loss or a harm",
+      "synonyms": [
+        "sorrow",
+        "anguish",
+        "distress"
+      ],
+      "de": "der Kummer, die Trauer"
+    },
+    "driver": {
+      "lemma": "driver",
+      "pos": "noun",
+      "definition": "a person who drives a car",
+      "synonyms": [
+        "motorist",
+        "operator"
+      ],
+      "de": "der Fahrer, die Fahrerin"
+    },
+    "struck": {
+      "lemma": "strike",
+      "pos": "verb",
+      "definition": "to hit someone or something",
+      "synonyms": [
+        "hit",
+        "knocked down",
+        "ran into"
+      ],
+      "de": "anfahren, treffen"
+    },
+    "observes": {
+      "lemma": "observe",
+      "pos": "verb",
+      "definition": "to make a remark or point out",
+      "synonyms": [
+        "remark",
+        "note",
+        "point out"
+      ],
+      "de": "bemerken, feststellen"
+    },
+    "feels": {
+      "lemma": "feel",
+      "pos": "verb",
+      "definition": "to experience an emotion or inner state",
+      "synonyms": [
+        "experience",
+        "have",
+        "sense"
+      ],
+      "de": "empfinden, fühlen"
+    },
+    "distinctive": {
+      "lemma": "distinctive",
+      "pos": "adjective",
+      "definition": "of a special kind that marks it out from others",
+      "synonyms": [
+        "particular",
+        "characteristic",
+        "special"
+      ],
+      "de": "unverwechselbar, besonders"
+    },
+    "anguish": {
+      "lemma": "anguish",
+      "pos": "noun",
+      "definition": "severe mental suffering",
+      "synonyms": [
+        "torment",
+        "agony",
+        "distress"
+      ],
+      "de": "die Qual, die Seelenpein"
+    },
+    "think": {
+      "lemma": "think",
+      "pos": "verb",
+      "definition": "'think less of': to have a lower opinion of",
+      "synonyms": [
+        "regard",
+        "judge",
+        "consider"
+      ],
+      "de": "denken ('schlechter denken von')"
+    },
+    "felt": {
+      "lemma": "feel",
+      "pos": "verb",
+      "definition": "to experience an emotion",
+      "synonyms": [
+        "experience",
+        "sense",
+        "be moved"
+      ],
+      "de": "fühlen, empfinden"
+    },
+    "arrived": {
+      "lemma": "arrive",
+      "pos": "verb",
+      "definition": "to come to a place; to be introduced",
+      "synonyms": [
+        "come",
+        "appear",
+        "be introduced"
+      ],
+      "de": "ankommen, aufkommen"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "adverb",
+      "definition": "to the place where one lives",
+      "synonyms": [
+        "homeward",
+        "back"
+      ],
+      "de": "nach Hause"
+    },
+    "incident": {
+      "lemma": "incident",
+      "pos": "noun",
+      "definition": "an event, especially an unpleasant one",
+      "synonyms": [
+        "mishap",
+        "event",
+        "accident"
+      ],
+      "de": "der Vorfall, der Zwischenfall"
+    },
+    "shows": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove or make clear",
+      "synonyms": [
+        "demonstrate",
+        "prove",
+        "reveal"
+      ],
+      "de": "zeigen, nachweisen"
+    },
+    "unlucky": {
+      "lemma": "unlucky",
+      "pos": "adjective",
+      "definition": "having bad luck",
+      "synonyms": [
+        "unfortunate",
+        "luckless",
+        "hapless"
+      ],
+      "de": "glücklos, vom Pech verfolgt"
+    },
+    "blameworthy": {
+      "lemma": "blameworthy",
+      "pos": "adjective",
+      "definition": "deserving blame",
+      "synonyms": [
+        "culpable",
+        "at fault",
+        "guilty"
+      ],
+      "de": "tadelnswert, schuldig"
+    },
+    "moral": {
+      "lemma": "moral",
+      "pos": "adjective",
+      "definition": "relating to right and wrong behavior",
+      "synonyms": [
+        "ethical",
+        "virtuous",
+        "principled"
+      ],
+      "de": "moralisch"
+    },
+    "lives": {
+      "lemma": "life",
+      "pos": "noun",
+      "definition": "the experience of living as a person ('moral lives')",
+      "synonyms": [
+        "existence",
+        "experience",
+        "being"
+      ],
+      "de": "das Leben"
+    },
+    "include": {
+      "lemma": "include",
+      "pos": "verb",
+      "definition": "to contain something as a part",
+      "synonyms": [
+        "contain",
+        "comprise",
+        "incorporate"
+      ],
+      "de": "enthalten, umfassen"
+    },
+    "fitting": {
+      "lemma": "fitting",
+      "pos": "adjective",
+      "definition": "right or suitable for the situation",
+      "synonyms": [
+        "appropriate",
+        "apt",
+        "suitable",
+        "proper"
+      ],
+      "de": "angemessen, passend"
+    },
+    "feelings": {
+      "lemma": "feeling",
+      "pos": "noun",
+      "definition": "an emotion",
+      "synonyms": [
+        "emotion",
+        "sentiment",
+        "sensation"
+      ],
+      "de": "das Gefühl"
+    },
+    "reach": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to extend to a point",
+      "synonyms": [
+        "extend",
+        "stretch",
+        "go"
+      ],
+      "de": "reichen, sich erstrecken"
+    },
+    "limits": {
+      "lemma": "limit",
+      "pos": "noun",
+      "definition": "the point beyond which something does not extend",
+      "synonyms": [
+        "boundary",
+        "bounds",
+        "edge"
+      ],
+      "de": "die Grenze"
+    },
+    "responsibility": {
+      "lemma": "responsibility",
+      "pos": "noun",
+      "definition": "the state of being the one who caused something and can be blamed or praised for it",
+      "synonyms": [
+        "accountability",
+        "liability",
+        "answerability"
+      ],
+      "de": "die Verantwortung"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to express something clearly in words",
+      "synonyms": [
+        "express",
+        "declare",
+        "say"
+      ],
+      "de": "darlegen, angeben"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or point being expressed",
+      "synonyms": [
+        "point",
+        "concept",
+        "message"
+      ],
+      "de": "die Idee, der Gedanke"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "outcomes": {
+      "lemma": "outcome",
+      "pos": "noun",
+      "definition": "the result of an action or event",
+      "synonyms": [
+        "results",
+        "consequences",
+        "effects"
+      ],
+      "de": "das Ergebnis, der Ausgang"
+    },
+    "shape": {
+      "lemma": "shape",
+      "pos": "verb",
+      "definition": "to influence the form or nature of something",
+      "synonyms": [
+        "determine",
+        "affect",
+        "mold"
+      ],
+      "de": "prägen, bestimmen"
+    },
+    "rejects": {
+      "lemma": "reject",
+      "pos": "verb",
+      "definition": "to refuse to accept a belief or idea",
+      "synonyms": [
+        "dismisses",
+        "denies",
+        "repudiates"
+      ],
+      "de": "ablehnen, zurückweisen"
+    },
+    "view": {
+      "lemma": "view",
+      "pos": "noun",
+      "definition": "an opinion or way of thinking about something",
+      "synonyms": [
+        "opinion",
+        "position",
+        "belief",
+        "perspective"
+      ],
+      "de": "die Ansicht, die Auffassung"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "definition": "persons; human beings",
+      "synonyms": [
+        "persons",
+        "inhabitants",
+        "population"
+      ],
+      "de": "die Menschen, die Leute"
+    },
+    "unlike": {
+      "lemma": "unlike",
+      "pos": "preposition",
+      "definition": "in contrast to; different from",
+      "synonyms": [
+        "in contrast to",
+        "different from",
+        "as opposed to"
+      ],
+      "de": "im Gegensatz zu, anders als"
+    },
+    "judged": {
+      "lemma": "judge",
+      "pos": "verb",
+      "definition": "to form an opinion about how good something is",
+      "synonyms": [
+        "assessed",
+        "evaluated",
+        "rated"
+      ],
+      "de": "beurteilt"
+    },
+    "unfitting": {
+      "lemma": "unfitting",
+      "pos": "adjective",
+      "definition": "not right or suitable for the situation",
+      "synonyms": [
+        "inappropriate",
+        "unsuitable",
+        "improper"
+      ],
+      "de": "unangemessen, unpassend"
+    },
+    "others": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "definition": "other people",
+      "synonyms": [
+        "other people",
+        "the rest"
+      ],
+      "de": "andere"
+    },
+    "agrees": {
+      "lemma": "agree",
+      "pos": "verb",
+      "definition": "to have the same opinion",
+      "synonyms": [
+        "accepts",
+        "concurs",
+        "concedes"
+      ],
+      "de": "zustimmen"
+    },
+    "track": {
+      "lemma": "track",
+      "pos": "verb",
+      "definition": "to follow or match changes in something",
+      "synonyms": [
+        "follow",
+        "mirror",
+        "keep pace with"
+      ],
+      "de": "folgen, nachvollziehen"
+    },
+    "controls": {
+      "lemma": "control",
+      "pos": "verb",
+      "definition": "to have the power to decide or direct",
+      "synonyms": [
+        "governs",
+        "directs",
+        "determines"
+      ],
+      "de": "kontrollieren, beeinflussen"
+    },
+    "holds": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to believe or claim that something is true",
+      "synonyms": [
+        "maintains",
+        "believes",
+        "contends"
+      ],
+      "de": "vertreten, der Meinung sein"
+    },
+    "emotions": {
+      "lemma": "emotion",
+      "pos": "noun",
+      "definition": "a strong feeling such as grief, fear or joy",
+      "synonyms": [
+        "feeling",
+        "sentiment",
+        "passion"
+      ],
+      "de": "die Emotion, das Gefühl"
+    },
+    "respond": {
+      "lemma": "respond",
+      "pos": "verb",
+      "definition": "to react or reply to something",
+      "synonyms": [
+        "reply",
+        "react",
+        "answer"
+      ],
+      "de": "reagieren, antworten"
+    },
+    "according": {
+      "lemma": "according",
+      "pos": "preposition",
+      "definition": "'according to': as stated by",
+      "synonyms": [
+        "as reported by",
+        "in the view of",
+        "per"
+      ],
+      "de": "laut, gemäß"
+    },
+    "strikes": {
+      "lemma": "strike",
+      "pos": "verb",
+      "definition": "to hit someone or something",
+      "synonyms": [
+        "hits",
+        "knocks down",
+        "runs into"
+      ],
+      "de": "anfahren, treffen"
+    },
+    "deserves": {
+      "lemma": "deserve",
+      "pos": "verb",
+      "definition": "to be worthy of something because of what one has done",
+      "synonyms": [
+        "merits",
+        "warrants",
+        "earns"
+      ],
+      "de": "verdienen"
+    },
+    "arrives": {
+      "lemma": "arrive",
+      "pos": "verb",
+      "definition": "to reach a place",
+      "synonyms": [
+        "comes",
+        "gets there",
+        "pulls in"
+      ],
+      "de": "ankommt"
+    },
+    "safely": {
+      "lemma": "safely",
+      "pos": "adverb",
+      "definition": "without harm or danger",
+      "synonyms": [
+        "unharmed",
+        "securely",
+        "without incident"
+      ],
+      "de": "sicher, wohlbehalten"
+    }
+  }
+}

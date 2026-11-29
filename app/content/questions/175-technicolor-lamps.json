@@ -1,0 +1,713 @@
+{
+  "id": "q-technicolor-lamps",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "The three-strip Technicolor process introduced in 1932 split the light entering the camera among three separate strips of film, so each strip received only a fraction of the light passing through the lens. In the years that followed, as more studios adopted the process, cinematographers had to flood their sets with several times more light than black-and-white filming required, usually from banks of carbon arc lamps that each drew as much power as a small house. ______ studio stages grew intensely hot during color shoots, and makeup artists, according to film historian Odile Marchetti, had to develop new formulas that would not melt or streak under the lamps."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Subsequently,",
+    "B": "Meanwhile,",
+    "C": "In other words,",
+    "D": "Consequently,"
+  },
+  "answer": "D",
+  "explanation": "The sentence before the blank describes how much light color filming demanded and where it came from: banks of arc lamps that \"each drew as much power as a small house.\" The blank sentence gives the effect of all that power: stages grew intensely hot, and makeup had to withstand the lamps. Because the heat is caused by the lighting, \"Consequently\" is the precise transition.",
+  "why": {
+    "A": "The strongest trap. The time phrases in the previous sentence (\"In the years that followed,\" \"as more studios adopted\") make a time sequence look natural, and the heat did come after the lamps were installed. But \"Subsequently\" only says one thing happened later; the text presents the heat as caused by the lamps, which only \"Consequently\" expresses.",
+    "B": "\"Meanwhile\" signals a separate development happening at the same time. The phrase \"as more studios adopted the process\" invites it, but the heat on the stages was not a parallel event; it came from the lamps themselves.",
+    "C": "\"In other words\" introduces a restatement. Hot stages and melting makeup are not a rewording of how much light was needed; they are what that light produced."
+  },
+  "glossary": {
+    "process": {
+      "lemma": "process",
+      "pos": "noun",
+      "definition": "a method of doing or making something",
+      "synonyms": [
+        "technique",
+        "method",
+        "system"
+      ],
+      "de": "das Verfahren"
+    },
+    "introduced": {
+      "lemma": "introduce",
+      "pos": "verb",
+      "definition": "to bring something new into use for the first time",
+      "synonyms": [
+        "launch",
+        "bring in",
+        "present"
+      ],
+      "de": "einführen"
+    },
+    "split": {
+      "lemma": "split",
+      "pos": "verb",
+      "definition": "to break something into parts along a line",
+      "synonyms": [
+        "cleave",
+        "break",
+        "divide"
+      ],
+      "de": "spalten"
+    },
+    "light": {
+      "lemma": "light",
+      "pos": "noun",
+      "definition": "the energy from the sun or a lamp that makes things visible",
+      "synonyms": [
+        "illumination",
+        "brightness",
+        "radiance"
+      ],
+      "de": "das Licht"
+    },
+    "entering": {
+      "lemma": "enter",
+      "pos": "verb",
+      "definition": "to go into",
+      "synonyms": [
+        "going into",
+        "walking into",
+        "coming into"
+      ],
+      "de": "Betreten"
+    },
+    "camera": {
+      "lemma": "camera",
+      "pos": "noun",
+      "definition": "a device for taking photographs or making films",
+      "synonyms": [
+        "apparatus",
+        "lens"
+      ],
+      "de": "die Kamera"
+    },
+    "separate": {
+      "lemma": "separate",
+      "pos": "adjective",
+      "definition": "different and not joined together",
+      "synonyms": [
+        "distinct",
+        "different",
+        "independent"
+      ],
+      "de": "getrennt, verschieden"
+    },
+    "strips": {
+      "lemma": "strip",
+      "pos": "noun",
+      "definition": "a long, narrow piece of film",
+      "synonyms": [
+        "band",
+        "ribbon",
+        "length"
+      ],
+      "de": "der Streifen"
+    },
+    "film": {
+      "lemma": "film",
+      "pos": "noun",
+      "definition": "moving pictures recorded with a camera",
+      "synonyms": [
+        "video",
+        "footage",
+        "motion picture"
+      ],
+      "de": "der Film"
+    },
+    "received": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to get or be given something",
+      "synonyms": [
+        "get",
+        "obtain",
+        "take in"
+      ],
+      "de": "erhalten, empfangen"
+    },
+    "fraction": {
+      "lemma": "fraction",
+      "pos": "noun",
+      "definition": "a small part of something",
+      "synonyms": [
+        "portion",
+        "part",
+        "bit"
+      ],
+      "de": "der Bruchteil"
+    },
+    "passing": {
+      "lemma": "pass",
+      "pos": "verb",
+      "definition": "to go through something",
+      "synonyms": [
+        "travel",
+        "go",
+        "move"
+      ],
+      "de": "hindurchgehen"
+    },
+    "flood": {
+      "lemma": "flood",
+      "pos": "verb",
+      "definition": "to fill a place completely with something, such as light",
+      "synonyms": [
+        "fill",
+        "drench",
+        "saturate"
+      ],
+      "de": "überfluten"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "used after a number to show how much bigger one amount is than another (\"three times as many\")",
+      "synonyms": [
+        "-fold",
+        "multiple"
+      ],
+      "de": "-mal (z. B. dreimal so viele)"
+    },
+    "filming": {
+      "lemma": "filming",
+      "pos": "noun",
+      "definition": "the process of recording a film with a camera",
+      "synonyms": [
+        "shooting",
+        "recording",
+        "photography"
+      ],
+      "de": "die Dreharbeiten, das Filmen"
+    },
+    "required": {
+      "lemma": "require",
+      "pos": "verb",
+      "definition": "to need something",
+      "synonyms": [
+        "need",
+        "demand",
+        "call for"
+      ],
+      "de": "erfordern, benötigen"
+    },
+    "studio": {
+      "lemma": "studio",
+      "pos": "noun",
+      "definition": "a company that makes films; also the place where films are shot (used before a noun)",
+      "synonyms": [
+        "film company",
+        "film lot",
+        "production house"
+      ],
+      "de": "das Filmstudio"
+    },
+    "grew": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to become (gradually)",
+      "synonyms": [
+        "become",
+        "turn",
+        "get"
+      ],
+      "de": "werden"
+    },
+    "hot": {
+      "lemma": "hot",
+      "pos": "adjective",
+      "definition": "having a high temperature",
+      "synonyms": [
+        "scorching",
+        "heated",
+        "burning"
+      ],
+      "de": "heiß"
+    },
+    "color": {
+      "lemma": "color",
+      "pos": "noun",
+      "definition": "the quality of looking red, blue, green and so on; here, color filming",
+      "synonyms": [
+        "hue",
+        "colour",
+        "chromatic film"
+      ],
+      "de": "die Farbe"
+    },
+    "artists": {
+      "lemma": "artist",
+      "pos": "noun",
+      "definition": "a person who is skilled at a particular craft (makeup artist = a person who applies makeup)",
+      "synonyms": [
+        "craftsperson",
+        "specialist",
+        "stylist"
+      ],
+      "de": "der Künstler"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "develop": {
+      "lemma": "develop",
+      "pos": "verb",
+      "definition": "to create something new over time",
+      "synonyms": [
+        "create",
+        "devise",
+        "invent"
+      ],
+      "de": "entwickeln"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "not existing before; recently made",
+      "synonyms": [
+        "novel",
+        "fresh",
+        "original"
+      ],
+      "de": "neu"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "subsequently": {
+      "lemma": "subsequently",
+      "pos": "adverb",
+      "definition": "after that; later",
+      "synonyms": [
+        "afterward",
+        "later",
+        "then"
+      ],
+      "de": "anschließend, später"
+    },
+    "consequently": {
+      "lemma": "consequently",
+      "pos": "adverb",
+      "definition": "as a result",
+      "synonyms": [
+        "therefore",
+        "thus",
+        "as a result"
+      ],
+      "de": "folglich"
+    },
+    "three-strip": {
+      "lemma": "three-strip",
+      "pos": "adjective",
+      "definition": "using three separate strips of film at once",
+      "synonyms": [
+        "three-film",
+        "triple-strip",
+        "three-band"
+      ],
+      "de": "Dreistreifen-"
+    },
+    "technicolor": {
+      "lemma": "Technicolor",
+      "pos": "proper noun",
+      "definition": "the name of a company and its process for making color films",
+      "synonyms": [],
+      "de": "Technicolor"
+    },
+    "strip": {
+      "lemma": "strip",
+      "pos": "noun",
+      "definition": "a long, narrow piece of film",
+      "synonyms": [
+        "band",
+        "ribbon",
+        "length"
+      ],
+      "de": "der Streifen"
+    },
+    "lens": {
+      "lemma": "lens",
+      "pos": "noun",
+      "definition": "the curved glass part of a camera that focuses light",
+      "synonyms": [
+        "optic",
+        "glass",
+        "objective"
+      ],
+      "de": "das Objektiv, die Linse"
+    },
+    "cinematographers": {
+      "lemma": "cinematographer",
+      "pos": "noun",
+      "definition": "the person in charge of the camera and lighting when a film is made",
+      "synonyms": [
+        "camera operator",
+        "director of photography",
+        "filmmaker"
+      ],
+      "de": "der Kameramann"
+    },
+    "sets": {
+      "lemma": "set",
+      "pos": "noun",
+      "definition": "the place where a scene of a film is filmed, with its scenery",
+      "synonyms": [
+        "stage",
+        "scenery",
+        "studio floor"
+      ],
+      "de": "das Filmset, die Kulisse"
+    },
+    "black-and-white": {
+      "lemma": "black-and-white",
+      "pos": "adjective",
+      "definition": "showing images only in black, white and gray",
+      "synonyms": [
+        "monochrome",
+        "grayscale",
+        "colorless"
+      ],
+      "de": "schwarz-weiß"
+    },
+    "stages": {
+      "lemma": "stage",
+      "pos": "noun",
+      "definition": "a large room in a film studio where scenes are filmed (soundstage)",
+      "synonyms": [
+        "soundstage",
+        "studio floor",
+        "set"
+      ],
+      "de": "die Studiohalle, die Bühne"
+    },
+    "intensely": {
+      "lemma": "intensely",
+      "pos": "adverb",
+      "definition": "to a very great degree",
+      "synonyms": [
+        "extremely",
+        "fiercely",
+        "severely"
+      ],
+      "de": "äußerst, intensiv"
+    },
+    "shoots": {
+      "lemma": "shoot",
+      "pos": "noun",
+      "definition": "an occasion when a film or photographs are made",
+      "synonyms": [
+        "filming",
+        "session",
+        "production"
+      ],
+      "de": "der Dreh"
+    },
+    "makeup": {
+      "lemma": "makeup",
+      "pos": "noun",
+      "definition": "colored creams and powders put on the face (used before a noun)",
+      "synonyms": [
+        "cosmetics",
+        "greasepaint",
+        "face paint"
+      ],
+      "de": "das Make-up, die Schminke"
+    },
+    "according": {
+      "lemma": "according",
+      "pos": "adverb",
+      "definition": "\"according to\": as stated by",
+      "synonyms": [
+        "as reported by",
+        "in the words of",
+        "as per"
+      ],
+      "de": "laut (according to)"
+    },
+    "odile": {
+      "lemma": "Odile",
+      "pos": "proper noun",
+      "definition": "first name of Odile Marchetti, the film historian in the text",
+      "synonyms": [],
+      "de": "Odile"
+    },
+    "marchetti": {
+      "lemma": "Marchetti",
+      "pos": "proper noun",
+      "definition": "family name of Odile Marchetti, the film historian in the text",
+      "synonyms": [],
+      "de": "Marchetti"
+    },
+    "formulas": {
+      "lemma": "formula",
+      "pos": "noun",
+      "definition": "a particular mixture of ingredients",
+      "synonyms": [
+        "mixture",
+        "recipe",
+        "compound"
+      ],
+      "de": "die Rezeptur, die Formel"
+    },
+    "melt": {
+      "lemma": "melt",
+      "pos": "verb",
+      "definition": "to become soft or liquid because of heat",
+      "synonyms": [
+        "soften",
+        "liquefy",
+        "run"
+      ],
+      "de": "schmelzen"
+    },
+    "streak": {
+      "lemma": "streak",
+      "pos": "verb",
+      "definition": "to form long, uneven lines or marks",
+      "synonyms": [
+        "smear",
+        "run",
+        "smudge"
+      ],
+      "de": "Streifen bilden, verlaufen"
+    },
+    "lamps": {
+      "lemma": "lamp",
+      "pos": "noun",
+      "definition": "a device that gives light",
+      "synonyms": [
+        "light",
+        "lantern",
+        "spotlight"
+      ],
+      "de": "die Lampe, der Scheinwerfer"
+    },
+    "meanwhile": {
+      "lemma": "meanwhile",
+      "pos": "adverb",
+      "definition": "at the same time; while that was happening",
+      "synonyms": [
+        "at the same time",
+        "simultaneously",
+        "in the meantime"
+      ],
+      "de": "unterdessen, gleichzeitig"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelvemonth",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "followed": {
+      "lemma": "follow",
+      "pos": "verb",
+      "definition": "to come after something in time",
+      "synonyms": [
+        "come after",
+        "succeed",
+        "ensue"
+      ],
+      "de": "folgen"
+    },
+    "studios": {
+      "lemma": "studio",
+      "pos": "noun",
+      "definition": "a company that makes films",
+      "synonyms": [
+        "film company",
+        "production company",
+        "film studio"
+      ],
+      "de": "das Filmstudio"
+    },
+    "adopted": {
+      "lemma": "adopt",
+      "pos": "verb",
+      "definition": "to start to use a new method or technology",
+      "synonyms": [
+        "take up",
+        "embrace",
+        "introduce"
+      ],
+      "de": "übernehmen, einführen"
+    },
+    "usually": {
+      "lemma": "usually",
+      "pos": "adverb",
+      "definition": "in most cases",
+      "synonyms": [
+        "normally",
+        "generally",
+        "typically"
+      ],
+      "de": "meistens, gewöhnlich"
+    },
+    "banks": {
+      "lemma": "bank",
+      "pos": "noun",
+      "definition": "a row or group of similar things, such as lamps, set together",
+      "synonyms": [
+        "row",
+        "array",
+        "bank of lights"
+      ],
+      "de": "die Reihe, die Batterie"
+    },
+    "carbon": {
+      "lemma": "carbon",
+      "pos": "noun",
+      "definition": "a chemical element found in coal and graphite (carbon arc lamp = a lamp that makes light with a spark between carbon rods)",
+      "synonyms": [
+        "graphite",
+        "coal element"
+      ],
+      "de": "der Kohlenstoff"
+    },
+    "arc": {
+      "lemma": "arc",
+      "pos": "noun",
+      "definition": "a bright electric spark that jumps between two points (used before a noun, as in \"arc lamp\")",
+      "synonyms": [
+        "spark",
+        "electric arc",
+        "discharge"
+      ],
+      "de": "der Lichtbogen"
+    },
+    "drew": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "to take in or use electricity",
+      "synonyms": [
+        "consume",
+        "use",
+        "take"
+      ],
+      "de": "verbrauchen, ziehen"
+    },
+    "power": {
+      "lemma": "power",
+      "pos": "noun",
+      "definition": "electricity used to run machines or lamps",
+      "synonyms": [
+        "electricity",
+        "energy",
+        "current"
+      ],
+      "de": "der Strom, die Leistung"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "modest",
+        "tiny"
+      ],
+      "de": "klein"
+    },
+    "house": {
+      "lemma": "house",
+      "pos": "noun",
+      "definition": "a building where a family lives",
+      "synonyms": [
+        "home",
+        "dwelling",
+        "residence"
+      ],
+      "de": "das Haus"
+    },
+    "words": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a unit of language (in \"In other words\": said differently, to restate)",
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "de": "das Wort (mit anderen Worten)"
+    }
+  }
+}

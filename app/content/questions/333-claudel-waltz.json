@@ -1,0 +1,385 @@
+{
+  "id": "q-claudel-waltz",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "Long dismissed as Auguste Rodin's pupil and muse, Camille Claudel was in fact one of the few assistants in his studio ______ trusted to model the hands and feet of figures for The Gates of Hell, a bronze portal on which Rodin labored, revising and recasting, for nearly four decades."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "whom, letters from the period suggest, was",
+    "B": "who, letters from the period suggest, was",
+    "C": "who, letters from the period suggest, were",
+    "D": "whom, letters from the period suggest, were"
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "Two things must be right. First, take out the interrupter \"letters from the period suggest\": the clause is \"___ were trusted to model the hands and feet,\" so the pronoun is the subject of the verb and must be \"who.\" Second, in \"one of the few assistants who ...\" the pronoun refers to \"assistants\" (the few assistants were trusted, and Claudel was one of them), so the verb is plural: \"were.\" Only C has both.",
+  "why": {
+    "A": "Two errors. The pronoun is the subject of \"was trusted,\" so it must be \"who,\" not \"whom\" (the interrupter \"letters ... suggest\" does not make it an object); and the verb must agree with the plural \"assistants,\" not with \"one.\"",
+    "B": "Agreement error. \"Who\" is right, but the relative clause describes \"the few assistants,\" not \"one,\" so the verb must be the plural \"were.\"",
+    "D": "Pronoun case error. \"Were\" correctly agrees with \"assistants,\" but the pronoun is the subject of \"were trusted\"; the interrupter \"letters from the period suggest\" makes it look like an object, yet the subject form \"who\" is needed."
+  },
+  "glossary": {
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "lengthily",
+        "for ages",
+        "persistently"
+      ],
+      "de": "lange"
+    },
+    "dismissed": {
+      "lemma": "dismiss",
+      "pos": "verb",
+      "definition": "to treat as unimportant",
+      "synonyms": [
+        "discount",
+        "belittle",
+        "wave aside"
+      ],
+      "de": "abtun"
+    },
+    "auguste": {
+      "lemma": "Auguste",
+      "pos": "proper noun",
+      "definition": "first name of Auguste Rodin",
+      "synonyms": [],
+      "de": "Auguste (Vorname)"
+    },
+    "rodin": {
+      "lemma": "Rodin",
+      "pos": "proper noun",
+      "definition": "Auguste Rodin (1840–1917), French sculptor",
+      "synonyms": [],
+      "de": "Rodin"
+    },
+    "pupil": {
+      "lemma": "pupil",
+      "pos": "noun",
+      "definition": "a person who is taught by a master or teacher",
+      "synonyms": [
+        "student",
+        "apprentice",
+        "disciple"
+      ],
+      "de": "die Schülerin, der Schüler"
+    },
+    "muse": {
+      "lemma": "muse",
+      "pos": "noun",
+      "definition": "a person who inspires an artist",
+      "synonyms": [
+        "inspiration",
+        "model",
+        "stimulus"
+      ],
+      "de": "die Muse"
+    },
+    "camille": {
+      "lemma": "Camille",
+      "pos": "proper noun",
+      "definition": "first name of Camille Claudel (1864–1943), French sculptor",
+      "synonyms": [],
+      "de": "Camille (Vorname)"
+    },
+    "claudel": {
+      "lemma": "Claudel",
+      "pos": "proper noun",
+      "definition": "Camille Claudel (1864–1943), French sculptor",
+      "synonyms": [],
+      "de": "Claudel"
+    },
+    "fact": {
+      "lemma": "fact",
+      "pos": "noun",
+      "definition": "something true (\"in fact\" = actually)",
+      "synonyms": [
+        "reality",
+        "truth",
+        "actuality"
+      ],
+      "de": "die Tatsache"
+    },
+    "assistants": {
+      "lemma": "assistant",
+      "pos": "noun",
+      "definition": "a person who helps a master with his or her work",
+      "synonyms": [
+        "helper",
+        "aide",
+        "apprentice"
+      ],
+      "de": "der Assistent, die Gehilfin"
+    },
+    "studio": {
+      "lemma": "studio",
+      "pos": "noun",
+      "definition": "the workroom of an artist",
+      "synonyms": [
+        "workshop",
+        "atelier",
+        "workroom"
+      ],
+      "de": "das Atelier"
+    },
+    "trusted": {
+      "lemma": "trust",
+      "pos": "verb",
+      "definition": "to rely on someone to do something well",
+      "synonyms": [
+        "rely on",
+        "depend on",
+        "entrust"
+      ],
+      "de": "vertrauen, zutrauen"
+    },
+    "model": {
+      "lemma": "model",
+      "pos": "verb",
+      "definition": "to shape a figure in clay or wax",
+      "synonyms": [
+        "shape",
+        "mold",
+        "form"
+      ],
+      "de": "modellieren"
+    },
+    "hands": {
+      "lemma": "hand",
+      "pos": "noun",
+      "definition": "the part of the arm below the wrist",
+      "synonyms": [
+        "fist",
+        "palm",
+        "paw"
+      ],
+      "de": "die Hand"
+    },
+    "feet": {
+      "lemma": "foot",
+      "pos": "noun",
+      "definition": "the part of the leg one stands on",
+      "synonyms": [
+        "sole",
+        "paw",
+        "hoof"
+      ],
+      "de": "der Fuß"
+    },
+    "figures": {
+      "lemma": "figure",
+      "pos": "noun",
+      "definition": "a sculpture of a human body",
+      "synonyms": [
+        "statue",
+        "form",
+        "likeness"
+      ],
+      "de": "die Figur"
+    },
+    "gates": {
+      "lemma": "Gates of Hell",
+      "pos": "proper noun",
+      "definition": "The Gates of Hell, Rodin's huge bronze doorway covered with figures",
+      "synonyms": [],
+      "de": "Das Höllentor"
+    },
+    "hell": {
+      "lemma": "Gates of Hell",
+      "pos": "proper noun",
+      "definition": "The Gates of Hell, Rodin's huge bronze doorway covered with figures",
+      "synonyms": [],
+      "de": "Das Höllentor"
+    },
+    "bronze": {
+      "lemma": "bronze",
+      "pos": "noun",
+      "definition": "used before a noun: made of a brown metal of copper and tin",
+      "synonyms": [
+        "metal",
+        "cast",
+        "copper-alloy"
+      ],
+      "de": "die Bronze; Bronze-"
+    },
+    "portal": {
+      "lemma": "portal",
+      "pos": "noun",
+      "definition": "a large, grand doorway",
+      "synonyms": [
+        "doorway",
+        "gateway",
+        "entrance"
+      ],
+      "de": "das Portal"
+    },
+    "labored": {
+      "lemma": "labor",
+      "pos": "verb",
+      "definition": "to work hard",
+      "synonyms": [
+        "toil",
+        "work",
+        "strive"
+      ],
+      "de": "arbeiten, sich mühen"
+    },
+    "revising": {
+      "lemma": "revise",
+      "pos": "verb",
+      "definition": "to change something in order to improve it",
+      "synonyms": [
+        "rework",
+        "alter",
+        "amend"
+      ],
+      "de": "überarbeiten"
+    },
+    "recasting": {
+      "lemma": "recast",
+      "pos": "verb",
+      "definition": "to make a new cast of a sculpture or change its form",
+      "synonyms": [
+        "remake",
+        "remodel",
+        "reshape"
+      ],
+      "de": "neu gießen, umgestalten"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost",
+      "synonyms": [
+        "almost",
+        "close to",
+        "practically"
+      ],
+      "de": "fast, beinahe"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "decennium"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "letters": {
+      "lemma": "letter",
+      "pos": "noun",
+      "definition": "a written message sent to someone",
+      "synonyms": [
+        "note",
+        "message",
+        "epistle"
+      ],
+      "de": "der Brief"
+    },
+    "period": {
+      "lemma": "period",
+      "pos": "noun",
+      "definition": "a length of time in history",
+      "synonyms": [
+        "era",
+        "time",
+        "age"
+      ],
+      "de": "die Zeit, die Epoche"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to indicate something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen, andeuten"
+    }
+  }
+}

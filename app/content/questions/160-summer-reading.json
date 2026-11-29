@@ -1,0 +1,647 @@
+{
+  "id": "q-summer-reading",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "Many students lose reading skills over the summer break, and districts increasingly offer free summer reading programs to counter the decline. Evaluating one such program, which served students in grades 2 through 5, education researcher Ana Tavares compared participants with similar students who did not take part. She concluded that the program's benefit was concentrated in the earlier grades rather than spread evenly across all four."
+    }
+  ],
+  "chart": {
+    "kind": "bar",
+    "title": "Students who maintained or improved their reading level over the summer",
+    "yLabel": "Students",
+    "unit": "%",
+    "categories": [
+      "Grade 2",
+      "Grade 3",
+      "Grade 4",
+      "Grade 5"
+    ],
+    "series": [
+      {
+        "name": "Participants",
+        "values": [
+          82,
+          80,
+          64,
+          62
+        ]
+      },
+      {
+        "name": "Nonparticipants",
+        "values": [
+          60,
+          58,
+          58,
+          57
+        ]
+      }
+    ]
+  },
+  "question": "Which choice most effectively uses data from the graph to support Tavares's conclusion?",
+  "choices": {
+    "A": "In every grade, a larger share of participants than of nonparticipants maintained or improved their reading level.",
+    "B": "Among participants, the share who maintained or improved their reading level fell from 82 percent in grade 2 to 62 percent in grade 5.",
+    "C": "Participants outpaced nonparticipants by 22 percentage points in grades 2 and 3 but by only 6 and 5 points in grades 4 and 5.",
+    "D": "Nonparticipants' results barely varied by grade, ranging only from 57 percent to 60 percent of students."
+  },
+  "answer": "C",
+  "explanation": "The program's benefit is the gap between participants and nonparticipants. C gives that gap grade by grade: 22, 22, 6 and 5 points, so the benefit sits in grades 2 and 3.",
+  "why": {
+    "A": "True but against the claim's point. A benefit in every grade says nothing about where it is concentrated, and reads as an even spread.",
+    "B": "One series only. A fall among participants could reflect grade level itself; without the nonparticipants it does not measure the program's benefit.",
+    "D": "Half the comparison. Flat results for nonparticipants are needed context but say nothing by themselves about the program."
+  },
+  "glossary": {
+    "students": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying",
+      "synonyms": [
+        "pupils",
+        "learners"
+      ],
+      "de": "die Studierenden, die Schüler"
+    },
+    "lose": {
+      "lemma": "lose",
+      "pos": "verb",
+      "definition": "to have less of something than before",
+      "synonyms": [
+        "forget",
+        "drop",
+        "shed"
+      ],
+      "de": "verlieren"
+    },
+    "reading": {
+      "lemma": "reading",
+      "pos": "noun",
+      "definition": "the skill of reading written text; here used before a noun",
+      "synonyms": [
+        "literacy",
+        "comprehension"
+      ],
+      "de": "das Lesen; Lese-"
+    },
+    "skills": {
+      "lemma": "skill",
+      "pos": "noun",
+      "definition": "the ability to do something well",
+      "synonyms": [
+        "ability",
+        "know-how",
+        "expertise"
+      ],
+      "de": "die Fähigkeit, die Fertigkeit"
+    },
+    "summer": {
+      "lemma": "summer",
+      "pos": "noun",
+      "definition": "the warmest season of the year",
+      "synonyms": [
+        "summertime",
+        "midyear"
+      ],
+      "de": "der Sommer"
+    },
+    "break": {
+      "lemma": "break",
+      "pos": "noun",
+      "definition": "a time of rest from school",
+      "synonyms": [
+        "vacation",
+        "holiday",
+        "recess"
+      ],
+      "de": "die Ferien"
+    },
+    "districts": {
+      "lemma": "district",
+      "pos": "noun",
+      "definition": "an area run by one school authority",
+      "synonyms": [
+        "school boards",
+        "authorities",
+        "zones"
+      ],
+      "de": "die Schulbezirke"
+    },
+    "increasingly": {
+      "lemma": "increasingly",
+      "pos": "adverb",
+      "definition": "more and more",
+      "synonyms": [
+        "more and more",
+        "progressively",
+        "growingly"
+      ],
+      "de": "zunehmend"
+    },
+    "offer": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to give or provide (plural form)",
+      "synonyms": [
+        "provide",
+        "give",
+        "afford"
+      ],
+      "de": "bieten, liefern"
+    },
+    "free": {
+      "lemma": "free",
+      "pos": "adjective",
+      "definition": "costing nothing",
+      "synonyms": [
+        "free of charge",
+        "complimentary",
+        "gratis"
+      ],
+      "de": "kostenlos, gratis"
+    },
+    "programs": {
+      "lemma": "program",
+      "pos": "noun",
+      "definition": "a planned set of activities",
+      "synonyms": [
+        "schemes",
+        "courses",
+        "initiatives"
+      ],
+      "de": "die Programme"
+    },
+    "counter": {
+      "lemma": "counter",
+      "pos": "verb",
+      "definition": "to act against",
+      "synonyms": [
+        "combat",
+        "offset",
+        "oppose"
+      ],
+      "de": "entgegenwirken"
+    },
+    "decline": {
+      "lemma": "decline",
+      "pos": "noun",
+      "definition": "a decrease in amount or quality",
+      "synonyms": [
+        "decrease",
+        "drop",
+        "fall"
+      ],
+      "de": "der Rückgang"
+    },
+    "evaluating": {
+      "lemma": "evaluate",
+      "pos": "verb",
+      "definition": "to judge how well something works",
+      "synonyms": [
+        "assessing",
+        "judging",
+        "appraising"
+      ],
+      "de": "evaluieren, bewerten"
+    },
+    "program": {
+      "lemma": "program",
+      "pos": "noun",
+      "definition": "a planned set of activities",
+      "synonyms": [
+        "scheme",
+        "course",
+        "initiative"
+      ],
+      "de": "das Programm"
+    },
+    "served": {
+      "lemma": "serve",
+      "pos": "verb",
+      "definition": "to provide help to",
+      "synonyms": [
+        "helped",
+        "catered to",
+        "assisted"
+      ],
+      "de": "betreuen, dienen"
+    },
+    "grades": {
+      "lemma": "grade",
+      "pos": "noun",
+      "definition": "a school year (e.g. grade 2 = second year of school)",
+      "synonyms": [
+        "years",
+        "classes",
+        "levels"
+      ],
+      "de": "die Klassenstufen"
+    },
+    "education": {
+      "lemma": "education",
+      "pos": "noun",
+      "definition": "the process of teaching and learning; its study",
+      "synonyms": [
+        "teaching",
+        "schooling",
+        "pedagogy"
+      ],
+      "de": "die Bildung, die Erziehungswissenschaft"
+    },
+    "researcher": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies something carefully to discover facts",
+      "synonyms": [
+        "scholar",
+        "investigator",
+        "scientist"
+      ],
+      "de": "der Forscher, die Forscherin"
+    },
+    "ana": {
+      "lemma": "Ana",
+      "pos": "proper noun",
+      "definition": "first name of the education researcher in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Bildungsforscherin"
+    },
+    "tavares": {
+      "lemma": "Tavares",
+      "pos": "proper noun",
+      "definition": "family name of the education researcher in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Bildungsforscherin"
+    },
+    "compared": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to look at things to see how they are alike or different",
+      "synonyms": [
+        "contrasted",
+        "set side by side",
+        "weighed"
+      ],
+      "de": "vergleichen"
+    },
+    "participants": {
+      "lemma": "participant",
+      "pos": "noun",
+      "definition": "a person who takes part in a study or activity",
+      "synonyms": [
+        "subject",
+        "member",
+        "volunteer"
+      ],
+      "de": "der Teilnehmer, die Teilnehmerin"
+    },
+    "similar": {
+      "lemma": "similar",
+      "pos": "adjective",
+      "definition": "almost the same but not exactly",
+      "synonyms": [
+        "alike",
+        "comparable",
+        "close"
+      ],
+      "de": "ähnlich"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "'take part' = to join in",
+      "synonyms": [
+        "join",
+        "participate"
+      ],
+      "de": "teilnehmen"
+    },
+    "part": {
+      "lemma": "part",
+      "pos": "noun",
+      "definition": "'take part' = to join in",
+      "synonyms": [
+        "role",
+        "share"
+      ],
+      "de": "der Teil (teilnehmen)"
+    },
+    "concluded": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "to decide that something is true after considering evidence",
+      "synonyms": [
+        "inferred",
+        "determined",
+        "judged"
+      ],
+      "de": "folgern, zu dem Schluss kommen"
+    },
+    "benefit": {
+      "lemma": "benefit",
+      "pos": "noun",
+      "definition": "an advantage or helpful effect",
+      "synonyms": [
+        "advantage",
+        "gain",
+        "good"
+      ],
+      "de": "der Nutzen, der Vorteil"
+    },
+    "concentrated": {
+      "lemma": "concentrate",
+      "pos": "verb",
+      "definition": "to gather in one place or group",
+      "synonyms": [
+        "focused",
+        "centered",
+        "clustered"
+      ],
+      "de": "konzentriert"
+    },
+    "earlier": {
+      "lemma": "earlier",
+      "pos": "adjective",
+      "definition": "happening before something else",
+      "synonyms": [
+        "previous",
+        "prior",
+        "former"
+      ],
+      "de": "früher"
+    },
+    "spread": {
+      "lemma": "spread",
+      "pos": "verb",
+      "definition": "to be divided over an area or group",
+      "synonyms": [
+        "distributed",
+        "shared",
+        "scattered"
+      ],
+      "de": "verteilt"
+    },
+    "evenly": {
+      "lemma": "evenly",
+      "pos": "adverb",
+      "definition": "in equal amounts",
+      "synonyms": [
+        "equally",
+        "uniformly",
+        "fairly"
+      ],
+      "de": "gleichmäßig"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and numbers collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ],
+      "de": "die Daten"
+    },
+    "graph": {
+      "lemma": "graph",
+      "pos": "noun",
+      "definition": "a drawing that shows numbers as bars or lines",
+      "synonyms": [
+        "chart",
+        "diagram",
+        "plot"
+      ],
+      "de": "das Diagramm"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to give evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "conclusion": {
+      "lemma": "conclusion",
+      "pos": "noun",
+      "definition": "a judgment reached by reasoning",
+      "synonyms": [
+        "judgment",
+        "inference",
+        "verdict"
+      ],
+      "de": "die Schlussfolgerung"
+    },
+    "grade": {
+      "lemma": "grade",
+      "pos": "noun",
+      "definition": "a school year (e.g. grade 2 = second year of school)",
+      "synonyms": [
+        "year",
+        "class",
+        "level"
+      ],
+      "de": "die Klassenstufe"
+    },
+    "larger": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big (larger = bigger)",
+      "synonyms": [
+        "bigger",
+        "greater"
+      ],
+      "de": "groß (größer)"
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "noun",
+      "definition": "the part of a group, given as a percent",
+      "synonyms": [
+        "proportion",
+        "portion",
+        "fraction"
+      ],
+      "de": "der Anteil"
+    },
+    "nonparticipants": {
+      "lemma": "nonparticipant",
+      "pos": "noun",
+      "definition": "a person who does not take part",
+      "synonyms": [
+        "non-members",
+        "outsiders",
+        "abstainers"
+      ],
+      "de": "die Nichtteilnehmenden"
+    },
+    "maintained": {
+      "lemma": "maintain",
+      "pos": "verb",
+      "definition": "to keep at the same level",
+      "synonyms": [
+        "kept",
+        "held",
+        "preserved"
+      ],
+      "de": "halten"
+    },
+    "improved": {
+      "lemma": "improve",
+      "pos": "verb",
+      "definition": "to make better",
+      "synonyms": [
+        "raised",
+        "bettered",
+        "boosted"
+      ],
+      "de": "verbessern"
+    },
+    "level": {
+      "lemma": "level",
+      "pos": "noun",
+      "definition": "a stage of ability",
+      "synonyms": [
+        "standard",
+        "grade",
+        "stage"
+      ],
+      "de": "das Niveau"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become lower in amount",
+      "synonyms": [
+        "dropped",
+        "declined",
+        "decreased"
+      ],
+      "de": "fielen, sanken"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "definition": "parts out of every hundred",
+      "synonyms": [
+        "per cent",
+        "percentage"
+      ],
+      "de": "das Prozent"
+    },
+    "outpaced": {
+      "lemma": "outpace",
+      "pos": "verb",
+      "definition": "to do better than",
+      "synonyms": [
+        "outperformed",
+        "surpassed",
+        "beat"
+      ],
+      "de": "übertreffen"
+    },
+    "percentage": {
+      "lemma": "percentage",
+      "pos": "noun",
+      "definition": "an amount expressed as parts of one hundred ('percentage points')",
+      "synonyms": [
+        "proportion",
+        "share",
+        "rate"
+      ],
+      "de": "der Prozentsatz (Prozentpunkte)"
+    },
+    "points": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "a unit on a scale (here, one percentage point)",
+      "synonyms": [
+        "units",
+        "steps"
+      ],
+      "de": "die Punkte"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "what is measured at the end of a study",
+      "synonyms": [
+        "outcomes",
+        "scores",
+        "findings"
+      ],
+      "de": "die Ergebnisse"
+    },
+    "barely": {
+      "lemma": "barely",
+      "pos": "adverb",
+      "definition": "only just; almost not",
+      "synonyms": [
+        "hardly",
+        "scarcely",
+        "only just"
+      ],
+      "de": "kaum"
+    },
+    "varied": {
+      "lemma": "vary",
+      "pos": "verb",
+      "definition": "to be different",
+      "synonyms": [
+        "differed",
+        "changed",
+        "fluctuated"
+      ],
+      "de": "variieren"
+    },
+    "ranging": {
+      "lemma": "range",
+      "pos": "verb",
+      "definition": "to vary between limits",
+      "synonyms": [
+        "varying",
+        "extending",
+        "spanning"
+      ],
+      "de": "reichen"
+    }
+  }
+}

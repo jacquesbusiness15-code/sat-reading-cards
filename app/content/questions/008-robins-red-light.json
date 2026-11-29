@@ -1,0 +1,767 @@
+{
+  "id": "q-robins-red-light",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "blocks": [
+    {
+      "text": "Many bird species that migrate at night navigate partly by sensing Earth's magnetic field, an ability thought to depend on light-sensitive proteins called cryptochromes in the retina. Because cryptochromes respond mainly to the blue end of the spectrum, biologists had predicted that artificial light rich in red wavelengths would interfere little with this magnetic sense. In laboratory trials, however, ornithologist Petra Lindqvist found that European robins exposed to dim red light oriented in their seasonally appropriate direction, whereas robins exposed to the same light at higher intensity oriented randomly."
+    }
+  ],
+  "question": "Based on the text, how do Lindqvist's results relate to the biologists' prediction?",
+  "choices": {
+    "A": "They suggest that the prediction holds only under some conditions, since the effect of red light on the robins depended on its intensity.",
+    "B": "They contradict the prediction by showing that cryptochromes respond more strongly to red light than to blue light.",
+    "C": "They confirm the prediction, since robins exposed to red light oriented in their seasonally appropriate direction.",
+    "D": "They indicate that the intensity of artificial light affects the robins' orientation more than its wavelength does."
+  },
+  "answer": "A",
+  "explanation": "The biologists predicted red light would interfere little. Dim red light fit that: the robins oriented correctly. The same light at higher intensity left them disoriented. So the prediction held only at low intensity.",
+  "why": {
+    "B": "Unsupported. The trials used only red light and measured orientation, not how cryptochromes respond; no comparison with blue is possible.",
+    "C": "Drops a qualifier. Only robins under dim red light oriented correctly; at higher intensity they oriented randomly.",
+    "D": "Tempting, but the trials varied only intensity; every robin saw red light. With no other wavelength tested, nothing can be said about intensity mattering more than wavelength."
+  },
+  "glossary": {
+    "bird": {
+      "lemma": "bird",
+      "pos": "noun",
+      "definition": "an animal with feathers and wings that usually can fly",
+      "synonyms": [
+        "fowl",
+        "songbird"
+      ],
+      "de": "der Vogel"
+    },
+    "species": {
+      "lemma": "species",
+      "pos": "noun",
+      "definition": "a group of animals or plants of the same kind that can breed together",
+      "synonyms": [
+        "kinds",
+        "types",
+        "varieties"
+      ],
+      "de": "die Art, die Spezies"
+    },
+    "migrate": {
+      "lemma": "migrate",
+      "pos": "verb",
+      "definition": "to travel from one region to another at certain seasons",
+      "synonyms": [
+        "travel",
+        "move",
+        "fly south"
+      ],
+      "de": "ziehen (Zugvögel), wandern"
+    },
+    "night": {
+      "lemma": "night",
+      "pos": "noun",
+      "definition": "the time of darkness between evening and morning",
+      "synonyms": [
+        "nighttime",
+        "darkness"
+      ],
+      "de": "die Nacht"
+    },
+    "navigate": {
+      "lemma": "navigate",
+      "pos": "verb",
+      "definition": "to find one's way from one place to another",
+      "synonyms": [
+        "find their way",
+        "steer",
+        "orient"
+      ],
+      "de": "navigieren, sich orientieren"
+    },
+    "partly": {
+      "lemma": "partly",
+      "pos": "adverb",
+      "definition": "to some degree; not completely",
+      "synonyms": [
+        "partially",
+        "in part",
+        "somewhat"
+      ],
+      "de": "teilweise"
+    },
+    "sensing": {
+      "lemma": "sense",
+      "pos": "verb",
+      "definition": "to detect or notice something without seeing it directly",
+      "synonyms": [
+        "detecting",
+        "perceiving",
+        "feeling"
+      ],
+      "de": "wahrnehmen, spüren"
+    },
+    "earth": {
+      "lemma": "Earth",
+      "pos": "proper noun",
+      "definition": "the planet we live on",
+      "synonyms": [],
+      "de": "die Erde (unser Planet)"
+    },
+    "magnetic": {
+      "lemma": "magnetic",
+      "pos": "adjective",
+      "definition": "relating to the force of magnets that attracts iron and points a compass north",
+      "synonyms": [
+        "magnetized"
+      ],
+      "de": "magnetisch, Magnet-"
+    },
+    "field": {
+      "lemma": "field",
+      "pos": "noun",
+      "definition": "an area in which a physical force acts (here: Earth's magnetic field)",
+      "synonyms": [
+        "force field",
+        "zone",
+        "area"
+      ],
+      "de": "das Feld (Magnetfeld)"
+    },
+    "ability": {
+      "lemma": "ability",
+      "pos": "noun",
+      "definition": "the power or skill to do something",
+      "synonyms": [
+        "capacity",
+        "capability",
+        "skill"
+      ],
+      "de": "die Fähigkeit"
+    },
+    "thought": {
+      "lemma": "think",
+      "pos": "verb",
+      "definition": "believed or supposed (\"thought to\": believed by experts to)",
+      "synonyms": [
+        "believed",
+        "supposed",
+        "considered"
+      ],
+      "de": "vermutet, angenommen (man nimmt an)"
+    },
+    "depend": {
+      "lemma": "depend",
+      "pos": "verb",
+      "definition": "to be caused or controlled by something (\"depend on\")",
+      "synonyms": [
+        "rely",
+        "rest",
+        "hinge"
+      ],
+      "de": "abhängen (von)"
+    },
+    "light-sensitive": {
+      "lemma": "light-sensitive",
+      "pos": "adjective",
+      "definition": "reacting to light",
+      "synonyms": [
+        "photosensitive",
+        "light-reactive"
+      ],
+      "de": "lichtempfindlich"
+    },
+    "proteins": {
+      "lemma": "protein",
+      "pos": "noun",
+      "definition": "a substance in living cells that does many jobs in the body",
+      "synonyms": [
+        "molecules",
+        "biomolecules"
+      ],
+      "de": "das Protein, das Eiweiß"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "definition": "named; having a particular name",
+      "synonyms": [
+        "named",
+        "known as",
+        "termed"
+      ],
+      "de": "genannt"
+    },
+    "cryptochromes": {
+      "lemma": "cryptochrome",
+      "pos": "noun",
+      "definition": "a light-sensitive protein in plants and animals, thought to help birds sense magnetic fields",
+      "synonyms": [
+        "photoreceptor protein"
+      ],
+      "de": "das Cryptochrom"
+    },
+    "retina": {
+      "lemma": "retina",
+      "pos": "noun",
+      "definition": "the layer at the back of the eye that is sensitive to light",
+      "synonyms": [
+        "light-sensitive layer of the eye"
+      ],
+      "de": "die Netzhaut"
+    },
+    "respond": {
+      "lemma": "respond",
+      "pos": "verb",
+      "definition": "to react to something",
+      "synonyms": [
+        "react",
+        "answer",
+        "reply"
+      ],
+      "de": "reagieren"
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "adverb",
+      "definition": "mostly; more than anything else",
+      "synonyms": [
+        "mostly",
+        "chiefly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "blue": {
+      "lemma": "blue",
+      "pos": "adjective",
+      "definition": "having the color of a clear sky",
+      "synonyms": [
+        "azure",
+        "sky-colored"
+      ],
+      "de": "blau"
+    },
+    "end": {
+      "lemma": "end",
+      "pos": "noun",
+      "definition": "one of the two outer parts of a range",
+      "synonyms": [
+        "side",
+        "extreme",
+        "edge"
+      ],
+      "de": "das Ende"
+    },
+    "spectrum": {
+      "lemma": "spectrum",
+      "pos": "noun",
+      "definition": "the range of colors of light, from red to violet",
+      "synonyms": [
+        "color range",
+        "band of colors"
+      ],
+      "de": "das Spektrum"
+    },
+    "biologists": {
+      "lemma": "biologist",
+      "pos": "noun",
+      "definition": "a scientist who studies living things",
+      "synonyms": [
+        "life scientists",
+        "naturalists"
+      ],
+      "de": "der Biologe"
+    },
+    "predicted": {
+      "lemma": "predict",
+      "pos": "verb",
+      "definition": "to say what will happen in the future",
+      "synonyms": [
+        "forecast",
+        "expected",
+        "anticipated"
+      ],
+      "de": "vorhersagen"
+    },
+    "artificial": {
+      "lemma": "artificial",
+      "pos": "adjective",
+      "definition": "made by people, not natural",
+      "synonyms": [
+        "man-made",
+        "synthetic",
+        "manufactured"
+      ],
+      "de": "künstlich"
+    },
+    "light": {
+      "lemma": "light",
+      "pos": "noun",
+      "definition": "the energy from the sun or a lamp that makes things visible",
+      "synonyms": [
+        "illumination",
+        "radiation",
+        "brightness"
+      ],
+      "de": "das Licht"
+    },
+    "rich": {
+      "lemma": "rich",
+      "pos": "adjective",
+      "definition": "containing a large amount of something",
+      "synonyms": [
+        "abundant",
+        "full",
+        "plentiful"
+      ],
+      "de": "reich (an)"
+    },
+    "red": {
+      "lemma": "red",
+      "pos": "adjective",
+      "definition": "having the color of blood",
+      "synonyms": [
+        "crimson",
+        "scarlet"
+      ],
+      "de": "rot"
+    },
+    "wavelengths": {
+      "lemma": "wavelength",
+      "pos": "noun",
+      "definition": "the distance between waves of light, which decides its color",
+      "synonyms": [
+        "frequencies",
+        "bands"
+      ],
+      "de": "die Wellenlänge"
+    },
+    "interfere": {
+      "lemma": "interfere",
+      "pos": "verb",
+      "definition": "to disturb or get in the way of something (\"interfere with\")",
+      "synonyms": [
+        "disrupt",
+        "hinder",
+        "disturb"
+      ],
+      "de": "stören, beeinträchtigen"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adverb",
+      "definition": "not much; only slightly",
+      "synonyms": [
+        "slightly",
+        "hardly",
+        "barely"
+      ],
+      "de": "wenig, kaum"
+    },
+    "sense": {
+      "lemma": "sense",
+      "pos": "noun",
+      "definition": "a natural ability to detect something (such as sight or hearing)",
+      "synonyms": [
+        "faculty",
+        "perception",
+        "capacity"
+      ],
+      "de": "der Sinn"
+    },
+    "laboratory": {
+      "lemma": "laboratory",
+      "pos": "noun",
+      "definition": "a room or building for scientific experiments",
+      "synonyms": [
+        "lab",
+        "research facility"
+      ],
+      "de": "das Labor"
+    },
+    "trials": {
+      "lemma": "trial",
+      "pos": "noun",
+      "definition": "a test or experiment",
+      "synonyms": [
+        "tests",
+        "experiments"
+      ],
+      "de": "der Versuch, der Test"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "but; despite this",
+      "synonyms": [
+        "nevertheless",
+        "yet",
+        "nonetheless"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "ornithologist": {
+      "lemma": "ornithologist",
+      "pos": "noun",
+      "definition": "a scientist who studies birds",
+      "synonyms": [
+        "bird scientist",
+        "bird expert"
+      ],
+      "de": "der Ornithologe, die Vogelkundlerin"
+    },
+    "petra": {
+      "lemma": "Petra",
+      "pos": "proper noun",
+      "definition": "first name of the ornithologist Petra Lindqvist",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Ornithologin"
+    },
+    "lindqvist": {
+      "lemma": "Lindqvist",
+      "pos": "proper noun",
+      "definition": "Petra Lindqvist, the ornithologist whose experiments are described",
+      "synonyms": [],
+      "de": "fiktive Ornithologin"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discovered",
+        "observed",
+        "determined"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "european": {
+      "lemma": "European",
+      "pos": "adjective",
+      "definition": "from or relating to Europe",
+      "synonyms": [
+        "Continental"
+      ],
+      "de": "europäisch"
+    },
+    "robins": {
+      "lemma": "robin",
+      "pos": "noun",
+      "definition": "a small bird with a red-orange breast (European robin)",
+      "synonyms": [
+        "redbreasts",
+        "songbirds"
+      ],
+      "de": "das Rotkehlchen"
+    },
+    "exposed": {
+      "lemma": "expose",
+      "pos": "verb",
+      "definition": "to put someone in a situation where something affects them",
+      "synonyms": [
+        "subjected",
+        "submitted",
+        "left open"
+      ],
+      "de": "aussetzen"
+    },
+    "dim": {
+      "lemma": "dim",
+      "pos": "adjective",
+      "definition": "not bright; giving little light",
+      "synonyms": [
+        "faint",
+        "weak",
+        "low"
+      ],
+      "de": "schwach, gedämpft"
+    },
+    "oriented": {
+      "lemma": "orient",
+      "pos": "verb",
+      "definition": "to turn or point in a certain direction",
+      "synonyms": [
+        "turned",
+        "aligned",
+        "directed",
+        "pointed"
+      ],
+      "de": "sich ausrichten, sich orientieren"
+    },
+    "seasonally": {
+      "lemma": "seasonally",
+      "pos": "adverb",
+      "definition": "in a way that fits the time of year",
+      "synonyms": [
+        "by season",
+        "periodically"
+      ],
+      "de": "jahreszeitlich"
+    },
+    "appropriate": {
+      "lemma": "appropriate",
+      "pos": "adjective",
+      "definition": "suitable or right for the situation",
+      "synonyms": [
+        "suitable",
+        "correct",
+        "proper",
+        "right"
+      ],
+      "de": "angemessen, passend"
+    },
+    "direction": {
+      "lemma": "direction",
+      "pos": "noun",
+      "definition": "the way something faces or moves",
+      "synonyms": [
+        "course",
+        "way",
+        "heading",
+        "bearing"
+      ],
+      "de": "die Richtung"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand (shows a contrast)",
+      "synonyms": [
+        "while",
+        "although",
+        "but"
+      ],
+      "de": "während, wohingegen"
+    },
+    "higher": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater in amount or strength",
+      "synonyms": [
+        "greater",
+        "stronger",
+        "increased"
+      ],
+      "de": "höher"
+    },
+    "intensity": {
+      "lemma": "intensity",
+      "pos": "noun",
+      "definition": "the strength or brightness of something",
+      "synonyms": [
+        "strength",
+        "brightness",
+        "power"
+      ],
+      "de": "die Intensität, die Stärke"
+    },
+    "randomly": {
+      "lemma": "randomly",
+      "pos": "adverb",
+      "definition": "without any pattern or plan",
+      "synonyms": [
+        "haphazardly",
+        "arbitrarily",
+        "aimlessly"
+      ],
+      "de": "zufällig, willkürlich"
+    },
+    "based": {
+      "lemma": "base",
+      "pos": "verb",
+      "definition": "used in \"based on\": using something as the reason or starting point",
+      "synonyms": [
+        "founded",
+        "grounded",
+        "relying"
+      ],
+      "de": "basierend (auf), ausgehend (von)"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a written passage",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "what is found at the end of an experiment or study",
+      "synonyms": [
+        "findings",
+        "outcomes",
+        "data"
+      ],
+      "de": "das Ergebnis"
+    },
+    "relate": {
+      "lemma": "relate",
+      "pos": "verb",
+      "definition": "to be connected with something (\"relate to\")",
+      "synonyms": [
+        "connect",
+        "correspond",
+        "bear on"
+      ],
+      "de": "sich beziehen (auf), zusammenhängen (mit)"
+    },
+    "prediction": {
+      "lemma": "prediction",
+      "pos": "noun",
+      "definition": "a statement about what will happen in the future",
+      "synonyms": [
+        "forecast",
+        "expectation",
+        "hypothesis"
+      ],
+      "de": "die Vorhersage"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show or point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "holds": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to be true or valid",
+      "synonyms": [
+        "is true",
+        "applies",
+        "stands"
+      ],
+      "de": "zutreffen, gelten"
+    },
+    "conditions": {
+      "lemma": "condition",
+      "pos": "noun",
+      "definition": "a situation or circumstance that affects how something happens",
+      "synonyms": [
+        "circumstances",
+        "situations",
+        "settings"
+      ],
+      "de": "die Bedingung"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a change that something causes",
+      "synonyms": [
+        "impact",
+        "influence",
+        "result"
+      ],
+      "de": "die Wirkung, der Effekt"
+    },
+    "depended": {
+      "lemma": "depend",
+      "pos": "verb",
+      "definition": "to be caused or controlled by something (\"depend on\")",
+      "synonyms": [
+        "relied",
+        "rested",
+        "hinged"
+      ],
+      "de": "abhängen (von)"
+    },
+    "contradict": {
+      "lemma": "contradict",
+      "pos": "verb",
+      "definition": "to show that something is false or opposite",
+      "synonyms": [
+        "oppose",
+        "refute",
+        "disprove",
+        "conflict with"
+      ],
+      "de": "widersprechen"
+    },
+    "showing": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove or make clear",
+      "synonyms": [
+        "demonstrating",
+        "proving",
+        "revealing"
+      ],
+      "de": "zeigen, nachweisen"
+    },
+    "strongly": {
+      "lemma": "strongly",
+      "pos": "adverb",
+      "definition": "with great force or intensity",
+      "synonyms": [
+        "powerfully",
+        "intensely",
+        "forcefully"
+      ],
+      "de": "stark"
+    },
+    "confirm": {
+      "lemma": "confirm",
+      "pos": "verb",
+      "definition": "to show that something is true",
+      "synonyms": [
+        "support",
+        "verify",
+        "prove",
+        "validate"
+      ],
+      "de": "bestätigen"
+    },
+    "indicate": {
+      "lemma": "indicate",
+      "pos": "verb",
+      "definition": "to show or point out",
+      "synonyms": [
+        "show",
+        "suggest",
+        "signal",
+        "reveal"
+      ],
+      "de": "zeigen, hinweisen auf"
+    },
+    "affects": {
+      "lemma": "affect",
+      "pos": "verb",
+      "definition": "to have an influence on something",
+      "synonyms": [
+        "influences",
+        "impacts",
+        "alters"
+      ],
+      "de": "beeinflussen, sich auswirken auf"
+    },
+    "orientation": {
+      "lemma": "orientation",
+      "pos": "noun",
+      "definition": "the direction something faces or moves in",
+      "synonyms": [
+        "alignment",
+        "direction",
+        "bearing"
+      ],
+      "de": "die Ausrichtung, die Orientierung"
+    },
+    "wavelength": {
+      "lemma": "wavelength",
+      "pos": "noun",
+      "definition": "the distance between waves of light, which decides its color",
+      "synonyms": [
+        "frequency",
+        "color"
+      ],
+      "de": "die Wellenlänge"
+    }
+  }
+}

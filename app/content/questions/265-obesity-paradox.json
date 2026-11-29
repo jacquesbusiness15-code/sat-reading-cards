@@ -1,0 +1,1214 @@
+{
+  "id": "q-obesity-paradox",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "blocks": [
+    {
+      "label": "Text 1",
+      "text": "Excess body weight raises the risk of developing heart failure, yet among people already diagnosed with the condition, those who are overweight or obese tend to outlive their leaner peers, a pattern known as the obesity paradox. Cardiologist Helena Brandt argues that the pattern reflects a genuine benefit: fat reserves, she proposes, help patients withstand the wasting of muscle and tissue that advanced heart failure causes. Doctors, she concludes, should hesitate before urging such patients to lose weight."
+    },
+    {
+      "label": "Text 2",
+      "text": "The obesity paradox has appeared in study after study, and epidemiologist Kwame Asante does not doubt that it is real in the data. He notes, though, that weight is usually recorded at diagnosis, by which point severe illness may already have made the sickest patients thin, and that a lean person who nonetheless develops heart failure often has some other powerful cause, such as heavy smoking. When Asante used weights recorded years before diagnosis, the survival advantage of heavier patients fell by half; restricting that analysis to patients who had never smoked, he found no advantage at all."
+    }
+  ],
+  "question": "Based on the texts, how would Asante (Text 2) most likely respond to Brandt's argument in Text 1?",
+  "choices": {
+    "A": "Accepting that fat reserves protect patients with advanced heart failure, he would doubt that this benefit outweighs the higher risk of developing the disease.",
+    "B": "He would regard her explanation as unnecessary, since the pattern can be accounted for without supposing that fat itself protects patients.",
+    "C": "Granting that heavier patients outlive leaner ones, he would attribute the difference to illness having already thinned the sickest patients by the time they were weighed.",
+    "D": "He would share Brandt's caution about urging weight loss, since his analysis found no survival disadvantage for heavier patients who had never smoked."
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "Brandt explains the paradox by a real benefit of fat reserves. Asante accepts the pattern in the data but shows two other ways it arises: illness thins the sickest patients before they are weighed, and lean patients often have another strong cause such as smoking. Using earlier weights cut the advantage by half, and limiting that analysis to never-smokers removed it entirely. The pattern is fully accounted for without any protective effect of fat, so Brandt's explanation is not needed to explain it.",
+  "why": {
+    "A": "Grants exactly what Asante's results undercut: once both distortions are removed, heavier patients have \"no advantage at all,\" so his findings give him no protective benefit to accept.",
+    "C": "The strongest trap, because illness-driven thinness is the first point Text 2 raises. But using weights from before diagnosis removed only half the advantage; the rest disappeared only when smokers were excluded, so the timing of weighing does not account for the whole difference.",
+    "D": "Uses a real finding to draw the wrong conclusion. Asante found that heavier never-smokers had no advantage, which removes Brandt's reason for caution rather than supporting it; he makes no recommendation about weight loss."
+  },
+  "glossary": {
+    "excess": {
+      "lemma": "excess",
+      "pos": "adjective",
+      "definition": "more than is healthy or needed",
+      "synonyms": [
+        "surplus",
+        "extra",
+        "superfluous"
+      ],
+      "de": "überschüssig"
+    },
+    "body": {
+      "de": "der Körper",
+      "definition": "the whole physical structure of a person",
+      "lemma": "body",
+      "pos": "noun",
+      "synonyms": [
+        "physique",
+        "organism",
+        "frame"
+      ]
+    },
+    "weight": {
+      "lemma": "weight",
+      "pos": "noun",
+      "definition": "how heavy a person is",
+      "synonyms": [
+        "heaviness",
+        "mass",
+        "bulk"
+      ],
+      "de": "das Gewicht"
+    },
+    "raises": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to increase",
+      "synonyms": [
+        "increases",
+        "heightens",
+        "boosts"
+      ],
+      "de": "erhöht"
+    },
+    "risk": {
+      "de": "das Risiko",
+      "definition": "the chance of something bad happening",
+      "lemma": "risk",
+      "pos": "noun",
+      "synonyms": [
+        "danger",
+        "likelihood",
+        "threat"
+      ]
+    },
+    "developing": {
+      "lemma": "develop",
+      "pos": "verb",
+      "definition": "to begin to suffer from an illness",
+      "synonyms": [
+        "contracting",
+        "getting",
+        "acquiring"
+      ],
+      "de": "bekommen, entwickeln"
+    },
+    "heart": {
+      "de": "das Herz",
+      "definition": "the organ that pumps blood through the body",
+      "lemma": "heart",
+      "pos": "noun",
+      "synonyms": [
+        "cardiac organ"
+      ]
+    },
+    "failure": {
+      "lemma": "failure",
+      "pos": "noun",
+      "definition": "the breakdown of a body organ (in \"heart failure\", when the heart cannot pump enough blood)",
+      "synonyms": [
+        "breakdown",
+        "insufficiency",
+        "collapse"
+      ],
+      "de": "das Versagen (Herzinsuffizienz)"
+    },
+    "people": {
+      "de": "die Menschen, die Leute",
+      "definition": "persons; human beings",
+      "lemma": "people",
+      "pos": "noun",
+      "synonyms": [
+        "persons",
+        "inhabitants",
+        "population"
+      ]
+    },
+    "diagnosed": {
+      "lemma": "diagnose",
+      "pos": "verb",
+      "definition": "identified by a doctor as having a disease",
+      "synonyms": [
+        "identified",
+        "detected",
+        "confirmed"
+      ],
+      "de": "diagnostiziert"
+    },
+    "condition": {
+      "lemma": "condition",
+      "pos": "noun",
+      "definition": "an illness or medical problem",
+      "synonyms": [
+        "illness",
+        "disease",
+        "disorder"
+      ],
+      "de": "die Erkrankung"
+    },
+    "overweight": {
+      "lemma": "overweight",
+      "pos": "adjective",
+      "definition": "heavier than is healthy",
+      "synonyms": [
+        "heavy",
+        "stout",
+        "plump"
+      ],
+      "de": "übergewichtig"
+    },
+    "obese": {
+      "lemma": "obese",
+      "pos": "adjective",
+      "definition": "very fat, in a way that harms health",
+      "synonyms": [
+        "very overweight",
+        "corpulent",
+        "fat"
+      ],
+      "de": "fettleibig, adipös"
+    },
+    "tend": {
+      "de": "dazu neigen, tendieren",
+      "definition": "to usually behave in a certain way",
+      "lemma": "tend",
+      "pos": "verb",
+      "synonyms": [
+        "be inclined",
+        "be likely",
+        "lean"
+      ]
+    },
+    "outlive": {
+      "lemma": "outlive",
+      "pos": "verb",
+      "definition": "to live longer than",
+      "synonyms": [
+        "survive",
+        "outlast",
+        "outstay"
+      ],
+      "de": "überleben, länger leben als"
+    },
+    "leaner": {
+      "lemma": "lean",
+      "pos": "adjective",
+      "definition": "thinner; having little body fat",
+      "synonyms": [
+        "thinner",
+        "slimmer",
+        "slenderer"
+      ],
+      "de": "schlanker"
+    },
+    "peers": {
+      "lemma": "peer",
+      "pos": "noun",
+      "definition": "a person in the same group or situation",
+      "synonyms": [
+        "equals",
+        "counterparts",
+        "fellows"
+      ],
+      "de": "die Gleichgestellten"
+    },
+    "pattern": {
+      "de": "das Muster",
+      "definition": "a regular way in which something happens or appears",
+      "lemma": "pattern",
+      "pos": "noun",
+      "synonyms": [
+        "trend",
+        "regularity",
+        "tendency"
+      ]
+    },
+    "known": {
+      "de": "bekannt",
+      "definition": "recognized or familiar",
+      "lemma": "known",
+      "pos": "adjective",
+      "synonyms": [
+        "recognized",
+        "established",
+        "familiar"
+      ]
+    },
+    "obesity": {
+      "lemma": "obesity",
+      "pos": "noun",
+      "definition": "the condition of being very fat",
+      "synonyms": [
+        "corpulence",
+        "fatness",
+        "overweight"
+      ],
+      "de": "die Fettleibigkeit, die Adipositas"
+    },
+    "paradox": {
+      "de": "das Paradox, der Widerspruch",
+      "definition": "a situation that seems to contradict itself",
+      "lemma": "paradox",
+      "pos": "noun",
+      "synonyms": [
+        "contradiction",
+        "puzzle",
+        "anomaly"
+      ]
+    },
+    "cardiologist": {
+      "lemma": "cardiologist",
+      "pos": "noun",
+      "definition": "a doctor who specializes in the heart",
+      "synonyms": [
+        "heart doctor",
+        "heart specialist"
+      ],
+      "de": "der Kardiologe, die Kardiologin"
+    },
+    "helena": {
+      "lemma": "Helena Brandt",
+      "pos": "proper noun",
+      "definition": "first name of Helena Brandt, a cardiologist in the text",
+      "synonyms": [],
+      "de": "Helena (Vorname)"
+    },
+    "brandt": {
+      "lemma": "Brandt",
+      "pos": "proper noun",
+      "definition": "family name of the cardiologist Helena Brandt in the text",
+      "synonyms": [],
+      "de": "Brandt (Nachname)"
+    },
+    "argues": {
+      "de": "argumentieren, behaupten",
+      "definition": "to give reasons in support of a claim",
+      "lemma": "argue",
+      "pos": "verb",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ]
+    },
+    "reflects": {
+      "de": "widerspiegeln",
+      "definition": "to be a result or sign of something",
+      "lemma": "reflect",
+      "pos": "verb",
+      "synonyms": [
+        "indicate",
+        "show",
+        "express"
+      ]
+    },
+    "genuine": {
+      "de": "echt, wirklich",
+      "definition": "real; truly what it is said to be",
+      "lemma": "genuine",
+      "pos": "adjective",
+      "synonyms": [
+        "real",
+        "true",
+        "authentic"
+      ]
+    },
+    "benefit": {
+      "de": "der Nutzen, der Vorteil",
+      "definition": "an advantage or helpful effect",
+      "lemma": "benefit",
+      "pos": "noun",
+      "synonyms": [
+        "advantage",
+        "gain",
+        "good"
+      ]
+    },
+    "fat": {
+      "de": "das Fett",
+      "definition": "the oily substance in the body that stores energy",
+      "lemma": "fat",
+      "pos": "noun",
+      "synonyms": [
+        "body fat",
+        "blubber",
+        "lipid"
+      ]
+    },
+    "reserves": {
+      "de": "die Reserve",
+      "definition": "a supply kept for later use; here, the energy stored in the body as fat",
+      "lemma": "reserve",
+      "pos": "noun",
+      "synonyms": [
+        "stores",
+        "stockpiles",
+        "supplies"
+      ]
+    },
+    "proposes": {
+      "de": "vorschlagen",
+      "definition": "to suggest an idea for others to consider",
+      "lemma": "propose",
+      "pos": "verb",
+      "synonyms": [
+        "suggest",
+        "put forward",
+        "offer"
+      ]
+    },
+    "help": {
+      "de": "helfen",
+      "definition": "to make something easier or better",
+      "lemma": "help",
+      "pos": "verb",
+      "synonyms": [
+        "aid",
+        "assist",
+        "benefit"
+      ]
+    },
+    "patients": {
+      "de": "die Patienten",
+      "definition": "a person who receives medical care",
+      "lemma": "patient",
+      "pos": "noun",
+      "synonyms": [
+        "sick people",
+        "cases"
+      ]
+    },
+    "withstand": {
+      "lemma": "withstand",
+      "pos": "verb",
+      "definition": "to survive something harmful",
+      "synonyms": [
+        "resist",
+        "endure",
+        "survive"
+      ],
+      "de": "widerstehen, überstehen"
+    },
+    "wasting": {
+      "lemma": "wasting",
+      "pos": "noun",
+      "definition": "the gradual loss of body tissue in illness",
+      "synonyms": [
+        "emaciation",
+        "atrophy",
+        "wasting away"
+      ],
+      "de": "der Schwund, die Auszehrung"
+    },
+    "muscle": {
+      "lemma": "muscle",
+      "pos": "noun",
+      "definition": "the body tissue that tightens and relaxes to make the body move",
+      "synonyms": [
+        "muscle tissue",
+        "brawn",
+        "flesh"
+      ],
+      "de": "der Muskel, die Muskulatur"
+    },
+    "tissue": {
+      "de": "das Gewebe",
+      "definition": "the material that a part of a body is made of",
+      "lemma": "tissue",
+      "pos": "noun",
+      "synonyms": [
+        "body matter",
+        "flesh"
+      ]
+    },
+    "advanced": {
+      "lemma": "advanced",
+      "pos": "adjective",
+      "definition": "at a late, serious stage",
+      "synonyms": [
+        "late-stage",
+        "severe",
+        "progressed"
+      ],
+      "de": "fortgeschritten"
+    },
+    "causes": {
+      "lemma": "cause",
+      "pos": "verb",
+      "definition": "to make something happen",
+      "synonyms": [
+        "brings about",
+        "produces",
+        "leads to"
+      ],
+      "de": "verursacht"
+    },
+    "doctors": {
+      "de": "der Arzt",
+      "definition": "people trained in medicine",
+      "lemma": "doctor",
+      "pos": "noun",
+      "synonyms": [
+        "physicians",
+        "medical practitioners"
+      ]
+    },
+    "concludes": {
+      "de": "schlussfolgern, folgern",
+      "definition": "to decide something is true after thinking about the evidence",
+      "lemma": "conclude",
+      "pos": "verb",
+      "synonyms": [
+        "infer",
+        "deduce",
+        "determine"
+      ]
+    },
+    "hesitate": {
+      "lemma": "hesitate",
+      "pos": "verb",
+      "definition": "to pause before acting because one is unsure",
+      "synonyms": [
+        "pause",
+        "hold back",
+        "waver"
+      ],
+      "de": "zögern"
+    },
+    "urging": {
+      "de": "dringend auffordern",
+      "definition": "to strongly advise someone to do something",
+      "lemma": "urge",
+      "pos": "verb",
+      "synonyms": [
+        "pressing",
+        "encouraging",
+        "exhorting"
+      ]
+    },
+    "lose": {
+      "lemma": "lose",
+      "pos": "verb",
+      "definition": "to have less of something (in \"lose weight\")",
+      "synonyms": [
+        "shed",
+        "drop",
+        "reduce"
+      ],
+      "de": "verlieren, abnehmen"
+    },
+    "appeared": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to be found or seen",
+      "synonyms": [
+        "emerged",
+        "shown up",
+        "been found"
+      ],
+      "de": "auftreten, erscheinen"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a piece of research",
+      "synonyms": [
+        "investigation",
+        "analysis",
+        "trial"
+      ],
+      "de": "die Studie"
+    },
+    "epidemiologist": {
+      "de": "der Epidemiologe, die Epidemiologin",
+      "definition": "a scientist who studies the causes and patterns of disease in populations",
+      "lemma": "epidemiologist",
+      "pos": "noun",
+      "synonyms": [
+        "public health researcher",
+        "disease researcher"
+      ]
+    },
+    "kwame": {
+      "lemma": "Kwame Asante",
+      "pos": "proper noun",
+      "definition": "first name of Kwame Asante, an epidemiologist in the text",
+      "synonyms": [],
+      "de": "Kwame (Vorname)"
+    },
+    "asante": {
+      "lemma": "Asante",
+      "pos": "proper noun",
+      "definition": "family name of the epidemiologist Kwame Asante in the text",
+      "synonyms": [],
+      "de": "Asante (Nachname)"
+    },
+    "doubt": {
+      "de": "bezweifeln",
+      "definition": "to feel uncertain that something is true",
+      "lemma": "doubt",
+      "pos": "verb",
+      "synonyms": [
+        "question",
+        "distrust",
+        "disbelieve"
+      ]
+    },
+    "real": {
+      "de": "wirklich, tatsächlich",
+      "definition": "actually existing, not imagined",
+      "lemma": "real",
+      "pos": "adjective",
+      "synonyms": [
+        "actual",
+        "genuine",
+        "true"
+      ]
+    },
+    "data": {
+      "de": "die Daten",
+      "definition": "facts and numbers collected for study",
+      "lemma": "data",
+      "pos": "noun",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ]
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to point out",
+      "synonyms": [
+        "observes",
+        "remarks",
+        "points out"
+      ],
+      "de": "stellt fest, merkt an"
+    },
+    "usually": {
+      "de": "gewöhnlich, meistens",
+      "definition": "in most cases",
+      "lemma": "usually",
+      "pos": "adverb",
+      "synonyms": [
+        "normally",
+        "generally",
+        "typically"
+      ]
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to write down for later use",
+      "synonyms": [
+        "noted",
+        "logged",
+        "documented"
+      ],
+      "de": "festgehalten, erfasst"
+    },
+    "diagnosis": {
+      "lemma": "diagnosis",
+      "pos": "noun",
+      "definition": "the moment a doctor identifies a disease",
+      "synonyms": [
+        "identification",
+        "detection",
+        "determination"
+      ],
+      "de": "die Diagnose"
+    },
+    "point": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "a particular moment in time",
+      "synonyms": [
+        "moment",
+        "stage",
+        "juncture"
+      ],
+      "de": "der Zeitpunkt"
+    },
+    "severe": {
+      "lemma": "severe",
+      "pos": "adjective",
+      "definition": "very serious",
+      "synonyms": [
+        "serious",
+        "grave",
+        "acute"
+      ],
+      "de": "schwer"
+    },
+    "illness": {
+      "de": "die Krankheit",
+      "definition": "a disease or period of sickness",
+      "lemma": "illness",
+      "pos": "noun",
+      "synonyms": [
+        "sickness",
+        "disease",
+        "ailment"
+      ]
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause someone to be",
+      "synonyms": [
+        "rendered",
+        "caused to be",
+        "turned"
+      ],
+      "de": "machen (zu)"
+    },
+    "sickest": {
+      "lemma": "sick",
+      "pos": "adjective",
+      "definition": "most ill (superlative of \"sick\")",
+      "synonyms": [
+        "most ill",
+        "most unwell",
+        "worst off"
+      ],
+      "de": "am kränksten"
+    },
+    "thin": {
+      "lemma": "thin",
+      "pos": "adjective",
+      "definition": "having little body fat",
+      "synonyms": [
+        "slim",
+        "lean",
+        "skinny"
+      ],
+      "de": "dünn, mager"
+    },
+    "lean": {
+      "lemma": "lean",
+      "pos": "adjective",
+      "definition": "having little body fat",
+      "synonyms": [
+        "thin",
+        "slim",
+        "slender"
+      ],
+      "de": "schlank"
+    },
+    "person": {
+      "de": "die Person, der Mensch",
+      "definition": "a human being; an individual",
+      "lemma": "person",
+      "pos": "noun",
+      "synonyms": [
+        "individual",
+        "human",
+        "someone"
+      ]
+    },
+    "nonetheless": {
+      "de": "dennoch, trotzdem",
+      "definition": "in spite of what was just said",
+      "lemma": "nonetheless",
+      "pos": "adverb",
+      "synonyms": [
+        "nevertheless",
+        "even so",
+        "still"
+      ]
+    },
+    "develops": {
+      "lemma": "develop",
+      "pos": "verb",
+      "definition": "to begin to suffer from an illness",
+      "synonyms": [
+        "contracts",
+        "gets",
+        "acquires"
+      ],
+      "de": "bekommt, entwickelt"
+    },
+    "powerful": {
+      "lemma": "powerful",
+      "pos": "adjective",
+      "definition": "having a strong effect",
+      "synonyms": [
+        "strong",
+        "potent",
+        "forceful"
+      ],
+      "de": "stark, mächtig"
+    },
+    "cause": {
+      "lemma": "cause",
+      "pos": "noun",
+      "definition": "something that makes something happen",
+      "synonyms": [
+        "source",
+        "reason",
+        "origin"
+      ],
+      "de": "die Ursache"
+    },
+    "heavy": {
+      "lemma": "heavy",
+      "pos": "adjective",
+      "definition": "done in large amounts (in \"heavy smoking\")",
+      "synonyms": [
+        "intense",
+        "excessive",
+        "immoderate"
+      ],
+      "de": "stark"
+    },
+    "smoking": {
+      "lemma": "smoking",
+      "pos": "noun",
+      "definition": "the habit of smoking tobacco",
+      "synonyms": [
+        "tobacco use",
+        "cigarette use"
+      ],
+      "de": "das Rauchen"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employed",
+        "utilized",
+        "applied"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "weights": {
+      "lemma": "weight",
+      "pos": "noun",
+      "definition": "how heavy a person is",
+      "synonyms": [
+        "heaviness",
+        "mass",
+        "bulk"
+      ],
+      "de": "das Gewicht"
+    },
+    "years": {
+      "de": "das Jahr",
+      "definition": "a period of twelve months",
+      "lemma": "year",
+      "pos": "noun",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ]
+    },
+    "survival": {
+      "lemma": "survival",
+      "pos": "noun",
+      "definition": "the state of staying alive",
+      "synonyms": [
+        "living",
+        "staying alive",
+        "continuance"
+      ],
+      "de": "das Überleben"
+    },
+    "advantage": {
+      "de": "der Vorteil",
+      "definition": "something that puts one in a better position than others",
+      "lemma": "advantage",
+      "pos": "noun",
+      "synonyms": [
+        "edge",
+        "benefit",
+        "superiority"
+      ]
+    },
+    "heavier": {
+      "lemma": "heavy",
+      "pos": "adjective",
+      "definition": "weighing more (comparative of \"heavy\")",
+      "synonyms": [
+        "weightier",
+        "bigger",
+        "stouter"
+      ],
+      "de": "schwerer"
+    },
+    "fell": {
+      "de": "fielen, sanken",
+      "definition": "to become lower in amount",
+      "lemma": "fall",
+      "pos": "verb",
+      "synonyms": [
+        "dropped",
+        "declined",
+        "decreased"
+      ]
+    },
+    "half": {
+      "de": "die Hälfte",
+      "definition": "one of two equal parts",
+      "lemma": "half",
+      "pos": "noun",
+      "synonyms": [
+        "fifty percent",
+        "fraction"
+      ]
+    },
+    "restricting": {
+      "lemma": "restrict",
+      "pos": "verb",
+      "definition": "limiting to a certain group",
+      "synonyms": [
+        "limiting",
+        "confining",
+        "narrowing"
+      ],
+      "de": "beschränken"
+    },
+    "analysis": {
+      "de": "die Analyse, die Untersuchung",
+      "definition": "a detailed study of something to understand it",
+      "lemma": "analysis",
+      "pos": "noun",
+      "synonyms": [
+        "study",
+        "examination",
+        "investigation"
+      ]
+    },
+    "smoked": {
+      "lemma": "smoke",
+      "pos": "verb",
+      "definition": "to breathe in tobacco smoke regularly",
+      "synonyms": [
+        "used tobacco",
+        "puffed"
+      ],
+      "de": "rauchen"
+    },
+    "found": {
+      "de": "herausfinden, feststellen",
+      "definition": "to discover something through research",
+      "lemma": "find",
+      "pos": "verb",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ]
+    },
+    "based": {
+      "de": "basierend (auf), ausgehend (von)",
+      "definition": "used in \"based on\": using something as the reason or starting point",
+      "lemma": "base",
+      "pos": "verb",
+      "synonyms": [
+        "founded",
+        "grounded",
+        "relying"
+      ]
+    },
+    "texts": {
+      "de": "der Text",
+      "definition": "a written passage",
+      "lemma": "text",
+      "pos": "noun",
+      "synonyms": [
+        "passages",
+        "writings",
+        "excerpts"
+      ]
+    },
+    "text": {
+      "de": "der Text",
+      "definition": "a piece of writing that you read",
+      "lemma": "text",
+      "pos": "noun",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ]
+    },
+    "likely": {
+      "de": "wahrscheinlich",
+      "definition": "probably",
+      "lemma": "likely",
+      "pos": "adverb",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ]
+    },
+    "respond": {
+      "de": "reagieren, antworten",
+      "definition": "to react or reply to something",
+      "lemma": "respond",
+      "pos": "verb",
+      "synonyms": [
+        "reply",
+        "react",
+        "answer"
+      ]
+    },
+    "argument": {
+      "de": "das Argument, die These",
+      "definition": "a claim and the reasons given for believing it",
+      "lemma": "argument",
+      "pos": "noun",
+      "synonyms": [
+        "case",
+        "claim",
+        "reasoning",
+        "thesis"
+      ]
+    },
+    "difference": {
+      "de": "der Unterschied",
+      "definition": "the way in which two things are not the same",
+      "lemma": "difference",
+      "pos": "noun",
+      "synonyms": [
+        "gap",
+        "disparity",
+        "contrast"
+      ]
+    },
+    "protect": {
+      "lemma": "protect",
+      "pos": "verb",
+      "definition": "to keep from harm",
+      "synonyms": [
+        "shield",
+        "guard",
+        "defend"
+      ],
+      "de": "schützen"
+    },
+    "outweighs": {
+      "lemma": "outweigh",
+      "pos": "verb",
+      "definition": "to be greater or more important than",
+      "synonyms": [
+        "exceeds",
+        "surpasses",
+        "overrides"
+      ],
+      "de": "überwiegt"
+    },
+    "higher": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater (comparative of \"high\")",
+      "synonyms": [
+        "greater",
+        "larger",
+        "raised"
+      ],
+      "de": "höher"
+    },
+    "disease": {
+      "lemma": "disease",
+      "pos": "noun",
+      "definition": "an illness",
+      "synonyms": [
+        "illness",
+        "condition",
+        "disorder"
+      ],
+      "de": "die Krankheit"
+    },
+    "regard": {
+      "lemma": "regard",
+      "pos": "verb",
+      "definition": "to think of in a certain way (in \"regard as\")",
+      "synonyms": [
+        "consider",
+        "view",
+        "see"
+      ],
+      "de": "betrachten (als)"
+    },
+    "explanation": {
+      "lemma": "explanation",
+      "pos": "noun",
+      "definition": "a reason given for why something happens",
+      "synonyms": [
+        "account",
+        "reason",
+        "interpretation"
+      ],
+      "de": "die Erklärung"
+    },
+    "unnecessary": {
+      "lemma": "unnecessary",
+      "pos": "adjective",
+      "definition": "not needed",
+      "synonyms": [
+        "needless",
+        "superfluous",
+        "not required"
+      ],
+      "de": "unnötig"
+    },
+    "accounted": {
+      "lemma": "account for",
+      "pos": "verb",
+      "definition": "to explain (in \"accounted for\")",
+      "synonyms": [
+        "explained",
+        "justified",
+        "made sense of"
+      ],
+      "de": "erklärt"
+    },
+    "supposing": {
+      "lemma": "suppose",
+      "pos": "verb",
+      "definition": "assuming something is true",
+      "synonyms": [
+        "assuming",
+        "presuming",
+        "believing"
+      ],
+      "de": "annehmen"
+    },
+    "protects": {
+      "lemma": "protect",
+      "pos": "verb",
+      "definition": "keeps from harm",
+      "synonyms": [
+        "shields",
+        "guards",
+        "defends"
+      ],
+      "de": "schützt"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "people of the kind just mentioned (\"leaner ones\": leaner patients)",
+      "synonyms": [
+        "those",
+        "people"
+      ],
+      "de": "die (… en)"
+    },
+    "attribute": {
+      "lemma": "attribute",
+      "pos": "verb",
+      "definition": "to say something is caused by",
+      "synonyms": [
+        "ascribe",
+        "credit",
+        "trace"
+      ],
+      "de": "zuschreiben"
+    },
+    "thinned": {
+      "lemma": "thin",
+      "pos": "verb",
+      "definition": "to make thinner",
+      "synonyms": [
+        "slimmed",
+        "wasted",
+        "reduced"
+      ],
+      "de": "abmagern lassen"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "a particular moment (in \"by the time\")",
+      "synonyms": [
+        "moment",
+        "point",
+        "stage"
+      ],
+      "de": "die Zeit, der Zeitpunkt"
+    },
+    "weighed": {
+      "lemma": "weigh",
+      "pos": "verb",
+      "definition": "to measure how heavy someone is",
+      "synonyms": [
+        "measured",
+        "scaled"
+      ],
+      "de": "gewogen"
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "verb",
+      "definition": "to have the same feeling or view as someone",
+      "synonyms": [
+        "hold too",
+        "have in common",
+        "echo"
+      ],
+      "de": "teilen"
+    },
+    "caution": {
+      "lemma": "caution",
+      "pos": "noun",
+      "definition": "care to avoid risk or a mistake",
+      "synonyms": [
+        "wariness",
+        "prudence",
+        "hesitancy"
+      ],
+      "de": "die Vorsicht"
+    },
+    "loss": {
+      "lemma": "loss",
+      "pos": "noun",
+      "definition": "the fact of having less (in \"weight loss\")",
+      "synonyms": [
+        "reduction",
+        "decrease",
+        "shedding"
+      ],
+      "de": "der Verlust, die Abnahme"
+    },
+    "disadvantage": {
+      "lemma": "disadvantage",
+      "pos": "noun",
+      "definition": "something that puts one in a worse position",
+      "synonyms": [
+        "drawback",
+        "handicap",
+        "penalty"
+      ],
+      "de": "der Nachteil"
+    },
+    "accepting": {
+      "lemma": "accept",
+      "pos": "verb",
+      "definition": "agreeing that something is true",
+      "synonyms": [
+        "granting",
+        "admitting",
+        "acknowledging"
+      ],
+      "de": "anerkennend, annehmend"
+    },
+    "granting": {
+      "lemma": "grant",
+      "pos": "verb",
+      "definition": "admitting that something is true",
+      "synonyms": [
+        "conceding",
+        "admitting",
+        "acknowledging"
+      ],
+      "de": "zugestehend, einräumend"
+    }
+  }
+}

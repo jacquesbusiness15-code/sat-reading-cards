@@ -1,0 +1,752 @@
+{
+  "id": "q-cold-ferment-crust",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "The Maillard reaction, a chemical reaction between sugars and amino acids, is what browns bread crust during baking."
+    },
+    {
+      "kind": "note",
+      "text": "During long, cold fermentation, enzymes in flour break starch down into simple sugars."
+    },
+    {
+      "kind": "note",
+      "text": "Food scientist Paulo Mendes baked loaves from a single batch of dough after fermenting it either for 2 hours at room temperature or for 48 hours at 4 degrees Celsius."
+    },
+    {
+      "kind": "note",
+      "text": "The crusts of the cold-fermented loaves were measurably darker."
+    },
+    {
+      "kind": "note",
+      "text": "The crusts of the cold-fermented loaves also contained 40 percent more simple sugars."
+    },
+    {
+      "kind": "note",
+      "text": "Tasters could not reliably tell the two kinds of loaves apart by flavor."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to explain why the cold-fermented loaves in Mendes's study had darker crusts. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Because flour enzymes break starch into simple sugars during long, cold fermentation, the cold-fermented loaves had more sugar available for the Maillard reaction, which browns crust.",
+    "B": "Mendes found that loaves fermented for 48 hours at 4 degrees Celsius had darker crusts, with 40 percent more simple sugars, than loaves fermented for 2 hours at room temperature.",
+    "C": "The Maillard reaction, which browns bread crust, occurs between sugars and amino acids, yet tasters in Mendes's study could not reliably tell his loaves apart by flavor.",
+    "D": "Mendes's cold-fermented loaves had measurably darker crusts, but tasters could not reliably distinguish them from the room-temperature loaves by flavor."
+  },
+  "answer": "A",
+  "explanation": "An explanation of \"why\" needs the mechanism. Choice A links the steps in the notes: cold fermentation lets enzymes turn starch into simple sugars, so the cold-fermented loaves had more sugar for the Maillard reaction, the reaction \"which browns crust.\"",
+  "why": {
+    "B": "The strongest trap. It reports both findings (darker crusts and more sugar) side by side, but it never connects them through the Maillard reaction or the enzymes, so it describes the result without explaining it.",
+    "C": "Defines the Maillard reaction but then turns to the taste test; it never accounts for the darker crusts.",
+    "D": "Contrasts the visible difference with the lack of a flavor difference, which answers a different question than why the crusts darkened."
+  },
+  "glossary": {
+    "maillard": {
+      "lemma": "Maillard",
+      "pos": "proper noun",
+      "definition": "part of the name Maillard reaction, after the French chemist Louis-Camille Maillard",
+      "synonyms": [],
+      "de": "Maillard"
+    },
+    "reaction": {
+      "lemma": "reaction",
+      "pos": "noun",
+      "definition": "a chemical change in which substances combine or break apart",
+      "synonyms": [
+        "process",
+        "change",
+        "interaction"
+      ],
+      "de": "die Reaktion"
+    },
+    "chemical": {
+      "lemma": "chemical",
+      "pos": "adjective",
+      "definition": "relating to the substances things are made of and how they react",
+      "synonyms": [
+        "molecular",
+        "compositional",
+        "analytical"
+      ],
+      "de": "chemisch"
+    },
+    "sugars": {
+      "lemma": "sugar",
+      "pos": "noun",
+      "definition": "a sweet substance such as glucose",
+      "synonyms": [
+        "sweeteners",
+        "saccharides",
+        "carbohydrates"
+      ],
+      "de": "der Zucker"
+    },
+    "amino": {
+      "lemma": "amino",
+      "pos": "adjective",
+      "definition": "part of \"amino acid\", a building block of proteins",
+      "synonyms": [
+        "amine-containing"
+      ],
+      "de": "Amino-"
+    },
+    "acids": {
+      "lemma": "acid",
+      "pos": "noun",
+      "definition": "a type of chemical compound (\"amino acids\" make up proteins)",
+      "synonyms": [
+        "compounds",
+        "substances"
+      ],
+      "de": "die Säure"
+    },
+    "browns": {
+      "lemma": "brown",
+      "pos": "verb",
+      "definition": "to make something brown by cooking",
+      "synonyms": [
+        "toasts",
+        "darkens",
+        "sears"
+      ],
+      "de": "bräunen"
+    },
+    "bread": {
+      "lemma": "bread",
+      "pos": "noun",
+      "definition": "food made of flour, water and yeast and baked",
+      "synonyms": [
+        "loaf",
+        "baked goods"
+      ],
+      "de": "das Brot"
+    },
+    "crust": {
+      "lemma": "crust",
+      "pos": "noun",
+      "definition": "the hard outer layer of bread",
+      "synonyms": [
+        "shell",
+        "outer layer",
+        "rind"
+      ],
+      "de": "die Kruste"
+    },
+    "baking": {
+      "lemma": "bake",
+      "pos": "verb",
+      "definition": "to cook in an oven",
+      "synonyms": [
+        "cooking",
+        "roasting",
+        "oven-cooking"
+      ],
+      "de": "backen"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adjective",
+      "definition": "lasting a long time",
+      "synonyms": [
+        "lengthy",
+        "extended",
+        "prolonged"
+      ],
+      "de": "lang"
+    },
+    "cold": {
+      "lemma": "cold",
+      "pos": "adjective",
+      "definition": "at a low temperature",
+      "synonyms": [
+        "chilled",
+        "cool",
+        "refrigerated"
+      ],
+      "de": "kalt"
+    },
+    "fermentation": {
+      "lemma": "fermentation",
+      "pos": "noun",
+      "definition": "letting dough rise while yeast and enzymes work in it",
+      "synonyms": [
+        "rising",
+        "proofing",
+        "leavening"
+      ],
+      "de": "die Gärung, die Teigführung"
+    },
+    "enzymes": {
+      "lemma": "enzyme",
+      "pos": "noun",
+      "definition": "a protein that speeds up a chemical change",
+      "synonyms": [
+        "catalysts",
+        "ferments"
+      ],
+      "de": "das Enzym"
+    },
+    "flour": {
+      "lemma": "flour",
+      "pos": "noun",
+      "definition": "powder made by grinding grain, used for bread",
+      "synonyms": [
+        "meal",
+        "ground wheat"
+      ],
+      "de": "das Mehl"
+    },
+    "break": {
+      "lemma": "break",
+      "pos": "verb",
+      "definition": "to split into smaller parts (\"break down\")",
+      "synonyms": [
+        "split",
+        "divide",
+        "decompose"
+      ],
+      "de": "aufspalten, abbauen"
+    },
+    "starch": {
+      "lemma": "starch",
+      "pos": "noun",
+      "definition": "the main carbohydrate stored in grain",
+      "synonyms": [
+        "carbohydrate",
+        "amylum"
+      ],
+      "de": "die Stärke"
+    },
+    "simple": {
+      "lemma": "simple",
+      "pos": "adjective",
+      "definition": "(of a sugar) made of one or two small units",
+      "synonyms": [
+        "basic",
+        "elementary"
+      ],
+      "de": "einfach"
+    },
+    "food": {
+      "lemma": "food",
+      "pos": "noun",
+      "definition": "something that living things eat",
+      "synonyms": [
+        "nourishment",
+        "nutrition",
+        "fare"
+      ],
+      "de": "die Nahrung"
+    },
+    "scientist": {
+      "lemma": "scientist",
+      "pos": "noun",
+      "definition": "a person who studies the natural world in a systematic way",
+      "synonyms": [
+        "researcher",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Wissenschaftler, die Wissenschaftlerin"
+    },
+    "paulo": {
+      "lemma": "Paulo",
+      "pos": "proper noun",
+      "definition": "first name of Paulo Mendes, a food scientist in the notes",
+      "synonyms": [],
+      "de": "Paulo"
+    },
+    "mendes": {
+      "lemma": "Mendes",
+      "pos": "proper noun",
+      "definition": "family name of Paulo Mendes, a food scientist in the notes",
+      "synonyms": [],
+      "de": "Mendes"
+    },
+    "baked": {
+      "lemma": "bake",
+      "pos": "verb",
+      "definition": "to cook in an oven",
+      "synonyms": [
+        "cooked",
+        "roasted",
+        "oven-cooked"
+      ],
+      "de": "backen"
+    },
+    "loaves": {
+      "lemma": "loaf",
+      "pos": "noun",
+      "definition": "bread shaped and baked in one piece",
+      "synonyms": [
+        "breads",
+        "rolls"
+      ],
+      "de": "der Laib, das Brot"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "definition": "only one",
+      "synonyms": [
+        "one",
+        "sole",
+        "lone",
+        "individual"
+      ],
+      "de": "einzig, einzeln"
+    },
+    "batch": {
+      "lemma": "batch",
+      "pos": "noun",
+      "definition": "an amount made at one time",
+      "synonyms": [
+        "lot",
+        "quantity",
+        "mix"
+      ],
+      "de": "die Charge, die Portion"
+    },
+    "dough": {
+      "lemma": "dough",
+      "pos": "noun",
+      "definition": "a thick mix of flour and water, before baking",
+      "synonyms": [
+        "paste",
+        "mixture"
+      ],
+      "de": "der Teig"
+    },
+    "fermenting": {
+      "lemma": "ferment",
+      "pos": "verb",
+      "definition": "to let dough rise and change through yeast and enzymes",
+      "synonyms": [
+        "proofing",
+        "leavening",
+        "rising"
+      ],
+      "de": "gären lassen"
+    },
+    "hours": {
+      "lemma": "hour",
+      "pos": "noun",
+      "definition": "a period of sixty minutes; in the plural, a part of the day",
+      "synonyms": [
+        "period",
+        "time"
+      ],
+      "de": "die Stunde"
+    },
+    "room": {
+      "lemma": "room",
+      "pos": "noun",
+      "definition": "a part of a building (\"room temperature\" = normal indoor warmth)",
+      "synonyms": [
+        "chamber",
+        "space"
+      ],
+      "de": "das Zimmer, Raum-"
+    },
+    "temperature": {
+      "lemma": "temperature",
+      "pos": "noun",
+      "definition": "how hot or cold something is",
+      "synonyms": [
+        "heat",
+        "warmth",
+        "degree"
+      ],
+      "de": "die Temperatur"
+    },
+    "degrees": {
+      "lemma": "degree",
+      "pos": "noun",
+      "definition": "a unit for measuring temperature",
+      "synonyms": [
+        "units",
+        "points"
+      ],
+      "de": "der Grad"
+    },
+    "celsius": {
+      "lemma": "Celsius",
+      "pos": "adjective",
+      "definition": "on the temperature scale where water freezes at 0 and boils at 100",
+      "synonyms": [
+        "centigrade"
+      ],
+      "de": "Celsius"
+    },
+    "crusts": {
+      "lemma": "crust",
+      "pos": "noun",
+      "definition": "the hard outer layer of bread",
+      "synonyms": [
+        "shells",
+        "outer layers",
+        "rinds"
+      ],
+      "de": "die Kruste"
+    },
+    "cold-fermented": {
+      "lemma": "cold-fermented",
+      "pos": "adjective",
+      "definition": "left to ferment slowly at a low temperature",
+      "synonyms": [
+        "cold-proofed",
+        "slow-risen"
+      ],
+      "de": "kalt geführt"
+    },
+    "measurably": {
+      "lemma": "measurably",
+      "pos": "adverb",
+      "definition": "by an amount large enough to be measured",
+      "synonyms": [
+        "noticeably",
+        "detectably",
+        "perceptibly"
+      ],
+      "de": "messbar"
+    },
+    "darker": {
+      "lemma": "dark",
+      "pos": "adjective",
+      "definition": "closer to black or brown in color (darker = more dark)",
+      "synonyms": [
+        "deeper",
+        "browner"
+      ],
+      "de": "dunkel (dunkler)"
+    },
+    "contained": {
+      "lemma": "contain",
+      "pos": "verb",
+      "definition": "to have something inside it or as a part of it",
+      "synonyms": [
+        "hold",
+        "include",
+        "have"
+      ],
+      "de": "enthalten, beherbergen"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "definition": "parts out of every hundred",
+      "synonyms": [
+        "per cent",
+        "percentage"
+      ],
+      "de": "das Prozent"
+    },
+    "tasters": {
+      "lemma": "taster",
+      "pos": "noun",
+      "definition": "a person who tastes food to judge it",
+      "synonyms": [
+        "samplers",
+        "judges",
+        "testers"
+      ],
+      "de": "der Verkoster"
+    },
+    "reliably": {
+      "lemma": "reliably",
+      "pos": "adverb",
+      "definition": "in a way that can be trusted",
+      "synonyms": [
+        "dependably",
+        "consistently",
+        "accurately"
+      ],
+      "de": "zuverlässig"
+    },
+    "tell": {
+      "lemma": "tell",
+      "pos": "verb",
+      "definition": "to recognize a difference (\"tell apart\")",
+      "synonyms": [
+        "distinguish",
+        "differentiate",
+        "discern"
+      ],
+      "de": "unterscheiden"
+    },
+    "kinds": {
+      "lemma": "kind",
+      "pos": "noun",
+      "definition": "a type or sort",
+      "synonyms": [
+        "types",
+        "sorts",
+        "varieties"
+      ],
+      "de": "die Art, die Sorte"
+    },
+    "apart": {
+      "lemma": "apart",
+      "pos": "adverb",
+      "definition": "as separate or different (\"tell apart\")",
+      "synonyms": [
+        "separately",
+        "from each other"
+      ],
+      "de": "auseinander"
+    },
+    "flavor": {
+      "lemma": "flavor",
+      "pos": "noun",
+      "definition": "the taste of food",
+      "synonyms": [
+        "taste",
+        "savor",
+        "tang"
+      ],
+      "de": "der Geschmack"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "written down",
+        "made",
+        "jotted down"
+      ],
+      "de": "(Notizen) machen, anfertigen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "short pieces of writing that help you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give the reason for something",
+      "synonyms": [
+        "account for",
+        "clarify",
+        "make clear"
+      ],
+      "de": "erklären"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a detailed piece of research on a subject",
+      "synonyms": [
+        "research",
+        "investigation",
+        "analysis"
+      ],
+      "de": "die Studie, die Untersuchung"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "sugar": {
+      "lemma": "sugar",
+      "pos": "noun",
+      "definition": "a sweet substance such as glucose",
+      "synonyms": [
+        "sweetener",
+        "saccharide",
+        "carbohydrate"
+      ],
+      "de": "der Zucker"
+    },
+    "available": {
+      "lemma": "available",
+      "pos": "adjective",
+      "definition": "able to be found, had or used",
+      "synonyms": [
+        "accessible",
+        "obtainable",
+        "at hand"
+      ],
+      "de": "verfügbar, zugänglich"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discovered",
+        "learned",
+        "determined"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "fermented": {
+      "lemma": "ferment",
+      "pos": "verb",
+      "definition": "to let dough rise and change through yeast and enzymes",
+      "synonyms": [
+        "proofed",
+        "leavened",
+        "risen"
+      ],
+      "de": "gären lassen"
+    },
+    "occurs": {
+      "lemma": "occur",
+      "pos": "verb",
+      "definition": "to happen",
+      "synonyms": [
+        "happen",
+        "take place",
+        "arise"
+      ],
+      "de": "auftreten, geschehen"
+    },
+    "distinguish": {
+      "lemma": "distinguish",
+      "pos": "verb",
+      "definition": "to see the difference between things",
+      "synonyms": [
+        "tell apart",
+        "differentiate",
+        "discern"
+      ],
+      "de": "unterscheiden"
+    },
+    "room-temperature": {
+      "lemma": "room-temperature",
+      "pos": "adjective",
+      "definition": "kept at normal indoor warmth",
+      "synonyms": [
+        "ambient",
+        "warm"
+      ],
+      "de": "bei Raumtemperatur"
+    }
+  }
+}

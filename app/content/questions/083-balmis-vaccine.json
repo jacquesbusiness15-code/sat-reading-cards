@@ -1,0 +1,986 @@
+{
+  "id": "q-balmis-vaccine",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "blocks": [
+    {
+      "label": "Text 1",
+      "text": "The Royal Philanthropic Vaccine Expedition, which sailed from Spain in 1803, carried smallpox vaccine across the Atlantic by passing it arm to arm through a chain of orphan boys. For historian Tomás Iriarte, the expedition's success in introducing vaccination across much of Spanish America is best explained by the reach of the Spanish crown: royal orders, he argues, compelled colonial officials to supply funds, children and lodging wherever the expedition went."
+    },
+    {
+      "label": "Text 2",
+      "text": "When the vaccine expedition reached Puerto Rico in 1804, historian Lucía Vargas notes, it found that vaccine had already arrived from a neighboring Danish island and that local physicians were vaccinating residents. Elsewhere, the vaccination boards the expedition set up kept functioning only where town councils and local doctors chose to maintain the arm-to-arm chain after the expedition had moved on."
+    }
+  ],
+  "question": "Based on the texts, how would Vargas (Text 2) most likely respond to Iriarte's explanation (Text 1)?",
+  "choices": {
+    "A": "She would argue that the arm-to-arm method of preserving vaccine was less dependable than Iriarte assumes.",
+    "B": "She would contend that it gives too little weight to the part local actors played in spreading and sustaining vaccination.",
+    "C": "She would reject Iriarte's claim that the expedition introduced vaccination anywhere in Spanish America, since the vaccine had arrived before it.",
+    "D": "She would endorse it, pointing out that officials in Puerto Rico had already prepared for the expedition's arrival."
+  },
+  "answer": "B",
+  "explanation": "Iriarte credits royal orders and the crown's reach. Vargas points to local initiative: physicians in Puerto Rico were vaccinating before the expedition came, and the boards it left survived only where \"town councils and local doctors chose\" to keep them going. She would say his account underrates local actors.",
+  "why": {
+    "A": "Unsupported. Vargas never questions how dependable the arm-to-arm method was; she says local doctors kept it going.",
+    "C": "Overgeneralizes. Vaccine arrived early only in Puerto Rico; Vargas does not deny that the expedition introduced it elsewhere.",
+    "D": "Distorts Text 2. The Puerto Rico physicians acted on their own before the expedition came, which cuts against a crown-centered account rather than supporting it."
+  },
+  "glossary": {
+    "royal": {
+      "lemma": "royal",
+      "pos": "adjective",
+      "definition": "belonging to or ordered by a king or queen",
+      "synonyms": [
+        "regal",
+        "of the crown",
+        "kingly"
+      ],
+      "de": "königlich"
+    },
+    "philanthropic": {
+      "lemma": "philanthropic",
+      "pos": "adjective",
+      "definition": "done to help other people, not for profit",
+      "synonyms": [
+        "charitable",
+        "humanitarian",
+        "benevolent"
+      ],
+      "de": "philanthropisch, menschenfreundlich"
+    },
+    "vaccine": {
+      "lemma": "vaccine",
+      "pos": "noun",
+      "definition": "a substance given to make a person immune to a disease; here, cowpox matter that protects against smallpox",
+      "synonyms": [
+        "inoculant",
+        "immunizing agent"
+      ],
+      "de": "der Impfstoff"
+    },
+    "expedition": {
+      "lemma": "expedition",
+      "pos": "noun",
+      "definition": "an organized journey made for a specific purpose",
+      "synonyms": [
+        "mission",
+        "voyage",
+        "venture"
+      ],
+      "de": "die Expedition"
+    },
+    "sailed": {
+      "lemma": "sail",
+      "pos": "verb",
+      "definition": "to travel by ship",
+      "synonyms": [
+        "set sail",
+        "voyaged",
+        "departed by sea"
+      ],
+      "de": "segelte, lief aus"
+    },
+    "spain": {
+      "lemma": "Spain",
+      "pos": "proper noun",
+      "definition": "a country in southwestern Europe, ruler of a large American empire at the time",
+      "synonyms": [],
+      "de": "Spanien"
+    },
+    "carried": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to transport from one place to another",
+      "synonyms": [
+        "transported",
+        "conveyed",
+        "brought"
+      ],
+      "de": "brachte, transportierte"
+    },
+    "smallpox": {
+      "lemma": "smallpox",
+      "pos": "noun",
+      "definition": "a deadly infectious disease that causes fever and skin blisters",
+      "synonyms": [
+        "variola",
+        "pox"
+      ],
+      "de": "die Pocken"
+    },
+    "atlantic": {
+      "lemma": "Atlantic",
+      "pos": "proper noun",
+      "definition": "the Atlantic Ocean, between Europe and Africa and the Americas",
+      "synonyms": [],
+      "de": "der Atlantik"
+    },
+    "passing": {
+      "lemma": "pass",
+      "pos": "verb",
+      "definition": "to transfer from one to another",
+      "synonyms": [
+        "transferring",
+        "handing on",
+        "transmitting"
+      ],
+      "de": "weitergeben"
+    },
+    "arm": {
+      "lemma": "arm",
+      "pos": "noun",
+      "definition": "the upper limb of the body, here where vaccine was given",
+      "synonyms": [
+        "limb",
+        "upper limb"
+      ],
+      "de": "der Arm"
+    },
+    "chain": {
+      "lemma": "chain",
+      "pos": "noun",
+      "definition": "a series of people, each linked to the next",
+      "synonyms": [
+        "series",
+        "sequence",
+        "succession"
+      ],
+      "de": "die Kette"
+    },
+    "orphan": {
+      "lemma": "orphan",
+      "pos": "noun",
+      "definition": "a child whose parents have died; used here like an adjective",
+      "synonyms": [
+        "parentless child",
+        "foundling"
+      ],
+      "de": "das Waisenkind, Waisen-"
+    },
+    "boys": {
+      "lemma": "boy",
+      "pos": "noun",
+      "definition": "male children",
+      "synonyms": [
+        "lads",
+        "youths",
+        "male children"
+      ],
+      "de": "die Jungen"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "an expert who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "tomás": {
+      "lemma": "Tomás",
+      "pos": "proper noun",
+      "definition": "first name of the historian in Text 1",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Historikers"
+    },
+    "iriarte": {
+      "lemma": "Iriarte",
+      "pos": "proper noun",
+      "definition": "family name of the historian in Text 1",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Historikers"
+    },
+    "success": {
+      "lemma": "success",
+      "pos": "noun",
+      "definition": "the achievement of an aim",
+      "synonyms": [
+        "achievement",
+        "accomplishment",
+        "triumph"
+      ],
+      "de": "der Erfolg"
+    },
+    "introducing": {
+      "lemma": "introduce",
+      "pos": "verb",
+      "definition": "to bring something into a place for the first time",
+      "synonyms": [
+        "bringing in",
+        "launching",
+        "establishing"
+      ],
+      "de": "einführen"
+    },
+    "vaccination": {
+      "lemma": "vaccination",
+      "pos": "noun",
+      "definition": "the practice of giving vaccine to protect people from disease",
+      "synonyms": [
+        "immunization",
+        "inoculation"
+      ],
+      "de": "die Impfung"
+    },
+    "spanish": {
+      "lemma": "Spanish",
+      "pos": "proper noun",
+      "definition": "belonging to Spain",
+      "synonyms": [
+        "of Spain"
+      ],
+      "de": "spanisch"
+    },
+    "america": {
+      "lemma": "America",
+      "pos": "proper noun",
+      "definition": "here, the Americas: North, Central and South America",
+      "synonyms": [],
+      "de": "Amerika"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most fittingly; to the highest degree",
+      "synonyms": [
+        "most",
+        "most accurately"
+      ],
+      "de": "am besten"
+    },
+    "explained": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give the reason or cause for something",
+      "synonyms": [
+        "accounted for",
+        "justified",
+        "clarified"
+      ],
+      "de": "erklärt"
+    },
+    "reach": {
+      "lemma": "reach",
+      "pos": "noun",
+      "definition": "the extent of someone's power or influence",
+      "synonyms": [
+        "range",
+        "scope",
+        "extent"
+      ],
+      "de": "die Reichweite"
+    },
+    "crown": {
+      "lemma": "crown",
+      "pos": "noun",
+      "definition": "the monarchy; the king's government",
+      "synonyms": [
+        "monarchy",
+        "king",
+        "sovereign"
+      ],
+      "de": "die Krone"
+    },
+    "orders": {
+      "lemma": "order",
+      "pos": "noun",
+      "definition": "official commands",
+      "synonyms": [
+        "commands",
+        "instructions",
+        "decrees"
+      ],
+      "de": "der Befehl, die Anordnung"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to claim something and give reasons for it",
+      "synonyms": [
+        "contends",
+        "maintains",
+        "asserts"
+      ],
+      "de": "argumentiert"
+    },
+    "compelled": {
+      "lemma": "compel",
+      "pos": "verb",
+      "definition": "to force someone to do something",
+      "synonyms": [
+        "forced",
+        "obliged",
+        "required"
+      ],
+      "de": "zwangen"
+    },
+    "colonial": {
+      "lemma": "colonial",
+      "pos": "adjective",
+      "definition": "relating to a colony or the government of colonies",
+      "synonyms": [
+        "imperial",
+        "provincial",
+        "overseas"
+      ],
+      "de": "kolonial"
+    },
+    "officials": {
+      "lemma": "official",
+      "pos": "noun",
+      "definition": "people who hold positions of authority in a government",
+      "synonyms": [
+        "administrators",
+        "authorities",
+        "officers"
+      ],
+      "de": "der Beamte"
+    },
+    "supply": {
+      "lemma": "supply",
+      "pos": "verb",
+      "definition": "to provide something that is needed",
+      "synonyms": [
+        "provide",
+        "furnish",
+        "give"
+      ],
+      "de": "bereitstellen, liefern"
+    },
+    "funds": {
+      "lemma": "fund",
+      "pos": "noun",
+      "definition": "money available for a purpose",
+      "synonyms": [
+        "money",
+        "finances",
+        "resources"
+      ],
+      "de": "die Mittel, die Gelder"
+    },
+    "children": {
+      "lemma": "child",
+      "pos": "noun",
+      "definition": "young people",
+      "synonyms": [
+        "youngsters",
+        "minors",
+        "kids"
+      ],
+      "de": "die Kinder"
+    },
+    "lodging": {
+      "lemma": "lodging",
+      "pos": "noun",
+      "definition": "a place to stay",
+      "synonyms": [
+        "accommodation",
+        "housing",
+        "quarters"
+      ],
+      "de": "die Unterkunft"
+    },
+    "wherever": {
+      "lemma": "wherever",
+      "pos": "conjunction",
+      "definition": "in any place that",
+      "synonyms": [
+        "anywhere",
+        "in whatever place"
+      ],
+      "de": "wohin auch immer"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "definition": "to travel to a place",
+      "synonyms": [
+        "traveled",
+        "journeyed",
+        "proceeded"
+      ],
+      "de": "ging, reiste"
+    },
+    "reached": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at a place",
+      "synonyms": [
+        "arrived at",
+        "got to",
+        "came to"
+      ],
+      "de": "erreichte"
+    },
+    "puerto": {
+      "lemma": "Puerto",
+      "pos": "proper noun",
+      "definition": "part of Puerto Rico, a Caribbean island then under Spanish rule",
+      "synonyms": [],
+      "de": "Teil von Puerto Rico"
+    },
+    "rico": {
+      "lemma": "Rico",
+      "pos": "proper noun",
+      "definition": "part of Puerto Rico, a Caribbean island then under Spanish rule",
+      "synonyms": [],
+      "de": "Teil von Puerto Rico"
+    },
+    "lucía": {
+      "lemma": "Lucía",
+      "pos": "proper noun",
+      "definition": "first name of the historian in Text 2",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Historikerin"
+    },
+    "vargas": {
+      "lemma": "Vargas",
+      "pos": "proper noun",
+      "definition": "family name of the historian in Text 2",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Historikerin"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to point out or mention",
+      "synonyms": [
+        "observes",
+        "remarks",
+        "points out"
+      ],
+      "de": "stellt fest, merkt an"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something upon arriving",
+      "synonyms": [
+        "discovered",
+        "learned",
+        "encountered"
+      ],
+      "de": "fand, stellte fest"
+    },
+    "arrived": {
+      "lemma": "arrive",
+      "pos": "verb",
+      "definition": "to reach a place",
+      "synonyms": [
+        "come",
+        "landed",
+        "got there"
+      ],
+      "de": "angekommen"
+    },
+    "neighboring": {
+      "lemma": "neighboring",
+      "pos": "adjective",
+      "definition": "nearby; next to another place",
+      "synonyms": [
+        "nearby",
+        "adjacent",
+        "adjoining"
+      ],
+      "de": "benachbart"
+    },
+    "danish": {
+      "lemma": "Danish",
+      "pos": "proper noun",
+      "definition": "belonging to Denmark, which held islands in the Caribbean",
+      "synonyms": [],
+      "de": "dänisch"
+    },
+    "island": {
+      "lemma": "island",
+      "pos": "noun",
+      "definition": "a piece of land surrounded by water",
+      "synonyms": [
+        "isle",
+        "islet"
+      ],
+      "de": "die Insel"
+    },
+    "local": {
+      "lemma": "local",
+      "pos": "adjective",
+      "definition": "belonging to a particular area",
+      "synonyms": [
+        "regional",
+        "nearby",
+        "area"
+      ],
+      "de": "örtlich, lokal"
+    },
+    "physicians": {
+      "lemma": "physician",
+      "pos": "noun",
+      "definition": "doctors of medicine",
+      "synonyms": [
+        "doctors",
+        "medical practitioners"
+      ],
+      "de": "der Arzt"
+    },
+    "vaccinating": {
+      "lemma": "vaccinate",
+      "pos": "verb",
+      "definition": "to give vaccine to protect against a disease",
+      "synonyms": [
+        "immunizing",
+        "inoculating"
+      ],
+      "de": "impfen"
+    },
+    "residents": {
+      "lemma": "resident",
+      "pos": "noun",
+      "definition": "people who live in a place",
+      "synonyms": [
+        "inhabitants",
+        "locals",
+        "dwellers"
+      ],
+      "de": "der Einwohner"
+    },
+    "elsewhere": {
+      "lemma": "elsewhere",
+      "pos": "adverb",
+      "definition": "in other places",
+      "synonyms": [
+        "in other places",
+        "somewhere else"
+      ],
+      "de": "anderswo"
+    },
+    "boards": {
+      "lemma": "board",
+      "pos": "noun",
+      "definition": "official committees that manage something",
+      "synonyms": [
+        "committees",
+        "councils",
+        "panels"
+      ],
+      "de": "der Ausschuss, die Behörde"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "verb",
+      "definition": "to establish something (with \"up\")",
+      "synonyms": [
+        "established",
+        "founded",
+        "created"
+      ],
+      "de": "richtete ein"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to continue doing something",
+      "synonyms": [
+        "continued",
+        "went on",
+        "persisted"
+      ],
+      "de": "blieben, hielten weiter"
+    },
+    "functioning": {
+      "lemma": "function",
+      "pos": "verb",
+      "definition": "to work or operate",
+      "synonyms": [
+        "working",
+        "operating",
+        "running"
+      ],
+      "de": "funktionieren, arbeiten"
+    },
+    "town": {
+      "lemma": "town",
+      "pos": "noun",
+      "definition": "a settlement larger than a village",
+      "synonyms": [
+        "municipality",
+        "city",
+        "borough"
+      ],
+      "de": "die Stadt"
+    },
+    "councils": {
+      "lemma": "council",
+      "pos": "noun",
+      "definition": "groups elected or chosen to govern a town",
+      "synonyms": [
+        "assemblies",
+        "boards",
+        "governing bodies"
+      ],
+      "de": "der Rat"
+    },
+    "doctors": {
+      "lemma": "doctor",
+      "pos": "noun",
+      "definition": "people trained in medicine",
+      "synonyms": [
+        "physicians",
+        "medical practitioners"
+      ],
+      "de": "der Arzt"
+    },
+    "chose": {
+      "lemma": "choose",
+      "pos": "verb",
+      "definition": "to decide to do something",
+      "synonyms": [
+        "decided",
+        "elected",
+        "opted"
+      ],
+      "de": "entschieden sich"
+    },
+    "maintain": {
+      "lemma": "maintain",
+      "pos": "verb",
+      "definition": "to keep something going",
+      "synonyms": [
+        "sustain",
+        "preserve",
+        "continue"
+      ],
+      "de": "aufrechterhalten"
+    },
+    "arm-to-arm": {
+      "lemma": "arm-to-arm",
+      "pos": "adjective",
+      "definition": "passed directly from one person's arm to another's",
+      "synonyms": [
+        "person-to-person",
+        "direct"
+      ],
+      "de": "von Arm zu Arm"
+    },
+    "moved": {
+      "lemma": "move",
+      "pos": "verb",
+      "definition": "to go on to another place (with \"on\")",
+      "synonyms": [
+        "gone",
+        "traveled",
+        "proceeded"
+      ],
+      "de": "weitergezogen"
+    },
+    "based": {
+      "lemma": "base",
+      "pos": "verb",
+      "definition": "to use as the foundation for a judgment",
+      "synonyms": [
+        "grounded",
+        "founded",
+        "resting"
+      ],
+      "de": "basierend"
+    },
+    "texts": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "written passages",
+      "synonyms": [
+        "passages",
+        "writings",
+        "excerpts"
+      ],
+      "de": "die Texte"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a written passage",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "respond": {
+      "lemma": "respond",
+      "pos": "verb",
+      "definition": "to reply or react",
+      "synonyms": [
+        "reply",
+        "react",
+        "answer"
+      ],
+      "de": "reagieren, antworten"
+    },
+    "explanation": {
+      "lemma": "explanation",
+      "pos": "noun",
+      "definition": "a statement of the reasons for something",
+      "synonyms": [
+        "account",
+        "reasoning",
+        "interpretation"
+      ],
+      "de": "die Erklärung"
+    },
+    "argue": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to claim something and give reasons for it",
+      "synonyms": [
+        "contend",
+        "maintain",
+        "assert"
+      ],
+      "de": "argumentieren"
+    },
+    "method": {
+      "lemma": "method",
+      "pos": "noun",
+      "definition": "a way of doing something",
+      "synonyms": [
+        "technique",
+        "procedure",
+        "means"
+      ],
+      "de": "die Methode"
+    },
+    "preserving": {
+      "lemma": "preserve",
+      "pos": "verb",
+      "definition": "to keep something alive or in good condition",
+      "synonyms": [
+        "keeping",
+        "maintaining",
+        "conserving"
+      ],
+      "de": "erhalten, bewahren"
+    },
+    "dependable": {
+      "lemma": "dependable",
+      "pos": "adjective",
+      "definition": "able to be relied on",
+      "synonyms": [
+        "reliable",
+        "trustworthy",
+        "sound"
+      ],
+      "de": "zuverlässig"
+    },
+    "assumes": {
+      "lemma": "assume",
+      "pos": "verb",
+      "definition": "to suppose something without proof",
+      "synonyms": [
+        "supposes",
+        "presumes",
+        "takes for granted"
+      ],
+      "de": "annimmt"
+    },
+    "contend": {
+      "lemma": "contend",
+      "pos": "verb",
+      "definition": "to argue or claim",
+      "synonyms": [
+        "argue",
+        "maintain",
+        "assert"
+      ],
+      "de": "behaupten"
+    },
+    "gives": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to grant or assign",
+      "synonyms": [
+        "grants",
+        "assigns",
+        "allots"
+      ],
+      "de": "gibt, beimisst"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "definition": "small in amount",
+      "synonyms": [
+        "scant",
+        "slight",
+        "insufficient"
+      ],
+      "de": "wenig"
+    },
+    "weight": {
+      "lemma": "weight",
+      "pos": "noun",
+      "definition": "importance or influence",
+      "synonyms": [
+        "importance",
+        "significance",
+        "emphasis"
+      ],
+      "de": "das Gewicht, die Bedeutung"
+    },
+    "part": {
+      "lemma": "part",
+      "pos": "noun",
+      "definition": "a role in something",
+      "synonyms": [
+        "role",
+        "share",
+        "contribution"
+      ],
+      "de": "die Rolle, der Anteil"
+    },
+    "actors": {
+      "lemma": "actor",
+      "pos": "noun",
+      "definition": "people who take part in an action or process",
+      "synonyms": [
+        "participants",
+        "agents",
+        "players"
+      ],
+      "de": "der Akteur"
+    },
+    "played": {
+      "lemma": "play",
+      "pos": "verb",
+      "definition": "to have a role in something",
+      "synonyms": [
+        "performed",
+        "took",
+        "had"
+      ],
+      "de": "spielten"
+    },
+    "spreading": {
+      "lemma": "spread",
+      "pos": "verb",
+      "definition": "to extend over a wider area",
+      "synonyms": [
+        "extending",
+        "distributing",
+        "disseminating"
+      ],
+      "de": "verbreiten"
+    },
+    "sustaining": {
+      "lemma": "sustain",
+      "pos": "verb",
+      "definition": "to keep something going over time",
+      "synonyms": [
+        "maintaining",
+        "keeping up",
+        "supporting"
+      ],
+      "de": "aufrechterhalten"
+    },
+    "reject": {
+      "lemma": "reject",
+      "pos": "verb",
+      "definition": "to refuse to accept",
+      "synonyms": [
+        "dismiss",
+        "deny",
+        "repudiate"
+      ],
+      "de": "zurückweisen"
+    },
+    "claim": {
+      "lemma": "claim",
+      "pos": "noun",
+      "definition": "a statement that something is true",
+      "synonyms": [
+        "assertion",
+        "contention",
+        "argument"
+      ],
+      "de": "die Behauptung"
+    },
+    "introduced": {
+      "lemma": "introduce",
+      "pos": "verb",
+      "definition": "to bring something into a place for the first time",
+      "synonyms": [
+        "brought in",
+        "launched",
+        "established"
+      ],
+      "de": "eingeführt"
+    },
+    "anywhere": {
+      "lemma": "anywhere",
+      "pos": "adverb",
+      "definition": "in any place at all",
+      "synonyms": [
+        "in any place",
+        "at all"
+      ],
+      "de": "irgendwo"
+    },
+    "endorse": {
+      "lemma": "endorse",
+      "pos": "verb",
+      "definition": "to express support for",
+      "synonyms": [
+        "support",
+        "back",
+        "approve"
+      ],
+      "de": "befürworten"
+    },
+    "pointing": {
+      "lemma": "point",
+      "pos": "verb",
+      "definition": "to call attention to (with \"out\")",
+      "synonyms": [
+        "noting",
+        "observing",
+        "indicating"
+      ],
+      "de": "hinweisen"
+    },
+    "prepared": {
+      "lemma": "prepare",
+      "pos": "verb",
+      "definition": "to get ready for",
+      "synonyms": [
+        "got ready",
+        "readied",
+        "planned"
+      ],
+      "de": "vorbereitet"
+    },
+    "arrival": {
+      "lemma": "arrival",
+      "pos": "noun",
+      "definition": "the act of reaching a place",
+      "synonyms": [
+        "coming",
+        "appearance",
+        "landing"
+      ],
+      "de": "die Ankunft"
+    }
+  }
+}

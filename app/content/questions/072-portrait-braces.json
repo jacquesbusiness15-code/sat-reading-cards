@@ -1,0 +1,956 @@
+{
+  "id": "q-portrait-braces",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "blocks": [
+    {
+      "text": "Mid-nineteenth-century portrait photographs are often read as records of a stern Victorian temperament. Exposures of the period commonly lasted several seconds, and studios supplied iron stands that braced a sitter's head from behind, so a smile would have been hard to hold without blurring the image. [[Yet painted miniatures from the same decades, which demanded no prolonged stillness of their subjects, show faces just as composed.]] Historian Rosalind Mercer concludes that technical constraint and convention probably reinforced each other: sitters adopted a decorum already expected in portraiture, and the camera made any departure from it costly."
+    }
+  ],
+  "question": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+  "choices": {
+    "A": "It offers evidence that the technical constraints described in the previous sentence were less severe than they first appear.",
+    "B": "It supports the view that the composed faces reflected a stern temperament rather than the demands of the camera.",
+    "C": "It presents evidence suggesting that the explanation offered just before it cannot by itself account for the sitters' expressions.",
+    "D": "It identifies painted miniatures as the model that early portrait photographers deliberately set out to imitate."
+  },
+  "answer": "C",
+  "explanation": "The second sentence gives a technical explanation for the solemn faces (long exposures, head braces). The underlined sentence points to painted miniatures, which needed no long stillness, yet show equally composed faces. So the camera cannot be the whole story. That sets up Mercer's conclusion that technique and an existing convention \"reinforced each other.\"",
+  "why": {
+    "A": "Misreads the target. The sentence does not question how long exposures were or how strict the braces were; it shows the same expressions where those constraints were absent.",
+    "B": "Half right. The miniatures do weaken a purely technical account, but the text ends by combining both causes, not by choosing temperament \"rather than\" the camera. Mercer's word is convention, not temperament.",
+    "D": "A move the text nearly makes. Mercer says sitters followed a decorum \"already expected in portraiture\", but nothing says photographers deliberately imitated miniatures."
+  },
+  "glossary": {
+    "mid-nineteenth-century": {
+      "lemma": "mid-nineteenth-century",
+      "pos": "adjective",
+      "definition": "from the middle of the 1800s",
+      "synonyms": [
+        "mid-Victorian",
+        "of the mid-1800s"
+      ],
+      "de": "aus der Mitte des 19. Jahrhunderts"
+    },
+    "portrait": {
+      "lemma": "portrait",
+      "pos": "noun",
+      "definition": "a picture of a person, especially of the face",
+      "synonyms": [
+        "likeness",
+        "picture",
+        "image"
+      ],
+      "de": "das Porträt, das Bildnis"
+    },
+    "photographs": {
+      "lemma": "photograph",
+      "pos": "noun",
+      "definition": "a picture made with a camera",
+      "synonyms": [
+        "photo",
+        "picture",
+        "image"
+      ],
+      "de": "die Fotografie, das Foto"
+    },
+    "read": {
+      "lemma": "read",
+      "pos": "verb",
+      "definition": "to look at and understand written words",
+      "synonyms": [
+        "peruse",
+        "study",
+        "look at"
+      ],
+      "de": "lesen"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to put information down in writing or symbols so it can be kept",
+      "synonyms": [
+        "write down",
+        "note",
+        "document"
+      ],
+      "de": "aufzeichnen, festhalten"
+    },
+    "stern": {
+      "lemma": "stern",
+      "pos": "adjective",
+      "definition": "serious and strict",
+      "synonyms": [
+        "severe",
+        "strict",
+        "austere"
+      ],
+      "de": "streng, ernst"
+    },
+    "victorian": {
+      "lemma": "Victorian",
+      "pos": "adjective",
+      "definition": "from the time when Victoria was queen of Britain (1837–1901)",
+      "synonyms": [
+        "nineteenth-century",
+        "of Victoria's reign"
+      ],
+      "de": "viktorianisch"
+    },
+    "temperament": {
+      "lemma": "temperament",
+      "pos": "noun",
+      "definition": "a person's or group's usual character and mood",
+      "synonyms": [
+        "character",
+        "disposition",
+        "nature"
+      ],
+      "de": "das Temperament, das Wesen"
+    },
+    "exposures": {
+      "lemma": "exposure",
+      "pos": "noun",
+      "definition": "the time during which light reaches the film or plate in a camera to make a picture",
+      "synonyms": [
+        "exposure time",
+        "shot",
+        "take"
+      ],
+      "de": "die Belichtung"
+    },
+    "period": {
+      "lemma": "period",
+      "pos": "noun",
+      "definition": "a particular length of time in history",
+      "synonyms": [
+        "era",
+        "age",
+        "epoch"
+      ],
+      "de": "die Periode, die Epoche, die Zeit"
+    },
+    "commonly": {
+      "lemma": "commonly",
+      "pos": "adverb",
+      "definition": "usually; often",
+      "synonyms": [
+        "usually",
+        "typically",
+        "generally"
+      ],
+      "de": "gewöhnlich, häufig"
+    },
+    "lasted": {
+      "lemma": "last",
+      "pos": "verb",
+      "definition": "to continue for a certain time",
+      "synonyms": [
+        "continue",
+        "go on",
+        "take"
+      ],
+      "de": "dauern"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "seconds": {
+      "lemma": "second",
+      "pos": "noun",
+      "definition": "a unit of time; one sixtieth of a minute",
+      "synonyms": [
+        "moment",
+        "instant"
+      ],
+      "de": "die Sekunde"
+    },
+    "studios": {
+      "lemma": "studio",
+      "pos": "noun",
+      "definition": "a room where a photographer or artist works",
+      "synonyms": [
+        "workshop",
+        "atelier",
+        "workroom"
+      ],
+      "de": "das Atelier, das Studio"
+    },
+    "supplied": {
+      "lemma": "supply",
+      "pos": "verb",
+      "definition": "to provide something that is needed",
+      "synonyms": [
+        "provide",
+        "furnish",
+        "give"
+      ],
+      "de": "bereitstellen, liefern"
+    },
+    "iron": {
+      "lemma": "iron",
+      "pos": "adjective",
+      "definition": "made of iron, a strong hard metal",
+      "synonyms": [
+        "metal",
+        "wrought-iron"
+      ],
+      "de": "eisern, aus Eisen"
+    },
+    "stands": {
+      "lemma": "stand",
+      "pos": "noun",
+      "definition": "a frame or support that holds something up",
+      "synonyms": [
+        "support",
+        "rack",
+        "frame"
+      ],
+      "de": "der Ständer, das Gestell"
+    },
+    "braced": {
+      "lemma": "brace",
+      "pos": "verb",
+      "definition": "to support or hold something firmly in place",
+      "synonyms": [
+        "support",
+        "steady",
+        "prop"
+      ],
+      "de": "stützen, abstützen"
+    },
+    "sitter": {
+      "lemma": "sitter",
+      "pos": "noun",
+      "definition": "a person who sits to have a portrait painted or photographed",
+      "synonyms": [
+        "subject",
+        "model",
+        "poser"
+      ],
+      "de": "das Modell, die porträtierte Person"
+    },
+    "head": {
+      "lemma": "head",
+      "pos": "noun",
+      "definition": "the top part of the body, with the face and brain",
+      "synonyms": [
+        "skull",
+        "crown"
+      ],
+      "de": "der Kopf"
+    },
+    "smile": {
+      "lemma": "smile",
+      "pos": "noun",
+      "definition": "an expression in which the corners of the mouth turn up",
+      "synonyms": [
+        "grin",
+        "beam"
+      ],
+      "de": "das Lächeln"
+    },
+    "hard": {
+      "lemma": "hard",
+      "pos": "adjective",
+      "definition": "difficult",
+      "synonyms": [
+        "difficult",
+        "tough",
+        "tricky"
+      ],
+      "de": "schwer, schwierig"
+    },
+    "hold": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to believe or claim that something is true",
+      "synonyms": [
+        "believe",
+        "maintain",
+        "claim",
+        "contend"
+      ],
+      "de": "die Ansicht vertreten, behaupten"
+    },
+    "blurring": {
+      "lemma": "blur",
+      "pos": "verb",
+      "definition": "to make something unclear in outline",
+      "synonyms": [
+        "smudging",
+        "smearing",
+        "clouding"
+      ],
+      "de": "verwischen, unscharf machen"
+    },
+    "image": {
+      "lemma": "image",
+      "pos": "noun",
+      "definition": "a picture produced by a camera",
+      "synonyms": [
+        "picture",
+        "photograph",
+        "likeness"
+      ],
+      "de": "das Bild"
+    },
+    "painted": {
+      "lemma": "paint",
+      "pos": "verb",
+      "definition": "to make a picture with paint",
+      "synonyms": [
+        "depict",
+        "portray",
+        "render"
+      ],
+      "de": "malen"
+    },
+    "miniatures": {
+      "lemma": "miniature",
+      "pos": "noun",
+      "definition": "a very small, detailed painting, often a portrait",
+      "synonyms": [
+        "small portrait",
+        "cameo",
+        "vignette"
+      ],
+      "de": "die Miniatur"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "generation"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "demanded": {
+      "lemma": "demand",
+      "pos": "verb",
+      "definition": "to need or require something",
+      "synonyms": [
+        "require",
+        "need",
+        "call for"
+      ],
+      "de": "erfordern, verlangen"
+    },
+    "prolonged": {
+      "lemma": "prolonged",
+      "pos": "adjective",
+      "definition": "lasting a long time",
+      "synonyms": [
+        "extended",
+        "lengthy",
+        "long"
+      ],
+      "de": "anhaltend, lang"
+    },
+    "stillness": {
+      "lemma": "stillness",
+      "pos": "noun",
+      "definition": "the state of not moving",
+      "synonyms": [
+        "motionlessness",
+        "calm",
+        "immobility"
+      ],
+      "de": "die Bewegungslosigkeit, die Stille"
+    },
+    "subjects": {
+      "lemma": "subject",
+      "pos": "noun",
+      "definition": "a person shown in a painting or photograph",
+      "synonyms": [
+        "sitter",
+        "model",
+        "figure"
+      ],
+      "de": "das Modell, die dargestellte Person"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to have a visible sign or feature",
+      "synonyms": [
+        "display",
+        "exhibit",
+        "reveal"
+      ],
+      "de": "zeigen, aufweisen"
+    },
+    "faces": {
+      "lemma": "face",
+      "pos": "noun",
+      "definition": "the front of the head, with the eyes, nose and mouth",
+      "synonyms": [
+        "countenance",
+        "features",
+        "visage"
+      ],
+      "de": "das Gesicht"
+    },
+    "composed": {
+      "lemma": "composed",
+      "pos": "adjective",
+      "definition": "calm and controlled in expression",
+      "synonyms": [
+        "calm",
+        "serene",
+        "collected"
+      ],
+      "de": "gefasst, beherrscht"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "rosalind": {
+      "lemma": "Rosalind",
+      "pos": "proper noun",
+      "definition": "first name of Rosalind Mercer, a historian mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Historikerin"
+    },
+    "mercer": {
+      "lemma": "Mercer",
+      "pos": "proper noun",
+      "definition": "surname of Rosalind Mercer, a historian mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Historikerin"
+    },
+    "concludes": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "to decide something is true after thinking about the evidence",
+      "synonyms": [
+        "infer",
+        "deduce",
+        "determine"
+      ],
+      "de": "schlussfolgern, folgern"
+    },
+    "technical": {
+      "lemma": "technical",
+      "pos": "adjective",
+      "definition": "relating to the practical methods and equipment of a field",
+      "synonyms": [
+        "practical",
+        "mechanical",
+        "technological"
+      ],
+      "de": "technisch"
+    },
+    "constraint": {
+      "lemma": "constraint",
+      "pos": "noun",
+      "definition": "something that limits what you can do",
+      "synonyms": [
+        "limitation",
+        "restriction",
+        "limit"
+      ],
+      "de": "die Einschränkung, der Zwang"
+    },
+    "convention": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted way of doing something, here in art",
+      "synonyms": [
+        "custom",
+        "tradition",
+        "norm"
+      ],
+      "de": "die Konvention, der Brauch"
+    },
+    "probably": {
+      "lemma": "probably",
+      "pos": "adverb",
+      "definition": "very likely",
+      "synonyms": [
+        "likely",
+        "presumably",
+        "most likely"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "reinforced": {
+      "lemma": "reinforce",
+      "pos": "verb",
+      "definition": "to make something stronger",
+      "synonyms": [
+        "strengthen",
+        "support",
+        "bolster"
+      ],
+      "de": "verstärken"
+    },
+    "sitters": {
+      "lemma": "sitter",
+      "pos": "noun",
+      "definition": "a person who sits to have a portrait painted or photographed",
+      "synonyms": [
+        "subject",
+        "model",
+        "poser"
+      ],
+      "de": "das Modell, die porträtierte Person"
+    },
+    "adopted": {
+      "lemma": "adopt",
+      "pos": "verb",
+      "definition": "to start using a new method or technology",
+      "synonyms": [
+        "take up",
+        "embrace",
+        "introduce"
+      ],
+      "de": "übernehmen, einführen"
+    },
+    "decorum": {
+      "lemma": "decorum",
+      "pos": "noun",
+      "definition": "behavior that is proper and dignified",
+      "synonyms": [
+        "propriety",
+        "dignity",
+        "seemliness"
+      ],
+      "de": "der Anstand, die Schicklichkeit"
+    },
+    "expected": {
+      "lemma": "expected",
+      "pos": "adjective",
+      "definition": "thought likely to happen",
+      "synonyms": [
+        "anticipated",
+        "predicted",
+        "awaited"
+      ],
+      "de": "erwartet"
+    },
+    "portraiture": {
+      "lemma": "portraiture",
+      "pos": "noun",
+      "definition": "the art of making portraits",
+      "synonyms": [
+        "portrait painting",
+        "portrait art"
+      ],
+      "de": "die Porträtkunst"
+    },
+    "camera": {
+      "lemma": "camera",
+      "pos": "noun",
+      "definition": "a device for taking photographs or making films",
+      "synonyms": [
+        "apparatus",
+        "lens"
+      ],
+      "de": "die Kamera"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or create something from a material",
+      "synonyms": [
+        "produce",
+        "create",
+        "fashion"
+      ],
+      "de": "herstellen, machen"
+    },
+    "departure": {
+      "lemma": "departure",
+      "pos": "noun",
+      "definition": "a change from what is usual or expected",
+      "synonyms": [
+        "deviation",
+        "break",
+        "divergence"
+      ],
+      "de": "die Abweichung"
+    },
+    "costly": {
+      "lemma": "costly",
+      "pos": "adjective",
+      "definition": "causing a loss or disadvantage",
+      "synonyms": [
+        "expensive",
+        "damaging",
+        "harmful"
+      ],
+      "de": "kostspielig, nachteilig"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "describes": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "depict",
+        "characterize"
+      ],
+      "de": "beschreiben"
+    },
+    "function": {
+      "lemma": "function",
+      "pos": "noun",
+      "definition": "the purpose or role something has",
+      "synonyms": [
+        "role",
+        "purpose",
+        "job"
+      ],
+      "de": "die Funktion"
+    },
+    "underlined": {
+      "lemma": "underlined",
+      "pos": "adjective",
+      "definition": "with a line drawn under it",
+      "synonyms": [
+        "underscored",
+        "marked",
+        "highlighted"
+      ],
+      "de": "unterstrichen"
+    },
+    "sentence": {
+      "lemma": "sentence",
+      "pos": "noun",
+      "definition": "a group of words that expresses a complete thought",
+      "synonyms": [
+        "statement",
+        "clause",
+        "line"
+      ],
+      "de": "der Satz"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "whole": {
+      "lemma": "whole",
+      "pos": "noun",
+      "definition": "the complete thing; 'as a whole' means considered all together",
+      "synonyms": [
+        "entirety",
+        "totality",
+        "entire thing"
+      ],
+      "de": "das Ganze"
+    },
+    "offers": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to give or provide something",
+      "synonyms": [
+        "provide",
+        "give",
+        "present"
+      ],
+      "de": "anbieten, liefern"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show whether something is true",
+      "synonyms": [
+        "proof",
+        "support",
+        "data"
+      ],
+      "de": "der Beweis, die Belege"
+    },
+    "constraints": {
+      "lemma": "constraint",
+      "pos": "noun",
+      "definition": "something that limits what you can do",
+      "synonyms": [
+        "limitation",
+        "restriction",
+        "limit"
+      ],
+      "de": "die Einschränkung, der Zwang"
+    },
+    "described": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "characterize",
+        "depict"
+      ],
+      "de": "beschreiben"
+    },
+    "previous": {
+      "lemma": "previous",
+      "pos": "adjective",
+      "definition": "coming before in time",
+      "synonyms": [
+        "earlier",
+        "prior",
+        "preceding"
+      ],
+      "de": "vorherig"
+    },
+    "severe": {
+      "lemma": "severe",
+      "pos": "adjective",
+      "definition": "very bad or serious",
+      "synonyms": [
+        "extreme",
+        "harsh",
+        "intense"
+      ],
+      "de": "schwer, heftig"
+    },
+    "appear": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to seem",
+      "synonyms": [
+        "seem",
+        "look",
+        "come across"
+      ],
+      "de": "scheinen, wirken"
+    },
+    "supports": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to give evidence that helps show something is true",
+      "synonyms": [
+        "back up",
+        "confirm",
+        "bolster"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "view": {
+      "lemma": "view",
+      "pos": "noun",
+      "definition": "an opinion or way of thinking about something",
+      "synonyms": [
+        "opinion",
+        "position",
+        "belief",
+        "perspective"
+      ],
+      "de": "die Ansicht, die Auffassung"
+    },
+    "reflected": {
+      "lemma": "reflect",
+      "pos": "verb",
+      "definition": "to throw back light from a surface",
+      "synonyms": [
+        "bounced back",
+        "mirrored",
+        "returned"
+      ],
+      "de": "reflektieren"
+    },
+    "demands": {
+      "lemma": "demand",
+      "pos": "noun",
+      "definition": "something that is needed or required",
+      "synonyms": [
+        "requirement",
+        "need",
+        "pressure"
+      ],
+      "de": "die Anforderung"
+    },
+    "presents": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to show or offer something for others to consider",
+      "synonyms": [
+        "offer",
+        "put forward",
+        "introduce"
+      ],
+      "de": "präsentieren, vorstellen"
+    },
+    "suggesting": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to put forward an idea for consideration",
+      "synonyms": [
+        "proposing",
+        "implying",
+        "indicating"
+      ],
+      "de": "nahelegen, andeuten, vorschlagen"
+    },
+    "explanation": {
+      "lemma": "explanation",
+      "pos": "noun",
+      "definition": "a reason or account that makes something clear",
+      "synonyms": [
+        "account",
+        "reason",
+        "interpretation"
+      ],
+      "de": "die Erklärung"
+    },
+    "offered": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to give or provide (here in the perfect form \"have offered\")",
+      "synonyms": [
+        "provided",
+        "given",
+        "afforded"
+      ],
+      "de": "bieten, liefern"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "verb",
+      "definition": "to explain or be the reason for something (account for)",
+      "synonyms": [
+        "explain",
+        "justify",
+        "clarify"
+      ],
+      "de": "erklären (account for)"
+    },
+    "expressions": {
+      "lemma": "expression",
+      "pos": "noun",
+      "definition": "the look on someone's face that shows a feeling",
+      "synonyms": [
+        "look",
+        "countenance",
+        "air"
+      ],
+      "de": "der Gesichtsausdruck"
+    },
+    "identifies": {
+      "lemma": "identify",
+      "pos": "verb",
+      "definition": "to name or recognize something as a particular thing",
+      "synonyms": [
+        "name",
+        "recognize",
+        "pinpoint"
+      ],
+      "de": "identifizieren, benennen"
+    },
+    "model": {
+      "lemma": "model",
+      "pos": "noun",
+      "definition": "something used as an example to copy",
+      "synonyms": [
+        "example",
+        "template",
+        "pattern"
+      ],
+      "de": "das Vorbild"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "happening near the beginning of a period or development",
+      "synonyms": [
+        "first",
+        "initial",
+        "pioneering"
+      ],
+      "de": "früh"
+    },
+    "photographers": {
+      "lemma": "photographer",
+      "pos": "noun",
+      "definition": "a person who takes photographs, especially as a job",
+      "synonyms": [
+        "camera operator",
+        "photo artist"
+      ],
+      "de": "der Fotograf, die Fotografin"
+    },
+    "deliberately": {
+      "lemma": "deliberately",
+      "pos": "adverb",
+      "definition": "on purpose",
+      "synonyms": [
+        "intentionally",
+        "on purpose",
+        "knowingly"
+      ],
+      "de": "absichtlich, bewusst"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "noun",
+      "definition": "a group of similar things that belong together",
+      "synonyms": [
+        "collection",
+        "group",
+        "kit"
+      ],
+      "de": "der Satz, das Set"
+    },
+    "imitate": {
+      "lemma": "imitate",
+      "pos": "verb",
+      "definition": "to copy someone or something",
+      "synonyms": [
+        "copy",
+        "emulate",
+        "mimic"
+      ],
+      "de": "nachahmen"
+    }
+  }
+}

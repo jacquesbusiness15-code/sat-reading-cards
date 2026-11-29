@@ -1,0 +1,907 @@
+{
+  "id": "q-lapita-stamping",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "The Lapita culture spread from the Bismarck Archipelago, north of New Guinea, as far east as Samoa between about 1350 and 800 BCE."
+    },
+    {
+      "kind": "note",
+      "text": "Lapita potters decorated vessels by dentate stamping: pressing a toothed tool into wet clay to leave rows of tiny dots."
+    },
+    {
+      "kind": "note",
+      "text": "Archaeologist Losa Vainikolo compared pottery fragments from early Lapita sites in the Bismarck Archipelago with fragments from later Lapita sites in Tonga."
+    },
+    {
+      "kind": "note",
+      "text": "On the early fragments, stamped designs covered up to 90 percent of a vessel's outer surface."
+    },
+    {
+      "kind": "note",
+      "text": "On the later Tongan fragments, stamped designs covered less than 20 percent, and many vessels were left plain."
+    },
+    {
+      "kind": "note",
+      "text": "Vainikolo argues that the decline reflects a shift in pottery's role from ceremonial to everyday use."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to contrast the decoration of early and later Lapita pottery and indicate how Vainikolo accounts for the difference. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Lapita potters pressed a toothed tool into wet clay to leave rows of tiny dots, a technique that Vainikolo argues grew less common as pottery shifted from ceremonial to everyday use.",
+    "B": "Vainikolo found that stamped designs covered up to 90 percent of early Lapita vessels from the Bismarck Archipelago but less than 20 percent of later ones from Tonga, where many vessels were plain.",
+    "C": "Whereas stamped designs covered up to 90 percent of early Lapita vessels, they covered less than 20 percent of later ones from Tonga, a decline Vainikolo attributes to pottery's shift from ceremonial to everyday use.",
+    "D": "Between about 1350 and 800 BCE, the Lapita culture spread from the Bismarck Archipelago to Samoa, and Vainikolo links its pottery to both ceremonial and everyday use."
+  },
+  "answer": "C",
+  "explanation": "The goal has two parts: a contrast between early and later decoration, and Vainikolo's explanation of it. Choice C gives both sides of the contrast (\"up to 90 percent\" versus \"less than 20 percent\") and then names her explanation (\"a decline Vainikolo attributes to pottery's shift from ceremonial to everyday use\").",
+  "why": {
+    "A": "Describes the stamping technique and gives her explanation, but it never actually contrasts early and later pottery; \"grew less common\" is only implied, with no comparison of the two groups.",
+    "B": "The strongest trap. It draws the contrast exactly, but it stops there and never says how Vainikolo accounts for the difference.",
+    "D": "Gives the culture's spread and mentions both roles, but it makes no contrast in decoration and blurs her argument, which is about a shift from one role to the other."
+  },
+  "glossary": {
+    "lapita": {
+      "lemma": "Lapita",
+      "pos": "proper noun",
+      "definition": "an ancient Pacific culture known for its decorated pottery (about 1350–800 BCE)",
+      "synonyms": [],
+      "de": "Lapita"
+    },
+    "culture": {
+      "lemma": "culture",
+      "pos": "noun",
+      "definition": "the way of life, customs and beliefs of a group of people",
+      "synonyms": [
+        "civilization",
+        "society",
+        "way of life"
+      ],
+      "de": "die Kultur"
+    },
+    "spread": {
+      "lemma": "spread",
+      "pos": "verb",
+      "definition": "to move into a wider area",
+      "synonyms": [
+        "expanded",
+        "extended",
+        "moved"
+      ],
+      "de": "sich ausbreiten"
+    },
+    "bismarck": {
+      "lemma": "Bismarck",
+      "pos": "proper noun",
+      "definition": "part of the name Bismarck Archipelago, islands north of New Guinea",
+      "synonyms": [],
+      "de": "Bismarck"
+    },
+    "archipelago": {
+      "lemma": "archipelago",
+      "pos": "noun",
+      "definition": "a group of islands",
+      "synonyms": [
+        "island group",
+        "island chain",
+        "islands"
+      ],
+      "de": "der Archipel, die Inselgruppe"
+    },
+    "north": {
+      "lemma": "north",
+      "pos": "adverb",
+      "definition": "in or toward the north",
+      "synonyms": [
+        "northward",
+        "to the north"
+      ],
+      "de": "nördlich, im Norden"
+    },
+    "new": {
+      "lemma": "New",
+      "pos": "proper noun",
+      "definition": "part of the name New Guinea, a large island north of Australia",
+      "synonyms": [],
+      "de": "Neu-"
+    },
+    "guinea": {
+      "lemma": "Guinea",
+      "pos": "proper noun",
+      "definition": "part of the name New Guinea, a large island north of Australia",
+      "synonyms": [],
+      "de": "Guinea (Neuguinea)"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "to a great distance (\"as far east as\")",
+      "synonyms": [
+        "a long way",
+        "distantly"
+      ],
+      "de": "weit"
+    },
+    "east": {
+      "lemma": "east",
+      "pos": "adverb",
+      "definition": "toward the east",
+      "synonyms": [
+        "eastward",
+        "eastwards"
+      ],
+      "de": "nach Osten, östlich"
+    },
+    "samoa": {
+      "lemma": "Samoa",
+      "pos": "proper noun",
+      "definition": "a group of islands in the South Pacific",
+      "synonyms": [],
+      "de": "Samoa"
+    },
+    "bce": {
+      "lemma": "BCE",
+      "pos": "abbreviation",
+      "definition": "before the Common Era; used for years before year 1",
+      "synonyms": [
+        "BC",
+        "before Christ"
+      ],
+      "de": "v. u. Z. (vor unserer Zeitrechnung)"
+    },
+    "potters": {
+      "lemma": "potter",
+      "pos": "noun",
+      "definition": "a person who makes pots and dishes from clay",
+      "synonyms": [
+        "ceramicists",
+        "pot makers",
+        "ceramists"
+      ],
+      "de": "der Töpfer"
+    },
+    "decorated": {
+      "lemma": "decorated",
+      "pos": "adjective",
+      "definition": "made attractive with patterns or images",
+      "synonyms": [
+        "ornamented",
+        "adorned",
+        "embellished"
+      ],
+      "de": "verziert"
+    },
+    "vessels": {
+      "lemma": "vessel",
+      "pos": "noun",
+      "definition": "a container such as a pot, bowl or jar",
+      "synonyms": [
+        "containers",
+        "pots",
+        "receptacles"
+      ],
+      "de": "das Gefäß"
+    },
+    "dentate": {
+      "lemma": "dentate",
+      "pos": "adjective",
+      "definition": "with teeth or toothlike points (\"dentate stamping\" uses a toothed tool)",
+      "synonyms": [
+        "toothed",
+        "notched",
+        "serrated"
+      ],
+      "de": "gezähnt, Zahnstempel-"
+    },
+    "stamping": {
+      "lemma": "stamping",
+      "pos": "noun",
+      "definition": "making a pattern by pressing a tool into a surface",
+      "synonyms": [
+        "impressing",
+        "imprinting",
+        "marking"
+      ],
+      "de": "das Stempeln, die Stempelverzierung"
+    },
+    "pressing": {
+      "lemma": "press",
+      "pos": "verb",
+      "definition": "to push something firmly onto a surface",
+      "synonyms": [
+        "pushing",
+        "impressing",
+        "stamping"
+      ],
+      "de": "drücken"
+    },
+    "toothed": {
+      "lemma": "toothed",
+      "pos": "adjective",
+      "definition": "having a row of small points like teeth",
+      "synonyms": [
+        "notched",
+        "serrated",
+        "jagged"
+      ],
+      "de": "gezähnt"
+    },
+    "tool": {
+      "lemma": "tool",
+      "pos": "noun",
+      "definition": "an object held in the hand to do a job",
+      "synonyms": [
+        "instrument",
+        "implement",
+        "device"
+      ],
+      "de": "das Werkzeug"
+    },
+    "wet": {
+      "lemma": "wet",
+      "pos": "adjective",
+      "definition": "still soft and full of water",
+      "synonyms": [
+        "moist",
+        "damp",
+        "soft"
+      ],
+      "de": "feucht, nass"
+    },
+    "clay": {
+      "lemma": "clay",
+      "pos": "noun",
+      "definition": "soft earth that can be shaped when wet and hardens when dried",
+      "synonyms": [
+        "earth",
+        "mud",
+        "loam"
+      ],
+      "de": "der Ton, der Lehm"
+    },
+    "leave": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to make a mark that stays behind",
+      "synonyms": [
+        "make",
+        "produce",
+        "create"
+      ],
+      "de": "hinterlassen"
+    },
+    "rows": {
+      "lemma": "row",
+      "pos": "noun",
+      "definition": "a line of things next to each other",
+      "synonyms": [
+        "lines",
+        "rows of dots",
+        "series"
+      ],
+      "de": "die Reihe"
+    },
+    "tiny": {
+      "lemma": "tiny",
+      "pos": "adjective",
+      "definition": "very small",
+      "synonyms": [
+        "minute",
+        "minuscule",
+        "miniature"
+      ],
+      "de": "winzig"
+    },
+    "dots": {
+      "lemma": "dot",
+      "pos": "noun",
+      "definition": "a very small round mark",
+      "synonyms": [
+        "points",
+        "specks",
+        "spots"
+      ],
+      "de": "der Punkt, das Pünktchen"
+    },
+    "archaeologist": {
+      "lemma": "archaeologist",
+      "pos": "noun",
+      "definition": "a scientist who studies the human past by digging up and examining remains",
+      "synonyms": [
+        "excavator",
+        "prehistorian",
+        "antiquarian"
+      ],
+      "de": "der Archäologe, die Archäologin"
+    },
+    "losa": {
+      "lemma": "Losa",
+      "pos": "proper noun",
+      "definition": "first name of Losa Vainikolo, an archaeologist in the notes",
+      "synonyms": [],
+      "de": "Losa"
+    },
+    "vainikolo": {
+      "lemma": "Vainikolo",
+      "pos": "proper noun",
+      "definition": "family name of Losa Vainikolo, an archaeologist in the notes",
+      "synonyms": [],
+      "de": "Vainikolo"
+    },
+    "compared": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to look at things to see how they are alike or different",
+      "synonyms": [
+        "contrasted",
+        "set side by side",
+        "weighed"
+      ],
+      "de": "vergleichen"
+    },
+    "pottery": {
+      "lemma": "pottery",
+      "pos": "noun",
+      "definition": "pots, bowls and other objects made of baked clay",
+      "synonyms": [
+        "ceramics",
+        "earthenware",
+        "crockery"
+      ],
+      "de": "die Keramik, die Töpferware"
+    },
+    "fragments": {
+      "lemma": "fragment",
+      "pos": "noun",
+      "definition": "a small broken piece",
+      "synonyms": [
+        "pieces",
+        "shards",
+        "sherds"
+      ],
+      "de": "das Fragment, die Scherbe"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "happening near the beginning of a period or development",
+      "synonyms": [
+        "first",
+        "initial",
+        "pioneering"
+      ],
+      "de": "früh"
+    },
+    "sites": {
+      "lemma": "site",
+      "pos": "noun",
+      "definition": "a place where archaeologists dig, or a place where measurements are taken",
+      "synonyms": [
+        "places",
+        "locations",
+        "spots"
+      ],
+      "de": "die Stelle, die Fundstätte"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adjective",
+      "definition": "coming at a time after something else",
+      "synonyms": [
+        "subsequent",
+        "following",
+        "more recent"
+      ],
+      "de": "später"
+    },
+    "tonga": {
+      "lemma": "Tonga",
+      "pos": "proper noun",
+      "definition": "a group of islands in the South Pacific, south of Samoa",
+      "synonyms": [],
+      "de": "Tonga"
+    },
+    "stamped": {
+      "lemma": "stamped",
+      "pos": "adjective",
+      "definition": "made by pressing a tool into a surface",
+      "synonyms": [
+        "impressed",
+        "imprinted",
+        "pressed"
+      ],
+      "de": "gestempelt, eingedrückt"
+    },
+    "designs": {
+      "lemma": "design",
+      "pos": "noun",
+      "definition": "a pattern or decorative drawing",
+      "synonyms": [
+        "patterns",
+        "motifs",
+        "decorations"
+      ],
+      "de": "das Muster, die Verzierung"
+    },
+    "covered": {
+      "lemma": "cover",
+      "pos": "verb",
+      "definition": "to lie over a surface",
+      "synonyms": [
+        "coated",
+        "spread over",
+        "overlaid"
+      ],
+      "de": "bedecken"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "definition": "parts out of every hundred",
+      "synonyms": [
+        "per cent",
+        "percentage"
+      ],
+      "de": "das Prozent"
+    },
+    "vessel": {
+      "lemma": "vessel",
+      "pos": "noun",
+      "definition": "a container such as a pot, bowl or jar",
+      "synonyms": [
+        "container",
+        "pot",
+        "receptacle"
+      ],
+      "de": "das Gefäß"
+    },
+    "outer": {
+      "lemma": "outer",
+      "pos": "adjective",
+      "definition": "farther from the center",
+      "synonyms": [
+        "external",
+        "exterior",
+        "outlying"
+      ],
+      "de": "äußer"
+    },
+    "surface": {
+      "lemma": "surface",
+      "pos": "noun",
+      "definition": "the outside or top layer of something",
+      "synonyms": [
+        "exterior",
+        "face",
+        "outside"
+      ],
+      "de": "die Oberfläche"
+    },
+    "tongan": {
+      "lemma": "Tongan",
+      "pos": "adjective",
+      "definition": "from Tonga",
+      "synonyms": [
+        "of Tonga"
+      ],
+      "de": "tongaisch"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to let something stay as it is (\"left plain\")",
+      "synonyms": [
+        "kept",
+        "allowed to remain"
+      ],
+      "de": "lassen"
+    },
+    "plain": {
+      "lemma": "plain",
+      "pos": "adjective",
+      "definition": "simple, without decoration",
+      "synonyms": [
+        "simple",
+        "unadorned",
+        "straightforward"
+      ],
+      "de": "schlicht, einfach"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "decline": {
+      "lemma": "decline",
+      "pos": "noun",
+      "definition": "a decrease in amount or quality",
+      "synonyms": [
+        "decrease",
+        "drop",
+        "fall"
+      ],
+      "de": "der Rückgang"
+    },
+    "reflects": {
+      "lemma": "reflect",
+      "pos": "verb",
+      "definition": "to be a result or sign of something",
+      "synonyms": [
+        "indicate",
+        "show",
+        "express"
+      ],
+      "de": "widerspiegeln"
+    },
+    "shift": {
+      "lemma": "shift",
+      "pos": "noun",
+      "definition": "a change in position or direction",
+      "synonyms": [
+        "change",
+        "move",
+        "switch"
+      ],
+      "de": "die Verschiebung, der Wechsel"
+    },
+    "role": {
+      "lemma": "role",
+      "pos": "noun",
+      "definition": "the function or part something plays",
+      "synonyms": [
+        "function",
+        "part",
+        "contribution"
+      ],
+      "de": "die Rolle"
+    },
+    "ceremonial": {
+      "lemma": "ceremonial",
+      "pos": "adjective",
+      "definition": "used in ceremonies or rituals",
+      "synonyms": [
+        "ritual",
+        "formal",
+        "ceremonious"
+      ],
+      "de": "zeremoniell, rituell"
+    },
+    "everyday": {
+      "lemma": "everyday",
+      "pos": "adjective",
+      "definition": "ordinary and daily",
+      "synonyms": [
+        "daily",
+        "ordinary",
+        "routine"
+      ],
+      "de": "alltäglich, Alltags-"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "noun",
+      "definition": "the purpose for which something is used",
+      "synonyms": [
+        "purpose",
+        "function",
+        "service"
+      ],
+      "de": "der Gebrauch, die Verwendung"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "written down",
+        "made",
+        "jotted down"
+      ],
+      "de": "(Notizen) machen, anfertigen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "short pieces of writing that help you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "contrast": {
+      "lemma": "contrast",
+      "pos": "verb",
+      "definition": "to show how two things are different",
+      "synonyms": [
+        "compare",
+        "distinguish",
+        "set against"
+      ],
+      "de": "gegenüberstellen, kontrastieren"
+    },
+    "decoration": {
+      "lemma": "decoration",
+      "pos": "noun",
+      "definition": "patterns or designs that make something look attractive",
+      "synonyms": [
+        "ornament",
+        "adornment",
+        "embellishment"
+      ],
+      "de": "die Verzierung, die Dekoration"
+    },
+    "indicate": {
+      "lemma": "indicate",
+      "pos": "verb",
+      "definition": "to show or point out",
+      "synonyms": [
+        "show",
+        "suggest",
+        "signal",
+        "reveal"
+      ],
+      "de": "zeigen, hinweisen auf"
+    },
+    "accounts": {
+      "lemma": "account",
+      "pos": "verb",
+      "definition": "to give an explanation (in \"account for\")",
+      "synonyms": [
+        "explains",
+        "justifies"
+      ],
+      "de": "erklären (\"account for\")"
+    },
+    "difference": {
+      "lemma": "difference",
+      "pos": "noun",
+      "definition": "the way in which two things are not the same",
+      "synonyms": [
+        "gap",
+        "disparity",
+        "contrast"
+      ],
+      "de": "der Unterschied"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "pressed": {
+      "lemma": "press",
+      "pos": "verb",
+      "definition": "to push something firmly onto a surface",
+      "synonyms": [
+        "stamp",
+        "squeeze",
+        "clamp"
+      ],
+      "de": "pressen, drücken"
+    },
+    "technique": {
+      "lemma": "technique",
+      "pos": "noun",
+      "definition": "a particular way of doing something skillfully",
+      "synonyms": [
+        "method",
+        "approach",
+        "procedure"
+      ],
+      "de": "die Technik"
+    },
+    "grew": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to become gradually (\"grew less common\")",
+      "synonyms": [
+        "became",
+        "turned",
+        "got"
+      ],
+      "de": "werden"
+    },
+    "common": {
+      "lemma": "common",
+      "pos": "adjective",
+      "definition": "widely shared or used",
+      "synonyms": [
+        "widespread",
+        "usual",
+        "popular"
+      ],
+      "de": "verbreitet, üblich"
+    },
+    "shifted": {
+      "lemma": "shift",
+      "pos": "verb",
+      "definition": "to change from one position or direction to another",
+      "synonyms": [
+        "change",
+        "move",
+        "switch"
+      ],
+      "de": "sich verschieben, sich wandeln"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discovered",
+        "learned",
+        "determined"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used to avoid repeating a noun (\"later ones\" = later vessels)",
+      "synonyms": [
+        "those",
+        "examples"
+      ],
+      "de": "welche, solche"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand (shows a contrast)",
+      "synonyms": [
+        "while",
+        "although",
+        "but"
+      ],
+      "de": "während, wohingegen"
+    },
+    "attributes": {
+      "lemma": "attribute",
+      "pos": "verb",
+      "definition": "to say that something is caused by a particular thing (attribute X to Y)",
+      "synonyms": [
+        "ascribe",
+        "credit",
+        "assign"
+      ],
+      "de": "zuschreiben"
+    },
+    "links": {
+      "lemma": "link",
+      "pos": "verb",
+      "definition": "to connect one thing with another",
+      "synonyms": [
+        "connects",
+        "associates",
+        "ties"
+      ],
+      "de": "verbinden, in Verbindung bringen"
+    }
+  }
+}

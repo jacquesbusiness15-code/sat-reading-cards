@@ -1,0 +1,991 @@
+{
+  "id": "q-capsule-healing",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "blocks": [
+    {
+      "text": "Self-healing polymers, plastics that repair their own cracks, could extend the life of products from phone casings to aircraft panels. Most designs embed tiny capsules of a liquid healing agent; when a crack forms, the capsules in its path burst and the agent fills the gap and hardens. Chemist Rosa Albrecht grants that such materials perform impressively in laboratory tests, often recovering more than 90 percent of their original strength after a break. But each capsule can release its agent only once, she notes, so a region that cracks a second time cannot heal again, and most published tests report results only for a first break. For materials meant to endure years of repeated stress, Albrecht argues, those tests may therefore give an overly optimistic picture of durability."
+    }
+  ],
+  "question": "Which choice best states the main idea of the text?",
+  "choices": {
+    "A": "Capsule-based self-healing polymers recover most of their strength after a break, which makes them well suited to demanding uses such as aircraft panels.",
+    "B": "According to Albrecht, capsule-based self-healing polymers should be replaced by materials that can repair the same crack many times.",
+    "C": "Albrecht contends that common tests of capsule-based self-healing polymers may overstate how well the materials hold up under repeated damage.",
+    "D": "Laboratory tests of self-healing polymers are unreliable because they are conducted under conditions that differ greatly from real use."
+  },
+  "answer": "C",
+  "explanation": "The text concedes the strong lab results (\"grants that…\") and then turns: capsules work only once, and tests usually stop after the first break, so for long use they \"may… give an overly optimistic picture\". C keeps both the specific target (tests of capsule designs) and the hedge.",
+  "why": {
+    "A": "Takes the concession for the main idea. The 90 percent figure is what Albrecht grants before her criticism, and she doubts their long-term durability.",
+    "B": "Goes beyond the text. Albrecht questions how the materials are tested; she does not call for replacing them.",
+    "D": "Overgeneralizes. Her point concerns one gap, testing only a first break, not the general reliability or conditions of laboratory tests."
+  },
+  "glossary": {
+    "life": {
+      "lemma": "life",
+      "pos": "noun",
+      "definition": "the length of time something lasts or works",
+      "synonyms": [
+        "lifespan",
+        "lifetime",
+        "service life"
+      ],
+      "de": "die Lebensdauer"
+    },
+    "panels": {
+      "lemma": "panel",
+      "pos": "noun",
+      "definition": "a flat, usually rectangular piece of material forming part of a surface",
+      "synonyms": [
+        "plate",
+        "sheet",
+        "plaque"
+      ],
+      "de": "die Platte, das Paneel"
+    },
+    "designs": {
+      "lemma": "design",
+      "pos": "noun",
+      "definition": "a particular plan for how something is made",
+      "synonyms": [
+        "plan",
+        "model",
+        "version"
+      ],
+      "de": "die Bauart, das Konzept"
+    },
+    "tiny": {
+      "lemma": "tiny",
+      "pos": "adjective",
+      "definition": "very small",
+      "synonyms": [
+        "minute",
+        "minuscule",
+        "miniature"
+      ],
+      "de": "winzig"
+    },
+    "liquid": {
+      "lemma": "liquid",
+      "pos": "adjective",
+      "definition": "flowing freely like water",
+      "synonyms": [
+        "fluid",
+        "molten",
+        "runny"
+      ],
+      "de": "flüssig"
+    },
+    "healing": {
+      "lemma": "healing",
+      "pos": "adjective",
+      "definition": "able to cure or make healthy",
+      "synonyms": [
+        "curative",
+        "therapeutic",
+        "medicinal"
+      ],
+      "de": "heilend, Heil-"
+    },
+    "forms": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come into being; to appear",
+      "synonyms": [
+        "appear",
+        "develop",
+        "arise"
+      ],
+      "de": "entstehen, sich bilden"
+    },
+    "path": {
+      "lemma": "path",
+      "pos": "noun",
+      "definition": "the route along which something moves",
+      "synonyms": [
+        "route",
+        "course",
+        "track"
+      ],
+      "de": "der Weg, die Bahn"
+    },
+    "fills": {
+      "lemma": "fill",
+      "pos": "verb",
+      "definition": "to put something into an empty space ('fill in' = complete)",
+      "synonyms": [
+        "complete",
+        "supply",
+        "furnish"
+      ],
+      "de": "ausfüllen, ergänzen"
+    },
+    "gap": {
+      "lemma": "gap",
+      "pos": "noun",
+      "definition": "an empty space or opening in something",
+      "synonyms": [
+        "opening",
+        "split",
+        "space"
+      ],
+      "de": "die Lücke, der Spalt"
+    },
+    "chemist": {
+      "lemma": "chemist",
+      "pos": "noun",
+      "definition": "a scientist who studies substances and how they react",
+      "synonyms": [
+        "chemical scientist",
+        "scientist"
+      ],
+      "de": "der Chemiker, die Chemikerin"
+    },
+    "rosa": {
+      "lemma": "Rosa",
+      "pos": "proper noun",
+      "definition": "first name of Rosa Albrecht, a chemist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Chemikerin"
+    },
+    "materials": {
+      "lemma": "material",
+      "pos": "noun",
+      "definition": "the substance something is made from",
+      "synonyms": [
+        "substances",
+        "stuff",
+        "components"
+      ],
+      "de": "das Material, der Baustoff"
+    },
+    "laboratory": {
+      "lemma": "laboratory",
+      "pos": "noun",
+      "definition": "a room or building for scientific experiments",
+      "synonyms": [
+        "lab",
+        "research facility"
+      ],
+      "de": "das Labor"
+    },
+    "tests": {
+      "lemma": "test",
+      "pos": "noun",
+      "definition": "a trial to find out how well something works",
+      "synonyms": [
+        "trial",
+        "experiment",
+        "assessment"
+      ],
+      "de": "der Test, die Prüfung"
+    },
+    "recovering": {
+      "lemma": "recover",
+      "pos": "verb",
+      "definition": "to get back something that was lost",
+      "synonyms": [
+        "regain",
+        "get back",
+        "restore"
+      ],
+      "de": "zurückgewinnen"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "definition": "parts out of every hundred",
+      "synonyms": [
+        "per cent",
+        "percentage"
+      ],
+      "de": "das Prozent"
+    },
+    "original": {
+      "lemma": "original",
+      "pos": "adjective",
+      "definition": "existing at first, before any change",
+      "synonyms": [
+        "initial",
+        "first",
+        "earlier"
+      ],
+      "de": "ursprünglich"
+    },
+    "strength": {
+      "lemma": "strength",
+      "pos": "noun",
+      "definition": "how powerful something is",
+      "synonyms": [
+        "power",
+        "force",
+        "intensity"
+      ],
+      "de": "die Stärke"
+    },
+    "break": {
+      "lemma": "break",
+      "pos": "noun",
+      "definition": "a place where something has cracked or split",
+      "synonyms": [
+        "fracture",
+        "crack",
+        "rupture"
+      ],
+      "de": "der Bruch"
+    },
+    "release": {
+      "lemma": "release",
+      "pos": "verb",
+      "definition": "to let a substance flow out",
+      "synonyms": [
+        "discharge",
+        "emit",
+        "let out"
+      ],
+      "de": "freisetzen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to mention or point out",
+      "synonyms": [
+        "observe",
+        "remark",
+        "point out"
+      ],
+      "de": "bemerken, feststellen"
+    },
+    "region": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "a part or area of something",
+      "synonyms": [
+        "area",
+        "zone",
+        "section"
+      ],
+      "de": "der Bereich"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "an occasion when something happens (\"a second time\")",
+      "synonyms": [
+        "occasion",
+        "instance",
+        "round"
+      ],
+      "de": "das Mal"
+    },
+    "published": {
+      "lemma": "publish",
+      "pos": "verb",
+      "definition": "to print and distribute a text for the public",
+      "synonyms": [
+        "print",
+        "issue",
+        "release"
+      ],
+      "de": "veröffentlichen"
+    },
+    "report": {
+      "lemma": "report",
+      "pos": "verb",
+      "definition": "to give an account of results",
+      "synonyms": [
+        "present",
+        "state",
+        "document"
+      ],
+      "de": "berichten, angeben"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "what is found at the end of an experiment or study",
+      "synonyms": [
+        "findings",
+        "outcomes",
+        "data"
+      ],
+      "de": "das Ergebnis"
+    },
+    "meant": {
+      "lemma": "mean",
+      "pos": "verb",
+      "definition": "to intend something to have a certain purpose",
+      "synonyms": [
+        "intend",
+        "design",
+        "aim"
+      ],
+      "de": "beabsichtigen, bestimmen"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "twelvemonth"
+      ],
+      "de": "das Jahr"
+    },
+    "repeated": {
+      "lemma": "repeated",
+      "pos": "adjective",
+      "definition": "done or said many times",
+      "synonyms": [
+        "frequent",
+        "recurring",
+        "constant"
+      ],
+      "de": "wiederholt"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "therefore": {
+      "lemma": "therefore",
+      "pos": "adverb",
+      "definition": "for that reason; as a result of this",
+      "synonyms": [
+        "so",
+        "thus",
+        "consequently"
+      ],
+      "de": "daher, deshalb, folglich"
+    },
+    "give": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to present or show",
+      "synonyms": [
+        "present",
+        "provide",
+        "offer"
+      ],
+      "de": "geben, vermitteln"
+    },
+    "picture": {
+      "lemma": "picture",
+      "pos": "noun",
+      "definition": "an idea of what something is like",
+      "synonyms": [
+        "image",
+        "idea",
+        "conception"
+      ],
+      "de": "das Bild, die Vorstellung"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to express something clearly in words",
+      "synonyms": [
+        "express",
+        "declare",
+        "say"
+      ],
+      "de": "darlegen, angeben"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or point being expressed",
+      "synonyms": [
+        "point",
+        "concept",
+        "message"
+      ],
+      "de": "die Idee, der Gedanke"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "recover": {
+      "lemma": "recover",
+      "pos": "verb",
+      "definition": "to get back something that was lost",
+      "synonyms": [
+        "regain",
+        "get back",
+        "restore"
+      ],
+      "de": "zurückgewinnen"
+    },
+    "makes": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause someone to be or feel something",
+      "synonyms": [
+        "causes",
+        "renders",
+        "leaves"
+      ],
+      "de": "machen, bewirken"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "to a high degree; very (\"well suited\")",
+      "synonyms": [
+        "very",
+        "highly",
+        "thoroughly"
+      ],
+      "de": "gut, bestens"
+    },
+    "suited": {
+      "lemma": "suited",
+      "pos": "adjective",
+      "definition": "right or fitting for a particular purpose",
+      "synonyms": [
+        "fit",
+        "appropriate",
+        "adapted"
+      ],
+      "de": "geeignet, passend"
+    },
+    "demanding": {
+      "lemma": "demanding",
+      "pos": "adjective",
+      "definition": "needing much skill or effort",
+      "synonyms": [
+        "difficult",
+        "challenging",
+        "exacting"
+      ],
+      "de": "anspruchsvoll"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "noun",
+      "definition": "a purpose for which something is used",
+      "synonyms": [
+        "application",
+        "purpose",
+        "function"
+      ],
+      "de": "die Anwendung, der Einsatz"
+    },
+    "replaced": {
+      "lemma": "replace",
+      "pos": "verb",
+      "definition": "to take the place of something",
+      "synonyms": [
+        "succeed",
+        "supersede",
+        "substitute for"
+      ],
+      "de": "ersetzen"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "an occasion when something happens",
+      "synonyms": [
+        "occasion",
+        "instance",
+        "moment"
+      ],
+      "de": "das Mal, die Gelegenheit"
+    },
+    "contends": {
+      "lemma": "contend",
+      "pos": "verb",
+      "definition": "to argue that something is true",
+      "synonyms": [
+        "argue",
+        "maintain",
+        "claim"
+      ],
+      "de": "behaupten, die Ansicht vertreten"
+    },
+    "common": {
+      "lemma": "common",
+      "pos": "adjective",
+      "definition": "usual; often used",
+      "synonyms": [
+        "usual",
+        "standard",
+        "widespread"
+      ],
+      "de": "üblich, gängig"
+    },
+    "overstate": {
+      "lemma": "overstate",
+      "pos": "verb",
+      "definition": "to make something seem larger or more important than it is",
+      "synonyms": [
+        "exaggerate",
+        "inflate",
+        "overplay"
+      ],
+      "de": "übertreiben, überbewerten"
+    },
+    "hold": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to stay strong (\"hold up\" = remain in good condition)",
+      "synonyms": [
+        "endure",
+        "last",
+        "survive"
+      ],
+      "de": "halten, standhalten"
+    },
+    "damage": {
+      "lemma": "damage",
+      "pos": "noun",
+      "definition": "physical harm that makes something less healthy or whole",
+      "synonyms": [
+        "harm",
+        "injury",
+        "destruction"
+      ],
+      "de": "der Schaden, die Schädigung"
+    },
+    "unreliable": {
+      "lemma": "unreliable",
+      "pos": "adjective",
+      "definition": "not able to be trusted to give correct results",
+      "synonyms": [
+        "undependable",
+        "untrustworthy",
+        "questionable"
+      ],
+      "de": "unzuverlässig"
+    },
+    "conducted": {
+      "lemma": "conduct",
+      "pos": "verb",
+      "definition": "to carry out an activity such as research",
+      "synonyms": [
+        "carry out",
+        "perform",
+        "undertake"
+      ],
+      "de": "durchführen"
+    },
+    "conditions": {
+      "lemma": "condition",
+      "pos": "noun",
+      "definition": "a situation or circumstance that affects how something happens",
+      "synonyms": [
+        "circumstances",
+        "situations",
+        "settings"
+      ],
+      "de": "die Bedingung"
+    },
+    "differ": {
+      "lemma": "differ",
+      "pos": "verb",
+      "definition": "to be not the same",
+      "synonyms": [
+        "vary",
+        "diverge",
+        "contrast"
+      ],
+      "de": "sich unterscheiden"
+    },
+    "greatly": {
+      "lemma": "greatly",
+      "pos": "adverb",
+      "definition": "very much",
+      "synonyms": [
+        "considerably",
+        "hugely",
+        "substantially"
+      ],
+      "de": "stark, erheblich"
+    },
+    "real": {
+      "lemma": "real",
+      "pos": "adjective",
+      "definition": "actually existing, not imagined",
+      "synonyms": [
+        "actual",
+        "genuine",
+        "true"
+      ],
+      "de": "wirklich, tatsächlich"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "noun",
+      "definition": "the act of using something",
+      "synonyms": [
+        "employment",
+        "application",
+        "circulation"
+      ],
+      "de": "der Gebrauch, die Verwendung"
+    },
+    "self-healing": {
+      "lemma": "self-healing",
+      "pos": "adjective",
+      "definition": "able to repair itself without outside help",
+      "synonyms": [
+        "self-repairing",
+        "self-mending"
+      ],
+      "de": "selbstheilend"
+    },
+    "polymers": {
+      "lemma": "polymer",
+      "pos": "noun",
+      "definition": "a substance made of very long chains of repeated molecules, such as plastic",
+      "synonyms": [
+        "plastic",
+        "macromolecule",
+        "resin"
+      ],
+      "de": "das Polymer"
+    },
+    "plastics": {
+      "lemma": "plastic",
+      "pos": "noun",
+      "definition": "a light, artificial material that can be shaped",
+      "synonyms": [
+        "synthetic",
+        "polymer",
+        "resin"
+      ],
+      "de": "der Kunststoff"
+    },
+    "repair": {
+      "lemma": "repair",
+      "pos": "verb",
+      "definition": "to fix something that is broken",
+      "synonyms": [
+        "fix",
+        "mend",
+        "restore"
+      ],
+      "de": "reparieren"
+    },
+    "cracks": {
+      "lemma": "crack",
+      "pos": "noun",
+      "definition": "a thin line where something has broken",
+      "synonyms": [
+        "fracture",
+        "split",
+        "fissure"
+      ],
+      "de": "der Riss"
+    },
+    "extend": {
+      "lemma": "extend",
+      "pos": "verb",
+      "definition": "to make something last longer",
+      "synonyms": [
+        "lengthen",
+        "prolong",
+        "stretch"
+      ],
+      "de": "verlängern"
+    },
+    "products": {
+      "lemma": "product",
+      "pos": "noun",
+      "definition": "something that is made to be sold",
+      "synonyms": [
+        "item",
+        "goods",
+        "article"
+      ],
+      "de": "das Produkt"
+    },
+    "phone": {
+      "lemma": "phone",
+      "pos": "noun",
+      "definition": "a telephone, especially a mobile one",
+      "synonyms": [
+        "telephone",
+        "mobile",
+        "cell phone"
+      ],
+      "de": "das Telefon, das Handy"
+    },
+    "casings": {
+      "lemma": "casing",
+      "pos": "noun",
+      "definition": "an outer cover that protects something",
+      "synonyms": [
+        "cover",
+        "shell",
+        "case"
+      ],
+      "de": "das Gehäuse"
+    },
+    "aircraft": {
+      "lemma": "aircraft",
+      "pos": "noun",
+      "definition": "a vehicle that flies, such as a plane",
+      "synonyms": [
+        "airplane",
+        "plane",
+        "jet"
+      ],
+      "de": "das Flugzeug"
+    },
+    "embed": {
+      "lemma": "embed",
+      "pos": "verb",
+      "definition": "to fix something firmly inside a material",
+      "synonyms": [
+        "implant",
+        "insert",
+        "set"
+      ],
+      "de": "einbetten"
+    },
+    "capsules": {
+      "lemma": "capsule",
+      "pos": "noun",
+      "definition": "a tiny closed container holding a substance",
+      "synonyms": [
+        "pod",
+        "shell",
+        "container"
+      ],
+      "de": "die Kapsel"
+    },
+    "agent": {
+      "lemma": "agent",
+      "pos": "noun",
+      "definition": "a substance that causes a particular effect",
+      "synonyms": [
+        "substance",
+        "chemical",
+        "compound"
+      ],
+      "de": "das Mittel, der Wirkstoff"
+    },
+    "crack": {
+      "lemma": "crack",
+      "pos": "noun",
+      "definition": "a thin line where something has broken",
+      "synonyms": [
+        "fracture",
+        "split",
+        "fissure"
+      ],
+      "de": "der Riss"
+    },
+    "burst": {
+      "lemma": "burst",
+      "pos": "verb",
+      "definition": "to break open suddenly",
+      "synonyms": [
+        "break open",
+        "rupture",
+        "split"
+      ],
+      "de": "platzen"
+    },
+    "hardens": {
+      "lemma": "harden",
+      "pos": "verb",
+      "definition": "to become hard or solid",
+      "synonyms": [
+        "set",
+        "solidify",
+        "stiffen"
+      ],
+      "de": "aushärten"
+    },
+    "albrecht": {
+      "lemma": "Albrecht",
+      "pos": "proper noun",
+      "definition": "surname of Rosa Albrecht, a chemist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Chemikerin"
+    },
+    "grants": {
+      "lemma": "grant",
+      "pos": "verb",
+      "definition": "to admit that something is true",
+      "synonyms": [
+        "concede",
+        "admit",
+        "acknowledge"
+      ],
+      "de": "einräumen, zugestehen"
+    },
+    "perform": {
+      "lemma": "perform",
+      "pos": "verb",
+      "definition": "to work or function in a certain way",
+      "synonyms": [
+        "function",
+        "work",
+        "do"
+      ],
+      "de": "abschneiden, funktionieren"
+    },
+    "impressively": {
+      "lemma": "impressively",
+      "pos": "adverb",
+      "definition": "in a way that causes admiration",
+      "synonyms": [
+        "remarkably",
+        "strikingly",
+        "admirably"
+      ],
+      "de": "beeindruckend"
+    },
+    "capsule": {
+      "lemma": "capsule",
+      "pos": "noun",
+      "definition": "a tiny closed container holding a substance",
+      "synonyms": [
+        "pod",
+        "shell",
+        "container"
+      ],
+      "de": "die Kapsel"
+    },
+    "heal": {
+      "lemma": "heal",
+      "pos": "verb",
+      "definition": "to become whole or sound again",
+      "synonyms": [
+        "mend",
+        "repair",
+        "recover"
+      ],
+      "de": "heilen"
+    },
+    "endure": {
+      "lemma": "endure",
+      "pos": "verb",
+      "definition": "to suffer something hard and keep working",
+      "synonyms": [
+        "withstand",
+        "bear",
+        "survive"
+      ],
+      "de": "aushalten, überstehen"
+    },
+    "stress": {
+      "lemma": "stress",
+      "pos": "noun",
+      "definition": "physical force or pressure that strains a material",
+      "synonyms": [
+        "strain",
+        "pressure",
+        "load"
+      ],
+      "de": "die Belastung"
+    },
+    "overly": {
+      "lemma": "overly",
+      "pos": "adverb",
+      "definition": "too; more than is right",
+      "synonyms": [
+        "too",
+        "excessively",
+        "unduly"
+      ],
+      "de": "übermäßig, allzu"
+    },
+    "optimistic": {
+      "lemma": "optimistic",
+      "pos": "adjective",
+      "definition": "more hopeful or positive than may be justified",
+      "synonyms": [
+        "hopeful",
+        "rosy",
+        "positive"
+      ],
+      "de": "optimistisch"
+    },
+    "durability": {
+      "lemma": "durability",
+      "pos": "noun",
+      "definition": "the ability to last a long time without breaking",
+      "synonyms": [
+        "toughness",
+        "endurance",
+        "sturdiness"
+      ],
+      "de": "die Haltbarkeit"
+    },
+    "capsule-based": {
+      "lemma": "capsule-based",
+      "pos": "adjective",
+      "definition": "working by means of tiny capsules",
+      "synonyms": [
+        "capsule-type",
+        "encapsulated"
+      ],
+      "de": "kapselbasiert"
+    },
+    "according": {
+      "lemma": "according",
+      "pos": "adverb",
+      "definition": "as stated by (\"according to\")",
+      "synonyms": [
+        "as stated by",
+        "in the view of",
+        "per"
+      ],
+      "de": "laut, gemäß"
+    }
+  }
+}

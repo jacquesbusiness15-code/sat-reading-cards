@@ -1,0 +1,541 @@
+{
+  "id": "q-hemisphere-language",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Because the brain's left hemisphere controls language in most right-handed adults, researchers long expected that children who lose much of that hemisphere early in life would be left with lasting, severe language deficits. Follow-up studies of children who underwent such surgery before the age of five have not borne this expectation out. ______ most of these children developed language skills within the normal range, with regions of the right hemisphere taking over functions usually handled by the left, according to a 2022 review by neurologist Amara Castellanos."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Nevertheless,",
+    "B": "Likewise,",
+    "C": "Instead,",
+    "D": "Furthermore,"
+  },
+  "answer": "C",
+  "explanation": "The sentence before the blank says the expectation of severe deficits was \"not borne out.\" The blank sentence says what happened in place of the expected outcome: normal language, with the right hemisphere taking over. \"Instead\" introduces an alternative that replaces something just ruled out.",
+  "why": {
+    "A": "The strongest trap. There is a contrast between the old expectation and the children's normal language, but \"have not borne this expectation out\" already made that turn. \"Nevertheless\" would set the children's success against the failure of the expectation, when the success is exactly why the expectation failed.",
+    "B": "\"Likewise\" signals a similar point. Normal language development is not similar to the expected deficits; it is what happened in their place.",
+    "D": "\"Furthermore\" adds a separate point in the same direction. The blank sentence is not an extra point; it explains what the studies found instead of the expected result."
+  },
+  "glossary": {
+    "brain": {
+      "lemma": "brain",
+      "pos": "noun",
+      "definition": "the organ inside the head that controls thought and the body",
+      "synonyms": [
+        "mind",
+        "cerebrum"
+      ],
+      "de": "das Gehirn"
+    },
+    "left": {
+      "lemma": "left",
+      "pos": "adjective",
+      "definition": "on the side of the body where the heart usually is",
+      "synonyms": [
+        "left-hand",
+        "port",
+        "sinister"
+      ],
+      "de": "links, linke"
+    },
+    "hemisphere": {
+      "lemma": "hemisphere",
+      "pos": "noun",
+      "definition": "one of the two halves of the brain, left or right",
+      "synonyms": [
+        "half",
+        "side",
+        "cerebral half"
+      ],
+      "de": "die Hirnhälfte, die Hemisphäre"
+    },
+    "language": {
+      "lemma": "language",
+      "pos": "noun",
+      "definition": "a system of words and grammar used by a group of people to communicate",
+      "synonyms": [
+        "tongue",
+        "speech",
+        "idiom"
+      ],
+      "de": "die Sprache"
+    },
+    "adults": {
+      "lemma": "adult",
+      "pos": "noun",
+      "definition": "a fully grown person",
+      "synonyms": [
+        "grown-up",
+        "mature person"
+      ],
+      "de": "der/die Erwachsene"
+    },
+    "researchers": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies something carefully to find out new facts",
+      "synonyms": [
+        "scientist",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Forscher, die Forscherin"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "for ages",
+        "for a long time",
+        "for years"
+      ],
+      "de": "seit Langem, lange"
+    },
+    "expected": {
+      "lemma": "expect",
+      "pos": "verb",
+      "definition": "to think that something will happen",
+      "synonyms": [
+        "predict",
+        "anticipate",
+        "assume"
+      ],
+      "de": "erwarten"
+    },
+    "children": {
+      "lemma": "child",
+      "pos": "noun",
+      "definition": "a young human being below the age of full development",
+      "synonyms": [
+        "kid",
+        "youngster",
+        "minor"
+      ],
+      "de": "das Kind"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "happening near the beginning of a period or development",
+      "synonyms": [
+        "first",
+        "initial",
+        "pioneering"
+      ],
+      "de": "früh"
+    },
+    "life": {
+      "lemma": "life",
+      "pos": "noun",
+      "definition": "the period between a person's birth and death",
+      "synonyms": [
+        "lifetime",
+        "existence",
+        "lifespan"
+      ],
+      "de": "das Leben"
+    },
+    "severe": {
+      "lemma": "severe",
+      "pos": "adjective",
+      "definition": "very bad or serious",
+      "synonyms": [
+        "harsh",
+        "extreme",
+        "intense"
+      ],
+      "de": "streng, hart"
+    },
+    "studies": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a piece of research",
+      "synonyms": [
+        "research",
+        "investigation",
+        "inquiry"
+      ],
+      "de": "die Studie"
+    },
+    "age": {
+      "lemma": "age",
+      "pos": "noun",
+      "definition": "how old someone is",
+      "synonyms": [
+        "years"
+      ],
+      "de": "das Alter"
+    },
+    "developed": {
+      "lemma": "develop",
+      "pos": "verb",
+      "definition": "to gain a skill or ability gradually",
+      "synonyms": [
+        "acquire",
+        "build",
+        "attain"
+      ],
+      "de": "entwickeln"
+    },
+    "skills": {
+      "lemma": "skill",
+      "pos": "noun",
+      "definition": "the ability to do something well",
+      "synonyms": [
+        "ability",
+        "know-how",
+        "expertise"
+      ],
+      "de": "die Fähigkeit, die Fertigkeit"
+    },
+    "normal": {
+      "lemma": "normal",
+      "pos": "adjective",
+      "definition": "usual or ordinary",
+      "synonyms": [
+        "usual",
+        "typical",
+        "ordinary"
+      ],
+      "de": "normal"
+    },
+    "range": {
+      "lemma": "range",
+      "pos": "noun",
+      "definition": "the limits between which something varies",
+      "synonyms": [
+        "span",
+        "band",
+        "bracket"
+      ],
+      "de": "der Bereich"
+    },
+    "regions": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "a part of the body or brain",
+      "synonyms": [
+        "area",
+        "zone",
+        "part"
+      ],
+      "de": "die Region, der Bereich"
+    },
+    "right": {
+      "lemma": "right",
+      "pos": "adjective",
+      "definition": "on the side of the body opposite the left",
+      "synonyms": [
+        "right-hand",
+        "starboard",
+        "dexter"
+      ],
+      "de": "rechts, rechte"
+    },
+    "taking": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "\"take over\": to begin doing a job that someone else did before",
+      "synonyms": [
+        "assume",
+        "adopt",
+        "inherit"
+      ],
+      "de": "übernehmen (take over)"
+    },
+    "usually": {
+      "lemma": "usually",
+      "pos": "adverb",
+      "definition": "in most cases",
+      "synonyms": [
+        "normally",
+        "generally",
+        "typically"
+      ],
+      "de": "gewöhnlich, meistens"
+    },
+    "review": {
+      "lemma": "review",
+      "pos": "noun",
+      "definition": "an article that sums up and judges the research on a topic",
+      "synonyms": [
+        "survey",
+        "overview",
+        "summary"
+      ],
+      "de": "die Übersichtsarbeit, der Review"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "nevertheless": {
+      "lemma": "nevertheless",
+      "pos": "adverb",
+      "definition": "in spite of that",
+      "synonyms": [
+        "nonetheless",
+        "even so",
+        "still"
+      ],
+      "de": "dennoch, trotzdem"
+    },
+    "likewise": {
+      "lemma": "likewise",
+      "pos": "adverb",
+      "definition": "in the same way",
+      "synonyms": [
+        "similarly",
+        "in the same way",
+        "also"
+      ],
+      "de": "ebenso, gleichermaßen"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative; in place of that",
+      "synonyms": [
+        "rather",
+        "alternatively",
+        "in its place"
+      ],
+      "de": "stattdessen"
+    },
+    "controls": {
+      "lemma": "control",
+      "pos": "verb",
+      "definition": "to be in charge of how something works",
+      "synonyms": [
+        "govern",
+        "direct",
+        "handle"
+      ],
+      "de": "steuern, kontrollieren"
+    },
+    "right-handed": {
+      "lemma": "right-handed",
+      "pos": "adjective",
+      "definition": "using the right hand more naturally than the left",
+      "synonyms": [
+        "dextral",
+        "right-hand-dominant"
+      ],
+      "de": "rechtshändig"
+    },
+    "lose": {
+      "lemma": "lose",
+      "pos": "verb",
+      "definition": "to no longer have something",
+      "synonyms": [
+        "be deprived of",
+        "forfeit",
+        "have removed"
+      ],
+      "de": "verlieren"
+    },
+    "lasting": {
+      "lemma": "lasting",
+      "pos": "adjective",
+      "definition": "continuing for a long time",
+      "synonyms": [
+        "enduring",
+        "permanent",
+        "persistent"
+      ],
+      "de": "dauerhaft, bleibend"
+    },
+    "deficits": {
+      "lemma": "deficit",
+      "pos": "noun",
+      "definition": "a lack or weakness in an ability",
+      "synonyms": [
+        "impairment",
+        "deficiency",
+        "shortfall"
+      ],
+      "de": "das Defizit, die Störung"
+    },
+    "follow-up": {
+      "lemma": "follow-up",
+      "pos": "adjective",
+      "definition": "done later to check on what happened after an earlier event",
+      "synonyms": [
+        "subsequent",
+        "later",
+        "continuing"
+      ],
+      "de": "Nachfolge-, Nachuntersuchungs-"
+    },
+    "underwent": {
+      "lemma": "undergo",
+      "pos": "verb",
+      "definition": "to experience something, especially a medical treatment",
+      "synonyms": [
+        "experience",
+        "go through",
+        "receive"
+      ],
+      "de": "sich unterziehen"
+    },
+    "surgery": {
+      "lemma": "surgery",
+      "pos": "noun",
+      "definition": "medical treatment in which a doctor cuts into the body",
+      "synonyms": [
+        "operation",
+        "procedure",
+        "surgical treatment"
+      ],
+      "de": "die Operation"
+    },
+    "borne": {
+      "lemma": "bear",
+      "pos": "verb",
+      "definition": "\"bear out\": to show that something is true",
+      "synonyms": [
+        "confirm",
+        "support",
+        "prove"
+      ],
+      "de": "bestätigen (bear out)"
+    },
+    "expectation": {
+      "lemma": "expectation",
+      "pos": "noun",
+      "definition": "a belief that something will happen",
+      "synonyms": [
+        "prediction",
+        "assumption",
+        "anticipation"
+      ],
+      "de": "die Erwartung"
+    },
+    "functions": {
+      "lemma": "function",
+      "pos": "noun",
+      "definition": "a job or task that something does",
+      "synonyms": [
+        "task",
+        "role",
+        "job"
+      ],
+      "de": "die Funktion"
+    },
+    "handled": {
+      "lemma": "handle",
+      "pos": "verb",
+      "definition": "to deal with or be responsible for something",
+      "synonyms": [
+        "manage",
+        "perform",
+        "deal with"
+      ],
+      "de": "erledigen, übernehmen"
+    },
+    "according": {
+      "lemma": "according",
+      "pos": "adverb",
+      "definition": "\"according to\": as stated by",
+      "synonyms": [
+        "as reported by",
+        "in the words of",
+        "as per"
+      ],
+      "de": "laut (according to)"
+    },
+    "neurologist": {
+      "lemma": "neurologist",
+      "pos": "noun",
+      "definition": "a doctor who specializes in the brain and nerves",
+      "synonyms": [
+        "brain doctor",
+        "nerve specialist",
+        "neuroscientist"
+      ],
+      "de": "der Neurologe"
+    },
+    "amara": {
+      "lemma": "Amara",
+      "pos": "proper noun",
+      "definition": "first name of Amara Castellanos, the neurologist in the text",
+      "synonyms": [],
+      "de": "Amara"
+    },
+    "castellanos": {
+      "lemma": "Castellanos",
+      "pos": "proper noun",
+      "definition": "family name of Amara Castellanos, the neurologist in the text",
+      "synonyms": [],
+      "de": "Castellanos"
+    },
+    "furthermore": {
+      "lemma": "furthermore",
+      "pos": "adverb",
+      "definition": "in addition; used to add another point",
+      "synonyms": [
+        "moreover",
+        "in addition",
+        "besides"
+      ],
+      "de": "außerdem, darüber hinaus"
+    }
+  }
+}

@@ -1,0 +1,694 @@
+{
+  "id": "q-mussel-clarity",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "Water clarity in many northern lakes, measured as the depth at which a white disk lowered into the water disappears from view, has improved since about 2010. In Lake Arden, the gains are often credited to zebra mussels, filter-feeding invaders first found there in 2016. Limnologist Ingrid Halvorsen doubts this. Lake Arden and nearby Lake Pell, which the mussels have never reached, both came under the same limits on phosphorus runoff in 2012, and she argues that the mussels added little to Lake Arden's improvement after their arrival."
+    }
+  ],
+  "chart": {
+    "kind": "line",
+    "title": "Water clarity in two lakes, 2010–2020",
+    "yLabel": "Depth at which the disk disappears",
+    "unit": " m",
+    "categories": [
+      "2010",
+      "2012",
+      "2014",
+      "2016",
+      "2018",
+      "2020"
+    ],
+    "series": [
+      {
+        "name": "Lake Arden",
+        "values": [
+          2.1,
+          2.2,
+          2.9,
+          3.5,
+          4.1,
+          4.6
+        ]
+      },
+      {
+        "name": "Lake Pell",
+        "values": [
+          1.8,
+          1.9,
+          2.6,
+          3.2,
+          3.8,
+          4.3
+        ]
+      }
+    ]
+  },
+  "question": "Which choice most effectively uses data from the graph to support Halvorsen's argument?",
+  "choices": {
+    "A": "Lake Arden's clarity had already improved from 2.2 to 3.5 meters between 2012 and 2016, before any mussels were found there.",
+    "B": "Over the four years after 2016, Lake Pell's clarity rose by 1.1 meters, matching the gain Lake Arden recorded in that period.",
+    "C": "In every year shown, Lake Arden's water was clearer than Lake Pell's, including the years before the mussels arrived.",
+    "D": "After the mussels were first found in 2016, Lake Arden's clarity kept rising, reaching 4.6 meters by 2020."
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "Halvorsen's claim is narrow: the mussels added little to Lake Arden's improvement after their arrival in 2016. Lake Pell had the same phosphorus limits but no mussels, so it shows what Lake Arden would have gained without them. From 2016 to 2020 both lakes gained 1.1 meters (Arden 3.5 to 4.6, Pell 3.2 to 4.3), so the mussels added nothing measurable on top of the shared trend.",
+  "why": {
+    "A": "The strongest trap. It shows the improvement began before the mussels, which fits Halvorsen's general view, but it says nothing about the years after 2016, the period her claim is about. The mussels could still have sped things up after they arrived.",
+    "C": "True, but it does not answer the question. A lake that is clearer every year says nothing about whether the mussels changed the rate of improvement; the choice never compares the gains after 2016.",
+    "D": "One lake only. Lake Arden's rise after 2016 is what supporters of the mussel explanation point to; without Lake Pell for comparison it cannot show the mussels added little."
+  },
+  "glossary": {
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid in seas, rivers and living bodies",
+      "synonyms": [
+        "H2O",
+        "liquid",
+        "fluid"
+      ],
+      "de": "das Wasser"
+    },
+    "northern": {
+      "lemma": "northern",
+      "pos": "adjective",
+      "definition": "in or of the north",
+      "synonyms": [
+        "north",
+        "northerly",
+        "boreal"
+      ],
+      "de": "nördlich, Nord-"
+    },
+    "measured": {
+      "lemma": "measure",
+      "pos": "verb",
+      "definition": "to find the exact size or amount of something",
+      "synonyms": [
+        "calculated",
+        "quantified",
+        "assessed"
+      ],
+      "de": "messen"
+    },
+    "depth": {
+      "lemma": "depth",
+      "pos": "noun",
+      "definition": "the distance down from the surface",
+      "synonyms": [
+        "deepness",
+        "extent",
+        "reach"
+      ],
+      "de": "die Tiefe"
+    },
+    "white": {
+      "lemma": "white",
+      "pos": "adjective",
+      "definition": "having the color of snow",
+      "synonyms": [
+        "pale",
+        "bright"
+      ],
+      "de": "weiß"
+    },
+    "lowered": {
+      "lemma": "lower",
+      "pos": "verb",
+      "definition": "to let something down slowly",
+      "synonyms": [
+        "dropped",
+        "let down",
+        "sunk"
+      ],
+      "de": "herablassen, absenken"
+    },
+    "view": {
+      "lemma": "view",
+      "pos": "noun",
+      "definition": "sight; 'disappears from view' = can no longer be seen",
+      "synonyms": [
+        "sight",
+        "vision",
+        "visibility"
+      ],
+      "de": "die Sicht"
+    },
+    "improved": {
+      "lemma": "improve",
+      "pos": "verb",
+      "definition": "to make better",
+      "synonyms": [
+        "raised",
+        "bettered",
+        "boosted"
+      ],
+      "de": "verbessern"
+    },
+    "lake": {
+      "lemma": "lake",
+      "pos": "noun",
+      "definition": "a large area of water surrounded by land",
+      "synonyms": [
+        "loch",
+        "pond",
+        "mere"
+      ],
+      "de": "der See"
+    },
+    "gains": {
+      "lemma": "gain",
+      "pos": "noun",
+      "definition": "an increase",
+      "synonyms": [
+        "increases",
+        "improvements",
+        "rises"
+      ],
+      "de": "die Zuwächse, die Verbesserungen"
+    },
+    "credited": {
+      "lemma": "credit",
+      "pos": "verb",
+      "definition": "to say that someone is responsible for something",
+      "synonyms": [
+        "attribute",
+        "ascribe",
+        "assign"
+      ],
+      "de": "zuschreiben"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to come upon or discover something",
+      "synonyms": [
+        "discovered",
+        "detected",
+        "spotted"
+      ],
+      "de": "finden, entdecken"
+    },
+    "ingrid": {
+      "lemma": "Ingrid",
+      "pos": "proper noun",
+      "definition": "first name of the limnologist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Limnologin"
+    },
+    "halvorsen": {
+      "lemma": "Halvorsen",
+      "pos": "proper noun",
+      "definition": "family name of the limnologist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Limnologin"
+    },
+    "doubts": {
+      "lemma": "doubt",
+      "pos": "verb",
+      "definition": "to think that something is probably not true",
+      "synonyms": [
+        "questions",
+        "disputes",
+        "is skeptical of"
+      ],
+      "de": "bezweifeln"
+    },
+    "nearby": {
+      "lemma": "nearby",
+      "pos": "adjective",
+      "definition": "close by; not far away",
+      "synonyms": [
+        "neighboring",
+        "adjacent",
+        "close"
+      ],
+      "de": "nahe gelegen, benachbart"
+    },
+    "reached": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at or spread to a place",
+      "synonyms": [
+        "got to",
+        "spread to",
+        "arrived at"
+      ],
+      "de": "erreichen, gelangen zu"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "'come under' = to become subject to (a rule)",
+      "synonyms": [
+        "fell",
+        "became subject",
+        "were brought"
+      ],
+      "de": "unterliegen ('come under')"
+    },
+    "limits": {
+      "lemma": "limit",
+      "pos": "noun",
+      "definition": "a rule setting the most that is allowed",
+      "synonyms": [
+        "caps",
+        "restrictions",
+        "ceilings"
+      ],
+      "de": "die Grenzwerte, die Begrenzungen"
+    },
+    "phosphorus": {
+      "lemma": "phosphorus",
+      "pos": "noun",
+      "definition": "a chemical element plants need to grow, found in soil",
+      "synonyms": [
+        "phosphate",
+        "mineral nutrient",
+        "fertilizer element"
+      ],
+      "de": "der Phosphor"
+    },
+    "runoff": {
+      "lemma": "runoff",
+      "pos": "noun",
+      "definition": "water that flows off the surface of land instead of soaking in",
+      "synonyms": [
+        "drainage",
+        "overflow",
+        "outflow"
+      ],
+      "de": "der Oberflächenabfluss"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "added": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to contribute something extra",
+      "synonyms": [
+        "contributed",
+        "supplied",
+        "brought"
+      ],
+      "de": "beitragen, hinzufügen"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "pronoun",
+      "definition": "not much; only a small amount",
+      "synonyms": [
+        "not much",
+        "hardly anything",
+        "a small amount"
+      ],
+      "de": "wenig"
+    },
+    "improvement": {
+      "lemma": "improvement",
+      "pos": "noun",
+      "definition": "a change that makes something better",
+      "synonyms": [
+        "gain",
+        "betterment",
+        "progress"
+      ],
+      "de": "die Verbesserung"
+    },
+    "arrival": {
+      "lemma": "arrival",
+      "pos": "noun",
+      "definition": "the act of reaching a place",
+      "synonyms": [
+        "coming",
+        "appearance",
+        "landing"
+      ],
+      "de": "die Ankunft"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and numbers collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ],
+      "de": "die Daten"
+    },
+    "graph": {
+      "lemma": "graph",
+      "pos": "noun",
+      "definition": "a drawing that shows numbers as bars or lines",
+      "synonyms": [
+        "chart",
+        "diagram",
+        "plot"
+      ],
+      "de": "das Diagramm"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to give evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim and the reasons given for believing it",
+      "synonyms": [
+        "case",
+        "claim",
+        "reasoning",
+        "thesis"
+      ],
+      "de": "das Argument, die These"
+    },
+    "meters": {
+      "lemma": "meter",
+      "pos": "noun",
+      "definition": "a unit of length equal to 100 centimeters",
+      "synonyms": [
+        "metre",
+        "m"
+      ],
+      "de": "der Meter"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "rose": {
+      "lemma": "rise",
+      "pos": "verb",
+      "definition": "to increase",
+      "synonyms": [
+        "increased",
+        "climbed",
+        "went up"
+      ],
+      "de": "steigen"
+    },
+    "matching": {
+      "lemma": "match",
+      "pos": "verb",
+      "definition": "to be the same as something",
+      "synonyms": [
+        "equal",
+        "correspond to",
+        "agree with"
+      ],
+      "de": "übereinstimmen mit"
+    },
+    "gain": {
+      "lemma": "gain",
+      "pos": "noun",
+      "definition": "an increase",
+      "synonyms": [
+        "increase",
+        "improvement",
+        "rise"
+      ],
+      "de": "der Zuwachs"
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to have a measured result of",
+      "synonyms": [
+        "registered",
+        "showed",
+        "logged"
+      ],
+      "de": "verzeichnen, aufweisen"
+    },
+    "period": {
+      "lemma": "period",
+      "pos": "noun",
+      "definition": "a length of time",
+      "synonyms": [
+        "span",
+        "stretch",
+        "interval"
+      ],
+      "de": "der Zeitraum"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "shown": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to display in a graph",
+      "synonyms": [
+        "displayed",
+        "presented",
+        "given"
+      ],
+      "de": "zeigen, darstellen"
+    },
+    "including": {
+      "lemma": "include",
+      "pos": "verb",
+      "definition": "to contain as a part (\"including\": as well as)",
+      "synonyms": [
+        "comprising",
+        "counting",
+        "involving"
+      ],
+      "de": "einschließlich"
+    },
+    "arrived": {
+      "lemma": "arrive",
+      "pos": "verb",
+      "definition": "to come to a place; to be introduced",
+      "synonyms": [
+        "come",
+        "appear",
+        "be introduced"
+      ],
+      "de": "ankommen, aufkommen"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "'keep rising' = to continue rising",
+      "synonyms": [
+        "continued",
+        "went on",
+        "carried on"
+      ],
+      "de": "weiter (steigen)"
+    },
+    "rising": {
+      "lemma": "rise",
+      "pos": "verb",
+      "definition": "to increase",
+      "synonyms": [
+        "increasing",
+        "climbing",
+        "going up"
+      ],
+      "de": "steigen"
+    },
+    "reaching": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at a place",
+      "synonyms": [
+        "getting to",
+        "arriving at",
+        "attaining"
+      ],
+      "de": "erreichen"
+    },
+    "lakes": {
+      "lemma": "lake",
+      "pos": "noun",
+      "definition": "a large area of water surrounded by land",
+      "synonyms": [
+        "lochs",
+        "ponds",
+        "meres"
+      ],
+      "de": "die Seen"
+    },
+    "clarity": {
+      "lemma": "clarity",
+      "pos": "noun",
+      "definition": "how clear water is, how far one can see through it",
+      "synonyms": [
+        "clearness",
+        "transparency",
+        "limpidity"
+      ],
+      "de": "die Klarheit, die Sichttiefe"
+    },
+    "clearer": {
+      "lemma": "clear",
+      "pos": "adjective",
+      "definition": "easy to see through (clearer = more transparent)",
+      "synonyms": [
+        "more transparent",
+        "more limpid",
+        "less murky"
+      ],
+      "de": "klar (klarer)"
+    },
+    "disk": {
+      "lemma": "disk",
+      "pos": "noun",
+      "definition": "a flat, round object",
+      "synonyms": [
+        "disc",
+        "plate",
+        "circle"
+      ],
+      "de": "die Scheibe"
+    },
+    "disappears": {
+      "lemma": "disappear",
+      "pos": "verb",
+      "definition": "to stop being visible",
+      "synonyms": [
+        "vanishes",
+        "fades",
+        "goes out of sight"
+      ],
+      "de": "verschwinden"
+    },
+    "arden": {
+      "lemma": "Arden",
+      "pos": "proper noun",
+      "definition": "name of an invented lake in the text",
+      "synonyms": [],
+      "de": "Name eines erfundenen Sees"
+    },
+    "pell": {
+      "lemma": "Pell",
+      "pos": "proper noun",
+      "definition": "name of an invented lake in the text",
+      "synonyms": [],
+      "de": "Name eines erfundenen Sees"
+    },
+    "zebra": {
+      "lemma": "zebra",
+      "pos": "noun",
+      "definition": "'zebra mussel' = a small striped freshwater mussel that spreads to new lakes",
+      "synonyms": [
+        "striped",
+        "zebra-patterned"
+      ],
+      "de": "das Zebra ('zebra mussel' = die Zebramuschel)"
+    },
+    "mussels": {
+      "lemma": "mussel",
+      "pos": "noun",
+      "definition": "a small shellfish with two shells that lives in water",
+      "synonyms": [
+        "bivalves",
+        "shellfish",
+        "clams"
+      ],
+      "de": "die Muscheln"
+    },
+    "filter-feeding": {
+      "lemma": "filter-feeding",
+      "pos": "adjective",
+      "definition": "eating by straining tiny food particles out of water",
+      "synonyms": [
+        "straining",
+        "suspension-feeding",
+        "sieving"
+      ],
+      "de": "filtrierend"
+    },
+    "invaders": {
+      "lemma": "invader",
+      "pos": "noun",
+      "definition": "a species that spreads into a place where it did not live before",
+      "synonyms": [
+        "invasive species",
+        "intruders",
+        "newcomers"
+      ],
+      "de": "die Eindringlinge, die invasiven Arten"
+    },
+    "limnologist": {
+      "lemma": "limnologist",
+      "pos": "noun",
+      "definition": "a scientist who studies lakes and other inland waters",
+      "synonyms": [
+        "lake scientist",
+        "freshwater ecologist",
+        "hydrobiologist"
+      ],
+      "de": "der Limnologe, die Limnologin"
+    }
+  }
+}

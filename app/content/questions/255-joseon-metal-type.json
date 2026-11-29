@@ -1,0 +1,689 @@
+{
+  "id": "q-joseon-metal-type",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "Movable metal type was in use in Korea by the thirteenth century, some two hundred years before Gutenberg's press, yet through much of the Joseon period (1392–1910) carved woodblocks remained the more common means of printing. Historians once read this persistence as a sign that metal type had disappointed its makers. Historian Yoon Jisoo disagrees. Royal foundries, she notes, used metal type mainly for small runs of many different titles, works for officials and scholars that would seldom be reprinted, whereas woodblocks, which could be stored and reused for decades, ______ better for the few classics in steady demand."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "answered",
+    "B": "wore",
+    "C": "ran",
+    "D": "paid"
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "Yoon rejects the idea that metal type \"disappointed its makers\" by showing that each method had its own job: metal type for short runs of titles \"that would seldom be reprinted,\" woodblocks for classics in \"steady demand.\" The blank must therefore say that woodblocks suited that second job. \"Answered,\" in its sense of served the purpose, does exactly that. The student has to see that the final sentence is Yoon's answer to the \"disappointed\" claim, not just a description of the blocks.",
+  "why": {
+    "B": "The strongest trap, because the blocks \"could be stored and reused for decades,\" which sounds like wearing well. But the sentence compares what each method was used for, and it is the reply to the claim that metal type failed. Durability on its own does not explain why blocks were the better choice \"for the few classics\"; the text never says metal type wore out.",
+    "C": "\"Ran\" echoes \"small runs,\" but \"ran better for the classics\" has no clear meaning here. The point is which method suited which kind of book, not how smoothly a press ran.",
+    "D": "\"Paid better\" sounds plausible, since reusable blocks might save money. But the text says nothing about profit; it describes royal foundries and the different uses of two methods, so the idea comes from outside the text."
+  },
+  "glossary": {
+    "movable": {
+      "lemma": "movable",
+      "pos": "adjective",
+      "definition": "in \"movable type\": individual letters that can be arranged and rearranged",
+      "synonyms": [
+        "rearrangeable",
+        "separate",
+        "mobile"
+      ],
+      "de": "beweglich"
+    },
+    "metal": {
+      "lemma": "metal",
+      "pos": "noun",
+      "definition": "a hard material such as bronze, used to cast type",
+      "synonyms": [
+        "bronze",
+        "alloy",
+        "iron"
+      ],
+      "de": "das Metall"
+    },
+    "type": {
+      "lemma": "type",
+      "pos": "noun",
+      "definition": "the small blocks with raised characters used in printing",
+      "synonyms": [
+        "letters",
+        "characters",
+        "font"
+      ],
+      "de": "die Lettern, die Drucktypen"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "noun",
+      "definition": "the state of being used",
+      "synonyms": [
+        "service",
+        "operation",
+        "employment"
+      ],
+      "de": "der Gebrauch"
+    },
+    "korea": {
+      "lemma": "Korea",
+      "pos": "proper noun",
+      "definition": "a country in East Asia, here the historical kingdom",
+      "synonyms": [],
+      "de": "Korea"
+    },
+    "thirteenth": {
+      "lemma": "thirteenth",
+      "pos": "adjective",
+      "definition": "coming after twelve others in order",
+      "synonyms": [
+        "13th",
+        "thirteenth-place",
+        "ordinal"
+      ],
+      "de": "dreizehnte"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of a hundred years",
+      "synonyms": [
+        "hundred years",
+        "age",
+        "era"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "hundred": {
+      "lemma": "hundred",
+      "pos": "number",
+      "definition": "the number 100",
+      "synonyms": [
+        "centum",
+        "five score",
+        "one hundred"
+      ],
+      "de": "hundert"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "periods of twelve months",
+      "synonyms": [
+        "twelvemonths",
+        "seasons",
+        "annums"
+      ],
+      "de": "das Jahr"
+    },
+    "gutenberg": {
+      "lemma": "Gutenberg",
+      "pos": "proper noun",
+      "definition": "Johannes Gutenberg, who introduced movable-type printing in Europe around 1450",
+      "synonyms": [],
+      "de": "Gutenberg"
+    },
+    "press": {
+      "lemma": "press",
+      "pos": "noun",
+      "definition": "a printing press, the machine that prints",
+      "synonyms": [
+        "printing press",
+        "machine",
+        "apparatus"
+      ],
+      "de": "die Druckpresse"
+    },
+    "joseon": {
+      "lemma": "Joseon",
+      "pos": "proper noun",
+      "definition": "the Korean dynasty and kingdom that ruled from 1392 to 1910",
+      "synonyms": [],
+      "de": "Joseon"
+    },
+    "period": {
+      "lemma": "period",
+      "pos": "noun",
+      "definition": "a length of time in history",
+      "synonyms": [
+        "era",
+        "age",
+        "epoch"
+      ],
+      "de": "die Zeit, die Epoche"
+    },
+    "carved": {
+      "lemma": "carved",
+      "pos": "adjective",
+      "definition": "cut into a shape by hand",
+      "synonyms": [
+        "engraved",
+        "cut",
+        "incised"
+      ],
+      "de": "geschnitzt"
+    },
+    "woodblocks": {
+      "lemma": "woodblock",
+      "pos": "noun",
+      "definition": "blocks of wood with a whole page of text carved into them for printing",
+      "synonyms": [
+        "printing blocks",
+        "wood blocks",
+        "xylographs"
+      ],
+      "de": "der Holzdruckstock"
+    },
+    "remained": {
+      "lemma": "remain",
+      "pos": "verb",
+      "definition": "continued to be",
+      "synonyms": [
+        "stayed",
+        "continued",
+        "persisted"
+      ],
+      "de": "blieben"
+    },
+    "common": {
+      "lemma": "common",
+      "pos": "adjective",
+      "definition": "often used, widespread",
+      "synonyms": [
+        "usual",
+        "widespread",
+        "prevalent"
+      ],
+      "de": "verbreitet, üblich"
+    },
+    "means": {
+      "lemma": "means",
+      "pos": "noun",
+      "definition": "a way or method of doing something",
+      "synonyms": [
+        "method",
+        "way",
+        "mode"
+      ],
+      "de": "das Mittel"
+    },
+    "printing": {
+      "lemma": "printing",
+      "pos": "noun",
+      "definition": "the making of books by pressing inked type or blocks onto paper",
+      "synonyms": [
+        "typography",
+        "press work",
+        "publishing"
+      ],
+      "de": "der Buchdruck, das Drucken"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "scholars who study the past",
+      "synonyms": [
+        "chroniclers",
+        "scholars",
+        "annalists"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "read": {
+      "lemma": "read",
+      "pos": "verb",
+      "definition": "interpreted, took to mean",
+      "synonyms": [
+        "interpreted",
+        "understood",
+        "took"
+      ],
+      "de": "deuteten"
+    },
+    "persistence": {
+      "lemma": "persistence",
+      "pos": "noun",
+      "definition": "continuing to exist for a long time",
+      "synonyms": [
+        "survival",
+        "endurance",
+        "continuance"
+      ],
+      "de": "das Fortbestehen"
+    },
+    "sign": {
+      "lemma": "sign",
+      "pos": "noun",
+      "definition": "something that shows something else is true",
+      "synonyms": [
+        "indication",
+        "evidence",
+        "signal"
+      ],
+      "de": "das Zeichen"
+    },
+    "disappointed": {
+      "lemma": "disappoint",
+      "pos": "verb",
+      "definition": "failed to meet the hopes of",
+      "synonyms": [
+        "let down",
+        "failed",
+        "dissatisfied"
+      ],
+      "de": "enttäuscht"
+    },
+    "makers": {
+      "lemma": "maker",
+      "pos": "noun",
+      "definition": "those who create something",
+      "synonyms": [
+        "creators",
+        "producers",
+        "builders"
+      ],
+      "de": "der Hersteller, der Schöpfer"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a scholar who studies the past",
+      "synonyms": [
+        "chronicler",
+        "scholar",
+        "annalist"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "yoon": {
+      "lemma": "Yoon Jisoo",
+      "pos": "proper noun",
+      "definition": "family name of the invented historian Yoon Jisoo (Korean order: family name first)",
+      "synonyms": [],
+      "de": "Yoon (Familienname)"
+    },
+    "jisoo": {
+      "lemma": "Yoon Jisoo",
+      "pos": "proper noun",
+      "definition": "given name of the invented historian Yoon Jisoo",
+      "synonyms": [],
+      "de": "Jisoo (Vorname)"
+    },
+    "disagrees": {
+      "lemma": "disagree",
+      "pos": "verb",
+      "definition": "holds a different opinion",
+      "synonyms": [
+        "differs",
+        "dissents",
+        "objects"
+      ],
+      "de": "widerspricht"
+    },
+    "royal": {
+      "lemma": "royal",
+      "pos": "adjective",
+      "definition": "belonging to the king or the court",
+      "synonyms": [
+        "regal",
+        "kingly",
+        "court"
+      ],
+      "de": "königlich"
+    },
+    "foundries": {
+      "lemma": "foundry",
+      "pos": "noun",
+      "definition": "workshops where metal is melted and cast, here to make type",
+      "synonyms": [
+        "casting works",
+        "metalworks",
+        "forges"
+      ],
+      "de": "die Gießerei"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "points out",
+      "synonyms": [
+        "points out",
+        "observes",
+        "remarks"
+      ],
+      "de": "bemerkt, hält fest"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "employed for a purpose",
+      "synonyms": [
+        "employed",
+        "applied",
+        "utilized"
+      ],
+      "de": "benutzten"
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "adverb",
+      "definition": "mostly, above all",
+      "synonyms": [
+        "chiefly",
+        "mostly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size or number",
+      "synonyms": [
+        "little",
+        "short",
+        "limited"
+      ],
+      "de": "klein"
+    },
+    "runs": {
+      "lemma": "run",
+      "pos": "noun",
+      "definition": "batches of copies printed at one time",
+      "synonyms": [
+        "print runs",
+        "printings",
+        "batches"
+      ],
+      "de": "die Auflage"
+    },
+    "different": {
+      "lemma": "different",
+      "pos": "adjective",
+      "definition": "not the same as each other",
+      "synonyms": [
+        "distinct",
+        "various",
+        "diverse"
+      ],
+      "de": "verschieden"
+    },
+    "titles": {
+      "lemma": "title",
+      "pos": "noun",
+      "definition": "separate books or works",
+      "synonyms": [
+        "books",
+        "works",
+        "publications"
+      ],
+      "de": "der Titel, das Werk"
+    },
+    "works": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "books or writings",
+      "synonyms": [
+        "books",
+        "writings",
+        "texts"
+      ],
+      "de": "das Werk"
+    },
+    "officials": {
+      "lemma": "official",
+      "pos": "noun",
+      "definition": "people who hold government posts",
+      "synonyms": [
+        "bureaucrats",
+        "administrators",
+        "functionaries"
+      ],
+      "de": "der Beamte, die Beamtin"
+    },
+    "scholars": {
+      "lemma": "scholar",
+      "pos": "noun",
+      "definition": "learned people who study books",
+      "synonyms": [
+        "academics",
+        "intellectuals",
+        "literati"
+      ],
+      "de": "der Gelehrte, die Gelehrte"
+    },
+    "seldom": {
+      "lemma": "seldom",
+      "pos": "adverb",
+      "definition": "rarely, not often",
+      "synonyms": [
+        "rarely",
+        "infrequently",
+        "hardly ever"
+      ],
+      "de": "selten"
+    },
+    "reprinted": {
+      "lemma": "reprint",
+      "pos": "verb",
+      "definition": "printed again",
+      "synonyms": [
+        "republished",
+        "reissued",
+        "reproduced"
+      ],
+      "de": "nachgedruckt"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand",
+      "synonyms": [
+        "while",
+        "but",
+        "by contrast"
+      ],
+      "de": "wohingegen"
+    },
+    "stored": {
+      "lemma": "store",
+      "pos": "verb",
+      "definition": "kept for later use",
+      "synonyms": [
+        "kept",
+        "saved",
+        "preserved"
+      ],
+      "de": "aufbewahrt"
+    },
+    "reused": {
+      "lemma": "reuse",
+      "pos": "verb",
+      "definition": "used again",
+      "synonyms": [
+        "recycled",
+        "used again",
+        "reemployed"
+      ],
+      "de": "wiederverwendet"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "periods of ten years",
+      "synonyms": [
+        "ten-year spans",
+        "decennia",
+        "ten years"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "better": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "more suitably, to a greater degree",
+      "synonyms": [
+        "more suitably",
+        "more effectively",
+        "preferably"
+      ],
+      "de": "besser"
+    },
+    "classics": {
+      "lemma": "classic",
+      "pos": "noun",
+      "definition": "old works of lasting importance, read again and again",
+      "synonyms": [
+        "canonical works",
+        "standard works",
+        "masterpieces"
+      ],
+      "de": "der Klassiker"
+    },
+    "steady": {
+      "lemma": "steady",
+      "pos": "adjective",
+      "definition": "continuing at an even rate",
+      "synonyms": [
+        "constant",
+        "regular",
+        "consistent"
+      ],
+      "de": "stetig, beständig"
+    },
+    "demand": {
+      "lemma": "demand",
+      "pos": "noun",
+      "definition": "the wish of buyers or readers to have something",
+      "synonyms": [
+        "call",
+        "need",
+        "market"
+      ],
+      "de": "die Nachfrage"
+    },
+    "answered": {
+      "lemma": "answer",
+      "pos": "verb",
+      "definition": "served the purpose; were suitable",
+      "synonyms": [
+        "served",
+        "sufficed",
+        "did"
+      ],
+      "de": "taugten, erfüllten den Zweck"
+    },
+    "wore": {
+      "lemma": "wear",
+      "pos": "verb",
+      "definition": "in \"wore better\": lasted under use",
+      "synonyms": [
+        "lasted",
+        "held up",
+        "endured"
+      ],
+      "de": "hielten (besser) stand"
+    },
+    "ran": {
+      "lemma": "run",
+      "pos": "verb",
+      "definition": "operated or worked",
+      "synonyms": [
+        "operated",
+        "worked",
+        "functioned"
+      ],
+      "de": "liefen"
+    },
+    "paid": {
+      "lemma": "pay",
+      "pos": "verb",
+      "definition": "brought profit; were worth the cost",
+      "synonyms": [
+        "profited",
+        "paid off",
+        "were lucrative"
+      ],
+      "de": "lohnten sich"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "fills in the missing part so that it is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigt"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "genau, präzise"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language",
+      "synonyms": [
+        "term",
+        "expression",
+        "vocable"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words that belong together",
+      "synonyms": [
+        "expression",
+        "wording",
+        "locution"
+      ],
+      "de": "der Ausdruck, die Wendung"
+    }
+  }
+}

@@ -1,0 +1,934 @@
+{
+  "id": "q-bear-crossings",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Wildlife crossings, bridges or tunnels that let animals pass over or under highways, are usually judged by how many times animals move through them. Along one mountain highway, ecologist Lena Marsh strung barbed wire across a set of crossings to snag tufts of fur, which allowed individual animals to be identified from their DNA. Over three years, grizzly bears passed through the crossings hundreds of times. Genetic analysis showed, however, that nearly all of those passages were made by six bears whose home ranges straddled the highway, and that bears sampled north of the road remained genetically distinct from those sampled south of it. Marsh's findings therefore suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "grizzly bears are less willing than other large mammals to use crossings that lie far from the center of their home ranges.",
+    "B": "the hundreds of passages recorded show that the crossings have kept the bear populations on the two sides of the highway connected.",
+    "C": "crossings do little for grizzly bears and should be evaluated instead by how much they reduce collisions with vehicles.",
+    "D": "a high count of passages may be a misleading sign of whether a crossing links animal populations on opposite sides of a highway."
+  },
+  "answer": "D",
+  "explanation": "The usual yardstick is the number of passages, and by that yardstick the crossings look busy (\"hundreds of times\"). But the DNA shows that six resident bears made almost all the trips, and the bears north and south of the road stayed genetically distinct. A high count can therefore coexist with populations that remain separated, so the count may mislead.",
+  "why": {
+    "A": "True in the world, perhaps, but not in the text. No other species is compared, and the text says nothing about crossings far from the center of a home range.",
+    "B": "Uses the passage's own number in the wrong direction. The hundreds of passages are exactly what the genetic data undercut: the populations stayed distinct.",
+    "C": "Overreaches. The crossings may still help the six bears and other animals; the text questions one yardstick, not the crossings' value, and it never mentions collisions."
+  },
+  "glossary": {
+    "wildlife": {
+      "lemma": "wildlife",
+      "pos": "noun",
+      "definition": "wild animals living in nature; used before a noun",
+      "synonyms": [
+        "fauna",
+        "wild animals"
+      ],
+      "de": "die Wildtiere, Wildtier-"
+    },
+    "crossings": {
+      "lemma": "crossing",
+      "pos": "noun",
+      "definition": "a place or structure where animals or people can cross a road",
+      "synonyms": [
+        "passages",
+        "overpasses",
+        "underpasses"
+      ],
+      "de": "die Querung, der Übergang"
+    },
+    "bridges": {
+      "lemma": "bridge",
+      "pos": "noun",
+      "definition": "a structure that carries a path over a road",
+      "synonyms": [
+        "overpasses",
+        "spans",
+        "viaducts"
+      ],
+      "de": "die Brücke"
+    },
+    "tunnels": {
+      "lemma": "tunnel",
+      "pos": "noun",
+      "definition": "a passage that goes underground",
+      "synonyms": [
+        "underpasses",
+        "passages",
+        "culverts"
+      ],
+      "de": "der Tunnel"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "definition": "to allow",
+      "synonyms": [
+        "allow",
+        "permit"
+      ],
+      "de": "lassen"
+    },
+    "animals": {
+      "lemma": "animal",
+      "pos": "noun",
+      "definition": "a living creature that is not a plant or person",
+      "synonyms": [
+        "creatures",
+        "beasts",
+        "fauna"
+      ],
+      "de": "das Tier"
+    },
+    "pass": {
+      "lemma": "pass",
+      "pos": "verb",
+      "definition": "to go across or through something",
+      "synonyms": [
+        "cross",
+        "travel",
+        "go"
+      ],
+      "de": "passieren, queren"
+    },
+    "highways": {
+      "lemma": "highway",
+      "pos": "noun",
+      "definition": "a main road for fast traffic",
+      "synonyms": [
+        "motorways",
+        "expressways",
+        "freeways"
+      ],
+      "de": "die Schnellstraße"
+    },
+    "usually": {
+      "lemma": "usually",
+      "pos": "adverb",
+      "definition": "in most cases",
+      "synonyms": [
+        "generally",
+        "normally",
+        "typically"
+      ],
+      "de": "gewöhnlich, meistens"
+    },
+    "judged": {
+      "lemma": "judge",
+      "pos": "verb",
+      "definition": "to form an opinion about how good something is",
+      "synonyms": [
+        "assessed",
+        "evaluated",
+        "rated"
+      ],
+      "de": "beurteilt"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "an occasion when something happens (how many times = how often)",
+      "synonyms": [
+        "occasions",
+        "instances"
+      ],
+      "de": "das Mal"
+    },
+    "move": {
+      "lemma": "move",
+      "pos": "verb",
+      "definition": "to go or be carried from one place to another",
+      "synonyms": [
+        "travel",
+        "pass",
+        "transfer"
+      ],
+      "de": "bewegt werden, gelangen"
+    },
+    "mountain": {
+      "lemma": "mountain",
+      "pos": "noun",
+      "definition": "a very high hill; used before a noun",
+      "synonyms": [
+        "peak",
+        "alpine",
+        "highland"
+      ],
+      "de": "der Berg, Gebirgs-"
+    },
+    "highway": {
+      "lemma": "highway",
+      "pos": "noun",
+      "definition": "a main road for fast traffic",
+      "synonyms": [
+        "motorway",
+        "expressway",
+        "freeway"
+      ],
+      "de": "die Schnellstraße"
+    },
+    "ecologist": {
+      "lemma": "ecologist",
+      "pos": "noun",
+      "definition": "a scientist who studies how living things relate to their environment",
+      "synonyms": [
+        "environmental scientist",
+        "biologist",
+        "naturalist"
+      ],
+      "de": "der Ökologe, die Ökologin"
+    },
+    "lena": {
+      "lemma": "Lena",
+      "pos": "proper noun",
+      "definition": "first name of Lena Marsh, an ecologist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Ökologin"
+    },
+    "marsh": {
+      "lemma": "Marsh",
+      "pos": "proper noun",
+      "definition": "surname of Lena Marsh, an ecologist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Ökologin"
+    },
+    "strung": {
+      "lemma": "string",
+      "pos": "verb",
+      "definition": "to stretch a wire or cord between two points",
+      "synonyms": [
+        "stretched",
+        "hung",
+        "ran"
+      ],
+      "de": "spannte"
+    },
+    "barbed": {
+      "lemma": "barbed",
+      "pos": "adjective",
+      "definition": "having sharp points (barbed wire = wire with sharp points along it)",
+      "synonyms": [
+        "spiked",
+        "pointed",
+        "prickly"
+      ],
+      "de": "Stachel- (Stacheldraht)"
+    },
+    "wire": {
+      "lemma": "wire",
+      "pos": "noun",
+      "definition": "a long, thin piece of metal like a string",
+      "synonyms": [
+        "cable",
+        "strand",
+        "line"
+      ],
+      "de": "der Draht"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "noun",
+      "definition": "a group of things of the same kind",
+      "synonyms": [
+        "group",
+        "series",
+        "collection"
+      ],
+      "de": "die Gruppe, die Reihe"
+    },
+    "snag": {
+      "lemma": "snag",
+      "pos": "verb",
+      "definition": "to catch on something sharp",
+      "synonyms": [
+        "catch",
+        "hook",
+        "trap"
+      ],
+      "de": "hängen bleiben lassen, festhalten"
+    },
+    "tufts": {
+      "lemma": "tuft",
+      "pos": "noun",
+      "definition": "a small bunch of hair or fur",
+      "synonyms": [
+        "clumps",
+        "bunches",
+        "wisps"
+      ],
+      "de": "das Büschel"
+    },
+    "fur": {
+      "lemma": "fur",
+      "pos": "noun",
+      "definition": "the thick hair that covers some animals",
+      "synonyms": [
+        "hair",
+        "coat",
+        "pelt"
+      ],
+      "de": "das Fell"
+    },
+    "allowed": {
+      "lemma": "allow",
+      "pos": "verb",
+      "definition": "to make it possible",
+      "synonyms": [
+        "enabled",
+        "permitted",
+        "let"
+      ],
+      "de": "ermöglichte"
+    },
+    "individual": {
+      "lemma": "individual",
+      "pos": "adjective",
+      "definition": "single and separate",
+      "synonyms": [
+        "single",
+        "particular",
+        "separate"
+      ],
+      "de": "einzeln"
+    },
+    "identified": {
+      "lemma": "identify",
+      "pos": "verb",
+      "definition": "to recognize who or what someone is",
+      "synonyms": [
+        "recognized",
+        "distinguished",
+        "pinpointed"
+      ],
+      "de": "identifiziert"
+    },
+    "dna": {
+      "lemma": "DNA",
+      "pos": "proper noun",
+      "definition": "the material in cells that carries genetic information",
+      "synonyms": [],
+      "de": "die DNA (Erbsubstanz)"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelvemonths",
+        "annums"
+      ],
+      "de": "das Jahr"
+    },
+    "grizzly": {
+      "lemma": "grizzly",
+      "pos": "adjective",
+      "definition": "grizzly bear: a large brown bear of North America",
+      "synonyms": [
+        "brown",
+        "silvertip"
+      ],
+      "de": "Grizzly-"
+    },
+    "bears": {
+      "lemma": "bear",
+      "pos": "noun",
+      "definition": "a large, heavy wild animal with thick fur",
+      "synonyms": [
+        "grizzlies",
+        "bruins"
+      ],
+      "de": "der Bär"
+    },
+    "passed": {
+      "lemma": "pass",
+      "pos": "verb",
+      "definition": "to go across or through something",
+      "synonyms": [
+        "went",
+        "moved",
+        "traveled"
+      ],
+      "de": "gingen hindurch"
+    },
+    "hundreds": {
+      "lemma": "hundred",
+      "pos": "noun",
+      "definition": "a large number, more than a hundred",
+      "synonyms": [
+        "scores",
+        "many"
+      ],
+      "de": "Hunderte"
+    },
+    "genetic": {
+      "lemma": "genetic",
+      "pos": "adjective",
+      "definition": "relating to genes and heredity",
+      "synonyms": [
+        "hereditary",
+        "genomic",
+        "DNA"
+      ],
+      "de": "genetisch"
+    },
+    "analysis": {
+      "lemma": "analysis",
+      "pos": "noun",
+      "definition": "a detailed study of something",
+      "synonyms": [
+        "examination",
+        "testing",
+        "study"
+      ],
+      "de": "die Analyse"
+    },
+    "showed": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to make clear; to reveal",
+      "synonyms": [
+        "revealed",
+        "indicated",
+        "demonstrated"
+      ],
+      "de": "zeigten"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a statement that contrasts with what came before",
+      "synonyms": [
+        "nevertheless",
+        "yet",
+        "on the other hand"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost",
+      "synonyms": [
+        "almost",
+        "practically",
+        "virtually"
+      ],
+      "de": "fast, beinahe"
+    },
+    "passages": {
+      "lemma": "passage",
+      "pos": "noun",
+      "definition": "the act of going through a place",
+      "synonyms": [
+        "crossings",
+        "trips",
+        "transits"
+      ],
+      "de": "der Durchgang"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to build or form from a material (made of)",
+      "synonyms": [
+        "built",
+        "constructed",
+        "formed"
+      ],
+      "de": "gemacht, gefertigt"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "noun",
+      "definition": "where an animal lives (home range = the area an animal regularly uses)",
+      "synonyms": [
+        "habitat",
+        "territory",
+        "base"
+      ],
+      "de": "das Zuhause, Heim-"
+    },
+    "ranges": {
+      "lemma": "range",
+      "pos": "noun",
+      "definition": "the area where an animal lives and moves around",
+      "synonyms": [
+        "territories",
+        "areas",
+        "grounds"
+      ],
+      "de": "das Revier, das Streifgebiet"
+    },
+    "straddled": {
+      "lemma": "straddle",
+      "pos": "verb",
+      "definition": "to extend across both sides of something",
+      "synonyms": [
+        "spanned",
+        "crossed",
+        "bridged"
+      ],
+      "de": "erstreckten sich über (beide Seiten)"
+    },
+    "sampled": {
+      "lemma": "sample",
+      "pos": "verb",
+      "definition": "to take small amounts of something to test them",
+      "synonyms": [
+        "tested",
+        "measured",
+        "took samples of"
+      ],
+      "de": "beprobt"
+    },
+    "north": {
+      "lemma": "north",
+      "pos": "noun",
+      "definition": "the direction toward the North Pole",
+      "synonyms": [
+        "northern side"
+      ],
+      "de": "der Norden"
+    },
+    "road": {
+      "lemma": "road",
+      "pos": "noun",
+      "definition": "a hard surface for vehicles to travel on",
+      "synonyms": [
+        "street",
+        "route",
+        "roadway"
+      ],
+      "de": "die Straße"
+    },
+    "remained": {
+      "lemma": "remain",
+      "pos": "verb",
+      "definition": "to stay in the same state",
+      "synonyms": [
+        "stayed",
+        "continued",
+        "kept"
+      ],
+      "de": "blieben"
+    },
+    "genetically": {
+      "lemma": "genetically",
+      "pos": "adverb",
+      "definition": "in terms of genes and heredity",
+      "synonyms": [
+        "hereditarily",
+        "in their DNA"
+      ],
+      "de": "genetisch"
+    },
+    "distinct": {
+      "lemma": "distinct",
+      "pos": "adjective",
+      "definition": "clearly different or separate",
+      "synonyms": [
+        "separate",
+        "different",
+        "discrete"
+      ],
+      "de": "verschieden, unterschiedlich"
+    },
+    "south": {
+      "lemma": "south",
+      "pos": "noun",
+      "definition": "the direction toward the South Pole",
+      "synonyms": [
+        "southern side"
+      ],
+      "de": "der Süden"
+    },
+    "findings": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered through research",
+      "synonyms": [
+        "results",
+        "discoveries",
+        "data"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "therefore": {
+      "lemma": "therefore",
+      "pos": "adverb",
+      "definition": "for that reason; as a result",
+      "synonyms": [
+        "thus",
+        "consequently",
+        "hence"
+      ],
+      "de": "deshalb, folglich"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to indicate that something is likely",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen, andeuten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows clearly from what came before",
+      "synonyms": [
+        "reasonably",
+        "sensibly",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigt, ergänzt"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "willing": {
+      "lemma": "willing",
+      "pos": "adjective",
+      "definition": "ready to do something",
+      "synonyms": [
+        "inclined",
+        "prepared",
+        "ready"
+      ],
+      "de": "bereit, gewillt"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big in size",
+      "synonyms": [
+        "big",
+        "sizable",
+        "great"
+      ],
+      "de": "groß"
+    },
+    "mammals": {
+      "lemma": "mammal",
+      "pos": "noun",
+      "definition": "an animal that feeds its young with milk, such as a bear or deer",
+      "synonyms": [
+        "animals",
+        "beasts",
+        "creatures"
+      ],
+      "de": "das Säugetier"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "noun",
+      "definition": "the act of using something",
+      "synonyms": [
+        "usage",
+        "employment",
+        "utilization"
+      ],
+      "de": "die Nutzung"
+    },
+    "lie": {
+      "lemma": "lie",
+      "pos": "verb",
+      "definition": "to be located in a place",
+      "synonyms": [
+        "sit",
+        "be situated",
+        "be located"
+      ],
+      "de": "liegen"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "a long way",
+      "synonyms": [
+        "distant",
+        "remote",
+        "a long way"
+      ],
+      "de": "weit"
+    },
+    "center": {
+      "lemma": "center",
+      "pos": "noun",
+      "definition": "the middle point of something",
+      "synonyms": [
+        "middle",
+        "core",
+        "heart"
+      ],
+      "de": "die Mitte, das Zentrum"
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to note down so it can be used later",
+      "synonyms": [
+        "logged",
+        "documented",
+        "registered"
+      ],
+      "de": "aufgezeichnet"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to make clear; to prove",
+      "synonyms": [
+        "demonstrate",
+        "reveal",
+        "indicate"
+      ],
+      "de": "zeigen"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to make something stay in a certain state",
+      "synonyms": [
+        "maintained",
+        "held",
+        "preserved"
+      ],
+      "de": "gehalten"
+    },
+    "bear": {
+      "lemma": "bear",
+      "pos": "noun",
+      "definition": "a large, heavy wild animal with thick fur; used before a noun",
+      "synonyms": [
+        "grizzly",
+        "bruin"
+      ],
+      "de": "der Bär, Bären-"
+    },
+    "populations": {
+      "lemma": "population",
+      "pos": "noun",
+      "definition": "all the animals of one kind living in an area",
+      "synonyms": [
+        "groups",
+        "communities",
+        "herds"
+      ],
+      "de": "die Population"
+    },
+    "sides": {
+      "lemma": "side",
+      "pos": "noun",
+      "definition": "one of the two areas on either edge of a line or road",
+      "synonyms": [
+        "halves",
+        "flanks",
+        "edges"
+      ],
+      "de": "die Seite"
+    },
+    "connected": {
+      "lemma": "connected",
+      "pos": "adjective",
+      "definition": "joined so that individuals can move and mix between them",
+      "synonyms": [
+        "linked",
+        "joined",
+        "united"
+      ],
+      "de": "verbunden"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "pronoun",
+      "definition": "not much (do little = have only a small effect)",
+      "synonyms": [
+        "not much",
+        "hardly anything"
+      ],
+      "de": "wenig"
+    },
+    "evaluated": {
+      "lemma": "evaluate",
+      "pos": "verb",
+      "definition": "to judge how good or useful something is",
+      "synonyms": [
+        "assessed",
+        "judged",
+        "rated"
+      ],
+      "de": "bewertet"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "in place of something else",
+      "synonyms": [
+        "rather",
+        "alternatively"
+      ],
+      "de": "stattdessen"
+    },
+    "reduce": {
+      "lemma": "reduce",
+      "pos": "verb",
+      "definition": "to make smaller in amount",
+      "synonyms": [
+        "lower",
+        "cut",
+        "decrease"
+      ],
+      "de": "verringern"
+    },
+    "collisions": {
+      "lemma": "collision",
+      "pos": "noun",
+      "definition": "a crash between a moving vehicle and something else",
+      "synonyms": [
+        "crashes",
+        "impacts",
+        "accidents"
+      ],
+      "de": "der Zusammenstoß"
+    },
+    "vehicles": {
+      "lemma": "vehicle",
+      "pos": "noun",
+      "definition": "a machine such as a car or truck that carries people or goods",
+      "synonyms": [
+        "cars",
+        "trucks",
+        "automobiles"
+      ],
+      "de": "das Fahrzeug"
+    },
+    "high": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "large in number or amount",
+      "synonyms": [
+        "large",
+        "great",
+        "big"
+      ],
+      "de": "hoch"
+    },
+    "count": {
+      "lemma": "count",
+      "pos": "noun",
+      "definition": "the total found by counting",
+      "synonyms": [
+        "tally",
+        "number",
+        "total"
+      ],
+      "de": "die Zählung, die Anzahl"
+    },
+    "misleading": {
+      "lemma": "misleading",
+      "pos": "adjective",
+      "definition": "giving a wrong idea",
+      "synonyms": [
+        "deceptive",
+        "unreliable",
+        "confusing"
+      ],
+      "de": "irreführend"
+    },
+    "sign": {
+      "lemma": "sign",
+      "pos": "noun",
+      "definition": "something that shows that something else is true",
+      "synonyms": [
+        "indicator",
+        "signal",
+        "mark"
+      ],
+      "de": "das Anzeichen"
+    },
+    "crossing": {
+      "lemma": "crossing",
+      "pos": "noun",
+      "definition": "a place or structure where animals or people can cross a road",
+      "synonyms": [
+        "passage",
+        "overpass",
+        "underpass"
+      ],
+      "de": "die Querung"
+    },
+    "links": {
+      "lemma": "link",
+      "pos": "verb",
+      "definition": "to connect",
+      "synonyms": [
+        "connects",
+        "joins",
+        "unites"
+      ],
+      "de": "verbindet"
+    },
+    "animal": {
+      "lemma": "animal",
+      "pos": "noun",
+      "definition": "a living creature that is not a plant or person; used before a noun",
+      "synonyms": [
+        "creature",
+        "wildlife",
+        "fauna"
+      ],
+      "de": "das Tier, Tier-"
+    },
+    "opposite": {
+      "lemma": "opposite",
+      "pos": "adjective",
+      "definition": "on the other side, facing each other",
+      "synonyms": [
+        "facing",
+        "far",
+        "other"
+      ],
+      "de": "gegenüberliegend"
+    }
+  }
+}

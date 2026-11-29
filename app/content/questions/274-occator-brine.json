@@ -1,0 +1,878 @@
+{
+  "id": "q-occator-brine",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "The bright deposits on the floor of Occator crater, on the dwarf planet Ceres, consist largely of sodium carbonate, a salt left behind when briny water reaches the surface and its water boils or freezes away. Because Occator formed about 20 million years ago, some researchers have proposed that heat from the impact melted subsurface ice and produced the brine. Planetary scientist Raúl Medina notes, however, that hydrated sodium chloride (salt that still holds water in its crystals), which has also been detected in the crater's central deposit, loses that water, and with it the spectral signature that reveals it, within a few hundred years of exposure on Ceres's airless surface. Since any melt produced by the impact would have frozen solid within a few million years, Medina's observation suggests that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "the sodium carbonate across Occator's floor was probably deposited within the last few hundred years rather than shortly after the impact.",
+    "B": "the impact that formed Occator released enough heat to melt at least some of the ice that lay beneath Ceres's surface.",
+    "C": "at least some of the brine reaching the central deposit cannot have come from ice that the impact melted.",
+    "D": "Ceres likely retains a reservoir of liquid brine beneath much of its crust that feeds salt deposits in many of its craters."
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "Two time spans have to be combined. The hydrated chloride in the central deposit can be seen only if it was exposed within the last few hundred years, so brine reached that spot very recently. But any melt from the impact, which happened about 20 million years ago, had frozen within a few million years. So the recent brine at the central deposit must have had some other source. C states this and stays within the evidence: it claims only that some of the brine, at the central deposit, did not come from impact melt.",
+  "why": {
+    "A": "The strongest trap: it stretches the finding to the wrong material and place. The few-hundred-year limit applies to the hydrated chloride in the central deposit; it says nothing about when the sodium carbonate spread across the crater floor was laid down.",
+    "B": "Not what the observation suggests. Medina does not deny that the impact melted ice (he says that melt froze within a few million years); this choice restates the earlier proposal his observation is aimed at, not the conclusion it supports.",
+    "D": "Goes beyond the text. A recent brine source near Occator's central deposit says nothing about a reservoir under much of the crust or about deposits in other craters."
+  },
+  "glossary": {
+    "bright": {
+      "lemma": "bright",
+      "pos": "adjective",
+      "definition": "reflecting or giving off much light",
+      "synonyms": [
+        "shining",
+        "brilliant",
+        "luminous"
+      ],
+      "de": "hell, glänzend"
+    },
+    "deposits": {
+      "lemma": "deposit",
+      "pos": "noun",
+      "definition": "a layer of material left on a surface",
+      "synonyms": [
+        "layer",
+        "accumulation",
+        "sediment"
+      ],
+      "de": "die Ablagerung"
+    },
+    "floor": {
+      "lemma": "floor",
+      "pos": "noun",
+      "definition": "the bottom surface of a crater",
+      "synonyms": [
+        "bottom",
+        "base",
+        "bed"
+      ],
+      "de": "der Boden"
+    },
+    "occator": {
+      "lemma": "Occator",
+      "pos": "proper noun",
+      "definition": "a large impact crater on Ceres",
+      "synonyms": [],
+      "de": "Occator"
+    },
+    "crater": {
+      "lemma": "crater",
+      "pos": "noun",
+      "definition": "a round hollow made by something hitting a surface",
+      "synonyms": [
+        "basin",
+        "hollow",
+        "pit"
+      ],
+      "de": "der Krater"
+    },
+    "dwarf": {
+      "lemma": "dwarf",
+      "pos": "adjective",
+      "definition": "much smaller than usual ('dwarf planet' = a small, round body that orbits the Sun)",
+      "synonyms": [
+        "miniature",
+        "small",
+        "minor"
+      ],
+      "de": "Zwerg-"
+    },
+    "planet": {
+      "lemma": "planet",
+      "pos": "noun",
+      "definition": "a large round body in space that moves around a star",
+      "synonyms": [
+        "world",
+        "celestial body"
+      ],
+      "de": "der Planet"
+    },
+    "ceres": {
+      "lemma": "Ceres",
+      "pos": "proper noun",
+      "definition": "the largest body in the asteroid belt, a dwarf planet",
+      "synonyms": [],
+      "de": "Ceres"
+    },
+    "consist": {
+      "lemma": "consist",
+      "pos": "verb",
+      "definition": "\"consist of\": to be made up of",
+      "synonyms": [
+        "comprise",
+        "be composed",
+        "be made up"
+      ],
+      "de": "bestehen"
+    },
+    "largely": {
+      "lemma": "largely",
+      "pos": "adverb",
+      "definition": "mostly; to a great extent",
+      "synonyms": [
+        "mostly",
+        "mainly",
+        "for the most part"
+      ],
+      "de": "weitgehend, größtenteils"
+    },
+    "sodium": {
+      "lemma": "sodium",
+      "pos": "noun",
+      "definition": "a chemical element found mainly in salt",
+      "synonyms": [
+        "salt",
+        "Na"
+      ],
+      "de": "das Natrium"
+    },
+    "carbonate": {
+      "lemma": "carbonate",
+      "pos": "noun",
+      "definition": "a chemical compound containing carbon and oxygen, as in limestone",
+      "synonyms": [
+        "mineral salt",
+        "calcium carbonate"
+      ],
+      "de": "das Karbonat"
+    },
+    "salt": {
+      "lemma": "salt",
+      "pos": "noun",
+      "definition": "a white mineral substance found in the ground and in seawater",
+      "synonyms": [
+        "sodium chloride",
+        "mineral"
+      ],
+      "de": "das Salz"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to let something stay as it is",
+      "synonyms": [
+        "kept",
+        "allowed to remain",
+        "retained"
+      ],
+      "de": "(so) lassen"
+    },
+    "briny": {
+      "lemma": "briny",
+      "pos": "adjective",
+      "definition": "very salty",
+      "synonyms": [
+        "salty",
+        "saline",
+        "brackish"
+      ],
+      "de": "salzig, Sole-"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid in seas, rivers and living bodies",
+      "synonyms": [
+        "H2O",
+        "liquid",
+        "fluid"
+      ],
+      "de": "das Wasser"
+    },
+    "reaches": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at a place",
+      "synonyms": [
+        "arrives at",
+        "gets to",
+        "comes to"
+      ],
+      "de": "erreichen"
+    },
+    "surface": {
+      "lemma": "surface",
+      "pos": "noun",
+      "definition": "the outside or top layer of something",
+      "synonyms": [
+        "exterior",
+        "face",
+        "outside"
+      ],
+      "de": "die Oberfläche"
+    },
+    "boils": {
+      "lemma": "boil",
+      "pos": "verb",
+      "definition": "to turn into gas by bubbling (here because of the very low pressure)",
+      "synonyms": [
+        "evaporates",
+        "vaporizes",
+        "bubbles off"
+      ],
+      "de": "kochen, verdampfen"
+    },
+    "freezes": {
+      "lemma": "freeze",
+      "pos": "verb",
+      "definition": "to turn to ice because of cold",
+      "synonyms": [
+        "solidifies",
+        "ices over",
+        "congeals"
+      ],
+      "de": "gefrieren"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "definition": "at a distance from a place",
+      "synonyms": [
+        "distant",
+        "off",
+        "removed"
+      ],
+      "de": "entfernt, weg"
+    },
+    "formed": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come into existence",
+      "synonyms": [
+        "develop",
+        "originate",
+        "arise"
+      ],
+      "de": "entstehen"
+    },
+    "million": {
+      "lemma": "million",
+      "pos": "number",
+      "definition": "the number 1,000,000",
+      "synonyms": [
+        "thousand thousand",
+        "1,000,000"
+      ],
+      "de": "die Million"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "ago": {
+      "lemma": "ago",
+      "pos": "adverb",
+      "definition": "before now",
+      "synonyms": [
+        "back",
+        "previously",
+        "since"
+      ],
+      "de": "vor (zeitlich)"
+    },
+    "researchers": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies something carefully to find out new facts",
+      "synonyms": [
+        "scientist",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Forscher, die Forscherin"
+    },
+    "proposed": {
+      "lemma": "propose",
+      "pos": "verb",
+      "definition": "to suggest an idea for others to consider",
+      "synonyms": [
+        "suggested",
+        "put forward",
+        "argued"
+      ],
+      "de": "vorschlagen"
+    },
+    "heat": {
+      "lemma": "heat",
+      "pos": "noun",
+      "definition": "high temperature ('heat wave' = a period of unusually hot weather or water)",
+      "synonyms": [
+        "warmth",
+        "hotness"
+      ],
+      "de": "die Hitze"
+    },
+    "impact": {
+      "lemma": "impact",
+      "pos": "noun",
+      "definition": "the hitting of one body against another, here an asteroid striking Ceres",
+      "synonyms": [
+        "collision",
+        "strike",
+        "crash"
+      ],
+      "de": "der Einschlag"
+    },
+    "melted": {
+      "lemma": "melt",
+      "pos": "verb",
+      "definition": "to turn from ice into water",
+      "synonyms": [
+        "thawed",
+        "liquefied",
+        "dissolved"
+      ],
+      "de": "schmelzen"
+    },
+    "subsurface": {
+      "lemma": "subsurface",
+      "pos": "adjective",
+      "definition": "lying below the surface",
+      "synonyms": [
+        "underground",
+        "buried",
+        "beneath the surface"
+      ],
+      "de": "unterirdisch"
+    },
+    "ice": {
+      "lemma": "ice",
+      "pos": "noun",
+      "definition": "water frozen into a solid",
+      "synonyms": [
+        "frozen water",
+        "frost"
+      ],
+      "de": "das Eis"
+    },
+    "produced": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to cause or bring about",
+      "synonyms": [
+        "caused",
+        "created",
+        "generated"
+      ],
+      "de": "hervorrufen, erzeugen"
+    },
+    "brine": {
+      "lemma": "brine",
+      "pos": "noun",
+      "definition": "water containing a lot of salt",
+      "synonyms": [
+        "salt water",
+        "saline solution",
+        "pickle"
+      ],
+      "de": "die Sole, die Salzlake"
+    },
+    "planetary": {
+      "lemma": "planetary",
+      "pos": "adjective",
+      "definition": "having to do with planets",
+      "synonyms": [
+        "planet-related",
+        "astronomical"
+      ],
+      "de": "planetar, Planeten-"
+    },
+    "scientist": {
+      "lemma": "scientist",
+      "pos": "noun",
+      "definition": "a person who studies the natural world in a systematic way",
+      "synonyms": [
+        "researcher",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Wissenschaftler, die Wissenschaftlerin"
+    },
+    "raúl": {
+      "lemma": "Raúl",
+      "pos": "proper noun",
+      "definition": "first name of Raúl Medina, a planetary scientist in the text",
+      "synonyms": [],
+      "de": "Raúl"
+    },
+    "medina": {
+      "lemma": "Medina",
+      "pos": "proper noun",
+      "definition": "surname of Raúl Medina, a planetary scientist in the text",
+      "synonyms": [],
+      "de": "Medina"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to mention or point out",
+      "synonyms": [
+        "observe",
+        "remark",
+        "point out"
+      ],
+      "de": "bemerken, feststellen"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "but; in spite of this",
+      "synonyms": [
+        "yet",
+        "nevertheless",
+        "still"
+      ],
+      "de": "jedoch"
+    },
+    "hydrated": {
+      "lemma": "hydrated",
+      "pos": "adjective",
+      "definition": "containing water bound into its chemical structure",
+      "synonyms": [
+        "water-bearing",
+        "hydrous"
+      ],
+      "de": "hydratisiert, wasserhaltig"
+    },
+    "chloride": {
+      "lemma": "chloride",
+      "pos": "noun",
+      "definition": "a compound of chlorine ('sodium chloride' = common salt)",
+      "synonyms": [
+        "salt",
+        "halide"
+      ],
+      "de": "das Chlorid"
+    },
+    "holds": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to contain or keep inside",
+      "synonyms": [
+        "contains",
+        "retains",
+        "keeps"
+      ],
+      "de": "enthalten"
+    },
+    "crystals": {
+      "lemma": "crystal",
+      "pos": "noun",
+      "definition": "a solid with a regular shape formed by its atoms",
+      "synonyms": [
+        "grain",
+        "mineral",
+        "prism"
+      ],
+      "de": "der Kristall"
+    },
+    "detected": {
+      "lemma": "detect",
+      "pos": "verb",
+      "definition": "to discover or notice something, especially with an instrument",
+      "synonyms": [
+        "picked up",
+        "registered",
+        "sensed"
+      ],
+      "de": "erfassen, nachweisen"
+    },
+    "central": {
+      "lemma": "central",
+      "pos": "adjective",
+      "definition": "most important; main",
+      "synonyms": [
+        "main",
+        "chief",
+        "key"
+      ],
+      "de": "zentral, Haupt-"
+    },
+    "deposit": {
+      "lemma": "deposit",
+      "pos": "noun",
+      "definition": "a layer of material left on a surface",
+      "synonyms": [
+        "layer",
+        "accumulation",
+        "sediment"
+      ],
+      "de": "die Ablagerung"
+    },
+    "loses": {
+      "lemma": "lose",
+      "pos": "verb",
+      "definition": "to have less of something than before",
+      "synonyms": [
+        "sheds",
+        "forfeits",
+        "gives up"
+      ],
+      "de": "verlieren"
+    },
+    "spectral": {
+      "lemma": "spectral",
+      "pos": "adjective",
+      "definition": "seen in the pattern of light a substance reflects or absorbs",
+      "synonyms": [
+        "spectroscopic",
+        "optical"
+      ],
+      "de": "spektral"
+    },
+    "signature": {
+      "lemma": "signature",
+      "pos": "noun",
+      "definition": "a distinctive pattern that identifies something",
+      "synonyms": [
+        "mark",
+        "trace",
+        "fingerprint"
+      ],
+      "de": "die Signatur, das Kennzeichen"
+    },
+    "reveals": {
+      "lemma": "reveal",
+      "pos": "verb",
+      "definition": "to make something known that was hidden",
+      "synonyms": [
+        "shows",
+        "discloses",
+        "uncovers"
+      ],
+      "de": "enthüllen, offenbaren"
+    },
+    "hundred": {
+      "lemma": "hundred",
+      "pos": "number",
+      "definition": "the number 100",
+      "synonyms": [
+        "one hundred",
+        "century"
+      ],
+      "de": "hundert"
+    },
+    "exposure": {
+      "lemma": "exposure",
+      "pos": "noun",
+      "definition": "the state of being uncovered and open to outside conditions",
+      "synonyms": [
+        "uncovering",
+        "openness",
+        "contact"
+      ],
+      "de": "die Aussetzung, das Freiliegen"
+    },
+    "airless": {
+      "lemma": "airless",
+      "pos": "adjective",
+      "definition": "without air or an atmosphere",
+      "synonyms": [
+        "atmosphereless",
+        "vacuum",
+        "airfree"
+      ],
+      "de": "luftleer"
+    },
+    "melt": {
+      "lemma": "melt",
+      "pos": "verb",
+      "definition": "to turn from a solid such as ice or snow into a liquid",
+      "synonyms": [
+        "thaw",
+        "dissolve",
+        "liquefy"
+      ],
+      "de": "schmelzen"
+    },
+    "frozen": {
+      "lemma": "frozen",
+      "pos": "adjective",
+      "definition": "turned to ice because of cold",
+      "synonyms": [
+        "iced",
+        "solidified",
+        "frosted"
+      ],
+      "de": "gefroren"
+    },
+    "solid": {
+      "lemma": "solid",
+      "pos": "adjective",
+      "definition": "firm and hard, not liquid or gas",
+      "synonyms": [
+        "rigid",
+        "hard",
+        "firm"
+      ],
+      "de": "fest"
+    },
+    "observation": {
+      "lemma": "observation",
+      "pos": "noun",
+      "definition": "something that someone has noticed or seen",
+      "synonyms": [
+        "finding",
+        "remark",
+        "note"
+      ],
+      "de": "die Beobachtung"
+    },
+    "suggests": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to indicate that something is probably true",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "probably": {
+      "lemma": "probably",
+      "pos": "adverb",
+      "definition": "very likely",
+      "synonyms": [
+        "likely",
+        "presumably",
+        "most likely"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "deposited": {
+      "lemma": "deposit",
+      "pos": "verb",
+      "definition": "to leave a layer of something on a surface",
+      "synonyms": [
+        "lay down",
+        "settle",
+        "leave"
+      ],
+      "de": "ablagern"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "adjective",
+      "definition": "final; coming at the end",
+      "synonyms": [
+        "final",
+        "closing",
+        "concluding"
+      ],
+      "de": "letzte(r)"
+    },
+    "shortly": {
+      "lemma": "shortly",
+      "pos": "adverb",
+      "definition": "soon; a short time",
+      "synonyms": [
+        "soon",
+        "not long",
+        "briefly"
+      ],
+      "de": "kurz"
+    },
+    "released": {
+      "lemma": "release",
+      "pos": "verb",
+      "definition": "to let a substance escape into the air or surroundings",
+      "synonyms": [
+        "emit",
+        "give off",
+        "discharge"
+      ],
+      "de": "freisetzen, abgeben"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "adverb",
+      "definition": "to the degree that is needed",
+      "synonyms": [
+        "sufficiently",
+        "adequately",
+        "amply"
+      ],
+      "de": "genug, ausreichend"
+    },
+    "lay": {
+      "lemma": "lie",
+      "pos": "verb",
+      "definition": "to be in a certain place or position",
+      "synonyms": [
+        "was",
+        "rested",
+        "sat"
+      ],
+      "de": "liegen"
+    },
+    "beneath": {
+      "lemma": "beneath",
+      "pos": "preposition",
+      "definition": "under; below",
+      "synonyms": [
+        "under",
+        "below",
+        "underneath"
+      ],
+      "de": "unter, unterhalb"
+    },
+    "reaching": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at a place",
+      "synonyms": [
+        "getting to",
+        "arriving at",
+        "attaining"
+      ],
+      "de": "erreichen"
+    },
+    "come": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "'come from' = to have something as its source",
+      "synonyms": [
+        "originate",
+        "derive",
+        "arise"
+      ],
+      "de": "stammen (aus), kommen (von)"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "retains": {
+      "lemma": "retain",
+      "pos": "verb",
+      "definition": "to keep something rather than remove it",
+      "synonyms": [
+        "keep",
+        "preserve",
+        "maintain"
+      ],
+      "de": "beibehalten, bewahren"
+    },
+    "reservoir": {
+      "lemma": "reservoir",
+      "pos": "noun",
+      "definition": "a region where a large supply of something is held",
+      "synonyms": [
+        "store",
+        "pool",
+        "source"
+      ],
+      "de": "das Reservoir, der Speicher"
+    },
+    "liquid": {
+      "lemma": "liquid",
+      "pos": "adjective",
+      "definition": "flowing freely like water",
+      "synonyms": [
+        "fluid",
+        "molten",
+        "runny"
+      ],
+      "de": "flüssig"
+    },
+    "crust": {
+      "lemma": "crust",
+      "pos": "noun",
+      "definition": "the hard outer layer of a planet or moon",
+      "synonyms": [
+        "outer layer",
+        "shell",
+        "surface rock"
+      ],
+      "de": "die Kruste"
+    },
+    "feeds": {
+      "lemma": "feed",
+      "pos": "verb",
+      "definition": "to supply something with the material it needs",
+      "synonyms": [
+        "supplies",
+        "provides",
+        "replenishes"
+      ],
+      "de": "speisen, versorgen"
+    },
+    "craters": {
+      "lemma": "crater",
+      "pos": "noun",
+      "definition": "a round hollow made by something hitting a surface",
+      "synonyms": [
+        "basin",
+        "hollow",
+        "pit"
+      ],
+      "de": "der Krater"
+    }
+  }
+}

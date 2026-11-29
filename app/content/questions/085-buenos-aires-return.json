@@ -1,0 +1,707 @@
+{
+  "id": "q-buenos-aires-return",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "Many Italians who settled in Buenos Aires between 1880 and 1910 later went back to Italy. Some scholars have explained differences in return migration chiefly by region of origin, noting that migrants from southern Italy were often described as seasonal sojourners. Historian Lucia Ferraro, who traced a sample of migrants for ten years after their arrival, contends instead that whether a migrant already had relatives settled in Argentina mattered more than where in Italy the migrant came from."
+    }
+  ],
+  "table": {
+    "title": "Italian migrants arriving in Buenos Aires, 1880–1910: share who returned to Italy within ten years",
+    "columns": [
+      "Region of origin",
+      "Relatives already in Argentina",
+      "Migrants in sample",
+      "Returned within ten years (%)"
+    ],
+    "rows": [
+      [
+        "Piedmont (north)",
+        "Yes",
+        "210",
+        "18"
+      ],
+      [
+        "Piedmont (north)",
+        "No",
+        "190",
+        "39"
+      ],
+      [
+        "Calabria (south)",
+        "Yes",
+        "240",
+        "21"
+      ],
+      [
+        "Calabria (south)",
+        "No",
+        "260",
+        "41"
+      ]
+    ]
+  },
+  "question": "Which choice most effectively uses data from the table to support Ferraro's contention?",
+  "choices": {
+    "A": "Migrants from Calabria without relatives in Argentina returned at a rate of 41 percent, compared with 18 percent for migrants from Piedmont who had relatives there.",
+    "B": "Within each region, migrants with relatives in Argentina returned at about half the rate of those without, while migrants with the same kin status returned at similar rates regardless of region.",
+    "C": "The sample contained more migrants from Calabria (500) than from Piedmont (400), and Calabrians without relatives in Argentina formed its largest group.",
+    "D": "Calabrian migrants returned at slightly higher rates than Piedmontese migrants did, both among those with relatives in Argentina and among those without."
+  },
+  "answer": "B",
+  "explanation": "Ferraro's claim compares two factors: kin ties should matter more than region. Choice B shows both: within Piedmont (18% vs. 39%) and Calabria (21% vs. 41%) having relatives roughly halves the return rate, while region barely changes it for the same kin status (18% vs. 21%; 39% vs. 41%).",
+  "why": {
+    "A": "True numbers, confounded comparison. The two groups differ in both region and kin ties, so the gap cannot show which factor matters more.",
+    "C": "True but irrelevant. Sample sizes say nothing about return rates.",
+    "D": "True but it supports the wrong factor. It shows region makes a small difference and says nothing about the much larger effect of kin ties."
+  },
+  "glossary": {
+    "italians": {
+      "lemma": "Italian",
+      "pos": "proper noun",
+      "definition": "people from Italy",
+      "synonyms": [],
+      "de": "die Italiener"
+    },
+    "settled": {
+      "lemma": "settle",
+      "pos": "verb",
+      "definition": "to make a home in a new place",
+      "synonyms": [
+        "made homes",
+        "established themselves",
+        "resided"
+      ],
+      "de": "ließen sich nieder"
+    },
+    "buenos": {
+      "lemma": "Buenos",
+      "pos": "proper noun",
+      "definition": "part of Buenos Aires, the capital of Argentina",
+      "synonyms": [],
+      "de": "Teil von Buenos Aires"
+    },
+    "aires": {
+      "lemma": "Aires",
+      "pos": "proper noun",
+      "definition": "part of Buenos Aires, the capital of Argentina",
+      "synonyms": [],
+      "de": "Teil von Buenos Aires"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "at a time after this",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "in time"
+      ],
+      "de": "später"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "definition": "to travel or move (with \"back\": to return)",
+      "synonyms": [
+        "traveled",
+        "returned",
+        "journeyed"
+      ],
+      "de": "gingen"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adverb",
+      "definition": "to the place one came from",
+      "synonyms": [
+        "home",
+        "homeward"
+      ],
+      "de": "zurück"
+    },
+    "italy": {
+      "lemma": "Italy",
+      "pos": "proper noun",
+      "definition": "a country in southern Europe",
+      "synonyms": [],
+      "de": "Italien"
+    },
+    "scholars": {
+      "lemma": "scholar",
+      "pos": "noun",
+      "definition": "academic experts in a subject",
+      "synonyms": [
+        "academics",
+        "researchers",
+        "experts"
+      ],
+      "de": "der Wissenschaftler"
+    },
+    "explained": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give the reason for something",
+      "synonyms": [
+        "accounted for",
+        "interpreted",
+        "justified"
+      ],
+      "de": "erklärt"
+    },
+    "differences": {
+      "lemma": "difference",
+      "pos": "noun",
+      "definition": "ways in which things are not the same",
+      "synonyms": [
+        "variations",
+        "disparities",
+        "gaps"
+      ],
+      "de": "der Unterschied"
+    },
+    "return": {
+      "lemma": "return",
+      "pos": "noun",
+      "definition": "the act of going back to a place",
+      "synonyms": [
+        "homecoming",
+        "going back"
+      ],
+      "de": "die Rückkehr"
+    },
+    "migration": {
+      "lemma": "migration",
+      "pos": "noun",
+      "definition": "movement of people from one place to another to live",
+      "synonyms": [
+        "movement",
+        "emigration",
+        "relocation"
+      ],
+      "de": "die Migration, die Wanderung"
+    },
+    "chiefly": {
+      "lemma": "chiefly",
+      "pos": "adverb",
+      "definition": "mainly",
+      "synonyms": [
+        "mainly",
+        "mostly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "region": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "an area of a country",
+      "synonyms": [
+        "area",
+        "province",
+        "district"
+      ],
+      "de": "die Region"
+    },
+    "origin": {
+      "lemma": "origin",
+      "pos": "noun",
+      "definition": "the place a person comes from",
+      "synonyms": [
+        "birthplace",
+        "source",
+        "roots"
+      ],
+      "de": "die Herkunft"
+    },
+    "noting": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to point out or mention",
+      "synonyms": [
+        "observing",
+        "remarking",
+        "pointing out"
+      ],
+      "de": "anmerkend"
+    },
+    "migrants": {
+      "lemma": "migrant",
+      "pos": "noun",
+      "definition": "people who move to another place to live or work",
+      "synonyms": [
+        "emigrants",
+        "immigrants",
+        "newcomers"
+      ],
+      "de": "der Migrant, der Auswanderer"
+    },
+    "southern": {
+      "lemma": "southern",
+      "pos": "adjective",
+      "definition": "in or from the south",
+      "synonyms": [
+        "south",
+        "meridional"
+      ],
+      "de": "südlich, Süd-"
+    },
+    "described": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to portray in words",
+      "synonyms": [
+        "characterized",
+        "portrayed",
+        "depicted"
+      ],
+      "de": "beschrieben"
+    },
+    "seasonal": {
+      "lemma": "seasonal",
+      "pos": "adjective",
+      "definition": "happening only during certain times of year",
+      "synonyms": [
+        "periodic",
+        "temporary",
+        "intermittent"
+      ],
+      "de": "saisonal"
+    },
+    "sojourners": {
+      "lemma": "sojourner",
+      "pos": "noun",
+      "definition": "people who stay somewhere only temporarily",
+      "synonyms": [
+        "temporary residents",
+        "visitors",
+        "transients"
+      ],
+      "de": "der Gast auf Zeit, der Durchreisende"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "an expert who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "lucia": {
+      "lemma": "Lucia",
+      "pos": "proper noun",
+      "definition": "first name of the historian in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Historikerin"
+    },
+    "ferraro": {
+      "lemma": "Ferraro",
+      "pos": "proper noun",
+      "definition": "family name of the historian in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Historikerin"
+    },
+    "traced": {
+      "lemma": "trace",
+      "pos": "verb",
+      "definition": "to follow the course of someone over time",
+      "synonyms": [
+        "tracked",
+        "followed",
+        "followed up"
+      ],
+      "de": "verfolgte"
+    },
+    "sample": {
+      "lemma": "sample",
+      "pos": "noun",
+      "definition": "a group selected from a larger group for study",
+      "synonyms": [
+        "selection",
+        "subset",
+        "cross-section"
+      ],
+      "de": "die Stichprobe"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "periods of twelve months",
+      "synonyms": [
+        "twelvemonths",
+        "annums"
+      ],
+      "de": "die Jahre"
+    },
+    "arrival": {
+      "lemma": "arrival",
+      "pos": "noun",
+      "definition": "the act of reaching a place",
+      "synonyms": [
+        "coming",
+        "landing",
+        "entry"
+      ],
+      "de": "die Ankunft"
+    },
+    "contends": {
+      "lemma": "contend",
+      "pos": "verb",
+      "definition": "to argue or claim",
+      "synonyms": [
+        "argues",
+        "maintains",
+        "asserts"
+      ],
+      "de": "behauptet"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative",
+      "synonyms": [
+        "rather",
+        "alternatively"
+      ],
+      "de": "stattdessen"
+    },
+    "migrant": {
+      "lemma": "migrant",
+      "pos": "noun",
+      "definition": "a person who moves to another place to live or work",
+      "synonyms": [
+        "emigrant",
+        "immigrant",
+        "newcomer"
+      ],
+      "de": "der Migrant, der Auswanderer"
+    },
+    "relatives": {
+      "lemma": "relative",
+      "pos": "noun",
+      "definition": "members of one's family",
+      "synonyms": [
+        "kin",
+        "family members",
+        "relations"
+      ],
+      "de": "der Verwandte"
+    },
+    "argentina": {
+      "lemma": "Argentina",
+      "pos": "proper noun",
+      "definition": "a country in southern South America",
+      "synonyms": [],
+      "de": "Argentinien"
+    },
+    "mattered": {
+      "lemma": "matter",
+      "pos": "verb",
+      "definition": "to be important; to make a difference",
+      "synonyms": [
+        "counted",
+        "was significant",
+        "made a difference"
+      ],
+      "de": "zählte, war wichtig"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to originate or be supplied from a source",
+      "synonyms": [
+        "originated",
+        "derived",
+        "arrived"
+      ],
+      "de": "kam, stammte"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers offered",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Wahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that achieves the intended result",
+      "synonyms": [
+        "successfully",
+        "persuasively",
+        "well"
+      ],
+      "de": "wirkungsvoll, wirksam"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employs",
+        "draws on",
+        "applies"
+      ],
+      "de": "verwendet, nutzt"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and figures collected for study",
+      "synonyms": [
+        "figures",
+        "statistics",
+        "information"
+      ],
+      "de": "die Daten"
+    },
+    "table": {
+      "lemma": "table",
+      "pos": "noun",
+      "definition": "an arrangement of figures in rows and columns",
+      "synonyms": [
+        "chart",
+        "grid",
+        "tabulation"
+      ],
+      "de": "die Tabelle"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to provide evidence for",
+      "synonyms": [
+        "back up",
+        "bear out",
+        "strengthen"
+      ],
+      "de": "stützen"
+    },
+    "contention": {
+      "lemma": "contention",
+      "pos": "noun",
+      "definition": "an argument or claim put forward",
+      "synonyms": [
+        "claim",
+        "assertion",
+        "argument"
+      ],
+      "de": "die Behauptung, die These"
+    },
+    "calabria": {
+      "lemma": "Calabria",
+      "pos": "proper noun",
+      "definition": "a region at the southern tip of mainland Italy",
+      "synonyms": [],
+      "de": "Kalabrien"
+    },
+    "returned": {
+      "lemma": "return",
+      "pos": "verb",
+      "definition": "to go back to a place",
+      "synonyms": [
+        "went back",
+        "came back",
+        "went home"
+      ],
+      "de": "kehrten zurück"
+    },
+    "rate": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "a proportion measured against a total",
+      "synonyms": [
+        "proportion",
+        "percentage",
+        "ratio"
+      ],
+      "de": "die Rate, die Quote"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "definition": "parts out of every hundred",
+      "synonyms": [
+        "per cent",
+        "percentage"
+      ],
+      "de": "das Prozent"
+    },
+    "compared": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to set beside in order to show differences",
+      "synonyms": [
+        "contrasted",
+        "measured against"
+      ],
+      "de": "verglichen"
+    },
+    "piedmont": {
+      "lemma": "Piedmont",
+      "pos": "proper noun",
+      "definition": "a region of northwestern Italy",
+      "synonyms": [],
+      "de": "Piemont"
+    },
+    "half": {
+      "lemma": "half",
+      "pos": "noun",
+      "definition": "one of two equal parts",
+      "synonyms": [
+        "fifty percent"
+      ],
+      "de": "die Hälfte"
+    },
+    "kin": {
+      "lemma": "kin",
+      "pos": "noun",
+      "definition": "family relations",
+      "synonyms": [
+        "relatives",
+        "family",
+        "kindred"
+      ],
+      "de": "die Verwandtschaft"
+    },
+    "status": {
+      "lemma": "status",
+      "pos": "noun",
+      "definition": "position or condition",
+      "synonyms": [
+        "condition",
+        "situation",
+        "standing"
+      ],
+      "de": "der Status"
+    },
+    "similar": {
+      "lemma": "similar",
+      "pos": "adjective",
+      "definition": "nearly the same",
+      "synonyms": [
+        "comparable",
+        "alike",
+        "close"
+      ],
+      "de": "ähnlich"
+    },
+    "rates": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "proportions measured against a total",
+      "synonyms": [
+        "proportions",
+        "percentages",
+        "ratios"
+      ],
+      "de": "die Raten"
+    },
+    "regardless": {
+      "lemma": "regardless",
+      "pos": "adverb",
+      "definition": "without being affected by (with \"of\")",
+      "synonyms": [
+        "irrespective",
+        "independently",
+        "no matter"
+      ],
+      "de": "unabhängig"
+    },
+    "contained": {
+      "lemma": "contain",
+      "pos": "verb",
+      "definition": "to include within it",
+      "synonyms": [
+        "included",
+        "held",
+        "comprised"
+      ],
+      "de": "enthielt"
+    },
+    "calabrians": {
+      "lemma": "Calabrian",
+      "pos": "proper noun",
+      "definition": "people from Calabria in southern Italy",
+      "synonyms": [],
+      "de": "die Kalabrier"
+    },
+    "formed": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to make up",
+      "synonyms": [
+        "made up",
+        "constituted",
+        "composed"
+      ],
+      "de": "bildeten"
+    },
+    "largest": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "biggest in size or number",
+      "synonyms": [
+        "biggest",
+        "greatest"
+      ],
+      "de": "größte"
+    },
+    "group": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of people classed together",
+      "synonyms": [
+        "category",
+        "set",
+        "cluster"
+      ],
+      "de": "die Gruppe"
+    },
+    "calabrian": {
+      "lemma": "Calabrian",
+      "pos": "proper noun",
+      "definition": "from Calabria in southern Italy",
+      "synonyms": [],
+      "de": "kalabrisch"
+    },
+    "slightly": {
+      "lemma": "slightly",
+      "pos": "adverb",
+      "definition": "by a small amount",
+      "synonyms": [
+        "a little",
+        "marginally",
+        "somewhat"
+      ],
+      "de": "etwas, geringfügig"
+    },
+    "higher": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater in amount",
+      "synonyms": [
+        "greater",
+        "larger",
+        "bigger"
+      ],
+      "de": "höher"
+    },
+    "piedmontese": {
+      "lemma": "Piedmontese",
+      "pos": "proper noun",
+      "definition": "from Piedmont in northwestern Italy",
+      "synonyms": [],
+      "de": "piemontesisch"
+    }
+  }
+}

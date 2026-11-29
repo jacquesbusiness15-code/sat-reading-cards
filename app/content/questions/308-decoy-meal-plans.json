@@ -1,0 +1,727 @@
+{
+  "id": "q-decoy-meal-plans",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "A decoy is an option that is clearly worse than one existing option but not clearly worse than another; adding it can shift choices toward the option it is worse than."
+    },
+    {
+      "kind": "note",
+      "text": "Economist Tobias Reinholt offered customers of a meal-kit company two plans: three meals a week for $60 or five meals a week for $85."
+    },
+    {
+      "kind": "note",
+      "text": "Among new customers, 31% chose the five-meal plan; when a decoy plan (four meals a week for $84) was added, 47% did. Almost no one chose the decoy."
+    },
+    {
+      "kind": "note",
+      "text": "Among customers who had subscribed for more than a year, 52% chose the five-meal plan without the decoy and 55% with it."
+    },
+    {
+      "kind": "note",
+      "text": "Reinholt suggests that experienced customers know their own needs and pay less attention to how the plans compare."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to emphasize that the decoy's effect depended on how experienced the customers were. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Long-time subscribers favored the five-meal plan more than new customers did whether or not the decoy was offered: 52% and 55% of them chose it, against 31% and 47%.",
+    "B": "Though almost no one chose the four-meal decoy, adding it raised the five-meal plan's share among new customers (to 47%) and among long-time subscribers (to 55%) alike.",
+    "C": "Adding the four-meal decoy changed the share of long-time subscribers choosing the five-meal plan by 3 percentage points and the share of new customers by 16.",
+    "D": "With the decoy on offer, 55% of long-time subscribers chose the five-meal plan, compared with 47% of new customers, a gap that Reinholt links to experienced customers knowing their needs."
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "For the decoy's effect to depend on experience, the size of the effect must differ between the groups, so a choice has to compare the change the decoy caused in each group. C does: 52% to 55% is a change of 3 points for long-time subscribers, and 31% to 47% is a change of 16 points for new customers.",
+  "why": {
+    "A": "It compares the groups with all four figures, but what it shows is that experienced customers preferred the larger plan in both conditions, a difference in baseline preference, not in how much the decoy moved them.",
+    "B": "It reports the decoy's effect in both groups, but by giving only the end points and joining them with \"alike\" it stresses that the decoy worked for everyone, the opposite of the goal.",
+    "D": "The strongest trap: it compares the two groups and brings in Reinholt's explanation about experience, but it compares them only with the decoy present. A gap in that one condition says nothing about the decoy's effect; the experienced customers were already ahead without it (52% against 31%)."
+  },
+  "glossary": {
+    "decoy": {
+      "lemma": "decoy",
+      "pos": "noun",
+      "definition": "something used to lure people toward a choice; here, an option meant to make another look better",
+      "synonyms": [
+        "lure",
+        "bait",
+        "foil"
+      ],
+      "de": "der Köder, die Lockvogel-Option"
+    },
+    "option": {
+      "lemma": "option",
+      "pos": "noun",
+      "definition": "one of the things you can choose",
+      "synonyms": [
+        "choice",
+        "alternative",
+        "possibility"
+      ],
+      "de": "die Option, die Wahlmöglichkeit"
+    },
+    "clearly": {
+      "lemma": "clearly",
+      "pos": "adverb",
+      "definition": "in a way that is obvious",
+      "synonyms": [
+        "obviously",
+        "plainly",
+        "evidently"
+      ],
+      "de": "eindeutig, deutlich"
+    },
+    "worse": {
+      "lemma": "bad",
+      "pos": "adjective",
+      "definition": "less good (comparative of \"bad\")",
+      "synonyms": [
+        "inferior",
+        "poorer",
+        "lesser"
+      ],
+      "de": "schlechter"
+    },
+    "existing": {
+      "lemma": "existing",
+      "pos": "adjective",
+      "definition": "already in use",
+      "synonyms": [
+        "current",
+        "present",
+        "established"
+      ],
+      "de": "bestehend, vorhanden"
+    },
+    "adding": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to put something with something else",
+      "synonyms": [
+        "include",
+        "attach",
+        "append"
+      ],
+      "de": "hinzufügen"
+    },
+    "shift": {
+      "lemma": "shift",
+      "pos": "verb",
+      "definition": "to move or change something to a different position",
+      "synonyms": [
+        "move",
+        "sway",
+        "redirect"
+      ],
+      "de": "verschieben, lenken"
+    },
+    "choices": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "decisions about which thing to take",
+      "synonyms": [
+        "selections",
+        "decisions",
+        "picks"
+      ],
+      "de": "die Wahl, die Entscheidung"
+    },
+    "economist": {
+      "lemma": "economist",
+      "pos": "noun",
+      "definition": "an expert who studies how money, trade and markets work",
+      "synonyms": [
+        "economic scholar",
+        "financial analyst"
+      ],
+      "de": "der Ökonom, die Ökonomin"
+    },
+    "tobias": {
+      "lemma": "Tobias Reinholt",
+      "pos": "proper noun",
+      "definition": "first name of Tobias Reinholt, an economist in the notes (an invented scholar)",
+      "synonyms": [],
+      "de": "Tobias (Vorname)"
+    },
+    "reinholt": {
+      "lemma": "Reinholt",
+      "pos": "proper noun",
+      "definition": "family name of Tobias Reinholt, an economist in the notes",
+      "synonyms": [],
+      "de": "Reinholt (Nachname)"
+    },
+    "offered": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to give or provide (here in the perfect form \"have offered\")",
+      "synonyms": [
+        "provided",
+        "given",
+        "afforded"
+      ],
+      "de": "bieten, liefern"
+    },
+    "customers": {
+      "lemma": "customer",
+      "pos": "noun",
+      "definition": "people who buy from a business",
+      "synonyms": [
+        "clients",
+        "buyers",
+        "shoppers"
+      ],
+      "de": "der Kunde"
+    },
+    "meal-kit": {
+      "lemma": "meal kit",
+      "pos": "noun",
+      "definition": "used before a noun: a box of ingredients and recipes for cooking meals at home, delivered by a company",
+      "synonyms": [
+        "recipe-box",
+        "food-box"
+      ],
+      "de": "der Kochbox-"
+    },
+    "company": {
+      "lemma": "company",
+      "pos": "noun",
+      "definition": "a business that sells goods or services",
+      "synonyms": [
+        "firm",
+        "business",
+        "enterprise"
+      ],
+      "de": "die Firma, das Unternehmen"
+    },
+    "plans": {
+      "lemma": "plan",
+      "pos": "noun",
+      "definition": "options of a service that a customer can sign up for",
+      "synonyms": [
+        "packages",
+        "options",
+        "subscriptions"
+      ],
+      "de": "der Tarif, das Abo"
+    },
+    "meals": {
+      "lemma": "meal",
+      "pos": "noun",
+      "definition": "an occasion when people eat together",
+      "synonyms": [
+        "dinners",
+        "repasts",
+        "mealtimes"
+      ],
+      "de": "die Mahlzeit"
+    },
+    "week": {
+      "lemma": "week",
+      "pos": "noun",
+      "definition": "a period of seven days",
+      "synonyms": [
+        "seven days"
+      ],
+      "de": "die Woche"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "having only just started (\"new customers\": those who have just signed up)",
+      "synonyms": [
+        "recent",
+        "fresh",
+        "first-time"
+      ],
+      "de": "neu"
+    },
+    "chose": {
+      "lemma": "choose",
+      "pos": "verb",
+      "definition": "to decide to do something",
+      "synonyms": [
+        "decided",
+        "elected",
+        "opted"
+      ],
+      "de": "entschieden sich"
+    },
+    "five-meal": {
+      "lemma": "five-meal",
+      "pos": "adjective",
+      "definition": "giving five meals",
+      "synonyms": [
+        "five-dinner"
+      ],
+      "de": "mit fünf Mahlzeiten"
+    },
+    "plan": {
+      "lemma": "plan",
+      "pos": "noun",
+      "definition": "an option of a service that a customer can sign up for",
+      "synonyms": [
+        "package",
+        "option",
+        "subscription"
+      ],
+      "de": "der Tarif, das Abo"
+    },
+    "added": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to put something with something else",
+      "synonyms": [
+        "included",
+        "inserted",
+        "introduced"
+      ],
+      "de": "hinzufügen"
+    },
+    "subscribed": {
+      "lemma": "subscribe",
+      "pos": "verb",
+      "definition": "to pay regularly to receive a service",
+      "synonyms": [
+        "signed up",
+        "enrolled",
+        "registered"
+      ],
+      "de": "abonniert haben"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "suggests": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to put forward an idea or explanation",
+      "synonyms": [
+        "proposes",
+        "argues",
+        "posits"
+      ],
+      "de": "vermuten, vorschlagen"
+    },
+    "experienced": {
+      "lemma": "experienced",
+      "pos": "adjective",
+      "definition": "having done something many times before",
+      "synonyms": [
+        "seasoned",
+        "practiced",
+        "veteran"
+      ],
+      "de": "erfahren"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "to be aware that something is true",
+      "synonyms": [
+        "realize",
+        "be aware",
+        "understand"
+      ],
+      "de": "wissen"
+    },
+    "needs": {
+      "lemma": "need",
+      "pos": "noun",
+      "definition": "the things a person requires",
+      "synonyms": [
+        "requirements",
+        "wants",
+        "demands"
+      ],
+      "de": "der Bedarf, die Bedürfnisse"
+    },
+    "pay": {
+      "lemma": "pay",
+      "pos": "verb",
+      "definition": "(\"pay attention\") to give attention to something",
+      "synonyms": [
+        "give",
+        "devote"
+      ],
+      "de": "(Aufmerksamkeit) schenken"
+    },
+    "attention": {
+      "lemma": "attention",
+      "pos": "noun",
+      "definition": "the act of noticing or thinking about something carefully",
+      "synonyms": [
+        "notice",
+        "heed",
+        "consideration"
+      ],
+      "de": "die Aufmerksamkeit"
+    },
+    "compare": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to look at things to see how they are alike or different",
+      "synonyms": [
+        "contrast",
+        "weigh",
+        "match up"
+      ],
+      "de": "vergleichen"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "written down",
+        "made",
+        "jotted down"
+      ],
+      "de": "(Notizen) machen, anfertigen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "short pieces of writing that help you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "emphasize": {
+      "lemma": "emphasize",
+      "pos": "verb",
+      "definition": "to give special importance to something",
+      "synonyms": [
+        "stress",
+        "highlight",
+        "underline"
+      ],
+      "de": "betonen, hervorheben"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a change that something causes",
+      "synonyms": [
+        "impact",
+        "influence",
+        "result"
+      ],
+      "de": "die Wirkung, der Effekt"
+    },
+    "depended": {
+      "lemma": "depend",
+      "pos": "verb",
+      "definition": "to be caused or controlled by something (\"depend on\")",
+      "synonyms": [
+        "relied",
+        "rested",
+        "hinged"
+      ],
+      "de": "abhängen (von)"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "long-time": {
+      "lemma": "long-time",
+      "pos": "adjective",
+      "definition": "having been so for a long time",
+      "synonyms": [
+        "longstanding",
+        "veteran",
+        "established"
+      ],
+      "de": "langjährig"
+    },
+    "subscribers": {
+      "lemma": "subscriber",
+      "pos": "noun",
+      "definition": "people who pay regularly to receive a service",
+      "synonyms": [
+        "members",
+        "customers",
+        "regulars"
+      ],
+      "de": "der Abonnent"
+    },
+    "favored": {
+      "lemma": "favor",
+      "pos": "verb",
+      "definition": "to prefer or choose one thing over others",
+      "synonyms": [
+        "prefer",
+        "choose",
+        "embrace"
+      ],
+      "de": "bevorzugen"
+    },
+    "four-meal": {
+      "lemma": "four-meal",
+      "pos": "adjective",
+      "definition": "giving four meals",
+      "synonyms": [
+        "four-dinner"
+      ],
+      "de": "mit vier Mahlzeiten"
+    },
+    "raised": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to make higher",
+      "synonyms": [
+        "lifted",
+        "increased",
+        "boosted"
+      ],
+      "de": "erhöhen, anheben"
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "noun",
+      "definition": "a part of something that is divided among several people",
+      "synonyms": [
+        "portion",
+        "part",
+        "cut"
+      ],
+      "de": "der Anteil"
+    },
+    "alike": {
+      "lemma": "alike",
+      "pos": "adverb",
+      "definition": "in the same way; equally",
+      "synonyms": [
+        "equally",
+        "likewise",
+        "similarly"
+      ],
+      "de": "gleichermaßen"
+    },
+    "changed": {
+      "lemma": "change",
+      "pos": "verb",
+      "definition": "to become different",
+      "synonyms": [
+        "altered",
+        "grown different",
+        "transformed"
+      ],
+      "de": "sich verändern"
+    },
+    "choosing": {
+      "lemma": "choose",
+      "pos": "verb",
+      "definition": "picking one thing from several",
+      "synonyms": [
+        "selecting",
+        "picking",
+        "opting for"
+      ],
+      "de": "wählen"
+    },
+    "percentage": {
+      "lemma": "percentage",
+      "pos": "noun",
+      "definition": "an amount expressed as parts of one hundred ('percentage points')",
+      "synonyms": [
+        "proportion",
+        "share",
+        "rate"
+      ],
+      "de": "der Prozentsatz (Prozentpunkte)"
+    },
+    "points": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "units on a scale (\"percentage points\")",
+      "synonyms": [
+        "units",
+        "steps"
+      ],
+      "de": "der Punkt (Prozentpunkt)"
+    },
+    "offer": {
+      "lemma": "offer",
+      "pos": "noun",
+      "definition": "(\"on offer\") available to be chosen",
+      "synonyms": [
+        "available",
+        "for sale"
+      ],
+      "de": "im Angebot"
+    },
+    "compared": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to look at things to see how they are alike or different",
+      "synonyms": [
+        "contrasted",
+        "set side by side",
+        "weighed"
+      ],
+      "de": "vergleichen"
+    },
+    "gap": {
+      "lemma": "gap",
+      "pos": "noun",
+      "definition": "a difference between two amounts",
+      "synonyms": [
+        "difference",
+        "margin",
+        "disparity"
+      ],
+      "de": "der Abstand, die Lücke"
+    },
+    "links": {
+      "lemma": "link",
+      "pos": "verb",
+      "definition": "to say that one thing is connected to another",
+      "synonyms": [
+        "connects",
+        "ties",
+        "relates"
+      ],
+      "de": "verknüpfen, in Verbindung bringen"
+    },
+    "knowing": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "to be sure about something",
+      "synonyms": [
+        "be sure",
+        "understand",
+        "be aware"
+      ],
+      "de": "wissen"
+    }
+  }
+}

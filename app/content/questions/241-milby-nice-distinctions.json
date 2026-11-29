@@ -1,0 +1,682 @@
+{
+  "id": "q-milby-nice-distinctions",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "The following text is from George Eliot's 1858 book Scenes of Clerical Life. The people of the town of Milby have been spreading damaging gossip about a newcomer, the Countess Czerlaski."
+    },
+    {
+      "text": "I am by no means sure that if the good people of Milby had known the truth about the Countess Czerlaski, they would not have been considerably disappointed to find that it was very far from being as bad as they imagined. ______ distinctions are troublesome. It is so much easier to say that a thing is black, than to discriminate the particular shade of brown, blue, or green, to which it really belongs. It is so much easier to make up your mind that your neighbour is good for nothing, than to enter into all the circumstances that would oblige you to modify that opinion."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "Charitable",
+    "B": "Sharp",
+    "C": "Learned",
+    "D": "Nice"
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "The two sentences after the blank define the kind of distinction meant. Calling a thing \"black\" is the easy, crude judgment; the troublesome one is to \"discriminate the particular shade of brown, blue, or green,\" that is, to tell apart close gradations. Likewise, condemning a neighbour outright is easy, while weighing \"all the circumstances\" that would \"modify\" the opinion is hard. The troublesome distinctions are therefore fine, exact ones. \"Nice\" has exactly that older sense here: precise, subtle, requiring careful discrimination (as in \"a nice point\").",
+  "why": {
+    "A": "The strongest trap: the last sentence is about being fairer to a neighbour, so kindness seems to be the issue. But the sentence before it shows that what is hard is the fineness of the distinction (a shade rather than plain black), and a distinction is not itself kind or unkind; the Milby people are reluctant to draw any delicate distinction at all.",
+    "B": "Reverses the point. A sharp distinction is a clear-cut, marked one, like calling a thing simply \"black.\" The text says such judgments are the easy ones; the troublesome ones are those between close shades.",
+    "C": "True in the world that scholarly distinctions can be hard, but the text's examples are everyday judgments (a colour, a neighbour), and the difficulty it names is fineness, not learning."
+  },
+  "glossary": {
+    "following": {
+      "lemma": "following",
+      "pos": "adjective",
+      "definition": "coming next in time",
+      "synonyms": [
+        "next",
+        "subsequent",
+        "succeeding"
+      ],
+      "de": "folgend, nachfolgend"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate in meaning",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "präzise, genau"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language that has a meaning",
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words that express one idea",
+      "synonyms": [
+        "expression",
+        "wording",
+        "term"
+      ],
+      "de": "die Wendung, der Ausdruck"
+    },
+    "town": {
+      "lemma": "town",
+      "pos": "noun",
+      "definition": "a settlement larger than a village",
+      "synonyms": [
+        "municipality",
+        "city",
+        "borough"
+      ],
+      "de": "die Stadt"
+    },
+    "george": {
+      "lemma": "George",
+      "pos": "proper noun",
+      "definition": "first name of George Eliot, pen name of the English novelist Mary Ann Evans (1819–1880)",
+      "synonyms": [],
+      "de": "George (Vorname)"
+    },
+    "eliot": {
+      "lemma": "Eliot",
+      "pos": "proper noun",
+      "definition": "surname in George Eliot, pen name of the English novelist Mary Ann Evans (1819–1880)",
+      "synonyms": [],
+      "de": "Eliot (Nachname)"
+    },
+    "book": {
+      "lemma": "book",
+      "pos": "noun",
+      "definition": "a long written work published as one volume",
+      "synonyms": [
+        "volume",
+        "work",
+        "publication"
+      ],
+      "de": "das Buch"
+    },
+    "scenes": {
+      "lemma": "scene",
+      "pos": "noun",
+      "definition": "a short piece showing part of life; here, stories or sketches",
+      "synonyms": [
+        "sketches",
+        "pictures",
+        "episodes"
+      ],
+      "de": "die Szenen"
+    },
+    "clerical": {
+      "lemma": "clerical",
+      "pos": "adjective",
+      "definition": "relating to the clergy, the priests and ministers of a church",
+      "synonyms": [
+        "ecclesiastical",
+        "priestly",
+        "pastoral"
+      ],
+      "de": "geistlich, klerikal"
+    },
+    "life": {
+      "lemma": "life",
+      "pos": "noun",
+      "definition": "the way people live; here, the daily life of a group",
+      "synonyms": [
+        "existence",
+        "living",
+        "way of life"
+      ],
+      "de": "das Leben"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "definition": "the persons living in a place",
+      "synonyms": [
+        "inhabitants",
+        "residents",
+        "folk"
+      ],
+      "de": "die Leute, die Bewohner"
+    },
+    "milby": {
+      "lemma": "Milby",
+      "pos": "proper noun",
+      "definition": "an imaginary English town in George Eliot's stories",
+      "synonyms": [],
+      "de": "Milby (erfundene Stadt)"
+    },
+    "spreading": {
+      "lemma": "spread",
+      "pos": "verb",
+      "definition": "passing on to many people",
+      "synonyms": [
+        "circulating",
+        "broadcasting",
+        "passing around"
+      ],
+      "de": "verbreiten"
+    },
+    "damaging": {
+      "lemma": "damaging",
+      "pos": "adjective",
+      "definition": "harming someone's good name",
+      "synonyms": [
+        "harmful",
+        "hurtful",
+        "injurious"
+      ],
+      "de": "schädlich, rufschädigend"
+    },
+    "gossip": {
+      "lemma": "gossip",
+      "pos": "noun",
+      "definition": "talk about other people's private lives, often untrue",
+      "synonyms": [
+        "rumor",
+        "hearsay",
+        "tittle-tattle"
+      ],
+      "de": "der Klatsch, der Tratsch"
+    },
+    "newcomer": {
+      "lemma": "newcomer",
+      "pos": "noun",
+      "definition": "a person who has recently arrived in a place",
+      "synonyms": [
+        "arrival",
+        "stranger",
+        "incomer"
+      ],
+      "de": "der Neuankömmling"
+    },
+    "countess": {
+      "lemma": "countess",
+      "pos": "noun",
+      "definition": "a woman of noble rank, the wife of a count or earl",
+      "synonyms": [
+        "noblewoman",
+        "lady",
+        "peeress"
+      ],
+      "de": "die Gräfin"
+    },
+    "czerlaski": {
+      "lemma": "Czerlaski",
+      "pos": "proper noun",
+      "definition": "surname of the Countess Czerlaski, a character in the story",
+      "synonyms": [],
+      "de": "Czerlaski (Nachname)"
+    },
+    "means": {
+      "lemma": "means",
+      "pos": "noun",
+      "definition": "a way of doing something; \"by no means\" = not at all",
+      "synonyms": [
+        "way",
+        "method"
+      ],
+      "de": "das Mittel; \"by no means\" = keineswegs"
+    },
+    "sure": {
+      "lemma": "sure",
+      "pos": "adjective",
+      "definition": "certain; confident that something is true",
+      "synonyms": [
+        "certain",
+        "confident",
+        "positive"
+      ],
+      "de": "sicher"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "definition": "here, decent and respectable (said a little ironically)",
+      "synonyms": [
+        "decent",
+        "respectable",
+        "worthy"
+      ],
+      "de": "gut, brav, anständig"
+    },
+    "known": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "had information about; been aware of",
+      "synonyms": [
+        "learned",
+        "been aware of",
+        "realized"
+      ],
+      "de": "wissen, kennen"
+    },
+    "truth": {
+      "lemma": "truth",
+      "pos": "noun",
+      "definition": "the real facts about something",
+      "synonyms": [
+        "facts",
+        "reality",
+        "actuality"
+      ],
+      "de": "die Wahrheit"
+    },
+    "considerably": {
+      "lemma": "considerably",
+      "pos": "adverb",
+      "definition": "to a large degree",
+      "synonyms": [
+        "greatly",
+        "substantially",
+        "markedly"
+      ],
+      "de": "erheblich, beträchtlich"
+    },
+    "disappointed": {
+      "lemma": "disappointed",
+      "pos": "adjective",
+      "definition": "unhappy because something was not as one hoped",
+      "synonyms": [
+        "let down",
+        "dissatisfied",
+        "disheartened"
+      ],
+      "de": "enttäuscht"
+    },
+    "find": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to learn or discover",
+      "synonyms": [
+        "discover",
+        "learn",
+        "realize"
+      ],
+      "de": "feststellen, herausfinden"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "to a great degree; \"very far from\" = not at all",
+      "synonyms": [
+        "greatly",
+        "much",
+        "a long way"
+      ],
+      "de": "weit"
+    },
+    "bad": {
+      "lemma": "bad",
+      "pos": "adjective",
+      "definition": "wicked or shameful",
+      "synonyms": [
+        "wicked",
+        "shameful",
+        "disreputable"
+      ],
+      "de": "schlecht, schlimm"
+    },
+    "imagined": {
+      "lemma": "imagine",
+      "pos": "verb",
+      "definition": "pictured in the mind; supposed",
+      "synonyms": [
+        "supposed",
+        "pictured",
+        "fancied"
+      ],
+      "de": "sich vorstellen, vermuten"
+    },
+    "distinctions": {
+      "lemma": "distinction",
+      "pos": "noun",
+      "definition": "differences that a person notices or points out between things",
+      "synonyms": [
+        "differentiations",
+        "discriminations",
+        "contrasts"
+      ],
+      "de": "die Unterscheidungen"
+    },
+    "troublesome": {
+      "lemma": "troublesome",
+      "pos": "adjective",
+      "definition": "causing difficulty or annoyance",
+      "synonyms": [
+        "bothersome",
+        "difficult",
+        "tiresome"
+      ],
+      "de": "lästig, mühsam"
+    },
+    "easier": {
+      "lemma": "easy",
+      "pos": "adjective",
+      "definition": "(easier) needing less effort",
+      "synonyms": [
+        "simpler",
+        "less demanding",
+        "more effortless"
+      ],
+      "de": "leichter, einfacher"
+    },
+    "say": {
+      "lemma": "say",
+      "pos": "verb",
+      "definition": "to state in words",
+      "synonyms": [
+        "state",
+        "declare",
+        "claim"
+      ],
+      "de": "sagen"
+    },
+    "thing": {
+      "lemma": "thing",
+      "pos": "noun",
+      "definition": "an object or matter",
+      "synonyms": [
+        "object",
+        "item",
+        "matter"
+      ],
+      "de": "das Ding, die Sache"
+    },
+    "black": {
+      "lemma": "black",
+      "pos": "adjective",
+      "definition": "of the darkest colour; here, a plain, crude label",
+      "synonyms": [
+        "dark",
+        "jet",
+        "ebony"
+      ],
+      "de": "schwarz"
+    },
+    "discriminate": {
+      "lemma": "discriminate",
+      "pos": "verb",
+      "definition": "to recognize the difference between things; to tell apart",
+      "synonyms": [
+        "distinguish",
+        "differentiate",
+        "tell apart"
+      ],
+      "de": "unterscheiden"
+    },
+    "particular": {
+      "lemma": "particular",
+      "pos": "adjective",
+      "definition": "exact; one specific and not any other",
+      "synonyms": [
+        "specific",
+        "exact",
+        "precise"
+      ],
+      "de": "bestimmt, genau"
+    },
+    "shade": {
+      "lemma": "shade",
+      "pos": "noun",
+      "definition": "a slightly different form of a colour",
+      "synonyms": [
+        "hue",
+        "tint",
+        "tone"
+      ],
+      "de": "die Schattierung, der Farbton"
+    },
+    "brown": {
+      "lemma": "brown",
+      "pos": "adjective",
+      "definition": "of the colour of earth or wood",
+      "synonyms": [
+        "tan",
+        "chestnut",
+        "russet"
+      ],
+      "de": "braun"
+    },
+    "blue": {
+      "lemma": "blue",
+      "pos": "adjective",
+      "definition": "of the colour of a clear sky",
+      "synonyms": [
+        "azure",
+        "navy",
+        "sky-blue"
+      ],
+      "de": "blau"
+    },
+    "green": {
+      "lemma": "green",
+      "pos": "adjective",
+      "definition": "of the colour of grass",
+      "synonyms": [
+        "emerald",
+        "olive",
+        "verdant"
+      ],
+      "de": "grün"
+    },
+    "really": {
+      "lemma": "really",
+      "pos": "adverb",
+      "definition": "in fact; truly",
+      "synonyms": [
+        "truly",
+        "actually",
+        "in fact"
+      ],
+      "de": "wirklich, tatsächlich"
+    },
+    "belongs": {
+      "lemma": "belong",
+      "pos": "verb",
+      "definition": "to be rightly placed in a group or class",
+      "synonyms": [
+        "fits",
+        "is classed",
+        "pertains"
+      ],
+      "de": "gehören"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "\"make up your mind\" = to decide",
+      "synonyms": [
+        "form",
+        "reach"
+      ],
+      "de": "machen; \"make up one's mind\" = sich entscheiden"
+    },
+    "mind": {
+      "lemma": "mind",
+      "pos": "noun",
+      "definition": "the part of a person that thinks and decides",
+      "synonyms": [
+        "thoughts",
+        "judgment",
+        "head"
+      ],
+      "de": "der Verstand, die Meinung"
+    },
+    "neighbour": {
+      "lemma": "neighbour",
+      "pos": "noun",
+      "definition": "a person who lives near you (British spelling)",
+      "synonyms": [
+        "fellow resident",
+        "local",
+        "acquaintance"
+      ],
+      "de": "der Nachbar, die Nachbarin"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "definition": "not anything; \"good for nothing\" = worthless",
+      "synonyms": [
+        "naught",
+        "not a thing",
+        "zero"
+      ],
+      "de": "nichts; \"good for nothing\" = nichtsnutzig"
+    },
+    "enter": {
+      "lemma": "enter",
+      "pos": "verb",
+      "definition": "\"enter into\" = to look closely at and take part in thinking about",
+      "synonyms": [
+        "go into",
+        "examine",
+        "consider"
+      ],
+      "de": "eingehen auf"
+    },
+    "circumstances": {
+      "lemma": "circumstance",
+      "pos": "noun",
+      "definition": "the facts or conditions connected with a situation",
+      "synonyms": [
+        "conditions",
+        "situation",
+        "facts"
+      ],
+      "de": "die Umstände"
+    },
+    "oblige": {
+      "lemma": "oblige",
+      "pos": "verb",
+      "definition": "to force someone to do something",
+      "synonyms": [
+        "force",
+        "compel",
+        "require"
+      ],
+      "de": "zwingen, nötigen"
+    },
+    "modify": {
+      "lemma": "modify",
+      "pos": "verb",
+      "definition": "to change something slightly",
+      "synonyms": [
+        "adjust",
+        "alter",
+        "revise"
+      ],
+      "de": "abändern, abschwächen"
+    },
+    "opinion": {
+      "lemma": "opinion",
+      "pos": "noun",
+      "definition": "what someone thinks about something",
+      "synonyms": [
+        "view",
+        "judgment",
+        "belief"
+      ],
+      "de": "die Meinung"
+    },
+    "charitable": {
+      "lemma": "charitable",
+      "pos": "adjective",
+      "definition": "kind and generous in judging others",
+      "synonyms": [
+        "generous",
+        "kindly",
+        "lenient"
+      ],
+      "de": "wohlwollend, nachsichtig"
+    },
+    "sharp": {
+      "lemma": "sharp",
+      "pos": "adjective",
+      "definition": "clear and definite; clear-cut",
+      "synonyms": [
+        "clear-cut",
+        "marked",
+        "distinct"
+      ],
+      "de": "scharf, deutlich"
+    },
+    "learned": {
+      "lemma": "learned",
+      "pos": "adjective",
+      "definition": "showing much study and knowledge",
+      "synonyms": [
+        "scholarly",
+        "erudite",
+        "academic"
+      ],
+      "de": "gelehrt"
+    },
+    "nice": {
+      "lemma": "nice",
+      "pos": "adjective",
+      "definition": "(older sense) fine, exact and subtle; needing careful judgment",
+      "synonyms": [
+        "fine",
+        "subtle",
+        "precise"
+      ],
+      "de": "fein, genau, subtil"
+    }
+  }
+}

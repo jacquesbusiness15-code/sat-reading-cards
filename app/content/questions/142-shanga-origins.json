@@ -1,0 +1,950 @@
+{
+  "id": "q-shanga-origins",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "blocks": [
+    {
+      "text": "Historians long described the stone towns of the medieval Swahili coast, such as Kilwa and Shanga, as colonies founded by Arab and Persian merchants, pointing to the towns' mosques and to chronicles in which ruling families claimed descent from Persian princes. Archaeologist Ruth Mwangi, however, notes that excavations beneath Shanga's earliest stone mosque uncovered timber buildings erected by local communities centuries before any stone construction, and that the pottery found throughout the town's layers belongs to a regional African tradition. Mwangi does not dismiss the chronicles as worthless. She reads their claims of Persian ancestry as a strategy by which coastal elites, already long established, tied themselves to the prestige of the wider Islamic world."
+    }
+  ],
+  "question": "Which choice best states the main idea of the text?",
+  "choices": {
+    "A": "The chronicles of Swahili ruling families, Mwangi argues, are fabrications that offer historians no reliable information about the coast.",
+    "B": "Archaeological evidence from Shanga shows that Arab and Persian merchants played no part in the founding or growth of towns such as Kilwa and Shanga.",
+    "C": "Excavations at Shanga revealed that the town's earliest mosque was a timber building erected by local communities rather than by foreign merchants.",
+    "D": "Mwangi's evidence points to local origins for the Swahili towns, and she reads claims of foreign descent as a bid by elites for prestige."
+  },
+  "answer": "D",
+  "explanation": "The text contrasts the old view (the towns were foreign colonies) with Mwangi's evidence of local origins: timber buildings by local communities predating stone, and African pottery throughout. The last sentences then explain how she accounts for the chronicles without rejecting them: claims of Persian ancestry were a bid for prestige by elites already in place. D joins both halves.",
+  "why": {
+    "A": "Contradicts the text, which says Mwangi \"does not dismiss the chronicles as worthless\"; she reinterprets them as evidence of elite strategy.",
+    "B": "Overreaches. Showing that the towns began as local settlements does not show that foreign merchants played no part in their later growth, and the text never says so.",
+    "C": "Distorts a detail. The timber buildings lay beneath the earliest stone mosque; the text does not say the mosque itself was timber, and this detail is not the main idea anyway."
+  },
+  "glossary": {
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "for ages",
+        "for a long time",
+        "for years"
+      ],
+      "de": "seit Langem, lange"
+    },
+    "described": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "characterize",
+        "present"
+      ],
+      "de": "beschreiben"
+    },
+    "stone": {
+      "lemma": "stone",
+      "pos": "noun",
+      "definition": "hard rock used as a building or carving material; used before a noun: made of stone",
+      "synonyms": [
+        "rock",
+        "granite",
+        "masonry"
+      ],
+      "de": "der Stein, Stein-"
+    },
+    "towns": {
+      "lemma": "town",
+      "pos": "noun",
+      "definition": "settlements larger than villages",
+      "synonyms": [
+        "municipalities",
+        "boroughs"
+      ],
+      "de": "die Stadt"
+    },
+    "medieval": {
+      "lemma": "medieval",
+      "pos": "adjective",
+      "definition": "belonging to the Middle Ages, roughly 500 to 1500 CE",
+      "synonyms": [
+        "of the Middle Ages",
+        "feudal"
+      ],
+      "de": "mittelalterlich"
+    },
+    "swahili": {
+      "lemma": "Swahili",
+      "pos": "proper noun",
+      "definition": "the people, language and culture of the East African coast",
+      "synonyms": [],
+      "de": "Suaheli, Swahili-"
+    },
+    "coast": {
+      "lemma": "coast",
+      "pos": "noun",
+      "definition": "the land beside the sea",
+      "synonyms": [
+        "shore",
+        "coastline",
+        "seaboard"
+      ],
+      "de": "die Küste"
+    },
+    "kilwa": {
+      "lemma": "Kilwa",
+      "pos": "proper noun",
+      "definition": "a medieval trading town on an island off the coast of what is now Tanzania",
+      "synonyms": [],
+      "de": "Kilwa (Stadt in Tansania)"
+    },
+    "shanga": {
+      "lemma": "Shanga",
+      "pos": "proper noun",
+      "definition": "a medieval town site on an island off the coast of what is now Kenya",
+      "synonyms": [],
+      "de": "Shanga (Fundort in Kenia)"
+    },
+    "colonies": {
+      "lemma": "colony",
+      "pos": "noun",
+      "definition": "a settlement in a new land that remains tied to a home country",
+      "synonyms": [
+        "settlement",
+        "outpost",
+        "territory"
+      ],
+      "de": "die Kolonie"
+    },
+    "founded": {
+      "lemma": "found",
+      "pos": "verb",
+      "definition": "to start or set up a town or institution",
+      "synonyms": [
+        "establish",
+        "set up",
+        "create"
+      ],
+      "de": "gründen"
+    },
+    "arab": {
+      "lemma": "Arab",
+      "pos": "proper noun",
+      "definition": "from the Arabian Peninsula or of its people",
+      "synonyms": [],
+      "de": "arabisch"
+    },
+    "persian": {
+      "lemma": "Persian",
+      "pos": "proper noun",
+      "definition": "from Persia, now Iran, or of its people",
+      "synonyms": [],
+      "de": "persisch"
+    },
+    "merchants": {
+      "lemma": "merchant",
+      "pos": "noun",
+      "definition": "a person who buys and sells goods as a business",
+      "synonyms": [
+        "trader",
+        "dealer",
+        "businessman"
+      ],
+      "de": "der Kaufmann, der Händler"
+    },
+    "pointing": {
+      "lemma": "point",
+      "pos": "verb",
+      "definition": "to mention something as evidence (in \"pointing to\")",
+      "synonyms": [
+        "citing",
+        "referring",
+        "indicating"
+      ],
+      "de": "verweisen auf, hinweisen auf"
+    },
+    "mosques": {
+      "lemma": "mosque",
+      "pos": "noun",
+      "definition": "a building where Muslims worship",
+      "synonyms": [
+        "masjid",
+        "house of prayer"
+      ],
+      "de": "die Moschee"
+    },
+    "chronicles": {
+      "lemma": "chronicle",
+      "pos": "noun",
+      "definition": "a written record of historical events in the order they happened",
+      "synonyms": [
+        "annals",
+        "record",
+        "history"
+      ],
+      "de": "die Chronik"
+    },
+    "ruling": {
+      "lemma": "ruling",
+      "pos": "adjective",
+      "definition": "having power and control over a country or city",
+      "synonyms": [
+        "governing",
+        "controlling",
+        "dominant"
+      ],
+      "de": "herrschend, regierend"
+    },
+    "families": {
+      "lemma": "family",
+      "pos": "noun",
+      "definition": "a group of related people, often a powerful household",
+      "synonyms": [
+        "house",
+        "clan",
+        "lineage"
+      ],
+      "de": "die Familie"
+    },
+    "claimed": {
+      "lemma": "claim",
+      "pos": "verb",
+      "definition": "to say something is true without proof",
+      "synonyms": [
+        "asserted",
+        "alleged",
+        "maintained"
+      ],
+      "de": "behaupteten"
+    },
+    "descent": {
+      "lemma": "descent",
+      "pos": "noun",
+      "definition": "the fact of being related to particular ancestors",
+      "synonyms": [
+        "ancestry",
+        "lineage",
+        "origin"
+      ],
+      "de": "die Abstammung"
+    },
+    "princes": {
+      "lemma": "prince",
+      "pos": "noun",
+      "definition": "a son or male member of a royal family",
+      "synonyms": [
+        "royal",
+        "noble",
+        "heir"
+      ],
+      "de": "der Prinz, der Fürst"
+    },
+    "archaeologist": {
+      "lemma": "archaeologist",
+      "pos": "noun",
+      "definition": "a scientist who studies the human past by digging up and examining remains",
+      "synonyms": [
+        "excavator",
+        "prehistorian",
+        "antiquarian"
+      ],
+      "de": "der Archäologe, die Archäologin"
+    },
+    "ruth": {
+      "lemma": "Ruth",
+      "pos": "proper noun",
+      "definition": "first name of Ruth Mwangi, an archaeologist in the text",
+      "synonyms": [],
+      "de": "Ruth (Vorname)"
+    },
+    "mwangi": {
+      "lemma": "Mwangi",
+      "pos": "proper noun",
+      "definition": "surname of Ruth Mwangi, an archaeologist in the text",
+      "synonyms": [],
+      "de": "Mwangi (Nachname)"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "but; on the other hand",
+      "synonyms": [
+        "but",
+        "yet",
+        "nevertheless"
+      ],
+      "de": "jedoch, aber"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to mention or point out",
+      "synonyms": [
+        "observe",
+        "remark",
+        "point out"
+      ],
+      "de": "bemerken, feststellen"
+    },
+    "excavations": {
+      "lemma": "excavation",
+      "pos": "noun",
+      "definition": "the careful digging up of a site to find remains of the past",
+      "synonyms": [
+        "dig",
+        "unearthing",
+        "archaeological dig"
+      ],
+      "de": "die Ausgrabung"
+    },
+    "beneath": {
+      "lemma": "beneath",
+      "pos": "preposition",
+      "definition": "under; below",
+      "synonyms": [
+        "under",
+        "below",
+        "underneath"
+      ],
+      "de": "unter, unterhalb"
+    },
+    "earliest": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "first in time (earliest = the very first)",
+      "synonyms": [
+        "first",
+        "initial",
+        "original"
+      ],
+      "de": "früheste(r)"
+    },
+    "mosque": {
+      "lemma": "mosque",
+      "pos": "noun",
+      "definition": "a building where Muslims worship",
+      "synonyms": [
+        "masjid",
+        "house of prayer"
+      ],
+      "de": "die Moschee"
+    },
+    "uncovered": {
+      "lemma": "uncover",
+      "pos": "verb",
+      "definition": "to find something by digging or removing what covers it",
+      "synonyms": [
+        "unearth",
+        "dig up",
+        "expose",
+        "reveal"
+      ],
+      "de": "freilegen, ausgraben"
+    },
+    "timber": {
+      "lemma": "timber",
+      "pos": "noun",
+      "definition": "wood used for building",
+      "synonyms": [
+        "wood",
+        "lumber",
+        "beams"
+      ],
+      "de": "das Bauholz, das Holz"
+    },
+    "buildings": {
+      "lemma": "building",
+      "pos": "noun",
+      "definition": "a structure with walls and a roof, such as a house or museum",
+      "synonyms": [
+        "structure",
+        "edifice",
+        "construction"
+      ],
+      "de": "das Gebäude"
+    },
+    "erected": {
+      "lemma": "erect",
+      "pos": "verb",
+      "definition": "to build or put up a structure",
+      "synonyms": [
+        "build",
+        "raise",
+        "set up"
+      ],
+      "de": "errichten, aufstellen"
+    },
+    "local": {
+      "lemma": "local",
+      "pos": "adjective",
+      "definition": "belonging to a particular place",
+      "synonyms": [
+        "regional",
+        "native",
+        "indigenous"
+      ],
+      "de": "örtlich, einheimisch"
+    },
+    "communities": {
+      "lemma": "community",
+      "pos": "noun",
+      "definition": "a group of people who share something, such as a language or place",
+      "synonyms": [
+        "groups",
+        "populations",
+        "societies"
+      ],
+      "de": "die Gemeinschaft"
+    },
+    "centuries": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "ages"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "construction": {
+      "lemma": "construction",
+      "pos": "noun",
+      "definition": "the act of building something",
+      "synonyms": [
+        "building",
+        "erection",
+        "assembly"
+      ],
+      "de": "der Bau, das Bauen"
+    },
+    "pottery": {
+      "lemma": "pottery",
+      "pos": "noun",
+      "definition": "pots and dishes made of baked clay",
+      "synonyms": [
+        "ceramics",
+        "earthenware",
+        "crockery"
+      ],
+      "de": "die Keramik, die Töpferware"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "throughout": {
+      "lemma": "throughout",
+      "pos": "preposition",
+      "definition": "in every part of",
+      "synonyms": [
+        "all through",
+        "across",
+        "everywhere in"
+      ],
+      "de": "überall in, durch ... hindurch"
+    },
+    "town": {
+      "lemma": "town",
+      "pos": "noun",
+      "definition": "a settlement larger than a village",
+      "synonyms": [
+        "municipality",
+        "city",
+        "borough"
+      ],
+      "de": "die Stadt"
+    },
+    "layers": {
+      "lemma": "layer",
+      "pos": "noun",
+      "definition": "a level of material lying over or under another",
+      "synonyms": [
+        "stratum",
+        "bed",
+        "level"
+      ],
+      "de": "die Schicht"
+    },
+    "belongs": {
+      "lemma": "belong",
+      "pos": "verb",
+      "definition": "to be part of a group or category ('belong to')",
+      "synonyms": [
+        "be part of",
+        "fit",
+        "be classed"
+      ],
+      "de": "gehören (zu)"
+    },
+    "regional": {
+      "lemma": "regional",
+      "pos": "adjective",
+      "definition": "relating to a particular area outside the main center",
+      "synonyms": [
+        "local",
+        "provincial",
+        "area"
+      ],
+      "de": "regional"
+    },
+    "african": {
+      "lemma": "African",
+      "pos": "adjective",
+      "definition": "from or relating to Africa",
+      "synonyms": [
+        "of Africa",
+        "continental"
+      ],
+      "de": "afrikanisch"
+    },
+    "tradition": {
+      "lemma": "tradition",
+      "pos": "noun",
+      "definition": "a style or way of doing things passed on over time",
+      "synonyms": [
+        "school",
+        "heritage",
+        "convention"
+      ],
+      "de": "die Tradition"
+    },
+    "dismiss": {
+      "lemma": "dismiss",
+      "pos": "verb",
+      "definition": "to decide that something is not worth considering",
+      "synonyms": [
+        "reject",
+        "discount",
+        "disregard",
+        "brush aside"
+      ],
+      "de": "abtun, verwerfen"
+    },
+    "worthless": {
+      "lemma": "worthless",
+      "pos": "adjective",
+      "definition": "having no value or use",
+      "synonyms": [
+        "useless",
+        "valueless",
+        "of no value"
+      ],
+      "de": "wertlos"
+    },
+    "reads": {
+      "lemma": "read",
+      "pos": "verb",
+      "definition": "to interpret something in a certain way",
+      "synonyms": [
+        "interprets",
+        "understands",
+        "takes"
+      ],
+      "de": "deuten, auslegen"
+    },
+    "claims": {
+      "lemma": "claim",
+      "pos": "noun",
+      "definition": "a statement that something is true, given without proof",
+      "synonyms": [
+        "assertion",
+        "contention",
+        "allegation"
+      ],
+      "de": "die Behauptung, der Anspruch"
+    },
+    "ancestry": {
+      "lemma": "ancestry",
+      "pos": "noun",
+      "definition": "the people a person or family is descended from",
+      "synonyms": [
+        "descent",
+        "lineage",
+        "origins"
+      ],
+      "de": "die Abstammung, die Herkunft"
+    },
+    "strategy": {
+      "lemma": "strategy",
+      "pos": "noun",
+      "definition": "a plan for achieving an aim",
+      "synonyms": [
+        "plan",
+        "tactic",
+        "scheme",
+        "approach"
+      ],
+      "de": "die Strategie"
+    },
+    "coastal": {
+      "lemma": "coastal",
+      "pos": "adjective",
+      "definition": "on or near the coast",
+      "synonyms": [
+        "seaside",
+        "shoreline",
+        "littoral"
+      ],
+      "de": "Küsten-, an der Küste"
+    },
+    "elites": {
+      "lemma": "elite",
+      "pos": "noun",
+      "definition": "the small group with the most power, wealth or status in a society",
+      "synonyms": [
+        "upper class",
+        "ruling class",
+        "aristocracy"
+      ],
+      "de": "die Elite"
+    },
+    "established": {
+      "lemma": "established",
+      "pos": "adjective",
+      "definition": "settled and secure in a position for some time",
+      "synonyms": [
+        "settled",
+        "entrenched",
+        "secure",
+        "rooted"
+      ],
+      "de": "etabliert, ansässig"
+    },
+    "tied": {
+      "lemma": "tie",
+      "pos": "verb",
+      "definition": "to be closely connected to something (\"tied to\")",
+      "synonyms": [
+        "linked",
+        "connected",
+        "related"
+      ],
+      "de": "gebunden, verknüpft (mit)"
+    },
+    "prestige": {
+      "lemma": "prestige",
+      "pos": "noun",
+      "definition": "the respect and admiration that comes from status or achievement",
+      "synonyms": [
+        "status",
+        "standing",
+        "esteem",
+        "honor"
+      ],
+      "de": "das Ansehen, das Prestige"
+    },
+    "wider": {
+      "lemma": "wide",
+      "pos": "adjective",
+      "definition": "large in extent; extending beyond the local area",
+      "synonyms": [
+        "broader",
+        "larger",
+        "more extensive"
+      ],
+      "de": "weiter, größer"
+    },
+    "islamic": {
+      "lemma": "Islamic",
+      "pos": "proper noun",
+      "definition": "relating to Islam, the religion of Muslims",
+      "synonyms": [],
+      "de": "islamisch"
+    },
+    "world": {
+      "lemma": "world",
+      "pos": "noun",
+      "definition": "the earth and all the people and places on it",
+      "synonyms": [
+        "globe",
+        "earth",
+        "planet"
+      ],
+      "de": "die Welt"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to express something clearly in words",
+      "synonyms": [
+        "express",
+        "declare",
+        "say"
+      ],
+      "de": "darlegen, angeben"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or point being expressed",
+      "synonyms": [
+        "point",
+        "concept",
+        "message"
+      ],
+      "de": "die Idee, der Gedanke"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "fabrications": {
+      "lemma": "fabrication",
+      "pos": "noun",
+      "definition": "a story or claim that has been invented to deceive",
+      "synonyms": [
+        "invention",
+        "falsehood",
+        "fiction",
+        "lie"
+      ],
+      "de": "die Erfindung, die Fälschung"
+    },
+    "offer": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to give or provide",
+      "synonyms": [
+        "provide",
+        "give",
+        "supply"
+      ],
+      "de": "bieten, liefern"
+    },
+    "reliable": {
+      "lemma": "reliable",
+      "pos": "adjective",
+      "definition": "able to be trusted to be accurate",
+      "synonyms": [
+        "trustworthy",
+        "dependable",
+        "accurate"
+      ],
+      "de": "zuverlässig, verlässlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "archaeological": {
+      "lemma": "archaeological",
+      "pos": "adjective",
+      "definition": "relating to the study of the past by digging up old objects",
+      "synonyms": [
+        "excavation-based",
+        "antiquarian"
+      ],
+      "de": "archäologisch"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show whether something is true",
+      "synonyms": [
+        "proof",
+        "support",
+        "data"
+      ],
+      "de": "der Beweis, die Belege"
+    },
+    "shows": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove or make clear",
+      "synonyms": [
+        "demonstrate",
+        "prove",
+        "reveal"
+      ],
+      "de": "zeigen, nachweisen"
+    },
+    "played": {
+      "lemma": "play",
+      "pos": "verb",
+      "definition": "to have a role in something (play a part)",
+      "synonyms": [
+        "have",
+        "take",
+        "perform"
+      ],
+      "de": "spielen"
+    },
+    "part": {
+      "lemma": "part",
+      "pos": "noun",
+      "definition": "a role in an event or activity ('play a part')",
+      "synonyms": [
+        "role",
+        "share",
+        "hand"
+      ],
+      "de": "die Rolle, der Anteil"
+    },
+    "founding": {
+      "lemma": "founding",
+      "pos": "noun",
+      "definition": "the act of starting a town or institution",
+      "synonyms": [
+        "establishment",
+        "creation",
+        "beginning"
+      ],
+      "de": "die Gründung"
+    },
+    "growth": {
+      "lemma": "growth",
+      "pos": "noun",
+      "definition": "an increase in size or amount",
+      "synonyms": [
+        "expansion",
+        "increase",
+        "development"
+      ],
+      "de": "das Wachstum"
+    },
+    "revealed": {
+      "lemma": "reveal",
+      "pos": "verb",
+      "definition": "to show something that was hidden or unknown",
+      "synonyms": [
+        "uncover",
+        "disclose",
+        "expose"
+      ],
+      "de": "enthüllen, zum Vorschein bringen"
+    },
+    "building": {
+      "lemma": "building",
+      "pos": "noun",
+      "definition": "a structure with walls and a roof",
+      "synonyms": [
+        "structure",
+        "edifice",
+        "construction"
+      ],
+      "de": "das Gebäude"
+    },
+    "foreign": {
+      "lemma": "foreign",
+      "pos": "adjective",
+      "definition": "from another country",
+      "synonyms": [
+        "overseas",
+        "alien",
+        "outside"
+      ],
+      "de": "ausländisch, fremd"
+    },
+    "points": {
+      "lemma": "point",
+      "pos": "verb",
+      "definition": "'point to': to indicate or suggest something",
+      "synonyms": [
+        "indicate",
+        "suggest",
+        "signal"
+      ],
+      "de": "hindeuten (auf)"
+    },
+    "origins": {
+      "lemma": "origin",
+      "pos": "noun",
+      "definition": "the point or place where something begins",
+      "synonyms": [
+        "beginning",
+        "source",
+        "roots"
+      ],
+      "de": "der Ursprung, die Herkunft"
+    },
+    "bid": {
+      "lemma": "bid",
+      "pos": "noun",
+      "definition": "an attempt to get or achieve something",
+      "synonyms": [
+        "attempt",
+        "effort",
+        "try"
+      ],
+      "de": "der Versuch, das Bemühen"
+    }
+  }
+}

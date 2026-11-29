@@ -1,0 +1,505 @@
+{
+  "id": "q-serpent-tunnel-offerings",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "In 2003 heavy rain opened a sinkhole at the foot of the Feathered Serpent Pyramid at Teotihuacan, revealing a tunnel that had been sealed for some 1,800 years. Recurring throughout the deposit inside it, which excavators spent more than a decade removing by hand, are three kinds of offering: pyrite mirrors, several still backed with ______ greenstone figures, a few no taller than a finger."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "slate, conch shells, some carved into trumpets; and",
+    "B": "slate; conch shells, some carved into trumpets; and",
+    "C": "slate; conch shells, some carved into trumpets, and",
+    "D": "slate, conch shells, some carved into trumpets, and"
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "The colon introduces a list of three kinds of offering, and each item carries its own comma phrase (\"several still backed with slate,\" \"some carved into trumpets,\" \"a few no taller than a finger\"). When list items contain commas, semicolons must separate the items, at both boundaries: after \"slate\" and after \"trumpets.\" B is the only choice that uses a semicolon in both places, so the reader can see where each of the three items ends.",
+  "why": {
+    "A": "The semicolon before \"and\" is right, but the comma after \"slate\" makes \"conch shells\" read as a second thing the mirrors are backed with, and the list's separators no longer match.",
+    "C": "The semicolon after \"slate\" is right, but the comma before \"and greenstone figures\" mixes the two kinds of separator in one list; once one boundary between items is a semicolon, the others must be too.",
+    "D": "An all-comma list looks normal, but here it is ambiguous: \"backed with slate, conch shells\" reads as mirrors backed with slate and conch shells, and the reader cannot tell the three kinds of offering apart. Items with internal commas need semicolons."
+  },
+  "glossary": {
+    "backed": {
+      "lemma": "back",
+      "pos": "verb",
+      "definition": "to cover the back of something with a material",
+      "synonyms": [
+        "line",
+        "support",
+        "reinforce"
+      ],
+      "de": "hinterlegen, unterlegen"
+    },
+    "carved": {
+      "lemma": "carve",
+      "pos": "verb",
+      "definition": "to cut a material into a shape",
+      "synonyms": [
+        "cut",
+        "sculpt",
+        "shape"
+      ],
+      "de": "schnitzen, bearbeiten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "conch": {
+      "lemma": "conch",
+      "pos": "noun",
+      "definition": "a large sea snail with a spiral shell",
+      "synonyms": [
+        "sea snail",
+        "whelk",
+        "mollusk"
+      ],
+      "de": "die Fechterschnecke, die Muschel"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "decade": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "decennium",
+        "ten-year span"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "deposit": {
+      "lemma": "deposit",
+      "pos": "noun",
+      "definition": "a mass of things laid down in one place (here: the offerings left in the tunnel)",
+      "synonyms": [
+        "cache",
+        "hoard",
+        "layer"
+      ],
+      "de": "die Ablagerung, das Depot"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "excavators": {
+      "lemma": "excavator",
+      "pos": "noun",
+      "definition": "a person who digs at an archaeological site",
+      "synonyms": [
+        "digger",
+        "archaeologist",
+        "fieldworker"
+      ],
+      "de": "der Ausgräber"
+    },
+    "feathered": {
+      "lemma": "feathered",
+      "pos": "adjective",
+      "definition": "covered with feathers",
+      "synonyms": [
+        "plumed",
+        "feathery",
+        "plumy"
+      ],
+      "de": "gefiedert"
+    },
+    "figures": {
+      "lemma": "figure",
+      "pos": "noun",
+      "definition": "a small carved model of a person",
+      "synonyms": [
+        "figurine",
+        "statuette",
+        "effigy"
+      ],
+      "de": "die Figur"
+    },
+    "finger": {
+      "lemma": "finger",
+      "pos": "noun",
+      "definition": "one of the five long parts of the hand",
+      "synonyms": [
+        "digit",
+        "fingertip",
+        "thumb"
+      ],
+      "de": "der Finger"
+    },
+    "foot": {
+      "lemma": "foot",
+      "pos": "noun",
+      "definition": "the lowest part of something (\"at the foot of\" = at the bottom of)",
+      "synonyms": [
+        "base",
+        "bottom",
+        "walking"
+      ],
+      "de": "der Fuß"
+    },
+    "greenstone": {
+      "lemma": "greenstone",
+      "pos": "noun",
+      "definition": "a hard green rock, such as jade, used for carving",
+      "synonyms": [
+        "jade",
+        "serpentine",
+        "green rock"
+      ],
+      "de": "der Grünstein"
+    },
+    "hand": {
+      "lemma": "hand",
+      "pos": "noun",
+      "definition": "the part of the body at the end of the arm (\"by hand\" = without machines)",
+      "synonyms": [
+        "palm",
+        "fist",
+        "manual work"
+      ],
+      "de": "die Hand"
+    },
+    "heavy": {
+      "lemma": "heavy",
+      "pos": "adjective",
+      "definition": "great in amount or force",
+      "synonyms": [
+        "intense",
+        "severe",
+        "torrential"
+      ],
+      "de": "stark, heftig"
+    },
+    "inside": {
+      "lemma": "inside",
+      "pos": "preposition",
+      "definition": "in the inner part of",
+      "synonyms": [
+        "within",
+        "in",
+        "in the interior of"
+      ],
+      "de": "in, innerhalb"
+    },
+    "kinds": {
+      "lemma": "kind",
+      "pos": "noun",
+      "definition": "a type or group of similar things",
+      "synonyms": [
+        "type",
+        "sort",
+        "category"
+      ],
+      "de": "die Art"
+    },
+    "mirrors": {
+      "lemma": "mirror",
+      "pos": "noun",
+      "definition": "a smooth shiny surface that reflects images",
+      "synonyms": [
+        "looking glass",
+        "reflector",
+        "glass"
+      ],
+      "de": "der Spiegel"
+    },
+    "offering": {
+      "lemma": "offering",
+      "pos": "noun",
+      "definition": "a gift given to a god or placed in a sacred place",
+      "synonyms": [
+        "gift",
+        "sacrifice",
+        "tribute"
+      ],
+      "de": "die Opfergabe"
+    },
+    "opened": {
+      "lemma": "open",
+      "pos": "verb",
+      "definition": "to create a hole or gap",
+      "synonyms": [
+        "create",
+        "make",
+        "split"
+      ],
+      "de": "öffnen, aufreißen"
+    },
+    "pyramid": {
+      "lemma": "pyramid",
+      "pos": "noun",
+      "definition": "a large stone building with sloping sides, often with a temple on top",
+      "synonyms": [
+        "temple mound",
+        "monument",
+        "ziggurat"
+      ],
+      "de": "die Pyramide"
+    },
+    "pyrite": {
+      "lemma": "pyrite",
+      "pos": "noun",
+      "definition": "a shiny yellow mineral, also called fool's gold",
+      "synonyms": [
+        "fool's gold",
+        "iron pyrites",
+        "iron sulfide"
+      ],
+      "de": "der Pyrit"
+    },
+    "rain": {
+      "lemma": "rain",
+      "pos": "noun",
+      "definition": "water falling from clouds in drops",
+      "synonyms": [
+        "rainfall",
+        "downpour",
+        "shower"
+      ],
+      "de": "der Regen"
+    },
+    "recurring": {
+      "lemma": "recur",
+      "pos": "verb",
+      "definition": "to appear again and again",
+      "synonyms": [
+        "repeating",
+        "reappearing",
+        "returning"
+      ],
+      "de": "wiederkehren, immer wieder vorkommen"
+    },
+    "removing": {
+      "lemma": "remove",
+      "pos": "verb",
+      "definition": "to take something away from a place",
+      "synonyms": [
+        "take out",
+        "extract",
+        "clear"
+      ],
+      "de": "entfernen, herausholen"
+    },
+    "revealing": {
+      "lemma": "reveal",
+      "pos": "verb",
+      "definition": "to show something that was hidden",
+      "synonyms": [
+        "expose",
+        "uncover",
+        "disclose"
+      ],
+      "de": "freilegen, enthüllen"
+    },
+    "sealed": {
+      "lemma": "seal",
+      "pos": "verb",
+      "definition": "to close something completely",
+      "synonyms": [
+        "close",
+        "shut",
+        "block"
+      ],
+      "de": "versiegeln, verschließen"
+    },
+    "serpent": {
+      "lemma": "serpent",
+      "pos": "noun",
+      "definition": "a snake (here: the Feathered Serpent, a Mesoamerican god)",
+      "synonyms": [
+        "snake",
+        "reptile",
+        "viper"
+      ],
+      "de": "die Schlange"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "adjective",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "various",
+        "some"
+      ],
+      "de": "mehrere"
+    },
+    "shells": {
+      "lemma": "shell",
+      "pos": "noun",
+      "definition": "the hard outer cover of a sea animal such as a snail",
+      "synonyms": [
+        "casing",
+        "carapace",
+        "husk"
+      ],
+      "de": "die Schale, das Gehäuse"
+    },
+    "sinkhole": {
+      "lemma": "sinkhole",
+      "pos": "noun",
+      "definition": "a hole that forms suddenly when the ground falls in",
+      "synonyms": [
+        "pit",
+        "hollow",
+        "crater"
+      ],
+      "de": "das Erdfallloch, die Doline"
+    },
+    "slate": {
+      "lemma": "slate",
+      "pos": "noun",
+      "definition": "a dark grey stone that splits into flat thin pieces",
+      "synonyms": [
+        "shale",
+        "flagstone",
+        "schist"
+      ],
+      "de": "der Schiefer"
+    },
+    "spent": {
+      "lemma": "spend",
+      "pos": "verb",
+      "definition": "to use time doing something",
+      "synonyms": [
+        "pass",
+        "devote",
+        "use"
+      ],
+      "de": "verbringen"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "taller": {
+      "lemma": "tall",
+      "pos": "adjective",
+      "definition": "having great height",
+      "synonyms": [
+        "high",
+        "lofty",
+        "big"
+      ],
+      "de": "groß, hoch"
+    },
+    "teotihuacan": {
+      "lemma": "Teotihuacan",
+      "pos": "proper noun",
+      "definition": "a huge ancient city near today's Mexico City, at its height about 1,700 years ago",
+      "synonyms": [],
+      "de": "Teotihuacán"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "throughout": {
+      "lemma": "throughout",
+      "pos": "preposition",
+      "definition": "in every part of",
+      "synonyms": [
+        "across",
+        "all over",
+        "everywhere in"
+      ],
+      "de": "überall in"
+    },
+    "trumpets": {
+      "lemma": "trumpet",
+      "pos": "noun",
+      "definition": "a wind instrument you blow into",
+      "synonyms": [
+        "horn",
+        "bugle",
+        "cornet"
+      ],
+      "de": "die Trompete"
+    },
+    "tunnel": {
+      "lemma": "tunnel",
+      "pos": "noun",
+      "definition": "a long passage under the ground",
+      "synonyms": [
+        "passage",
+        "underpass",
+        "gallery"
+      ],
+      "de": "der Tunnel"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelvemonth",
+        "annum",
+        "period"
+      ],
+      "de": "das Jahr"
+    }
+  }
+}

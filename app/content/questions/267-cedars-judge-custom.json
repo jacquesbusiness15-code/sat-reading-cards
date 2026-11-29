@@ -1,0 +1,1164 @@
+{
+  "id": "q-cedars-judge-custom",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "blocks": [
+    {
+      "text": "The following text is from Charles W. Chesnutt's 1900 novel The House Behind the Cedars. Judge Straight, an elderly lawyer in North Carolina, has just been visited by John Warwick, who worked in his office as a boy. Warwick, the son of a white father and a mother of mixed race, has moved to South Carolina, where he lives as a white man."
+    },
+    {
+      "text": "\"Right and wrong,\" he mused, \"must be eternal verities, but our standards for measuring them vary with our latitude and our epoch. We make our customs lightly; once made, like our sins, they grip us in bands of steel; we become the creatures of our creations. By one standard my old office-boy should never have been born. Yet he is a son of Adam, and came into existence in the way ordained by God from the beginning of the world. In equity he would seem to be entitled to his chance in life; it might have been wiser, though, for him to seek it farther afield than South Carolina. It was too near home, even though the laws were with him.\""
+    }
+  ],
+  "question": "Which choice best states the main idea of the text?",
+  "choices": {
+    "A": "Customs, in the judge's view, are adopted with little thought yet later bind the very people who made them as tightly as their wrongdoing does.",
+    "B": "Since standards of right and wrong differ by place and era, the judge concludes, Warwick's claim to his chance in life holds only where local custom allows it.",
+    "C": "Granting that Warwick has a fair claim to a place in the world, the judge still sees local custom, against which legal right offers little protection, as making his choice of home unwise.",
+    "D": "Warwick, the judge believes, is a son of Adam who should have sought his chance farther afield than South Carolina, where the laws were against him."
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "The judge says that \"in equity\" Warwick \"would seem to be entitled to his chance in life,\" but adds that it \"might have been wiser\" to seek it farther away, because South Carolina was \"too near home, even though the laws were with him.\" Read with his remark that customs, once made, \"grip us in bands of steel,\" this means the danger comes from custom, not law: having the law on his side does not protect Warwick so close to home. C combines both halves.",
+  "why": {
+    "A": "The judge does say this about customs, but it is only the general reflection that leads to his point. It leaves out Warwick, his fair claim and the judge's worry about where he chose to live.",
+    "B": "The strongest trap: the judge does say standards vary by place and time, but he calls right and wrong \"eternal verities\" and holds that \"in equity\" Warwick is entitled to his chance. He does not make Warwick's claim depend on custom; he only says custom makes pursuing it near home risky.",
+    "D": "Reuses the text's words but reverses a key detail: \"the laws were with him.\" The problem the judge sees is custom, not law."
+  },
+  "glossary": {
+    "following": {
+      "lemma": "following",
+      "pos": "adjective",
+      "definition": "coming next in time",
+      "synonyms": [
+        "next",
+        "subsequent",
+        "succeeding"
+      ],
+      "de": "folgend, nachfolgend"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "charles": {
+      "lemma": "Charles",
+      "pos": "proper noun",
+      "definition": "first name of the American writer Charles W. Chesnutt (1858–1932)",
+      "synonyms": [],
+      "de": "Charles (Vorname)"
+    },
+    "w": {
+      "lemma": "W.",
+      "pos": "proper noun",
+      "definition": "middle initial of Charles W. Chesnutt (Waddell)",
+      "synonyms": [],
+      "de": "W. (Initiale)"
+    },
+    "chesnutt": {
+      "lemma": "Chesnutt",
+      "pos": "proper noun",
+      "definition": "Charles W. Chesnutt, African American novelist and short-story writer (1858–1932)",
+      "synonyms": [],
+      "de": "Chesnutt (Nachname)"
+    },
+    "novel": {
+      "lemma": "novel",
+      "pos": "noun",
+      "definition": "a long written story about imaginary people and events",
+      "synonyms": [
+        "fiction",
+        "story",
+        "narrative"
+      ],
+      "de": "der Roman"
+    },
+    "house": {
+      "lemma": "house",
+      "pos": "noun",
+      "definition": "a building where people live",
+      "synonyms": [
+        "home",
+        "dwelling",
+        "residence"
+      ],
+      "de": "das Haus"
+    },
+    "cedars": {
+      "lemma": "cedar",
+      "pos": "noun",
+      "definition": "a tall evergreen tree with sweet-smelling wood",
+      "synonyms": [
+        "evergreen",
+        "conifer"
+      ],
+      "de": "die Zeder"
+    },
+    "judge": {
+      "lemma": "judge",
+      "pos": "noun",
+      "definition": "a person who decides cases in a court of law (used here as a title)",
+      "synonyms": [
+        "justice",
+        "magistrate"
+      ],
+      "de": "der Richter"
+    },
+    "straight": {
+      "lemma": "Straight",
+      "pos": "proper noun",
+      "definition": "family name of Judge Straight, a character in the novel",
+      "synonyms": [],
+      "de": "Straight (Nachname)"
+    },
+    "elderly": {
+      "lemma": "elderly",
+      "pos": "adjective",
+      "definition": "old",
+      "synonyms": [
+        "aged",
+        "old",
+        "senior"
+      ],
+      "de": "betagt, älter"
+    },
+    "lawyer": {
+      "lemma": "lawyer",
+      "pos": "noun",
+      "definition": "a person whose job is to advise people about the law and act for them in court",
+      "synonyms": [
+        "attorney",
+        "counsel",
+        "solicitor"
+      ],
+      "de": "der Anwalt, die Anwältin"
+    },
+    "north": {
+      "lemma": "North Carolina",
+      "pos": "proper noun",
+      "definition": "\"North Carolina\": a state in the southeastern United States",
+      "synonyms": [],
+      "de": "North Carolina"
+    },
+    "carolina": {
+      "lemma": "Carolina",
+      "pos": "proper noun",
+      "definition": "part of the names North Carolina and South Carolina, two states in the southeastern United States",
+      "synonyms": [],
+      "de": "Carolina"
+    },
+    "visited": {
+      "lemma": "visit",
+      "pos": "verb",
+      "definition": "to go to see someone",
+      "synonyms": [
+        "called on",
+        "dropped in on",
+        "seen"
+      ],
+      "de": "besuchen"
+    },
+    "john": {
+      "lemma": "John",
+      "pos": "proper noun",
+      "definition": "first name of John Warwick, a character in the novel",
+      "synonyms": [],
+      "de": "John (Vorname)"
+    },
+    "warwick": {
+      "lemma": "Warwick",
+      "pos": "proper noun",
+      "definition": "family name of John Warwick, Judge Straight's former office boy",
+      "synonyms": [],
+      "de": "Warwick (Nachname)"
+    },
+    "worked": {
+      "lemma": "work",
+      "pos": "verb",
+      "definition": "to have a job",
+      "synonyms": [
+        "was employed",
+        "served",
+        "labored"
+      ],
+      "de": "arbeiten"
+    },
+    "office": {
+      "lemma": "office",
+      "pos": "noun",
+      "definition": "a room where a professional does business",
+      "synonyms": [
+        "chambers",
+        "bureau",
+        "practice"
+      ],
+      "de": "das Büro, die Kanzlei"
+    },
+    "boy": {
+      "lemma": "boy",
+      "pos": "noun",
+      "definition": "a male child",
+      "synonyms": [
+        "lad",
+        "youngster",
+        "youth"
+      ],
+      "de": "der Junge"
+    },
+    "son": {
+      "lemma": "son",
+      "pos": "noun",
+      "definition": "a male child of a parent",
+      "synonyms": [
+        "boy",
+        "male child",
+        "offspring"
+      ],
+      "de": "der Sohn"
+    },
+    "white": {
+      "lemma": "white",
+      "pos": "adjective",
+      "definition": "belonging to a group of people with light-colored skin, especially of European origin",
+      "synonyms": [
+        "Caucasian",
+        "European"
+      ],
+      "de": "weiß"
+    },
+    "father": {
+      "lemma": "father",
+      "pos": "noun",
+      "definition": "a male parent",
+      "synonyms": [
+        "dad",
+        "parent",
+        "sire"
+      ],
+      "de": "der Vater"
+    },
+    "mother": {
+      "lemma": "mother",
+      "pos": "noun",
+      "definition": "a female parent",
+      "synonyms": [
+        "mom",
+        "parent"
+      ],
+      "de": "die Mutter"
+    },
+    "mixed": {
+      "lemma": "mixed",
+      "pos": "adjective",
+      "definition": "made of different kinds combined (\"of mixed race\": with ancestors of more than one race)",
+      "synonyms": [
+        "blended",
+        "combined"
+      ],
+      "de": "gemischt"
+    },
+    "race": {
+      "lemma": "race",
+      "pos": "noun",
+      "definition": "a group of people seen as sharing ancestry and physical traits",
+      "synonyms": [
+        "ancestry",
+        "descent",
+        "ethnicity"
+      ],
+      "de": "die Herkunft, die Abstammung"
+    },
+    "moved": {
+      "lemma": "move",
+      "pos": "verb",
+      "definition": "to go to live in a different place",
+      "synonyms": [
+        "relocated",
+        "resettled",
+        "migrated"
+      ],
+      "de": "umziehen, ziehen"
+    },
+    "south": {
+      "lemma": "South Carolina",
+      "pos": "proper noun",
+      "definition": "\"South Carolina\": a state in the southeastern United States",
+      "synonyms": [],
+      "de": "South Carolina"
+    },
+    "lives": {
+      "lemma": "live",
+      "pos": "verb",
+      "definition": "to spend one's life in a certain way or place",
+      "synonyms": [
+        "dwells",
+        "resides",
+        "exists"
+      ],
+      "de": "leben"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "definition": "an adult male person",
+      "synonyms": [
+        "person",
+        "gentleman",
+        "fellow"
+      ],
+      "de": "der Mann"
+    },
+    "right": {
+      "lemma": "right",
+      "pos": "noun",
+      "definition": "what is morally good or just",
+      "synonyms": [
+        "good",
+        "justice",
+        "virtue"
+      ],
+      "de": "das Recht, das Gute"
+    },
+    "wrong": {
+      "lemma": "wrong",
+      "pos": "noun",
+      "definition": "what is morally bad or unjust",
+      "synonyms": [
+        "evil",
+        "injustice",
+        "wrongdoing"
+      ],
+      "de": "das Unrecht"
+    },
+    "mused": {
+      "lemma": "muse",
+      "pos": "verb",
+      "definition": "to say something thoughtfully to oneself",
+      "synonyms": [
+        "reflected",
+        "pondered",
+        "mulled"
+      ],
+      "de": "sinnieren, nachdenklich sagen"
+    },
+    "eternal": {
+      "lemma": "eternal",
+      "pos": "adjective",
+      "definition": "lasting forever; never changing",
+      "synonyms": [
+        "everlasting",
+        "timeless",
+        "unchanging"
+      ],
+      "de": "ewig"
+    },
+    "verities": {
+      "lemma": "verity",
+      "pos": "noun",
+      "definition": "a true principle or belief, especially a lasting one",
+      "synonyms": [
+        "truth",
+        "principle",
+        "certainty"
+      ],
+      "de": "die Wahrheit"
+    },
+    "standards": {
+      "lemma": "standard",
+      "pos": "noun",
+      "definition": "a rule or measure used to judge something",
+      "synonyms": [
+        "criterion",
+        "yardstick",
+        "norm"
+      ],
+      "de": "der Maßstab"
+    },
+    "measuring": {
+      "lemma": "measure",
+      "pos": "verb",
+      "definition": "to find the exact size or amount of something",
+      "synonyms": [
+        "gauging",
+        "quantifying",
+        "assessing"
+      ],
+      "de": "messen"
+    },
+    "vary": {
+      "lemma": "vary",
+      "pos": "verb",
+      "definition": "to be different from one another",
+      "synonyms": [
+        "differ",
+        "diverge",
+        "range"
+      ],
+      "de": "variieren, sich unterscheiden"
+    },
+    "latitude": {
+      "lemma": "latitude",
+      "pos": "noun",
+      "definition": "a place, seen as its distance north or south of the equator",
+      "synonyms": [
+        "region",
+        "locality",
+        "place"
+      ],
+      "de": "der Breitengrad, die Gegend"
+    },
+    "epoch": {
+      "lemma": "epoch",
+      "pos": "noun",
+      "definition": "a period of history",
+      "synonyms": [
+        "era",
+        "age",
+        "period"
+      ],
+      "de": "die Epoche"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause to be (\"make louder\")",
+      "synonyms": [
+        "render",
+        "cause",
+        "turn"
+      ],
+      "de": "machen"
+    },
+    "customs": {
+      "lemma": "custom",
+      "pos": "noun",
+      "definition": "a usual way of behaving shared by a society",
+      "synonyms": [
+        "tradition",
+        "convention",
+        "practice"
+      ],
+      "de": "der Brauch, die Sitte"
+    },
+    "lightly": {
+      "lemma": "lightly",
+      "pos": "adverb",
+      "definition": "without serious thought",
+      "synonyms": [
+        "carelessly",
+        "casually",
+        "thoughtlessly"
+      ],
+      "de": "leichtfertig"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to create",
+      "synonyms": [
+        "create",
+        "produce",
+        "fashion"
+      ],
+      "de": "machen, schaffen"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "definition": "similar to",
+      "synonyms": [
+        "similar to",
+        "resembling",
+        "akin to"
+      ],
+      "de": "ähnlich, wie"
+    },
+    "sins": {
+      "lemma": "sin",
+      "pos": "noun",
+      "definition": "an act against moral or religious law",
+      "synonyms": [
+        "wrongdoing",
+        "misdeed",
+        "transgression"
+      ],
+      "de": "die Sünde"
+    },
+    "grip": {
+      "lemma": "grip",
+      "pos": "verb",
+      "definition": "to hold firmly",
+      "synonyms": [
+        "clutch",
+        "clasp",
+        "grasp"
+      ],
+      "de": "festhalten, umklammern"
+    },
+    "bands": {
+      "lemma": "band",
+      "pos": "noun",
+      "definition": "a strip of material put around something to hold it",
+      "synonyms": [
+        "hoop",
+        "strap",
+        "ring"
+      ],
+      "de": "das Band, der Reifen"
+    },
+    "steel": {
+      "lemma": "steel",
+      "pos": "noun",
+      "definition": "a strong hard metal made of iron and carbon",
+      "synonyms": [
+        "iron alloy",
+        "metal"
+      ],
+      "de": "der Stahl"
+    },
+    "become": {
+      "lemma": "become",
+      "pos": "verb",
+      "definition": "to begin to be something",
+      "synonyms": [
+        "grow",
+        "turn",
+        "get"
+      ],
+      "de": "werden"
+    },
+    "creatures": {
+      "lemma": "creature",
+      "pos": "noun",
+      "definition": "a being or person controlled or shaped by something",
+      "synonyms": [
+        "product",
+        "tool",
+        "servant"
+      ],
+      "de": "das Geschöpf"
+    },
+    "creations": {
+      "lemma": "creation",
+      "pos": "noun",
+      "definition": "a thing that someone has made",
+      "synonyms": [
+        "invention",
+        "product",
+        "work"
+      ],
+      "de": "die Schöpfung"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "noun",
+      "definition": "a rule or measure used to judge something",
+      "synonyms": [
+        "criterion",
+        "yardstick",
+        "norm"
+      ],
+      "de": "der Maßstab"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "having lived for a long time",
+      "synonyms": [
+        "aged",
+        "ancient",
+        "mature"
+      ],
+      "de": "alt"
+    },
+    "office-boy": {
+      "lemma": "office boy",
+      "pos": "noun",
+      "definition": "a boy employed to run errands and do small jobs in an office",
+      "synonyms": [
+        "errand boy",
+        "junior clerk"
+      ],
+      "de": "der Bürojunge, der Laufbursche"
+    },
+    "born": {
+      "lemma": "born",
+      "pos": "adjective",
+      "definition": "having come into life (at a particular time)",
+      "synonyms": [
+        "delivered",
+        "brought into the world"
+      ],
+      "de": "geboren"
+    },
+    "adam": {
+      "lemma": "Adam",
+      "pos": "proper noun",
+      "definition": "in the Bible, the first man; \"a son of Adam\" means a human being like any other",
+      "synonyms": [],
+      "de": "Adam"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "\"came into existence\" = began to exist, was born",
+      "synonyms": [
+        "arrived",
+        "began"
+      ],
+      "de": "kommen"
+    },
+    "existence": {
+      "lemma": "existence",
+      "pos": "noun",
+      "definition": "the fact of being alive; a way of living",
+      "synonyms": [
+        "life",
+        "being",
+        "living"
+      ],
+      "de": "das Dasein, die Existenz"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "a manner of doing something",
+      "synonyms": [
+        "manner",
+        "method",
+        "fashion"
+      ],
+      "de": "die Art, die Weise"
+    },
+    "ordained": {
+      "lemma": "ordain",
+      "pos": "verb",
+      "definition": "to order or decree, especially by God",
+      "synonyms": [
+        "decreed",
+        "established",
+        "appointed"
+      ],
+      "de": "bestimmen, verordnen"
+    },
+    "god": {
+      "lemma": "God",
+      "pos": "proper noun",
+      "definition": "the supreme being in Christianity and other religions",
+      "synonyms": [],
+      "de": "Gott"
+    },
+    "beginning": {
+      "lemma": "beginning",
+      "pos": "noun",
+      "definition": "the first part or start of something",
+      "synonyms": [
+        "start",
+        "origin",
+        "outset"
+      ],
+      "de": "der Anfang"
+    },
+    "world": {
+      "lemma": "world",
+      "pos": "noun",
+      "definition": "the earth and everything on it",
+      "synonyms": [
+        "earth",
+        "creation",
+        "globe"
+      ],
+      "de": "die Welt"
+    },
+    "equity": {
+      "lemma": "equity",
+      "pos": "noun",
+      "definition": "fairness; justice judged by what is fair rather than by strict rules",
+      "synonyms": [
+        "fairness",
+        "justice",
+        "impartiality"
+      ],
+      "de": "die Billigkeit, die Gerechtigkeit"
+    },
+    "seem": {
+      "lemma": "seem",
+      "pos": "verb",
+      "definition": "to appear to be, judging from what is known",
+      "synonyms": [
+        "appear",
+        "look",
+        "come across as"
+      ],
+      "de": "scheinen"
+    },
+    "entitled": {
+      "lemma": "entitled",
+      "pos": "adjective",
+      "definition": "having a right to something",
+      "synonyms": [
+        "qualified",
+        "eligible",
+        "allowed"
+      ],
+      "de": "berechtigt"
+    },
+    "chance": {
+      "lemma": "chance",
+      "pos": "noun",
+      "definition": "an opportunity to do something",
+      "synonyms": [
+        "opportunity",
+        "opening",
+        "shot"
+      ],
+      "de": "die Chance, die Gelegenheit"
+    },
+    "life": {
+      "lemma": "life",
+      "pos": "noun",
+      "definition": "the time a person is alive; the course of a person's existence",
+      "synonyms": [
+        "existence",
+        "career",
+        "days"
+      ],
+      "de": "das Leben"
+    },
+    "wiser": {
+      "lemma": "wise",
+      "pos": "adjective",
+      "definition": "showing good judgment (wiser = more wise)",
+      "synonyms": [
+        "more sensible",
+        "more prudent",
+        "smarter"
+      ],
+      "de": "klüger"
+    },
+    "seek": {
+      "lemma": "seek",
+      "pos": "verb",
+      "definition": "to try to find or get",
+      "synonyms": [
+        "pursue",
+        "look for",
+        "search for"
+      ],
+      "de": "suchen"
+    },
+    "farther": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "at a greater distance (farther = more far)",
+      "synonyms": [
+        "further",
+        "more distant"
+      ],
+      "de": "weiter"
+    },
+    "afield": {
+      "lemma": "afield",
+      "pos": "adverb",
+      "definition": "away from home; \"farther afield\" means further away",
+      "synonyms": [
+        "away",
+        "abroad",
+        "far off"
+      ],
+      "de": "weit weg (\"farther afield\": weiter entfernt)"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "noun",
+      "definition": "the place where one grew up or comes from",
+      "synonyms": [
+        "hometown",
+        "birthplace",
+        "native place"
+      ],
+      "de": "die Heimat"
+    },
+    "laws": {
+      "lemma": "law",
+      "pos": "noun",
+      "definition": "rules made by a government",
+      "synonyms": [
+        "statutes",
+        "legislation",
+        "regulations"
+      ],
+      "de": "das Gesetz"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to express something in words",
+      "synonyms": [
+        "expresses",
+        "says",
+        "declares"
+      ],
+      "de": "darlegen, ausdrücken"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or point being expressed",
+      "synonyms": [
+        "point",
+        "concept",
+        "message"
+      ],
+      "de": "die Idee, der Gedanke"
+    },
+    "view": {
+      "lemma": "view",
+      "pos": "noun",
+      "definition": "an opinion or way of thinking about something",
+      "synonyms": [
+        "opinion",
+        "position",
+        "belief",
+        "perspective"
+      ],
+      "de": "die Ansicht, die Auffassung"
+    },
+    "adopted": {
+      "lemma": "adopt",
+      "pos": "verb",
+      "definition": "to take up and begin to follow a practice",
+      "synonyms": [
+        "taken up",
+        "embraced",
+        "accepted"
+      ],
+      "de": "annehmen, übernehmen"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "definition": "not much",
+      "synonyms": [
+        "scant",
+        "minimal",
+        "hardly any"
+      ],
+      "de": "wenig"
+    },
+    "thought": {
+      "lemma": "thought",
+      "pos": "noun",
+      "definition": "careful thinking about something",
+      "synonyms": [
+        "consideration",
+        "reflection",
+        "deliberation"
+      ],
+      "de": "das Nachdenken, die Überlegung"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "at a time afterward",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "in time"
+      ],
+      "de": "später"
+    },
+    "bind": {
+      "lemma": "bind",
+      "pos": "verb",
+      "definition": "to place someone under a firm obligation or limit",
+      "synonyms": [
+        "oblige",
+        "commit",
+        "restrict"
+      ],
+      "de": "binden, verpflichten"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "definition": "human beings; persons",
+      "synonyms": [
+        "persons",
+        "individuals",
+        "humans"
+      ],
+      "de": "die Leute, die Menschen"
+    },
+    "tightly": {
+      "lemma": "tightly",
+      "pos": "adverb",
+      "definition": "firmly; closely",
+      "synonyms": [
+        "firmly",
+        "closely",
+        "securely"
+      ],
+      "de": "fest, eng"
+    },
+    "wrongdoing": {
+      "lemma": "wrongdoing",
+      "pos": "noun",
+      "definition": "behavior that is morally wrong",
+      "synonyms": [
+        "misconduct",
+        "sin",
+        "wrongs"
+      ],
+      "de": "das Fehlverhalten, das Unrecht"
+    },
+    "differ": {
+      "lemma": "differ",
+      "pos": "verb",
+      "definition": "to be not the same",
+      "synonyms": [
+        "vary",
+        "diverge",
+        "contrast"
+      ],
+      "de": "sich unterscheiden"
+    },
+    "place": {
+      "lemma": "place",
+      "pos": "noun",
+      "definition": "a particular location",
+      "synonyms": [
+        "location",
+        "spot",
+        "position"
+      ],
+      "de": "der Ort, die Stelle"
+    },
+    "era": {
+      "lemma": "era",
+      "pos": "noun",
+      "definition": "a period of history with a particular character",
+      "synonyms": [
+        "period",
+        "age",
+        "epoch"
+      ],
+      "de": "die Ära, die Epoche"
+    },
+    "concludes": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "to decide after considering evidence",
+      "synonyms": [
+        "infers",
+        "determines",
+        "decides"
+      ],
+      "de": "folgert"
+    },
+    "claim": {
+      "lemma": "claim",
+      "pos": "noun",
+      "definition": "a right to have or do something",
+      "synonyms": [
+        "right",
+        "entitlement",
+        "title"
+      ],
+      "de": "der Anspruch"
+    },
+    "holds": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to stay true or valid",
+      "synonyms": [
+        "applies",
+        "stands",
+        "remains valid"
+      ],
+      "de": "gelten"
+    },
+    "local": {
+      "lemma": "local",
+      "pos": "adjective",
+      "definition": "belonging to a particular place",
+      "synonyms": [
+        "regional",
+        "native",
+        "indigenous"
+      ],
+      "de": "örtlich, einheimisch"
+    },
+    "custom": {
+      "lemma": "custom",
+      "pos": "noun",
+      "definition": "the usual ways of behaving shared by a society",
+      "synonyms": [
+        "tradition",
+        "convention",
+        "practice"
+      ],
+      "de": "der Brauch, die Sitte"
+    },
+    "allows": {
+      "lemma": "allow",
+      "pos": "verb",
+      "definition": "to let something happen",
+      "synonyms": [
+        "lets",
+        "permits",
+        "enables"
+      ],
+      "de": "zulassen, erlauben"
+    },
+    "granting": {
+      "lemma": "grant",
+      "pos": "verb",
+      "definition": "to admit that something is true",
+      "synonyms": [
+        "conceding",
+        "admitting",
+        "acknowledging"
+      ],
+      "de": "zugestehen, einräumen"
+    },
+    "fair": {
+      "lemma": "fair",
+      "pos": "adjective",
+      "definition": "treating everyone equally and justly",
+      "synonyms": [
+        "just",
+        "impartial",
+        "even-handed"
+      ],
+      "de": "fair, gerecht"
+    },
+    "sees": {
+      "lemma": "see",
+      "pos": "verb",
+      "definition": "to regard or consider in a certain way",
+      "synonyms": [
+        "regards",
+        "views",
+        "considers"
+      ],
+      "de": "betrachten, ansehen"
+    },
+    "legal": {
+      "lemma": "legal",
+      "pos": "adjective",
+      "definition": "having to do with the law",
+      "synonyms": [
+        "juridical",
+        "judicial",
+        "law-related"
+      ],
+      "de": "rechtlich, Rechts-"
+    },
+    "offers": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to give or provide something",
+      "synonyms": [
+        "gives",
+        "provides",
+        "affords"
+      ],
+      "de": "bieten"
+    },
+    "protection": {
+      "lemma": "protection",
+      "pos": "noun",
+      "definition": "keeping someone safe from harm",
+      "synonyms": [
+        "safety",
+        "security",
+        "defense"
+      ],
+      "de": "der Schutz"
+    },
+    "making": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause something to be a certain way",
+      "synonyms": [
+        "rendering",
+        "causing to be"
+      ],
+      "de": "machen"
+    },
+    "unwise": {
+      "lemma": "unwise",
+      "pos": "adjective",
+      "definition": "showing poor judgment",
+      "synonyms": [
+        "imprudent",
+        "foolish",
+        "ill-advised"
+      ],
+      "de": "unklug"
+    },
+    "believes": {
+      "lemma": "believe",
+      "pos": "verb",
+      "definition": "to think that something is true",
+      "synonyms": [
+        "thinks",
+        "holds",
+        "maintains"
+      ],
+      "de": "glauben, meinen"
+    },
+    "sought": {
+      "lemma": "seek",
+      "pos": "verb",
+      "definition": "to try to find or get",
+      "synonyms": [
+        "looked for",
+        "pursued",
+        "searched for"
+      ],
+      "de": "suchen"
+    }
+  }
+}

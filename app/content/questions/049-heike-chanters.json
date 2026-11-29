@@ -1,0 +1,608 @@
+{
+  "id": "q-heike-chanters",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "For centuries, The Tale of the Heike, a Japanese account of a twelfth-century civil war, circulated less as a book than as a performance: blind musicians chanted its episodes while playing the biwa, a short-necked lute. Oral transmission of this kind usually allows a work's wording to drift from one generation of performers to the next. ______ in 1371 the master performer Kakuichi dictated an authoritative text of the Heike, which became the standard version that performers of his school memorized line by line, providing a fixed reference that limited such drift."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Indeed,",
+    "B": "For instance,",
+    "C": "However,",
+    "D": "Similarly,"
+  },
+  "answer": "C",
+  "explanation": "The sentence before the blank states the general pattern: oral works usually drift. The last sentence describes something that worked against that pattern in this case: a fixed text that \"limited such drift.\" \"However\" marks the contrast between the usual pattern and what happened with the Heike.",
+  "why": {
+    "A": "Tempting on a quick read, since the next sentence keeps telling the history. But \"Indeed\" would confirm the drift, while the sentence ends by saying the fixed text limited it.",
+    "B": "An example would have to show wording drifting; Kakuichi's text is a case of the opposite, a check on drift.",
+    "D": "\"Similarly\" would make the dictated text another case of the same thing, but it works against the drift just described."
+  },
+  "glossary": {
+    "centuries": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "era",
+        "age"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "tale": {
+      "lemma": "tale",
+      "pos": "noun",
+      "definition": "a story",
+      "synonyms": [
+        "story",
+        "narrative",
+        "chronicle"
+      ],
+      "de": "die Erzählung, die Geschichte"
+    },
+    "heike": {
+      "lemma": "Heike",
+      "pos": "proper noun",
+      "definition": "the Taira clan, whose fall is told in The Tale of the Heike",
+      "synonyms": [],
+      "de": "die Heike (Taira-Klan)"
+    },
+    "japanese": {
+      "lemma": "Japanese",
+      "pos": "adjective",
+      "definition": "from or relating to Japan",
+      "synonyms": [
+        "of Japan",
+        "Nipponese"
+      ],
+      "de": "japanisch"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "noun",
+      "definition": "a description of events",
+      "synonyms": [
+        "report",
+        "history",
+        "chronicle"
+      ],
+      "de": "der Bericht, die Darstellung"
+    },
+    "twelfth-century": {
+      "lemma": "twelfth-century",
+      "pos": "adjective",
+      "definition": "from the years 1101 to 1200",
+      "synonyms": [
+        "medieval",
+        "eleven-hundreds"
+      ],
+      "de": "aus dem 12. Jahrhundert"
+    },
+    "civil": {
+      "lemma": "civil",
+      "pos": "adjective",
+      "definition": "between groups within one country (civil war)",
+      "synonyms": [
+        "internal",
+        "domestic",
+        "internecine"
+      ],
+      "de": "Bürger- (Bürgerkrieg)"
+    },
+    "war": {
+      "lemma": "war",
+      "pos": "noun",
+      "definition": "armed fighting between groups",
+      "synonyms": [
+        "conflict",
+        "warfare",
+        "combat"
+      ],
+      "de": "der Krieg"
+    },
+    "circulated": {
+      "lemma": "circulate",
+      "pos": "verb",
+      "definition": "to pass from person to person or place to place",
+      "synonyms": [
+        "spread",
+        "traveled",
+        "was passed around"
+      ],
+      "de": "zirkulieren, sich verbreiten"
+    },
+    "book": {
+      "lemma": "book",
+      "pos": "noun",
+      "definition": "a written or printed work",
+      "synonyms": [
+        "volume",
+        "text",
+        "tome"
+      ],
+      "de": "das Buch"
+    },
+    "performance": {
+      "lemma": "performance",
+      "pos": "noun",
+      "definition": "the act of presenting something to an audience",
+      "synonyms": [
+        "recital",
+        "show",
+        "rendition"
+      ],
+      "de": "die Aufführung, der Vortrag"
+    },
+    "blind": {
+      "lemma": "blind",
+      "pos": "adjective",
+      "definition": "unable to see",
+      "synonyms": [
+        "sightless",
+        "unseeing",
+        "visually impaired"
+      ],
+      "de": "blind"
+    },
+    "musicians": {
+      "lemma": "musician",
+      "pos": "noun",
+      "definition": "a person who plays music",
+      "synonyms": [
+        "player",
+        "performer",
+        "instrumentalist"
+      ],
+      "de": "der Musiker, die Musikerin"
+    },
+    "chanted": {
+      "lemma": "chant",
+      "pos": "verb",
+      "definition": "to sing or say words in a repeated rhythmic way",
+      "synonyms": [
+        "intoned",
+        "recited",
+        "sang"
+      ],
+      "de": "singen, rezitieren"
+    },
+    "episodes": {
+      "lemma": "episode",
+      "pos": "noun",
+      "definition": "one event or section in a longer story",
+      "synonyms": [
+        "scene",
+        "section",
+        "part"
+      ],
+      "de": "die Episode"
+    },
+    "playing": {
+      "lemma": "play",
+      "pos": "verb",
+      "definition": "to make music on an instrument",
+      "synonyms": [
+        "performing on",
+        "strumming",
+        "sounding"
+      ],
+      "de": "spielen"
+    },
+    "biwa": {
+      "lemma": "biwa",
+      "pos": "noun",
+      "definition": "a Japanese short-necked lute",
+      "synonyms": [
+        "lute",
+        "stringed instrument"
+      ],
+      "de": "die Biwa (japanische Laute)"
+    },
+    "short-necked": {
+      "lemma": "short-necked",
+      "pos": "adjective",
+      "definition": "having a short neck",
+      "synonyms": [
+        "stubby-necked",
+        "compact"
+      ],
+      "de": "kurzhalsig"
+    },
+    "lute": {
+      "lemma": "lute",
+      "pos": "noun",
+      "definition": "a stringed instrument with a rounded body, played by plucking",
+      "synonyms": [
+        "stringed instrument",
+        "mandolin",
+        "oud"
+      ],
+      "de": "die Laute"
+    },
+    "oral": {
+      "lemma": "oral",
+      "pos": "adjective",
+      "definition": "spoken rather than written",
+      "synonyms": [
+        "spoken",
+        "verbal",
+        "unwritten"
+      ],
+      "de": "mündlich"
+    },
+    "transmission": {
+      "lemma": "transmission",
+      "pos": "noun",
+      "definition": "the passing of something from one person or generation to another",
+      "synonyms": [
+        "passing on",
+        "handing down",
+        "transfer"
+      ],
+      "de": "die Überlieferung, die Weitergabe"
+    },
+    "kind": {
+      "lemma": "kind",
+      "pos": "noun",
+      "definition": "a type or sort",
+      "synonyms": [
+        "type",
+        "sort",
+        "variety"
+      ],
+      "de": "die Art"
+    },
+    "usually": {
+      "lemma": "usually",
+      "pos": "adverb",
+      "definition": "in most cases",
+      "synonyms": [
+        "normally",
+        "generally",
+        "typically"
+      ],
+      "de": "gewöhnlich, meistens"
+    },
+    "allows": {
+      "lemma": "allow",
+      "pos": "verb",
+      "definition": "to let something happen",
+      "synonyms": [
+        "lets",
+        "permits",
+        "enables"
+      ],
+      "de": "zulassen, erlauben"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "something produced by a writer or artist",
+      "synonyms": [
+        "composition",
+        "piece",
+        "text"
+      ],
+      "de": "das Werk"
+    },
+    "wording": {
+      "lemma": "wording",
+      "pos": "noun",
+      "definition": "the exact words used",
+      "synonyms": [
+        "phrasing",
+        "language",
+        "text"
+      ],
+      "de": "der Wortlaut"
+    },
+    "drift": {
+      "lemma": "drift",
+      "pos": "verb",
+      "definition": "to change slowly and gradually without a plan",
+      "synonyms": [
+        "shift",
+        "wander",
+        "change gradually"
+      ],
+      "de": "abdriften, sich allmählich verändern"
+    },
+    "generation": {
+      "lemma": "generation",
+      "pos": "noun",
+      "definition": "all the people born and living at about the same time",
+      "synonyms": [
+        "age group",
+        "cohort",
+        "era"
+      ],
+      "de": "die Generation"
+    },
+    "performers": {
+      "lemma": "performer",
+      "pos": "noun",
+      "definition": "a person who entertains an audience",
+      "synonyms": [
+        "artist",
+        "entertainer",
+        "player"
+      ],
+      "de": "der Vortragende, die Darstellerin"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "definition": "coming immediately after",
+      "synonyms": [
+        "following",
+        "subsequent",
+        "succeeding"
+      ],
+      "de": "nächste(r)"
+    },
+    "master": {
+      "lemma": "master",
+      "pos": "adjective",
+      "definition": "highly skilled; leading (master performer = expert performer)",
+      "synonyms": [
+        "expert",
+        "leading",
+        "chief"
+      ],
+      "de": "Meister-"
+    },
+    "performer": {
+      "lemma": "performer",
+      "pos": "noun",
+      "definition": "a person who entertains an audience",
+      "synonyms": [
+        "artist",
+        "entertainer",
+        "player"
+      ],
+      "de": "der Vortragende, der Interpret"
+    },
+    "kakuichi": {
+      "lemma": "Kakuichi",
+      "pos": "proper noun",
+      "definition": "Akashi Kakuichi (died 1371), a blind master chanter of The Tale of the Heike",
+      "synonyms": [],
+      "de": "Kakuichi, Meister des Heike-Vortrags"
+    },
+    "dictated": {
+      "lemma": "dictate",
+      "pos": "verb",
+      "definition": "to say words aloud for someone else to write down",
+      "synonyms": [
+        "spoke aloud",
+        "recited",
+        "read out"
+      ],
+      "de": "diktieren"
+    },
+    "authoritative": {
+      "lemma": "authoritative",
+      "pos": "adjective",
+      "definition": "accepted as the most reliable and official",
+      "synonyms": [
+        "official",
+        "definitive",
+        "standard"
+      ],
+      "de": "maßgeblich, verbindlich"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "became": {
+      "lemma": "become",
+      "pos": "verb",
+      "definition": "to begin to be",
+      "synonyms": [
+        "turned into",
+        "grew into",
+        "came to be"
+      ],
+      "de": "werden"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as the normal or correct form (Standard English)",
+      "synonyms": [
+        "accepted",
+        "correct",
+        "normal"
+      ],
+      "de": "Standard-, Hoch-"
+    },
+    "version": {
+      "lemma": "version",
+      "pos": "noun",
+      "definition": "a particular form of something that differs from others",
+      "synonyms": [
+        "form",
+        "variant",
+        "rendition"
+      ],
+      "de": "die Fassung, die Version"
+    },
+    "school": {
+      "lemma": "school",
+      "pos": "noun",
+      "definition": "a group of artists who share a teacher or style",
+      "synonyms": [
+        "tradition",
+        "lineage",
+        "circle"
+      ],
+      "de": "die Schule (Richtung)"
+    },
+    "memorized": {
+      "lemma": "memorize",
+      "pos": "verb",
+      "definition": "to learn something so you remember it exactly",
+      "synonyms": [
+        "learned by heart",
+        "committed to memory",
+        "learned"
+      ],
+      "de": "auswendig lernen"
+    },
+    "line": {
+      "lemma": "line",
+      "pos": "noun",
+      "definition": "a row of words in a text (line by line = one line at a time)",
+      "synonyms": [
+        "verse",
+        "row",
+        "phrase"
+      ],
+      "de": "die Zeile"
+    },
+    "providing": {
+      "lemma": "provide",
+      "pos": "verb",
+      "definition": "to give or supply something",
+      "synonyms": [
+        "supplying",
+        "offering",
+        "giving"
+      ],
+      "de": "liefern, bieten"
+    },
+    "fixed": {
+      "lemma": "fixed",
+      "pos": "adjective",
+      "definition": "not changing",
+      "synonyms": [
+        "set",
+        "unchanging",
+        "stable"
+      ],
+      "de": "fest, unveränderlich"
+    },
+    "reference": {
+      "lemma": "reference",
+      "pos": "noun",
+      "definition": "something used as a standard for checking",
+      "synonyms": [
+        "standard",
+        "benchmark",
+        "guide"
+      ],
+      "de": "der Bezugspunkt, die Referenz"
+    },
+    "limited": {
+      "lemma": "limit",
+      "pos": "verb",
+      "definition": "to keep something within bounds",
+      "synonyms": [
+        "restricted",
+        "curbed",
+        "checked"
+      ],
+      "de": "begrenzen, eindämmen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "selection"
+      ],
+      "de": "die Auswahlmöglichkeit, die Antwortoption"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "following reasonably from what was said before",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that links one idea to the next",
+      "synonyms": [
+        "link",
+        "connective",
+        "bridge"
+      ],
+      "de": "der Übergang, das Überleitungswort"
+    },
+    "indeed": {
+      "lemma": "indeed",
+      "pos": "adverb",
+      "definition": "used to confirm and strengthen a previous statement",
+      "synonyms": [
+        "in fact",
+        "certainly",
+        "truly"
+      ],
+      "de": "in der Tat"
+    },
+    "instance": {
+      "lemma": "instance",
+      "pos": "noun",
+      "definition": "an example (for instance = for example)",
+      "synonyms": [
+        "example",
+        "case",
+        "illustration"
+      ],
+      "de": "das Beispiel (for instance)"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a contrast",
+      "synonyms": [
+        "nevertheless",
+        "yet",
+        "still"
+      ],
+      "de": "jedoch"
+    },
+    "similarly": {
+      "lemma": "similarly",
+      "pos": "adverb",
+      "definition": "in a like way",
+      "synonyms": [
+        "likewise",
+        "in the same way",
+        "correspondingly"
+      ],
+      "de": "ähnlich, gleichermaßen"
+    }
+  }
+}

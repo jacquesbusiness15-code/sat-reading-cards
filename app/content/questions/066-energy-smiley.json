@@ -1,0 +1,729 @@
+{
+  "id": "q-energy-smiley",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Some utilities mail households reports comparing their electricity use with that of similar homes nearby, and such reports reduce consumption on average. Economist Teodor Varga worried that the reports could backfire among households told they already used less than their neighbors. In a trial, he sent half of all reports with a smiling-face symbol beside below-average figures and half without. Below-average households whose reports lacked the symbol increased their use over the following months, whereas those whose reports included it held their use steady. Among above-average households, the symbol made no difference: both groups cut their use by similar amounts. Taken together, these results suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "comparison reports raise electricity use among most of the households that receive them.",
+    "B": "an approving symbol may matter chiefly for households that learn they already use less electricity than their neighbors do.",
+    "C": "households with above-average electricity use tend to ignore information about how much their neighbors consume.",
+    "D": "utilities would cut consumption more by mailing approving symbols alone than by mailing comparison reports."
+  },
+  "answer": "B",
+  "explanation": "The symbol changed behavior only among below-average households (it stopped their increase) and \"made no difference\" for above-average households. So the symbol seems to matter mainly for households that learn they use less than their neighbors.",
+  "why": {
+    "A": "Overgeneralizes. Only below-average households without the symbol increased use; the reports reduce consumption \"on average\" and above-average households cut use.",
+    "C": "Contradicts the text. Above-average households cut their use, so they did respond to the comparison; only the symbol had no effect on them.",
+    "D": "Unsupported. The trial never sent symbols without comparison reports, so it cannot show that symbols alone would work better."
+  },
+  "glossary": {
+    "utilities": {
+      "lemma": "utility",
+      "pos": "noun",
+      "definition": "a company that supplies a public service such as electricity, gas or water",
+      "synonyms": [
+        "power company",
+        "provider",
+        "supplier"
+      ],
+      "de": "der Versorger, das Versorgungsunternehmen"
+    },
+    "mail": {
+      "lemma": "mail",
+      "pos": "verb",
+      "definition": "to send something by post",
+      "synonyms": [
+        "post",
+        "send",
+        "dispatch"
+      ],
+      "de": "verschicken, schicken"
+    },
+    "households": {
+      "lemma": "household",
+      "pos": "noun",
+      "definition": "all the people living together in one home",
+      "synonyms": [
+        "family",
+        "home",
+        "domestic unit"
+      ],
+      "de": "der Haushalt"
+    },
+    "reports": {
+      "lemma": "report",
+      "pos": "noun",
+      "definition": "a document that gives information about something",
+      "synonyms": [
+        "statement",
+        "summary",
+        "account"
+      ],
+      "de": "der Bericht"
+    },
+    "comparing": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to show how things are alike or different",
+      "synonyms": [
+        "contrasting",
+        "measuring",
+        "setting against"
+      ],
+      "de": "vergleichen"
+    },
+    "electricity": {
+      "lemma": "electricity",
+      "pos": "noun",
+      "definition": "the energy that powers lights and machines in homes",
+      "synonyms": [
+        "power",
+        "electric power",
+        "energy"
+      ],
+      "de": "der Strom, die Elektrizität"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "noun",
+      "definition": "the amount of something that is used",
+      "synonyms": [
+        "consumption",
+        "usage",
+        "demand"
+      ],
+      "de": "der Verbrauch"
+    },
+    "similar": {
+      "lemma": "similar",
+      "pos": "adjective",
+      "definition": "almost the same",
+      "synonyms": [
+        "alike",
+        "comparable",
+        "close"
+      ],
+      "de": "ähnlich"
+    },
+    "homes": {
+      "lemma": "home",
+      "pos": "noun",
+      "definition": "a house or flat where people live",
+      "synonyms": [
+        "house",
+        "dwelling",
+        "residence"
+      ],
+      "de": "das Haus, die Wohnung"
+    },
+    "nearby": {
+      "lemma": "nearby",
+      "pos": "adverb",
+      "definition": "close by; not far away",
+      "synonyms": [
+        "close by",
+        "in the area",
+        "near"
+      ],
+      "de": "in der Nähe"
+    },
+    "reduce": {
+      "lemma": "reduce",
+      "pos": "verb",
+      "definition": "to make something smaller in amount",
+      "synonyms": [
+        "lower",
+        "decrease",
+        "cut"
+      ],
+      "de": "verringern, senken"
+    },
+    "consumption": {
+      "lemma": "consumption",
+      "pos": "noun",
+      "definition": "the amount of something that is used up",
+      "synonyms": [
+        "use",
+        "usage",
+        "expenditure"
+      ],
+      "de": "der Verbrauch"
+    },
+    "average": {
+      "lemma": "average",
+      "pos": "noun",
+      "definition": "the typical amount; \"on average\" means taken as a whole",
+      "synonyms": [
+        "norm",
+        "mean",
+        "typical level"
+      ],
+      "de": "der Durchschnitt"
+    },
+    "economist": {
+      "lemma": "economist",
+      "pos": "noun",
+      "definition": "an expert who studies how money, trade and markets work",
+      "synonyms": [
+        "economic scholar",
+        "financial analyst"
+      ],
+      "de": "der Ökonom, die Ökonomin"
+    },
+    "teodor": {
+      "lemma": "Teodor",
+      "pos": "proper noun",
+      "definition": "first name of Teodor Varga, an economist mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Ökonomen"
+    },
+    "varga": {
+      "lemma": "Varga",
+      "pos": "proper noun",
+      "definition": "surname of Teodor Varga, an economist mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Ökonomen"
+    },
+    "worried": {
+      "lemma": "worry",
+      "pos": "verb",
+      "definition": "to be concerned that something bad may happen",
+      "synonyms": [
+        "fear",
+        "be concerned",
+        "be anxious"
+      ],
+      "de": "befürchten, sich sorgen"
+    },
+    "backfire": {
+      "lemma": "backfire",
+      "pos": "verb",
+      "definition": "to have the opposite of the intended effect",
+      "synonyms": [
+        "go wrong",
+        "boomerang",
+        "fail"
+      ],
+      "de": "nach hinten losgehen"
+    },
+    "told": {
+      "lemma": "tell",
+      "pos": "verb",
+      "definition": "to give information to someone",
+      "synonyms": [
+        "informed",
+        "notified",
+        "advised"
+      ],
+      "de": "sagen, mitteilen"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "utilize"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "neighbors": {
+      "lemma": "neighbor",
+      "pos": "noun",
+      "definition": "a person who lives near another",
+      "synonyms": [
+        "fellow resident",
+        "local",
+        "person next door"
+      ],
+      "de": "der Nachbar, die Nachbarin"
+    },
+    "trial": {
+      "lemma": "trial",
+      "pos": "noun",
+      "definition": "a test of how well something works",
+      "synonyms": [
+        "test",
+        "experiment",
+        "study"
+      ],
+      "de": "der Versuch, die Studie"
+    },
+    "sent": {
+      "lemma": "send",
+      "pos": "verb",
+      "definition": "to cause something to go to someone by post",
+      "synonyms": [
+        "mailed",
+        "dispatched",
+        "posted"
+      ],
+      "de": "schicken, senden"
+    },
+    "half": {
+      "lemma": "half",
+      "pos": "noun",
+      "definition": "one of two equal parts",
+      "synonyms": [
+        "fifty percent",
+        "one of two parts"
+      ],
+      "de": "die Hälfte"
+    },
+    "smiling-face": {
+      "lemma": "smiling face",
+      "pos": "noun",
+      "definition": "showing a happy face (a smiley), used as a sign of approval",
+      "synonyms": [
+        "smiley",
+        "happy-face"
+      ],
+      "de": "Smiley-, mit lachendem Gesicht"
+    },
+    "symbol": {
+      "lemma": "symbol",
+      "pos": "noun",
+      "definition": "a picture or sign that stands for an idea",
+      "synonyms": [
+        "sign",
+        "icon",
+        "emblem"
+      ],
+      "de": "das Symbol, das Zeichen"
+    },
+    "beside": {
+      "lemma": "beside",
+      "pos": "preposition",
+      "definition": "next to",
+      "synonyms": [
+        "next to",
+        "alongside",
+        "by"
+      ],
+      "de": "neben"
+    },
+    "below-average": {
+      "lemma": "below-average",
+      "pos": "adjective",
+      "definition": "lower than the average",
+      "synonyms": [
+        "under-average",
+        "lower-than-usual",
+        "smaller"
+      ],
+      "de": "unterdurchschnittlich"
+    },
+    "figures": {
+      "lemma": "figure",
+      "pos": "noun",
+      "definition": "a number, especially one in official data",
+      "synonyms": [
+        "number",
+        "amount",
+        "statistic"
+      ],
+      "de": "die Zahl, der Wert"
+    },
+    "lacked": {
+      "lemma": "lack",
+      "pos": "verb",
+      "definition": "to not have something",
+      "synonyms": [
+        "was without",
+        "missed",
+        "did not include"
+      ],
+      "de": "nicht haben, fehlen"
+    },
+    "increased": {
+      "lemma": "increase",
+      "pos": "verb",
+      "definition": "to make or become larger in amount",
+      "synonyms": [
+        "raise",
+        "boost",
+        "grow"
+      ],
+      "de": "erhöhen, steigern"
+    },
+    "following": {
+      "lemma": "following",
+      "pos": "adjective",
+      "definition": "coming next in time",
+      "synonyms": [
+        "next",
+        "subsequent",
+        "ensuing"
+      ],
+      "de": "folgend, nachfolgend"
+    },
+    "months": {
+      "lemma": "month",
+      "pos": "noun",
+      "definition": "one of the twelve periods into which a year is divided",
+      "synonyms": [
+        "four weeks",
+        "calendar month"
+      ],
+      "de": "der Monat"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand (shows a contrast)",
+      "synonyms": [
+        "while",
+        "but",
+        "although"
+      ],
+      "de": "während, wohingegen"
+    },
+    "included": {
+      "lemma": "include",
+      "pos": "verb",
+      "definition": "to contain as a part",
+      "synonyms": [
+        "contained",
+        "featured",
+        "had"
+      ],
+      "de": "enthalten, beinhalten"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to keep something at a certain level (\"hold steady\")",
+      "synonyms": [
+        "kept",
+        "maintained",
+        "sustained"
+      ],
+      "de": "halten"
+    },
+    "steady": {
+      "lemma": "steady",
+      "pos": "adjective",
+      "definition": "not changing",
+      "synonyms": [
+        "stable",
+        "constant",
+        "unchanged"
+      ],
+      "de": "stabil, gleichbleibend"
+    },
+    "above-average": {
+      "lemma": "above-average",
+      "pos": "adjective",
+      "definition": "higher than the average",
+      "synonyms": [
+        "higher-than-usual",
+        "greater",
+        "larger"
+      ],
+      "de": "überdurchschnittlich"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause something to exist (\"make a difference\": have an effect)",
+      "synonyms": [
+        "caused",
+        "produced",
+        "created"
+      ],
+      "de": "machen, bewirken"
+    },
+    "difference": {
+      "lemma": "difference",
+      "pos": "noun",
+      "definition": "a change in what happens; \"make no difference\" means have no effect",
+      "synonyms": [
+        "effect",
+        "change",
+        "impact"
+      ],
+      "de": "der Unterschied"
+    },
+    "groups": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of people who meet or act together",
+      "synonyms": [
+        "association",
+        "organization",
+        "circle"
+      ],
+      "de": "die Gruppe"
+    },
+    "cut": {
+      "lemma": "cut",
+      "pos": "verb",
+      "definition": "to reduce an amount",
+      "synonyms": [
+        "reduced",
+        "lowered",
+        "decreased"
+      ],
+      "de": "senken, kürzen"
+    },
+    "amounts": {
+      "lemma": "amount",
+      "pos": "noun",
+      "definition": "a quantity of something",
+      "synonyms": [
+        "quantity",
+        "degree",
+        "measure"
+      ],
+      "de": "die Menge, der Betrag"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to consider (\"taken together\": considered as a whole)",
+      "synonyms": [
+        "considered",
+        "viewed",
+        "regarded"
+      ],
+      "de": "nehmen, betrachten"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "definition": "with each other; in one place or as a whole",
+      "synonyms": [
+        "jointly",
+        "collectively",
+        "as a group"
+      ],
+      "de": "zusammen"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "what is found at the end of a study",
+      "synonyms": [
+        "finding",
+        "outcome",
+        "conclusion"
+      ],
+      "de": "das Ergebnis"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to indicate that something is probably true",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "sensibly",
+        "rationally"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to finish something by adding what is missing",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing",
+      "synonyms": [
+        "passage",
+        "writing",
+        "piece"
+      ],
+      "de": "der Text"
+    },
+    "comparison": {
+      "lemma": "comparison",
+      "pos": "noun",
+      "definition": "the act of showing how things are alike or different",
+      "synonyms": [
+        "contrast",
+        "measurement",
+        "juxtaposition"
+      ],
+      "de": "der Vergleich"
+    },
+    "raise": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to increase in amount",
+      "synonyms": [
+        "increase",
+        "boost",
+        "lift"
+      ],
+      "de": "erhöhen, steigern"
+    },
+    "receive": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to get something that is given",
+      "synonyms": [
+        "get",
+        "gain",
+        "obtain"
+      ],
+      "de": "erhalten, bekommen"
+    },
+    "approving": {
+      "lemma": "approving",
+      "pos": "adjective",
+      "definition": "showing that one thinks something is good",
+      "synonyms": [
+        "favorable",
+        "positive",
+        "praising"
+      ],
+      "de": "anerkennend, zustimmend"
+    },
+    "matter": {
+      "lemma": "matter",
+      "pos": "verb",
+      "definition": "to be important or have an effect",
+      "synonyms": [
+        "count",
+        "make a difference",
+        "be important"
+      ],
+      "de": "von Bedeutung sein, eine Rolle spielen"
+    },
+    "chiefly": {
+      "lemma": "chiefly",
+      "pos": "adverb",
+      "definition": "mainly; mostly",
+      "synonyms": [
+        "mainly",
+        "mostly",
+        "primarily"
+      ],
+      "de": "hauptsächlich, vor allem"
+    },
+    "learn": {
+      "lemma": "learn",
+      "pos": "verb",
+      "definition": "to find out a piece of information",
+      "synonyms": [
+        "discover",
+        "find out",
+        "be told"
+      ],
+      "de": "erfahren"
+    },
+    "tend": {
+      "lemma": "tend",
+      "pos": "verb",
+      "definition": "to usually behave in a certain way",
+      "synonyms": [
+        "be inclined",
+        "be likely",
+        "lean"
+      ],
+      "de": "dazu neigen, tendieren"
+    },
+    "ignore": {
+      "lemma": "ignore",
+      "pos": "verb",
+      "definition": "to pay no attention to something",
+      "synonyms": [
+        "disregard",
+        "overlook",
+        "neglect"
+      ],
+      "de": "ignorieren"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "details",
+        "data"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "consume": {
+      "lemma": "consume",
+      "pos": "verb",
+      "definition": "to use up energy or another resource",
+      "synonyms": [
+        "use",
+        "use up",
+        "burn"
+      ],
+      "de": "verbrauchen"
+    },
+    "mailing": {
+      "lemma": "mail",
+      "pos": "verb",
+      "definition": "to send something by post",
+      "synonyms": [
+        "posting",
+        "sending",
+        "dispatching"
+      ],
+      "de": "verschicken, schicken"
+    },
+    "symbols": {
+      "lemma": "symbol",
+      "pos": "noun",
+      "definition": "a picture or sign that stands for an idea",
+      "synonyms": [
+        "sign",
+        "icon",
+        "emblem"
+      ],
+      "de": "das Symbol, das Zeichen"
+    },
+    "alone": {
+      "lemma": "alone",
+      "pos": "adverb",
+      "definition": "and nothing else",
+      "synonyms": [
+        "only",
+        "solely",
+        "by themselves"
+      ],
+      "de": "allein, nur"
+    }
+  }
+}

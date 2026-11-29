@@ -1,0 +1,841 @@
+{
+  "id": "q-chola-grants",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Under the Chola dynasty of southern India (about 850 to 1280 CE), gifts of land to temples were recorded in inscriptions carved on temple walls. Because such inscriptions multiply sharply in the eleventh century and most of them name the reigning king, historians have often read their growth as a sign of expanding royal power. Historian Meena Raghavan examined more than 600 grants from the Kaveri delta. Nearly all opened with the king's name and titles, but fewer than one in twenty had been made by the king or his officials; the donors were overwhelmingly local merchants and village assemblies. Moreover, the share of royal grants was no higher in the decades when inscriptions were most numerous than in other decades. Raghavan's findings imply that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "Chola kings exercised little real authority over the Kaveri delta during the eleventh century.",
+    "B": "the eleventh-century rise in inscriptions is not, by itself, strong evidence that Chola royal power was expanding.",
+    "C": "local merchants and assemblies named the king in their grants mainly in the hope of winning royal favor.",
+    "D": "the king's name was included in the grants chiefly as a way of dating them rather than as a mark of royal authority."
+  },
+  "answer": "B",
+  "explanation": "The old argument ran: more inscriptions naming the king, so more royal power. Raghavan shows that almost all grants came from local donors, and the last sentence adds that royal grants were no more common when inscriptions peaked. The surge therefore came from local giving, so it cannot by itself show growing royal power. B claims only that much.",
+  "why": {
+    "A": "Overreaches. Showing that the inscriptions are weak evidence of growing royal power does not show that the kings had little authority.",
+    "C": "Invents a motive. The text says the grants open with the king's name but never says why the donors included it.",
+    "D": "Plausible in the world but not established here. The text gives no evidence about what purpose the king's name served."
+  },
+  "glossary": {
+    "dynasty": {
+      "lemma": "dynasty",
+      "pos": "noun",
+      "definition": "a series of rulers from the same family",
+      "synonyms": [
+        "ruling house",
+        "line",
+        "regime"
+      ],
+      "de": "die Dynastie"
+    },
+    "southern": {
+      "lemma": "southern",
+      "pos": "adjective",
+      "definition": "in or from the south of a region",
+      "synonyms": [
+        "south",
+        "meridional"
+      ],
+      "de": "südlich, Süd-"
+    },
+    "india": {
+      "lemma": "India",
+      "pos": "proper noun",
+      "definition": "a large country in South Asia",
+      "synonyms": [],
+      "de": "Indien"
+    },
+    "ce": {
+      "lemma": "CE",
+      "pos": "abbreviation",
+      "definition": "of the Common Era; used for years counted from year 1",
+      "synonyms": [
+        "AD",
+        "anno Domini"
+      ],
+      "de": "n. Chr., u. Z. (unserer Zeitrechnung)"
+    },
+    "gifts": {
+      "lemma": "gift",
+      "pos": "noun",
+      "definition": "something given freely, here to a religious site",
+      "synonyms": [
+        "donation",
+        "offering",
+        "present"
+      ],
+      "de": "die Gabe, die Schenkung"
+    },
+    "land": {
+      "lemma": "land",
+      "pos": "noun",
+      "definition": "the solid surface of the Earth, not the sea",
+      "synonyms": [
+        "ground",
+        "earth",
+        "terra firma"
+      ],
+      "de": "das Land"
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "written down so that it can be kept",
+      "synonyms": [
+        "documented",
+        "written down",
+        "noted"
+      ],
+      "de": "aufgezeichnet, festgehalten"
+    },
+    "inscriptions": {
+      "lemma": "inscription",
+      "pos": "noun",
+      "definition": "words cut or stamped into a hard surface such as metal or stone",
+      "synonyms": [
+        "legend",
+        "engraving",
+        "lettering"
+      ],
+      "de": "die Inschrift, die Aufschrift"
+    },
+    "carved": {
+      "lemma": "carve",
+      "pos": "verb",
+      "definition": "to cut words or shapes into a hard material",
+      "synonyms": [
+        "cut",
+        "engrave",
+        "chisel"
+      ],
+      "de": "meißeln, schnitzen"
+    },
+    "walls": {
+      "lemma": "wall",
+      "pos": "noun",
+      "definition": "a vertical structure that forms the side of a building",
+      "synonyms": [
+        "partition",
+        "barrier"
+      ],
+      "de": "die Wand, die Mauer"
+    },
+    "eleventh": {
+      "lemma": "eleventh",
+      "pos": "adjective",
+      "definition": "coming after ten others in order (the eleventh century = the 1000s)",
+      "synonyms": [
+        "11th"
+      ],
+      "de": "elfte"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "name": {
+      "lemma": "name",
+      "pos": "noun",
+      "definition": "the word or words by which a person is known",
+      "synonyms": [
+        "title",
+        "designation",
+        "appellation"
+      ],
+      "de": "der Name"
+    },
+    "king": {
+      "lemma": "king",
+      "pos": "noun",
+      "definition": "a man who rules a country",
+      "synonyms": [
+        "monarch",
+        "sovereign",
+        "ruler"
+      ],
+      "de": "der König"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of the past",
+        "chronicler"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "read": {
+      "lemma": "read",
+      "pos": "verb",
+      "definition": "to interpret something in a particular way",
+      "synonyms": [
+        "interpret",
+        "take",
+        "understand"
+      ],
+      "de": "deuten, auslegen"
+    },
+    "growth": {
+      "lemma": "growth",
+      "pos": "noun",
+      "definition": "an increase in size or amount",
+      "synonyms": [
+        "expansion",
+        "increase",
+        "development"
+      ],
+      "de": "das Wachstum"
+    },
+    "sign": {
+      "lemma": "sign",
+      "pos": "noun",
+      "definition": "something that shows that something else exists or is true",
+      "synonyms": [
+        "indication",
+        "mark",
+        "symptom"
+      ],
+      "de": "das Zeichen, das Anzeichen"
+    },
+    "expanding": {
+      "lemma": "expanding",
+      "pos": "adjective",
+      "definition": "growing larger",
+      "synonyms": [
+        "growing",
+        "increasing",
+        "enlarging"
+      ],
+      "de": "wachsend"
+    },
+    "royal": {
+      "lemma": "royal",
+      "pos": "adjective",
+      "definition": "relating to a king or queen",
+      "synonyms": [
+        "regal",
+        "kingly",
+        "sovereign"
+      ],
+      "de": "königlich"
+    },
+    "power": {
+      "lemma": "power",
+      "pos": "noun",
+      "definition": "control over a country and its people; political strength",
+      "synonyms": [
+        "authority",
+        "rule",
+        "dominion"
+      ],
+      "de": "die Macht"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "examined": {
+      "lemma": "examine",
+      "pos": "verb",
+      "definition": "to look at something closely in order to study it",
+      "synonyms": [
+        "inspect",
+        "study",
+        "analyze"
+      ],
+      "de": "untersuchen"
+    },
+    "delta": {
+      "lemma": "delta",
+      "pos": "noun",
+      "definition": "a flat area where a river splits into channels before reaching the sea",
+      "synonyms": [
+        "estuary",
+        "river mouth",
+        "wetland"
+      ],
+      "de": "das Delta"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost; not quite",
+      "synonyms": [
+        "almost",
+        "practically",
+        "virtually"
+      ],
+      "de": "fast, beinahe"
+    },
+    "opened": {
+      "lemma": "open",
+      "pos": "verb",
+      "definition": "to begin with something",
+      "synonyms": [
+        "begin",
+        "start",
+        "lead off"
+      ],
+      "de": "beginnen, eröffnen"
+    },
+    "titles": {
+      "lemma": "title",
+      "pos": "noun",
+      "definition": "a word showing a person's rank or office",
+      "synonyms": [
+        "rank",
+        "designation",
+        "position"
+      ],
+      "de": "der Titel"
+    },
+    "fewer": {
+      "lemma": "few",
+      "pos": "adjective",
+      "definition": "a smaller number of",
+      "synonyms": [
+        "less",
+        "not as many"
+      ],
+      "de": "weniger"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to give or carry out (here: to make a grant)",
+      "synonyms": [
+        "give",
+        "issue",
+        "carry out"
+      ],
+      "de": "machen, gewähren"
+    },
+    "officials": {
+      "lemma": "official",
+      "pos": "noun",
+      "definition": "a person who holds a position of authority in a government",
+      "synonyms": [
+        "administrators",
+        "functionaries",
+        "officers"
+      ],
+      "de": "der Beamte, der Amtsträger"
+    },
+    "overwhelmingly": {
+      "lemma": "overwhelmingly",
+      "pos": "adverb",
+      "definition": "to a very great degree; almost entirely",
+      "synonyms": [
+        "predominantly",
+        "mostly",
+        "largely"
+      ],
+      "de": "überwiegend"
+    },
+    "local": {
+      "lemma": "local",
+      "pos": "adjective",
+      "definition": "belonging to a particular place",
+      "synonyms": [
+        "regional",
+        "native",
+        "indigenous"
+      ],
+      "de": "örtlich, einheimisch"
+    },
+    "merchants": {
+      "lemma": "merchant",
+      "pos": "noun",
+      "definition": "a person who buys and sells goods as a business",
+      "synonyms": [
+        "trader",
+        "dealer",
+        "businessman"
+      ],
+      "de": "der Kaufmann, der Händler"
+    },
+    "village": {
+      "lemma": "village",
+      "pos": "noun",
+      "definition": "a small group of houses in the countryside",
+      "synonyms": [
+        "hamlet",
+        "settlement",
+        "small town"
+      ],
+      "de": "das Dorf"
+    },
+    "assemblies": {
+      "lemma": "assembly",
+      "pos": "noun",
+      "definition": "a group of people gathered to discuss and decide matters",
+      "synonyms": [
+        "gathering",
+        "council",
+        "body"
+      ],
+      "de": "die Versammlung"
+    },
+    "moreover": {
+      "lemma": "moreover",
+      "pos": "adverb",
+      "definition": "in addition; used to add a further point",
+      "synonyms": [
+        "furthermore",
+        "besides",
+        "in addition"
+      ],
+      "de": "außerdem, zudem"
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "noun",
+      "definition": "a part of something that is divided among several people",
+      "synonyms": [
+        "portion",
+        "part",
+        "cut"
+      ],
+      "de": "der Anteil"
+    },
+    "higher": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater in amount or strength",
+      "synonyms": [
+        "greater",
+        "stronger",
+        "increased"
+      ],
+      "de": "höher"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "generation"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "numerous": {
+      "lemma": "numerous",
+      "pos": "adjective",
+      "definition": "existing in large numbers; very many",
+      "synonyms": [
+        "many",
+        "plentiful",
+        "countless"
+      ],
+      "de": "zahlreich"
+    },
+    "findings": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "result",
+        "discovery",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "kings": {
+      "lemma": "king",
+      "pos": "noun",
+      "definition": "a man who rules a country",
+      "synonyms": [
+        "monarch",
+        "sovereign",
+        "ruler"
+      ],
+      "de": "der König"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "determiner",
+      "definition": "not much; only a small amount of",
+      "synonyms": [
+        "scant",
+        "hardly any",
+        "minimal"
+      ],
+      "de": "wenig"
+    },
+    "real": {
+      "lemma": "real",
+      "pos": "adjective",
+      "definition": "actually existing, not imagined",
+      "synonyms": [
+        "actual",
+        "genuine",
+        "true"
+      ],
+      "de": "wirklich, tatsächlich"
+    },
+    "authority": {
+      "lemma": "authority",
+      "pos": "noun",
+      "definition": "the accepted right to decide and to be obeyed",
+      "synonyms": [
+        "power",
+        "command",
+        "right to rule"
+      ],
+      "de": "die Autorität, die Geltung"
+    },
+    "rise": {
+      "lemma": "rise",
+      "pos": "noun",
+      "definition": "an increase in number or amount",
+      "synonyms": [
+        "increase",
+        "growth",
+        "upsurge"
+      ],
+      "de": "der Anstieg"
+    },
+    "strong": {
+      "lemma": "strong",
+      "pos": "adjective",
+      "definition": "powerful and intense",
+      "synonyms": [
+        "powerful",
+        "violent",
+        "fierce"
+      ],
+      "de": "stark, heftig"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show whether something is true",
+      "synonyms": [
+        "proof",
+        "data",
+        "facts"
+      ],
+      "de": "die Belege, das Beweismaterial, die Evidenz"
+    },
+    "named": {
+      "lemma": "name",
+      "pos": "verb",
+      "definition": "to give the name of someone",
+      "synonyms": [
+        "identify",
+        "list",
+        "mention"
+      ],
+      "de": "nennen, benennen"
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "adverb",
+      "definition": "mostly; more than anything else",
+      "synonyms": [
+        "mostly",
+        "chiefly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "included": {
+      "lemma": "include",
+      "pos": "verb",
+      "definition": "to contain as a part",
+      "synonyms": [
+        "contained",
+        "featured",
+        "incorporated"
+      ],
+      "de": "enthalten, beinhalten"
+    },
+    "chiefly": {
+      "lemma": "chiefly",
+      "pos": "adverb",
+      "definition": "mainly; mostly",
+      "synonyms": [
+        "mainly",
+        "primarily",
+        "principally"
+      ],
+      "de": "hauptsächlich, vor allem"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "a method of doing something",
+      "synonyms": [
+        "means",
+        "method",
+        "manner"
+      ],
+      "de": "die Art, das Mittel"
+    },
+    "mark": {
+      "lemma": "mark",
+      "pos": "noun",
+      "definition": "a sign or indication of something",
+      "synonyms": [
+        "sign",
+        "token",
+        "indication"
+      ],
+      "de": "das Zeichen, das Merkmal"
+    },
+    "chola": {
+      "lemma": "Chola",
+      "pos": "proper noun",
+      "definition": "a dynasty that ruled much of southern India from about 850 to 1280 CE",
+      "synonyms": [],
+      "de": "Chola (südindische Dynastie)"
+    },
+    "temples": {
+      "lemma": "temple",
+      "pos": "noun",
+      "definition": "a building used for religious worship",
+      "synonyms": [
+        "shrine",
+        "sanctuary",
+        "house of worship"
+      ],
+      "de": "der Tempel"
+    },
+    "temple": {
+      "lemma": "temple",
+      "pos": "noun",
+      "definition": "a building used for religious worship",
+      "synonyms": [
+        "shrine",
+        "sanctuary",
+        "house of worship"
+      ],
+      "de": "der Tempel"
+    },
+    "multiply": {
+      "lemma": "multiply",
+      "pos": "verb",
+      "definition": "to increase greatly in number",
+      "synonyms": [
+        "increase",
+        "proliferate",
+        "grow"
+      ],
+      "de": "sich vervielfachen"
+    },
+    "sharply": {
+      "lemma": "sharply",
+      "pos": "adverb",
+      "definition": "suddenly and by a large amount",
+      "synonyms": [
+        "steeply",
+        "dramatically",
+        "markedly"
+      ],
+      "de": "stark, sprunghaft"
+    },
+    "reigning": {
+      "lemma": "reigning",
+      "pos": "adjective",
+      "definition": "ruling as king or queen at the time",
+      "synonyms": [
+        "ruling",
+        "current",
+        "sitting"
+      ],
+      "de": "regierend"
+    },
+    "meena": {
+      "lemma": "Meena",
+      "pos": "proper noun",
+      "definition": "first name of Meena Raghavan, a historian in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Historikerin"
+    },
+    "raghavan": {
+      "lemma": "Raghavan",
+      "pos": "proper noun",
+      "definition": "surname of Meena Raghavan, a historian in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Historikerin"
+    },
+    "grants": {
+      "lemma": "grant",
+      "pos": "noun",
+      "definition": "a gift of land or money, formally recorded",
+      "synonyms": [
+        "gift",
+        "donation",
+        "endowment"
+      ],
+      "de": "die Schenkung, die Stiftung"
+    },
+    "kaveri": {
+      "lemma": "Kaveri",
+      "pos": "proper noun",
+      "definition": "a large river in southern India whose delta was the Chola heartland",
+      "synonyms": [],
+      "de": "Kaveri (Fluss in Südindien)"
+    },
+    "twenty": {
+      "lemma": "twenty",
+      "pos": "number",
+      "definition": "the number 20",
+      "synonyms": [
+        "score",
+        "20"
+      ],
+      "de": "zwanzig"
+    },
+    "donors": {
+      "lemma": "donor",
+      "pos": "noun",
+      "definition": "a person or group that gives something as a gift",
+      "synonyms": [
+        "giver",
+        "benefactor",
+        "patron"
+      ],
+      "de": "der Spender, der Stifter"
+    },
+    "imply": {
+      "lemma": "imply",
+      "pos": "verb",
+      "definition": "to suggest something without saying it directly",
+      "synonyms": [
+        "suggest",
+        "indicate",
+        "point to"
+      ],
+      "de": "nahelegen, implizieren"
+    },
+    "exercised": {
+      "lemma": "exercise",
+      "pos": "verb",
+      "definition": "to use power or a right",
+      "synonyms": [
+        "use",
+        "wield",
+        "exert"
+      ],
+      "de": "ausüben"
+    },
+    "eleventh-century": {
+      "lemma": "eleventh-century",
+      "pos": "adjective",
+      "definition": "from the 1000s CE",
+      "synonyms": [
+        "of the 1000s",
+        "medieval"
+      ],
+      "de": "aus dem 11. Jahrhundert"
+    },
+    "hope": {
+      "lemma": "hope",
+      "pos": "noun",
+      "definition": "a wish that something will happen (\"in the hope of\")",
+      "synonyms": [
+        "wish",
+        "expectation",
+        "aim"
+      ],
+      "de": "die Hoffnung"
+    },
+    "winning": {
+      "lemma": "win",
+      "pos": "verb",
+      "definition": "to gain something through effort",
+      "synonyms": [
+        "gain",
+        "earn",
+        "secure"
+      ],
+      "de": "gewinnen"
+    },
+    "favor": {
+      "lemma": "favor",
+      "pos": "noun",
+      "definition": "approval or support from someone powerful",
+      "synonyms": [
+        "approval",
+        "goodwill",
+        "support"
+      ],
+      "de": "die Gunst"
+    },
+    "dating": {
+      "lemma": "date",
+      "pos": "verb",
+      "definition": "to show the time when something was made",
+      "synonyms": [
+        "time-stamp",
+        "place in time",
+        "fix the date of"
+      ],
+      "de": "datieren"
+    }
+  }
+}

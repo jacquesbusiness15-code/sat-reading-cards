@@ -1,0 +1,627 @@
+{
+  "id": "q-serotinous-cones",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Lodgepole pines in parts of the Rocky Mountains bear serotinous cones, which can stay sealed with resin for decades until a fire melts it and frees the seeds. The cones cluster near the tops of the trees, and the resin softens only at temperatures that flames on the forest floor rarely produce at that height. In 2021, ecologist Ruth Okonjo surveyed a stand where a fast-moving fire had burned through the dense undergrowth without spreading to the crowns. ______ pine seedlings were scarce there the next summer, even though the fire had cleared away the shrubs that normally shade them out."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Even so,",
+    "B": "Instead,",
+    "C": "Likewise,",
+    "D": "Consequently,"
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "Put the first two sentences together: the cones sit high in the trees and open only with heat that a ground fire rarely sends that high. The fire Okonjo studied stayed in the undergrowth and never reached the crowns, so few cones opened and few seeds fell. Scarce seedlings are therefore a result of that kind of fire, which \"Consequently\" signals.",
+  "why": {
+    "A": "The strongest trap. A fire in a fire-adapted forest followed by few seedlings looks surprising, and the \"even though\" clause adds to that feeling. But the second sentence explains why a fire that stays on the forest floor would not open the cones, so the outcome is expected, not a contrast.",
+    "B": "\"Instead\" signals that one thing happens in place of another. The scarce seedlings do not replace anything in the previous sentence; they follow from it.",
+    "C": "\"Likewise\" introduces a similar, parallel case. The last sentence is not a second example of the same thing but the outcome of the fire just described."
+  },
+  "glossary": {
+    "parts": {
+      "lemma": "part",
+      "pos": "noun",
+      "definition": "an area within a larger region",
+      "synonyms": [
+        "areas",
+        "sections",
+        "regions"
+      ],
+      "de": "die Teile, die Gegenden"
+    },
+    "rocky": {
+      "lemma": "Rocky",
+      "pos": "proper noun",
+      "definition": "'Rocky Mountains' = the great mountain range of western North America",
+      "synonyms": [],
+      "de": "Rocky Mountains (Gebirge in Nordamerika)"
+    },
+    "mountains": {
+      "lemma": "mountain",
+      "pos": "noun",
+      "definition": "a very high hill",
+      "synonyms": [
+        "peak",
+        "range",
+        "highland"
+      ],
+      "de": "der Berg, das Gebirge"
+    },
+    "bear": {
+      "lemma": "bear",
+      "pos": "verb",
+      "definition": "to produce (fruit, cones or flowers)",
+      "synonyms": [
+        "produce",
+        "carry",
+        "grow"
+      ],
+      "de": "tragen, hervorbringen"
+    },
+    "stay": {
+      "lemma": "stay",
+      "pos": "verb",
+      "definition": "to remain in the same state",
+      "synonyms": [
+        "remain",
+        "continue",
+        "keep"
+      ],
+      "de": "bleiben"
+    },
+    "sealed": {
+      "lemma": "seal",
+      "pos": "verb",
+      "definition": "to close something so it cannot be opened without breaking the closure",
+      "synonyms": [
+        "close",
+        "fasten",
+        "secure"
+      ],
+      "de": "versiegeln"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "generation"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "fire": {
+      "lemma": "fire",
+      "pos": "noun",
+      "definition": "burning that spreads through plants and land",
+      "synonyms": [
+        "blaze",
+        "wildfire",
+        "burning"
+      ],
+      "de": "das Feuer, der Brand"
+    },
+    "melts": {
+      "lemma": "melt",
+      "pos": "verb",
+      "definition": "to turn from a solid into a liquid through heat",
+      "synonyms": [
+        "liquefy",
+        "fuse",
+        "dissolve"
+      ],
+      "de": "schmelzen"
+    },
+    "seeds": {
+      "lemma": "seed",
+      "pos": "noun",
+      "definition": "the small hard part of a plant from which a new plant grows",
+      "synonyms": [
+        "grains",
+        "kernels",
+        "pips"
+      ],
+      "de": "der Samen"
+    },
+    "trees": {
+      "lemma": "tree",
+      "pos": "noun",
+      "definition": "a tall plant with a wooden trunk and branches",
+      "synonyms": [
+        "timber",
+        "woody plants"
+      ],
+      "de": "der Baum"
+    },
+    "temperatures": {
+      "lemma": "temperature",
+      "pos": "noun",
+      "definition": "how hot or cold something is",
+      "synonyms": [
+        "heat levels",
+        "warmth",
+        "degrees"
+      ],
+      "de": "die Temperatur"
+    },
+    "forest": {
+      "lemma": "forest",
+      "pos": "noun",
+      "definition": "a large area covered with trees",
+      "synonyms": [
+        "woodland",
+        "woods",
+        "jungle"
+      ],
+      "de": "der Wald"
+    },
+    "floor": {
+      "lemma": "floor",
+      "pos": "noun",
+      "definition": "'forest floor' = the ground of a forest",
+      "synonyms": [
+        "ground",
+        "bottom",
+        "soil"
+      ],
+      "de": "der Boden ('forest floor' = der Waldboden)"
+    },
+    "rarely": {
+      "lemma": "rarely",
+      "pos": "adverb",
+      "definition": "not often",
+      "synonyms": [
+        "seldom",
+        "infrequently",
+        "hardly ever"
+      ],
+      "de": "selten"
+    },
+    "produce": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to make or create something",
+      "synonyms": [
+        "make",
+        "create",
+        "generate"
+      ],
+      "de": "erzeugen, hervorbringen"
+    },
+    "height": {
+      "lemma": "height",
+      "pos": "noun",
+      "definition": "a distance above the ground",
+      "synonyms": [
+        "elevation",
+        "altitude",
+        "high point"
+      ],
+      "de": "die Höhe"
+    },
+    "ecologist": {
+      "lemma": "ecologist",
+      "pos": "noun",
+      "definition": "a scientist who studies how living things relate to each other and their environment",
+      "synonyms": [
+        "environmental scientist",
+        "biologist",
+        "naturalist"
+      ],
+      "de": "der Ökologe, die Ökologin"
+    },
+    "ruth": {
+      "lemma": "Ruth",
+      "pos": "proper noun",
+      "definition": "first name of the ecologist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Ökologin"
+    },
+    "okonjo": {
+      "lemma": "Okonjo",
+      "pos": "proper noun",
+      "definition": "family name of the ecologist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Ökologin"
+    },
+    "surveyed": {
+      "lemma": "survey",
+      "pos": "verb",
+      "definition": "to examine and record what is in an area",
+      "synonyms": [
+        "examined",
+        "inspected",
+        "studied"
+      ],
+      "de": "untersuchen, kartieren"
+    },
+    "burned": {
+      "lemma": "burn",
+      "pos": "verb",
+      "definition": "to move through an area destroying things with fire",
+      "synonyms": [
+        "blazed",
+        "swept",
+        "raged"
+      ],
+      "de": "brennen, sich durchfressen"
+    },
+    "dense": {
+      "lemma": "dense",
+      "pos": "adjective",
+      "definition": "thick, with parts very close together",
+      "synonyms": [
+        "thick",
+        "lush",
+        "crowded"
+      ],
+      "de": "dicht"
+    },
+    "spreading": {
+      "lemma": "spread",
+      "pos": "verb",
+      "definition": "to move outward and reach more places",
+      "synonyms": [
+        "traveling",
+        "extending",
+        "circulating"
+      ],
+      "de": "sich ausbreiten"
+    },
+    "seedlings": {
+      "lemma": "seedling",
+      "pos": "noun",
+      "definition": "a very young plant that has just grown from a seed",
+      "synonyms": [
+        "sprout",
+        "young plant",
+        "shoot"
+      ],
+      "de": "der Keimling, der Sämling"
+    },
+    "scarce": {
+      "lemma": "scarce",
+      "pos": "adjective",
+      "definition": "present only in small numbers or amounts",
+      "synonyms": [
+        "rare",
+        "sparse",
+        "few",
+        "lacking"
+      ],
+      "de": "selten, knapp"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "definition": "coming immediately after",
+      "synonyms": [
+        "following",
+        "subsequent",
+        "succeeding"
+      ],
+      "de": "nächste(r)"
+    },
+    "summer": {
+      "lemma": "summer",
+      "pos": "noun",
+      "definition": "the warmest season of the year",
+      "synonyms": [
+        "summertime",
+        "midyear"
+      ],
+      "de": "der Sommer"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "definition": "'clear away' = to remove completely",
+      "synonyms": [
+        "off",
+        "out",
+        "completely"
+      ],
+      "de": "weg ('clear away' = beseitigen)"
+    },
+    "normally": {
+      "lemma": "normally",
+      "pos": "adverb",
+      "definition": "usually",
+      "synonyms": [
+        "usually",
+        "ordinarily",
+        "typically"
+      ],
+      "de": "normalerweise"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative; in place of that",
+      "synonyms": [
+        "rather",
+        "alternatively",
+        "in its place"
+      ],
+      "de": "stattdessen"
+    },
+    "likewise": {
+      "lemma": "likewise",
+      "pos": "adverb",
+      "definition": "in the same way",
+      "synonyms": [
+        "similarly",
+        "in the same way",
+        "also"
+      ],
+      "de": "ebenso, gleichermaßen"
+    },
+    "consequently": {
+      "lemma": "consequently",
+      "pos": "adverb",
+      "definition": "as a result",
+      "synonyms": [
+        "therefore",
+        "thus",
+        "as a result"
+      ],
+      "de": "folglich"
+    },
+    "lodgepole": {
+      "lemma": "lodgepole",
+      "pos": "noun",
+      "definition": "'lodgepole pine' = a tall, straight pine of western North America",
+      "synonyms": [
+        "lodgepole pine",
+        "shore pine"
+      ],
+      "de": "die Küstenkiefer (lodgepole pine)"
+    },
+    "pines": {
+      "lemma": "pine",
+      "pos": "noun",
+      "definition": "an evergreen tree with needles and cones",
+      "synonyms": [
+        "pine trees",
+        "conifers",
+        "evergreens"
+      ],
+      "de": "die Kiefern"
+    },
+    "pine": {
+      "lemma": "pine",
+      "pos": "noun",
+      "definition": "an evergreen tree with needles and cones; here used before a noun",
+      "synonyms": [
+        "pine-tree",
+        "conifer"
+      ],
+      "de": "die Kiefer; Kiefern-"
+    },
+    "serotinous": {
+      "lemma": "serotinous",
+      "pos": "adjective",
+      "definition": "(of cones) staying closed until something such as fire opens them",
+      "synonyms": [
+        "late-opening",
+        "fire-sealed",
+        "delayed-opening"
+      ],
+      "de": "serotin, spät öffnend"
+    },
+    "cones": {
+      "lemma": "cone",
+      "pos": "noun",
+      "definition": "the hard, woody fruit of a pine, which holds its seeds",
+      "synonyms": [
+        "pine cones",
+        "strobili",
+        "seed cones"
+      ],
+      "de": "die Zapfen"
+    },
+    "resin": {
+      "lemma": "resin",
+      "pos": "noun",
+      "definition": "a sticky substance made by trees",
+      "synonyms": [
+        "sap",
+        "pitch",
+        "gum"
+      ],
+      "de": "das Harz"
+    },
+    "frees": {
+      "lemma": "free",
+      "pos": "verb",
+      "definition": "to release",
+      "synonyms": [
+        "releases",
+        "lets out",
+        "liberates"
+      ],
+      "de": "freisetzen"
+    },
+    "cluster": {
+      "lemma": "cluster",
+      "pos": "verb",
+      "definition": "to grow close together in a group",
+      "synonyms": [
+        "bunch",
+        "gather",
+        "group"
+      ],
+      "de": "sich häufen, gehäuft sitzen"
+    },
+    "tops": {
+      "lemma": "top",
+      "pos": "noun",
+      "definition": "the highest part",
+      "synonyms": [
+        "crowns",
+        "summits",
+        "peaks"
+      ],
+      "de": "die Spitzen, die Wipfel"
+    },
+    "softens": {
+      "lemma": "soften",
+      "pos": "verb",
+      "definition": "to become soft",
+      "synonyms": [
+        "melts",
+        "loosens",
+        "yields"
+      ],
+      "de": "weich werden"
+    },
+    "flames": {
+      "lemma": "flame",
+      "pos": "noun",
+      "definition": "the burning gas of a fire",
+      "synonyms": [
+        "fire",
+        "blaze",
+        "flare"
+      ],
+      "de": "die Flammen"
+    },
+    "stand": {
+      "lemma": "stand",
+      "pos": "noun",
+      "definition": "a group of trees growing together",
+      "synonyms": [
+        "grove",
+        "copse",
+        "patch of forest"
+      ],
+      "de": "der Baumbestand"
+    },
+    "fast-moving": {
+      "lemma": "fast-moving",
+      "pos": "adjective",
+      "definition": "moving quickly",
+      "synonyms": [
+        "rapid",
+        "swift",
+        "quick"
+      ],
+      "de": "schnell"
+    },
+    "undergrowth": {
+      "lemma": "undergrowth",
+      "pos": "noun",
+      "definition": "low plants and bushes under the trees of a forest",
+      "synonyms": [
+        "underbrush",
+        "brush",
+        "scrub"
+      ],
+      "de": "das Unterholz"
+    },
+    "crowns": {
+      "lemma": "crown",
+      "pos": "noun",
+      "definition": "the top part of a tree, with its branches and leaves",
+      "synonyms": [
+        "treetops",
+        "canopy",
+        "tops"
+      ],
+      "de": "die Baumkronen"
+    },
+    "cleared": {
+      "lemma": "clear",
+      "pos": "verb",
+      "definition": "'clear away' = to remove",
+      "synonyms": [
+        "removed",
+        "swept",
+        "stripped"
+      ],
+      "de": "beseitigen"
+    },
+    "shrubs": {
+      "lemma": "shrub",
+      "pos": "noun",
+      "definition": "a woody plant smaller than a tree",
+      "synonyms": [
+        "bushes",
+        "brush",
+        "undergrowth"
+      ],
+      "de": "die Sträucher"
+    },
+    "shade": {
+      "lemma": "shade",
+      "pos": "verb",
+      "definition": "'shade out' = to kill a plant by blocking its light",
+      "synonyms": [
+        "overshadow",
+        "darken",
+        "block"
+      ],
+      "de": "verdrängen durch Beschattung ('shade out')"
+    }
+  }
+}

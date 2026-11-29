@@ -1,0 +1,1025 @@
+{
+  "id": "q-seafloor-fiber-quakes",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "Seismometers, instruments that record ground motion, are costly to install, so many regions, especially on the seafloor, have few of them."
+    },
+    {
+      "kind": "note",
+      "text": "Distributed acoustic sensing (DAS) sends laser pulses down an existing fiber-optic telecommunications cable and measures how ground motion stretches the fiber, turning the cable into thousands of sensors a few meters apart."
+    },
+    {
+      "kind": "note",
+      "text": "In 2021, seismologist Tomás Ekdahl's team applied DAS to 50 kilometers of an unused seafloor cable off northern Norway."
+    },
+    {
+      "kind": "note",
+      "text": "Over four months, the cable recorded about 2,400 small earthquakes, roughly four times as many as the nearest network of land-based seismometers detected in the same area."
+    },
+    {
+      "kind": "note",
+      "text": "DAS records only stretching along the cable's length, so it captures ground motion in one direction, whereas a standard seismometer records motion in three."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to explain to an audience unfamiliar with DAS why Ekdahl's results suggest that the method could help fill gaps in earthquake monitoring. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Distributed acoustic sensing (DAS), which turns a fiber-optic cable into thousands of sensors a few meters apart, could serve the seafloor, where costly seismometers are scarce.",
+    "B": "Using DAS on 50 kilometers of unused seafloor cable, Ekdahl's team recorded about 2,400 small earthquakes in four months, roughly four times as many as nearby land seismometers detected.",
+    "C": "Measuring how ground motion stretches an existing telecommunications cable, a method called DAS, Ekdahl's team detected about four times as many small earthquakes as the nearest seismometer network.",
+    "D": "Unlike a standard seismometer, which records ground motion in three directions, DAS measures only how a cable stretches along its length, so it captures motion in just one."
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "The goal has two parts: make DAS understandable to a newcomer, and show why Ekdahl's results point to its value where monitoring is sparse. Choice C explains the method in plain terms (it measures how ground motion stretches a telecommunications cable that already exists) and gives the result that matters: about four times as many small earthquakes as the nearest seismometer network detected.",
+  "why": {
+    "A": "The strongest trap. It explains DAS and even names the gap it could fill, but it gives none of Ekdahl's results, so it cannot show why those results suggest the method would help.",
+    "B": "It gives Ekdahl's results in full, but it only names DAS without explaining it, so a reader unfamiliar with the method would not know what was used.",
+    "D": "It accurately explains a difference between DAS and a seismometer, but that is a limitation of the method, not a reason Ekdahl's results suggest it could fill gaps."
+  },
+  "glossary": {
+    "seismometers": {
+      "lemma": "seismometer",
+      "pos": "noun",
+      "definition": "an instrument that measures movements of the ground",
+      "synonyms": [
+        "seismograph",
+        "quake sensor",
+        "ground-motion meter"
+      ],
+      "de": "das Seismometer"
+    },
+    "instruments": {
+      "lemma": "instrument",
+      "pos": "noun",
+      "definition": "a tool used for careful scientific work or measuring",
+      "synonyms": [
+        "tool",
+        "device",
+        "apparatus"
+      ],
+      "de": "das Instrument, das Messgerät"
+    },
+    "record": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to register a measurement",
+      "synonyms": [
+        "register",
+        "log",
+        "capture"
+      ],
+      "de": "aufzeichnen"
+    },
+    "ground": {
+      "lemma": "ground",
+      "pos": "noun",
+      "definition": "the solid surface of the earth",
+      "synonyms": [
+        "earth",
+        "land",
+        "soil"
+      ],
+      "de": "der Boden"
+    },
+    "motion": {
+      "lemma": "motion",
+      "pos": "noun",
+      "definition": "the act or way of moving",
+      "synonyms": [
+        "movement",
+        "course",
+        "travel"
+      ],
+      "de": "die Bewegung"
+    },
+    "costly": {
+      "lemma": "costly",
+      "pos": "adjective",
+      "definition": "costing a lot of money",
+      "synonyms": [
+        "expensive",
+        "pricey",
+        "dear"
+      ],
+      "de": "teuer, kostspielig"
+    },
+    "install": {
+      "lemma": "install",
+      "pos": "verb",
+      "definition": "to put equipment in place so it can be used",
+      "synonyms": [
+        "set up",
+        "put in",
+        "mount"
+      ],
+      "de": "installieren"
+    },
+    "regions": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "an area of the world",
+      "synonyms": [
+        "area",
+        "zone",
+        "territory"
+      ],
+      "de": "die Region, das Gebiet"
+    },
+    "especially": {
+      "lemma": "especially",
+      "pos": "adverb",
+      "definition": "more than in other cases",
+      "synonyms": [
+        "particularly",
+        "chiefly",
+        "notably"
+      ],
+      "de": "besonders, vor allem"
+    },
+    "seafloor": {
+      "lemma": "seafloor",
+      "pos": "noun",
+      "definition": "the ground at the bottom of the sea",
+      "synonyms": [
+        "ocean floor",
+        "seabed",
+        "sea bottom"
+      ],
+      "de": "der Meeresboden"
+    },
+    "distributed": {
+      "lemma": "distributed",
+      "pos": "adjective",
+      "definition": "spread out over a distance",
+      "synonyms": [
+        "spread",
+        "dispersed",
+        "scattered"
+      ],
+      "de": "verteilt"
+    },
+    "acoustic": {
+      "lemma": "acoustic",
+      "pos": "adjective",
+      "definition": "relating to sound or vibration",
+      "synonyms": [
+        "sonic",
+        "auditory",
+        "vibrational"
+      ],
+      "de": "akustisch"
+    },
+    "sensing": {
+      "lemma": "sensing",
+      "pos": "noun",
+      "definition": "detecting something with an instrument",
+      "synonyms": [
+        "detection",
+        "measurement",
+        "monitoring"
+      ],
+      "de": "die Messung, die Erfassung"
+    },
+    "das": {
+      "lemma": "DAS",
+      "pos": "abbreviation",
+      "definition": "distributed acoustic sensing: using a fiber-optic cable as a long chain of motion sensors",
+      "synonyms": [
+        "fiber sensing",
+        "cable sensing"
+      ],
+      "de": "DAS (verteilte akustische Messung)"
+    },
+    "sends": {
+      "lemma": "send",
+      "pos": "verb",
+      "definition": "to cause something to go somewhere",
+      "synonyms": [
+        "transmits",
+        "dispatches",
+        "directs"
+      ],
+      "de": "senden, schicken"
+    },
+    "laser": {
+      "lemma": "laser",
+      "pos": "noun",
+      "definition": "a device that produces a narrow, intense beam of light",
+      "synonyms": [
+        "light beam",
+        "optical maser"
+      ],
+      "de": "der Laser"
+    },
+    "pulses": {
+      "lemma": "pulse",
+      "pos": "noun",
+      "definition": "a short burst of light or energy",
+      "synonyms": [
+        "bursts",
+        "flashes",
+        "beats"
+      ],
+      "de": "der Impuls"
+    },
+    "existing": {
+      "lemma": "existing",
+      "pos": "adjective",
+      "definition": "already in use",
+      "synonyms": [
+        "current",
+        "present",
+        "established"
+      ],
+      "de": "bestehend, vorhanden"
+    },
+    "fiber-optic": {
+      "lemma": "fiber-optic",
+      "pos": "adjective",
+      "definition": "using thin glass threads that carry light signals",
+      "synonyms": [
+        "optical",
+        "glass-fiber",
+        "light-guide"
+      ],
+      "de": "Glasfaser-"
+    },
+    "telecommunications": {
+      "lemma": "telecommunications",
+      "pos": "noun",
+      "definition": "sending messages over long distances by cable, radio and so on (used here before a noun)",
+      "synonyms": [
+        "communications",
+        "telecom",
+        "networking"
+      ],
+      "de": "die Telekommunikation"
+    },
+    "cable": {
+      "lemma": "cable",
+      "pos": "noun",
+      "definition": "a thick wire or bundle of fibers that carries signals",
+      "synonyms": [
+        "line",
+        "wire",
+        "cord"
+      ],
+      "de": "das Kabel"
+    },
+    "measures": {
+      "lemma": "measure",
+      "pos": "verb",
+      "definition": "to find the size or amount of something",
+      "synonyms": [
+        "gauges",
+        "quantifies",
+        "determines"
+      ],
+      "de": "messen"
+    },
+    "stretches": {
+      "lemma": "stretch",
+      "pos": "verb",
+      "definition": "to make something longer by pulling it",
+      "synonyms": [
+        "lengthens",
+        "extends",
+        "strains"
+      ],
+      "de": "dehnen"
+    },
+    "fiber": {
+      "lemma": "fiber",
+      "pos": "noun",
+      "definition": "a thin thread of glass that carries light",
+      "synonyms": [
+        "strand",
+        "filament",
+        "thread"
+      ],
+      "de": "die Faser"
+    },
+    "turning": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "to change something into something else (\"turn into\")",
+      "synonyms": [
+        "converting",
+        "transforming",
+        "making"
+      ],
+      "de": "verwandeln"
+    },
+    "thousands": {
+      "lemma": "thousand",
+      "pos": "noun",
+      "definition": "the number 1,000; \"thousands\" means a very large number",
+      "synonyms": [
+        "many",
+        "scores",
+        "multitudes"
+      ],
+      "de": "das Tausend; Tausende"
+    },
+    "sensors": {
+      "lemma": "sensor",
+      "pos": "noun",
+      "definition": "a device that measures something",
+      "synonyms": [
+        "detectors",
+        "gauges",
+        "probes"
+      ],
+      "de": "der Sensor"
+    },
+    "meters": {
+      "lemma": "meter",
+      "pos": "noun",
+      "definition": "a unit of length equal to 100 centimeters",
+      "synonyms": [
+        "metre",
+        "m"
+      ],
+      "de": "der Meter"
+    },
+    "apart": {
+      "lemma": "apart",
+      "pos": "adverb",
+      "definition": "separated by a certain distance or time",
+      "synonyms": [
+        "away",
+        "separated",
+        "distant"
+      ],
+      "de": "auseinander, voneinander entfernt"
+    },
+    "seismologist": {
+      "lemma": "seismologist",
+      "pos": "noun",
+      "definition": "a scientist who studies earthquakes",
+      "synonyms": [
+        "earthquake scientist",
+        "geophysicist"
+      ],
+      "de": "der Seismologe"
+    },
+    "tomás": {
+      "lemma": "Tomás",
+      "pos": "proper noun",
+      "definition": "first name of Tomás Ekdahl, an invented seismologist in the notes",
+      "synonyms": [],
+      "de": "Tomás"
+    },
+    "ekdahl": {
+      "lemma": "Ekdahl",
+      "pos": "proper noun",
+      "definition": "family name of Tomás Ekdahl, an invented seismologist in the notes",
+      "synonyms": [],
+      "de": "Ekdahl"
+    },
+    "team": {
+      "lemma": "team",
+      "pos": "noun",
+      "definition": "a group of people working together",
+      "synonyms": [
+        "group",
+        "crew",
+        "unit"
+      ],
+      "de": "das Team"
+    },
+    "applied": {
+      "lemma": "apply",
+      "pos": "verb",
+      "definition": "to put a method to use on something",
+      "synonyms": [
+        "used",
+        "employed",
+        "put to work"
+      ],
+      "de": "anwenden"
+    },
+    "kilometers": {
+      "lemma": "kilometer",
+      "pos": "noun",
+      "definition": "a unit of distance equal to 1,000 meters",
+      "synonyms": [
+        "km"
+      ],
+      "de": "der Kilometer"
+    },
+    "unused": {
+      "lemma": "unused",
+      "pos": "adjective",
+      "definition": "not being used",
+      "synonyms": [
+        "idle",
+        "spare",
+        "inactive"
+      ],
+      "de": "ungenutzt"
+    },
+    "northern": {
+      "lemma": "northern",
+      "pos": "adjective",
+      "definition": "in or of the north",
+      "synonyms": [
+        "north",
+        "northerly",
+        "boreal"
+      ],
+      "de": "nördlich, Nord-"
+    },
+    "norway": {
+      "lemma": "Norway",
+      "pos": "proper noun",
+      "definition": "a country in northern Europe",
+      "synonyms": [],
+      "de": "Norwegen"
+    },
+    "months": {
+      "lemma": "month",
+      "pos": "noun",
+      "definition": "one of the twelve periods into which a year is divided",
+      "synonyms": [
+        "four weeks",
+        "calendar month"
+      ],
+      "de": "der Monat"
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to register a measurement",
+      "synonyms": [
+        "registered",
+        "logged",
+        "captured"
+      ],
+      "de": "aufzeichnen"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "modest"
+      ],
+      "de": "klein"
+    },
+    "earthquakes": {
+      "lemma": "earthquake",
+      "pos": "noun",
+      "definition": "a sudden, violent shaking of the ground",
+      "synonyms": [
+        "quake",
+        "tremor",
+        "seism"
+      ],
+      "de": "das Erdbeben"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "approximately",
+      "synonyms": [
+        "about",
+        "approximately",
+        "around"
+      ],
+      "de": "ungefähr, etwa"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "used after a number to show how much bigger one amount is than another (\"three times as many\")",
+      "synonyms": [
+        "-fold",
+        "multiple"
+      ],
+      "de": "-mal (z. B. dreimal so viele)"
+    },
+    "nearest": {
+      "lemma": "near",
+      "pos": "adjective",
+      "definition": "closest in distance",
+      "synonyms": [
+        "closest",
+        "nearby",
+        "adjacent"
+      ],
+      "de": "nächste, nächstgelegene"
+    },
+    "network": {
+      "lemma": "network",
+      "pos": "noun",
+      "definition": "a system of connected places or routes",
+      "synonyms": [
+        "system",
+        "web",
+        "grid"
+      ],
+      "de": "das Netz"
+    },
+    "land-based": {
+      "lemma": "land-based",
+      "pos": "adjective",
+      "definition": "placed on land rather than at sea",
+      "synonyms": [
+        "onshore",
+        "terrestrial",
+        "inland"
+      ],
+      "de": "landgestützt, an Land"
+    },
+    "detected": {
+      "lemma": "detect",
+      "pos": "verb",
+      "definition": "to discover or notice something, especially with an instrument",
+      "synonyms": [
+        "picked up",
+        "registered",
+        "sensed"
+      ],
+      "de": "erfassen, nachweisen"
+    },
+    "area": {
+      "lemma": "area",
+      "pos": "noun",
+      "definition": "a part of a place or region",
+      "synonyms": [
+        "region",
+        "zone",
+        "district"
+      ],
+      "de": "das Gebiet"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to register a measurement",
+      "synonyms": [
+        "registers",
+        "logs",
+        "captures"
+      ],
+      "de": "aufzeichnen"
+    },
+    "stretching": {
+      "lemma": "stretching",
+      "pos": "noun",
+      "definition": "becoming longer by being pulled",
+      "synonyms": [
+        "extension",
+        "elongation",
+        "straining"
+      ],
+      "de": "die Dehnung"
+    },
+    "length": {
+      "lemma": "length",
+      "pos": "noun",
+      "definition": "the measurement of something from end to end",
+      "synonyms": [
+        "extent",
+        "span",
+        "long side"
+      ],
+      "de": "die Länge"
+    },
+    "captures": {
+      "lemma": "capture",
+      "pos": "verb",
+      "definition": "to record or register something",
+      "synonyms": [
+        "records",
+        "registers",
+        "picks up"
+      ],
+      "de": "erfassen"
+    },
+    "direction": {
+      "lemma": "direction",
+      "pos": "noun",
+      "definition": "the way in which something moves",
+      "synonyms": [
+        "way",
+        "course",
+        "path"
+      ],
+      "de": "die Richtung"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand (shows a contrast)",
+      "synonyms": [
+        "while",
+        "although",
+        "but"
+      ],
+      "de": "während, wohingegen"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "usual; of the normal kind",
+      "synonyms": [
+        "ordinary",
+        "typical",
+        "conventional"
+      ],
+      "de": "Standard-, üblich"
+    },
+    "seismometer": {
+      "lemma": "seismometer",
+      "pos": "noun",
+      "definition": "an instrument that measures movements of the ground",
+      "synonyms": [
+        "seismograph",
+        "quake sensor",
+        "ground-motion meter"
+      ],
+      "de": "das Seismometer"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (\"take notes\")",
+      "synonyms": [
+        "written",
+        "jotted",
+        "made"
+      ],
+      "de": "(Notizen) machen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short written record of facts, made while studying",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give the reason for something",
+      "synonyms": [
+        "account for",
+        "clarify",
+        "make clear"
+      ],
+      "de": "erklären"
+    },
+    "audience": {
+      "lemma": "audience",
+      "pos": "noun",
+      "definition": "the people who read or listen to something",
+      "synonyms": [
+        "readers",
+        "listeners",
+        "public"
+      ],
+      "de": "das Publikum, die Leserschaft"
+    },
+    "unfamiliar": {
+      "lemma": "unfamiliar",
+      "pos": "adjective",
+      "definition": "not knowing about something",
+      "synonyms": [
+        "unacquainted",
+        "new to",
+        "unaware of"
+      ],
+      "de": "nicht vertraut, unbekannt"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "what is found at the end of an experiment or study",
+      "synonyms": [
+        "findings",
+        "outcomes",
+        "data"
+      ],
+      "de": "das Ergebnis"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show or point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "method": {
+      "lemma": "method",
+      "pos": "noun",
+      "definition": "a particular way of doing something",
+      "synonyms": [
+        "technique",
+        "procedure",
+        "approach"
+      ],
+      "de": "die Methode"
+    },
+    "help": {
+      "lemma": "help",
+      "pos": "verb",
+      "definition": "to make something easier or better",
+      "synonyms": [
+        "aid",
+        "assist",
+        "benefit"
+      ],
+      "de": "helfen"
+    },
+    "fill": {
+      "lemma": "fill",
+      "pos": "verb",
+      "definition": "to supply what is missing (\"fill gaps\")",
+      "synonyms": [
+        "close",
+        "plug",
+        "cover"
+      ],
+      "de": "füllen, schließen"
+    },
+    "gaps": {
+      "lemma": "gap",
+      "pos": "noun",
+      "definition": "a missing part; something not covered",
+      "synonyms": [
+        "hole",
+        "blind spot",
+        "omission"
+      ],
+      "de": "die Lücke"
+    },
+    "earthquake": {
+      "lemma": "earthquake",
+      "pos": "noun",
+      "definition": "a sudden, violent shaking of the ground caused by movement along a fault",
+      "synonyms": [
+        "quake",
+        "tremor",
+        "seism"
+      ],
+      "de": "das Erdbeben"
+    },
+    "monitoring": {
+      "lemma": "monitor",
+      "pos": "verb",
+      "definition": "to watch something closely over time",
+      "synonyms": [
+        "tracking",
+        "observing",
+        "watching"
+      ],
+      "de": "überwachen, beobachten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "turns": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "to change something into something else (\"turn into\")",
+      "synonyms": [
+        "converts",
+        "transforms",
+        "makes"
+      ],
+      "de": "verwandeln"
+    },
+    "serve": {
+      "lemma": "serve",
+      "pos": "verb",
+      "definition": "to function or act as something",
+      "synonyms": [
+        "act",
+        "function",
+        "work"
+      ],
+      "de": "dienen"
+    },
+    "scarce": {
+      "lemma": "scarce",
+      "pos": "adjective",
+      "definition": "present only in small numbers or amounts",
+      "synonyms": [
+        "rare",
+        "sparse",
+        "few",
+        "lacking"
+      ],
+      "de": "selten, knapp"
+    },
+    "using": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "applying",
+        "employing",
+        "drawing on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "nearby": {
+      "lemma": "nearby",
+      "pos": "adjective",
+      "definition": "close by; not far away",
+      "synonyms": [
+        "neighboring",
+        "adjacent",
+        "close"
+      ],
+      "de": "nahe gelegen"
+    },
+    "land": {
+      "lemma": "land",
+      "pos": "noun",
+      "definition": "the solid surface of the Earth, not the sea",
+      "synonyms": [
+        "ground",
+        "earth",
+        "terra firma"
+      ],
+      "de": "das Land"
+    },
+    "measuring": {
+      "lemma": "measure",
+      "pos": "verb",
+      "definition": "to find the exact size or amount of something",
+      "synonyms": [
+        "gauging",
+        "quantifying",
+        "assessing"
+      ],
+      "de": "messen"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "definition": "named; having a particular name",
+      "synonyms": [
+        "named",
+        "known as",
+        "termed"
+      ],
+      "de": "genannt"
+    },
+    "unlike": {
+      "lemma": "unlike",
+      "pos": "preposition",
+      "definition": "in contrast to; different from",
+      "synonyms": [
+        "in contrast to",
+        "different from",
+        "as opposed to"
+      ],
+      "de": "im Gegensatz zu, anders als"
+    },
+    "directions": {
+      "lemma": "direction",
+      "pos": "noun",
+      "definition": "the way in which something moves or faces",
+      "synonyms": [
+        "orientation",
+        "course",
+        "way"
+      ],
+      "de": "die Richtung"
+    }
+  }
+}

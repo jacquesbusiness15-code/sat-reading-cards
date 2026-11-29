@@ -1,0 +1,480 @@
+{
+  "id": "q-girdled-teak",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "Green teak is so dense that a freshly felled log will sink, a problem that British foresters in nineteenth-century Burma solved by killing trees years before cutting them. The girdling of each chosen tree, the cutting of a ring through the bark and sapwood so that the tree died standing and dried in place over roughly three______ the timber light enough to be floated down the Irrawaddy to the sawmills of Rangoon."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "years—made",
+    "B": "years, made",
+    "C": "years made",
+    "D": "years, which made"
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "The subject is \"The girdling of each chosen tree,\" and the appositive \"the cutting of a ring … over roughly three years\" opened with a comma after \"tree.\" It must close with a comma, after which the main verb \"made\" follows. B does both.",
+  "why": {
+    "A": "The appositive opened with a comma, so a dash cannot close it; the two marks of a pair must match.",
+    "C": "The appositive opened with a comma after \"tree\" is never closed, so \"made\" seems to belong inside the appositive instead of serving as the verb of \"The girdling.\"",
+    "D": "Fluent but a fragment: \"which made\" turns the verb into a relative clause, so the subject \"The girdling\" is left with no main verb."
+  },
+  "glossary": {
+    "green": {
+      "lemma": "green",
+      "pos": "adjective",
+      "definition": "(of wood) freshly cut and not yet dried",
+      "synonyms": [
+        "unseasoned",
+        "fresh",
+        "wet"
+      ],
+      "de": "frisch, grün (Holz)"
+    },
+    "teak": {
+      "lemma": "teak",
+      "pos": "noun",
+      "definition": "a hard, heavy tropical wood, or the tree it comes from",
+      "synonyms": [
+        "teakwood",
+        "hardwood",
+        "tectona"
+      ],
+      "de": "das Teakholz, der Teakbaum"
+    },
+    "dense": {
+      "lemma": "dense",
+      "pos": "adjective",
+      "definition": "heavy for its size; tightly packed",
+      "synonyms": [
+        "heavy",
+        "compact",
+        "solid"
+      ],
+      "de": "dicht, schwer"
+    },
+    "freshly": {
+      "lemma": "freshly",
+      "pos": "adverb",
+      "definition": "just recently",
+      "synonyms": [
+        "newly",
+        "recently",
+        "just"
+      ],
+      "de": "frisch"
+    },
+    "felled": {
+      "lemma": "fell",
+      "pos": "verb",
+      "definition": "to cut down a tree",
+      "synonyms": [
+        "cut down",
+        "chopped",
+        "logged"
+      ],
+      "de": "fällen"
+    },
+    "log": {
+      "lemma": "log",
+      "pos": "noun",
+      "definition": "a large piece of a tree trunk",
+      "synonyms": [
+        "timber",
+        "trunk",
+        "length of wood"
+      ],
+      "de": "der Stamm, das Holzstück"
+    },
+    "sink": {
+      "lemma": "sink",
+      "pos": "verb",
+      "definition": "to go down below the surface of water",
+      "synonyms": [
+        "go under",
+        "founder",
+        "submerge"
+      ],
+      "de": "sinken"
+    },
+    "problem": {
+      "lemma": "problem",
+      "pos": "noun",
+      "definition": "a difficulty that has to be solved",
+      "synonyms": [
+        "difficulty",
+        "obstacle",
+        "challenge"
+      ],
+      "de": "das Problem"
+    },
+    "british": {
+      "lemma": "British",
+      "pos": "proper noun",
+      "definition": "of Britain",
+      "synonyms": [],
+      "de": "britisch"
+    },
+    "foresters": {
+      "lemma": "forester",
+      "pos": "noun",
+      "definition": "a person who manages forests and their timber",
+      "synonyms": [
+        "forest officer",
+        "woodsman",
+        "ranger"
+      ],
+      "de": "der Förster, der Forstbeamte"
+    },
+    "nineteenth-century": {
+      "lemma": "nineteenth-century",
+      "pos": "adjective",
+      "definition": "of the years 1801 to 1900",
+      "synonyms": [
+        "1800s",
+        "Victorian-era"
+      ],
+      "de": "des 19. Jahrhunderts"
+    },
+    "burma": {
+      "lemma": "Burma",
+      "pos": "proper noun",
+      "definition": "old name of Myanmar, a country in Southeast Asia",
+      "synonyms": [],
+      "de": "Birma (Myanmar)"
+    },
+    "solved": {
+      "lemma": "solve",
+      "pos": "verb",
+      "definition": "to find an answer to a problem",
+      "synonyms": [
+        "resolved",
+        "fixed",
+        "overcame"
+      ],
+      "de": "lösen"
+    },
+    "killing": {
+      "lemma": "kill",
+      "pos": "verb",
+      "definition": "to cause to die",
+      "synonyms": [
+        "destroying",
+        "deadening",
+        "ending the life of"
+      ],
+      "de": "töten, absterben lassen"
+    },
+    "trees": {
+      "lemma": "tree",
+      "pos": "noun",
+      "definition": "a tall plant with a woody trunk and branches",
+      "synonyms": [
+        "timber plants",
+        "saplings",
+        "woody plants"
+      ],
+      "de": "der Baum"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelvemonths",
+        "annums"
+      ],
+      "de": "das Jahr"
+    },
+    "cutting": {
+      "lemma": "cutting",
+      "pos": "noun",
+      "definition": "the act of cutting, or (\"cutting them\") cutting trees down",
+      "synonyms": [
+        "felling",
+        "sawing",
+        "incising"
+      ],
+      "de": "das Schneiden, das Fällen"
+    },
+    "girdling": {
+      "lemma": "girdling",
+      "pos": "noun",
+      "definition": "killing a tree by cutting a ring all around its trunk through the bark",
+      "synonyms": [
+        "ring-barking",
+        "ringing",
+        "banding"
+      ],
+      "de": "das Ringeln"
+    },
+    "chosen": {
+      "lemma": "choose",
+      "pos": "verb",
+      "definition": "to pick out from a group",
+      "synonyms": [
+        "selected",
+        "picked",
+        "marked"
+      ],
+      "de": "auswählen"
+    },
+    "tree": {
+      "lemma": "tree",
+      "pos": "noun",
+      "definition": "a tall plant with a woody trunk and branches",
+      "synonyms": [
+        "timber plant",
+        "woody plant",
+        "sapling"
+      ],
+      "de": "der Baum"
+    },
+    "ring": {
+      "lemma": "ring",
+      "pos": "noun",
+      "definition": "a circular band or cut",
+      "synonyms": [
+        "band",
+        "circle",
+        "loop"
+      ],
+      "de": "der Ring"
+    },
+    "bark": {
+      "lemma": "bark",
+      "pos": "noun",
+      "definition": "the hard outer covering of a tree trunk",
+      "synonyms": [
+        "rind",
+        "outer layer",
+        "cortex"
+      ],
+      "de": "die Rinde"
+    },
+    "sapwood": {
+      "lemma": "sapwood",
+      "pos": "noun",
+      "definition": "the soft outer layer of wood under the bark, which carries water up the tree",
+      "synonyms": [
+        "alburnum",
+        "outer wood",
+        "living wood"
+      ],
+      "de": "das Splintholz"
+    },
+    "died": {
+      "lemma": "die",
+      "pos": "verb",
+      "definition": "to stop living",
+      "synonyms": [
+        "perished",
+        "expired",
+        "withered"
+      ],
+      "de": "sterben, absterben"
+    },
+    "standing": {
+      "lemma": "stand",
+      "pos": "verb",
+      "definition": "to remain upright in place",
+      "synonyms": [
+        "upright",
+        "erect",
+        "rooted"
+      ],
+      "de": "stehen"
+    },
+    "dried": {
+      "lemma": "dry",
+      "pos": "verb",
+      "definition": "to lose moisture",
+      "synonyms": [
+        "dehydrated",
+        "seasoned",
+        "desiccated"
+      ],
+      "de": "trocknen"
+    },
+    "place": {
+      "lemma": "place",
+      "pos": "noun",
+      "definition": "\"in place\" = where it is, without being moved",
+      "synonyms": [
+        "position",
+        "spot",
+        "location"
+      ],
+      "de": "der Ort, die Stelle"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "about; approximately",
+      "synonyms": [
+        "about",
+        "approximately",
+        "around"
+      ],
+      "de": "ungefähr"
+    },
+    "timber": {
+      "lemma": "timber",
+      "pos": "noun",
+      "definition": "wood from trees used for building",
+      "synonyms": [
+        "lumber",
+        "wood",
+        "logs"
+      ],
+      "de": "das Holz, das Nutzholz"
+    },
+    "light": {
+      "lemma": "light",
+      "pos": "adjective",
+      "definition": "not heavy",
+      "synonyms": [
+        "lightweight",
+        "buoyant",
+        "weightless"
+      ],
+      "de": "leicht"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "adverb",
+      "definition": "to the degree needed",
+      "synonyms": [
+        "sufficiently",
+        "adequately",
+        "amply"
+      ],
+      "de": "genug"
+    },
+    "floated": {
+      "lemma": "float",
+      "pos": "verb",
+      "definition": "to carry or be carried on the surface of water",
+      "synonyms": [
+        "rafted",
+        "drifted",
+        "sent by water"
+      ],
+      "de": "flößen, treiben lassen"
+    },
+    "irrawaddy": {
+      "lemma": "Irrawaddy",
+      "pos": "proper noun",
+      "definition": "the main river of Burma (Myanmar)",
+      "synonyms": [],
+      "de": "Irrawaddy"
+    },
+    "sawmills": {
+      "lemma": "sawmill",
+      "pos": "noun",
+      "definition": "a factory where logs are sawn into boards",
+      "synonyms": [
+        "lumber mill",
+        "mill",
+        "timber yard"
+      ],
+      "de": "das Sägewerk"
+    },
+    "rangoon": {
+      "lemma": "Rangoon",
+      "pos": "proper noun",
+      "definition": "old name of Yangon, the main port of Burma",
+      "synonyms": [],
+      "de": "Rangun"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language; also, of England or written in English",
+      "synonyms": [],
+      "de": "Englisch; englisch"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause something to be in a certain state (\"made the timber light\")",
+      "synonyms": [
+        "render",
+        "cause to be",
+        "turn"
+      ],
+      "de": "machen"
+    }
+  }
+}

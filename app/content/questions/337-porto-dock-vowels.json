@@ -1,0 +1,371 @@
+{
+  "id": "q-porto-dock-vowels",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "Of particular interest to sociolinguist Tomás Ferreira when he began recording the dockworkers of Porto in 2009 ______ the long vowel that older speakers used before a pause, a holdover from the rural speech of the upper Douro valley, and the clipped variant that their grandchildren, almost without exception, preferred."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "was",
+    "B": "has been",
+    "C": "were",
+    "D": "are"
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "The sentence is inverted: its subject comes after the verb and is compound, \"the long vowel ... and the clipped variant,\" so the verb must be plural. The time is fixed in the past by \"when he began recording ... in 2009\" (and \"used,\" \"preferred\"), so the verb must also be past. Only \"were\" is plural and past.",
+  "why": {
+    "A": "Singular. It agrees with \"the long vowel\" (or with \"Ferreira\") alone, but the subject is the compound \"the long vowel ... and the clipped variant.\"",
+    "B": "Singular, and the present perfect also clashes with the past time set by \"when he began recording ... in 2009.\"",
+    "D": "Plural, but present tense: the interest is tied to the moment \"when he began recording ... in 2009,\" which calls for the past \"were.\""
+  },
+  "glossary": {
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "particular": {
+      "lemma": "particular",
+      "pos": "adjective",
+      "definition": "special; more than usual",
+      "synonyms": [
+        "special",
+        "especial",
+        "exceptional"
+      ],
+      "de": "besonders"
+    },
+    "interest": {
+      "lemma": "interest",
+      "pos": "noun",
+      "definition": "the quality that makes someone want to study or know about something",
+      "synonyms": [
+        "attention",
+        "concern",
+        "curiosity"
+      ],
+      "de": "das Interesse"
+    },
+    "sociolinguist": {
+      "lemma": "sociolinguist",
+      "pos": "noun",
+      "definition": "a scholar who studies how language varies across social groups",
+      "synonyms": [
+        "language researcher",
+        "dialectologist",
+        "linguist"
+      ],
+      "de": "der Soziolinguist, die Soziolinguistin"
+    },
+    "tomás": {
+      "lemma": "Tomás",
+      "pos": "proper noun",
+      "definition": "a man's first name",
+      "synonyms": [],
+      "de": "Tomás"
+    },
+    "ferreira": {
+      "lemma": "Ferreira",
+      "pos": "proper noun",
+      "definition": "a family name",
+      "synonyms": [],
+      "de": "Ferreira"
+    },
+    "began": {
+      "lemma": "begin",
+      "pos": "verb",
+      "definition": "to start",
+      "synonyms": [
+        "start",
+        "commence",
+        "set about"
+      ],
+      "de": "beginnen"
+    },
+    "recording": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to capture sound, such as speech, so it can be played back",
+      "synonyms": [
+        "tape",
+        "capture",
+        "document"
+      ],
+      "de": "aufnehmen"
+    },
+    "dockworkers": {
+      "lemma": "dockworker",
+      "pos": "noun",
+      "definition": "a person who loads and unloads ships in a port",
+      "synonyms": [
+        "longshoreman",
+        "stevedore",
+        "docker"
+      ],
+      "de": "der Hafenarbeiter"
+    },
+    "porto": {
+      "lemma": "Porto",
+      "pos": "proper noun",
+      "definition": "a port city in northern Portugal",
+      "synonyms": [],
+      "de": "Porto"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adjective",
+      "definition": "(of a vowel) held for a longer time when spoken",
+      "synonyms": [
+        "drawn-out",
+        "lengthened",
+        "extended"
+      ],
+      "de": "lang"
+    },
+    "vowel": {
+      "lemma": "vowel",
+      "pos": "noun",
+      "definition": "a speech sound made with an open mouth, such as a, e, i, o, u",
+      "synonyms": [
+        "vowel sound",
+        "voiced sound"
+      ],
+      "de": "der Vokal"
+    },
+    "older": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "having lived many years",
+      "synonyms": [
+        "elderly",
+        "senior",
+        "aged"
+      ],
+      "de": "älter"
+    },
+    "speakers": {
+      "lemma": "speaker",
+      "pos": "noun",
+      "definition": "a person who speaks a particular language or dialect",
+      "synonyms": [
+        "talker",
+        "user",
+        "native"
+      ],
+      "de": "der Sprecher, die Sprecherin"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to say or employ a word or sound regularly",
+      "synonyms": [
+        "employ",
+        "utter",
+        "adopt"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "pause": {
+      "lemma": "pause",
+      "pos": "noun",
+      "definition": "a short stop in speaking",
+      "synonyms": [
+        "break",
+        "halt",
+        "rest"
+      ],
+      "de": "die Pause"
+    },
+    "holdover": {
+      "lemma": "holdover",
+      "pos": "noun",
+      "definition": "something that remains from an earlier time",
+      "synonyms": [
+        "relic",
+        "survival",
+        "remnant"
+      ],
+      "de": "das Überbleibsel"
+    },
+    "rural": {
+      "lemma": "rural",
+      "pos": "adjective",
+      "definition": "of the countryside, not the town",
+      "synonyms": [
+        "country",
+        "rustic",
+        "provincial"
+      ],
+      "de": "ländlich"
+    },
+    "speech": {
+      "lemma": "speech",
+      "pos": "noun",
+      "definition": "the way people of a place or group talk",
+      "synonyms": [
+        "dialect",
+        "talk",
+        "parlance"
+      ],
+      "de": "die Sprechweise, die Mundart"
+    },
+    "upper": {
+      "lemma": "upper",
+      "pos": "adjective",
+      "definition": "farther from the sea, toward the source of a river",
+      "synonyms": [
+        "higher",
+        "inland",
+        "upland"
+      ],
+      "de": "Ober-, oberer"
+    },
+    "douro": {
+      "lemma": "Douro",
+      "pos": "proper noun",
+      "definition": "a river that flows through Spain and northern Portugal to the sea at Porto",
+      "synonyms": [],
+      "de": "der Douro"
+    },
+    "valley": {
+      "lemma": "valley",
+      "pos": "noun",
+      "definition": "low land between hills, often with a river",
+      "synonyms": [
+        "vale",
+        "dale",
+        "basin"
+      ],
+      "de": "das Tal"
+    },
+    "clipped": {
+      "lemma": "clipped",
+      "pos": "adjective",
+      "definition": "(of a sound) cut short",
+      "synonyms": [
+        "shortened",
+        "curtailed",
+        "truncated"
+      ],
+      "de": "verkürzt, abgehackt"
+    },
+    "variant": {
+      "lemma": "variant",
+      "pos": "noun",
+      "definition": "a different form of the same thing, here of a sound",
+      "synonyms": [
+        "version",
+        "alternative",
+        "form"
+      ],
+      "de": "die Variante"
+    },
+    "grandchildren": {
+      "lemma": "grandchild",
+      "pos": "noun",
+      "definition": "a child of one's son or daughter",
+      "synonyms": [
+        "grandson",
+        "granddaughter",
+        "descendant"
+      ],
+      "de": "das Enkelkind"
+    },
+    "exception": {
+      "lemma": "exception",
+      "pos": "noun",
+      "definition": "a case that does not follow the general pattern",
+      "synonyms": [
+        "anomaly",
+        "deviation",
+        "exclusion"
+      ],
+      "de": "die Ausnahme"
+    },
+    "preferred": {
+      "lemma": "prefer",
+      "pos": "verb",
+      "definition": "to like one thing better than another",
+      "synonyms": [
+        "favor",
+        "choose",
+        "opt for"
+      ],
+      "de": "bevorzugen"
+    }
+  }
+}

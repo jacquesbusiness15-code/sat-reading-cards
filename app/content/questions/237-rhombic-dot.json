@@ -1,0 +1,494 @@
+{
+  "id": "q-rhombic-dot",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "Ottoman calligraphers fixed the height of every letter in rhombic dots, small square marks set on their corners and made by pressing a reed pen's nib onto the page. The dots themselves varied in size, since each copyist cut his own pen and no two nibs had exactly the same width______ did not, so copyists working hundreds of miles apart could still share a single standard of proportion."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "width; the ratios between letters, however,",
+    "B": "width, the ratios between letters, however,",
+    "C": "width; the ratios between letters however",
+    "D": "width, however; the ratios between letters"
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "Two independent clauses meet at the blank: \"no two nibs had exactly the same width\" and \"the ratios between letters … did not.\" A semicolon joins them, and \"however\" belongs in the second clause, because the ratios are what contrast with the varying dots; as an interrupter it takes a comma on each side. Only A gets both places right.",
+  "why": {
+    "B": "Comma splice. The comma after \"width\" joins two independent clauses with no conjunction, even though \"however\" is correctly set off.",
+    "C": "The semicolon is right, but \"however\" interrupts the clause and must be set off by a pair of commas.",
+    "D": "The semicolon makes \"however\" end the first clause, so it wrongly contrasts the nib widths with the varying dots, which they actually explain. The contrast belongs to the ratios."
+  },
+  "glossary": {
+    "rhombic": {
+      "lemma": "rhombic",
+      "pos": "adjective",
+      "definition": "shaped like a rhombus, a square tilted onto one corner",
+      "synonyms": [
+        "diamond-shaped",
+        "lozenge-shaped",
+        "rhomboid"
+      ],
+      "de": "rautenförmig"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "minor"
+      ],
+      "de": "klein"
+    },
+    "square": {
+      "lemma": "square",
+      "pos": "adjective",
+      "definition": "having four equal sides and four right angles",
+      "synonyms": [
+        "four-sided",
+        "quadrate",
+        "boxy"
+      ],
+      "de": "quadratisch"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "verb",
+      "definition": "to place something in a position (\"set on its corner\" = standing on one corner)",
+      "synonyms": [
+        "placed",
+        "positioned",
+        "stood"
+      ],
+      "de": "gestellt, gesetzt"
+    },
+    "ottoman": {
+      "lemma": "Ottoman",
+      "pos": "proper noun",
+      "definition": "of the Ottoman Empire, the Turkish state that ruled from about 1300 to 1922",
+      "synonyms": [],
+      "de": "osmanisch"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce something",
+      "synonyms": [
+        "produce",
+        "create",
+        "form"
+      ],
+      "de": "machen, herstellen"
+    },
+    "pressing": {
+      "lemma": "press",
+      "pos": "verb",
+      "definition": "to push something firmly against a surface",
+      "synonyms": [
+        "push",
+        "apply",
+        "stamp"
+      ],
+      "de": "drücken"
+    },
+    "width": {
+      "lemma": "width",
+      "pos": "noun",
+      "definition": "how wide something is from side to side",
+      "synonyms": [
+        "breadth",
+        "broadness",
+        "span"
+      ],
+      "de": "die Breite"
+    },
+    "reed": {
+      "lemma": "reed",
+      "pos": "noun",
+      "definition": "a tall grass with hollow stems, used here to make a pen",
+      "synonyms": [
+        "cane",
+        "rush",
+        "stalk"
+      ],
+      "de": "das Schilfrohr"
+    },
+    "pen": {
+      "lemma": "pen",
+      "pos": "noun",
+      "definition": "a tool for writing with ink",
+      "synonyms": [
+        "quill",
+        "stylus",
+        "writing tool"
+      ],
+      "de": "die Feder, der Stift"
+    },
+    "nib": {
+      "lemma": "nib",
+      "pos": "noun",
+      "definition": "the pointed end of a pen that touches the paper",
+      "synonyms": [
+        "point",
+        "tip",
+        "writing edge"
+      ],
+      "de": "die Feder(spitze)"
+    },
+    "page": {
+      "lemma": "page",
+      "pos": "noun",
+      "definition": "one side of a sheet of paper in a book",
+      "synonyms": [
+        "leaf",
+        "sheet",
+        "folio"
+      ],
+      "de": "die Seite"
+    },
+    "height": {
+      "lemma": "height",
+      "pos": "noun",
+      "definition": "how tall something is",
+      "synonyms": [
+        "tallness",
+        "stature",
+        "elevation"
+      ],
+      "de": "die Höhe"
+    },
+    "letter": {
+      "lemma": "letter",
+      "pos": "noun",
+      "definition": "a written sign that stands for a sound",
+      "synonyms": [
+        "character",
+        "symbol",
+        "sign"
+      ],
+      "de": "der Buchstabe"
+    },
+    "copyists": {
+      "lemma": "copyist",
+      "pos": "noun",
+      "definition": "a person who copies texts by hand",
+      "synonyms": [
+        "scribe",
+        "transcriber",
+        "copier"
+      ],
+      "de": "der Kopist, der Abschreiber"
+    },
+    "working": {
+      "lemma": "work",
+      "pos": "verb",
+      "definition": "to do one's job",
+      "synonyms": [
+        "labor",
+        "operate",
+        "be employed"
+      ],
+      "de": "arbeiten"
+    },
+    "hundreds": {
+      "lemma": "hundred",
+      "pos": "noun",
+      "definition": "used in \"hundreds of\": a large number, between about 200 and 999",
+      "synonyms": [
+        "scores",
+        "many",
+        "a great number"
+      ],
+      "de": "Hunderte"
+    },
+    "miles": {
+      "lemma": "mile",
+      "pos": "noun",
+      "definition": "a distance of about 1.6 kilometers",
+      "synonyms": [
+        "1.6 km",
+        "stretch",
+        "distance"
+      ],
+      "de": "die Meile"
+    },
+    "apart": {
+      "lemma": "apart",
+      "pos": "adverb",
+      "definition": "separated by a distance",
+      "synonyms": [
+        "away",
+        "distant",
+        "separated"
+      ],
+      "de": "voneinander entfernt"
+    },
+    "proportion": {
+      "lemma": "proportion",
+      "pos": "noun",
+      "definition": "the right relation of size between the parts of something",
+      "synonyms": [
+        "balance",
+        "ratio",
+        "symmetry"
+      ],
+      "de": "die Proportion"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "calligraphers": {
+      "lemma": "calligrapher",
+      "pos": "noun",
+      "definition": "a person who does beautiful handwriting as an art",
+      "synonyms": [
+        "scribe",
+        "penman",
+        "letterer"
+      ],
+      "de": "der Kalligraf"
+    },
+    "fixed": {
+      "lemma": "fix",
+      "pos": "verb",
+      "definition": "to decide an amount exactly",
+      "synonyms": [
+        "set",
+        "determined",
+        "established"
+      ],
+      "de": "festlegen"
+    },
+    "dots": {
+      "lemma": "dot",
+      "pos": "noun",
+      "definition": "a small round or square mark",
+      "synonyms": [
+        "point",
+        "mark",
+        "spot"
+      ],
+      "de": "der Punkt"
+    },
+    "marks": {
+      "lemma": "mark",
+      "pos": "noun",
+      "definition": "a small sign made on a surface",
+      "synonyms": [
+        "sign",
+        "dot",
+        "stroke"
+      ],
+      "de": "das Zeichen, die Markierung"
+    },
+    "corners": {
+      "lemma": "corner",
+      "pos": "noun",
+      "definition": "a point where two sides meet",
+      "synonyms": [
+        "angle",
+        "point",
+        "vertex"
+      ],
+      "de": "die Ecke"
+    },
+    "varied": {
+      "lemma": "vary",
+      "pos": "verb",
+      "definition": "to be different from one case to another",
+      "synonyms": [
+        "differ",
+        "fluctuate",
+        "change"
+      ],
+      "de": "variieren, sich unterscheiden"
+    },
+    "size": {
+      "lemma": "size",
+      "pos": "noun",
+      "definition": "how big or small something is",
+      "synonyms": [
+        "dimensions",
+        "magnitude",
+        "scale"
+      ],
+      "de": "die Größe"
+    },
+    "copyist": {
+      "lemma": "copyist",
+      "pos": "noun",
+      "definition": "a person who copies texts by hand",
+      "synonyms": [
+        "scribe",
+        "transcriber",
+        "copier"
+      ],
+      "de": "der Kopist, der Abschreiber"
+    },
+    "cut": {
+      "lemma": "cut",
+      "pos": "verb",
+      "definition": "to shape a reed pen by slicing its tip with a knife",
+      "synonyms": [
+        "trim",
+        "shape",
+        "carve"
+      ],
+      "de": "schneiden, zuschneiden"
+    },
+    "nibs": {
+      "lemma": "nib",
+      "pos": "noun",
+      "definition": "the pointed end of a pen that touches the paper",
+      "synonyms": [
+        "point",
+        "tip",
+        "writing edge"
+      ],
+      "de": "die Feder(spitze)"
+    },
+    "exactly": {
+      "lemma": "exactly",
+      "pos": "adverb",
+      "definition": "precisely; in every detail",
+      "synonyms": [
+        "precisely",
+        "just",
+        "perfectly"
+      ],
+      "de": "genau"
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "verb",
+      "definition": "to have something in common with others",
+      "synonyms": [
+        "have in common",
+        "hold jointly",
+        "use together"
+      ],
+      "de": "teilen, gemeinsam haben"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "definition": "only one",
+      "synonyms": [
+        "sole",
+        "one",
+        "unified"
+      ],
+      "de": "einzig, einheitlich"
+    },
+    "ratios": {
+      "lemma": "ratio",
+      "pos": "noun",
+      "definition": "the relation in size between two things, expressed as how many times one fits into the other",
+      "synonyms": [
+        "proportion",
+        "relation",
+        "relative size"
+      ],
+      "de": "das Verhältnis"
+    },
+    "letters": {
+      "lemma": "letter",
+      "pos": "noun",
+      "definition": "a written sign that stands for a sound",
+      "synonyms": [
+        "character",
+        "symbol",
+        "sign"
+      ],
+      "de": "der Buchstabe"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a contrast with what was said before",
+      "synonyms": [
+        "nevertheless",
+        "yet",
+        "still"
+      ],
+      "de": "jedoch, allerdings"
+    }
+  }
+}

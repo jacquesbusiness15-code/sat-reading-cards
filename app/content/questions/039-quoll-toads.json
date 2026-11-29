@@ -1,0 +1,604 @@
+{
+  "id": "q-quoll-toads",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Because northern quolls that eat toxic cane toads usually die, ecologist Maya Corrigan's team tried teaching young quolls to avoid the toads before releasing them into the wild, feeding the quolls toad meat laced with a chemical that causes nausea. The training worked as intended: in later trials, trained quolls sniffed toads and turned away far more often than untrained quolls did. ______ trained quolls survived no longer after release, on average, than untrained ones, because most quolls in both groups were soon killed by dingoes and feral cats."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Indeed,",
+    "B": "In addition,",
+    "C": "Consequently,",
+    "D": "Even so,"
+  },
+  "answer": "D",
+  "explanation": "The training achieved its immediate aim (quolls avoided toads), and the goal behind it was to keep released quolls alive. The last sentence reports that trained quolls survived no longer than untrained ones. A result that undercuts the point of a success calls for a concession: \"Even so.\"",
+  "why": {
+    "A": "\"Indeed\" would present the last sentence as confirming the training's success, but equal survival undercuts it.",
+    "B": "Tempting on a quick read, since the last sentence is another finding. But \"In addition\" adds a point in the same direction, and this result cuts against the one before it.",
+    "C": "Wrong cause. Trained quolls died because of dingoes and cats, not because the training worked."
+  },
+  "glossary": {
+    "northern": {
+      "lemma": "northern",
+      "pos": "adjective",
+      "definition": "in or from the north",
+      "synonyms": [
+        "north",
+        "boreal"
+      ],
+      "de": "nördlich, Nord-"
+    },
+    "quolls": {
+      "lemma": "quoll",
+      "pos": "noun",
+      "definition": "a cat-sized meat-eating marsupial of Australia and New Guinea",
+      "synonyms": [
+        "native cats",
+        "dasyurids"
+      ],
+      "de": "der Beutelmarder"
+    },
+    "eat": {
+      "lemma": "eat",
+      "pos": "verb",
+      "definition": "to take food into the mouth and swallow it",
+      "synonyms": [
+        "consume",
+        "devour",
+        "feed on"
+      ],
+      "de": "fressen, essen"
+    },
+    "toxic": {
+      "lemma": "toxic",
+      "pos": "adjective",
+      "definition": "poisonous",
+      "synonyms": [
+        "poisonous",
+        "venomous",
+        "noxious"
+      ],
+      "de": "giftig"
+    },
+    "cane": {
+      "lemma": "cane",
+      "pos": "noun",
+      "definition": "sugarcane; 'cane toad' is a large poisonous toad brought to Australia to control sugarcane pests",
+      "synonyms": [
+        "sugarcane"
+      ],
+      "de": "das Zuckerrohr (Agakröte = cane toad)"
+    },
+    "toads": {
+      "lemma": "toad",
+      "pos": "noun",
+      "definition": "an animal like a frog, with dry, bumpy skin",
+      "synonyms": [
+        "amphibians",
+        "anurans"
+      ],
+      "de": "die Kröte"
+    },
+    "usually": {
+      "lemma": "usually",
+      "pos": "adverb",
+      "definition": "in most cases",
+      "synonyms": [
+        "normally",
+        "generally",
+        "typically"
+      ],
+      "de": "gewöhnlich, meistens"
+    },
+    "die": {
+      "lemma": "die",
+      "pos": "verb",
+      "definition": "to stop living",
+      "synonyms": [
+        "perish",
+        "expire",
+        "pass away"
+      ],
+      "de": "sterben"
+    },
+    "ecologist": {
+      "lemma": "ecologist",
+      "pos": "noun",
+      "definition": "a scientist who studies how living things relate to each other and to their environment",
+      "synonyms": [
+        "environmental scientist",
+        "biologist",
+        "naturalist"
+      ],
+      "de": "der Ökologe, die Ökologin"
+    },
+    "maya": {
+      "lemma": "Maya",
+      "pos": "proper noun",
+      "definition": "first name of Maya Corrigan, an ecologist mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Ökologin"
+    },
+    "corrigan": {
+      "lemma": "Corrigan",
+      "pos": "proper noun",
+      "definition": "surname of Maya Corrigan, an ecologist mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Ökologin"
+    },
+    "team": {
+      "lemma": "team",
+      "pos": "noun",
+      "definition": "a group of people working together",
+      "synonyms": [
+        "group",
+        "crew",
+        "unit"
+      ],
+      "de": "das Team"
+    },
+    "tried": {
+      "lemma": "try",
+      "pos": "verb",
+      "definition": "to make an attempt",
+      "synonyms": [
+        "attempted",
+        "sought",
+        "endeavored"
+      ],
+      "de": "versuchen"
+    },
+    "teaching": {
+      "lemma": "teach",
+      "pos": "verb",
+      "definition": "to help someone learn something",
+      "synonyms": [
+        "training",
+        "instructing",
+        "conditioning"
+      ],
+      "de": "beibringen, lehren"
+    },
+    "young": {
+      "lemma": "young",
+      "pos": "adjective",
+      "definition": "not old; in an early stage of life",
+      "synonyms": [
+        "juvenile",
+        "youthful",
+        "immature"
+      ],
+      "de": "jung"
+    },
+    "avoid": {
+      "lemma": "avoid",
+      "pos": "verb",
+      "definition": "to keep away from",
+      "synonyms": [
+        "shun",
+        "steer clear of",
+        "evade"
+      ],
+      "de": "meiden"
+    },
+    "releasing": {
+      "lemma": "release",
+      "pos": "verb",
+      "definition": "to set an animal free",
+      "synonyms": [
+        "freeing",
+        "setting loose",
+        "letting go"
+      ],
+      "de": "freilassen"
+    },
+    "wild": {
+      "lemma": "wild",
+      "pos": "noun",
+      "definition": "natural surroundings, outside captivity ('the wild')",
+      "synonyms": [
+        "nature",
+        "wilderness",
+        "bush"
+      ],
+      "de": "die Wildnis, die freie Natur"
+    },
+    "feeding": {
+      "lemma": "feed",
+      "pos": "verb",
+      "definition": "to eat ('feeding on' = eating)",
+      "synonyms": [
+        "eating",
+        "preying",
+        "dining"
+      ],
+      "de": "fressen, sich ernähren"
+    },
+    "toad": {
+      "lemma": "toad",
+      "pos": "noun",
+      "definition": "an animal like a frog, with dry, bumpy skin; used before a noun ('toad meat')",
+      "synonyms": [
+        "amphibian"
+      ],
+      "de": "die Kröte, Kröten-"
+    },
+    "meat": {
+      "lemma": "meat",
+      "pos": "noun",
+      "definition": "the flesh of an animal eaten as food",
+      "synonyms": [
+        "flesh"
+      ],
+      "de": "das Fleisch"
+    },
+    "laced": {
+      "lemma": "lace",
+      "pos": "verb",
+      "definition": "to add a substance, often a drug or poison, to food",
+      "synonyms": [
+        "spiked",
+        "dosed",
+        "mixed"
+      ],
+      "de": "versetzen (mit)"
+    },
+    "chemical": {
+      "lemma": "chemical",
+      "pos": "adjective",
+      "definition": "relating to the substances things are made of",
+      "synonyms": [
+        "molecular",
+        "elemental"
+      ],
+      "de": "chemisch"
+    },
+    "causes": {
+      "lemma": "cause",
+      "pos": "verb",
+      "definition": "to make something happen",
+      "synonyms": [
+        "produces",
+        "brings about",
+        "induces"
+      ],
+      "de": "verursachen"
+    },
+    "nausea": {
+      "lemma": "nausea",
+      "pos": "noun",
+      "definition": "a feeling of sickness in the stomach",
+      "synonyms": [
+        "sickness",
+        "queasiness"
+      ],
+      "de": "die Übelkeit"
+    },
+    "training": {
+      "lemma": "training",
+      "pos": "noun",
+      "definition": "the process of teaching an animal a behavior",
+      "synonyms": [
+        "conditioning",
+        "instruction",
+        "drilling"
+      ],
+      "de": "das Training"
+    },
+    "worked": {
+      "lemma": "work",
+      "pos": "verb",
+      "definition": "to succeed; to have the intended effect",
+      "synonyms": [
+        "succeeded",
+        "functioned",
+        "was effective"
+      ],
+      "de": "funktionieren"
+    },
+    "intended": {
+      "lemma": "intend",
+      "pos": "verb",
+      "definition": "to plan or mean for something to happen ('as intended' = as planned)",
+      "synonyms": [
+        "planned",
+        "meant",
+        "designed"
+      ],
+      "de": "beabsichtigen"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adjective",
+      "definition": "coming after in time",
+      "synonyms": [
+        "subsequent",
+        "following",
+        "future"
+      ],
+      "de": "später"
+    },
+    "trials": {
+      "lemma": "trial",
+      "pos": "noun",
+      "definition": "a test of behavior or performance",
+      "synonyms": [
+        "tests",
+        "experiments",
+        "assessments"
+      ],
+      "de": "der Versuch, der Test"
+    },
+    "trained": {
+      "lemma": "trained",
+      "pos": "adjective",
+      "definition": "having been taught a behavior",
+      "synonyms": [
+        "conditioned",
+        "schooled",
+        "taught"
+      ],
+      "de": "trainiert"
+    },
+    "sniffed": {
+      "lemma": "sniff",
+      "pos": "verb",
+      "definition": "to smell something by breathing in through the nose",
+      "synonyms": [
+        "smelled",
+        "nosed",
+        "scented"
+      ],
+      "de": "schnüffeln, beschnuppern"
+    },
+    "turned": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "'turn away' = to move so as to face away from something",
+      "synonyms": [
+        "moved",
+        "swung",
+        "veered"
+      ],
+      "de": "sich abwenden ('turn away')"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "definition": "to or in another place; aside ('filed away', 'turned away')",
+      "synonyms": [
+        "aside",
+        "off",
+        "elsewhere"
+      ],
+      "de": "weg, beiseite"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "a long way; also 'much', as in 'far more' or 'far colder'",
+      "synonyms": [
+        "much",
+        "greatly",
+        "a long way"
+      ],
+      "de": "weit; viel (vor Komparativ)"
+    },
+    "untrained": {
+      "lemma": "untrained",
+      "pos": "adjective",
+      "definition": "not having been taught a behavior",
+      "synonyms": [
+        "unconditioned",
+        "untaught",
+        "naive"
+      ],
+      "de": "untrainiert"
+    },
+    "survived": {
+      "lemma": "survive",
+      "pos": "verb",
+      "definition": "to stay alive through a danger",
+      "synonyms": [
+        "outlived",
+        "withstood",
+        "endured"
+      ],
+      "de": "überleben"
+    },
+    "longer": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a great amount of time (longer = for more time)",
+      "synonyms": [
+        "more lastingly"
+      ],
+      "de": "lange (länger)"
+    },
+    "release": {
+      "lemma": "release",
+      "pos": "verb",
+      "definition": "to let a substance escape into the surroundings",
+      "synonyms": [
+        "discharge",
+        "emit",
+        "free"
+      ],
+      "de": "freisetzen"
+    },
+    "average": {
+      "lemma": "average",
+      "pos": "noun",
+      "definition": "the typical amount ('on average' = typically)",
+      "synonyms": [
+        "mean",
+        "norm",
+        "typical"
+      ],
+      "de": "der Durchschnitt"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used instead of repeating a noun ('mild ones' = mild winters)",
+      "synonyms": [
+        "those"
+      ],
+      "de": "die (Ersatzwort für ein Nomen)"
+    },
+    "groups": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of animals considered together",
+      "synonyms": [
+        "sets",
+        "batches",
+        "cohorts"
+      ],
+      "de": "die Gruppe"
+    },
+    "soon": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "definition": "in a short time",
+      "synonyms": [
+        "shortly",
+        "quickly",
+        "before long"
+      ],
+      "de": "bald"
+    },
+    "killed": {
+      "lemma": "kill",
+      "pos": "verb",
+      "definition": "to cause the death of",
+      "synonyms": [
+        "slain",
+        "taken",
+        "preyed on"
+      ],
+      "de": "töten"
+    },
+    "dingoes": {
+      "lemma": "dingo",
+      "pos": "noun",
+      "definition": "a wild dog of Australia",
+      "synonyms": [
+        "wild dogs",
+        "native dogs"
+      ],
+      "de": "der Dingo"
+    },
+    "feral": {
+      "lemma": "feral",
+      "pos": "adjective",
+      "definition": "(of a domestic animal) living wild",
+      "synonyms": [
+        "wild",
+        "untamed",
+        "stray"
+      ],
+      "de": "verwildert"
+    },
+    "cats": {
+      "lemma": "cat",
+      "pos": "noun",
+      "definition": "a small furry animal often kept as a pet",
+      "synonyms": [
+        "felines"
+      ],
+      "de": "die Katze"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "following clearly and sensibly from what came before",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that links one idea to the next",
+      "synonyms": [
+        "connective",
+        "link",
+        "linking word"
+      ],
+      "de": "der Übergang, das Bindewort"
+    },
+    "indeed": {
+      "lemma": "indeed",
+      "pos": "adverb",
+      "definition": "used to strengthen or confirm a previous point",
+      "synonyms": [
+        "in fact",
+        "truly",
+        "certainly"
+      ],
+      "de": "in der Tat, tatsächlich"
+    },
+    "addition": {
+      "lemma": "addition",
+      "pos": "noun",
+      "definition": "something added ('in addition' = also)",
+      "synonyms": [
+        "supplement",
+        "extra"
+      ],
+      "de": "die Ergänzung ('in addition' = außerdem)"
+    },
+    "consequently": {
+      "lemma": "consequently",
+      "pos": "adverb",
+      "definition": "as a result",
+      "synonyms": [
+        "therefore",
+        "thus",
+        "as a result"
+      ],
+      "de": "folglich"
+    }
+  }
+}

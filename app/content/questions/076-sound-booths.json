@@ -1,0 +1,812 @@
+{
+  "id": "q-sound-booths",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "When Hollywood studios began making synchronized sound films in 1928 and 1929, cameras had to be enclosed in heavy soundproof booths so that microphones would not pick up the noise of their motors, and historians have long cited these booths to explain why early sound films often look static. Film historian Daniel Reyes counted moving-camera shots in the films one studio released in 1929 and found that its sound films contained nearly as many such shots as its final silent films had. Nearly all of those moving shots, however, appeared in musical numbers and other scenes whose sound had been recorded separately and added after filming. These findings suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "the limits on camera movement may have stemmed less from sound itself than from the need to record it during filming.",
+    "B": "Reyes's studio had likely developed quieter cameras several years before its competitors did.",
+    "C": "historians have been mistaken in claiming that soundproof booths restricted camera movement in early sound films.",
+    "D": "audiences in 1929 preferred musical numbers to scenes with dialogue because of their more fluid camerawork."
+  },
+  "answer": "A",
+  "explanation": "The pivot is the last sentence: the studio's sound films moved the camera almost as often as its silent films, but nearly all those moves came in scenes whose sound was \"recorded separately and added after filming.\" So sound films could move freely when no sound had to be captured on set. The restriction seems tied to recording sound during filming, which is what the booths were for, not to sound films in general.",
+  "why": {
+    "B": "Unsupported. If the studio had quiet cameras, its moving shots would not be confined to scenes with sound added later.",
+    "C": "Overreaches. The findings fit the booth explanation for scenes recorded with live sound; they narrow it rather than show it was wrong.",
+    "D": "Unsupported. The text gives no information about what audiences preferred."
+  },
+  "glossary": {
+    "hollywood": {
+      "lemma": "Hollywood",
+      "pos": "proper noun",
+      "definition": "a district of Los Angeles that is the center of the American film industry",
+      "synonyms": [],
+      "de": "Hollywood (Zentrum der US-Filmindustrie)"
+    },
+    "studios": {
+      "lemma": "studio",
+      "pos": "noun",
+      "definition": "a room where a photographer or artist works",
+      "synonyms": [
+        "workshop",
+        "atelier",
+        "workroom"
+      ],
+      "de": "das Atelier, das Studio"
+    },
+    "began": {
+      "lemma": "begin",
+      "pos": "verb",
+      "definition": "to start doing something",
+      "synonyms": [
+        "start",
+        "commence",
+        "set out"
+      ],
+      "de": "beginnen, anfangen"
+    },
+    "making": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or create something",
+      "synonyms": [
+        "produce",
+        "create",
+        "shoot"
+      ],
+      "de": "machen, drehen"
+    },
+    "synchronized": {
+      "lemma": "synchronized",
+      "pos": "adjective",
+      "definition": "happening at exactly the same time; in film, with sound matched to the picture",
+      "synonyms": [
+        "matched",
+        "in sync",
+        "coordinated"
+      ],
+      "de": "synchron"
+    },
+    "sound": {
+      "lemma": "sound",
+      "pos": "noun",
+      "definition": "something you hear; in film, the recorded voices, music and noises",
+      "synonyms": [
+        "audio",
+        "soundtrack",
+        "noise"
+      ],
+      "de": "der Ton, der Klang"
+    },
+    "films": {
+      "lemma": "film",
+      "pos": "noun",
+      "definition": "a story or event recorded as moving pictures",
+      "synonyms": [
+        "movie",
+        "motion picture",
+        "picture"
+      ],
+      "de": "der Film"
+    },
+    "cameras": {
+      "lemma": "camera",
+      "pos": "noun",
+      "definition": "a device for taking photographs or making films",
+      "synonyms": [
+        "apparatus",
+        "movie camera"
+      ],
+      "de": "die Kamera"
+    },
+    "enclosed": {
+      "lemma": "enclose",
+      "pos": "verb",
+      "definition": "to surround something completely",
+      "synonyms": [
+        "shut in",
+        "encase",
+        "box in"
+      ],
+      "de": "einschließen, umschließen"
+    },
+    "heavy": {
+      "lemma": "heavy",
+      "pos": "adjective",
+      "definition": "weighing a lot",
+      "synonyms": [
+        "weighty",
+        "massive",
+        "bulky"
+      ],
+      "de": "schwer"
+    },
+    "soundproof": {
+      "lemma": "soundproof",
+      "pos": "adjective",
+      "definition": "not letting sound pass through",
+      "synonyms": [
+        "insulated",
+        "soundtight",
+        "noise-proof"
+      ],
+      "de": "schalldicht"
+    },
+    "booths": {
+      "lemma": "booth",
+      "pos": "noun",
+      "definition": "a small enclosed space or cabin",
+      "synonyms": [
+        "cabin",
+        "box",
+        "compartment"
+      ],
+      "de": "die Kabine"
+    },
+    "microphones": {
+      "lemma": "microphone",
+      "pos": "noun",
+      "definition": "a device that picks up sound for recording",
+      "synonyms": [
+        "mic",
+        "mike"
+      ],
+      "de": "das Mikrofon"
+    },
+    "pick": {
+      "lemma": "pick",
+      "pos": "verb",
+      "definition": "to take ('pick up' = detect or record a sound)",
+      "synonyms": [
+        "detect",
+        "capture",
+        "register"
+      ],
+      "de": "aufnehmen, auffangen ('pick up')"
+    },
+    "noise": {
+      "lemma": "noise",
+      "pos": "noun",
+      "definition": "an unwanted or loud sound",
+      "synonyms": [
+        "sound",
+        "racket",
+        "din"
+      ],
+      "de": "der Lärm, das Geräusch"
+    },
+    "motors": {
+      "lemma": "motor",
+      "pos": "noun",
+      "definition": "a machine that makes something move",
+      "synonyms": [
+        "engine",
+        "mechanism",
+        "drive"
+      ],
+      "de": "der Motor"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adjective",
+      "definition": "lasting a great amount of time, or measuring a great distance from end to end",
+      "synonyms": [
+        "lengthy",
+        "extended",
+        "prolonged"
+      ],
+      "de": "lang"
+    },
+    "cited": {
+      "lemma": "cite",
+      "pos": "verb",
+      "definition": "to mention something as evidence or as an example",
+      "synonyms": [
+        "mention",
+        "point to",
+        "invoke"
+      ],
+      "de": "anführen, zitieren"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give the reason for something",
+      "synonyms": [
+        "account for",
+        "clarify",
+        "make clear"
+      ],
+      "de": "erklären"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "happening near the beginning of a period or development",
+      "synonyms": [
+        "first",
+        "initial",
+        "pioneering"
+      ],
+      "de": "früh"
+    },
+    "look": {
+      "lemma": "look",
+      "pos": "verb",
+      "definition": "to seem or appear in a certain way",
+      "synonyms": [
+        "appear",
+        "seem",
+        "come across"
+      ],
+      "de": "aussehen, wirken"
+    },
+    "static": {
+      "lemma": "static",
+      "pos": "adjective",
+      "definition": "not moving or changing",
+      "synonyms": [
+        "still",
+        "motionless",
+        "fixed"
+      ],
+      "de": "statisch, unbewegt"
+    },
+    "film": {
+      "lemma": "film",
+      "pos": "noun",
+      "definition": "moving pictures recorded with a camera",
+      "synonyms": [
+        "video",
+        "footage",
+        "motion picture"
+      ],
+      "de": "der Film"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "daniel": {
+      "lemma": "Daniel",
+      "pos": "proper noun",
+      "definition": "first name of Daniel Reyes, a film historian mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Filmhistorikers"
+    },
+    "reyes": {
+      "lemma": "Reyes",
+      "pos": "proper noun",
+      "definition": "surname of Daniel Reyes, a film historian mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Filmhistorikers"
+    },
+    "counted": {
+      "lemma": "count",
+      "pos": "verb",
+      "definition": "to find the total number of something",
+      "synonyms": [
+        "tally",
+        "number",
+        "add up"
+      ],
+      "de": "zählen"
+    },
+    "moving-camera": {
+      "lemma": "moving-camera",
+      "pos": "adjective",
+      "definition": "filmed while the camera itself moves",
+      "synonyms": [
+        "tracking",
+        "traveling",
+        "mobile-camera"
+      ],
+      "de": "mit bewegter Kamera"
+    },
+    "shots": {
+      "lemma": "shot",
+      "pos": "noun",
+      "definition": "a continuous piece of film taken by one camera",
+      "synonyms": [
+        "take",
+        "sequence",
+        "frame"
+      ],
+      "de": "die Einstellung, die Aufnahme"
+    },
+    "studio": {
+      "lemma": "studio",
+      "pos": "noun",
+      "definition": "a company that makes films",
+      "synonyms": [
+        "film company",
+        "production company"
+      ],
+      "de": "das Filmstudio"
+    },
+    "released": {
+      "lemma": "release",
+      "pos": "verb",
+      "definition": "to make a film available to the public",
+      "synonyms": [
+        "issue",
+        "distribute",
+        "put out"
+      ],
+      "de": "herausbringen, veröffentlichen"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "contained": {
+      "lemma": "contain",
+      "pos": "verb",
+      "definition": "to have something inside it or as a part of it",
+      "synonyms": [
+        "hold",
+        "include",
+        "have"
+      ],
+      "de": "enthalten, beherbergen"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost; not quite",
+      "synonyms": [
+        "almost",
+        "practically",
+        "virtually"
+      ],
+      "de": "fast, beinahe"
+    },
+    "final": {
+      "lemma": "final",
+      "pos": "adjective",
+      "definition": "coming at the end; last",
+      "synonyms": [
+        "last",
+        "closing",
+        "concluding"
+      ],
+      "de": "letzte"
+    },
+    "silent": {
+      "lemma": "silent",
+      "pos": "adjective",
+      "definition": "without sound; 'silent film' = a film made without recorded sound",
+      "synonyms": [
+        "soundless",
+        "mute",
+        "noiseless"
+      ],
+      "de": "stumm ('silent film' = der Stummfilm)"
+    },
+    "moving": {
+      "lemma": "moving",
+      "pos": "adjective",
+      "definition": "changing position; in film, taken while the camera moves",
+      "synonyms": [
+        "mobile",
+        "traveling",
+        "in motion"
+      ],
+      "de": "bewegt, beweglich"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a point that contrasts with what was said before",
+      "synonyms": [
+        "nevertheless",
+        "but",
+        "yet"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "appeared": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to be found or seen in a place",
+      "synonyms": [
+        "occur",
+        "be found",
+        "show up"
+      ],
+      "de": "vorkommen, erscheinen"
+    },
+    "musical": {
+      "lemma": "musical",
+      "pos": "adjective",
+      "definition": "relating to music",
+      "synonyms": [
+        "harmonic",
+        "melodic",
+        "tonal"
+      ],
+      "de": "musikalisch"
+    },
+    "numbers": {
+      "lemma": "number",
+      "pos": "noun",
+      "definition": "a song or dance that is one item in a show or film ('musical number')",
+      "synonyms": [
+        "song",
+        "routine",
+        "piece"
+      ],
+      "de": "die Nummer, das Musikstück"
+    },
+    "scenes": {
+      "lemma": "scene",
+      "pos": "noun",
+      "definition": "a part of a film in which events happen in one place",
+      "synonyms": [
+        "sequence",
+        "episode",
+        "segment"
+      ],
+      "de": "die Szene"
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "written down so that it can be kept",
+      "synonyms": [
+        "documented",
+        "written down",
+        "noted"
+      ],
+      "de": "aufgezeichnet, festgehalten"
+    },
+    "separately": {
+      "lemma": "separately",
+      "pos": "adverb",
+      "definition": "apart; not together",
+      "synonyms": [
+        "apart",
+        "independently",
+        "individually"
+      ],
+      "de": "getrennt, separat"
+    },
+    "added": {
+      "lemma": "added",
+      "pos": "adjective",
+      "definition": "put in as an extra",
+      "synonyms": [
+        "additional",
+        "extra",
+        "supplementary"
+      ],
+      "de": "hinzugefügt, zusätzlich"
+    },
+    "filming": {
+      "lemma": "filming",
+      "pos": "noun",
+      "definition": "the process of recording a film with a camera",
+      "synonyms": [
+        "shooting",
+        "recording",
+        "photography"
+      ],
+      "de": "die Dreharbeiten, das Filmen"
+    },
+    "findings": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "discovery",
+        "result",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show or point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "limits": {
+      "lemma": "limit",
+      "pos": "noun",
+      "definition": "a point or amount beyond which something cannot go",
+      "synonyms": [
+        "restriction",
+        "constraint",
+        "boundary"
+      ],
+      "de": "die Grenze, die Beschränkung"
+    },
+    "camera": {
+      "lemma": "camera",
+      "pos": "noun",
+      "definition": "a device for taking photographs or making films",
+      "synonyms": [
+        "apparatus",
+        "lens"
+      ],
+      "de": "die Kamera"
+    },
+    "movement": {
+      "lemma": "movement",
+      "pos": "noun",
+      "definition": "a change of position or a motion of the body",
+      "synonyms": [
+        "motion",
+        "action",
+        "gesture"
+      ],
+      "de": "die Bewegung"
+    },
+    "stemmed": {
+      "lemma": "stem",
+      "pos": "verb",
+      "definition": "to come from or be caused by ('stem from')",
+      "synonyms": [
+        "arise",
+        "result",
+        "derive"
+      ],
+      "de": "herrühren, zurückgehen auf"
+    },
+    "need": {
+      "lemma": "need",
+      "pos": "noun",
+      "definition": "something that must be done or had",
+      "synonyms": [
+        "requirement",
+        "necessity",
+        "demand"
+      ],
+      "de": "die Notwendigkeit"
+    },
+    "record": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to put information down in writing or symbols so it can be kept",
+      "synonyms": [
+        "write down",
+        "note",
+        "document"
+      ],
+      "de": "aufzeichnen, festhalten"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "developed": {
+      "lemma": "develop",
+      "pos": "verb",
+      "definition": "to create something new over time",
+      "synonyms": [
+        "create",
+        "devise",
+        "invent"
+      ],
+      "de": "entwickeln"
+    },
+    "quieter": {
+      "lemma": "quiet",
+      "pos": "adjective",
+      "definition": "making little noise (quieter = making less noise)",
+      "synonyms": [
+        "less noisy",
+        "hushed",
+        "silent"
+      ],
+      "de": "leise (leiser)"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "competitors": {
+      "lemma": "competitor",
+      "pos": "noun",
+      "definition": "a company trying to do better than others in the same business",
+      "synonyms": [
+        "rival",
+        "competition",
+        "opponent"
+      ],
+      "de": "der Konkurrent"
+    },
+    "mistaken": {
+      "lemma": "mistaken",
+      "pos": "adjective",
+      "definition": "wrong in what one believes",
+      "synonyms": [
+        "wrong",
+        "incorrect",
+        "in error"
+      ],
+      "de": "im Irrtum, falsch"
+    },
+    "claiming": {
+      "lemma": "claim",
+      "pos": "verb",
+      "definition": "to say that something is true",
+      "synonyms": [
+        "assert",
+        "maintain",
+        "state"
+      ],
+      "de": "behaupten"
+    },
+    "restricted": {
+      "lemma": "restrict",
+      "pos": "verb",
+      "definition": "to limit something to a certain group or amount",
+      "synonyms": [
+        "limit",
+        "confine",
+        "reserve"
+      ],
+      "de": "beschränken, einschränken"
+    },
+    "audiences": {
+      "lemma": "audience",
+      "pos": "noun",
+      "definition": "the people watching or listening to a performance or film",
+      "synonyms": [
+        "viewers",
+        "spectators",
+        "public"
+      ],
+      "de": "das Publikum"
+    },
+    "preferred": {
+      "lemma": "prefer",
+      "pos": "verb",
+      "definition": "to like one thing more than another",
+      "synonyms": [
+        "favor",
+        "choose",
+        "like better"
+      ],
+      "de": "bevorzugen, vorziehen"
+    },
+    "dialogue": {
+      "lemma": "dialogue",
+      "pos": "noun",
+      "definition": "the words spoken by characters in a film or play",
+      "synonyms": [
+        "speech",
+        "conversation",
+        "lines"
+      ],
+      "de": "der Dialog"
+    },
+    "fluid": {
+      "lemma": "fluid",
+      "pos": "adjective",
+      "definition": "smooth and flowing",
+      "synonyms": [
+        "flowing",
+        "smooth",
+        "graceful"
+      ],
+      "de": "fließend"
+    },
+    "camerawork": {
+      "lemma": "camerawork",
+      "pos": "noun",
+      "definition": "the way a film is shot, including how the camera moves",
+      "synonyms": [
+        "cinematography",
+        "photography",
+        "filming"
+      ],
+      "de": "die Kameraführung"
+    }
+  }
+}

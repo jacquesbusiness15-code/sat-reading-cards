@@ -1,0 +1,1050 @@
+{
+  "id": "q-lactase-famines",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "blocks": [
+    {
+      "text": "Lactase persistence—the ability to digest the milk sugar lactose after childhood, conferred in many populations by a single genetic variant—is common in populations with long histories of dairying, and the usual explanation is that milk gave those able to digest it a steady nutritional edge. Geneticist Hanne Varga doubts that this edge was large, noting that early herders ate most of their dairy as cheese and yogurt, in which fermentation has already broken down much of the lactose. She argues instead that the trait spread in bursts: when harvests failed and infections swept through settlements, starving people would have turned to fresh milk, and for those who could not digest it, diarrhea that a healthy adult shrugs off could prove fatal."
+    }
+  ],
+  "question": "Which finding, if true, would most directly support Varga's argument?",
+  "choices": {
+    "A": "In one early farming cemetery, people buried during famine years were slightly more likely to carry the persistence variant than people buried in other years.",
+    "B": "Among living populations, lactase persistence is most common in groups whose ancestors kept dairy animals for the greatest number of generations.",
+    "C": "Lactose-intolerant adults who drink fresh milk typically experience bloating and diarrhea that, in healthy people, passes within a day or two.",
+    "D": "At a single prehistoric site, carriers of the variant made up a smaller share of those who died during a famine than of those who died in the decades before it."
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "Varga's argument is that the variant was favored mainly in crises: in famines and epidemics, people who could not digest fresh milk died from it, while in ordinary years (when most dairy was low-lactose cheese and yogurt) the inability cost little. If so, carriers should be underrepresented among those who died in a famine but not among those who died in ordinary years. D reports exactly that pattern, so it shows the variant protecting people specifically during a crisis.",
+  "why": {
+    "A": "Reversed direction. It links the variant to famine, which looks supportive on a quick read, but if carriers were more likely to die in famine years, the variant gave no protection in a crisis, which is the opposite of what Varga predicts.",
+    "B": "True but unresponsive. It restates the pattern the text opens with (the trait is common where dairying is old); both the usual explanation and Varga's account expect it, so it cannot favor hers.",
+    "C": "Half the mechanism, and the wrong half. It confirms that intolerance is mild in healthy people, which the text already grants (\"a healthy adult shrugs off\"), but says nothing about whether the variant actually spread during crises."
+  },
+  "glossary": {
+    "ability": {
+      "lemma": "ability",
+      "pos": "noun",
+      "definition": "the power or skill to do something",
+      "synonyms": [
+        "capacity",
+        "capability",
+        "skill"
+      ],
+      "de": "die Fähigkeit"
+    },
+    "sugar": {
+      "lemma": "sugar",
+      "pos": "noun",
+      "definition": "a sweet substance; here, the kind found in milk",
+      "synonyms": [
+        "sweetener",
+        "saccharide"
+      ],
+      "de": "der Zucker"
+    },
+    "conferred": {
+      "lemma": "confer",
+      "pos": "verb",
+      "definition": "to give a quality or honour to something",
+      "synonyms": [
+        "give",
+        "grant",
+        "bestow"
+      ],
+      "de": "verleihen"
+    },
+    "populations": {
+      "lemma": "population",
+      "pos": "noun",
+      "definition": "all the people of a particular type living in a place",
+      "synonyms": [
+        "community",
+        "inhabitants",
+        "group"
+      ],
+      "de": "die Bevölkerung"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "definition": "only one",
+      "synonyms": [
+        "one",
+        "sole",
+        "lone",
+        "individual"
+      ],
+      "de": "einzig, einzeln"
+    },
+    "genetic": {
+      "lemma": "genetic",
+      "pos": "adjective",
+      "definition": "relating to DNA, the material that carries inherited information",
+      "synonyms": [
+        "hereditary",
+        "DNA-based",
+        "genomic"
+      ],
+      "de": "genetisch"
+    },
+    "common": {
+      "lemma": "common",
+      "pos": "adjective",
+      "definition": "widely shared or used",
+      "synonyms": [
+        "widespread",
+        "usual",
+        "popular"
+      ],
+      "de": "verbreitet, üblich"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "for ages",
+        "for a long time",
+        "for years"
+      ],
+      "de": "seit Langem, lange"
+    },
+    "histories": {
+      "lemma": "history",
+      "pos": "noun",
+      "definition": "the past of a group or practice",
+      "synonyms": [
+        "pasts",
+        "backgrounds",
+        "records"
+      ],
+      "de": "die Geschichte, die Vergangenheit"
+    },
+    "usual": {
+      "lemma": "usual",
+      "pos": "adjective",
+      "definition": "normal; happening most often",
+      "synonyms": [
+        "normal",
+        "typical",
+        "ordinary"
+      ],
+      "de": "üblich, gewöhnlich"
+    },
+    "explanation": {
+      "lemma": "explanation",
+      "pos": "noun",
+      "definition": "a reason or account that makes something clear",
+      "synonyms": [
+        "account",
+        "reason",
+        "interpretation"
+      ],
+      "de": "die Erklärung"
+    },
+    "gave": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to provide someone with something",
+      "synonyms": [
+        "provided",
+        "offered",
+        "granted"
+      ],
+      "de": "geben, verschaffen"
+    },
+    "able": {
+      "lemma": "able",
+      "pos": "adjective",
+      "definition": "having the power to do something",
+      "synonyms": [
+        "capable",
+        "fit",
+        "equipped"
+      ],
+      "de": "fähig, in der Lage"
+    },
+    "steady": {
+      "lemma": "steady",
+      "pos": "adjective",
+      "definition": "continuing at the same rate",
+      "synonyms": [
+        "constant",
+        "continuous",
+        "regular"
+      ],
+      "de": "stetig, gleichmäßig"
+    },
+    "varga": {
+      "lemma": "Varga",
+      "pos": "proper noun",
+      "definition": "surname of Hanne Varga, a geneticist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Genetikerin"
+    },
+    "doubts": {
+      "lemma": "doubt",
+      "pos": "verb",
+      "definition": "to think that something is probably not true",
+      "synonyms": [
+        "questions",
+        "is skeptical",
+        "disbelieves"
+      ],
+      "de": "bezweifeln"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big in size or amount",
+      "synonyms": [
+        "big",
+        "great",
+        "considerable"
+      ],
+      "de": "groß"
+    },
+    "noting": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to mention or point out",
+      "synonyms": [
+        "mention",
+        "observe",
+        "point out"
+      ],
+      "de": "anmerken, darauf hinweisen"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "happening near the beginning of a period or development",
+      "synonyms": [
+        "first",
+        "initial",
+        "pioneering"
+      ],
+      "de": "früh"
+    },
+    "ate": {
+      "lemma": "eat",
+      "pos": "verb",
+      "definition": "to take food into the body",
+      "synonyms": [
+        "consumed",
+        "had",
+        "followed"
+      ],
+      "de": "essen"
+    },
+    "fermentation": {
+      "lemma": "fermentation",
+      "pos": "noun",
+      "definition": "a process in which bacteria or yeast break down sugars",
+      "synonyms": [
+        "souring",
+        "culturing",
+        "brewing"
+      ],
+      "de": "die Gärung, die Fermentation"
+    },
+    "broken": {
+      "lemma": "break",
+      "pos": "verb",
+      "definition": "'break down' = to split a substance into simpler parts",
+      "synonyms": [
+        "decomposed",
+        "split",
+        "digested"
+      ],
+      "de": "abbauen, zersetzen (break down)"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative; in place of that",
+      "synonyms": [
+        "rather",
+        "alternatively",
+        "in its place"
+      ],
+      "de": "stattdessen"
+    },
+    "trait": {
+      "lemma": "trait",
+      "pos": "noun",
+      "definition": "a feature or characteristic",
+      "synonyms": [
+        "feature",
+        "characteristic",
+        "attribute"
+      ],
+      "de": "das Merkmal"
+    },
+    "spread": {
+      "lemma": "spread",
+      "pos": "verb",
+      "definition": "to make something reach more people or places",
+      "synonyms": [
+        "disseminate",
+        "distribute",
+        "circulate"
+      ],
+      "de": "verbreiten"
+    },
+    "failed": {
+      "lemma": "fail",
+      "pos": "verb",
+      "definition": "to produce too little or nothing at all (of a crop)",
+      "synonyms": [
+        "fell short",
+        "collapsed",
+        "miscarried"
+      ],
+      "de": "ausfallen, missraten"
+    },
+    "swept": {
+      "lemma": "sweep",
+      "pos": "verb",
+      "definition": "to move quickly and with force across an area",
+      "synonyms": [
+        "raced",
+        "spread",
+        "rushed"
+      ],
+      "de": "fegen, sich ausbreiten"
+    },
+    "settlements": {
+      "lemma": "settlement",
+      "pos": "noun",
+      "definition": "a place where people have come to live and build homes",
+      "synonyms": [
+        "colony",
+        "community",
+        "outpost"
+      ],
+      "de": "die Siedlung"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "definition": "persons; human beings",
+      "synonyms": [
+        "persons",
+        "inhabitants",
+        "population"
+      ],
+      "de": "die Menschen, die Leute"
+    },
+    "turned": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "'turn to' = to start relying on something",
+      "synonyms": [
+        "resorted",
+        "fallen back",
+        "relied"
+      ],
+      "de": "zurückgreifen auf (turn to)"
+    },
+    "fresh": {
+      "lemma": "fresh",
+      "pos": "adjective",
+      "definition": "new and not yet changed by age",
+      "synonyms": [
+        "new",
+        "unspoiled",
+        "pristine"
+      ],
+      "de": "frisch"
+    },
+    "healthy": {
+      "lemma": "healthy",
+      "pos": "adjective",
+      "definition": "in good condition; not damaged",
+      "synonyms": [
+        "thriving",
+        "flourishing",
+        "intact"
+      ],
+      "de": "gesund, intakt"
+    },
+    "adult": {
+      "lemma": "adult",
+      "pos": "noun",
+      "definition": "a fully grown person",
+      "synonyms": [
+        "grown-up",
+        "grown person"
+      ],
+      "de": "der/die Erwachsene"
+    },
+    "prove": {
+      "lemma": "prove",
+      "pos": "verb",
+      "definition": "to turn out to be",
+      "synonyms": [
+        "turn out",
+        "become",
+        "end up"
+      ],
+      "de": "sich erweisen als"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "discovery",
+        "result",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "definition": "in accordance with fact; correct",
+      "synonyms": [
+        "accurate",
+        "correct",
+        "factual"
+      ],
+      "de": "wahr, zutreffend"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "in a clear, immediate way, without anything in between",
+      "synonyms": [
+        "straightforwardly",
+        "immediately",
+        "plainly"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to provide evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim and the reasons given for believing it",
+      "synonyms": [
+        "case",
+        "claim",
+        "reasoning",
+        "thesis"
+      ],
+      "de": "das Argument, die These"
+    },
+    "farming": {
+      "lemma": "farming",
+      "pos": "noun",
+      "definition": "growing crops and raising animals",
+      "synonyms": [
+        "agriculture",
+        "husbandry",
+        "cultivation"
+      ],
+      "de": "die Landwirtschaft"
+    },
+    "buried": {
+      "lemma": "bury",
+      "pos": "verb",
+      "definition": "to put a dead body in the ground",
+      "synonyms": [
+        "inter",
+        "entomb",
+        "lay to rest"
+      ],
+      "de": "begraben, bestatten"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "slightly": {
+      "lemma": "slightly",
+      "pos": "adverb",
+      "definition": "a little",
+      "synonyms": [
+        "a little",
+        "somewhat",
+        "marginally"
+      ],
+      "de": "leicht, etwas"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adjective",
+      "definition": "probable; 'more likely to' = having a greater chance to",
+      "synonyms": [
+        "probable",
+        "apt",
+        "liable"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "carry": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to have a particular gene and be able to pass it on",
+      "synonyms": [
+        "have",
+        "bear",
+        "possess"
+      ],
+      "de": "tragen (ein Gen)"
+    },
+    "living": {
+      "lemma": "living",
+      "pos": "adjective",
+      "definition": "alive now",
+      "synonyms": [
+        "present-day",
+        "existing",
+        "surviving"
+      ],
+      "de": "lebend, heutig"
+    },
+    "groups": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of things considered together",
+      "synonyms": [
+        "set",
+        "cluster",
+        "batch"
+      ],
+      "de": "die Gruppe"
+    },
+    "ancestors": {
+      "lemma": "ancestor",
+      "pos": "noun",
+      "definition": "a family member from long ago, such as a grandparent",
+      "synonyms": [
+        "forebear",
+        "forefather",
+        "predecessor"
+      ],
+      "de": "der Vorfahr"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to own and look after animals",
+      "synonyms": [
+        "raised",
+        "tended",
+        "bred"
+      ],
+      "de": "halten (Tiere)"
+    },
+    "animals": {
+      "lemma": "animal",
+      "pos": "noun",
+      "definition": "a living creature that is not a plant or person",
+      "synonyms": [
+        "creatures",
+        "beasts",
+        "fauna"
+      ],
+      "de": "das Tier"
+    },
+    "greatest": {
+      "lemma": "great",
+      "pos": "adjective",
+      "definition": "largest in amount or importance",
+      "synonyms": [
+        "largest",
+        "biggest",
+        "utmost"
+      ],
+      "de": "größte"
+    },
+    "number": {
+      "lemma": "number",
+      "pos": "noun",
+      "definition": "an amount or total counted",
+      "synonyms": [
+        "count",
+        "quantity",
+        "total"
+      ],
+      "de": "die Anzahl, die Zahl"
+    },
+    "generations": {
+      "lemma": "generation",
+      "pos": "noun",
+      "definition": "all the people born around the same time; one step in a family line",
+      "synonyms": [
+        "age group",
+        "cohort",
+        "lineage step"
+      ],
+      "de": "die Generation"
+    },
+    "adults": {
+      "lemma": "adult",
+      "pos": "noun",
+      "definition": "a fully grown person",
+      "synonyms": [
+        "grown-up",
+        "mature person"
+      ],
+      "de": "der/die Erwachsene"
+    },
+    "drink": {
+      "lemma": "drink",
+      "pos": "verb",
+      "definition": "to take liquid into the mouth and swallow it",
+      "synonyms": [
+        "sip",
+        "consume",
+        "imbibe"
+      ],
+      "de": "trinken"
+    },
+    "typically": {
+      "lemma": "typically",
+      "pos": "adverb",
+      "definition": "usually; in most cases",
+      "synonyms": [
+        "usually",
+        "normally",
+        "generally"
+      ],
+      "de": "typischerweise, üblicherweise"
+    },
+    "experience": {
+      "lemma": "experience",
+      "pos": "verb",
+      "definition": "to feel or perceive something in a certain way",
+      "synonyms": [
+        "perceive",
+        "feel",
+        "sense"
+      ],
+      "de": "erleben, empfinden"
+    },
+    "passes": {
+      "lemma": "pass",
+      "pos": "verb",
+      "definition": "to come to an end; go away",
+      "synonyms": [
+        "ends",
+        "fades",
+        "subsides"
+      ],
+      "de": "vorübergehen, abklingen"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period of twenty-four hours",
+      "synonyms": [
+        "twenty-four hours",
+        "date"
+      ],
+      "de": "der Tag"
+    },
+    "site": {
+      "lemma": "site",
+      "pos": "noun",
+      "definition": "a place where something was or where archaeologists dig",
+      "synonyms": [
+        "location",
+        "place",
+        "spot"
+      ],
+      "de": "die Fundstätte, der Fundort"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "'make up' = to form or amount to",
+      "synonyms": [
+        "formed",
+        "constituted",
+        "composed"
+      ],
+      "de": "ausmachen, bilden (make up)"
+    },
+    "smaller": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "less in size or amount",
+      "synonyms": [
+        "lesser",
+        "little",
+        "minor"
+      ],
+      "de": "klein (kleiner)"
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "noun",
+      "definition": "a part of something that is divided among several people",
+      "synonyms": [
+        "portion",
+        "part",
+        "cut"
+      ],
+      "de": "der Anteil"
+    },
+    "died": {
+      "lemma": "die",
+      "pos": "verb",
+      "definition": "to stop living",
+      "synonyms": [
+        "passed away",
+        "perished"
+      ],
+      "de": "sterben"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "generation"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "lactase": {
+      "lemma": "lactase",
+      "pos": "noun",
+      "definition": "the enzyme in the body that breaks down the sugar in milk",
+      "synonyms": [
+        "milk enzyme",
+        "lactose-digesting enzyme"
+      ],
+      "de": "die Laktase"
+    },
+    "persistence": {
+      "lemma": "persistence",
+      "pos": "noun",
+      "definition": "the continuing of something beyond the usual time; here, keeping the ability to digest milk into adulthood",
+      "synonyms": [
+        "continuation",
+        "survival",
+        "endurance"
+      ],
+      "de": "die Persistenz, das Fortbestehen"
+    },
+    "digest": {
+      "lemma": "digest",
+      "pos": "verb",
+      "definition": "to break down food in the body so it can be used",
+      "synonyms": [
+        "break down",
+        "absorb",
+        "process"
+      ],
+      "de": "verdauen"
+    },
+    "milk": {
+      "lemma": "milk",
+      "pos": "noun",
+      "definition": "the white liquid produced by female mammals to feed their young",
+      "synonyms": [
+        "dairy milk",
+        "cow's milk"
+      ],
+      "de": "die Milch"
+    },
+    "lactose": {
+      "lemma": "lactose",
+      "pos": "noun",
+      "definition": "the natural sugar found in milk",
+      "synonyms": [
+        "milk sugar"
+      ],
+      "de": "die Laktose, der Milchzucker"
+    },
+    "childhood": {
+      "lemma": "childhood",
+      "pos": "noun",
+      "definition": "the time when a person is a child",
+      "synonyms": [
+        "youth",
+        "early years",
+        "infancy"
+      ],
+      "de": "die Kindheit"
+    },
+    "variant": {
+      "lemma": "variant",
+      "pos": "noun",
+      "definition": "a slightly different form of a gene",
+      "synonyms": [
+        "version",
+        "form",
+        "mutation"
+      ],
+      "de": "die Variante, die Genvariante"
+    },
+    "dairying": {
+      "lemma": "dairying",
+      "pos": "noun",
+      "definition": "keeping cows, goats or other animals for their milk",
+      "synonyms": [
+        "dairy farming",
+        "milk production",
+        "herding"
+      ],
+      "de": "die Milchwirtschaft"
+    },
+    "nutritional": {
+      "lemma": "nutritional",
+      "pos": "adjective",
+      "definition": "relating to the food the body needs",
+      "synonyms": [
+        "dietary",
+        "nourishing",
+        "alimentary"
+      ],
+      "de": "ernährungsbezogen, Ernährungs-"
+    },
+    "edge": {
+      "lemma": "edge",
+      "pos": "noun",
+      "definition": "an advantage over others",
+      "synonyms": [
+        "advantage",
+        "benefit",
+        "head start"
+      ],
+      "de": "der Vorteil, der Vorsprung"
+    },
+    "geneticist": {
+      "lemma": "geneticist",
+      "pos": "noun",
+      "definition": "a scientist who studies genes and heredity",
+      "synonyms": [
+        "gene scientist",
+        "biologist"
+      ],
+      "de": "der Genetiker, die Genetikerin"
+    },
+    "hanne": {
+      "lemma": "Hanne",
+      "pos": "proper noun",
+      "definition": "first name of Hanne Varga, a geneticist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Genetikerin"
+    },
+    "herders": {
+      "lemma": "herder",
+      "pos": "noun",
+      "definition": "a person who looks after a group of farm animals",
+      "synonyms": [
+        "herdsmen",
+        "pastoralists",
+        "shepherds"
+      ],
+      "de": "der Hirte, die Viehhalter"
+    },
+    "dairy": {
+      "lemma": "dairy",
+      "pos": "noun",
+      "definition": "milk and foods made from milk",
+      "synonyms": [
+        "milk products",
+        "dairy foods"
+      ],
+      "de": "die Milchprodukte"
+    },
+    "cheese": {
+      "lemma": "cheese",
+      "pos": "noun",
+      "definition": "a solid food made from milk",
+      "synonyms": [
+        "curd"
+      ],
+      "de": "der Käse"
+    },
+    "yogurt": {
+      "lemma": "yogurt",
+      "pos": "noun",
+      "definition": "a thick, slightly sour food made by letting bacteria act on milk",
+      "synonyms": [
+        "yoghurt",
+        "curd",
+        "soured milk"
+      ],
+      "de": "der Joghurt"
+    },
+    "bursts": {
+      "lemma": "burst",
+      "pos": "noun",
+      "definition": "a short period of sudden, intense activity",
+      "synonyms": [
+        "spurts",
+        "surges",
+        "flare-ups"
+      ],
+      "de": "der Schub, der Ausbruch"
+    },
+    "harvests": {
+      "lemma": "harvest",
+      "pos": "noun",
+      "definition": "the crops gathered in a season",
+      "synonyms": [
+        "crops",
+        "yields",
+        "reapings"
+      ],
+      "de": "die Ernte"
+    },
+    "infections": {
+      "lemma": "infection",
+      "pos": "noun",
+      "definition": "a disease caused by germs spreading in the body",
+      "synonyms": [
+        "diseases",
+        "illnesses",
+        "contagions"
+      ],
+      "de": "die Infektion"
+    },
+    "starving": {
+      "lemma": "starve",
+      "pos": "verb",
+      "definition": "to suffer or die from lack of food",
+      "synonyms": [
+        "famished",
+        "hungry",
+        "underfed"
+      ],
+      "de": "hungern, verhungern"
+    },
+    "diarrhea": {
+      "lemma": "diarrhea",
+      "pos": "noun",
+      "definition": "an illness in which waste leaves the body often and as liquid",
+      "synonyms": [
+        "loose bowels",
+        "dysentery",
+        "the runs"
+      ],
+      "de": "der Durchfall"
+    },
+    "shrugs": {
+      "lemma": "shrug",
+      "pos": "verb",
+      "definition": "'shrug off' = to treat as unimportant or recover from easily",
+      "synonyms": [
+        "dismisses",
+        "brushes off",
+        "shakes off"
+      ],
+      "de": "wegstecken, abtun (shrug off)"
+    },
+    "fatal": {
+      "lemma": "fatal",
+      "pos": "adjective",
+      "definition": "causing death",
+      "synonyms": [
+        "deadly",
+        "lethal",
+        "mortal"
+      ],
+      "de": "tödlich"
+    },
+    "cemetery": {
+      "lemma": "cemetery",
+      "pos": "noun",
+      "definition": "a place where dead people are buried",
+      "synonyms": [
+        "graveyard",
+        "burial ground",
+        "necropolis"
+      ],
+      "de": "der Friedhof"
+    },
+    "famine": {
+      "lemma": "famine",
+      "pos": "noun",
+      "definition": "a time when there is far too little food and many people starve; here also used before another noun",
+      "synonyms": [
+        "starvation",
+        "hunger",
+        "dearth"
+      ],
+      "de": "die Hungersnot; Hunger-"
+    },
+    "lactose-intolerant": {
+      "lemma": "lactose-intolerant",
+      "pos": "adjective",
+      "definition": "unable to digest the sugar in milk properly",
+      "synonyms": [
+        "milk-intolerant",
+        "lactase-deficient"
+      ],
+      "de": "laktoseintolerant"
+    },
+    "bloating": {
+      "lemma": "bloating",
+      "pos": "noun",
+      "definition": "an uncomfortable swollen feeling in the stomach",
+      "synonyms": [
+        "swelling",
+        "distension",
+        "gas"
+      ],
+      "de": "die Blähungen, der Blähbauch"
+    },
+    "prehistoric": {
+      "lemma": "prehistoric",
+      "pos": "adjective",
+      "definition": "from the time before written records",
+      "synonyms": [
+        "ancient",
+        "primeval",
+        "early"
+      ],
+      "de": "prähistorisch, vorgeschichtlich"
+    },
+    "carriers": {
+      "lemma": "carrier",
+      "pos": "noun",
+      "definition": "a person who has a particular gene",
+      "synonyms": [
+        "bearers",
+        "holders",
+        "possessors"
+      ],
+      "de": "der Träger, die Trägerin"
+    }
+  }
+}

@@ -1,0 +1,950 @@
+{
+  "id": "q-tillage-depth",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "blocks": [
+    {
+      "label": "Text 1",
+      "text": "Because plowing breaks up soil and exposes buried organic matter to air, where microbes convert it to carbon dioxide, many agronomists promote no-till farming, in which seeds are drilled directly into the previous crop's residue, as a way to store carbon in farmland. Soil scientist Ruth Okafor compared paired fields and found that the top 30 centimeters of no-till fields held substantially more carbon than the same layer of neighboring plowed fields. She concludes that switching to no-till increases the carbon that farmland stores."
+    },
+    {
+      "label": "Text 2",
+      "text": "Most comparisons of tillage systems sample only the upper layers of soil, notes soil scientist Pavel Dvorak. When his team sampled paired fields to a depth of one meter, no-till fields did hold more carbon near the surface, but they often held less in deeper layers, where plowing buries crop residue. Summed over the full meter, the difference between the two systems was frequently small."
+    }
+  ],
+  "question": "Based on the texts, how would Dvorak (Text 2) most likely respond to Okafor's conclusion in Text 1?",
+  "choices": {
+    "A": "He would suggest that her conclusion may rest on measurements that leave out changes in carbon stored deeper in the soil.",
+    "B": "He would argue that plowing is preferable to no-till farming because it buries crop residue where it can be preserved.",
+    "C": "He would agree with her conclusion, noting that his own samples also showed more carbon near the surface of no-till fields.",
+    "D": "He would dispute her finding that the top 30 centimeters of no-till fields held more carbon than those of plowed fields."
+  },
+  "answer": "A",
+  "explanation": "Okafor measured only the top 30 centimeters. Dvorak says most studies \"sample only the upper layers\" and that, measured to one meter, no-till's surface gain is often offset by less carbon deeper down. He would therefore say her conclusion may rest on measurements that miss the deeper layers.",
+  "why": {
+    "B": "Overstates. Dvorak says the total difference was \"frequently small,\" not that plowed fields store more. He never recommends plowing.",
+    "C": "Half right. He does find more carbon near the surface, but he uses that to question whether total storage really rises, so he would not simply agree.",
+    "D": "Attacks the wrong target. Dvorak's own data agree that no-till fields hold more carbon near the surface. He questions what the finding shows, not the finding itself."
+  },
+  "glossary": {
+    "plowing": {
+      "lemma": "plowing",
+      "pos": "noun",
+      "definition": "turning over soil with a plow before planting",
+      "synonyms": [
+        "tilling",
+        "tillage",
+        "cultivation"
+      ],
+      "de": "das Pflügen"
+    },
+    "breaks": {
+      "lemma": "break",
+      "pos": "verb",
+      "definition": "to separate into pieces (break up)",
+      "synonyms": [
+        "crumbles",
+        "loosens",
+        "breaks apart"
+      ],
+      "de": "zerbricht, lockert auf"
+    },
+    "soil": {
+      "lemma": "soil",
+      "pos": "noun",
+      "definition": "the top layer of earth in which plants grow",
+      "synonyms": [
+        "earth",
+        "ground",
+        "dirt"
+      ],
+      "de": "der Boden"
+    },
+    "exposes": {
+      "lemma": "expose",
+      "pos": "verb",
+      "definition": "to uncover something so that it is no longer protected",
+      "synonyms": [
+        "uncovers",
+        "reveals",
+        "lays bare"
+      ],
+      "de": "legt frei"
+    },
+    "buried": {
+      "lemma": "buried",
+      "pos": "adjective",
+      "definition": "hidden under the ground",
+      "synonyms": [
+        "underground",
+        "covered",
+        "sunken"
+      ],
+      "de": "vergraben"
+    },
+    "organic": {
+      "lemma": "organic",
+      "pos": "adjective",
+      "definition": "coming from living things such as plants and animals",
+      "synonyms": [
+        "living",
+        "biological",
+        "natural"
+      ],
+      "de": "organisch"
+    },
+    "matter": {
+      "lemma": "matter",
+      "pos": "noun",
+      "definition": "material; organic matter is material from dead plants and animals",
+      "synonyms": [
+        "material",
+        "substance",
+        "stuff"
+      ],
+      "de": "das Material, die Substanz"
+    },
+    "air": {
+      "lemma": "air",
+      "pos": "noun",
+      "definition": "the mixture of gases around the earth",
+      "synonyms": [
+        "atmosphere",
+        "oxygen"
+      ],
+      "de": "die Luft"
+    },
+    "microbes": {
+      "lemma": "microbe",
+      "pos": "noun",
+      "definition": "a living thing too small to see without a microscope",
+      "synonyms": [
+        "microorganism",
+        "bacterium",
+        "germ"
+      ],
+      "de": "die Mikrobe"
+    },
+    "convert": {
+      "lemma": "convert",
+      "pos": "verb",
+      "definition": "to change something into a different form",
+      "synonyms": [
+        "transform",
+        "turn",
+        "change"
+      ],
+      "de": "umwandeln"
+    },
+    "carbon": {
+      "lemma": "carbon",
+      "pos": "noun",
+      "definition": "a chemical element found in all living things and stored in soil",
+      "synonyms": [
+        "C",
+        "organic carbon"
+      ],
+      "de": "der Kohlenstoff"
+    },
+    "dioxide": {
+      "lemma": "dioxide",
+      "pos": "noun",
+      "definition": "a compound with two oxygen atoms (carbon dioxide = a gas released when organic matter breaks down)",
+      "synonyms": [
+        "CO2"
+      ],
+      "de": "das Dioxid (Kohlendioxid)"
+    },
+    "agronomists": {
+      "lemma": "agronomist",
+      "pos": "noun",
+      "definition": "a scientist who studies soil and how to grow crops",
+      "synonyms": [
+        "crop scientist",
+        "agricultural scientist"
+      ],
+      "de": "der Agronom, die Agronomin"
+    },
+    "promote": {
+      "lemma": "promote",
+      "pos": "verb",
+      "definition": "to recommend something and encourage its use",
+      "synonyms": [
+        "advocate",
+        "champion",
+        "encourage"
+      ],
+      "de": "fördern, propagieren"
+    },
+    "no-till": {
+      "lemma": "no-till",
+      "pos": "adjective",
+      "definition": "farmed without plowing the soil before planting",
+      "synonyms": [
+        "untilled",
+        "zero-tillage",
+        "unplowed"
+      ],
+      "de": "pfluglos, Direktsaat-"
+    },
+    "farming": {
+      "lemma": "farming",
+      "pos": "noun",
+      "definition": "the work of growing crops or raising animals",
+      "synonyms": [
+        "agriculture",
+        "cultivation",
+        "husbandry"
+      ],
+      "de": "die Landwirtschaft"
+    },
+    "seeds": {
+      "lemma": "seed",
+      "pos": "noun",
+      "definition": "the small part of a plant from which a new plant grows",
+      "synonyms": [
+        "grains",
+        "kernels"
+      ],
+      "de": "der Samen, das Saatgut"
+    },
+    "drilled": {
+      "lemma": "drill",
+      "pos": "verb",
+      "definition": "to plant seeds in rows with a machine that makes small holes",
+      "synonyms": [
+        "sown",
+        "planted",
+        "inserted"
+      ],
+      "de": "(mit der Sämaschine) gesät"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "straight to a place, without anything in between",
+      "synonyms": [
+        "straight",
+        "immediately",
+        "right"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "previous": {
+      "lemma": "previous",
+      "pos": "adjective",
+      "definition": "coming before in time",
+      "synonyms": [
+        "earlier",
+        "prior",
+        "preceding"
+      ],
+      "de": "vorherig"
+    },
+    "crop": {
+      "lemma": "crop",
+      "pos": "noun",
+      "definition": "a plant grown in large amounts on a farm",
+      "synonyms": [
+        "harvest",
+        "planting"
+      ],
+      "de": "die Feldfrucht, die Kultur"
+    },
+    "residue": {
+      "lemma": "residue",
+      "pos": "noun",
+      "definition": "what is left over; here, stalks and leaves left after a harvest",
+      "synonyms": [
+        "remains",
+        "leftovers",
+        "stubble"
+      ],
+      "de": "die Rückstände, die Ernterückstände"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "a method of doing something",
+      "synonyms": [
+        "method",
+        "means",
+        "approach"
+      ],
+      "de": "der Weg, die Methode"
+    },
+    "store": {
+      "lemma": "store",
+      "pos": "verb",
+      "definition": "to hold and keep something",
+      "synonyms": [
+        "hold",
+        "keep",
+        "retain"
+      ],
+      "de": "speichern"
+    },
+    "farmland": {
+      "lemma": "farmland",
+      "pos": "noun",
+      "definition": "land used for farming",
+      "synonyms": [
+        "agricultural land",
+        "fields",
+        "cropland"
+      ],
+      "de": "das Ackerland"
+    },
+    "scientist": {
+      "lemma": "scientist",
+      "pos": "noun",
+      "definition": "a person who studies the natural world in a careful, organized way",
+      "synonyms": [
+        "researcher",
+        "expert"
+      ],
+      "de": "der Wissenschaftler, die Wissenschaftlerin"
+    },
+    "ruth": {
+      "lemma": "Ruth",
+      "pos": "proper noun",
+      "definition": "first name of Ruth Okafor, a soil scientist in Text 1",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Bodenkundlerin"
+    },
+    "okafor": {
+      "lemma": "Okafor",
+      "pos": "proper noun",
+      "definition": "surname of Ruth Okafor, a soil scientist in Text 1",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Bodenkundlerin"
+    },
+    "compared": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to examine things to see how they are alike or different",
+      "synonyms": [
+        "contrasted",
+        "weighed",
+        "matched"
+      ],
+      "de": "verglichen"
+    },
+    "paired": {
+      "lemma": "paired",
+      "pos": "adjective",
+      "definition": "arranged in matching sets of two",
+      "synonyms": [
+        "matched",
+        "coupled",
+        "twinned"
+      ],
+      "de": "paarweise, gepaart"
+    },
+    "fields": {
+      "lemma": "field",
+      "pos": "noun",
+      "definition": "an area of land used for growing crops",
+      "synonyms": [
+        "plots",
+        "farmland",
+        "acreage"
+      ],
+      "de": "das Feld"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover through research",
+      "synonyms": [
+        "discovered",
+        "determined",
+        "established"
+      ],
+      "de": "herausgefunden, festgestellt"
+    },
+    "top": {
+      "lemma": "top",
+      "pos": "adjective",
+      "definition": "highest; uppermost",
+      "synonyms": [
+        "upper",
+        "uppermost",
+        "highest"
+      ],
+      "de": "oberste"
+    },
+    "centimeters": {
+      "lemma": "centimeter",
+      "pos": "noun",
+      "definition": "a unit of length; one hundredth of a meter",
+      "synonyms": [
+        "cm"
+      ],
+      "de": "der Zentimeter"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to contain or keep",
+      "synonyms": [
+        "contained",
+        "stored",
+        "kept"
+      ],
+      "de": "enthielt, speicherte"
+    },
+    "substantially": {
+      "lemma": "substantially",
+      "pos": "adverb",
+      "definition": "by a large amount",
+      "synonyms": [
+        "considerably",
+        "significantly",
+        "greatly"
+      ],
+      "de": "erheblich, wesentlich"
+    },
+    "layer": {
+      "lemma": "layer",
+      "pos": "noun",
+      "definition": "a level of material lying over or under another",
+      "synonyms": [
+        "stratum",
+        "level",
+        "band"
+      ],
+      "de": "die Schicht"
+    },
+    "neighboring": {
+      "lemma": "neighboring",
+      "pos": "adjective",
+      "definition": "next to or near",
+      "synonyms": [
+        "adjacent",
+        "nearby",
+        "bordering"
+      ],
+      "de": "benachbart"
+    },
+    "plowed": {
+      "lemma": "plowed",
+      "pos": "adjective",
+      "definition": "turned over with a plow before planting",
+      "synonyms": [
+        "tilled",
+        "cultivated",
+        "turned"
+      ],
+      "de": "gepflügt"
+    },
+    "concludes": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "to decide something is true after considering evidence",
+      "synonyms": [
+        "infers",
+        "determines",
+        "decides"
+      ],
+      "de": "folgert, schließt"
+    },
+    "switching": {
+      "lemma": "switch",
+      "pos": "verb",
+      "definition": "to change from one thing to another",
+      "synonyms": [
+        "changing",
+        "converting",
+        "moving"
+      ],
+      "de": "umstellen, wechseln"
+    },
+    "increases": {
+      "lemma": "increase",
+      "pos": "verb",
+      "definition": "to make larger in amount",
+      "synonyms": [
+        "raises",
+        "boosts",
+        "enlarges"
+      ],
+      "de": "erhöht"
+    },
+    "stores": {
+      "lemma": "store",
+      "pos": "verb",
+      "definition": "to hold and keep something",
+      "synonyms": [
+        "holds",
+        "keeps",
+        "retains"
+      ],
+      "de": "speichert"
+    },
+    "comparisons": {
+      "lemma": "comparison",
+      "pos": "noun",
+      "definition": "a study of how things are alike or different",
+      "synonyms": [
+        "contrasts",
+        "studies",
+        "evaluations"
+      ],
+      "de": "der Vergleich"
+    },
+    "tillage": {
+      "lemma": "tillage",
+      "pos": "noun",
+      "definition": "preparing soil for planting by plowing or digging",
+      "synonyms": [
+        "plowing",
+        "cultivation",
+        "tilling"
+      ],
+      "de": "die Bodenbearbeitung"
+    },
+    "systems": {
+      "lemma": "system",
+      "pos": "noun",
+      "definition": "a particular method or way of doing something",
+      "synonyms": [
+        "methods",
+        "approaches",
+        "regimes"
+      ],
+      "de": "das System, das Verfahren"
+    },
+    "sample": {
+      "lemma": "sample",
+      "pos": "verb",
+      "definition": "to take small amounts of something to test them",
+      "synonyms": [
+        "test",
+        "take samples of",
+        "measure"
+      ],
+      "de": "beproben, Proben nehmen"
+    },
+    "upper": {
+      "lemma": "upper",
+      "pos": "adjective",
+      "definition": "higher in position",
+      "synonyms": [
+        "top",
+        "higher",
+        "uppermost"
+      ],
+      "de": "obere"
+    },
+    "layers": {
+      "lemma": "layer",
+      "pos": "noun",
+      "definition": "a level of material lying over or under another",
+      "synonyms": [
+        "strata",
+        "levels",
+        "bands"
+      ],
+      "de": "die Schicht"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to point out or mention",
+      "synonyms": [
+        "observes",
+        "remarks",
+        "points out"
+      ],
+      "de": "bemerkt, stellt fest"
+    },
+    "pavel": {
+      "lemma": "Pavel",
+      "pos": "proper noun",
+      "definition": "first name of Pavel Dvorak, a soil scientist in Text 2",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Bodenkundlers"
+    },
+    "dvorak": {
+      "lemma": "Dvorak",
+      "pos": "proper noun",
+      "definition": "surname of Pavel Dvorak, a soil scientist in Text 2",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Bodenkundlers"
+    },
+    "team": {
+      "lemma": "team",
+      "pos": "noun",
+      "definition": "a group of people working together",
+      "synonyms": [
+        "group",
+        "crew",
+        "colleagues"
+      ],
+      "de": "das Team"
+    },
+    "sampled": {
+      "lemma": "sample",
+      "pos": "verb",
+      "definition": "to take small amounts of something to test them",
+      "synonyms": [
+        "tested",
+        "measured",
+        "took samples of"
+      ],
+      "de": "beprobt"
+    },
+    "depth": {
+      "lemma": "depth",
+      "pos": "noun",
+      "definition": "the distance down from the surface",
+      "synonyms": [
+        "deepness",
+        "extent",
+        "reach"
+      ],
+      "de": "die Tiefe"
+    },
+    "meter": {
+      "lemma": "meter",
+      "pos": "noun",
+      "definition": "a unit of length equal to 100 centimeters",
+      "synonyms": [
+        "m",
+        "metre"
+      ],
+      "de": "der Meter"
+    },
+    "hold": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to contain or keep",
+      "synonyms": [
+        "contain",
+        "store",
+        "keep"
+      ],
+      "de": "enthalten, speichern"
+    },
+    "surface": {
+      "lemma": "surface",
+      "pos": "noun",
+      "definition": "the top layer of something",
+      "synonyms": [
+        "top",
+        "exterior",
+        "upper layer"
+      ],
+      "de": "die Oberfläche"
+    },
+    "deeper": {
+      "lemma": "deep",
+      "pos": "adjective",
+      "definition": "farther down from the surface",
+      "synonyms": [
+        "lower",
+        "further down",
+        "subsurface"
+      ],
+      "de": "tiefer"
+    },
+    "buries": {
+      "lemma": "bury",
+      "pos": "verb",
+      "definition": "to put something under the ground",
+      "synonyms": [
+        "covers",
+        "sinks",
+        "submerges"
+      ],
+      "de": "vergräbt"
+    },
+    "summed": {
+      "lemma": "sum",
+      "pos": "verb",
+      "definition": "to add together (sum over = add up across)",
+      "synonyms": [
+        "added",
+        "totaled",
+        "tallied"
+      ],
+      "de": "aufsummiert, zusammengerechnet"
+    },
+    "full": {
+      "lemma": "full",
+      "pos": "adjective",
+      "definition": "whole; complete",
+      "synonyms": [
+        "whole",
+        "entire",
+        "complete"
+      ],
+      "de": "ganz, voll"
+    },
+    "difference": {
+      "lemma": "difference",
+      "pos": "noun",
+      "definition": "the amount by which two things are not the same",
+      "synonyms": [
+        "gap",
+        "disparity",
+        "margin"
+      ],
+      "de": "der Unterschied"
+    },
+    "frequently": {
+      "lemma": "frequently",
+      "pos": "adverb",
+      "definition": "often",
+      "synonyms": [
+        "often",
+        "commonly",
+        "regularly"
+      ],
+      "de": "häufig"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in amount",
+      "synonyms": [
+        "slight",
+        "minor",
+        "modest"
+      ],
+      "de": "gering, klein"
+    },
+    "based": {
+      "lemma": "base",
+      "pos": "verb",
+      "definition": "to use as the source for a judgment (based on)",
+      "synonyms": [
+        "ground",
+        "found",
+        "rest"
+      ],
+      "de": "basieren (auf)"
+    },
+    "texts": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passages",
+        "writings",
+        "excerpts"
+      ],
+      "de": "der Text"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "respond": {
+      "lemma": "respond",
+      "pos": "verb",
+      "definition": "to answer or react to something",
+      "synonyms": [
+        "reply",
+        "react",
+        "answer"
+      ],
+      "de": "reagieren, antworten"
+    },
+    "conclusion": {
+      "lemma": "conclusion",
+      "pos": "noun",
+      "definition": "a judgment reached after considering evidence",
+      "synonyms": [
+        "inference",
+        "finding",
+        "judgment"
+      ],
+      "de": "die Schlussfolgerung"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to put forward an idea for consideration",
+      "synonyms": [
+        "propose",
+        "imply",
+        "indicate"
+      ],
+      "de": "nahelegen, andeuten"
+    },
+    "rest": {
+      "lemma": "rest",
+      "pos": "verb",
+      "definition": "to depend on or be based on (rest on)",
+      "synonyms": [
+        "depend",
+        "rely",
+        "be based"
+      ],
+      "de": "beruhen, basieren"
+    },
+    "measurements": {
+      "lemma": "measurement",
+      "pos": "noun",
+      "definition": "a number found by measuring something",
+      "synonyms": [
+        "readings",
+        "figures",
+        "data"
+      ],
+      "de": "die Messung"
+    },
+    "leave": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to not include (leave out)",
+      "synonyms": [
+        "omit",
+        "exclude",
+        "skip"
+      ],
+      "de": "auslassen, weglassen"
+    },
+    "changes": {
+      "lemma": "change",
+      "pos": "noun",
+      "definition": "a difference from an earlier state",
+      "synonyms": [
+        "shifts",
+        "alterations",
+        "variations"
+      ],
+      "de": "die Veränderung"
+    },
+    "stored": {
+      "lemma": "store",
+      "pos": "verb",
+      "definition": "to hold and keep something",
+      "synonyms": [
+        "held",
+        "kept",
+        "retained"
+      ],
+      "de": "gespeichert"
+    },
+    "argue": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "contend",
+        "claim",
+        "maintain"
+      ],
+      "de": "argumentieren"
+    },
+    "preferable": {
+      "lemma": "preferable",
+      "pos": "adjective",
+      "definition": "better or more suitable",
+      "synonyms": [
+        "better",
+        "superior",
+        "more desirable"
+      ],
+      "de": "vorzuziehen, besser"
+    },
+    "preserved": {
+      "lemma": "preserve",
+      "pos": "verb",
+      "definition": "to keep something from being lost or broken down",
+      "synonyms": [
+        "kept",
+        "protected",
+        "conserved"
+      ],
+      "de": "erhalten, bewahrt"
+    },
+    "agree": {
+      "lemma": "agree",
+      "pos": "verb",
+      "definition": "to have the same opinion",
+      "synonyms": [
+        "concur",
+        "assent",
+        "accept"
+      ],
+      "de": "zustimmen"
+    },
+    "noting": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to mention or point out",
+      "synonyms": [
+        "mentioning",
+        "observing",
+        "pointing out"
+      ],
+      "de": "anmerkend, bemerkend"
+    },
+    "samples": {
+      "lemma": "sample",
+      "pos": "noun",
+      "definition": "a small amount taken from something to be tested",
+      "synonyms": [
+        "specimens",
+        "cores",
+        "readings"
+      ],
+      "de": "die Probe"
+    },
+    "showed": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to make clear; to reveal",
+      "synonyms": [
+        "revealed",
+        "indicated",
+        "demonstrated"
+      ],
+      "de": "zeigten"
+    },
+    "dispute": {
+      "lemma": "dispute",
+      "pos": "verb",
+      "definition": "to say that something is not true",
+      "synonyms": [
+        "contest",
+        "challenge",
+        "deny"
+      ],
+      "de": "bestreiten"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered through research",
+      "synonyms": [
+        "result",
+        "discovery",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    }
+  }
+}

@@ -1,0 +1,695 @@
+{
+  "id": "q-biofilm-diffusion",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Biofilms—communities of bacteria encased in a slimy matrix that the cells secrete themselves—can survive antibiotic doses a thousand times higher than those that kill free-floating cells of the same species, and the matrix is commonly pictured as a shield that drugs cannot cross. Measurements by microbiologist Teodora Vance suggest that the matrix is not, in fact, what protects the cells. ______ large molecules such as vancomycin do move slowly through the matrix of Staphylococcus biofilms, taking hours to reach the deepest layers. Ciprofloxacin, a far smaller drug, reached those layers within minutes and at full strength, yet the cells there survived it as well as they survived vancomycin—apparently because, starved of oxygen, they had stopped growing."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Admittedly,",
+    "B": "Specifically,",
+    "C": "In fact,",
+    "D": "For example,"
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "Vance's claim, in the sentence before the blank, is that the matrix is not what protects the cells. The sentence after the blank points the other way: big molecules such as vancomycin really are slowed by the matrix, which is what the old \"shield\" picture says. Vance's evidence only comes in the last sentence, where a small drug gets through at full strength and the cells survive anyway. A point that runs against the writer's claim and is accepted before the evidence for that claim is a concession, so \"Admittedly\" is the logical transition. (The emphatic \"do move slowly\" marks the concession as well.)",
+  "why": {
+    "B": "The strongest trap. After \"Measurements by microbiologist Teodora Vance suggest,\" a sentence giving measured times reads like the details of her measurements. But this measurement supports the shield picture that Vance is arguing against. The details that back her claim are in the last sentence, about ciprofloxacin.",
+    "C": "Would make the vancomycin sentence back up or strengthen Vance's claim that the matrix does not protect the cells. Slow diffusion of vancomycin points the other way: it is the part of the shield picture that holds.",
+    "D": "Would make slow vancomycin diffusion an example of the matrix failing to protect the cells. It is the opposite kind of case, since there the matrix does hold a drug back; the example that supports Vance comes in the next sentence."
+  },
+  "glossary": {
+    "biofilms": {
+      "lemma": "biofilm",
+      "pos": "noun",
+      "definition": "a thin, slimy layer of bacteria living together on a surface",
+      "synonyms": [
+        "bacterial mats",
+        "microbial films"
+      ],
+      "de": "der Biofilm"
+    },
+    "communities": {
+      "lemma": "community",
+      "pos": "noun",
+      "definition": "a group of living things that live together in one place",
+      "synonyms": [
+        "colonies",
+        "groups",
+        "populations"
+      ],
+      "de": "die Gemeinschaft"
+    },
+    "bacteria": {
+      "lemma": "bacterium",
+      "pos": "noun",
+      "definition": "very small living things made of one cell, some of which cause disease",
+      "synonyms": [
+        "microbes",
+        "germs",
+        "microorganisms"
+      ],
+      "de": "die Bakterien (Plural)"
+    },
+    "encased": {
+      "lemma": "encase",
+      "pos": "verb",
+      "definition": "to enclose completely in a covering",
+      "synonyms": [
+        "enclosed",
+        "wrapped",
+        "sheathed"
+      ],
+      "de": "umhüllt, eingeschlossen"
+    },
+    "slimy": {
+      "lemma": "slimy",
+      "pos": "adjective",
+      "definition": "covered in or made of thick, slippery, wet material",
+      "synonyms": [
+        "sticky",
+        "gooey",
+        "mucous"
+      ],
+      "de": "schleimig"
+    },
+    "matrix": {
+      "lemma": "matrix",
+      "pos": "noun",
+      "definition": "the surrounding material in which something is set",
+      "synonyms": [
+        "surrounding substance",
+        "mesh",
+        "medium"
+      ],
+      "de": "die Matrix, die Grundsubstanz"
+    },
+    "cells": {
+      "lemma": "cell",
+      "pos": "noun",
+      "definition": "the smallest unit of a living thing; here, a single bacterium",
+      "synonyms": [
+        "microbes",
+        "organisms",
+        "units"
+      ],
+      "de": "die Zelle"
+    },
+    "secrete": {
+      "lemma": "secrete",
+      "pos": "verb",
+      "definition": "to produce and give off a substance from the body or cell",
+      "synonyms": [
+        "release",
+        "discharge",
+        "emit"
+      ],
+      "de": "absondern, ausscheiden"
+    },
+    "survive": {
+      "lemma": "survive",
+      "pos": "verb",
+      "definition": "to stay alive in spite of a danger",
+      "synonyms": [
+        "endure",
+        "withstand",
+        "outlast"
+      ],
+      "de": "überleben"
+    },
+    "antibiotic": {
+      "lemma": "antibiotic",
+      "pos": "adjective",
+      "definition": "of a medicine that kills bacteria or stops them growing",
+      "synonyms": [
+        "antibacterial",
+        "bactericidal"
+      ],
+      "de": "antibiotisch, Antibiotika-"
+    },
+    "doses": {
+      "lemma": "dose",
+      "pos": "noun",
+      "definition": "an amount of a medicine given at one time",
+      "synonyms": [
+        "quantities",
+        "measures",
+        "portions"
+      ],
+      "de": "die Dosis"
+    },
+    "thousand": {
+      "lemma": "thousand",
+      "pos": "number",
+      "definition": "the number 1,000",
+      "synonyms": [
+        "1,000",
+        "a grand"
+      ],
+      "de": "tausend"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "used to say how many times bigger or smaller something is (\"a thousand times higher\")",
+      "synonyms": [
+        "fold",
+        "multiples"
+      ],
+      "de": "-mal (\"tausendmal höher\")"
+    },
+    "higher": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater in amount",
+      "synonyms": [
+        "greater",
+        "larger",
+        "stronger"
+      ],
+      "de": "höher"
+    },
+    "kill": {
+      "lemma": "kill",
+      "pos": "verb",
+      "definition": "to make something die",
+      "synonyms": [
+        "destroy",
+        "wipe out",
+        "eliminate"
+      ],
+      "de": "töten, abtöten"
+    },
+    "free-floating": {
+      "lemma": "free-floating",
+      "pos": "adjective",
+      "definition": "moving freely in liquid, not attached to anything",
+      "synonyms": [
+        "unattached",
+        "drifting",
+        "loose"
+      ],
+      "de": "frei schwimmend"
+    },
+    "species": {
+      "lemma": "species",
+      "pos": "noun",
+      "definition": "a group of living things of the same kind that can breed together",
+      "synonyms": [
+        "kind",
+        "type",
+        "variety"
+      ],
+      "de": "die Art, die Spezies"
+    },
+    "commonly": {
+      "lemma": "commonly",
+      "pos": "adverb",
+      "definition": "by most people, usually",
+      "synonyms": [
+        "usually",
+        "generally",
+        "widely"
+      ],
+      "de": "gewöhnlich, allgemein"
+    },
+    "pictured": {
+      "lemma": "picture",
+      "pos": "verb",
+      "definition": "to imagine or present something in a certain way",
+      "synonyms": [
+        "imagined",
+        "portrayed",
+        "depicted"
+      ],
+      "de": "sich vorstellen, darstellen"
+    },
+    "shield": {
+      "lemma": "shield",
+      "pos": "noun",
+      "definition": "something that protects by blocking things from getting through",
+      "synonyms": [
+        "barrier",
+        "guard",
+        "screen"
+      ],
+      "de": "der Schild, der Schutz"
+    },
+    "drugs": {
+      "lemma": "drug",
+      "pos": "noun",
+      "definition": "a medicine",
+      "synonyms": [
+        "medicines",
+        "medications",
+        "remedies"
+      ],
+      "de": "das Medikament, der Wirkstoff"
+    },
+    "cross": {
+      "lemma": "cross",
+      "pos": "verb",
+      "definition": "to pass from one side of something to the other",
+      "synonyms": [
+        "pass through",
+        "traverse",
+        "penetrate"
+      ],
+      "de": "durchqueren, überwinden"
+    },
+    "measurements": {
+      "lemma": "measurement",
+      "pos": "noun",
+      "definition": "a number found by measuring something",
+      "synonyms": [
+        "readings",
+        "figures",
+        "data"
+      ],
+      "de": "die Messung"
+    },
+    "microbiologist": {
+      "lemma": "microbiologist",
+      "pos": "noun",
+      "definition": "a scientist who studies very small living things such as bacteria",
+      "synonyms": [
+        "bacteriologist",
+        "microbe scientist"
+      ],
+      "de": "der Mikrobiologe, die Mikrobiologin"
+    },
+    "teodora": {
+      "lemma": "Teodora",
+      "pos": "proper noun",
+      "definition": "a first name (Teodora Vance, an invented microbiologist)",
+      "synonyms": [],
+      "de": "Teodora"
+    },
+    "vance": {
+      "lemma": "Vance",
+      "pos": "proper noun",
+      "definition": "a family name (Teodora Vance, an invented microbiologist)",
+      "synonyms": [],
+      "de": "Vance"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show that something is probably true",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "fact": {
+      "lemma": "fact",
+      "pos": "noun",
+      "definition": "something that is true (\"in fact\" = really, actually)",
+      "synonyms": [
+        "truth",
+        "reality",
+        "actuality"
+      ],
+      "de": "die Tatsache (\"tatsächlich\")"
+    },
+    "protects": {
+      "lemma": "protect",
+      "pos": "verb",
+      "definition": "to keep safe from harm",
+      "synonyms": [
+        "shields",
+        "guards",
+        "defends"
+      ],
+      "de": "schützen"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big",
+      "synonyms": [
+        "big",
+        "bulky",
+        "sizable"
+      ],
+      "de": "groß"
+    },
+    "molecules": {
+      "lemma": "molecule",
+      "pos": "noun",
+      "definition": "the smallest unit of a chemical substance",
+      "synonyms": [
+        "particles",
+        "compounds"
+      ],
+      "de": "das Molekül"
+    },
+    "vancomycin": {
+      "lemma": "vancomycin",
+      "pos": "noun",
+      "definition": "an antibiotic drug made of very large molecules",
+      "synonyms": [
+        "antibiotic",
+        "glycopeptide"
+      ],
+      "de": "das Vancomycin"
+    },
+    "move": {
+      "lemma": "move",
+      "pos": "verb",
+      "definition": "to go from one place to another",
+      "synonyms": [
+        "travel",
+        "pass",
+        "proceed"
+      ],
+      "de": "sich bewegen"
+    },
+    "slowly": {
+      "lemma": "slowly",
+      "pos": "adverb",
+      "definition": "at a low speed",
+      "synonyms": [
+        "gradually",
+        "sluggishly",
+        "unhurriedly"
+      ],
+      "de": "langsam"
+    },
+    "staphylococcus": {
+      "lemma": "Staphylococcus",
+      "pos": "proper noun",
+      "definition": "a kind of round bacterium that often causes skin infections",
+      "synonyms": [],
+      "de": "Staphylococcus, die Staphylokokken"
+    },
+    "taking": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to need a certain amount of time",
+      "synonyms": [
+        "requiring",
+        "needing",
+        "lasting"
+      ],
+      "de": "brauchen, dauern"
+    },
+    "hours": {
+      "lemma": "hour",
+      "pos": "noun",
+      "definition": "a unit of time equal to sixty minutes",
+      "synonyms": [
+        "sixty minutes"
+      ],
+      "de": "die Stunde"
+    },
+    "reach": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at a place",
+      "synonyms": [
+        "arrive at",
+        "get to",
+        "attain"
+      ],
+      "de": "erreichen"
+    },
+    "deepest": {
+      "lemma": "deep",
+      "pos": "adjective",
+      "definition": "furthest from the surface",
+      "synonyms": [
+        "innermost",
+        "lowest",
+        "farthest"
+      ],
+      "de": "am tiefsten, tiefste"
+    },
+    "layers": {
+      "lemma": "layer",
+      "pos": "noun",
+      "definition": "a level of material lying over or under another",
+      "synonyms": [
+        "levels",
+        "strata",
+        "sheets"
+      ],
+      "de": "die Schicht"
+    },
+    "ciprofloxacin": {
+      "lemma": "ciprofloxacin",
+      "pos": "noun",
+      "definition": "a common antibiotic drug made of small molecules",
+      "synonyms": [
+        "cipro",
+        "antibiotic"
+      ],
+      "de": "das Ciprofloxacin"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "much, by a great amount",
+      "synonyms": [
+        "much",
+        "considerably",
+        "greatly"
+      ],
+      "de": "weit, viel"
+    },
+    "smaller": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "less big",
+      "synonyms": [
+        "tinier",
+        "littler",
+        "more compact"
+      ],
+      "de": "kleiner"
+    },
+    "drug": {
+      "lemma": "drug",
+      "pos": "noun",
+      "definition": "a medicine",
+      "synonyms": [
+        "medicine",
+        "medication",
+        "remedy"
+      ],
+      "de": "das Medikament, der Wirkstoff"
+    },
+    "reached": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at a place",
+      "synonyms": [
+        "arrived at",
+        "got to",
+        "attained"
+      ],
+      "de": "erreichen"
+    },
+    "minutes": {
+      "lemma": "minute",
+      "pos": "noun",
+      "definition": "a unit of time equal to sixty seconds",
+      "synonyms": [
+        "moments"
+      ],
+      "de": "die Minute"
+    },
+    "full": {
+      "lemma": "full",
+      "pos": "adjective",
+      "definition": "complete, not reduced",
+      "synonyms": [
+        "complete",
+        "maximum",
+        "undiminished"
+      ],
+      "de": "voll"
+    },
+    "strength": {
+      "lemma": "strength",
+      "pos": "noun",
+      "definition": "how concentrated a substance is",
+      "synonyms": [
+        "concentration",
+        "potency",
+        "intensity"
+      ],
+      "de": "die Stärke, die Konzentration"
+    },
+    "survived": {
+      "lemma": "survive",
+      "pos": "verb",
+      "definition": "to stay alive in spite of a danger",
+      "synonyms": [
+        "lived",
+        "endured",
+        "pulled through"
+      ],
+      "de": "überleben"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "to the same degree (\"as well as\" = just as much as)",
+      "synonyms": [
+        "equally",
+        "just as much",
+        "as effectively"
+      ],
+      "de": "gut (\"genauso gut wie\")"
+    },
+    "apparently": {
+      "lemma": "apparently",
+      "pos": "adverb",
+      "definition": "as far as one can tell from the evidence",
+      "synonyms": [
+        "seemingly",
+        "evidently",
+        "it seems"
+      ],
+      "de": "anscheinend, offenbar"
+    },
+    "starved": {
+      "lemma": "starve",
+      "pos": "verb",
+      "definition": "to lack something needed (here: to receive too little oxygen)",
+      "synonyms": [
+        "deprived",
+        "short",
+        "lacking"
+      ],
+      "de": "ausgehungert, mangelnd (an)"
+    },
+    "oxygen": {
+      "lemma": "oxygen",
+      "pos": "noun",
+      "definition": "the gas in air that living things need to breathe",
+      "synonyms": [
+        "O2",
+        "air"
+      ],
+      "de": "der Sauerstoff"
+    },
+    "stopped": {
+      "lemma": "stop",
+      "pos": "verb",
+      "definition": "to no longer do something",
+      "synonyms": [
+        "ceased",
+        "quit",
+        "halted"
+      ],
+      "de": "aufhören"
+    },
+    "growing": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to get bigger and multiply (said of cells)",
+      "synonyms": [
+        "multiplying",
+        "dividing",
+        "developing"
+      ],
+      "de": "wachsen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "admittedly": {
+      "lemma": "admittedly",
+      "pos": "adverb",
+      "definition": "used to agree that something is true before making a different point",
+      "synonyms": [
+        "granted",
+        "to be sure",
+        "it is true that"
+      ],
+      "de": "zugegebenermaßen"
+    },
+    "specifically": {
+      "lemma": "specifically",
+      "pos": "adverb",
+      "definition": "used to give the exact details of something said in general terms",
+      "synonyms": [
+        "precisely",
+        "namely",
+        "to be exact"
+      ],
+      "de": "genauer gesagt, konkret"
+    },
+    "example": {
+      "lemma": "example",
+      "pos": "noun",
+      "definition": "one case that shows what a group is like (\"for example\" = as one case)",
+      "synonyms": [
+        "instance",
+        "case",
+        "illustration"
+      ],
+      "de": "das Beispiel (\"zum Beispiel\")"
+    }
+  }
+}

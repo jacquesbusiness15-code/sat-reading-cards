@@ -1,0 +1,932 @@
+{
+  "id": "q-choice-overload",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "blocks": [
+    {
+      "label": "Text 1",
+      "text": "Shoppers, it is commonly assumed, welcome a wide selection. Yet in a field experiment at a grocery store, psychologist Leon Haddad found that a tasting table offering 30 varieties of olive oil attracted more visitors than one offering 6 varieties but produced far fewer purchases. Haddad concludes that an abundance of options generally discourages buying, and that retailers would thus do better by trimming their product lines."
+    },
+    {
+      "label": "Text 2",
+      "text": "Pooling results from 63 studies of large product assortments, consumer researcher Ines Moreau found that more options reduced purchases mainly when the options were hard to compare and shoppers had no clear preferences beforehand. When shoppers arrived knowing what they wanted, larger assortments had no negative effect on buying and sometimes increased it."
+    }
+  ],
+  "question": "Based on the texts, how would Moreau (Text 2) most likely respond to Haddad's conclusion in Text 1?",
+  "choices": {
+    "A": "She would argue that his conclusion applies only in particular circumstances, such as when shoppers lack firm preferences.",
+    "B": "She would question whether the table with 30 varieties actually produced fewer purchases than the table with 6 did.",
+    "C": "She would claim that larger assortments increase purchases whenever shoppers can easily compare the available options.",
+    "D": "She would accept his conclusion as stated, since her analysis also found that additional options reduced purchases."
+  },
+  "answer": "A",
+  "explanation": "Haddad says an abundance of options \"generally\" discourages buying. Moreau found that more options reduced purchases \"mainly when the options were hard to compare and shoppers had no clear preferences,\" and that shoppers who knew what they wanted bought no less. She would limit his general claim to those circumstances.",
+  "why": {
+    "B": "Moreau challenges how far the conclusion reaches, not the result itself; nothing in Text 2 doubts what happened at Haddad's tables.",
+    "C": "Overstates Text 2. Larger assortments only \"sometimes\" increased buying, and Moreau ties that to shoppers' preferences, not simply to how easy the options are to compare.",
+    "D": "Half right. Moreau did find that more options sometimes reduced purchases, but only under certain conditions, so she would not accept a conclusion that says \"generally.\""
+  },
+  "glossary": {
+    "shoppers": {
+      "lemma": "shopper",
+      "pos": "noun",
+      "definition": "a person who buys goods in a shop",
+      "synonyms": [
+        "customer",
+        "buyer",
+        "consumer"
+      ],
+      "de": "der Käufer, die Kundin"
+    },
+    "commonly": {
+      "lemma": "commonly",
+      "pos": "adverb",
+      "definition": "by many people; usually",
+      "synonyms": [
+        "widely",
+        "generally",
+        "usually"
+      ],
+      "de": "allgemein, gewöhnlich"
+    },
+    "assumed": {
+      "lemma": "assume",
+      "pos": "verb",
+      "definition": "to believe something is true without proof",
+      "synonyms": [
+        "suppose",
+        "presume",
+        "take for granted"
+      ],
+      "de": "annehmen, voraussetzen"
+    },
+    "welcome": {
+      "lemma": "welcome",
+      "pos": "verb",
+      "definition": "to be glad to receive something",
+      "synonyms": [
+        "appreciate",
+        "embrace",
+        "like"
+      ],
+      "de": "begrüßen, gern haben"
+    },
+    "wide": {
+      "lemma": "wide",
+      "pos": "adjective",
+      "definition": "including many different kinds",
+      "synonyms": [
+        "broad",
+        "large",
+        "extensive"
+      ],
+      "de": "groß, breit"
+    },
+    "selection": {
+      "lemma": "selection",
+      "pos": "noun",
+      "definition": "a range of goods from which to choose",
+      "synonyms": [
+        "range",
+        "assortment",
+        "variety"
+      ],
+      "de": "die Auswahl"
+    },
+    "field": {
+      "lemma": "field",
+      "pos": "noun",
+      "definition": "real-world settings outside a laboratory (a \"field study\" or \"field experiment\" takes place there)",
+      "synonyms": [
+        "real-world setting",
+        "natural setting"
+      ],
+      "de": "das Feld (Feldstudie, Feldexperiment)"
+    },
+    "experiment": {
+      "lemma": "experiment",
+      "pos": "noun",
+      "definition": "a test done to discover something",
+      "synonyms": [
+        "trial",
+        "test",
+        "study"
+      ],
+      "de": "das Experiment"
+    },
+    "grocery": {
+      "lemma": "grocery",
+      "pos": "noun",
+      "definition": "a shop that sells food and household items (\"grocery store\")",
+      "synonyms": [
+        "food shop",
+        "supermarket"
+      ],
+      "de": "das Lebensmittelgeschäft"
+    },
+    "store": {
+      "lemma": "store",
+      "pos": "noun",
+      "definition": "a shop",
+      "synonyms": [
+        "shop",
+        "market",
+        "outlet"
+      ],
+      "de": "das Geschäft, der Laden"
+    },
+    "psychologist": {
+      "lemma": "psychologist",
+      "pos": "noun",
+      "definition": "an expert who studies the mind and behavior",
+      "synonyms": [
+        "behavioral scientist",
+        "mind researcher"
+      ],
+      "de": "der Psychologe, die Psychologin"
+    },
+    "leon": {
+      "lemma": "Leon",
+      "pos": "proper noun",
+      "definition": "first name of Leon Haddad, a psychologist mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Psychologen"
+    },
+    "haddad": {
+      "lemma": "Haddad",
+      "pos": "proper noun",
+      "definition": "surname of Leon Haddad, a psychologist mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Psychologen"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "tasting": {
+      "lemma": "tasting",
+      "pos": "noun",
+      "definition": "an event where people try small amounts of food or drink",
+      "synonyms": [
+        "sampling",
+        "trial",
+        "try-out"
+      ],
+      "de": "die Verkostung"
+    },
+    "table": {
+      "lemma": "table",
+      "pos": "noun",
+      "definition": "a piece of furniture with a flat top; here, a stand where shoppers could sample products",
+      "synonyms": [
+        "stand",
+        "counter",
+        "booth"
+      ],
+      "de": "der Tisch, der Stand"
+    },
+    "offering": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to make something available",
+      "synonyms": [
+        "provide",
+        "present",
+        "supply"
+      ],
+      "de": "anbieten"
+    },
+    "varieties": {
+      "lemma": "variety",
+      "pos": "noun",
+      "definition": "a type of something that differs from others of the same kind",
+      "synonyms": [
+        "kind",
+        "type",
+        "sort"
+      ],
+      "de": "die Sorte"
+    },
+    "olive": {
+      "lemma": "olive",
+      "pos": "noun",
+      "definition": "a small fruit grown for food and oil (\"olive oil\")",
+      "synonyms": [
+        "olive fruit"
+      ],
+      "de": "die Olive"
+    },
+    "oil": {
+      "lemma": "oil",
+      "pos": "noun",
+      "definition": "a thick liquid made from plants and used in cooking",
+      "synonyms": [
+        "cooking oil",
+        "fat"
+      ],
+      "de": "das Öl"
+    },
+    "attracted": {
+      "lemma": "attract",
+      "pos": "verb",
+      "definition": "to make people come to a place",
+      "synonyms": [
+        "draw",
+        "pull in",
+        "lure"
+      ],
+      "de": "anziehen, anlocken"
+    },
+    "visitors": {
+      "lemma": "visitor",
+      "pos": "noun",
+      "definition": "a person who comes to a place",
+      "synonyms": [
+        "caller",
+        "guest",
+        "passerby"
+      ],
+      "de": "der Besucher, die Besucherin"
+    },
+    "produced": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to cause or result in",
+      "synonyms": [
+        "generate",
+        "yield",
+        "bring about"
+      ],
+      "de": "hervorbringen, erzielen"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "greatly"
+      ],
+      "de": "weit, viel"
+    },
+    "fewer": {
+      "lemma": "few",
+      "pos": "adjective",
+      "definition": "a smaller number of",
+      "synonyms": [
+        "less",
+        "not as many",
+        "a reduced number of"
+      ],
+      "de": "weniger"
+    },
+    "purchases": {
+      "lemma": "purchase",
+      "pos": "noun",
+      "definition": "an act of buying something",
+      "synonyms": [
+        "buy",
+        "acquisition",
+        "sale"
+      ],
+      "de": "der Kauf"
+    },
+    "concludes": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "to decide that something is true after considering evidence",
+      "synonyms": [
+        "infer",
+        "deduce",
+        "judge"
+      ],
+      "de": "schließen, folgern"
+    },
+    "abundance": {
+      "lemma": "abundance",
+      "pos": "noun",
+      "definition": "a very large quantity of something",
+      "synonyms": [
+        "plenty",
+        "profusion",
+        "wealth"
+      ],
+      "de": "die Fülle, der Überfluss"
+    },
+    "options": {
+      "lemma": "option",
+      "pos": "noun",
+      "definition": "a thing that can be chosen",
+      "synonyms": [
+        "choice",
+        "alternative",
+        "possibility"
+      ],
+      "de": "die Option, die Wahlmöglichkeit"
+    },
+    "generally": {
+      "lemma": "generally",
+      "pos": "adverb",
+      "definition": "in most cases; as a rule",
+      "synonyms": [
+        "usually",
+        "mostly",
+        "as a rule"
+      ],
+      "de": "im Allgemeinen, generell"
+    },
+    "discourages": {
+      "lemma": "discourage",
+      "pos": "verb",
+      "definition": "to make something less likely to happen",
+      "synonyms": [
+        "deter",
+        "hinder",
+        "inhibit"
+      ],
+      "de": "hemmen, abhalten von"
+    },
+    "buying": {
+      "lemma": "buying",
+      "pos": "noun",
+      "definition": "the act of purchasing things",
+      "synonyms": [
+        "purchasing",
+        "shopping",
+        "acquisition"
+      ],
+      "de": "das Kaufen"
+    },
+    "retailers": {
+      "lemma": "retailer",
+      "pos": "noun",
+      "definition": "a business that sells goods to the public",
+      "synonyms": [
+        "shop owner",
+        "merchant",
+        "seller"
+      ],
+      "de": "der Einzelhändler"
+    },
+    "better": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "more successfully (\"do better\")",
+      "synonyms": [
+        "more successfully",
+        "more profitably"
+      ],
+      "de": "besser"
+    },
+    "trimming": {
+      "lemma": "trim",
+      "pos": "verb",
+      "definition": "to make smaller by cutting away parts",
+      "synonyms": [
+        "cut back",
+        "reduce",
+        "pare down"
+      ],
+      "de": "kürzen, verkleinern"
+    },
+    "product": {
+      "lemma": "product",
+      "pos": "noun",
+      "definition": "something made or offered for sale",
+      "synonyms": [
+        "goods",
+        "item",
+        "merchandise"
+      ],
+      "de": "das Produkt"
+    },
+    "lines": {
+      "lemma": "line",
+      "pos": "noun",
+      "definition": "a range of related goods sold by a business (\"product line\")",
+      "synonyms": [
+        "range",
+        "collection",
+        "assortment"
+      ],
+      "de": "die Produktlinie, das Sortiment"
+    },
+    "pooling": {
+      "lemma": "pool",
+      "pos": "verb",
+      "definition": "to combine things from several sources",
+      "synonyms": [
+        "combining",
+        "merging",
+        "gathering"
+      ],
+      "de": "zusammenfassen, bündeln"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "what is found at the end of a study",
+      "synonyms": [
+        "finding",
+        "outcome",
+        "conclusion"
+      ],
+      "de": "das Ergebnis"
+    },
+    "studies": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a piece of research",
+      "synonyms": [
+        "research",
+        "investigation",
+        "inquiry"
+      ],
+      "de": "die Studie"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big in size or amount",
+      "synonyms": [
+        "big",
+        "sizable",
+        "extensive"
+      ],
+      "de": "groß"
+    },
+    "assortments": {
+      "lemma": "assortment",
+      "pos": "noun",
+      "definition": "a range of different things of the same general kind offered together",
+      "synonyms": [
+        "range",
+        "selection",
+        "variety"
+      ],
+      "de": "das Sortiment, die Auswahl"
+    },
+    "consumer": {
+      "lemma": "consumer",
+      "pos": "noun",
+      "definition": "a person who buys goods; \"consumer research\" studies buyers",
+      "synonyms": [
+        "buyer",
+        "customer",
+        "shopper"
+      ],
+      "de": "der Verbraucher"
+    },
+    "researcher": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies something carefully to discover facts",
+      "synonyms": [
+        "scholar",
+        "investigator",
+        "scientist"
+      ],
+      "de": "der Forscher, die Forscherin"
+    },
+    "ines": {
+      "lemma": "Ines",
+      "pos": "proper noun",
+      "definition": "first name of Ines Moreau, a consumer researcher mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Konsumforscherin"
+    },
+    "moreau": {
+      "lemma": "Moreau",
+      "pos": "proper noun",
+      "definition": "surname of Ines Moreau, a consumer researcher mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Konsumforscherin"
+    },
+    "reduced": {
+      "lemma": "reduce",
+      "pos": "verb",
+      "definition": "to make something smaller in amount",
+      "synonyms": [
+        "lower",
+        "decrease",
+        "cut"
+      ],
+      "de": "verringern, reduzieren"
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "adverb",
+      "definition": "mostly; more than anything else",
+      "synonyms": [
+        "chiefly",
+        "mostly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "hard": {
+      "lemma": "hard",
+      "pos": "adjective",
+      "definition": "difficult",
+      "synonyms": [
+        "difficult",
+        "tough",
+        "tricky"
+      ],
+      "de": "schwer, schwierig"
+    },
+    "compare": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to look at things to see how they are alike or different",
+      "synonyms": [
+        "contrast",
+        "weigh",
+        "match up"
+      ],
+      "de": "vergleichen"
+    },
+    "clear": {
+      "lemma": "clear",
+      "pos": "adjective",
+      "definition": "definite and certain",
+      "synonyms": [
+        "definite",
+        "firm",
+        "distinct"
+      ],
+      "de": "klar, eindeutig"
+    },
+    "preferences": {
+      "lemma": "preference",
+      "pos": "noun",
+      "definition": "a liking for one thing more than others",
+      "synonyms": [
+        "liking",
+        "taste",
+        "inclination"
+      ],
+      "de": "die Vorliebe, die Präferenz"
+    },
+    "beforehand": {
+      "lemma": "beforehand",
+      "pos": "adverb",
+      "definition": "before a particular event",
+      "synonyms": [
+        "in advance",
+        "earlier",
+        "ahead of time"
+      ],
+      "de": "vorher, im Voraus"
+    },
+    "arrived": {
+      "lemma": "arrive",
+      "pos": "verb",
+      "definition": "to come to a place",
+      "synonyms": [
+        "come",
+        "reach",
+        "show up"
+      ],
+      "de": "ankommen"
+    },
+    "knowing": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "to be sure about something",
+      "synonyms": [
+        "be sure",
+        "understand",
+        "be aware"
+      ],
+      "de": "wissen"
+    },
+    "wanted": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to have something",
+      "synonyms": [
+        "desire",
+        "wish for",
+        "seek"
+      ],
+      "de": "wollen"
+    },
+    "larger": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "bigger in size or amount",
+      "synonyms": [
+        "bigger",
+        "broader",
+        "more extensive"
+      ],
+      "de": "größer"
+    },
+    "negative": {
+      "lemma": "negative",
+      "pos": "adjective",
+      "definition": "harmful; making something worse",
+      "synonyms": [
+        "harmful",
+        "adverse",
+        "damaging"
+      ],
+      "de": "negativ, nachteilig"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a change or result that something causes",
+      "synonyms": [
+        "impact",
+        "influence",
+        "consequence"
+      ],
+      "de": "die Wirkung, der Effekt"
+    },
+    "sometimes": {
+      "lemma": "sometimes",
+      "pos": "adverb",
+      "definition": "on some occasions but not always",
+      "synonyms": [
+        "occasionally",
+        "at times",
+        "now and then"
+      ],
+      "de": "manchmal"
+    },
+    "increased": {
+      "lemma": "increase",
+      "pos": "verb",
+      "definition": "to make or become larger in amount",
+      "synonyms": [
+        "raise",
+        "boost",
+        "grow"
+      ],
+      "de": "erhöhen, steigern"
+    },
+    "based": {
+      "lemma": "base",
+      "pos": "verb",
+      "definition": "to use something as the source for a judgment (\"based on\")",
+      "synonyms": [
+        "ground",
+        "found",
+        "rest"
+      ],
+      "de": "basieren, stützen (auf)"
+    },
+    "texts": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "piece"
+      ],
+      "de": "der Text"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing",
+      "synonyms": [
+        "passage",
+        "writing",
+        "piece"
+      ],
+      "de": "der Text"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "respond": {
+      "lemma": "respond",
+      "pos": "verb",
+      "definition": "to answer or react to something",
+      "synonyms": [
+        "reply",
+        "react",
+        "answer"
+      ],
+      "de": "antworten, reagieren"
+    },
+    "conclusion": {
+      "lemma": "conclusion",
+      "pos": "noun",
+      "definition": "a judgment reached after considering evidence",
+      "synonyms": [
+        "inference",
+        "judgment",
+        "verdict"
+      ],
+      "de": "die Schlussfolgerung"
+    },
+    "argue": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "contend",
+        "maintain",
+        "claim"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "applies": {
+      "lemma": "apply",
+      "pos": "verb",
+      "definition": "to be true or relevant in a situation",
+      "synonyms": [
+        "holds",
+        "is valid",
+        "is relevant"
+      ],
+      "de": "gelten, zutreffen"
+    },
+    "particular": {
+      "lemma": "particular",
+      "pos": "adjective",
+      "definition": "specific; this one and not others",
+      "synonyms": [
+        "specific",
+        "certain",
+        "individual"
+      ],
+      "de": "bestimmt, einzeln"
+    },
+    "circumstances": {
+      "lemma": "circumstance",
+      "pos": "noun",
+      "definition": "a fact or condition that affects a situation",
+      "synonyms": [
+        "condition",
+        "situation",
+        "case"
+      ],
+      "de": "der Umstand"
+    },
+    "lack": {
+      "lemma": "lack",
+      "pos": "verb",
+      "definition": "to not have something",
+      "synonyms": [
+        "be without",
+        "miss",
+        "need"
+      ],
+      "de": "nicht haben, fehlen"
+    },
+    "firm": {
+      "lemma": "firm",
+      "pos": "adjective",
+      "definition": "definite and not likely to change",
+      "synonyms": [
+        "fixed",
+        "definite",
+        "settled"
+      ],
+      "de": "fest, entschieden"
+    },
+    "question": {
+      "lemma": "question",
+      "pos": "verb",
+      "definition": "to express doubt about something",
+      "synonyms": [
+        "doubt",
+        "challenge",
+        "query"
+      ],
+      "de": "bezweifeln, infrage stellen"
+    },
+    "actually": {
+      "lemma": "actually",
+      "pos": "adverb",
+      "definition": "in fact; really",
+      "synonyms": [
+        "really",
+        "in fact",
+        "truly"
+      ],
+      "de": "tatsächlich, wirklich"
+    },
+    "claim": {
+      "lemma": "claim",
+      "pos": "verb",
+      "definition": "to say that something is true",
+      "synonyms": [
+        "assert",
+        "maintain",
+        "state"
+      ],
+      "de": "behaupten"
+    },
+    "increase": {
+      "lemma": "increase",
+      "pos": "verb",
+      "definition": "to make larger in number or amount",
+      "synonyms": [
+        "raise",
+        "boost",
+        "grow"
+      ],
+      "de": "erhöhen, steigern"
+    },
+    "whenever": {
+      "lemma": "whenever",
+      "pos": "conjunction",
+      "definition": "at any time that; in every case that",
+      "synonyms": [
+        "every time",
+        "any time",
+        "in all cases that"
+      ],
+      "de": "immer wenn, wann immer"
+    },
+    "easily": {
+      "lemma": "easily",
+      "pos": "adverb",
+      "definition": "without difficulty",
+      "synonyms": [
+        "readily",
+        "simply",
+        "effortlessly"
+      ],
+      "de": "leicht, mühelos"
+    },
+    "available": {
+      "lemma": "available",
+      "pos": "adjective",
+      "definition": "able to be found, had or used",
+      "synonyms": [
+        "accessible",
+        "obtainable",
+        "at hand"
+      ],
+      "de": "verfügbar, zugänglich"
+    },
+    "accept": {
+      "lemma": "accept",
+      "pos": "verb",
+      "definition": "to agree that something is true or right",
+      "synonyms": [
+        "agree with",
+        "endorse",
+        "go along with"
+      ],
+      "de": "akzeptieren, anerkennen"
+    },
+    "stated": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to express in words (\"as stated\": in exactly the form given)",
+      "synonyms": [
+        "expressed",
+        "put",
+        "declared"
+      ],
+      "de": "darlegen, formulieren"
+    },
+    "analysis": {
+      "lemma": "analysis",
+      "pos": "noun",
+      "definition": "a detailed study of something to understand it",
+      "synonyms": [
+        "study",
+        "examination",
+        "review"
+      ],
+      "de": "die Analyse, die Untersuchung"
+    },
+    "additional": {
+      "lemma": "additional",
+      "pos": "adjective",
+      "definition": "added; extra",
+      "synonyms": [
+        "extra",
+        "further",
+        "more"
+      ],
+      "de": "zusätzlich"
+    }
+  }
+}

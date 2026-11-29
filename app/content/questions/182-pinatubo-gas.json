@@ -1,0 +1,544 @@
+{
+  "id": "q-pinatubo-gas",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "In the weeks before Mount Pinatubo in the Philippines erupted in June 1991, monitoring teams recorded a steep fall in the volcano's sulfur dioxide output, and some observers took the decline as a sign that the volcano was settling. Volcanologist Teresa Lomboy argues that the decline was not reassuring at all. ______ she contends that it was the most urgent warning the volcano gave: rising magma had sealed the volcano's conduit (the channel through which magma and gas reach the surface), trapping gas that built pressure until the climactic eruption of June 15."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "In other words,",
+    "B": "Still,",
+    "C": "In fact,",
+    "D": "For instance,"
+  },
+  "answer": "C",
+  "explanation": "The sentence before the blank makes a claim (the decline was \"not reassuring at all\"). The next sentence goes further in the same direction: the decline was \"the most urgent warning the volcano gave.\" \"In fact\" introduces a statement that strengthens and sharpens the claim just made.",
+  "why": {
+    "A": "The strongest trap, since \"not reassuring\" and \"warning\" point the same way. But \"in other words\" introduces a restatement, and the sentence does not simply reword the claim: it escalates it (from \"not reassuring\" to \"the most urgent warning\") and adds a cause (the sealed conduit).",
+    "B": "\"Still\" signals that something holds despite the previous point. Calling the decline an urgent warning does not go against calling it not reassuring; it agrees with it.",
+    "D": "\"For instance\" introduces an example of a general claim. The sentence is not one case of \"not reassuring\"; it is a stronger statement of the same claim about the same decline."
+  },
+  "glossary": {
+    "weeks": {
+      "lemma": "week",
+      "pos": "noun",
+      "definition": "a period of seven days",
+      "synonyms": [
+        "seven days"
+      ],
+      "de": "die Woche"
+    },
+    "mount": {
+      "lemma": "Mount",
+      "pos": "proper noun",
+      "definition": "part of a mountain's name",
+      "synonyms": [],
+      "de": "der Berg"
+    },
+    "pinatubo": {
+      "lemma": "Pinatubo",
+      "pos": "proper noun",
+      "definition": "a volcano in the Philippines that erupted violently in 1991",
+      "synonyms": [],
+      "de": "Pinatubo"
+    },
+    "philippines": {
+      "lemma": "Philippines",
+      "pos": "proper noun",
+      "definition": "a country made up of many islands in Southeast Asia",
+      "synonyms": [],
+      "de": "die Philippinen"
+    },
+    "erupted": {
+      "lemma": "erupt",
+      "pos": "verb",
+      "definition": "(of a volcano) to throw out lava, ash and gas",
+      "synonyms": [
+        "exploded",
+        "blew",
+        "burst"
+      ],
+      "de": "ausbrechen"
+    },
+    "june": {
+      "lemma": "June",
+      "pos": "proper noun",
+      "definition": "the sixth month of the year",
+      "synonyms": [],
+      "de": "der Juni"
+    },
+    "monitoring": {
+      "lemma": "monitor",
+      "pos": "verb",
+      "definition": "to watch something closely over time",
+      "synonyms": [
+        "tracking",
+        "observing",
+        "watching"
+      ],
+      "de": "überwachen, beobachten"
+    },
+    "teams": {
+      "lemma": "team",
+      "pos": "noun",
+      "definition": "a group of people who work together",
+      "synonyms": [
+        "group",
+        "crew",
+        "unit"
+      ],
+      "de": "das Team, die Gruppe"
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "written down so that it can be kept",
+      "synonyms": [
+        "documented",
+        "written down",
+        "noted"
+      ],
+      "de": "aufgezeichnet, festgehalten"
+    },
+    "steep": {
+      "lemma": "steep",
+      "pos": "adjective",
+      "definition": "rising or falling sharply, not gradually",
+      "synonyms": [
+        "sheer",
+        "sharp",
+        "abrupt"
+      ],
+      "de": "steil"
+    },
+    "fall": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to be within (\"fall within a range\")",
+      "synonyms": [
+        "lie",
+        "sit",
+        "belong"
+      ],
+      "de": "liegen (innerhalb)"
+    },
+    "volcano": {
+      "lemma": "volcano",
+      "pos": "noun",
+      "definition": "a mountain with an opening through which lava, ash and gas come out",
+      "synonyms": [
+        "volcanic mountain",
+        "crater"
+      ],
+      "de": "der Vulkan"
+    },
+    "sulfur": {
+      "lemma": "sulfur",
+      "pos": "noun",
+      "definition": "a yellow chemical element (\"sulfur dioxide\" = a sharp-smelling gas given off by volcanoes)",
+      "synonyms": [
+        "brimstone",
+        "S"
+      ],
+      "de": "der Schwefel"
+    },
+    "dioxide": {
+      "lemma": "dioxide",
+      "pos": "noun",
+      "definition": "a compound with two oxygen atoms (\"sulfur dioxide\" = a gas given off by volcanoes)",
+      "synonyms": [
+        "oxide",
+        "compound"
+      ],
+      "de": "das Dioxid"
+    },
+    "output": {
+      "lemma": "output",
+      "pos": "noun",
+      "definition": "the amount of something given off over a period",
+      "synonyms": [
+        "emission",
+        "yield",
+        "production"
+      ],
+      "de": "der Ausstoß"
+    },
+    "observers": {
+      "lemma": "observer",
+      "pos": "noun",
+      "definition": "a person who watches events closely and comments on them",
+      "synonyms": [
+        "commentator",
+        "onlooker",
+        "watcher"
+      ],
+      "de": "der Beobachter"
+    },
+    "took": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to remove a part for study",
+      "synonyms": [
+        "removed",
+        "collected",
+        "extracted"
+      ],
+      "de": "entnehmen"
+    },
+    "decline": {
+      "lemma": "decline",
+      "pos": "noun",
+      "definition": "a decrease in amount or quality",
+      "synonyms": [
+        "decrease",
+        "drop",
+        "fall"
+      ],
+      "de": "der Rückgang"
+    },
+    "sign": {
+      "lemma": "sign",
+      "pos": "noun",
+      "definition": "something that shows that something else exists or is true",
+      "synonyms": [
+        "indication",
+        "mark",
+        "symptom"
+      ],
+      "de": "das Zeichen, das Anzeichen"
+    },
+    "settling": {
+      "lemma": "settle",
+      "pos": "verb",
+      "definition": "to become calm or still",
+      "synonyms": [
+        "calming",
+        "quieting",
+        "subsiding"
+      ],
+      "de": "sich beruhigen"
+    },
+    "volcanologist": {
+      "lemma": "volcanologist",
+      "pos": "noun",
+      "definition": "a scientist who studies volcanoes",
+      "synonyms": [
+        "volcano scientist",
+        "vulcanologist",
+        "geologist"
+      ],
+      "de": "der Vulkanologe"
+    },
+    "teresa": {
+      "lemma": "Teresa",
+      "pos": "proper noun",
+      "definition": "first name of Teresa Okafor, a linguist mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Linguistin"
+    },
+    "lomboy": {
+      "lemma": "Lomboy",
+      "pos": "proper noun",
+      "definition": "family name of the volcanologist Teresa Lomboy",
+      "synonyms": [],
+      "de": "Lomboy"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "reassuring": {
+      "lemma": "reassuring",
+      "pos": "adjective",
+      "definition": "making you feel less worried",
+      "synonyms": [
+        "comforting",
+        "encouraging",
+        "calming"
+      ],
+      "de": "beruhigend"
+    },
+    "contends": {
+      "lemma": "contend",
+      "pos": "verb",
+      "definition": "to argue that something is true",
+      "synonyms": [
+        "argue",
+        "maintain",
+        "claim"
+      ],
+      "de": "behaupten, die Ansicht vertreten"
+    },
+    "urgent": {
+      "lemma": "urgent",
+      "pos": "adjective",
+      "definition": "needing attention at once",
+      "synonyms": [
+        "pressing",
+        "critical",
+        "rush"
+      ],
+      "de": "dringend, eilig"
+    },
+    "warning": {
+      "lemma": "warning",
+      "pos": "noun",
+      "definition": "something that tells of possible danger",
+      "synonyms": [
+        "caution",
+        "alert",
+        "signal"
+      ],
+      "de": "die Warnung"
+    },
+    "gave": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to produce or show (a sign or warning)",
+      "synonyms": [
+        "issued",
+        "produced",
+        "offered"
+      ],
+      "de": "geben"
+    },
+    "rising": {
+      "lemma": "rise",
+      "pos": "verb",
+      "definition": "to move upward",
+      "synonyms": [
+        "ascending",
+        "climbing",
+        "moving up"
+      ],
+      "de": "aufsteigen"
+    },
+    "magma": {
+      "lemma": "magma",
+      "pos": "noun",
+      "definition": "hot liquid rock below the earth's surface",
+      "synonyms": [
+        "molten rock",
+        "lava"
+      ],
+      "de": "das Magma"
+    },
+    "sealed": {
+      "lemma": "seal",
+      "pos": "verb",
+      "definition": "to close something so it cannot be opened without breaking the closure",
+      "synonyms": [
+        "close",
+        "fasten",
+        "secure"
+      ],
+      "de": "versiegeln"
+    },
+    "conduit": {
+      "lemma": "conduit",
+      "pos": "noun",
+      "definition": "a channel through which something flows; in a volcano, the pipe magma rises through",
+      "synonyms": [
+        "channel",
+        "pipe",
+        "passage"
+      ],
+      "de": "der Schlot, der Förderkanal"
+    },
+    "channel": {
+      "lemma": "channel",
+      "pos": "noun",
+      "definition": "a passage through which something flows",
+      "synonyms": [
+        "passage",
+        "pipe",
+        "duct"
+      ],
+      "de": "der Kanal"
+    },
+    "gas": {
+      "lemma": "gas",
+      "pos": "noun",
+      "definition": "a substance like air that is neither solid nor liquid",
+      "synonyms": [
+        "vapor",
+        "air"
+      ],
+      "de": "das Gas"
+    },
+    "reach": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at a certain point or state",
+      "synonyms": [
+        "arrive at",
+        "attain",
+        "achieve"
+      ],
+      "de": "erreichen"
+    },
+    "surface": {
+      "lemma": "surface",
+      "pos": "noun",
+      "definition": "the outside or top layer of something",
+      "synonyms": [
+        "exterior",
+        "face",
+        "outside"
+      ],
+      "de": "die Oberfläche"
+    },
+    "trapping": {
+      "lemma": "trap",
+      "pos": "verb",
+      "definition": "to keep something in a place from which it cannot get out",
+      "synonyms": [
+        "confining",
+        "holding in",
+        "sealing in"
+      ],
+      "de": "einschließen, festhalten"
+    },
+    "built": {
+      "lemma": "build",
+      "pos": "verb",
+      "definition": "to make a building by putting materials together",
+      "synonyms": [
+        "construct",
+        "erect",
+        "put up"
+      ],
+      "de": "bauen, errichten"
+    },
+    "pressure": {
+      "lemma": "pressure",
+      "pos": "noun",
+      "definition": "the force of a gas or liquid pressing on its surroundings",
+      "synonyms": [
+        "force",
+        "compression",
+        "stress"
+      ],
+      "de": "der Druck"
+    },
+    "climactic": {
+      "lemma": "climactic",
+      "pos": "adjective",
+      "definition": "forming the most intense point of a series of events",
+      "synonyms": [
+        "culminating",
+        "peak",
+        "decisive"
+      ],
+      "de": "auf dem Höhepunkt, entscheidend"
+    },
+    "eruption": {
+      "lemma": "eruption",
+      "pos": "noun",
+      "definition": "an event in which a volcano throws out lava, ash and gas",
+      "synonyms": [
+        "outburst",
+        "explosion",
+        "blast"
+      ],
+      "de": "der Ausbruch"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "words": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a unit of language (in \"In other words\": said differently, to restate)",
+      "synonyms": [
+        "terms",
+        "expressions"
+      ],
+      "de": "das Wort (\"mit anderen Worten\")"
+    },
+    "fact": {
+      "lemma": "fact",
+      "pos": "noun",
+      "definition": "something that is true; \"in fact\" means actually",
+      "synonyms": [
+        "truth",
+        "reality",
+        "actuality"
+      ],
+      "de": "die Tatsache; tatsächlich (in fact)"
+    },
+    "instance": {
+      "lemma": "instance",
+      "pos": "noun",
+      "definition": "an example (in \"For instance\": for example)",
+      "synonyms": [
+        "example",
+        "case",
+        "illustration"
+      ],
+      "de": "das Beispiel (\"zum Beispiel\")"
+    }
+  }
+}

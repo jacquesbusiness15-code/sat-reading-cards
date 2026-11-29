@@ -1,0 +1,1109 @@
+{
+  "id": "q-beech-masting",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "blocks": [
+    {
+      "label": "Text 1",
+      "text": "In a mast year, nearly every beech or oak across a wide region produces an enormous seed crop at once, usually after several lean years. The standard explanation is predator satiation: lean years keep populations of seed-eating mice and weevils low, and the sudden glut then supplies more seeds than those animals can eat, so many survive to germinate. Ecologist Ingrid Solberg contends that this escape from predators is what drove the evolution of synchronized seeding in such trees."
+    },
+    {
+      "label": "Text 2",
+      "text": "Tracking seeds in European beech forests over two decades, ecologist Tomasz Wierzba found that a far larger share of seeds survived in mast years than in lean ones, as predator satiation predicts. Beech is pollinated by wind, however, and Wierzba also found that in lean years, when few trees flower, most flowers receive no pollen from neighboring trees, whereas in mast years nearly all of them set seed. Trees that rely on insects for pollination, and so gain little from flowering in unison, rarely mast, even in forests where seed predators abound."
+    }
+  ],
+  "question": "Based on the texts, how would Wierzba (Text 2) most likely respond to Solberg's claim in Text 1 about what drove the evolution of synchronized seeding?",
+  "choices": {
+    "A": "He would accept that wind pollination favors flowering in unison but doubt that mast years leave more seeds uneaten than lean years do.",
+    "B": "He would note that lean years keep populations of seed-eating mice and weevils low in the forests where beech and oak trees grow.",
+    "C": "He would grant that synchronized seeding helps seeds escape predators but question whether that advantage by itself explains why the habit arose.",
+    "D": "He would argue that seed predators are too scarce in beech forests for their feeding to have shaped how often the trees produce seed."
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "Wierzba agrees with part of Text 1: seed survival was far higher in mast years, \"as predator satiation predicts.\" But two further findings point elsewhere. Wind-pollinated beech pollinates far better when all trees flower together, and insect-pollinated trees, which gain nothing from flowering together, rarely mast \"even in forests where seed predators abound.\" If escaping predators were enough, those trees should mast too. So he would accept the benefit Solberg describes but doubt it alone drove the evolution of masting.",
+  "why": {
+    "A": "The strongest trap: it has the answer's grant-then-doubt shape, but the doubt is wrong. Wierzba found that far more seeds survived in mast years, so he accepts exactly what A says he doubts.",
+    "B": "Text 1 says this, and Wierzba would not dispute it, but it is part of the predator-satiation account itself and does not answer the question of what drove the evolution of masting.",
+    "D": "Reuses the texts' wording but is unsupported: Text 2 never says predators are scarce in beech forests, and it mentions forests where they \"abound.\""
+  },
+  "glossary": {
+    "mast": {
+      "lemma": "mast",
+      "pos": "noun",
+      "definition": "the nuts and seeds of forest trees (a mast year = a year when trees make huge crops)",
+      "synonyms": [
+        "nuts",
+        "seed crop",
+        "acorns"
+      ],
+      "de": "die Mast (Baumfrüchte; Mastjahr)"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost; not quite",
+      "synonyms": [
+        "almost",
+        "practically",
+        "virtually"
+      ],
+      "de": "fast, beinahe"
+    },
+    "beech": {
+      "lemma": "beech",
+      "pos": "noun",
+      "definition": "a large tree with smooth gray bark that produces small nuts",
+      "synonyms": [
+        "beech tree",
+        "Fagus"
+      ],
+      "de": "die Buche"
+    },
+    "oak": {
+      "lemma": "oak",
+      "pos": "noun",
+      "definition": "a large tree that produces acorns",
+      "synonyms": [
+        "oak tree",
+        "Quercus"
+      ],
+      "de": "die Eiche"
+    },
+    "wide": {
+      "lemma": "wide",
+      "pos": "adjective",
+      "definition": "covering a large area",
+      "synonyms": [
+        "broad",
+        "extensive",
+        "large"
+      ],
+      "de": "weit, ausgedehnt"
+    },
+    "region": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "an area of land",
+      "synonyms": [
+        "area",
+        "territory",
+        "zone"
+      ],
+      "de": "die Region"
+    },
+    "produces": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to make or yield something naturally",
+      "synonyms": [
+        "yields",
+        "bears",
+        "makes"
+      ],
+      "de": "hervorbringen"
+    },
+    "enormous": {
+      "lemma": "enormous",
+      "pos": "adjective",
+      "definition": "very large",
+      "synonyms": [
+        "huge",
+        "vast",
+        "immense"
+      ],
+      "de": "riesig"
+    },
+    "seed": {
+      "lemma": "seed",
+      "pos": "noun",
+      "definition": "the small hard part of a plant from which a new plant grows",
+      "synonyms": [
+        "kernel",
+        "grain",
+        "nut"
+      ],
+      "de": "der Samen"
+    },
+    "crop": {
+      "lemma": "crop",
+      "pos": "noun",
+      "definition": "the amount of seeds or fruit a plant produces in one season",
+      "synonyms": [
+        "yield",
+        "harvest",
+        "output"
+      ],
+      "de": "die Ernte, der Ertrag"
+    },
+    "usually": {
+      "lemma": "usually",
+      "pos": "adverb",
+      "definition": "in most cases",
+      "synonyms": [
+        "normally",
+        "generally",
+        "typically"
+      ],
+      "de": "gewöhnlich, meistens"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "lean": {
+      "lemma": "lean",
+      "pos": "adjective",
+      "definition": "producing little; poor (lean years = years with small seed crops)",
+      "synonyms": [
+        "poor",
+        "meager",
+        "scant"
+      ],
+      "de": "mager"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "generally accepted as usual",
+      "synonyms": [
+        "usual",
+        "accepted",
+        "conventional"
+      ],
+      "de": "gängig, üblich"
+    },
+    "explanation": {
+      "lemma": "explanation",
+      "pos": "noun",
+      "definition": "a reason or account that makes something clear",
+      "synonyms": [
+        "account",
+        "reason",
+        "interpretation"
+      ],
+      "de": "die Erklärung"
+    },
+    "predator": {
+      "lemma": "predator",
+      "pos": "noun",
+      "definition": "an animal that hunts and eats other animals",
+      "synonyms": [
+        "hunter",
+        "carnivore",
+        "killer"
+      ],
+      "de": "das Raubtier, der Fressfeind"
+    },
+    "satiation": {
+      "lemma": "satiation",
+      "pos": "noun",
+      "definition": "the state of having eaten so much that one can eat no more",
+      "synonyms": [
+        "fullness",
+        "satiety",
+        "glut"
+      ],
+      "de": "die Sättigung"
+    },
+    "keep": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to cause something to stay in a certain state",
+      "synonyms": [
+        "hold",
+        "maintain",
+        "leave"
+      ],
+      "de": "halten"
+    },
+    "populations": {
+      "lemma": "population",
+      "pos": "noun",
+      "definition": "all the animals of one kind living in an area",
+      "synonyms": [
+        "numbers",
+        "community",
+        "stock"
+      ],
+      "de": "die Population, der Bestand"
+    },
+    "seed-eating": {
+      "lemma": "seed-eating",
+      "pos": "adjective",
+      "definition": "feeding on seeds",
+      "synonyms": [
+        "seed-feeding",
+        "granivorous"
+      ],
+      "de": "samenfressend"
+    },
+    "mice": {
+      "lemma": "mouse",
+      "pos": "noun",
+      "definition": "a small rodent with a long tail",
+      "synonyms": [
+        "rodent",
+        "field mouse"
+      ],
+      "de": "die Maus"
+    },
+    "weevils": {
+      "lemma": "weevil",
+      "pos": "noun",
+      "definition": "a small beetle with a long snout that eats seeds and grain",
+      "synonyms": [
+        "beetle",
+        "snout beetle"
+      ],
+      "de": "der Rüsselkäfer"
+    },
+    "low": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "small in amount or level",
+      "synonyms": [
+        "small",
+        "modest",
+        "minimal"
+      ],
+      "de": "niedrig"
+    },
+    "sudden": {
+      "lemma": "sudden",
+      "pos": "adjective",
+      "definition": "happening quickly and without warning",
+      "synonyms": [
+        "abrupt",
+        "swift",
+        "unexpected"
+      ],
+      "de": "plötzlich"
+    },
+    "glut": {
+      "lemma": "glut",
+      "pos": "noun",
+      "definition": "a supply much larger than needed",
+      "synonyms": [
+        "surplus",
+        "excess",
+        "flood"
+      ],
+      "de": "die Schwemme, der Überfluss"
+    },
+    "supplies": {
+      "lemma": "supply",
+      "pos": "verb",
+      "definition": "to provide",
+      "synonyms": [
+        "provides",
+        "gives",
+        "furnishes"
+      ],
+      "de": "liefern, bereitstellen"
+    },
+    "seeds": {
+      "lemma": "seed",
+      "pos": "noun",
+      "definition": "the small hard part of a plant from which a new plant grows",
+      "synonyms": [
+        "kernel",
+        "grain",
+        "nut"
+      ],
+      "de": "der Samen"
+    },
+    "animals": {
+      "lemma": "animal",
+      "pos": "noun",
+      "definition": "a living creature that is not a plant or person",
+      "synonyms": [
+        "creatures",
+        "beasts",
+        "fauna"
+      ],
+      "de": "das Tier"
+    },
+    "eat": {
+      "lemma": "eat",
+      "pos": "verb",
+      "definition": "to take in food",
+      "synonyms": [
+        "consume",
+        "devour",
+        "feed on"
+      ],
+      "de": "fressen, essen"
+    },
+    "survive": {
+      "lemma": "survive",
+      "pos": "verb",
+      "definition": "to continue to live, especially in difficult conditions",
+      "synonyms": [
+        "persist",
+        "endure",
+        "live on"
+      ],
+      "de": "überleben"
+    },
+    "germinate": {
+      "lemma": "germinate",
+      "pos": "verb",
+      "definition": "(of a seed) to begin to grow",
+      "synonyms": [
+        "sprout",
+        "bud",
+        "shoot"
+      ],
+      "de": "keimen"
+    },
+    "ecologist": {
+      "lemma": "ecologist",
+      "pos": "noun",
+      "definition": "a scientist who studies how living things relate to each other and their environment",
+      "synonyms": [
+        "environmental scientist",
+        "biologist",
+        "naturalist"
+      ],
+      "de": "der Ökologe, die Ökologin"
+    },
+    "ingrid": {
+      "lemma": "Ingrid",
+      "pos": "proper noun",
+      "definition": "first name of the ecologist in Text 1",
+      "synonyms": [],
+      "de": "Ingrid (Vorname)"
+    },
+    "solberg": {
+      "lemma": "Solberg",
+      "pos": "proper noun",
+      "definition": "family name of the ecologist in Text 1",
+      "synonyms": [],
+      "de": "Solberg (Nachname)"
+    },
+    "contends": {
+      "lemma": "contend",
+      "pos": "verb",
+      "definition": "to argue that something is true",
+      "synonyms": [
+        "argue",
+        "maintain",
+        "claim"
+      ],
+      "de": "behaupten, die Ansicht vertreten"
+    },
+    "escape": {
+      "lemma": "escape",
+      "pos": "noun",
+      "definition": "getting away from something dangerous",
+      "synonyms": [
+        "getaway",
+        "avoidance",
+        "evasion"
+      ],
+      "de": "das Entkommen"
+    },
+    "predators": {
+      "lemma": "predator",
+      "pos": "noun",
+      "definition": "an animal that hunts and eats other animals",
+      "synonyms": [
+        "hunter",
+        "killer",
+        "carnivore"
+      ],
+      "de": "der Fressfeind, das Raubtier"
+    },
+    "drove": {
+      "lemma": "drive",
+      "pos": "verb",
+      "definition": "to cause or push forward",
+      "synonyms": [
+        "caused",
+        "produced",
+        "fueled"
+      ],
+      "de": "verursachen, antreiben"
+    },
+    "evolution": {
+      "lemma": "evolution",
+      "pos": "noun",
+      "definition": "the slow change of living things over many generations",
+      "synonyms": [
+        "development",
+        "gradual change",
+        "natural development"
+      ],
+      "de": "die Evolution"
+    },
+    "synchronized": {
+      "lemma": "synchronized",
+      "pos": "adjective",
+      "definition": "happening at exactly the same time",
+      "synonyms": [
+        "simultaneous",
+        "coordinated",
+        "in step"
+      ],
+      "de": "synchronisiert, gleichzeitig"
+    },
+    "seeding": {
+      "lemma": "seeding",
+      "pos": "noun",
+      "definition": "the producing and dropping of seeds",
+      "synonyms": [
+        "seed production",
+        "fruiting"
+      ],
+      "de": "die Samenbildung"
+    },
+    "trees": {
+      "lemma": "tree",
+      "pos": "noun",
+      "definition": "a tall plant with a wooden trunk and branches",
+      "synonyms": [
+        "timber",
+        "woody plants"
+      ],
+      "de": "der Baum"
+    },
+    "tracking": {
+      "lemma": "track",
+      "pos": "verb",
+      "definition": "to follow and record something over time",
+      "synonyms": [
+        "follow",
+        "monitor",
+        "trace"
+      ],
+      "de": "verfolgen"
+    },
+    "european": {
+      "lemma": "European",
+      "pos": "adjective",
+      "definition": "from or relating to Europe",
+      "synonyms": [
+        "Continental",
+        "Western"
+      ],
+      "de": "europäisch"
+    },
+    "forests": {
+      "lemma": "forest",
+      "pos": "noun",
+      "definition": "a large area densely covered with trees",
+      "synonyms": [
+        "woods",
+        "woodland",
+        "timberland"
+      ],
+      "de": "der Wald"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "generation"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "tomasz": {
+      "lemma": "Tomasz",
+      "pos": "proper noun",
+      "definition": "first name of the ecologist in Text 2",
+      "synonyms": [],
+      "de": "Tomasz (Vorname)"
+    },
+    "wierzba": {
+      "lemma": "Wierzba",
+      "pos": "proper noun",
+      "definition": "family name of the ecologist in Text 2",
+      "synonyms": [],
+      "de": "Wierzba (Nachname)"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "a great deal"
+      ],
+      "de": "weit, viel"
+    },
+    "larger": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big (larger = bigger)",
+      "synonyms": [
+        "bigger",
+        "greater"
+      ],
+      "de": "groß (größer)"
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "noun",
+      "definition": "a part of something that is divided among several people",
+      "synonyms": [
+        "portion",
+        "part",
+        "cut"
+      ],
+      "de": "der Anteil"
+    },
+    "survived": {
+      "lemma": "survive",
+      "pos": "verb",
+      "definition": "to stay alive through a danger",
+      "synonyms": [
+        "outlived",
+        "withstood",
+        "endured"
+      ],
+      "de": "überleben"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used instead of repeating a noun (lean ones = lean years)",
+      "synonyms": [
+        "those",
+        "such"
+      ],
+      "de": "einer, eine (statt Wiederholung)"
+    },
+    "predicts": {
+      "lemma": "predict",
+      "pos": "verb",
+      "definition": "to say what will happen",
+      "synonyms": [
+        "forecast",
+        "foretell",
+        "anticipate"
+      ],
+      "de": "vorhersagen"
+    },
+    "pollinated": {
+      "lemma": "pollinate",
+      "pos": "verb",
+      "definition": "to carry pollen to a flower so that it can make seeds",
+      "synonyms": [
+        "fertilize",
+        "fecundate"
+      ],
+      "de": "bestäuben"
+    },
+    "wind": {
+      "lemma": "wind",
+      "pos": "noun",
+      "definition": "air moving across the earth",
+      "synonyms": [
+        "breeze",
+        "gust",
+        "air current"
+      ],
+      "de": "der Wind"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a contrasting statement",
+      "synonyms": [
+        "but",
+        "nevertheless",
+        "yet"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "flower": {
+      "lemma": "flower",
+      "pos": "verb",
+      "definition": "to produce flowers",
+      "synonyms": [
+        "bloom",
+        "blossom"
+      ],
+      "de": "blühen"
+    },
+    "flowers": {
+      "lemma": "flower",
+      "pos": "noun",
+      "definition": "the colored part of a plant that produces seeds",
+      "synonyms": [
+        "blossom",
+        "bloom",
+        "bud"
+      ],
+      "de": "die Blüte, die Blume"
+    },
+    "receive": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to be given something",
+      "synonyms": [
+        "get",
+        "be awarded",
+        "win"
+      ],
+      "de": "erhalten, bekommen"
+    },
+    "pollen": {
+      "lemma": "pollen",
+      "pos": "noun",
+      "definition": "fine powder from flowers that fertilizes other flowers",
+      "synonyms": [
+        "flower dust",
+        "spores"
+      ],
+      "de": "der Pollen, der Blütenstaub"
+    },
+    "neighboring": {
+      "lemma": "neighboring",
+      "pos": "adjective",
+      "definition": "nearby; next to another place",
+      "synonyms": [
+        "nearby",
+        "adjacent",
+        "adjoining"
+      ],
+      "de": "benachbart"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand (shows a contrast)",
+      "synonyms": [
+        "while",
+        "although",
+        "but"
+      ],
+      "de": "während, wohingegen"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "verb",
+      "definition": "to produce (set seed = form seeds after pollination)",
+      "synonyms": [
+        "form",
+        "produce",
+        "develop"
+      ],
+      "de": "ansetzen (Samen)"
+    },
+    "rely": {
+      "lemma": "rely",
+      "pos": "verb",
+      "definition": "to depend on something ('rely on')",
+      "synonyms": [
+        "depend",
+        "count",
+        "lean"
+      ],
+      "de": "sich verlassen (auf)"
+    },
+    "insects": {
+      "lemma": "insect",
+      "pos": "noun",
+      "definition": "a small animal with six legs and a body in three parts, such as a fly or beetle",
+      "synonyms": [
+        "bug",
+        "arthropod"
+      ],
+      "de": "das Insekt"
+    },
+    "pollination": {
+      "lemma": "pollination",
+      "pos": "noun",
+      "definition": "the carrying of pollen to a flower so it can make seeds",
+      "synonyms": [
+        "fertilization",
+        "fecundation"
+      ],
+      "de": "die Bestäubung"
+    },
+    "gain": {
+      "lemma": "gain",
+      "pos": "verb",
+      "definition": "to obtain more of something",
+      "synonyms": [
+        "acquire",
+        "win",
+        "obtain"
+      ],
+      "de": "gewinnen"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "definition": "not much; only a small amount of",
+      "synonyms": [
+        "scant",
+        "small",
+        "slight"
+      ],
+      "de": "wenig, gering"
+    },
+    "flowering": {
+      "lemma": "flower",
+      "pos": "verb",
+      "definition": "to produce flowers",
+      "synonyms": [
+        "blooming",
+        "blossoming"
+      ],
+      "de": "blühen"
+    },
+    "unison": {
+      "lemma": "unison",
+      "pos": "noun",
+      "definition": "doing something at the same time (in unison = together)",
+      "synonyms": [
+        "concert",
+        "harmony",
+        "synchrony"
+      ],
+      "de": "der Einklang (in unison = gleichzeitig)"
+    },
+    "rarely": {
+      "lemma": "rarely",
+      "pos": "adverb",
+      "definition": "not often",
+      "synonyms": [
+        "seldom",
+        "infrequently",
+        "hardly ever"
+      ],
+      "de": "selten"
+    },
+    "abound": {
+      "lemma": "abound",
+      "pos": "verb",
+      "definition": "to be present in great numbers",
+      "synonyms": [
+        "teem",
+        "proliferate",
+        "thrive"
+      ],
+      "de": "reichlich vorhanden sein"
+    },
+    "based": {
+      "lemma": "base",
+      "pos": "verb",
+      "definition": "used in \"based on\": using something as the reason or starting point",
+      "synonyms": [
+        "founded",
+        "grounded",
+        "relying"
+      ],
+      "de": "basierend (auf), ausgehend (von)"
+    },
+    "texts": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a written passage",
+      "synonyms": [
+        "passages",
+        "writings",
+        "excerpts"
+      ],
+      "de": "der Text"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "respond": {
+      "lemma": "respond",
+      "pos": "verb",
+      "definition": "to react or reply to something",
+      "synonyms": [
+        "reply",
+        "react",
+        "answer"
+      ],
+      "de": "reagieren, antworten"
+    },
+    "claim": {
+      "lemma": "claim",
+      "pos": "noun",
+      "definition": "a statement that something is true",
+      "synonyms": [
+        "assertion",
+        "contention",
+        "argument"
+      ],
+      "de": "die Behauptung"
+    },
+    "accept": {
+      "lemma": "accept",
+      "pos": "verb",
+      "definition": "to agree that something is true or correct",
+      "synonyms": [
+        "endorse",
+        "agree with",
+        "embrace"
+      ],
+      "de": "akzeptieren, annehmen"
+    },
+    "favors": {
+      "lemma": "favor",
+      "pos": "verb",
+      "definition": "to give an advantage to",
+      "synonyms": [
+        "benefits",
+        "helps",
+        "rewards"
+      ],
+      "de": "begünstigen"
+    },
+    "doubt": {
+      "lemma": "doubt",
+      "pos": "verb",
+      "definition": "to feel uncertain that something is true",
+      "synonyms": [
+        "question",
+        "distrust",
+        "disbelieve"
+      ],
+      "de": "bezweifeln"
+    },
+    "leave": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to cause something to remain in a certain state",
+      "synonyms": [
+        "let",
+        "allow",
+        "keep"
+      ],
+      "de": "lassen, übrig lassen"
+    },
+    "uneaten": {
+      "lemma": "uneaten",
+      "pos": "adjective",
+      "definition": "not eaten",
+      "synonyms": [
+        "untouched",
+        "unconsumed",
+        "left over"
+      ],
+      "de": "ungefressen"
+    },
+    "note": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to mention or point out",
+      "synonyms": [
+        "point out",
+        "remark",
+        "observe"
+      ],
+      "de": "anmerken, hervorheben"
+    },
+    "grow": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to live and develop in a particular place",
+      "synonyms": [
+        "thrive",
+        "develop",
+        "flourish"
+      ],
+      "de": "wachsen"
+    },
+    "grant": {
+      "lemma": "grant",
+      "pos": "verb",
+      "definition": "to admit that something is true",
+      "synonyms": [
+        "concede",
+        "admit",
+        "allow"
+      ],
+      "de": "zugeben, einräumen"
+    },
+    "helps": {
+      "lemma": "help",
+      "pos": "verb",
+      "definition": "to make something easier or better",
+      "synonyms": [
+        "aid",
+        "assist",
+        "benefit"
+      ],
+      "de": "helfen"
+    },
+    "question": {
+      "lemma": "question",
+      "pos": "verb",
+      "definition": "to express doubt about something",
+      "synonyms": [
+        "doubt",
+        "challenge",
+        "query"
+      ],
+      "de": "bezweifeln, infrage stellen"
+    },
+    "advantage": {
+      "lemma": "advantage",
+      "pos": "noun",
+      "definition": "something that puts one in a better position than others",
+      "synonyms": [
+        "edge",
+        "benefit",
+        "superiority"
+      ],
+      "de": "der Vorteil"
+    },
+    "explains": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give a reason for something",
+      "synonyms": [
+        "clarify",
+        "account for",
+        "illustrate"
+      ],
+      "de": "erklären"
+    },
+    "habit": {
+      "lemma": "habit",
+      "pos": "noun",
+      "definition": "a typical way that a plant or animal grows or behaves",
+      "synonyms": [
+        "trait",
+        "behavior",
+        "tendency"
+      ],
+      "de": "die Eigenart, die Gewohnheit"
+    },
+    "arose": {
+      "lemma": "arise",
+      "pos": "verb",
+      "definition": "to come into being",
+      "synonyms": [
+        "emerge",
+        "appear",
+        "originate"
+      ],
+      "de": "entstehen"
+    },
+    "argue": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "scarce": {
+      "lemma": "scarce",
+      "pos": "adjective",
+      "definition": "present only in small numbers or amounts",
+      "synonyms": [
+        "rare",
+        "sparse",
+        "few",
+        "lacking"
+      ],
+      "de": "selten, knapp"
+    },
+    "feeding": {
+      "lemma": "feeding",
+      "pos": "noun",
+      "definition": "the eating of food by animals",
+      "synonyms": [
+        "eating",
+        "foraging",
+        "grazing"
+      ],
+      "de": "das Fressen"
+    },
+    "shaped": {
+      "lemma": "shape",
+      "pos": "verb",
+      "definition": "to influence the form of something",
+      "synonyms": [
+        "formed",
+        "molded",
+        "influenced"
+      ],
+      "de": "prägen, formen"
+    },
+    "produce": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to make or yield something naturally",
+      "synonyms": [
+        "yield",
+        "bear",
+        "make"
+      ],
+      "de": "hervorbringen"
+    }
+  }
+}

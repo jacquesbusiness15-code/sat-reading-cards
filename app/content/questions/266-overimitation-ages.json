@@ -1,0 +1,958 @@
+{
+  "id": "q-overimitation-ages",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "blocks": [
+    {
+      "label": "Text 1",
+      "text": "When preschoolers watch an adult open a puzzle box, they often copy every step, including actions, such as tapping the lid with a feather, that plainly do nothing to open it. Chimpanzees given the same demonstration seldom copy such steps. Psychologist Helen Marsh argues that this \"overimitation\" arises because young children cannot yet tell which of an adult's actions bring about an outcome, so they treat everything the adult does on purpose as causally necessary: when in doubt, they copy it all."
+    },
+    {
+      "label": "Text 2",
+      "text": "Developmental psychologist Kofi Asante showed children an adult opening a puzzle box with two needless steps. Afterward, asked which steps \"didn't need doing,\" most four-year-olds named the right ones, yet most of them still performed those steps when handed the box, even with the adult out of the room. Three-year-olds, by contrast, usually could not say which steps were needless, though they copied them at about the same rate."
+    }
+  ],
+  "question": "Based on the texts, how would Asante (Text 2) most likely respond to Marsh's explanation of overimitation in Text 1?",
+  "choices": {
+    "A": "He would grant that her account may explain why four-year-olds copy needless steps but doubt that it explains the same behavior in three-year-olds.",
+    "B": "Rather than confusion, he would say, a wish for the adult's approval is what chiefly leads children to copy steps that do nothing.",
+    "C": "Children of both ages, he would maintain, treat everything an adult does on purpose as causally necessary, just as her account predicts.",
+    "D": "Her account, he would suggest, may fit the younger children he studied but leaves unexplained why older ones who recognize needless steps still perform them."
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "Marsh says children overimitate because they cannot tell which steps matter. Asante's three-year-olds fit that: they \"usually could not say which steps were needless\" and copied them. His four-year-olds do not: most \"named the right ones\" yet still performed the steps. So her account may cover the younger children, but it cannot explain why the older ones, who know the steps are needless, still copy them.",
+  "why": {
+    "A": "The strongest trap: it has the right grant-then-doubt shape but swaps the ages. It is the four-year-olds who could name the needless steps, so they are the ones Marsh's account fails to explain; the three-year-olds fit it.",
+    "B": "Approval is a familiar alternative explanation, but Text 2 points against it: the four-year-olds performed the steps \"even with the adult out of the room,\" where there was no one to please.",
+    "C": "Reuses Text 1's wording, but Text 2 shows that most four-year-olds knew which steps were needless, so they do not treat every step as causally necessary."
+  },
+  "glossary": {
+    "preschoolers": {
+      "lemma": "preschooler",
+      "pos": "noun",
+      "definition": "a child too young for school, usually aged two to five",
+      "synonyms": [
+        "young child",
+        "toddler",
+        "infant"
+      ],
+      "de": "das Vorschulkind, das Kindergartenkind"
+    },
+    "watch": {
+      "lemma": "watch",
+      "pos": "verb",
+      "definition": "to look at something for a time",
+      "synonyms": [
+        "observe",
+        "view",
+        "see"
+      ],
+      "de": "zusehen, beobachten"
+    },
+    "adult": {
+      "lemma": "adult",
+      "pos": "noun",
+      "definition": "a fully grown person",
+      "synonyms": [
+        "grown-up",
+        "grown person"
+      ],
+      "de": "der/die Erwachsene"
+    },
+    "open": {
+      "lemma": "open",
+      "pos": "verb",
+      "definition": "to cause something to be no longer closed",
+      "synonyms": [
+        "unlock",
+        "unseal",
+        "unfasten"
+      ],
+      "de": "öffnen"
+    },
+    "puzzle": {
+      "lemma": "puzzle box",
+      "pos": "noun",
+      "definition": "\"puzzle box\": a box that can be opened only by doing certain steps",
+      "synonyms": [
+        "trick box",
+        "problem box"
+      ],
+      "de": "die Rätselbox, die Problemkiste"
+    },
+    "box": {
+      "lemma": "box",
+      "pos": "noun",
+      "definition": "a container with flat sides",
+      "synonyms": [
+        "crate",
+        "case",
+        "container"
+      ],
+      "de": "die Kiste, der Kasten"
+    },
+    "copy": {
+      "lemma": "copy",
+      "pos": "verb",
+      "definition": "to do the same thing as someone else",
+      "synonyms": [
+        "imitate",
+        "mimic",
+        "reproduce"
+      ],
+      "de": "nachmachen, nachahmen"
+    },
+    "step": {
+      "lemma": "step",
+      "pos": "noun",
+      "definition": "one action in a series of actions",
+      "synonyms": [
+        "stage",
+        "move",
+        "action"
+      ],
+      "de": "der Schritt"
+    },
+    "including": {
+      "lemma": "include",
+      "pos": "verb",
+      "definition": "to contain as a part (\"including\": as well as)",
+      "synonyms": [
+        "comprising",
+        "counting",
+        "involving"
+      ],
+      "de": "einschließlich"
+    },
+    "actions": {
+      "lemma": "action",
+      "pos": "noun",
+      "definition": "a thing that someone does",
+      "synonyms": [
+        "act",
+        "deed",
+        "move"
+      ],
+      "de": "die Handlung"
+    },
+    "tapping": {
+      "lemma": "tap",
+      "pos": "verb",
+      "definition": "hitting something lightly",
+      "synonyms": [
+        "knocking",
+        "patting",
+        "rapping"
+      ],
+      "de": "antippen, klopfen"
+    },
+    "lid": {
+      "lemma": "lid",
+      "pos": "noun",
+      "definition": "the top cover of a box or container",
+      "synonyms": [
+        "cover",
+        "top",
+        "cap"
+      ],
+      "de": "der Deckel"
+    },
+    "feather": {
+      "lemma": "feather",
+      "pos": "noun",
+      "definition": "one of the light, soft parts that cover a bird's body",
+      "synonyms": [
+        "plume",
+        "quill"
+      ],
+      "de": "die Feder"
+    },
+    "plainly": {
+      "lemma": "plainly",
+      "pos": "adverb",
+      "definition": "clearly; in a way easy to see",
+      "synonyms": [
+        "clearly",
+        "obviously",
+        "evidently"
+      ],
+      "de": "offensichtlich, eindeutig"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "definition": "not anything",
+      "synonyms": [
+        "zero",
+        "nil",
+        "naught"
+      ],
+      "de": "nichts"
+    },
+    "chimpanzees": {
+      "lemma": "chimpanzee",
+      "pos": "noun",
+      "definition": "an African ape, one of the closest living relatives of humans",
+      "synonyms": [
+        "chimps",
+        "apes"
+      ],
+      "de": "der Schimpanse"
+    },
+    "given": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "shown or provided with something",
+      "synonyms": [
+        "shown",
+        "offered",
+        "provided"
+      ],
+      "de": "gegeben, gezeigt bekommen"
+    },
+    "demonstration": {
+      "lemma": "demonstration",
+      "pos": "noun",
+      "definition": "showing how something is done by doing it",
+      "synonyms": [
+        "display",
+        "illustration",
+        "performance"
+      ],
+      "de": "die Vorführung"
+    },
+    "seldom": {
+      "lemma": "seldom",
+      "pos": "adverb",
+      "definition": "not often",
+      "synonyms": [
+        "rarely",
+        "infrequently",
+        "hardly ever"
+      ],
+      "de": "selten"
+    },
+    "steps": {
+      "lemma": "step",
+      "pos": "noun",
+      "definition": "actions in a series of actions",
+      "synonyms": [
+        "stages",
+        "moves",
+        "actions"
+      ],
+      "de": "der Schritt"
+    },
+    "psychologist": {
+      "lemma": "psychologist",
+      "pos": "noun",
+      "definition": "an expert who studies the mind and behavior",
+      "synonyms": [
+        "behavioral scientist",
+        "mind researcher"
+      ],
+      "de": "der Psychologe, die Psychologin"
+    },
+    "helen": {
+      "lemma": "Helen",
+      "pos": "proper noun",
+      "definition": "first name of the invented psychologist Helen Marsh in Text 1",
+      "synonyms": [],
+      "de": "Helen (Vorname)"
+    },
+    "marsh": {
+      "lemma": "Marsh",
+      "pos": "proper noun",
+      "definition": "family name of the invented psychologist Helen Marsh in Text 1",
+      "synonyms": [],
+      "de": "Marsh (Nachname)"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons for a view",
+      "synonyms": [
+        "contend",
+        "maintain",
+        "claim"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "overimitation": {
+      "lemma": "overimitation",
+      "pos": "noun",
+      "definition": "copying even the actions that do nothing to reach a goal",
+      "synonyms": [
+        "overcopying",
+        "excess imitation"
+      ],
+      "de": "die Überimitation"
+    },
+    "arises": {
+      "lemma": "arise",
+      "pos": "verb",
+      "definition": "to come into being; to result from something",
+      "synonyms": [
+        "emerges",
+        "stems",
+        "originates"
+      ],
+      "de": "entstehen"
+    },
+    "young": {
+      "lemma": "young",
+      "pos": "adjective",
+      "definition": "having lived for only a short time",
+      "synonyms": [
+        "little",
+        "juvenile",
+        "youthful"
+      ],
+      "de": "jung, klein"
+    },
+    "children": {
+      "lemma": "child",
+      "pos": "noun",
+      "definition": "a young human being",
+      "synonyms": [
+        "kids",
+        "youngsters",
+        "young people"
+      ],
+      "de": "das Kind"
+    },
+    "tell": {
+      "lemma": "tell",
+      "pos": "verb",
+      "definition": "to recognize a difference (\"tell apart\")",
+      "synonyms": [
+        "distinguish",
+        "differentiate",
+        "discern"
+      ],
+      "de": "unterscheiden"
+    },
+    "bring": {
+      "lemma": "bring about",
+      "pos": "verb",
+      "definition": "\"bring about\": to cause something to happen",
+      "synonyms": [
+        "cause",
+        "produce",
+        "effect"
+      ],
+      "de": "bewirken, herbeiführen"
+    },
+    "outcome": {
+      "lemma": "outcome",
+      "pos": "noun",
+      "definition": "the result of an action or event",
+      "synonyms": [
+        "result",
+        "consequence",
+        "upshot"
+      ],
+      "de": "das Ergebnis, der Ausgang"
+    },
+    "treat": {
+      "lemma": "treat",
+      "pos": "verb",
+      "definition": "to regard or deal with something in a certain way",
+      "synonyms": [
+        "regard",
+        "consider",
+        "handle"
+      ],
+      "de": "behandeln, betrachten"
+    },
+    "everything": {
+      "lemma": "everything",
+      "pos": "pronoun",
+      "definition": "all things",
+      "synonyms": [
+        "all",
+        "each thing",
+        "the whole lot"
+      ],
+      "de": "alles"
+    },
+    "purpose": {
+      "lemma": "purpose",
+      "pos": "noun",
+      "definition": "the reason something is done",
+      "synonyms": [
+        "aim",
+        "goal",
+        "function"
+      ],
+      "de": "der Zweck"
+    },
+    "causally": {
+      "lemma": "causally",
+      "pos": "adverb",
+      "definition": "as a cause; in a way that makes something happen",
+      "synonyms": [
+        "as a cause",
+        "causatively"
+      ],
+      "de": "ursächlich, kausal"
+    },
+    "necessary": {
+      "lemma": "necessary",
+      "pos": "adjective",
+      "definition": "needed; required",
+      "synonyms": [
+        "needed",
+        "essential",
+        "required"
+      ],
+      "de": "notwendig"
+    },
+    "doubt": {
+      "lemma": "doubt",
+      "pos": "verb",
+      "definition": "to think that something is probably not true",
+      "synonyms": [
+        "question",
+        "distrust",
+        "be skeptical of"
+      ],
+      "de": "bezweifeln"
+    },
+    "developmental": {
+      "lemma": "developmental",
+      "pos": "adjective",
+      "definition": "concerning how children grow and change in mind and behavior",
+      "synonyms": [
+        "growth-related",
+        "maturational"
+      ],
+      "de": "Entwicklungs-"
+    },
+    "kofi": {
+      "lemma": "Kofi",
+      "pos": "proper noun",
+      "definition": "first name of the invented psychologist Kofi Asante in Text 2",
+      "synonyms": [],
+      "de": "Kofi (Vorname)"
+    },
+    "asante": {
+      "lemma": "Asante",
+      "pos": "proper noun",
+      "definition": "family name of the invented psychologist Kofi Asante in Text 2",
+      "synonyms": [],
+      "de": "Asante (Nachname)"
+    },
+    "showed": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to let someone see something",
+      "synonyms": [
+        "displayed",
+        "presented",
+        "demonstrated"
+      ],
+      "de": "zeigen"
+    },
+    "opening": {
+      "lemma": "open",
+      "pos": "verb",
+      "definition": "making something no longer closed",
+      "synonyms": [
+        "unlocking",
+        "unsealing"
+      ],
+      "de": "öffnen"
+    },
+    "needless": {
+      "lemma": "needless",
+      "pos": "adjective",
+      "definition": "not needed; serving no purpose",
+      "synonyms": [
+        "unnecessary",
+        "pointless",
+        "superfluous"
+      ],
+      "de": "unnötig, überflüssig"
+    },
+    "afterward": {
+      "lemma": "afterward",
+      "pos": "adverb",
+      "definition": "at a later time",
+      "synonyms": [
+        "later",
+        "subsequently",
+        "then"
+      ],
+      "de": "danach, später"
+    },
+    "asked": {
+      "lemma": "ask",
+      "pos": "verb",
+      "definition": "to put a question to someone",
+      "synonyms": [
+        "questioned",
+        "queried",
+        "quizzed"
+      ],
+      "de": "fragen"
+    },
+    "need": {
+      "lemma": "need",
+      "pos": "verb",
+      "definition": "to require something",
+      "synonyms": [
+        "require",
+        "must have",
+        "want"
+      ],
+      "de": "brauchen"
+    },
+    "four-year-olds": {
+      "lemma": "four-year-old",
+      "pos": "noun",
+      "definition": "a child who is four years old",
+      "synonyms": [
+        "four-year-old child",
+        "preschooler"
+      ],
+      "de": "der/die Vierjährige"
+    },
+    "named": {
+      "lemma": "name",
+      "pos": "verb",
+      "definition": "to say which ones are meant",
+      "synonyms": [
+        "identified",
+        "specified",
+        "pointed out"
+      ],
+      "de": "nennen, benennen"
+    },
+    "right": {
+      "lemma": "right",
+      "pos": "adjective",
+      "definition": "correct",
+      "synonyms": [
+        "correct",
+        "proper",
+        "accurate"
+      ],
+      "de": "richtig"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used instead of repeating a noun (\"the right ones\" = the right steps)",
+      "synonyms": [
+        "ones",
+        "those"
+      ],
+      "de": "die (richtigen)"
+    },
+    "performed": {
+      "lemma": "perform",
+      "pos": "verb",
+      "definition": "to carry out an action",
+      "synonyms": [
+        "carried out",
+        "did",
+        "executed"
+      ],
+      "de": "ausführen"
+    },
+    "handed": {
+      "lemma": "hand",
+      "pos": "verb",
+      "definition": "to give something to someone by hand",
+      "synonyms": [
+        "given",
+        "passed",
+        "delivered"
+      ],
+      "de": "reichen, übergeben"
+    },
+    "room": {
+      "lemma": "room",
+      "pos": "noun",
+      "definition": "a part of a building with walls, floor and ceiling",
+      "synonyms": [
+        "chamber",
+        "space"
+      ],
+      "de": "der Raum, das Zimmer"
+    },
+    "three-year-olds": {
+      "lemma": "three-year-old",
+      "pos": "noun",
+      "definition": "a child who is three years old",
+      "synonyms": [
+        "three-year-old child",
+        "toddler"
+      ],
+      "de": "der/die Dreijährige"
+    },
+    "contrast": {
+      "lemma": "contrast",
+      "pos": "noun",
+      "definition": "a clear difference between things; \"by contrast\" introduces an opposite point",
+      "synonyms": [
+        "difference",
+        "opposition",
+        "distinction"
+      ],
+      "de": "der Gegensatz; by contrast: im Gegensatz dazu"
+    },
+    "usually": {
+      "lemma": "usually",
+      "pos": "adverb",
+      "definition": "in most cases",
+      "synonyms": [
+        "normally",
+        "generally",
+        "typically"
+      ],
+      "de": "gewöhnlich, meistens"
+    },
+    "say": {
+      "lemma": "say",
+      "pos": "verb",
+      "definition": "to state in words",
+      "synonyms": [
+        "state",
+        "declare",
+        "write"
+      ],
+      "de": "sagen"
+    },
+    "copied": {
+      "lemma": "copy",
+      "pos": "verb",
+      "definition": "did the same thing as someone else",
+      "synonyms": [
+        "imitated",
+        "mimicked",
+        "reproduced"
+      ],
+      "de": "nachmachen, nachahmen"
+    },
+    "rate": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "how often something happens, measured against a total",
+      "synonyms": [
+        "frequency",
+        "proportion",
+        "ratio"
+      ],
+      "de": "die Rate, die Quote"
+    },
+    "based": {
+      "lemma": "base",
+      "pos": "verb",
+      "definition": "used in \"based on\": using something as the reason or starting point",
+      "synonyms": [
+        "founded",
+        "grounded",
+        "relying"
+      ],
+      "de": "basierend (auf), ausgehend (von)"
+    },
+    "texts": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a written passage",
+      "synonyms": [
+        "passages",
+        "writings",
+        "excerpts"
+      ],
+      "de": "der Text"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "respond": {
+      "lemma": "respond",
+      "pos": "verb",
+      "definition": "to act in reaction to something",
+      "synonyms": [
+        "react",
+        "reply",
+        "adjust"
+      ],
+      "de": "reagieren"
+    },
+    "explanation": {
+      "lemma": "explanation",
+      "pos": "noun",
+      "definition": "a reason or account that makes something clear",
+      "synonyms": [
+        "account",
+        "reason",
+        "interpretation"
+      ],
+      "de": "die Erklärung"
+    },
+    "grant": {
+      "lemma": "grant",
+      "pos": "verb",
+      "definition": "to admit that something is true",
+      "synonyms": [
+        "concede",
+        "admit",
+        "allow"
+      ],
+      "de": "zugeben, einräumen"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "noun",
+      "definition": "an explanation or report of something",
+      "synonyms": [
+        "explanation",
+        "report",
+        "version"
+      ],
+      "de": "die Darstellung, die Erklärung"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give the reason for something",
+      "synonyms": [
+        "account for",
+        "clarify",
+        "make clear"
+      ],
+      "de": "erklären"
+    },
+    "explains": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give a reason for something",
+      "synonyms": [
+        "clarify",
+        "account for",
+        "illustrate"
+      ],
+      "de": "erklären"
+    },
+    "behavior": {
+      "lemma": "behavior",
+      "pos": "noun",
+      "definition": "the way a person acts",
+      "synonyms": [
+        "conduct",
+        "actions",
+        "manner"
+      ],
+      "de": "das Verhalten"
+    },
+    "confusion": {
+      "lemma": "confusion",
+      "pos": "noun",
+      "definition": "a state of not understanding clearly",
+      "synonyms": [
+        "bewilderment",
+        "uncertainty",
+        "muddle"
+      ],
+      "de": "die Verwirrung"
+    },
+    "wish": {
+      "lemma": "wish",
+      "pos": "noun",
+      "definition": "a desire to have or get something",
+      "synonyms": [
+        "desire",
+        "longing",
+        "want"
+      ],
+      "de": "der Wunsch"
+    },
+    "approval": {
+      "lemma": "approval",
+      "pos": "noun",
+      "definition": "the feeling that someone has done something good",
+      "synonyms": [
+        "praise",
+        "favor",
+        "acceptance"
+      ],
+      "de": "die Anerkennung, die Zustimmung"
+    },
+    "chiefly": {
+      "lemma": "chiefly",
+      "pos": "adverb",
+      "definition": "mainly; more than anything else",
+      "synonyms": [
+        "mainly",
+        "mostly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "leads": {
+      "lemma": "lead",
+      "pos": "verb",
+      "definition": "to cause someone to do something",
+      "synonyms": [
+        "causes",
+        "drives",
+        "prompts"
+      ],
+      "de": "veranlassen, dazu bringen"
+    },
+    "ages": {
+      "lemma": "age",
+      "pos": "noun",
+      "definition": "how old a person is",
+      "synonyms": [
+        "years",
+        "life stages"
+      ],
+      "de": "das Alter"
+    },
+    "maintain": {
+      "lemma": "maintain",
+      "pos": "verb",
+      "definition": "to state firmly that something is true",
+      "synonyms": [
+        "claim",
+        "assert",
+        "insist"
+      ],
+      "de": "behaupten, die Ansicht vertreten"
+    },
+    "predicts": {
+      "lemma": "predict",
+      "pos": "verb",
+      "definition": "to say what will happen",
+      "synonyms": [
+        "forecast",
+        "foretell",
+        "anticipate"
+      ],
+      "de": "vorhersagen"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show that something is probably true",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "fit": {
+      "lemma": "fit",
+      "pos": "verb",
+      "definition": "to agree with or match",
+      "synonyms": [
+        "match",
+        "suit",
+        "agree with"
+      ],
+      "de": "passen (zu)"
+    },
+    "younger": {
+      "lemma": "young",
+      "pos": "adjective",
+      "definition": "having existed for a shorter time",
+      "synonyms": [
+        "newer",
+        "less old"
+      ],
+      "de": "jünger"
+    },
+    "studied": {
+      "lemma": "study",
+      "pos": "verb",
+      "definition": "to examine something carefully in order to learn about it",
+      "synonyms": [
+        "examined",
+        "researched",
+        "investigated"
+      ],
+      "de": "untersuchen, erforschen"
+    },
+    "leaves": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to let something stay in a certain state",
+      "synonyms": [
+        "keeps",
+        "lets remain",
+        "allows to stay"
+      ],
+      "de": "lassen"
+    },
+    "unexplained": {
+      "lemma": "unexplained",
+      "pos": "adjective",
+      "definition": "not made clear or accounted for",
+      "synonyms": [
+        "unaccounted for",
+        "mysterious",
+        "inexplicable"
+      ],
+      "de": "ungeklärt"
+    },
+    "older": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "having lived many years",
+      "synonyms": [
+        "elderly",
+        "senior",
+        "aged"
+      ],
+      "de": "älter"
+    },
+    "recognize": {
+      "lemma": "recognize",
+      "pos": "verb",
+      "definition": "to see and accept that something is true",
+      "synonyms": [
+        "realize",
+        "identify",
+        "know"
+      ],
+      "de": "erkennen"
+    },
+    "perform": {
+      "lemma": "perform",
+      "pos": "verb",
+      "definition": "to carry out an action",
+      "synonyms": [
+        "carry out",
+        "do",
+        "execute"
+      ],
+      "de": "ausführen"
+    }
+  }
+}

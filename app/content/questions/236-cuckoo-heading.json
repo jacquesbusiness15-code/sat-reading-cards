@@ -1,0 +1,1208 @@
+{
+  "id": "q-cuckoo-heading",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "blocks": [
+    {
+      "label": "Text 1",
+      "text": "Common cuckoos are raised entirely by birds of other species, so a young cuckoo leaving Finland for its first winter in Africa cannot follow its parents, which departed weeks earlier. Satellite tags show that such juveniles nonetheless settle in the same Congo-basin forests that adults use. Ornithologist Tapio Rautio argues that each juvenile must therefore inherit a program specifying nothing more than a compass heading and a duration of flight: by holding the heading for the allotted weeks, a bird would arrive in the right region without knowing where that region lies."
+    },
+    {
+      "label": "Text 2",
+      "text": "Juvenile cuckoos tracked by ecologist Ines Halvorsen did reach the adults' wintering forests, although by routes noticeably farther west than those of adults. In a second group, Halvorsen moved juveniles about 1,000 kilometers east of their natal area shortly before they would have departed. Released there, the birds did not simply set off on the heading typical of their population; most shifted course and still ended the season within the usual wintering range."
+    }
+  ],
+  "question": "Based on the texts, how would Halvorsen (Text 2) most likely respond to Rautio's argument in Text 1?",
+  "choices": {
+    "A": "Granting that juveniles inherit a fixed compass heading, she would contend that they also learn where the wintering forests lie from older cuckoos met along the way.",
+    "B": "She would accept that the birds manage without guidance from experienced cuckoos yet doubt that a direction and a travel time alone explain how they find their destination.",
+    "C": "Noting that juveniles travel by routes farther west than those of adults, she would regard Rautio's account of the inherited program as unchallenged.",
+    "D": "While agreeing that young cuckoos reach the wintering range on their own, she would question whether they settle in the same forests that adults use."
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "Rautio says the inherited program holds \"nothing more than a compass heading and a duration of flight.\" A bird moved 1,000 km east that kept its population's heading for the usual time would end up 1,000 km east of the right region. Halvorsen's displaced juveniles instead \"shifted course\" and still reached the usual range, so they must have some information about where the destination lies. She does not question the other half of Rautio's view: the displaced birds, like all juveniles, found the range with no adults to follow.",
+  "why": {
+    "A": "Wrong on both halves. Halvorsen's displaced birds did not keep a fixed heading (they \"shifted course\"), and nothing in Text 2 mentions learning from older cuckoos along the route.",
+    "C": "The western routes are a real detail of Text 2, but they are not what bears on Rautio's argument. The displacement experiment does, and it challenges the \"nothing more than a heading and a duration\" program.",
+    "D": "Contradicted by Text 2's first sentence: Halvorsen's juveniles \"did reach the adults' wintering forests.\""
+  },
+  "glossary": {
+    "common": {
+      "lemma": "common",
+      "pos": "adjective",
+      "definition": "in a bird's name: the ordinary, widespread kind of that bird",
+      "synonyms": [
+        "ordinary",
+        "widespread",
+        "usual"
+      ],
+      "de": "gewöhnlich, Wald- (im Vogelnamen: Kuckuck)"
+    },
+    "cuckoos": {
+      "lemma": "cuckoo",
+      "pos": "noun",
+      "definition": "a grey bird that lays its eggs in the nests of other birds, which then raise its young",
+      "synonyms": [
+        "brood parasite",
+        "cuckoo bird"
+      ],
+      "de": "der Kuckuck"
+    },
+    "cuckoo": {
+      "lemma": "cuckoo",
+      "pos": "noun",
+      "definition": "a grey bird that lays its eggs in the nests of other birds, which then raise its young",
+      "synonyms": [
+        "brood parasite",
+        "cuckoo bird"
+      ],
+      "de": "der Kuckuck"
+    },
+    "raised": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to feed and care for young animals until they are grown",
+      "synonyms": [
+        "rear",
+        "bring up",
+        "nurture"
+      ],
+      "de": "aufziehen"
+    },
+    "entirely": {
+      "lemma": "entirely",
+      "pos": "adverb",
+      "definition": "completely; in every part",
+      "synonyms": [
+        "completely",
+        "wholly",
+        "totally"
+      ],
+      "de": "ganz, vollständig"
+    },
+    "birds": {
+      "lemma": "bird",
+      "pos": "noun",
+      "definition": "an animal with feathers and wings that lays eggs",
+      "synonyms": [
+        "fowl",
+        "avian",
+        "feathered creature"
+      ],
+      "de": "der Vogel"
+    },
+    "bird": {
+      "lemma": "bird",
+      "pos": "noun",
+      "definition": "an animal with feathers and wings that lays eggs",
+      "synonyms": [
+        "fowl",
+        "avian",
+        "feathered creature"
+      ],
+      "de": "der Vogel"
+    },
+    "species": {
+      "lemma": "species",
+      "pos": "noun",
+      "definition": "a group of living things of the same kind that can breed together",
+      "synonyms": [
+        "kind",
+        "type",
+        "variety"
+      ],
+      "de": "die Art, die Spezies"
+    },
+    "young": {
+      "lemma": "young",
+      "pos": "adjective",
+      "definition": "born not long ago; not yet adult",
+      "synonyms": [
+        "juvenile",
+        "immature",
+        "new"
+      ],
+      "de": "jung"
+    },
+    "leaving": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to go away from a place",
+      "synonyms": [
+        "depart",
+        "quit",
+        "set out from"
+      ],
+      "de": "verlassen"
+    },
+    "finland": {
+      "lemma": "Finland",
+      "pos": "proper noun",
+      "definition": "a country in northern Europe",
+      "synonyms": [],
+      "de": "Finnland"
+    },
+    "winter": {
+      "lemma": "winter",
+      "pos": "noun",
+      "definition": "the coldest season of the year",
+      "synonyms": [
+        "cold season",
+        "wintertime"
+      ],
+      "de": "der Winter"
+    },
+    "africa": {
+      "lemma": "Africa",
+      "pos": "proper noun",
+      "definition": "the continent south of Europe",
+      "synonyms": [],
+      "de": "Afrika"
+    },
+    "follow": {
+      "lemma": "follow",
+      "pos": "verb",
+      "definition": "to go after someone along the same way",
+      "synonyms": [
+        "trail",
+        "track",
+        "go after"
+      ],
+      "de": "folgen"
+    },
+    "parents": {
+      "lemma": "parent",
+      "pos": "noun",
+      "definition": "a mother or father",
+      "synonyms": [
+        "mother or father",
+        "progenitor",
+        "begetter"
+      ],
+      "de": "das Elternteil; die Eltern"
+    },
+    "departed": {
+      "lemma": "depart",
+      "pos": "verb",
+      "definition": "to leave, especially to start a journey",
+      "synonyms": [
+        "leave",
+        "set off",
+        "go away"
+      ],
+      "de": "aufbrechen, abfliegen"
+    },
+    "weeks": {
+      "lemma": "week",
+      "pos": "noun",
+      "definition": "a period of seven days",
+      "synonyms": [
+        "seven days",
+        "sennight"
+      ],
+      "de": "die Woche"
+    },
+    "earlier": {
+      "lemma": "earlier",
+      "pos": "adverb",
+      "definition": "at a time before the time spoken about",
+      "synonyms": [
+        "before",
+        "previously",
+        "beforehand"
+      ],
+      "de": "früher, zuvor"
+    },
+    "satellite": {
+      "lemma": "satellite",
+      "pos": "noun",
+      "definition": "used before a noun: sending signals by way of a spacecraft that circles the earth",
+      "synonyms": [
+        "orbital",
+        "space-based",
+        "GPS"
+      ],
+      "de": "der Satellit; Satelliten-"
+    },
+    "tags": {
+      "lemma": "tag",
+      "pos": "noun",
+      "definition": "a small device fixed to an animal to record or send where it goes",
+      "synonyms": [
+        "tracker",
+        "transmitter",
+        "marker"
+      ],
+      "de": "der Sender, die Markierung"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to make clear that something is true",
+      "synonyms": [
+        "reveal",
+        "demonstrate",
+        "indicate"
+      ],
+      "de": "zeigen"
+    },
+    "juveniles": {
+      "lemma": "juvenile",
+      "pos": "noun",
+      "definition": "a young animal that is not yet adult",
+      "synonyms": [
+        "youngster",
+        "young bird",
+        "fledgling"
+      ],
+      "de": "das Jungtier, der Jungvogel"
+    },
+    "juvenile": {
+      "lemma": "juvenile",
+      "pos": "noun",
+      "definition": "a young animal that is not yet adult",
+      "synonyms": [
+        "youngster",
+        "young bird",
+        "fledgling"
+      ],
+      "de": "das Jungtier, der Jungvogel"
+    },
+    "nonetheless": {
+      "lemma": "nonetheless",
+      "pos": "adverb",
+      "definition": "in spite of what was just said",
+      "synonyms": [
+        "nevertheless",
+        "even so",
+        "still"
+      ],
+      "de": "dennoch, trotzdem"
+    },
+    "settle": {
+      "lemma": "settle",
+      "pos": "verb",
+      "definition": "to come to stay in a place",
+      "synonyms": [
+        "stay",
+        "lodge",
+        "take up residence"
+      ],
+      "de": "sich niederlassen"
+    },
+    "congo-basin": {
+      "lemma": "Congo basin",
+      "pos": "proper noun",
+      "definition": "the large rainforest region around the Congo River in central Africa",
+      "synonyms": [],
+      "de": "Kongobecken-"
+    },
+    "forests": {
+      "lemma": "forest",
+      "pos": "noun",
+      "definition": "a large area covered with trees",
+      "synonyms": [
+        "woodland",
+        "woods",
+        "jungle"
+      ],
+      "de": "der Wald"
+    },
+    "adults": {
+      "lemma": "adult",
+      "pos": "noun",
+      "definition": "a fully grown animal",
+      "synonyms": [
+        "grown bird",
+        "mature animal",
+        "grown-up"
+      ],
+      "de": "der Altvogel, das ausgewachsene Tier"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to make use of a place regularly",
+      "synonyms": [
+        "occupy",
+        "frequent",
+        "employ"
+      ],
+      "de": "nutzen"
+    },
+    "ornithologist": {
+      "lemma": "ornithologist",
+      "pos": "noun",
+      "definition": "a scientist who studies birds",
+      "synonyms": [
+        "bird scientist",
+        "bird expert",
+        "birder"
+      ],
+      "de": "der Ornithologe, die Ornithologin"
+    },
+    "tapio": {
+      "lemma": "Tapio",
+      "pos": "proper noun",
+      "definition": "a man's first name (Finnish)",
+      "synonyms": [],
+      "de": "Tapio (Vorname)"
+    },
+    "rautio": {
+      "lemma": "Rautio",
+      "pos": "proper noun",
+      "definition": "a family name (Finnish)",
+      "synonyms": [],
+      "de": "Rautio (Nachname)"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons for an opinion",
+      "synonyms": [
+        "contend",
+        "claim",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "therefore": {
+      "lemma": "therefore",
+      "pos": "adverb",
+      "definition": "for that reason",
+      "synonyms": [
+        "consequently",
+        "hence",
+        "accordingly"
+      ],
+      "de": "deshalb, folglich"
+    },
+    "inherit": {
+      "lemma": "inherit",
+      "pos": "verb",
+      "definition": "to receive a quality from one's parents through one's genes",
+      "synonyms": [
+        "be born with",
+        "receive genetically",
+        "carry innately"
+      ],
+      "de": "erben"
+    },
+    "program": {
+      "lemma": "program",
+      "pos": "noun",
+      "definition": "a fixed set of instructions that controls behavior",
+      "synonyms": [
+        "plan",
+        "scheme",
+        "set of instructions"
+      ],
+      "de": "das Programm"
+    },
+    "specifying": {
+      "lemma": "specify",
+      "pos": "verb",
+      "definition": "to state exactly",
+      "synonyms": [
+        "state",
+        "define",
+        "lay down"
+      ],
+      "de": "festlegen, angeben"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "definition": "not anything",
+      "synonyms": [
+        "no thing",
+        "nil",
+        "naught"
+      ],
+      "de": "nichts"
+    },
+    "compass": {
+      "lemma": "compass",
+      "pos": "noun",
+      "definition": "used before \"heading\": a direction measured like the directions on a compass",
+      "synonyms": [
+        "bearing",
+        "directional",
+        "navigational"
+      ],
+      "de": "der Kompass; Kompass-"
+    },
+    "heading": {
+      "lemma": "heading",
+      "pos": "noun",
+      "definition": "the direction in which someone travels",
+      "synonyms": [
+        "direction",
+        "bearing",
+        "course"
+      ],
+      "de": "die Flugrichtung, der Kurs"
+    },
+    "duration": {
+      "lemma": "duration",
+      "pos": "noun",
+      "definition": "the length of time something lasts",
+      "synonyms": [
+        "length",
+        "span",
+        "period"
+      ],
+      "de": "die Dauer"
+    },
+    "flight": {
+      "lemma": "flight",
+      "pos": "noun",
+      "definition": "the act of flying",
+      "synonyms": [
+        "flying",
+        "journey through the air",
+        "migration"
+      ],
+      "de": "der Flug"
+    },
+    "holding": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to keep to something without changing",
+      "synonyms": [
+        "keep",
+        "maintain",
+        "stick to"
+      ],
+      "de": "halten, beibehalten"
+    },
+    "allotted": {
+      "lemma": "allot",
+      "pos": "verb",
+      "definition": "to set aside a fixed amount of time for something",
+      "synonyms": [
+        "assign",
+        "allocate",
+        "set"
+      ],
+      "de": "zuteilen, vorgeben"
+    },
+    "arrive": {
+      "lemma": "arrive",
+      "pos": "verb",
+      "definition": "to reach a place at the end of a journey",
+      "synonyms": [
+        "reach",
+        "get there",
+        "land"
+      ],
+      "de": "ankommen"
+    },
+    "right": {
+      "lemma": "right",
+      "pos": "adjective",
+      "definition": "correct; the one that is needed",
+      "synonyms": [
+        "correct",
+        "proper",
+        "appropriate"
+      ],
+      "de": "richtig"
+    },
+    "region": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "a large area of land",
+      "synonyms": [
+        "area",
+        "zone",
+        "territory"
+      ],
+      "de": "die Region, das Gebiet"
+    },
+    "knowing": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "to have information about something",
+      "synonyms": [
+        "be aware of",
+        "understand",
+        "be informed of"
+      ],
+      "de": "wissen"
+    },
+    "lies": {
+      "lemma": "lie",
+      "pos": "verb",
+      "definition": "to be located in a place",
+      "synonyms": [
+        "be located",
+        "be situated",
+        "sit"
+      ],
+      "de": "liegen"
+    },
+    "tracked": {
+      "lemma": "track",
+      "pos": "verb",
+      "definition": "to follow where an animal goes, for example with a device",
+      "synonyms": [
+        "trace",
+        "monitor",
+        "follow"
+      ],
+      "de": "verfolgen, orten"
+    },
+    "ecologist": {
+      "lemma": "ecologist",
+      "pos": "noun",
+      "definition": "a scientist who studies living things and their surroundings",
+      "synonyms": [
+        "biologist",
+        "naturalist",
+        "environmental scientist"
+      ],
+      "de": "der Ökologe, die Ökologin"
+    },
+    "ines": {
+      "lemma": "Ines",
+      "pos": "proper noun",
+      "definition": "a woman's first name",
+      "synonyms": [],
+      "de": "Ines (Vorname)"
+    },
+    "halvorsen": {
+      "lemma": "Halvorsen",
+      "pos": "proper noun",
+      "definition": "a family name (Norwegian)",
+      "synonyms": [],
+      "de": "Halvorsen (Nachname)"
+    },
+    "reach": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at a place",
+      "synonyms": [
+        "arrive at",
+        "get to",
+        "attain"
+      ],
+      "de": "erreichen"
+    },
+    "wintering": {
+      "lemma": "wintering",
+      "pos": "adjective",
+      "definition": "where animals spend the winter",
+      "synonyms": [
+        "overwintering",
+        "winter",
+        "cold-season"
+      ],
+      "de": "Überwinterungs-"
+    },
+    "routes": {
+      "lemma": "route",
+      "pos": "noun",
+      "definition": "the way taken to get from one place to another",
+      "synonyms": [
+        "path",
+        "way",
+        "course"
+      ],
+      "de": "die Route, der Weg"
+    },
+    "noticeably": {
+      "lemma": "noticeably",
+      "pos": "adverb",
+      "definition": "clearly enough to be seen",
+      "synonyms": [
+        "clearly",
+        "markedly",
+        "perceptibly"
+      ],
+      "de": "merklich, deutlich"
+    },
+    "farther": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "at a greater distance (\"farther west\" = more to the west)",
+      "synonyms": [
+        "further",
+        "more distant",
+        "more"
+      ],
+      "de": "weiter"
+    },
+    "west": {
+      "lemma": "west",
+      "pos": "adverb",
+      "definition": "toward the direction where the sun sets",
+      "synonyms": [
+        "westward",
+        "westerly"
+      ],
+      "de": "westlich"
+    },
+    "group": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of animals studied together",
+      "synonyms": [
+        "set",
+        "batch",
+        "sample"
+      ],
+      "de": "die Gruppe"
+    },
+    "moved": {
+      "lemma": "move",
+      "pos": "verb",
+      "definition": "to take something from one place to another",
+      "synonyms": [
+        "transport",
+        "relocate",
+        "shift"
+      ],
+      "de": "bringen, versetzen"
+    },
+    "kilometers": {
+      "lemma": "kilometer",
+      "pos": "noun",
+      "definition": "a distance of 1,000 meters",
+      "synonyms": [
+        "km",
+        "thousand meters"
+      ],
+      "de": "der Kilometer"
+    },
+    "east": {
+      "lemma": "east",
+      "pos": "adverb",
+      "definition": "toward the direction where the sun rises",
+      "synonyms": [
+        "eastward",
+        "easterly"
+      ],
+      "de": "östlich"
+    },
+    "natal": {
+      "lemma": "natal",
+      "pos": "adjective",
+      "definition": "relating to the place where an animal was born",
+      "synonyms": [
+        "birth",
+        "native",
+        "home"
+      ],
+      "de": "Geburts-, Brut-"
+    },
+    "area": {
+      "lemma": "area",
+      "pos": "noun",
+      "definition": "a part of a place or country",
+      "synonyms": [
+        "region",
+        "zone",
+        "district"
+      ],
+      "de": "das Gebiet"
+    },
+    "shortly": {
+      "lemma": "shortly",
+      "pos": "adverb",
+      "definition": "a short time (before or after)",
+      "synonyms": [
+        "just",
+        "soon",
+        "not long"
+      ],
+      "de": "kurz"
+    },
+    "released": {
+      "lemma": "release",
+      "pos": "verb",
+      "definition": "to let an animal go free",
+      "synonyms": [
+        "free",
+        "let go",
+        "set loose"
+      ],
+      "de": "freilassen"
+    },
+    "simply": {
+      "lemma": "simply",
+      "pos": "adverb",
+      "definition": "just; merely",
+      "synonyms": [
+        "merely",
+        "just",
+        "only"
+      ],
+      "de": "einfach, bloß"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "verb",
+      "definition": "used in \"set off\": to begin a journey",
+      "synonyms": [
+        "start",
+        "begin",
+        "head out"
+      ],
+      "de": "aufbrechen (\"set off\")"
+    },
+    "typical": {
+      "lemma": "typical",
+      "pos": "adjective",
+      "definition": "usual for a particular group",
+      "synonyms": [
+        "usual",
+        "characteristic",
+        "normal"
+      ],
+      "de": "typisch"
+    },
+    "population": {
+      "lemma": "population",
+      "pos": "noun",
+      "definition": "all the animals of one kind that live in a particular place",
+      "synonyms": [
+        "stock",
+        "colony",
+        "community"
+      ],
+      "de": "die Population"
+    },
+    "shifted": {
+      "lemma": "shift",
+      "pos": "verb",
+      "definition": "to change direction or position",
+      "synonyms": [
+        "change",
+        "alter",
+        "switch"
+      ],
+      "de": "ändern, verlagern"
+    },
+    "course": {
+      "lemma": "course",
+      "pos": "noun",
+      "definition": "the direction in which something travels",
+      "synonyms": [
+        "direction",
+        "heading",
+        "route"
+      ],
+      "de": "der Kurs"
+    },
+    "ended": {
+      "lemma": "end",
+      "pos": "verb",
+      "definition": "to finish in a particular place or state",
+      "synonyms": [
+        "finish",
+        "wind up",
+        "finish up"
+      ],
+      "de": "enden, landen"
+    },
+    "season": {
+      "lemma": "season",
+      "pos": "noun",
+      "definition": "a part of the year marked by certain activity, here the migration period",
+      "synonyms": [
+        "period",
+        "spell",
+        "time of year"
+      ],
+      "de": "die Saison, die Jahreszeit"
+    },
+    "usual": {
+      "lemma": "usual",
+      "pos": "adjective",
+      "definition": "normal; what happens most of the time",
+      "synonyms": [
+        "normal",
+        "regular",
+        "customary"
+      ],
+      "de": "üblich"
+    },
+    "range": {
+      "lemma": "range",
+      "pos": "noun",
+      "definition": "the area where a kind of animal lives at a given time",
+      "synonyms": [
+        "area",
+        "territory",
+        "zone"
+      ],
+      "de": "das Verbreitungsgebiet"
+    },
+    "based": {
+      "lemma": "base",
+      "pos": "verb",
+      "definition": "used in \"based on\": using something as the reason or starting point",
+      "synonyms": [
+        "founded",
+        "grounded",
+        "relying"
+      ],
+      "de": "basierend (auf), ausgehend (von)"
+    },
+    "texts": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a written passage",
+      "synonyms": [
+        "passages",
+        "writings",
+        "excerpts"
+      ],
+      "de": "der Text"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "respond": {
+      "lemma": "respond",
+      "pos": "verb",
+      "definition": "to react or reply to something",
+      "synonyms": [
+        "reply",
+        "react",
+        "answer"
+      ],
+      "de": "reagieren, antworten"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim and the reasons given for believing it",
+      "synonyms": [
+        "case",
+        "claim",
+        "reasoning",
+        "thesis"
+      ],
+      "de": "das Argument, die These"
+    },
+    "granting": {
+      "lemma": "grant",
+      "pos": "verb",
+      "definition": "to admit that something is true",
+      "synonyms": [
+        "conceding",
+        "admitting",
+        "acknowledging"
+      ],
+      "de": "zugestehen, einräumen"
+    },
+    "fixed": {
+      "lemma": "fixed",
+      "pos": "adjective",
+      "definition": "not changing",
+      "synonyms": [
+        "set",
+        "unchanging",
+        "constant"
+      ],
+      "de": "fest, festgelegt"
+    },
+    "contend": {
+      "lemma": "contend",
+      "pos": "verb",
+      "definition": "to say firmly that something is true",
+      "synonyms": [
+        "argue",
+        "maintain",
+        "assert"
+      ],
+      "de": "behaupten, argumentieren"
+    },
+    "learn": {
+      "lemma": "learn",
+      "pos": "verb",
+      "definition": "to come to know something by experience or from others",
+      "synonyms": [
+        "find out",
+        "pick up",
+        "discover"
+      ],
+      "de": "lernen, erfahren"
+    },
+    "lie": {
+      "lemma": "lie",
+      "pos": "verb",
+      "definition": "to be located in a place",
+      "synonyms": [
+        "be located",
+        "be situated",
+        "sit"
+      ],
+      "de": "liegen"
+    },
+    "older": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "having lived longer",
+      "synonyms": [
+        "elder",
+        "more experienced",
+        "senior"
+      ],
+      "de": "älter"
+    },
+    "met": {
+      "lemma": "meet",
+      "pos": "verb",
+      "definition": "to come across someone",
+      "synonyms": [
+        "encounter",
+        "come across",
+        "run into"
+      ],
+      "de": "treffen, begegnen"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "the route along which one travels (\"along the way\" = during the journey)",
+      "synonyms": [
+        "route",
+        "path",
+        "journey"
+      ],
+      "de": "der Weg"
+    },
+    "accept": {
+      "lemma": "accept",
+      "pos": "verb",
+      "definition": "to agree that something is true",
+      "synonyms": [
+        "agree",
+        "acknowledge",
+        "grant"
+      ],
+      "de": "akzeptieren, anerkennen"
+    },
+    "manage": {
+      "lemma": "manage",
+      "pos": "verb",
+      "definition": "to succeed in doing something, often with difficulty",
+      "synonyms": [
+        "cope",
+        "get by",
+        "succeed"
+      ],
+      "de": "zurechtkommen, es schaffen"
+    },
+    "guidance": {
+      "lemma": "guidance",
+      "pos": "noun",
+      "definition": "help or direction given by someone who knows more",
+      "synonyms": [
+        "direction",
+        "leadership",
+        "instruction"
+      ],
+      "de": "die Anleitung, die Führung"
+    },
+    "experienced": {
+      "lemma": "experienced",
+      "pos": "adjective",
+      "definition": "having done something many times before",
+      "synonyms": [
+        "seasoned",
+        "practiced",
+        "veteran"
+      ],
+      "de": "erfahren"
+    },
+    "doubt": {
+      "lemma": "doubt",
+      "pos": "verb",
+      "definition": "to think that something is probably not true",
+      "synonyms": [
+        "question",
+        "distrust",
+        "be skeptical of"
+      ],
+      "de": "bezweifeln"
+    },
+    "direction": {
+      "lemma": "direction",
+      "pos": "noun",
+      "definition": "the way in which something moves or points",
+      "synonyms": [
+        "heading",
+        "bearing",
+        "course"
+      ],
+      "de": "die Richtung"
+    },
+    "travel": {
+      "lemma": "travel",
+      "pos": "noun",
+      "definition": "used before a noun: of a journey",
+      "synonyms": [
+        "journey",
+        "trip",
+        "flight"
+      ],
+      "de": "die Reise; Reise-"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "an amount of time (\"travel time\" = how long the journey lasts)",
+      "synonyms": [
+        "period",
+        "length",
+        "duration"
+      ],
+      "de": "die Zeit"
+    },
+    "alone": {
+      "lemma": "alone",
+      "pos": "adverb",
+      "definition": "without anything else; only",
+      "synonyms": [
+        "only",
+        "solely",
+        "by themselves"
+      ],
+      "de": "allein"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give the reason or cause for something",
+      "synonyms": [
+        "account for",
+        "clarify",
+        "make clear"
+      ],
+      "de": "erklären"
+    },
+    "find": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to reach a place by searching for it",
+      "synonyms": [
+        "locate",
+        "reach",
+        "discover"
+      ],
+      "de": "finden"
+    },
+    "destination": {
+      "lemma": "destination",
+      "pos": "noun",
+      "definition": "the place someone is travelling to",
+      "synonyms": [
+        "goal",
+        "end point",
+        "journey's end"
+      ],
+      "de": "das Ziel, der Zielort"
+    },
+    "noting": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to point something out",
+      "synonyms": [
+        "observing",
+        "pointing out",
+        "remarking"
+      ],
+      "de": "feststellen, anmerken"
+    },
+    "regard": {
+      "lemma": "regard",
+      "pos": "verb",
+      "definition": "to consider something in a particular way",
+      "synonyms": [
+        "consider",
+        "view",
+        "judge"
+      ],
+      "de": "betrachten, ansehen"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "noun",
+      "definition": "an explanation of how something happens",
+      "synonyms": [
+        "explanation",
+        "description",
+        "version"
+      ],
+      "de": "die Darstellung, die Erklärung"
+    },
+    "inherited": {
+      "lemma": "inherited",
+      "pos": "adjective",
+      "definition": "received from one's parents through the genes",
+      "synonyms": [
+        "innate",
+        "inborn",
+        "hereditary"
+      ],
+      "de": "vererbt, angeboren"
+    },
+    "unchallenged": {
+      "lemma": "unchallenged",
+      "pos": "adjective",
+      "definition": "not questioned or disputed",
+      "synonyms": [
+        "undisputed",
+        "unquestioned",
+        "intact"
+      ],
+      "de": "unangefochten"
+    },
+    "agreeing": {
+      "lemma": "agree",
+      "pos": "verb",
+      "definition": "to have the same opinion",
+      "synonyms": [
+        "conceding",
+        "accepting",
+        "assenting"
+      ],
+      "de": "zustimmen"
+    },
+    "question": {
+      "lemma": "question",
+      "pos": "verb",
+      "definition": "to express doubt about something",
+      "synonyms": [
+        "doubt",
+        "challenge",
+        "query"
+      ],
+      "de": "bezweifeln, in Frage stellen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    }
+  }
+}

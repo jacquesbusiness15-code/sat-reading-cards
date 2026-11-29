@@ -1,0 +1,1019 @@
+{
+  "id": "q-coral-symbionts",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "blocks": [
+    {
+      "label": "Text 1",
+      "text": "Reef-building corals depend on microscopic algae living in their tissues, and when water grows too warm, the partnership breaks down, a process called bleaching. Marine biologist Ikaika Mahoe found that colonies that survived a severe heat wave in a Hawaiian bay had shifted toward hosting more heat-tolerant algae. Mahoe concludes that such shifts give corals a durable defense against warming oceans."
+    },
+    {
+      "label": "Text 2",
+      "text": "Coral ecologist Sofia Brandt agrees that heat-stressed corals often take up more heat-tolerant algae. In colonies she monitored for several years after a bleaching event, however, the tolerant algae gradually gave way to the original, less tolerant types once water temperatures returned to normal. Colonies dominated by tolerant algae also grew more slowly than other colonies during that period."
+    }
+  ],
+  "question": "Based on the texts, how would Brandt (Text 2) most likely respond to Mahoe's conclusion (Text 1)?",
+  "choices": {
+    "A": "She would question whether the shift Mahoe observed lasts long enough to protect corals from later heat waves.",
+    "B": "She would dispute Mahoe's observation that surviving colonies hosted more heat-tolerant algae after the heat wave.",
+    "C": "She would argue that the slower growth of corals hosting tolerant algae outweighs any benefit of heat tolerance.",
+    "D": "She would accept it, noting that tolerant algae eventually come to dominate colonies that have bleached."
+  },
+  "answer": "A",
+  "explanation": "Mahoe's conclusion rests on the word \"durable.\" Brandt found that the tolerant algae \"gradually gave way to the original, less tolerant types\" once temperatures fell. That suggests the protection may fade, so she would doubt that the shift is a lasting defense.",
+  "why": {
+    "B": "Attacks the wrong target. Brandt \"agrees that heat-stressed corals often take up more heat-tolerant algae\"; she questions how long the shift lasts, not whether it happens.",
+    "C": "Half right, then overstates. Brandt does report slower growth, but she never weighs it against the benefit of heat tolerance or says it outweighs that benefit.",
+    "D": "Reverses Text 2. Brandt found the opposite: the original algae came back and the tolerant algae gave way."
+  },
+  "glossary": {
+    "reef-building": {
+      "lemma": "reef-building",
+      "pos": "adjective",
+      "definition": "forming the hard structures that make up coral reefs",
+      "synonyms": [
+        "reef-forming",
+        "hermatypic"
+      ],
+      "de": "riffbildend"
+    },
+    "corals": {
+      "lemma": "coral",
+      "pos": "noun",
+      "definition": "a small sea animal that lives in colonies and builds hard skeletons that form reefs",
+      "synonyms": [
+        "polyps",
+        "coral colonies"
+      ],
+      "de": "die Koralle"
+    },
+    "depend": {
+      "lemma": "depend",
+      "pos": "verb",
+      "definition": "to need something in order to survive",
+      "synonyms": [
+        "rely",
+        "count",
+        "hinge"
+      ],
+      "de": "abhängen, angewiesen sein"
+    },
+    "microscopic": {
+      "lemma": "microscopic",
+      "pos": "adjective",
+      "definition": "so small it can be seen only with a microscope",
+      "synonyms": [
+        "tiny",
+        "minute",
+        "infinitesimal"
+      ],
+      "de": "mikroskopisch klein"
+    },
+    "algae": {
+      "lemma": "alga",
+      "pos": "noun",
+      "definition": "simple plantlike organisms that live in water and make food from sunlight",
+      "synonyms": [
+        "seaweed",
+        "phytoplankton"
+      ],
+      "de": "die Alge"
+    },
+    "living": {
+      "lemma": "live",
+      "pos": "verb",
+      "definition": "to be alive; to make a home somewhere",
+      "synonyms": [
+        "residing",
+        "dwelling",
+        "existing"
+      ],
+      "de": "leben, wohnen"
+    },
+    "tissues": {
+      "lemma": "tissue",
+      "pos": "noun",
+      "definition": "the material that a plant or animal is made of",
+      "synonyms": [
+        "flesh",
+        "body matter",
+        "cells"
+      ],
+      "de": "das Gewebe"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid in seas, rivers and living bodies",
+      "synonyms": [
+        "H2O",
+        "liquid",
+        "fluid"
+      ],
+      "de": "das Wasser"
+    },
+    "grows": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to become (grows too warm = becomes too warm)",
+      "synonyms": [
+        "becomes",
+        "turns",
+        "gets"
+      ],
+      "de": "werden"
+    },
+    "warm": {
+      "lemma": "warm",
+      "pos": "adjective",
+      "definition": "fairly hot",
+      "synonyms": [
+        "hot",
+        "heated",
+        "tepid"
+      ],
+      "de": "warm"
+    },
+    "partnership": {
+      "lemma": "partnership",
+      "pos": "noun",
+      "definition": "a relationship in which two parties work together",
+      "synonyms": [
+        "alliance",
+        "association",
+        "collaboration"
+      ],
+      "de": "die Partnerschaft"
+    },
+    "breaks": {
+      "lemma": "break",
+      "pos": "verb",
+      "definition": "'break down' = to stop working; to fail",
+      "synonyms": [
+        "fails",
+        "collapses",
+        "falls apart"
+      ],
+      "de": "zusammenbrechen ('break down')"
+    },
+    "process": {
+      "lemma": "process",
+      "pos": "noun",
+      "definition": "a series of natural changes or steps",
+      "synonyms": [
+        "sequence",
+        "mechanism",
+        "course"
+      ],
+      "de": "der Prozess, der Vorgang"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "definition": "to give a name to something (X called Y = X named Y)",
+      "synonyms": [
+        "named",
+        "termed",
+        "known as"
+      ],
+      "de": "nennen, heißen"
+    },
+    "bleaching": {
+      "lemma": "bleaching",
+      "pos": "noun",
+      "definition": "the loss of color in corals when they expel the algae living in them",
+      "synonyms": [
+        "whitening",
+        "color loss"
+      ],
+      "de": "die (Korallen-)Bleiche"
+    },
+    "marine": {
+      "lemma": "marine",
+      "pos": "adjective",
+      "definition": "relating to the sea",
+      "synonyms": [
+        "oceanic",
+        "sea",
+        "maritime"
+      ],
+      "de": "Meeres-, marin"
+    },
+    "biologist": {
+      "lemma": "biologist",
+      "pos": "noun",
+      "definition": "a scientist who studies living things",
+      "synonyms": [
+        "life scientist",
+        "naturalist"
+      ],
+      "de": "der Biologe, die Biologin"
+    },
+    "ikaika": {
+      "lemma": "Ikaika",
+      "pos": "proper noun",
+      "definition": "first name of Ikaika Mahoe, a marine biologist mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Meeresbiologen"
+    },
+    "mahoe": {
+      "lemma": "Mahoe",
+      "pos": "proper noun",
+      "definition": "surname of Ikaika Mahoe, a marine biologist mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Meeresbiologen"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "colonies": {
+      "lemma": "colony",
+      "pos": "noun",
+      "definition": "a group of animals of one kind living closely together as one unit",
+      "synonyms": [
+        "groups",
+        "clusters",
+        "communities"
+      ],
+      "de": "die Kolonie"
+    },
+    "survived": {
+      "lemma": "survive",
+      "pos": "verb",
+      "definition": "to stay alive through a danger",
+      "synonyms": [
+        "outlived",
+        "withstood",
+        "endured"
+      ],
+      "de": "überleben"
+    },
+    "severe": {
+      "lemma": "severe",
+      "pos": "adjective",
+      "definition": "very serious or intense",
+      "synonyms": [
+        "extreme",
+        "harsh",
+        "intense"
+      ],
+      "de": "schwer, heftig"
+    },
+    "heat": {
+      "lemma": "heat",
+      "pos": "noun",
+      "definition": "high temperature ('heat wave' = a period of unusually hot weather or water)",
+      "synonyms": [
+        "warmth",
+        "hotness"
+      ],
+      "de": "die Hitze"
+    },
+    "wave": {
+      "lemma": "wave",
+      "pos": "noun",
+      "definition": "a sudden, temporary increase ('heat wave')",
+      "synonyms": [
+        "spell",
+        "surge",
+        "episode"
+      ],
+      "de": "die Welle"
+    },
+    "hawaiian": {
+      "lemma": "Hawaiian",
+      "pos": "adjective",
+      "definition": "in or from Hawaii",
+      "synonyms": [
+        "of Hawaii"
+      ],
+      "de": "hawaiianisch"
+    },
+    "bay": {
+      "lemma": "bay",
+      "pos": "noun",
+      "definition": "a part of the sea partly enclosed by land",
+      "synonyms": [
+        "inlet",
+        "cove",
+        "gulf"
+      ],
+      "de": "die Bucht"
+    },
+    "shifted": {
+      "lemma": "shift",
+      "pos": "verb",
+      "definition": "to change position or direction",
+      "synonyms": [
+        "changed",
+        "moved",
+        "switched"
+      ],
+      "de": "sich verlagern, wechseln"
+    },
+    "hosting": {
+      "lemma": "host",
+      "pos": "verb",
+      "definition": "(of a living thing) to have another organism living in or on it",
+      "synonyms": [
+        "harboring",
+        "housing",
+        "carrying"
+      ],
+      "de": "beherbergen"
+    },
+    "heat-tolerant": {
+      "lemma": "heat-tolerant",
+      "pos": "adjective",
+      "definition": "able to survive high temperatures",
+      "synonyms": [
+        "heat-resistant",
+        "heat-hardy"
+      ],
+      "de": "hitzetolerant"
+    },
+    "concludes": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "to decide something after considering the evidence",
+      "synonyms": [
+        "infers",
+        "deduces",
+        "judges"
+      ],
+      "de": "folgern, schließen"
+    },
+    "shifts": {
+      "lemma": "shift",
+      "pos": "noun",
+      "definition": "a change in position or direction",
+      "synonyms": [
+        "changes",
+        "moves",
+        "switches"
+      ],
+      "de": "die Verschiebung, der Wechsel"
+    },
+    "give": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to provide someone with something",
+      "synonyms": [
+        "provide",
+        "offer",
+        "grant"
+      ],
+      "de": "geben, verleihen"
+    },
+    "durable": {
+      "lemma": "durable",
+      "pos": "adjective",
+      "definition": "able to last a long time",
+      "synonyms": [
+        "lasting",
+        "long-lasting",
+        "enduring"
+      ],
+      "de": "dauerhaft, beständig"
+    },
+    "defense": {
+      "lemma": "defense",
+      "pos": "noun",
+      "definition": "protection against harm",
+      "synonyms": [
+        "protection",
+        "safeguard",
+        "shield"
+      ],
+      "de": "die Verteidigung, der Schutz"
+    },
+    "warming": {
+      "lemma": "warming",
+      "pos": "adjective",
+      "definition": "becoming warmer",
+      "synonyms": [
+        "heating",
+        "rising in temperature"
+      ],
+      "de": "sich erwärmend"
+    },
+    "oceans": {
+      "lemma": "ocean",
+      "pos": "noun",
+      "definition": "one of the large areas of salt water covering the Earth",
+      "synonyms": [
+        "seas",
+        "waters"
+      ],
+      "de": "der Ozean"
+    },
+    "coral": {
+      "lemma": "coral",
+      "pos": "noun",
+      "definition": "a small sea animal that builds reefs; used before a noun ('coral ecologist')",
+      "synonyms": [
+        "reef animal",
+        "polyp"
+      ],
+      "de": "die Koralle, Korallen-"
+    },
+    "ecologist": {
+      "lemma": "ecologist",
+      "pos": "noun",
+      "definition": "a scientist who studies how living things relate to each other and to their environment",
+      "synonyms": [
+        "environmental scientist",
+        "biologist",
+        "naturalist"
+      ],
+      "de": "der Ökologe, die Ökologin"
+    },
+    "sofia": {
+      "lemma": "Sofia",
+      "pos": "proper noun",
+      "definition": "first name of Sofia Brandt, a coral ecologist mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Ökologin"
+    },
+    "brandt": {
+      "lemma": "Brandt",
+      "pos": "proper noun",
+      "definition": "surname of Sofia Brandt, a coral ecologist mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Ökologin"
+    },
+    "agrees": {
+      "lemma": "agree",
+      "pos": "verb",
+      "definition": "to have the same opinion",
+      "synonyms": [
+        "accepts",
+        "concurs",
+        "concedes"
+      ],
+      "de": "zustimmen"
+    },
+    "heat-stressed": {
+      "lemma": "heat-stressed",
+      "pos": "adjective",
+      "definition": "harmed or strained by high temperatures",
+      "synonyms": [
+        "overheated",
+        "heat-damaged"
+      ],
+      "de": "hitzegestresst"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "'take up' = to absorb or accept something into oneself",
+      "synonyms": [
+        "absorb",
+        "acquire",
+        "adopt"
+      ],
+      "de": "aufnehmen ('take up')"
+    },
+    "monitored": {
+      "lemma": "monitor",
+      "pos": "verb",
+      "definition": "to watch and check something over a period of time",
+      "synonyms": [
+        "observed",
+        "tracked",
+        "followed"
+      ],
+      "de": "beobachten, überwachen"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelvemonths",
+        "seasons"
+      ],
+      "de": "das Jahr"
+    },
+    "event": {
+      "lemma": "event",
+      "pos": "noun",
+      "definition": "something that happens, especially something important",
+      "synonyms": [
+        "episode",
+        "occurrence",
+        "incident"
+      ],
+      "de": "das Ereignis"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a contrasting statement",
+      "synonyms": [
+        "but",
+        "nevertheless",
+        "yet"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "tolerant": {
+      "lemma": "tolerant",
+      "pos": "adjective",
+      "definition": "able to survive difficult conditions such as heat",
+      "synonyms": [
+        "resistant",
+        "hardy",
+        "resilient"
+      ],
+      "de": "tolerant, widerstandsfähig"
+    },
+    "gradually": {
+      "lemma": "gradually",
+      "pos": "adverb",
+      "definition": "slowly, little by little",
+      "synonyms": [
+        "slowly",
+        "steadily",
+        "progressively"
+      ],
+      "de": "allmählich"
+    },
+    "gave": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "'give way to' = to be replaced by",
+      "synonyms": [
+        "yielded",
+        "made way"
+      ],
+      "de": "weichen ('give way to')"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "'give way to' = to be replaced by something else",
+      "synonyms": [
+        "room",
+        "place"
+      ],
+      "de": "der Weg ('give way to' = weichen)"
+    },
+    "original": {
+      "lemma": "original",
+      "pos": "adjective",
+      "definition": "existing at first, before any change",
+      "synonyms": [
+        "initial",
+        "first",
+        "earlier"
+      ],
+      "de": "ursprünglich"
+    },
+    "types": {
+      "lemma": "type",
+      "pos": "noun",
+      "definition": "a kind or form of something",
+      "synonyms": [
+        "kinds",
+        "sorts",
+        "varieties"
+      ],
+      "de": "der Typ, die Art"
+    },
+    "temperatures": {
+      "lemma": "temperature",
+      "pos": "noun",
+      "definition": "how hot or cold something is",
+      "synonyms": [
+        "heat levels",
+        "warmth",
+        "degrees"
+      ],
+      "de": "die Temperatur"
+    },
+    "returned": {
+      "lemma": "return",
+      "pos": "verb",
+      "definition": "to come or go back to a place or state",
+      "synonyms": [
+        "came back",
+        "went back",
+        "reverted"
+      ],
+      "de": "zurückkehren"
+    },
+    "normal": {
+      "lemma": "normal",
+      "pos": "adjective",
+      "definition": "usual or ordinary",
+      "synonyms": [
+        "usual",
+        "typical",
+        "ordinary"
+      ],
+      "de": "normal"
+    },
+    "dominated": {
+      "lemma": "dominate",
+      "pos": "verb",
+      "definition": "to be the largest or most important part of something",
+      "synonyms": [
+        "controlled",
+        "prevailed in",
+        "ruled"
+      ],
+      "de": "dominieren, vorherrschen"
+    },
+    "grew": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to become larger",
+      "synonyms": [
+        "developed",
+        "expanded",
+        "increased"
+      ],
+      "de": "wachsen"
+    },
+    "slowly": {
+      "lemma": "slowly",
+      "pos": "adverb",
+      "definition": "at a low speed",
+      "synonyms": [
+        "gradually",
+        "unhurriedly",
+        "sluggishly"
+      ],
+      "de": "langsam"
+    },
+    "period": {
+      "lemma": "period",
+      "pos": "noun",
+      "definition": "a length of time",
+      "synonyms": [
+        "span",
+        "stretch",
+        "time"
+      ],
+      "de": "der Zeitraum"
+    },
+    "based": {
+      "lemma": "base",
+      "pos": "verb",
+      "definition": "to use something as the source for a judgment (based on)",
+      "synonyms": [
+        "found",
+        "ground",
+        "rest"
+      ],
+      "de": "basieren, stützen (auf)"
+    },
+    "texts": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passages",
+        "writings",
+        "excerpts"
+      ],
+      "de": "der Text"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "respond": {
+      "lemma": "respond",
+      "pos": "verb",
+      "definition": "to answer or react to something",
+      "synonyms": [
+        "reply",
+        "react",
+        "answer"
+      ],
+      "de": "antworten, reagieren"
+    },
+    "conclusion": {
+      "lemma": "conclusion",
+      "pos": "noun",
+      "definition": "a judgment reached after considering evidence",
+      "synonyms": [
+        "inference",
+        "judgment",
+        "verdict"
+      ],
+      "de": "die Schlussfolgerung"
+    },
+    "question": {
+      "lemma": "question",
+      "pos": "verb",
+      "definition": "to express doubt about something",
+      "synonyms": [
+        "doubt",
+        "challenge",
+        "query"
+      ],
+      "de": "bezweifeln, infrage stellen"
+    },
+    "shift": {
+      "lemma": "shift",
+      "pos": "noun",
+      "definition": "a change in position or direction",
+      "synonyms": [
+        "change",
+        "move",
+        "switch"
+      ],
+      "de": "die Verschiebung, der Wechsel"
+    },
+    "observed": {
+      "lemma": "observe",
+      "pos": "verb",
+      "definition": "to see and notice something, especially in a study",
+      "synonyms": [
+        "saw",
+        "noticed",
+        "recorded"
+      ],
+      "de": "beobachten"
+    },
+    "lasts": {
+      "lemma": "last",
+      "pos": "verb",
+      "definition": "to continue to exist",
+      "synonyms": [
+        "continues",
+        "endures",
+        "persists"
+      ],
+      "de": "andauern"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a great amount of time",
+      "synonyms": [
+        "lengthily",
+        "for a long time"
+      ],
+      "de": "lange"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "adverb",
+      "definition": "to the degree that is needed",
+      "synonyms": [
+        "sufficiently",
+        "adequately",
+        "amply"
+      ],
+      "de": "genug, ausreichend"
+    },
+    "protect": {
+      "lemma": "protect",
+      "pos": "verb",
+      "definition": "to keep safe from harm",
+      "synonyms": [
+        "shield",
+        "guard",
+        "defend"
+      ],
+      "de": "schützen"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adjective",
+      "definition": "coming after in time",
+      "synonyms": [
+        "subsequent",
+        "following",
+        "future"
+      ],
+      "de": "später"
+    },
+    "waves": {
+      "lemma": "wave",
+      "pos": "noun",
+      "definition": "a sudden, temporary increase ('heat wave')",
+      "synonyms": [
+        "spells",
+        "surges",
+        "episodes"
+      ],
+      "de": "die Welle"
+    },
+    "dispute": {
+      "lemma": "dispute",
+      "pos": "verb",
+      "definition": "to argue that something is not true",
+      "synonyms": [
+        "contest",
+        "challenge",
+        "deny"
+      ],
+      "de": "bestreiten"
+    },
+    "observation": {
+      "lemma": "observation",
+      "pos": "noun",
+      "definition": "something a person has noticed or recorded",
+      "synonyms": [
+        "finding",
+        "remark",
+        "record"
+      ],
+      "de": "die Beobachtung"
+    },
+    "surviving": {
+      "lemma": "surviving",
+      "pos": "adjective",
+      "definition": "still alive after a danger",
+      "synonyms": [
+        "remaining",
+        "living",
+        "enduring"
+      ],
+      "de": "überlebend"
+    },
+    "hosted": {
+      "lemma": "host",
+      "pos": "verb",
+      "definition": "(of a living thing) to have another organism living in it",
+      "synonyms": [
+        "harbored",
+        "housed",
+        "carried"
+      ],
+      "de": "beherbergen"
+    },
+    "argue": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "slower": {
+      "lemma": "slow",
+      "pos": "adjective",
+      "definition": "not fast (slower = less fast)",
+      "synonyms": [
+        "more gradual",
+        "less rapid"
+      ],
+      "de": "langsam (langsamer)"
+    },
+    "growth": {
+      "lemma": "growth",
+      "pos": "noun",
+      "definition": "an increase in size",
+      "synonyms": [
+        "expansion",
+        "development",
+        "increase"
+      ],
+      "de": "das Wachstum"
+    },
+    "outweighs": {
+      "lemma": "outweigh",
+      "pos": "verb",
+      "definition": "to be more important than something else",
+      "synonyms": [
+        "exceeds",
+        "overrides",
+        "surpasses"
+      ],
+      "de": "überwiegen"
+    },
+    "benefit": {
+      "lemma": "benefit",
+      "pos": "noun",
+      "definition": "an advantage or helpful effect",
+      "synonyms": [
+        "advantage",
+        "gain",
+        "good"
+      ],
+      "de": "der Nutzen, der Vorteil"
+    },
+    "tolerance": {
+      "lemma": "tolerance",
+      "pos": "noun",
+      "definition": "the ability to survive difficult conditions",
+      "synonyms": [
+        "resistance",
+        "hardiness",
+        "endurance"
+      ],
+      "de": "die Toleranz, die Widerstandsfähigkeit"
+    },
+    "accept": {
+      "lemma": "accept",
+      "pos": "verb",
+      "definition": "to agree that something is true or correct",
+      "synonyms": [
+        "endorse",
+        "agree with",
+        "embrace"
+      ],
+      "de": "akzeptieren, annehmen"
+    },
+    "noting": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to mention or point out",
+      "synonyms": [
+        "mentioning",
+        "observing",
+        "pointing out"
+      ],
+      "de": "anmerken, darauf hinweisen"
+    },
+    "eventually": {
+      "lemma": "eventually",
+      "pos": "adverb",
+      "definition": "in the end, after some time",
+      "synonyms": [
+        "finally",
+        "ultimately",
+        "in time"
+      ],
+      "de": "schließlich, letztendlich"
+    },
+    "come": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to reach a state or result ('come to dominate', 'come at a cost')",
+      "synonyms": [
+        "arrive",
+        "end up",
+        "become"
+      ],
+      "de": "kommen, gelangen"
+    },
+    "dominate": {
+      "lemma": "dominate",
+      "pos": "verb",
+      "definition": "to be the largest or most important part of something",
+      "synonyms": [
+        "prevail in",
+        "control",
+        "rule"
+      ],
+      "de": "dominieren, vorherrschen"
+    },
+    "bleached": {
+      "lemma": "bleach",
+      "pos": "verb",
+      "definition": "(of corals) to lose color after expelling their algae",
+      "synonyms": [
+        "whitened",
+        "lost color"
+      ],
+      "de": "ausbleichen"
+    }
+  }
+}

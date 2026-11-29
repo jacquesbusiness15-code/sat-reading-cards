@@ -1,0 +1,667 @@
+{
+  "id": "q-cartaz-passes",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Portuguese officials presented the cartaz, a pass that Asian merchant ships in the Arabian Sea were required to purchase from about 1502 onward, as a safe-conduct guaranteeing its holder protection at sea. Historian Meera Pillai argues that the protection it offered was chiefly from the Portuguese themselves, since a ship sailing without a pass could be seized by Portuguese patrols. Ships carrying passes were also, on certain routes, escorted by Portuguese convoys through waters off the Malabar Coast where pirates were active. ______ places in those convoys were reserved for ships bound for Goa, where their cargoes paid duties at the Portuguese customs house, so that even this protection worked chiefly to steer trade toward Portuguese revenue."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "However,",
+    "B": "Moreover,",
+    "C": "In other words,",
+    "D": "As a result,"
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "The sentence before the blank seems to count against Pillai: on some routes, pass-holders really were protected from pirates by Portuguese convoys. The sentence after the blank undercuts that apparent protection, since convoy places went only to ships headed for Goa, where they paid Portuguese duties, so \"even this protection\" served Portuguese revenue. A sentence that qualifies what the previous one seemed to show calls for a contrast: \"However.\"",
+  "why": {
+    "B": "The strongest trap. The sentence before the blank says \"also,\" and both sentences are about the convoys, so \"Moreover\" seems to add one more fact. But the two facts point in opposite directions: the escort suggests real protection, which goes against Pillai, while the Goa requirement brings the protection back to Portuguese revenue, which supports her. \"Moreover\" only joins points that push the same way.",
+    "C": "Would make the Goa requirement restate the escort sentence. Being escorted against pirates and having to pay duties at Goa are different facts, and the second changes how the first should be read.",
+    "D": "Would make the Goa rule a result of the escorts. Places were reserved for Goa-bound ships before the convoys sailed, as a condition of the escort, so the rule is not caused by the escort."
+  },
+  "glossary": {
+    "portuguese": {
+      "lemma": "Portuguese",
+      "pos": "adjective",
+      "definition": "from Portugal",
+      "synonyms": [
+        "from Portugal",
+        "Lusitanian"
+      ],
+      "de": "portugiesisch"
+    },
+    "officials": {
+      "lemma": "official",
+      "pos": "noun",
+      "definition": "a person with authority in a government",
+      "synonyms": [
+        "administrators",
+        "authorities",
+        "officers"
+      ],
+      "de": "der Beamte, der Funktionär"
+    },
+    "presented": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to describe something in a certain way",
+      "synonyms": [
+        "portrayed",
+        "described",
+        "depicted"
+      ],
+      "de": "darstellen"
+    },
+    "cartaz": {
+      "lemma": "cartaz",
+      "pos": "noun",
+      "definition": "a pass sold by the Portuguese to Asian ships in the 1500s and 1600s, without which a ship could be seized",
+      "synonyms": [
+        "pass",
+        "permit",
+        "license"
+      ],
+      "de": "der Cartaz, der Passierschein"
+    },
+    "pass": {
+      "lemma": "pass",
+      "pos": "noun",
+      "definition": "an official document that lets someone travel",
+      "synonyms": [
+        "permit",
+        "license",
+        "passport"
+      ],
+      "de": "der Pass, der Passierschein"
+    },
+    "asian": {
+      "lemma": "Asian",
+      "pos": "adjective",
+      "definition": "from Asia",
+      "synonyms": [
+        "from Asia",
+        "Eastern"
+      ],
+      "de": "asiatisch"
+    },
+    "merchant": {
+      "lemma": "merchant",
+      "pos": "adjective",
+      "definition": "used for trade (merchant ship = a ship that carries goods for sale)",
+      "synonyms": [
+        "trading",
+        "commercial",
+        "cargo"
+      ],
+      "de": "Handels-"
+    },
+    "ships": {
+      "lemma": "ship",
+      "pos": "noun",
+      "definition": "a large boat for traveling on the sea",
+      "synonyms": [
+        "vessels",
+        "boats",
+        "craft"
+      ],
+      "de": "das Schiff"
+    },
+    "arabian": {
+      "lemma": "Arabian",
+      "pos": "adjective",
+      "definition": "of Arabia (Arabian Sea = the part of the Indian Ocean between Arabia and India)",
+      "synonyms": [
+        "Arab",
+        "of Arabia"
+      ],
+      "de": "arabisch"
+    },
+    "sea": {
+      "lemma": "sea",
+      "pos": "noun",
+      "definition": "a large area of salt water",
+      "synonyms": [
+        "ocean",
+        "waters",
+        "the deep"
+      ],
+      "de": "das Meer, die See"
+    },
+    "required": {
+      "lemma": "require",
+      "pos": "verb",
+      "definition": "to make someone do something by rule",
+      "synonyms": [
+        "obliged",
+        "forced",
+        "compelled"
+      ],
+      "de": "verpflichten, verlangen"
+    },
+    "purchase": {
+      "lemma": "purchase",
+      "pos": "verb",
+      "definition": "to buy",
+      "synonyms": [
+        "buy",
+        "acquire",
+        "pay for"
+      ],
+      "de": "kaufen, erwerben"
+    },
+    "onward": {
+      "lemma": "onward",
+      "pos": "adverb",
+      "definition": "continuing from a time (\"from 1502 onward\" = from 1502 on)",
+      "synonyms": [
+        "forward",
+        "on",
+        "thereafter"
+      ],
+      "de": "an, ab (\"ab 1502\")"
+    },
+    "safe-conduct": {
+      "lemma": "safe-conduct",
+      "pos": "noun",
+      "definition": "an official promise of safe passage",
+      "synonyms": [
+        "safe passage",
+        "pass",
+        "guarantee"
+      ],
+      "de": "das freie Geleit, der Geleitbrief"
+    },
+    "guaranteeing": {
+      "lemma": "guarantee",
+      "pos": "verb",
+      "definition": "to promise firmly",
+      "synonyms": [
+        "ensuring",
+        "promising",
+        "securing"
+      ],
+      "de": "garantieren, zusichern"
+    },
+    "holder": {
+      "lemma": "holder",
+      "pos": "noun",
+      "definition": "a person who has or carries something",
+      "synonyms": [
+        "bearer",
+        "owner",
+        "possessor"
+      ],
+      "de": "der Inhaber"
+    },
+    "protection": {
+      "lemma": "protection",
+      "pos": "noun",
+      "definition": "keeping someone safe from harm",
+      "synonyms": [
+        "safety",
+        "security",
+        "defense"
+      ],
+      "de": "der Schutz"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies history",
+      "synonyms": [
+        "chronicler",
+        "scholar of the past"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "meera": {
+      "lemma": "Meera",
+      "pos": "proper noun",
+      "definition": "a first name (Meera Pillai, an invented historian)",
+      "synonyms": [],
+      "de": "Meera"
+    },
+    "pillai": {
+      "lemma": "Pillai",
+      "pos": "proper noun",
+      "definition": "a family name (Meera Pillai, an invented historian)",
+      "synonyms": [],
+      "de": "Pillai"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons for an opinion",
+      "synonyms": [
+        "contends",
+        "maintains",
+        "claims"
+      ],
+      "de": "argumentieren, die These vertreten"
+    },
+    "offered": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to give or provide",
+      "synonyms": [
+        "provided",
+        "gave",
+        "afforded"
+      ],
+      "de": "bieten"
+    },
+    "chiefly": {
+      "lemma": "chiefly",
+      "pos": "adverb",
+      "definition": "mainly",
+      "synonyms": [
+        "mainly",
+        "mostly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "ship": {
+      "lemma": "ship",
+      "pos": "noun",
+      "definition": "a large boat for traveling on the sea",
+      "synonyms": [
+        "vessel",
+        "boat",
+        "craft"
+      ],
+      "de": "das Schiff"
+    },
+    "sailing": {
+      "lemma": "sail",
+      "pos": "verb",
+      "definition": "to travel by ship",
+      "synonyms": [
+        "voyaging",
+        "cruising",
+        "navigating"
+      ],
+      "de": "segeln, fahren"
+    },
+    "seized": {
+      "lemma": "seize",
+      "pos": "verb",
+      "definition": "to take by force",
+      "synonyms": [
+        "captured",
+        "confiscated",
+        "taken"
+      ],
+      "de": "beschlagnahmen, kapern"
+    },
+    "patrols": {
+      "lemma": "patrol",
+      "pos": "noun",
+      "definition": "a group of ships that move around an area to guard it",
+      "synonyms": [
+        "guards",
+        "sentries",
+        "squadrons"
+      ],
+      "de": "die Patrouille"
+    },
+    "carrying": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to have with you",
+      "synonyms": [
+        "bearing",
+        "holding",
+        "having"
+      ],
+      "de": "mitführen, tragen"
+    },
+    "passes": {
+      "lemma": "pass",
+      "pos": "noun",
+      "definition": "an official document that lets someone travel",
+      "synonyms": [
+        "permits",
+        "licenses",
+        "passports"
+      ],
+      "de": "der Pass, der Passierschein"
+    },
+    "certain": {
+      "lemma": "certain",
+      "pos": "adjective",
+      "definition": "particular, but not named",
+      "synonyms": [
+        "particular",
+        "specific",
+        "some"
+      ],
+      "de": "bestimmt, gewiss"
+    },
+    "routes": {
+      "lemma": "route",
+      "pos": "noun",
+      "definition": "a way from one place to another",
+      "synonyms": [
+        "courses",
+        "paths",
+        "passages"
+      ],
+      "de": "die Route, der Seeweg"
+    },
+    "escorted": {
+      "lemma": "escort",
+      "pos": "verb",
+      "definition": "to go with someone to protect them",
+      "synonyms": [
+        "accompanied",
+        "guarded",
+        "convoyed"
+      ],
+      "de": "begleitet, eskortiert"
+    },
+    "convoys": {
+      "lemma": "convoy",
+      "pos": "noun",
+      "definition": "a group of ships traveling together, often with armed ships for protection",
+      "synonyms": [
+        "flotillas",
+        "escorts",
+        "fleets"
+      ],
+      "de": "der Konvoi, der Geleitzug"
+    },
+    "waters": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "an area of sea",
+      "synonyms": [
+        "seas",
+        "sea area",
+        "channels"
+      ],
+      "de": "die Gewässer (Plural)"
+    },
+    "malabar": {
+      "lemma": "Malabar",
+      "pos": "proper noun",
+      "definition": "the Malabar Coast, the southwest coast of India",
+      "synonyms": [],
+      "de": "Malabar, die Malabarküste"
+    },
+    "coast": {
+      "lemma": "coast",
+      "pos": "noun",
+      "definition": "the land next to the sea",
+      "synonyms": [
+        "shore",
+        "seaboard",
+        "coastline"
+      ],
+      "de": "die Küste"
+    },
+    "pirates": {
+      "lemma": "pirate",
+      "pos": "noun",
+      "definition": "a person who attacks and robs ships at sea",
+      "synonyms": [
+        "buccaneers",
+        "raiders",
+        "corsairs"
+      ],
+      "de": "der Pirat"
+    },
+    "active": {
+      "lemma": "active",
+      "pos": "adjective",
+      "definition": "busy doing something; here, attacking ships",
+      "synonyms": [
+        "busy",
+        "operating",
+        "at work"
+      ],
+      "de": "aktiv, tätig"
+    },
+    "places": {
+      "lemma": "place",
+      "pos": "noun",
+      "definition": "a position or spot that someone can have",
+      "synonyms": [
+        "spots",
+        "positions",
+        "berths"
+      ],
+      "de": "der Platz"
+    },
+    "reserved": {
+      "lemma": "reserve",
+      "pos": "verb",
+      "definition": "to keep something for a particular person or use",
+      "synonyms": [
+        "kept",
+        "set aside",
+        "held"
+      ],
+      "de": "reserviert, vorbehalten"
+    },
+    "bound": {
+      "lemma": "bound",
+      "pos": "adjective",
+      "definition": "traveling toward a place (\"bound for\")",
+      "synonyms": [
+        "headed",
+        "heading",
+        "destined"
+      ],
+      "de": "unterwegs (nach), mit Ziel"
+    },
+    "goa": {
+      "lemma": "Goa",
+      "pos": "proper noun",
+      "definition": "a Portuguese port and colony on the west coast of India (from 1510)",
+      "synonyms": [],
+      "de": "Goa"
+    },
+    "cargoes": {
+      "lemma": "cargo",
+      "pos": "noun",
+      "definition": "the goods carried by a ship",
+      "synonyms": [
+        "freight",
+        "loads",
+        "shipments"
+      ],
+      "de": "die Ladung, die Fracht"
+    },
+    "paid": {
+      "lemma": "pay",
+      "pos": "verb",
+      "definition": "to give money for something",
+      "synonyms": [
+        "settled",
+        "handed over",
+        "remitted"
+      ],
+      "de": "zahlen"
+    },
+    "duties": {
+      "lemma": "duty",
+      "pos": "noun",
+      "definition": "a tax on goods",
+      "synonyms": [
+        "taxes",
+        "tariffs",
+        "levies"
+      ],
+      "de": "die Abgabe, der Zoll"
+    },
+    "customs": {
+      "lemma": "customs",
+      "pos": "noun",
+      "definition": "money charged on goods brought into a place (\"customs duties\")",
+      "synonyms": [
+        "tariffs",
+        "import taxes",
+        "levies"
+      ],
+      "de": "der Zoll"
+    },
+    "house": {
+      "lemma": "house",
+      "pos": "noun",
+      "definition": "a building used for a purpose (\"customs house\" = office where duties are collected)",
+      "synonyms": [
+        "office",
+        "building",
+        "post"
+      ],
+      "de": "das Haus (\"das Zollhaus\")"
+    },
+    "worked": {
+      "lemma": "work",
+      "pos": "verb",
+      "definition": "to function in a certain way",
+      "synonyms": [
+        "functioned",
+        "operated",
+        "served"
+      ],
+      "de": "funktionieren, wirken"
+    },
+    "steer": {
+      "lemma": "steer",
+      "pos": "verb",
+      "definition": "to guide in a certain direction",
+      "synonyms": [
+        "direct",
+        "guide",
+        "channel"
+      ],
+      "de": "lenken, steuern"
+    },
+    "trade": {
+      "lemma": "trade",
+      "pos": "noun",
+      "definition": "the buying and selling of goods",
+      "synonyms": [
+        "commerce",
+        "business",
+        "exchange"
+      ],
+      "de": "der Handel"
+    },
+    "revenue": {
+      "lemma": "revenue",
+      "pos": "noun",
+      "definition": "money that a government receives, for example from taxes",
+      "synonyms": [
+        "income",
+        "proceeds",
+        "earnings"
+      ],
+      "de": "die Einnahmen (Plural)"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a point that contrasts with what was just said",
+      "synonyms": [
+        "but",
+        "nonetheless",
+        "yet"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "moreover": {
+      "lemma": "moreover",
+      "pos": "adverb",
+      "definition": "used to add another point",
+      "synonyms": [
+        "furthermore",
+        "in addition",
+        "besides"
+      ],
+      "de": "außerdem, zudem"
+    },
+    "words": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a unit of language (\"in other words\" = said differently)",
+      "synonyms": [
+        "terms",
+        "expressions",
+        "phrasing"
+      ],
+      "de": "das Wort (\"mit anderen Worten\")"
+    },
+    "result": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "something caused by something else (\"as a result\" = because of this)",
+      "synonyms": [
+        "consequence",
+        "outcome",
+        "effect"
+      ],
+      "de": "das Ergebnis, die Folge (\"infolgedessen\")"
+    }
+  }
+}

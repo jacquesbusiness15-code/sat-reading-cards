@@ -1,0 +1,919 @@
+{
+  "id": "q-five-towns-county",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "blocks": [
+    {
+      "text": "The Old Wives' Tale is a 1908 novel by Arnold Bennett. Early in the novel, the narrator describes the Five Towns, a small cluster of pottery-making towns in the English county of Staffordshire, and their relationship to the green farmland of the county around them. The narrator suggests that the Five Towns' habit of disregarding the county around them is one the district has earned."
+    }
+  ],
+  "question": "Which quotation from The Old Wives' Tale most effectively illustrates the claim?",
+  "choices": {
+    "A": "“A district capable of such gigantic manufacture … may be an insignificant stain on a county, considered geographically, but it is surely well justified in treating the county as its back garden once a week, and in blindly ignoring it the rest of the time.”",
+    "B": "“It has nothing in common with the county; it is richly sufficient to itself. Nevertheless, its self-sufficiency and the true salt savour of its life can only be appreciated by picturing it hemmed in by county.”",
+    "C": "“It is England in little, lost in the midst of England, unsung by searchers after the extreme; perhaps occasionally somewhat sore at this neglect, but how proud in the instinctive cognizance of its representative features and traits!”",
+    "D": "“They are unique and indispensable because you cannot drink tea out of a teacup without the aid of the Five Towns; because you cannot eat a meal in decency without the aid of the Five Towns.”"
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "The claim has two parts: the Five Towns disregard the county, and they have earned the right to. A covers both. \"Blindly ignoring it the rest of the time\" is the disregard, and \"surely well justified\", because of \"such gigantic manufacture\", says it is earned, even though the district is \"an insignificant stain on a county, considered geographically.\"",
+  "why": {
+    "B": "Praise, but not for the disregard. It admires the district's self-sufficiency, yet says that quality is best appreciated by picturing the county around it, which is not a claim that the district has earned the right to ignore the county.",
+    "C": "Wrong subject. \"It\" here is the county, which is \"sore at this neglect\" by outsiders who seek extremes. This is the county being overlooked, not the Five Towns disregarding it.",
+    "D": "Only half. It gives the grounds for the district's importance (England's crockery), but it never mentions the county or the district's disregard of it, so it does not show that the disregard is earned."
+  },
+  "glossary": {
+    "old": {
+      "lemma": "The Old Wives' Tale",
+      "pos": "proper noun",
+      "definition": "part of the title The Old Wives' Tale, Arnold Bennett's novel about two sisters",
+      "synonyms": [],
+      "de": "The Old Wives' Tale"
+    },
+    "wives": {
+      "lemma": "The Old Wives' Tale",
+      "pos": "proper noun",
+      "definition": "part of the title The Old Wives' Tale, Arnold Bennett's novel about two sisters",
+      "synonyms": [],
+      "de": "The Old Wives' Tale"
+    },
+    "tale": {
+      "lemma": "The Old Wives' Tale",
+      "pos": "proper noun",
+      "definition": "part of the title The Old Wives' Tale, Arnold Bennett's novel about two sisters",
+      "synonyms": [],
+      "de": "The Old Wives' Tale"
+    },
+    "novel": {
+      "lemma": "novel",
+      "pos": "noun",
+      "definition": "a long written story about imaginary people and events",
+      "synonyms": [
+        "fiction",
+        "story",
+        "narrative"
+      ],
+      "de": "der Roman"
+    },
+    "arnold": {
+      "lemma": "Arnold",
+      "pos": "proper noun",
+      "definition": "first name of Arnold Bennett (1867–1931), English novelist",
+      "synonyms": [],
+      "de": "Arnold"
+    },
+    "bennett": {
+      "lemma": "Bennett",
+      "pos": "proper noun",
+      "definition": "Arnold Bennett (1867–1931), English novelist from the pottery towns of Staffordshire",
+      "synonyms": [],
+      "de": "Bennett"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adverb",
+      "definition": "near the beginning",
+      "synonyms": [
+        "at the start",
+        "near the beginning"
+      ],
+      "de": "früh"
+    },
+    "narrator": {
+      "lemma": "narrator",
+      "pos": "noun",
+      "definition": "the voice that tells a story",
+      "synonyms": [
+        "storyteller",
+        "teller",
+        "voice"
+      ],
+      "de": "der Erzähler, die Erzählerin"
+    },
+    "describes": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "depict",
+        "characterize"
+      ],
+      "de": "beschreiben"
+    },
+    "towns": {
+      "lemma": "town",
+      "pos": "noun",
+      "definition": "a place where people live, larger than a village and smaller than a city",
+      "synonyms": [
+        "municipality",
+        "borough",
+        "settlement"
+      ],
+      "de": "die Stadt"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "modest"
+      ],
+      "de": "klein"
+    },
+    "cluster": {
+      "lemma": "cluster",
+      "pos": "noun",
+      "definition": "a group of things close together",
+      "synonyms": [
+        "group",
+        "bunch",
+        "collection"
+      ],
+      "de": "die Gruppe, die Ansammlung"
+    },
+    "pottery-making": {
+      "lemma": "pottery-making",
+      "pos": "adjective",
+      "definition": "producing plates, cups and other objects made of baked clay",
+      "synonyms": [
+        "ceramic",
+        "china-making"
+      ],
+      "de": "Töpferei-, keramikherstellend"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "adjective",
+      "definition": "of England",
+      "synonyms": [
+        "of England",
+        "England's"
+      ],
+      "de": "englisch"
+    },
+    "county": {
+      "lemma": "county",
+      "pos": "noun",
+      "definition": "a region of England with its own local government; here the countryside of that region",
+      "synonyms": [
+        "shire",
+        "province",
+        "region"
+      ],
+      "de": "die Grafschaft"
+    },
+    "staffordshire": {
+      "lemma": "Staffordshire",
+      "pos": "proper noun",
+      "definition": "a county in central England, home of the pottery industry",
+      "synonyms": [],
+      "de": "Staffordshire"
+    },
+    "relationship": {
+      "lemma": "relationship",
+      "pos": "noun",
+      "definition": "the way two things are connected",
+      "synonyms": [
+        "connection",
+        "relation",
+        "association"
+      ],
+      "de": "die Beziehung"
+    },
+    "green": {
+      "lemma": "green",
+      "pos": "adjective",
+      "definition": "covered with grass and plants",
+      "synonyms": [
+        "grassy",
+        "verdant",
+        "leafy"
+      ],
+      "de": "grün"
+    },
+    "farmland": {
+      "lemma": "farmland",
+      "pos": "noun",
+      "definition": "land used for farming",
+      "synonyms": [
+        "fields",
+        "countryside",
+        "agricultural land"
+      ],
+      "de": "das Ackerland"
+    },
+    "suggests": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to put forward an idea without stating it directly",
+      "synonyms": [
+        "imply",
+        "hint",
+        "indicate"
+      ],
+      "de": "andeuten, nahelegen"
+    },
+    "neglect": {
+      "lemma": "neglect",
+      "pos": "noun",
+      "definition": "failure to pay attention to something",
+      "synonyms": [
+        "disregard",
+        "inattention",
+        "indifference"
+      ],
+      "de": "die Vernachlässigung"
+    },
+    "quotation": {
+      "lemma": "quotation",
+      "pos": "noun",
+      "definition": "words repeated exactly from a book or speech",
+      "synonyms": [
+        "quote",
+        "excerpt",
+        "citation"
+      ],
+      "de": "das Zitat"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "well"
+      ],
+      "de": "wirkungsvoll"
+    },
+    "illustrates": {
+      "lemma": "illustrate",
+      "pos": "verb",
+      "definition": "to show or explain with an example",
+      "synonyms": [
+        "exemplify",
+        "demonstrate",
+        "show"
+      ],
+      "de": "veranschaulichen"
+    },
+    "claim": {
+      "lemma": "claim",
+      "pos": "noun",
+      "definition": "a statement that something is true",
+      "synonyms": [
+        "assertion",
+        "statement",
+        "contention"
+      ],
+      "de": "die Behauptung"
+    },
+    "district": {
+      "lemma": "district",
+      "pos": "noun",
+      "definition": "an area of a country; here the Five Towns as a whole",
+      "synonyms": [
+        "area",
+        "region",
+        "zone"
+      ],
+      "de": "der Bezirk, das Gebiet"
+    },
+    "capable": {
+      "lemma": "capable",
+      "pos": "adjective",
+      "definition": "able to do something",
+      "synonyms": [
+        "able",
+        "competent",
+        "equal to"
+      ],
+      "de": "fähig"
+    },
+    "gigantic": {
+      "lemma": "gigantic",
+      "pos": "adjective",
+      "definition": "extremely large",
+      "synonyms": [
+        "enormous",
+        "huge",
+        "immense"
+      ],
+      "de": "gigantisch, riesig"
+    },
+    "manufacture": {
+      "lemma": "manufacture",
+      "pos": "noun",
+      "definition": "the making of goods in large numbers",
+      "synonyms": [
+        "production",
+        "industry",
+        "making"
+      ],
+      "de": "die Herstellung, die Fertigung"
+    },
+    "insignificant": {
+      "lemma": "insignificant",
+      "pos": "adjective",
+      "definition": "too small or unimportant to matter",
+      "synonyms": [
+        "trivial",
+        "minor",
+        "negligible"
+      ],
+      "de": "unbedeutend"
+    },
+    "stain": {
+      "lemma": "stain",
+      "pos": "noun",
+      "definition": "a dirty mark",
+      "synonyms": [
+        "blot",
+        "smudge",
+        "mark"
+      ],
+      "de": "der Fleck"
+    },
+    "considered": {
+      "lemma": "consider",
+      "pos": "verb",
+      "definition": "to think about something in a particular way (\"considered geographically\": judged by its size on the map)",
+      "synonyms": [
+        "regard",
+        "view",
+        "judge"
+      ],
+      "de": "betrachten"
+    },
+    "geographically": {
+      "lemma": "geographically",
+      "pos": "adverb",
+      "definition": "in terms of physical size and location",
+      "synonyms": [
+        "spatially",
+        "territorially"
+      ],
+      "de": "geographisch"
+    },
+    "surely": {
+      "lemma": "surely",
+      "pos": "adverb",
+      "definition": "certainly; without doubt",
+      "synonyms": [
+        "certainly",
+        "undoubtedly",
+        "definitely"
+      ],
+      "de": "sicherlich"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "fully; thoroughly (\"well justified\")",
+      "synonyms": [
+        "fully",
+        "thoroughly",
+        "quite"
+      ],
+      "de": "wohl, durchaus"
+    },
+    "justified": {
+      "lemma": "justified",
+      "pos": "adjective",
+      "definition": "having good reason; right",
+      "synonyms": [
+        "warranted",
+        "entitled",
+        "right"
+      ],
+      "de": "berechtigt, gerechtfertigt"
+    },
+    "treating": {
+      "lemma": "treat",
+      "pos": "verb",
+      "definition": "to regard or use something in a particular way",
+      "synonyms": [
+        "regard",
+        "use",
+        "handle"
+      ],
+      "de": "behandeln"
+    },
+    "back": {
+      "lemma": "back garden",
+      "pos": "noun",
+      "definition": "in \"back garden\": a garden behind a house",
+      "synonyms": [
+        "backyard",
+        "yard"
+      ],
+      "de": "der Garten hinter dem Haus"
+    },
+    "garden": {
+      "lemma": "garden",
+      "pos": "noun",
+      "definition": "a piece of land next to a house where plants are grown",
+      "synonyms": [
+        "yard",
+        "plot",
+        "lawn"
+      ],
+      "de": "der Garten"
+    },
+    "week": {
+      "lemma": "week",
+      "pos": "noun",
+      "definition": "a period of seven days",
+      "synonyms": [
+        "seven days"
+      ],
+      "de": "die Woche"
+    },
+    "blindly": {
+      "lemma": "blindly",
+      "pos": "adverb",
+      "definition": "without noticing or thinking",
+      "synonyms": [
+        "heedlessly",
+        "unseeingly",
+        "unthinkingly"
+      ],
+      "de": "blindlings"
+    },
+    "ignoring": {
+      "lemma": "ignore",
+      "pos": "verb",
+      "definition": "to pay no attention to",
+      "synonyms": [
+        "disregard",
+        "overlook",
+        "neglect"
+      ],
+      "de": "ignorieren"
+    },
+    "rest": {
+      "lemma": "rest",
+      "pos": "noun",
+      "definition": "what is left; the remaining part",
+      "synonyms": [
+        "remainder",
+        "balance"
+      ],
+      "de": "der Rest"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "a period during which things happen",
+      "synonyms": [
+        "period",
+        "while",
+        "spell"
+      ],
+      "de": "die Zeit"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "definition": "not anything",
+      "synonyms": [
+        "not a thing",
+        "none"
+      ],
+      "de": "nichts"
+    },
+    "common": {
+      "lemma": "common",
+      "pos": "adjective",
+      "definition": "in \"in common\": shared",
+      "synonyms": [
+        "shared",
+        "mutual",
+        "joint"
+      ],
+      "de": "gemeinsam"
+    },
+    "richly": {
+      "lemma": "richly",
+      "pos": "adverb",
+      "definition": "fully; amply",
+      "synonyms": [
+        "amply",
+        "fully",
+        "abundantly"
+      ],
+      "de": "reichlich"
+    },
+    "sufficient": {
+      "lemma": "sufficient",
+      "pos": "adjective",
+      "definition": "enough; (\"sufficient to itself\": needing nothing from outside)",
+      "synonyms": [
+        "enough",
+        "adequate",
+        "self-reliant"
+      ],
+      "de": "ausreichend, genügend"
+    },
+    "england": {
+      "lemma": "England",
+      "pos": "proper noun",
+      "definition": "the largest country of the United Kingdom",
+      "synonyms": [],
+      "de": "England"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "noun",
+      "definition": "in \"in little\": on a small scale",
+      "synonyms": [
+        "miniature",
+        "small scale"
+      ],
+      "de": "im Kleinen"
+    },
+    "lost": {
+      "lemma": "lost",
+      "pos": "adjective",
+      "definition": "hidden or overlooked among other things",
+      "synonyms": [
+        "hidden",
+        "forgotten",
+        "overlooked"
+      ],
+      "de": "verloren"
+    },
+    "midst": {
+      "lemma": "midst",
+      "pos": "noun",
+      "definition": "the middle of something",
+      "synonyms": [
+        "middle",
+        "center",
+        "heart"
+      ],
+      "de": "die Mitte"
+    },
+    "unsung": {
+      "lemma": "unsung",
+      "pos": "adjective",
+      "definition": "not praised or celebrated",
+      "synonyms": [
+        "unpraised",
+        "uncelebrated",
+        "unrecognized"
+      ],
+      "de": "unbesungen"
+    },
+    "searchers": {
+      "lemma": "searcher",
+      "pos": "noun",
+      "definition": "a person who looks for something",
+      "synonyms": [
+        "seeker",
+        "hunter",
+        "explorer"
+      ],
+      "de": "der Sucher"
+    },
+    "extreme": {
+      "lemma": "extreme",
+      "pos": "noun",
+      "definition": "something very great or unusual, such as wild scenery",
+      "synonyms": [
+        "excess",
+        "the remarkable",
+        "the exceptional"
+      ],
+      "de": "das Extreme"
+    },
+    "occasionally": {
+      "lemma": "occasionally",
+      "pos": "adverb",
+      "definition": "now and then",
+      "synonyms": [
+        "sometimes",
+        "at times",
+        "now and again"
+      ],
+      "de": "gelegentlich"
+    },
+    "somewhat": {
+      "lemma": "somewhat",
+      "pos": "adverb",
+      "definition": "to some degree",
+      "synonyms": [
+        "rather",
+        "slightly",
+        "a little"
+      ],
+      "de": "etwas, ziemlich"
+    },
+    "sore": {
+      "lemma": "sore",
+      "pos": "adjective",
+      "definition": "upset and resentful",
+      "synonyms": [
+        "resentful",
+        "aggrieved",
+        "hurt"
+      ],
+      "de": "gekränkt, verärgert"
+    },
+    "proud": {
+      "lemma": "proud",
+      "pos": "adjective",
+      "definition": "feeling pleasure and satisfaction about yourself",
+      "synonyms": [
+        "self-satisfied",
+        "pleased",
+        "gratified"
+      ],
+      "de": "stolz"
+    },
+    "instinctive": {
+      "lemma": "instinctive",
+      "pos": "adjective",
+      "definition": "natural, without thought",
+      "synonyms": [
+        "intuitive",
+        "innate",
+        "natural"
+      ],
+      "de": "instinktiv"
+    },
+    "cognizance": {
+      "lemma": "cognizance",
+      "pos": "noun",
+      "definition": "knowledge or awareness",
+      "synonyms": [
+        "awareness",
+        "knowledge",
+        "recognition"
+      ],
+      "de": "das Bewusstsein, die Kenntnis"
+    },
+    "representative": {
+      "lemma": "representative",
+      "pos": "adjective",
+      "definition": "typical of a larger group (here, of England as a whole)",
+      "synonyms": [
+        "typical",
+        "characteristic",
+        "emblematic"
+      ],
+      "de": "repräsentativ"
+    },
+    "features": {
+      "lemma": "feature",
+      "pos": "noun",
+      "definition": "a typical part or quality",
+      "synonyms": [
+        "characteristic",
+        "quality",
+        "attribute"
+      ],
+      "de": "das Merkmal"
+    },
+    "traits": {
+      "lemma": "trait",
+      "pos": "noun",
+      "definition": "a typical quality",
+      "synonyms": [
+        "characteristic",
+        "quality",
+        "attribute"
+      ],
+      "de": "der Wesenszug, das Merkmal"
+    },
+    "unique": {
+      "lemma": "unique",
+      "pos": "adjective",
+      "definition": "being the only one of its kind",
+      "synonyms": [
+        "singular",
+        "one of a kind",
+        "unmatched"
+      ],
+      "de": "einzigartig"
+    },
+    "indispensable": {
+      "lemma": "indispensable",
+      "pos": "adjective",
+      "definition": "absolutely necessary",
+      "synonyms": [
+        "essential",
+        "vital",
+        "necessary"
+      ],
+      "de": "unentbehrlich"
+    },
+    "drink": {
+      "lemma": "drink",
+      "pos": "verb",
+      "definition": "to take liquid into the mouth and swallow",
+      "synonyms": [
+        "sip",
+        "drink up"
+      ],
+      "de": "trinken"
+    },
+    "tea": {
+      "lemma": "tea",
+      "pos": "noun",
+      "definition": "a hot drink made from dried leaves",
+      "synonyms": [
+        "brew",
+        "cuppa"
+      ],
+      "de": "der Tee"
+    },
+    "teacup": {
+      "lemma": "teacup",
+      "pos": "noun",
+      "definition": "a cup for drinking tea",
+      "synonyms": [
+        "cup"
+      ],
+      "de": "die Teetasse"
+    },
+    "aid": {
+      "lemma": "aid",
+      "pos": "noun",
+      "definition": "help",
+      "synonyms": [
+        "help",
+        "assistance",
+        "support"
+      ],
+      "de": "die Hilfe"
+    },
+    "eat": {
+      "lemma": "eat",
+      "pos": "verb",
+      "definition": "to take in food",
+      "synonyms": [
+        "dine",
+        "consume"
+      ],
+      "de": "essen"
+    },
+    "meal": {
+      "lemma": "meal",
+      "pos": "noun",
+      "definition": "food eaten at one time",
+      "synonyms": [
+        "dinner",
+        "repast",
+        "supper"
+      ],
+      "de": "die Mahlzeit"
+    },
+    "decency": {
+      "lemma": "decency",
+      "pos": "noun",
+      "definition": "behavior that is proper and respectable",
+      "synonyms": [
+        "propriety",
+        "respectability",
+        "decorum"
+      ],
+      "de": "der Anstand"
+    },
+    "habit": {
+      "lemma": "habit",
+      "pos": "noun",
+      "definition": "something done regularly",
+      "synonyms": [
+        "custom",
+        "practice",
+        "tendency"
+      ],
+      "de": "die Gewohnheit"
+    },
+    "disregarding": {
+      "lemma": "disregard",
+      "pos": "verb",
+      "definition": "to pay no attention to",
+      "synonyms": [
+        "ignore",
+        "overlook",
+        "neglect"
+      ],
+      "de": "missachten, ignorieren"
+    },
+    "earned": {
+      "lemma": "earn",
+      "pos": "verb",
+      "definition": "to deserve something because of what you have done",
+      "synonyms": [
+        "deserve",
+        "merit",
+        "win"
+      ],
+      "de": "verdienen"
+    },
+    "nevertheless": {
+      "lemma": "nevertheless",
+      "pos": "adverb",
+      "definition": "in spite of that",
+      "synonyms": [
+        "however",
+        "nonetheless",
+        "still"
+      ],
+      "de": "dennoch, trotzdem"
+    },
+    "self-sufficiency": {
+      "lemma": "self-sufficiency",
+      "pos": "noun",
+      "definition": "the ability to supply your own needs without help",
+      "synonyms": [
+        "independence",
+        "self-reliance",
+        "autonomy"
+      ],
+      "de": "die Selbstgenügsamkeit, die Autarkie"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "definition": "real; genuine",
+      "synonyms": [
+        "real",
+        "genuine",
+        "authentic"
+      ],
+      "de": "wahr, echt"
+    },
+    "salt": {
+      "lemma": "salt",
+      "pos": "noun",
+      "definition": "in \"salt savour\": sharp, lively flavor; here, the distinctive character of a place",
+      "synonyms": [
+        "zest",
+        "tang",
+        "spice"
+      ],
+      "de": "das Salz, die Würze"
+    },
+    "savour": {
+      "lemma": "savour",
+      "pos": "noun",
+      "definition": "British spelling of savor: a distinctive taste or character",
+      "synonyms": [
+        "flavor",
+        "taste",
+        "tang"
+      ],
+      "de": "der Geschmack"
+    },
+    "life": {
+      "lemma": "life",
+      "pos": "noun",
+      "definition": "the way people live in a place",
+      "synonyms": [
+        "existence",
+        "living",
+        "activity"
+      ],
+      "de": "das Leben"
+    },
+    "appreciated": {
+      "lemma": "appreciate",
+      "pos": "verb",
+      "definition": "to understand and value fully",
+      "synonyms": [
+        "value",
+        "recognize",
+        "understand"
+      ],
+      "de": "würdigen, schätzen"
+    },
+    "picturing": {
+      "lemma": "picture",
+      "pos": "verb",
+      "definition": "to imagine",
+      "synonyms": [
+        "imagine",
+        "envision",
+        "visualize"
+      ],
+      "de": "sich vorstellen"
+    },
+    "hemmed": {
+      "lemma": "hem in",
+      "pos": "verb",
+      "definition": "in \"hemmed in\": surrounded and closed in on all sides",
+      "synonyms": [
+        "surround",
+        "enclose",
+        "encircle"
+      ],
+      "de": "einengen, umschließen"
+    }
+  }
+}

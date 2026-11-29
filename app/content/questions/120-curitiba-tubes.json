@@ -1,0 +1,785 @@
+{
+  "id": "q-curitiba-tubes",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "Curitiba, a city in southern Brazil, opened one of the world's first bus rapid transit systems in 1974."
+    },
+    {
+      "kind": "note",
+      "text": "Its buses travel in lanes reserved for them alone."
+    },
+    {
+      "kind": "note",
+      "text": "Beginning in 1991, the city added raised, tube-shaped glass stations along major routes."
+    },
+    {
+      "kind": "note",
+      "text": "Passengers pay their fares when they enter a tube, before the bus arrives."
+    },
+    {
+      "kind": "note",
+      "text": "The floor of each tube is level with the floor of the bus, so passengers step aboard without climbing stairs."
+    },
+    {
+      "kind": "note",
+      "text": "These features shortened the time buses spent stopped at each station."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to explain to an audience unfamiliar with Curitiba how its tube stations reduced the time buses spent at stops. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Curitiba, a city in southern Brazil, has buses that travel in reserved lanes and stop at raised glass stations, which it began adding in 1991.",
+    "B": "In the southern Brazilian city of Curitiba, tube stations let riders pay before the bus arrives and board without stairs, so buses stop for less time.",
+    "C": "Because passengers pay before the bus arrives and step aboard from a floor level with the bus's own, Curitiba's tube stations shorten each stop.",
+    "D": "At the raised glass tubes of Curitiba, a city in southern Brazil, passengers pay on entering and then step aboard the bus without climbing stairs."
+  },
+  "answer": "B",
+  "explanation": "The goal has three parts: introduce Curitiba to readers who do not know it, give the mechanism (paying before the bus arrives, boarding without stairs), and state the result (shorter stops). B does all three.",
+  "why": {
+    "A": "Introduces Curitiba but gives neither mechanism nor result; it only describes the lanes and stations.",
+    "C": "The closest trap. It gives the mechanism and the result, but it never says what Curitiba is, which an audience unfamiliar with the city needs.",
+    "D": "Introduces the city and gives both mechanisms, but never says they shortened the time buses spent at stops, which is what the student wants to explain."
+  },
+  "glossary": {
+    "curitiba": {
+      "lemma": "Curitiba",
+      "pos": "proper noun",
+      "definition": "a city in southern Brazil known for its bus system",
+      "synonyms": [],
+      "de": "Curitiba (Stadt in Brasilien)"
+    },
+    "city": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large town",
+      "synonyms": [
+        "town",
+        "metropolis",
+        "municipality"
+      ],
+      "de": "die Stadt"
+    },
+    "southern": {
+      "lemma": "southern",
+      "pos": "adjective",
+      "definition": "in or from the south",
+      "synonyms": [
+        "south",
+        "southerly"
+      ],
+      "de": "südlich"
+    },
+    "brazil": {
+      "lemma": "Brazil",
+      "pos": "proper noun",
+      "definition": "the largest country in South America",
+      "synonyms": [],
+      "de": "Brasilien"
+    },
+    "opened": {
+      "lemma": "open",
+      "pos": "verb",
+      "definition": "to start operating",
+      "synonyms": [
+        "launched",
+        "inaugurated",
+        "started"
+      ],
+      "de": "eröffnete"
+    },
+    "world": {
+      "lemma": "world",
+      "pos": "noun",
+      "definition": "the earth and all the people and places on it",
+      "synonyms": [
+        "globe",
+        "earth",
+        "planet"
+      ],
+      "de": "die Welt"
+    },
+    "bus": {
+      "lemma": "bus",
+      "pos": "noun",
+      "definition": "a large road vehicle that carries passengers; used before a noun",
+      "synonyms": [
+        "coach",
+        "transit"
+      ],
+      "de": "der Bus, Bus-"
+    },
+    "rapid": {
+      "lemma": "rapid",
+      "pos": "adjective",
+      "definition": "fast",
+      "synonyms": [
+        "fast",
+        "quick",
+        "express"
+      ],
+      "de": "schnell"
+    },
+    "transit": {
+      "lemma": "transit",
+      "pos": "noun",
+      "definition": "public transport such as buses and trains",
+      "synonyms": [
+        "transport",
+        "transportation"
+      ],
+      "de": "der Nahverkehr"
+    },
+    "systems": {
+      "lemma": "system",
+      "pos": "noun",
+      "definition": "a network of routes, vehicles and stations that work together",
+      "synonyms": [
+        "networks",
+        "services",
+        "schemes"
+      ],
+      "de": "das System, das Netz"
+    },
+    "buses": {
+      "lemma": "bus",
+      "pos": "noun",
+      "definition": "a large road vehicle that carries passengers",
+      "synonyms": [
+        "coaches",
+        "transit vehicles"
+      ],
+      "de": "der Bus"
+    },
+    "travel": {
+      "lemma": "travel",
+      "pos": "verb",
+      "definition": "to move from one place to another",
+      "synonyms": [
+        "run",
+        "go",
+        "move"
+      ],
+      "de": "fahren"
+    },
+    "lanes": {
+      "lemma": "lane",
+      "pos": "noun",
+      "definition": "a strip of road for one line of vehicles",
+      "synonyms": [
+        "strips",
+        "tracks",
+        "corridors"
+      ],
+      "de": "die Fahrspur"
+    },
+    "reserved": {
+      "lemma": "reserved",
+      "pos": "adjective",
+      "definition": "kept for one use or group only",
+      "synonyms": [
+        "dedicated",
+        "exclusive",
+        "set aside"
+      ],
+      "de": "reserviert, vorbehalten"
+    },
+    "alone": {
+      "lemma": "alone",
+      "pos": "adverb",
+      "definition": "only; without others",
+      "synonyms": [
+        "only",
+        "solely",
+        "exclusively"
+      ],
+      "de": "allein"
+    },
+    "beginning": {
+      "lemma": "begin",
+      "pos": "verb",
+      "definition": "to start (beginning in = starting from)",
+      "synonyms": [
+        "starting",
+        "commencing"
+      ],
+      "de": "beginnend, ab"
+    },
+    "added": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to put in something extra",
+      "synonyms": [
+        "built",
+        "installed",
+        "introduced"
+      ],
+      "de": "fügte hinzu"
+    },
+    "raised": {
+      "lemma": "raised",
+      "pos": "adjective",
+      "definition": "lifted above the ground",
+      "synonyms": [
+        "elevated",
+        "lifted",
+        "high"
+      ],
+      "de": "erhöht"
+    },
+    "tube-shaped": {
+      "lemma": "tube-shaped",
+      "pos": "adjective",
+      "definition": "having the long, round shape of a tube",
+      "synonyms": [
+        "tubular",
+        "cylindrical"
+      ],
+      "de": "röhrenförmig"
+    },
+    "glass": {
+      "lemma": "glass",
+      "pos": "noun",
+      "definition": "a hard clear material; used before a noun",
+      "synonyms": [
+        "glazing",
+        "crystal"
+      ],
+      "de": "das Glas, Glas-"
+    },
+    "stations": {
+      "lemma": "station",
+      "pos": "noun",
+      "definition": "a place where buses stop for passengers",
+      "synonyms": [
+        "stops",
+        "terminals",
+        "platforms"
+      ],
+      "de": "die Haltestelle, die Station"
+    },
+    "major": {
+      "lemma": "major",
+      "pos": "adjective",
+      "definition": "important; main",
+      "synonyms": [
+        "main",
+        "chief",
+        "principal"
+      ],
+      "de": "wichtig, Haupt-"
+    },
+    "routes": {
+      "lemma": "route",
+      "pos": "noun",
+      "definition": "the way a bus or train regularly travels",
+      "synonyms": [
+        "lines",
+        "paths",
+        "courses"
+      ],
+      "de": "die Strecke, die Linie"
+    },
+    "passengers": {
+      "lemma": "passenger",
+      "pos": "noun",
+      "definition": "a person traveling in a vehicle who is not driving",
+      "synonyms": [
+        "riders",
+        "travelers",
+        "commuters"
+      ],
+      "de": "der Fahrgast"
+    },
+    "pay": {
+      "lemma": "pay",
+      "pos": "verb",
+      "definition": "to give money for something",
+      "synonyms": [
+        "hand over",
+        "settle",
+        "spend"
+      ],
+      "de": "bezahlen"
+    },
+    "fares": {
+      "lemma": "fare",
+      "pos": "noun",
+      "definition": "the money paid for a trip on public transport",
+      "synonyms": [
+        "tickets",
+        "charges",
+        "fees"
+      ],
+      "de": "der Fahrpreis"
+    },
+    "enter": {
+      "lemma": "enter",
+      "pos": "verb",
+      "definition": "to go into",
+      "synonyms": [
+        "go into",
+        "walk into",
+        "come into"
+      ],
+      "de": "betreten"
+    },
+    "tube": {
+      "lemma": "tube",
+      "pos": "noun",
+      "definition": "a long, round hollow structure; here, a tube-shaped bus station",
+      "synonyms": [
+        "cylinder",
+        "shelter",
+        "pipe"
+      ],
+      "de": "die Röhre"
+    },
+    "arrives": {
+      "lemma": "arrive",
+      "pos": "verb",
+      "definition": "to reach a place",
+      "synonyms": [
+        "comes",
+        "gets there",
+        "pulls in"
+      ],
+      "de": "ankommt"
+    },
+    "floor": {
+      "lemma": "floor",
+      "pos": "noun",
+      "definition": "the surface you stand on inside a building or vehicle",
+      "synonyms": [
+        "deck",
+        "ground",
+        "base"
+      ],
+      "de": "der Boden"
+    },
+    "level": {
+      "lemma": "level",
+      "pos": "adjective",
+      "definition": "at the same height",
+      "synonyms": [
+        "flush",
+        "even",
+        "aligned"
+      ],
+      "de": "auf gleicher Höhe, ebenerdig"
+    },
+    "step": {
+      "lemma": "step",
+      "pos": "verb",
+      "definition": "to walk a short way",
+      "synonyms": [
+        "walk",
+        "move",
+        "climb"
+      ],
+      "de": "treten, steigen"
+    },
+    "aboard": {
+      "lemma": "aboard",
+      "pos": "adverb",
+      "definition": "onto a bus, train, ship or plane",
+      "synonyms": [
+        "on board",
+        "onto",
+        "in"
+      ],
+      "de": "an Bord, einsteigen"
+    },
+    "climbing": {
+      "lemma": "climb",
+      "pos": "verb",
+      "definition": "to go up",
+      "synonyms": [
+        "mounting",
+        "ascending",
+        "going up"
+      ],
+      "de": "hinaufsteigen"
+    },
+    "stairs": {
+      "lemma": "stair",
+      "pos": "noun",
+      "definition": "a set of steps",
+      "synonyms": [
+        "steps",
+        "staircase"
+      ],
+      "de": "die Treppe, die Stufen"
+    },
+    "features": {
+      "lemma": "feature",
+      "pos": "noun",
+      "definition": "an important part or quality of something",
+      "synonyms": [
+        "characteristics",
+        "elements",
+        "traits"
+      ],
+      "de": "das Merkmal"
+    },
+    "shortened": {
+      "lemma": "shorten",
+      "pos": "verb",
+      "definition": "to make shorter",
+      "synonyms": [
+        "reduced",
+        "cut",
+        "trimmed"
+      ],
+      "de": "verkürzte"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "an amount of minutes, hours, etc.",
+      "synonyms": [
+        "period",
+        "duration",
+        "interval"
+      ],
+      "de": "die Zeit"
+    },
+    "spent": {
+      "lemma": "spend",
+      "pos": "verb",
+      "definition": "to pass time in a certain way",
+      "synonyms": [
+        "passed",
+        "used up",
+        "took"
+      ],
+      "de": "verbrachten"
+    },
+    "stopped": {
+      "lemma": "stopped",
+      "pos": "adjective",
+      "definition": "not moving",
+      "synonyms": [
+        "halted",
+        "standing",
+        "stationary"
+      ],
+      "de": "haltend, stehend"
+    },
+    "station": {
+      "lemma": "station",
+      "pos": "noun",
+      "definition": "a place where buses stop for passengers",
+      "synonyms": [
+        "stop",
+        "terminal",
+        "platform"
+      ],
+      "de": "die Haltestelle"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, die Schülerin"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "made",
+        "written down",
+        "jotted down"
+      ],
+      "de": "(Notizen) gemacht"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short piece of writing that helps you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "will, möchte"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to make clear how or why something happens",
+      "synonyms": [
+        "clarify",
+        "show",
+        "account for"
+      ],
+      "de": "erklären"
+    },
+    "audience": {
+      "lemma": "audience",
+      "pos": "noun",
+      "definition": "the people who read or hear something",
+      "synonyms": [
+        "readers",
+        "listeners",
+        "public"
+      ],
+      "de": "das Publikum, die Leserschaft"
+    },
+    "unfamiliar": {
+      "lemma": "unfamiliar",
+      "pos": "adjective",
+      "definition": "not known about",
+      "synonyms": [
+        "unknown",
+        "new",
+        "strange"
+      ],
+      "de": "nicht vertraut"
+    },
+    "reduced": {
+      "lemma": "reduce",
+      "pos": "verb",
+      "definition": "to make smaller in amount",
+      "synonyms": [
+        "cut",
+        "lowered",
+        "decreased"
+      ],
+      "de": "verringerte"
+    },
+    "stops": {
+      "lemma": "stop",
+      "pos": "noun",
+      "definition": "a place or time when a bus stops for passengers",
+      "synonyms": [
+        "halts",
+        "stations",
+        "pauses"
+      ],
+      "de": "die Haltestelle, der Halt"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that achieves the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "well"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employs",
+        "applies",
+        "draws on"
+      ],
+      "de": "verwendet, nutzt"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "details",
+        "data"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "stop": {
+      "lemma": "stop",
+      "pos": "verb",
+      "definition": "to stand still for a time",
+      "synonyms": [
+        "halt",
+        "pause",
+        "wait"
+      ],
+      "de": "halten"
+    },
+    "began": {
+      "lemma": "begin",
+      "pos": "verb",
+      "definition": "to start",
+      "synonyms": [
+        "started",
+        "commenced"
+      ],
+      "de": "begann"
+    },
+    "adding": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to put in something extra",
+      "synonyms": [
+        "building",
+        "installing",
+        "introducing"
+      ],
+      "de": "hinzufügen"
+    },
+    "brazilian": {
+      "lemma": "Brazilian",
+      "pos": "adjective",
+      "definition": "from Brazil",
+      "synonyms": [
+        "of Brazil"
+      ],
+      "de": "brasilianisch"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "definition": "to allow",
+      "synonyms": [
+        "allow",
+        "permit"
+      ],
+      "de": "lassen"
+    },
+    "riders": {
+      "lemma": "rider",
+      "pos": "noun",
+      "definition": "a person traveling on a bus or train",
+      "synonyms": [
+        "passengers",
+        "travelers",
+        "commuters"
+      ],
+      "de": "der Fahrgast"
+    },
+    "board": {
+      "lemma": "board",
+      "pos": "verb",
+      "definition": "to get on a bus, train, ship or plane",
+      "synonyms": [
+        "get on",
+        "embark",
+        "step aboard"
+      ],
+      "de": "einsteigen"
+    },
+    "shorten": {
+      "lemma": "shorten",
+      "pos": "verb",
+      "definition": "to make shorter",
+      "synonyms": [
+        "reduce",
+        "cut",
+        "trim"
+      ],
+      "de": "verkürzen"
+    },
+    "tubes": {
+      "lemma": "tube",
+      "pos": "noun",
+      "definition": "a long, round hollow structure; here, a tube-shaped bus station",
+      "synonyms": [
+        "cylinders",
+        "pipes",
+        "shelters"
+      ],
+      "de": "die Röhre"
+    },
+    "entering": {
+      "lemma": "enter",
+      "pos": "verb",
+      "definition": "to go into",
+      "synonyms": [
+        "going into",
+        "walking into",
+        "coming into"
+      ],
+      "de": "Betreten"
+    }
+  }
+}

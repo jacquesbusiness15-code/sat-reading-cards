@@ -1,0 +1,753 @@
+{
+  "id": "q-mangaia-sweet-potato",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "The sweet potato was domesticated in South America."
+    },
+    {
+      "kind": "note",
+      "text": "It was widely grown across Polynesia by the time European ships reached most Polynesian islands, between the sixteenth and eighteenth centuries."
+    },
+    {
+      "kind": "note",
+      "text": "Some scholars long held that Europeans carried the sweet potato to Polynesia."
+    },
+    {
+      "kind": "note",
+      "text": "At a site on Mangaia, in the Cook Islands, archaeologists recovered charred sweet potato remains from an ancient cooking pit."
+    },
+    {
+      "kind": "note",
+      "text": "The remains were radiocarbon dated to about 1000 CE."
+    },
+    {
+      "kind": "note",
+      "text": "Archaeologist Rua Tekoronga argues that Polynesian voyagers probably brought the plant back from South America."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to present evidence that challenges the view that Europeans introduced the sweet potato to Polynesia. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Tekoronga argues that Polynesian voyagers, not Europeans, probably brought the sweet potato to Polynesia from South America, where the plant was domesticated.",
+    "B": "Charred sweet potato remains from an ancient cooking pit on Mangaia, in the Cook Islands, date to about 1000 CE, centuries before European ships reached Polynesia.",
+    "C": "Although the sweet potato was domesticated in South America, it was widely grown across Polynesia when European ships arrived, which led some scholars to credit Europeans with its spread.",
+    "D": "Archaeologists working at a site on Mangaia, in the Cook Islands, recovered charred sweet potato remains from an ancient cooking pit and radiocarbon dated them."
+  },
+  "answer": "B",
+  "explanation": "The goal asks for evidence, and for evidence that cuts against European introduction. Choice B gives the physical find and its date, \"about 1000 CE,\" and points out why it matters: that is \"centuries before European ships reached Polynesia,\" so Europeans cannot have brought the plant.",
+  "why": {
+    "A": "The strongest trap. It challenges the view, but with Tekoronga's argument, which is a claim, not the evidence the goal asks for.",
+    "C": "Explains where the view came from rather than challenging it.",
+    "D": "Mentions the find but leaves out its date, the detail that makes it evidence against European introduction."
+  },
+  "glossary": {
+    "sweet": {
+      "lemma": "sweet",
+      "pos": "adjective",
+      "definition": "part of \"sweet potato\"; tasting of sugar",
+      "synonyms": [
+        "sugary",
+        "sweet-tasting"
+      ],
+      "de": "süß (\"sweet potato\" = Süßkartoffel)"
+    },
+    "potato": {
+      "lemma": "potato",
+      "pos": "noun",
+      "definition": "a starchy root eaten as a vegetable (\"sweet potato\")",
+      "synonyms": [
+        "tuber",
+        "root"
+      ],
+      "de": "die Kartoffel (\"sweet potato\" = Süßkartoffel)"
+    },
+    "domesticated": {
+      "lemma": "domesticate",
+      "pos": "verb",
+      "definition": "to breed a wild plant or animal for human use",
+      "synonyms": [
+        "cultivated",
+        "tamed",
+        "bred"
+      ],
+      "de": "domestizieren"
+    },
+    "south": {
+      "lemma": "South",
+      "pos": "proper noun",
+      "definition": "part of the name South America",
+      "synonyms": [],
+      "de": "Süd-"
+    },
+    "america": {
+      "lemma": "America",
+      "pos": "proper noun",
+      "definition": "part of the name South America, the continent south of Central America",
+      "synonyms": [],
+      "de": "Amerika"
+    },
+    "widely": {
+      "lemma": "widely",
+      "pos": "adverb",
+      "definition": "by many people; over a large area",
+      "synonyms": [
+        "broadly",
+        "extensively",
+        "commonly"
+      ],
+      "de": "weithin, vielfach"
+    },
+    "grown": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to cultivate a crop",
+      "synonyms": [
+        "cultivated",
+        "farmed",
+        "raised"
+      ],
+      "de": "anbauen"
+    },
+    "polynesia": {
+      "lemma": "Polynesia",
+      "pos": "proper noun",
+      "definition": "the islands of the central and southern Pacific, from Hawaii to New Zealand",
+      "synonyms": [],
+      "de": "Polynesien"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "a point in history (\"by the time\" = when)",
+      "synonyms": [
+        "point",
+        "moment"
+      ],
+      "de": "die Zeit"
+    },
+    "european": {
+      "lemma": "European",
+      "pos": "adjective",
+      "definition": "from or relating to Europe",
+      "synonyms": [
+        "Continental",
+        "Western"
+      ],
+      "de": "europäisch"
+    },
+    "ships": {
+      "lemma": "ship",
+      "pos": "noun",
+      "definition": "a large boat for sea travel",
+      "synonyms": [
+        "vessels",
+        "boats",
+        "craft"
+      ],
+      "de": "das Schiff"
+    },
+    "reached": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at a place",
+      "synonyms": [
+        "arrived at",
+        "got to",
+        "landed on"
+      ],
+      "de": "erreichen"
+    },
+    "polynesian": {
+      "lemma": "Polynesian",
+      "pos": "adjective",
+      "definition": "from Polynesia",
+      "synonyms": [
+        "of Polynesia",
+        "Pacific Islander"
+      ],
+      "de": "polynesisch"
+    },
+    "islands": {
+      "lemma": "island",
+      "pos": "noun",
+      "definition": "a piece of land surrounded by water",
+      "synonyms": [
+        "isles",
+        "islets",
+        "atolls"
+      ],
+      "de": "die Insel"
+    },
+    "sixteenth": {
+      "lemma": "sixteenth",
+      "pos": "adjective",
+      "definition": "coming after the fifteenth (\"sixteenth century\" = the 1500s)",
+      "synonyms": [
+        "16th"
+      ],
+      "de": "sechzehnte"
+    },
+    "eighteenth": {
+      "lemma": "eighteenth",
+      "pos": "adjective",
+      "definition": "coming after the seventeenth (\"eighteenth century\" = the 1700s)",
+      "synonyms": [
+        "18th"
+      ],
+      "de": "achtzehnte"
+    },
+    "centuries": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "eras"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "scholars": {
+      "lemma": "scholar",
+      "pos": "noun",
+      "definition": "a person who studies a subject in depth, especially at a university",
+      "synonyms": [
+        "academic",
+        "researcher",
+        "expert"
+      ],
+      "de": "der Gelehrte, der Wissenschaftler"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "for ages",
+        "for a long time",
+        "for years"
+      ],
+      "de": "seit Langem, lange"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to believe (\"held that\")",
+      "synonyms": [
+        "believed",
+        "maintained",
+        "argued"
+      ],
+      "de": "die Ansicht vertreten"
+    },
+    "europeans": {
+      "lemma": "European",
+      "pos": "noun",
+      "definition": "a person from Europe",
+      "synonyms": [
+        "Westerners",
+        "Europe's people"
+      ],
+      "de": "der Europäer"
+    },
+    "carried": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to take something from one place to another",
+      "synonyms": [
+        "brought",
+        "transported",
+        "conveyed"
+      ],
+      "de": "bringen, tragen"
+    },
+    "site": {
+      "lemma": "site",
+      "pos": "noun",
+      "definition": "a place where something was or where archaeologists dig",
+      "synonyms": [
+        "location",
+        "place",
+        "spot"
+      ],
+      "de": "die Fundstätte, der Fundort"
+    },
+    "mangaia": {
+      "lemma": "Mangaia",
+      "pos": "proper noun",
+      "definition": "an island in the southern Cook Islands",
+      "synonyms": [],
+      "de": "Mangaia"
+    },
+    "cook": {
+      "lemma": "Cook",
+      "pos": "proper noun",
+      "definition": "part of the name Cook Islands, a group of islands in the South Pacific",
+      "synonyms": [],
+      "de": "Cook"
+    },
+    "archaeologists": {
+      "lemma": "archaeologist",
+      "pos": "noun",
+      "definition": "a scientist who studies past human societies by digging up and examining their remains",
+      "synonyms": [
+        "excavator",
+        "prehistorian",
+        "antiquarian"
+      ],
+      "de": "der Archäologe, die Archäologin"
+    },
+    "recovered": {
+      "lemma": "recover",
+      "pos": "verb",
+      "definition": "to get back something that was lost or hidden",
+      "synonyms": [
+        "retrieve",
+        "regain",
+        "get back"
+      ],
+      "de": "zurückgewinnen, wiedererlangen"
+    },
+    "charred": {
+      "lemma": "charred",
+      "pos": "adjective",
+      "definition": "partly burned and black",
+      "synonyms": [
+        "burnt",
+        "scorched",
+        "carbonized"
+      ],
+      "de": "verkohlt"
+    },
+    "remains": {
+      "lemma": "remains",
+      "pos": "noun",
+      "definition": "the parts of something that are left after a long time",
+      "synonyms": [
+        "traces",
+        "leftovers",
+        "relics"
+      ],
+      "de": "die Überreste"
+    },
+    "ancient": {
+      "lemma": "ancient",
+      "pos": "adjective",
+      "definition": "belonging to the very distant past",
+      "synonyms": [
+        "antique",
+        "early",
+        "archaic"
+      ],
+      "de": "antik, alt"
+    },
+    "cooking": {
+      "lemma": "cooking",
+      "pos": "noun",
+      "definition": "preparing food with heat (\"cooking pit\")",
+      "synonyms": [
+        "cookery",
+        "food preparation"
+      ],
+      "de": "das Kochen, Koch-"
+    },
+    "pit": {
+      "lemma": "pit",
+      "pos": "noun",
+      "definition": "a hole dug in the ground",
+      "synonyms": [
+        "hole",
+        "hollow",
+        "trench"
+      ],
+      "de": "die Grube"
+    },
+    "radiocarbon": {
+      "lemma": "radiocarbon",
+      "pos": "noun",
+      "definition": "a form of carbon used to find out how old ancient remains are",
+      "synonyms": [
+        "carbon-14",
+        "C-14"
+      ],
+      "de": "der Radiokohlenstoff, C14-"
+    },
+    "dated": {
+      "lemma": "date",
+      "pos": "verb",
+      "definition": "to work out how old something is",
+      "synonyms": [
+        "aged",
+        "timed",
+        "assigned a date"
+      ],
+      "de": "datieren"
+    },
+    "ce": {
+      "lemma": "CE",
+      "pos": "abbreviation",
+      "definition": "of the Common Era; used for years counted from year 1",
+      "synonyms": [
+        "AD",
+        "anno Domini"
+      ],
+      "de": "n. Chr., u. Z. (unserer Zeitrechnung)"
+    },
+    "archaeologist": {
+      "lemma": "archaeologist",
+      "pos": "noun",
+      "definition": "a scientist who studies the human past by digging up and examining remains",
+      "synonyms": [
+        "excavator",
+        "prehistorian",
+        "antiquarian"
+      ],
+      "de": "der Archäologe, die Archäologin"
+    },
+    "rua": {
+      "lemma": "Rua",
+      "pos": "proper noun",
+      "definition": "first name of Rua Tekoronga, an archaeologist in the notes",
+      "synonyms": [],
+      "de": "Rua"
+    },
+    "tekoronga": {
+      "lemma": "Tekoronga",
+      "pos": "proper noun",
+      "definition": "family name of Rua Tekoronga, an archaeologist in the notes",
+      "synonyms": [],
+      "de": "Tekoronga"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "voyagers": {
+      "lemma": "voyager",
+      "pos": "noun",
+      "definition": "a person who makes a long journey, especially by sea",
+      "synonyms": [
+        "seafarers",
+        "navigators",
+        "travelers"
+      ],
+      "de": "der Seefahrer"
+    },
+    "probably": {
+      "lemma": "probably",
+      "pos": "adverb",
+      "definition": "very likely",
+      "synonyms": [
+        "likely",
+        "presumably",
+        "most likely"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "brought": {
+      "lemma": "bring",
+      "pos": "verb",
+      "definition": "to carry something to a place",
+      "synonyms": [
+        "carried",
+        "took",
+        "transported"
+      ],
+      "de": "bringen"
+    },
+    "plant": {
+      "lemma": "plant",
+      "pos": "noun",
+      "definition": "a living thing that grows in the ground, such as a flower or tree",
+      "synonyms": [
+        "flora",
+        "vegetation",
+        "herb"
+      ],
+      "de": "die Pflanze"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adverb",
+      "definition": "to the place where someone came from",
+      "synonyms": [
+        "home",
+        "homeward",
+        "in return"
+      ],
+      "de": "zurück"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "written down",
+        "made",
+        "jotted down"
+      ],
+      "de": "(Notizen) machen, anfertigen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "short pieces of writing that help you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "present": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to introduce or show something to others",
+      "synonyms": [
+        "introduce",
+        "show",
+        "describe"
+      ],
+      "de": "vorstellen, präsentieren"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show whether something is true",
+      "synonyms": [
+        "proof",
+        "support",
+        "data"
+      ],
+      "de": "der Beweis, die Belege"
+    },
+    "challenges": {
+      "lemma": "challenge",
+      "pos": "verb",
+      "definition": "to question whether something is true",
+      "synonyms": [
+        "disputes",
+        "questions",
+        "contests"
+      ],
+      "de": "infrage stellen"
+    },
+    "view": {
+      "lemma": "view",
+      "pos": "noun",
+      "definition": "an opinion or way of thinking about something",
+      "synonyms": [
+        "opinion",
+        "position",
+        "belief",
+        "perspective"
+      ],
+      "de": "die Ansicht, die Auffassung"
+    },
+    "introduced": {
+      "lemma": "introduce",
+      "pos": "verb",
+      "definition": "to bring something into a place for the first time",
+      "synonyms": [
+        "brought in",
+        "launched",
+        "established"
+      ],
+      "de": "eingeführt"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "date": {
+      "lemma": "date",
+      "pos": "verb",
+      "definition": "to be from a certain time (\"date to\")",
+      "synonyms": [
+        "go back",
+        "belong",
+        "originate"
+      ],
+      "de": "stammen aus, datieren"
+    },
+    "arrived": {
+      "lemma": "arrive",
+      "pos": "verb",
+      "definition": "to come to a place",
+      "synonyms": [
+        "came",
+        "landed",
+        "reached"
+      ],
+      "de": "ankommen"
+    },
+    "led": {
+      "lemma": "lead",
+      "pos": "verb",
+      "definition": "to cause someone to do or think something",
+      "synonyms": [
+        "caused",
+        "prompted",
+        "induced"
+      ],
+      "de": "veranlassen"
+    },
+    "credit": {
+      "lemma": "credit",
+      "pos": "verb",
+      "definition": "to say that someone is responsible for something",
+      "synonyms": [
+        "attribute",
+        "ascribe",
+        "assign"
+      ],
+      "de": "zuschreiben"
+    },
+    "spread": {
+      "lemma": "spread",
+      "pos": "noun",
+      "definition": "the movement of something into a wider area",
+      "synonyms": [
+        "diffusion",
+        "expansion",
+        "dispersal"
+      ],
+      "de": "die Verbreitung"
+    },
+    "working": {
+      "lemma": "work",
+      "pos": "verb",
+      "definition": "to do a job (\"working at a site\")",
+      "synonyms": [
+        "digging",
+        "laboring",
+        "operating"
+      ],
+      "de": "arbeiten"
+    }
+  }
+}

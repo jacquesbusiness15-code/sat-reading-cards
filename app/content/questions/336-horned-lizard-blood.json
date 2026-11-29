@@ -1,0 +1,508 @@
+{
+  "id": "q-horned-lizard-blood",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "Able to squirt a thin stream of blood from sinuses near its eyes—a defense that seems aimed chiefly at canids such as coyotes and foxes, whose mouths the blood's bitter compounds apparently irritate—______ against hawks and roadrunners, predators that field studies suggest are largely indifferent to the display."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "this ability of the Texas horned lizard is seldom used",
+    "B": "the Texas horned lizard seldom uses the tactic",
+    "C": "seldom is the tactic used by the Texas horned lizard",
+    "D": "Texas horned lizards seldom use the tactic"
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "The opening phrase \"Able to squirt a thin stream of blood from sinuses near its eyes\" must describe the subject that comes right after the dashes, and that subject must match the singular \"its.\" Only \"the Texas horned lizard\" is both the creature that is able to squirt blood and a singular noun, so B is the only choice that fixes the modifier and agrees with \"its.\"",
+  "why": {
+    "A": "Dangling modifier: the subject is \"this ability,\" and an ability is not \"able to squirt\" blood from its own eyes.",
+    "C": "Dangling modifier: in this inverted clause the grammatical subject is \"the tactic,\" so the opening phrase says the tactic is able to squirt blood.",
+    "D": "The modifier now attaches to a creature, but the plural \"lizards\" clashes with the singular \"its eyes\" in the opening phrase; the subject must be singular."
+  },
+  "glossary": {
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "able": {
+      "lemma": "able",
+      "pos": "adjective",
+      "definition": "having the power or skill to do something",
+      "synonyms": [
+        "capable",
+        "equipped",
+        "fit"
+      ],
+      "de": "fähig, imstande"
+    },
+    "squirt": {
+      "lemma": "squirt",
+      "pos": "verb",
+      "definition": "to force out a liquid in a thin, fast stream",
+      "synonyms": [
+        "spurt",
+        "spray",
+        "jet"
+      ],
+      "de": "spritzen"
+    },
+    "thin": {
+      "lemma": "thin",
+      "pos": "adjective",
+      "definition": "narrow; not wide or thick",
+      "synonyms": [
+        "narrow",
+        "fine",
+        "slender"
+      ],
+      "de": "dünn"
+    },
+    "stream": {
+      "lemma": "stream",
+      "pos": "noun",
+      "definition": "a narrow, steady flow of liquid",
+      "synonyms": [
+        "jet",
+        "flow",
+        "spurt"
+      ],
+      "de": "der Strahl"
+    },
+    "blood": {
+      "lemma": "blood",
+      "pos": "noun",
+      "definition": "the red liquid that flows through the body",
+      "synonyms": [
+        "gore",
+        "lifeblood"
+      ],
+      "de": "das Blut"
+    },
+    "sinuses": {
+      "lemma": "sinus",
+      "pos": "noun",
+      "definition": "a hollow space in the body, here one filled with blood near the eye",
+      "synonyms": [
+        "cavity",
+        "hollow",
+        "pocket"
+      ],
+      "de": "der Sinus, die Blutkammer"
+    },
+    "eyes": {
+      "lemma": "eye",
+      "pos": "noun",
+      "definition": "the part of the body used for seeing",
+      "synonyms": [
+        "eyeball",
+        "organ of sight"
+      ],
+      "de": "das Auge"
+    },
+    "defense": {
+      "lemma": "defense",
+      "pos": "noun",
+      "definition": "a way of protecting oneself against attack",
+      "synonyms": [
+        "protection",
+        "guard",
+        "safeguard"
+      ],
+      "de": "die Verteidigung, der Schutz"
+    },
+    "seems": {
+      "lemma": "seem",
+      "pos": "verb",
+      "definition": "to appear to be, judging from what is known",
+      "synonyms": [
+        "appear",
+        "look",
+        "come across as"
+      ],
+      "de": "scheinen"
+    },
+    "aimed": {
+      "lemma": "aim",
+      "pos": "verb",
+      "definition": "to direct something at a particular target",
+      "synonyms": [
+        "direct",
+        "target",
+        "point"
+      ],
+      "de": "zielen, richten auf"
+    },
+    "chiefly": {
+      "lemma": "chiefly",
+      "pos": "adverb",
+      "definition": "mainly; more than anything else",
+      "synonyms": [
+        "mainly",
+        "mostly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "canids": {
+      "lemma": "canid",
+      "pos": "noun",
+      "definition": "an animal of the dog family, such as a wolf, fox or coyote",
+      "synonyms": [
+        "dog-family animal",
+        "canine"
+      ],
+      "de": "der Hundeartige, der Kanide"
+    },
+    "coyotes": {
+      "lemma": "coyote",
+      "pos": "noun",
+      "definition": "a wild North American animal like a small wolf",
+      "synonyms": [
+        "prairie wolf",
+        "brush wolf"
+      ],
+      "de": "der Kojote"
+    },
+    "foxes": {
+      "lemma": "fox",
+      "pos": "noun",
+      "definition": "a wild animal of the dog family with a pointed face and bushy tail",
+      "synonyms": [
+        "vixen",
+        "reynard"
+      ],
+      "de": "der Fuchs"
+    },
+    "mouths": {
+      "lemma": "mouth",
+      "pos": "noun",
+      "definition": "the opening in the face used for eating",
+      "synonyms": [
+        "jaws",
+        "maw",
+        "muzzle"
+      ],
+      "de": "das Maul, der Mund"
+    },
+    "bitter": {
+      "lemma": "bitter",
+      "pos": "adjective",
+      "definition": "having a sharp, unpleasant taste",
+      "synonyms": [
+        "acrid",
+        "sharp",
+        "harsh"
+      ],
+      "de": "bitter"
+    },
+    "compounds": {
+      "lemma": "compound",
+      "pos": "noun",
+      "definition": "a chemical substance made of two or more elements",
+      "synonyms": [
+        "substance",
+        "chemical",
+        "molecule"
+      ],
+      "de": "die Verbindung"
+    },
+    "apparently": {
+      "lemma": "apparently",
+      "pos": "adverb",
+      "definition": "as it seems from the evidence",
+      "synonyms": [
+        "seemingly",
+        "evidently",
+        "it seems"
+      ],
+      "de": "anscheinend"
+    },
+    "irritate": {
+      "lemma": "irritate",
+      "pos": "verb",
+      "definition": "to make a part of the body sore or uncomfortable",
+      "synonyms": [
+        "inflame",
+        "sting",
+        "chafe"
+      ],
+      "de": "reizen"
+    },
+    "hawks": {
+      "lemma": "hawk",
+      "pos": "noun",
+      "definition": "a bird of prey with sharp claws and good eyesight",
+      "synonyms": [
+        "raptor",
+        "bird of prey",
+        "falcon"
+      ],
+      "de": "der Habicht, der Falke"
+    },
+    "roadrunners": {
+      "lemma": "roadrunner",
+      "pos": "noun",
+      "definition": "a fast-running bird of the American Southwest that eats lizards and snakes",
+      "synonyms": [
+        "chaparral cock",
+        "ground cuckoo"
+      ],
+      "de": "der Rennkuckuck"
+    },
+    "predators": {
+      "lemma": "predator",
+      "pos": "noun",
+      "definition": "an animal that hunts and eats other animals",
+      "synonyms": [
+        "hunter",
+        "killer",
+        "carnivore"
+      ],
+      "de": "das Raubtier, der Fressfeind"
+    },
+    "field": {
+      "lemma": "field",
+      "pos": "noun",
+      "definition": "(\"field studies\") real outdoor places, as opposed to a laboratory",
+      "synonyms": [
+        "outdoors",
+        "wild",
+        "open country"
+      ],
+      "de": "das Feld, Freiland-"
+    },
+    "studies": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a piece of research into a subject",
+      "synonyms": [
+        "research",
+        "investigation",
+        "survey"
+      ],
+      "de": "die Studie"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show that something is probably true",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "largely": {
+      "lemma": "largely",
+      "pos": "adverb",
+      "definition": "mostly; to a great extent",
+      "synonyms": [
+        "mostly",
+        "mainly",
+        "chiefly"
+      ],
+      "de": "weitgehend"
+    },
+    "indifferent": {
+      "lemma": "indifferent",
+      "pos": "adjective",
+      "definition": "not affected by or interested in something",
+      "synonyms": [
+        "unmoved",
+        "unconcerned",
+        "uninterested"
+      ],
+      "de": "gleichgültig, unbeeindruckt"
+    },
+    "display": {
+      "lemma": "display",
+      "pos": "noun",
+      "definition": "a show or behavior meant to be seen by others",
+      "synonyms": [
+        "show",
+        "exhibition",
+        "performance"
+      ],
+      "de": "die Zurschaustellung, die Vorführung"
+    },
+    "ability": {
+      "lemma": "ability",
+      "pos": "noun",
+      "definition": "the power to do something",
+      "synonyms": [
+        "capacity",
+        "capability",
+        "skill"
+      ],
+      "de": "die Fähigkeit"
+    },
+    "texas": {
+      "lemma": "Texas",
+      "pos": "proper noun",
+      "definition": "a large state in the south of the United States",
+      "synonyms": [],
+      "de": "Texas"
+    },
+    "horned": {
+      "lemma": "horned",
+      "pos": "adjective",
+      "definition": "having horns or horn-like spikes (\"horned lizard\" = a flat lizard with spikes on its head)",
+      "synonyms": [
+        "spiked",
+        "spiny",
+        "antlered"
+      ],
+      "de": "gehörnt, Krötenechse (horned lizard)"
+    },
+    "lizard": {
+      "lemma": "lizard",
+      "pos": "noun",
+      "definition": "a small reptile with four legs, scaly skin and a long tail",
+      "synonyms": [
+        "reptile",
+        "saurian"
+      ],
+      "de": "die Echse, die Eidechse"
+    },
+    "lizards": {
+      "lemma": "lizard",
+      "pos": "noun",
+      "definition": "a small reptile with four legs, scaly skin and a long tail",
+      "synonyms": [
+        "reptiles",
+        "saurians"
+      ],
+      "de": "die Echsen, die Eidechsen"
+    },
+    "seldom": {
+      "lemma": "seldom",
+      "pos": "adverb",
+      "definition": "not often",
+      "synonyms": [
+        "rarely",
+        "infrequently",
+        "hardly ever"
+      ],
+      "de": "selten"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to put something into action for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "deploy"
+      ],
+      "de": "benutzen, einsetzen"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to put something into action for a purpose",
+      "synonyms": [
+        "employs",
+        "applies",
+        "deploys"
+      ],
+      "de": "benutzt, setzt ein"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to put something into action for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "deploy"
+      ],
+      "de": "benutzen, einsetzen"
+    },
+    "tactic": {
+      "lemma": "tactic",
+      "pos": "noun",
+      "definition": "a planned action used to reach a goal, here to escape a predator",
+      "synonyms": [
+        "maneuver",
+        "strategy",
+        "ploy"
+      ],
+      "de": "die Taktik"
+    }
+  }
+}

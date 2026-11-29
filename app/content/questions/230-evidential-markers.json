@@ -1,0 +1,623 @@
+{
+  "id": "q-evidential-markers",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "Evidential markers, grammatical endings that show how a speaker came to know something (by seeing it directly, say, or by hearing about it from others), are a notoriously late acquisition among children learning Turkish, according to linguist Selin Aydemir's 2011 study, in which children under six rarely chose the correct marker on laboratory tasks. In a 2020 follow-up, Aydemir ______ that conclusion. Her recordings of family meals captured children as young as three using the markers appropriately in conversation, yet when those same children were asked what a marker revealed about the speaker's source, few under six could answer."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "reaffirmed",
+    "B": "overturned",
+    "C": "extended",
+    "D": "qualified"
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "The follow-up cuts both ways. Three-year-olds use the markers correctly in real talk, which undercuts the claim that the markers are learned late; yet children under six still cannot say what a marker tells about the speaker's source, which fits the 2011 result. Aydemir therefore kept the conclusion but narrowed it to explicit understanding: she \"qualified\" it, in the sense of limiting or modifying a statement.",
+  "why": {
+    "A": "The strongest trap, because the last clause (few under six could answer) matches the 2011 result. But the family-meal recordings of three-year-olds using the markers well cut against the broad conclusion, so she did not simply confirm it.",
+    "B": "It reads only the first half of the last sentence. Because children under six still cannot explain the markers, part of the 2011 conclusion stands; it was not overturned.",
+    "C": "To extend a conclusion is to apply it more widely. The new evidence shrinks the conclusion's reach (it now holds only for explaining the markers, not for using them)."
+  },
+  "glossary": {
+    "evidential": {
+      "lemma": "evidential",
+      "pos": "adjective",
+      "definition": "showing how a speaker knows what they say (seen, heard from others, inferred)",
+      "synonyms": [
+        "evidence-marking",
+        "source-marking"
+      ],
+      "de": "evidential, die Informationsquelle anzeigend"
+    },
+    "markers": {
+      "lemma": "marker",
+      "pos": "noun",
+      "definition": "a word part or word that signals a grammatical meaning",
+      "synonyms": [
+        "indicators",
+        "signals",
+        "tags"
+      ],
+      "de": "der Marker, das Kennzeichen"
+    },
+    "grammatical": {
+      "lemma": "grammatical",
+      "pos": "adjective",
+      "definition": "having to do with the rules and forms of a language",
+      "synonyms": [
+        "syntactic",
+        "morphological",
+        "linguistic"
+      ],
+      "de": "grammatisch"
+    },
+    "endings": {
+      "lemma": "ending",
+      "pos": "noun",
+      "definition": "a part added to the end of a word to change its meaning",
+      "synonyms": [
+        "suffixes",
+        "inflections"
+      ],
+      "de": "die Endung"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to make clear; to indicate",
+      "synonyms": [
+        "indicate",
+        "signal",
+        "reveal"
+      ],
+      "de": "zeigen, anzeigen"
+    },
+    "speaker": {
+      "lemma": "speaker",
+      "pos": "noun",
+      "definition": "a person who is talking",
+      "synonyms": [
+        "talker",
+        "narrator",
+        "utterer"
+      ],
+      "de": "der Sprecher"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to reach a state (\"came to know\": learned)",
+      "synonyms": [
+        "got",
+        "arrived at"
+      ],
+      "de": "kommen (zu wissen)"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "to have information about something",
+      "synonyms": [
+        "be aware of",
+        "understand",
+        "learn"
+      ],
+      "de": "wissen"
+    },
+    "something": {
+      "lemma": "something",
+      "pos": "pronoun",
+      "definition": "a thing that is not named",
+      "synonyms": [
+        "a thing",
+        "anything"
+      ],
+      "de": "etwas"
+    },
+    "seeing": {
+      "lemma": "see",
+      "pos": "verb",
+      "definition": "noticing with the eyes",
+      "synonyms": [
+        "witnessing",
+        "observing",
+        "viewing"
+      ],
+      "de": "sehen"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "personally, without anyone in between",
+      "synonyms": [
+        "firsthand",
+        "personally",
+        "at first hand"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "say": {
+      "lemma": "say",
+      "pos": "verb",
+      "definition": "(in \"say\") for example",
+      "synonyms": [
+        "for example",
+        "for instance",
+        "let's say"
+      ],
+      "de": "sagen wir, zum Beispiel"
+    },
+    "hearing": {
+      "lemma": "hear",
+      "pos": "verb",
+      "definition": "learning something from what others tell you",
+      "synonyms": [
+        "learning",
+        "being told",
+        "finding out"
+      ],
+      "de": "hören, erfahren"
+    },
+    "others": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "definition": "other people",
+      "synonyms": [
+        "other people",
+        "the rest"
+      ],
+      "de": "andere"
+    },
+    "notoriously": {
+      "lemma": "notoriously",
+      "pos": "adverb",
+      "definition": "in a way that is widely known, often as a difficulty",
+      "synonyms": [
+        "famously",
+        "well-known to be",
+        "proverbially"
+      ],
+      "de": "bekanntermaßen, notorisch"
+    },
+    "late": {
+      "lemma": "late",
+      "pos": "adjective",
+      "definition": "happening after the usual or expected time",
+      "synonyms": [
+        "delayed",
+        "tardy",
+        "belated"
+      ],
+      "de": "spät"
+    },
+    "acquisition": {
+      "lemma": "acquisition",
+      "pos": "noun",
+      "definition": "the learning of a skill or part of a language",
+      "synonyms": [
+        "learning",
+        "mastery",
+        "attainment"
+      ],
+      "de": "der Erwerb, die Aneignung"
+    },
+    "children": {
+      "lemma": "child",
+      "pos": "noun",
+      "definition": "a young human being",
+      "synonyms": [
+        "kids",
+        "youngsters",
+        "young people"
+      ],
+      "de": "das Kind"
+    },
+    "learning": {
+      "lemma": "learn",
+      "pos": "verb",
+      "definition": "getting knowledge of or skill in something",
+      "synonyms": [
+        "acquiring",
+        "picking up",
+        "mastering"
+      ],
+      "de": "lernen"
+    },
+    "turkish": {
+      "lemma": "Turkish",
+      "pos": "proper noun",
+      "definition": "the language of Turkey",
+      "synonyms": [],
+      "de": "Türkisch"
+    },
+    "according": {
+      "lemma": "according to",
+      "pos": "preposition",
+      "definition": "(in \"according to\") as stated by",
+      "synonyms": [
+        "as stated by",
+        "in the view of",
+        "per"
+      ],
+      "de": "laut, gemäß"
+    },
+    "linguist": {
+      "lemma": "linguist",
+      "pos": "noun",
+      "definition": "a scholar who studies languages",
+      "synonyms": [
+        "language scientist",
+        "philologist"
+      ],
+      "de": "der Linguist, die Sprachwissenschaftlerin"
+    },
+    "selin": {
+      "lemma": "Selin Aydemir",
+      "pos": "proper noun",
+      "definition": "first name of the linguist in the text (an invented scholar)",
+      "synonyms": [],
+      "de": "Selin (Vorname)"
+    },
+    "aydemir": {
+      "lemma": "Aydemir",
+      "pos": "proper noun",
+      "definition": "family name of the linguist in the text",
+      "synonyms": [],
+      "de": "Aydemir (Nachname)"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a piece of research",
+      "synonyms": [
+        "research",
+        "investigation",
+        "project"
+      ],
+      "de": "die Studie"
+    },
+    "rarely": {
+      "lemma": "rarely",
+      "pos": "adverb",
+      "definition": "not often",
+      "synonyms": [
+        "seldom",
+        "infrequently",
+        "hardly ever"
+      ],
+      "de": "selten"
+    },
+    "chose": {
+      "lemma": "choose",
+      "pos": "verb",
+      "definition": "to pick from several options",
+      "synonyms": [
+        "picked",
+        "selected",
+        "opted for"
+      ],
+      "de": "wählen"
+    },
+    "correct": {
+      "lemma": "correct",
+      "pos": "adjective",
+      "definition": "right; without mistakes",
+      "synonyms": [
+        "right",
+        "accurate",
+        "proper"
+      ],
+      "de": "richtig, korrekt"
+    },
+    "marker": {
+      "lemma": "marker",
+      "pos": "noun",
+      "definition": "a word part or word that signals a grammatical meaning",
+      "synonyms": [
+        "indicator",
+        "signal",
+        "tag"
+      ],
+      "de": "der Marker"
+    },
+    "laboratory": {
+      "lemma": "laboratory",
+      "pos": "noun",
+      "definition": "a room or setting for scientific experiments",
+      "synonyms": [
+        "lab",
+        "test setting"
+      ],
+      "de": "das Labor"
+    },
+    "tasks": {
+      "lemma": "task",
+      "pos": "noun",
+      "definition": "a piece of work set as a test",
+      "synonyms": [
+        "exercises",
+        "tests",
+        "assignments"
+      ],
+      "de": "die Aufgabe"
+    },
+    "follow-up": {
+      "lemma": "follow-up",
+      "pos": "noun",
+      "definition": "a later study that continues an earlier one",
+      "synonyms": [
+        "sequel",
+        "continuation",
+        "subsequent study"
+      ],
+      "de": "die Folgestudie"
+    },
+    "conclusion": {
+      "lemma": "conclusion",
+      "pos": "noun",
+      "definition": "a judgment reached after studying something",
+      "synonyms": [
+        "finding",
+        "verdict",
+        "judgment"
+      ],
+      "de": "die Schlussfolgerung"
+    },
+    "recordings": {
+      "lemma": "recording",
+      "pos": "noun",
+      "definition": "sound or video that has been recorded",
+      "synonyms": [
+        "tapes",
+        "audio records",
+        "transcripts"
+      ],
+      "de": "die Aufnahme"
+    },
+    "family": {
+      "lemma": "family",
+      "pos": "noun",
+      "definition": "parents and children living together",
+      "synonyms": [
+        "household",
+        "kin",
+        "relatives"
+      ],
+      "de": "die Familie"
+    },
+    "meals": {
+      "lemma": "meal",
+      "pos": "noun",
+      "definition": "an occasion when people eat together",
+      "synonyms": [
+        "dinners",
+        "repasts",
+        "mealtimes"
+      ],
+      "de": "die Mahlzeit"
+    },
+    "young": {
+      "lemma": "young",
+      "pos": "adjective",
+      "definition": "having lived a short time",
+      "synonyms": [
+        "youthful",
+        "little",
+        "small"
+      ],
+      "de": "jung"
+    },
+    "using": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "employing something for a purpose",
+      "synonyms": [
+        "employing",
+        "applying",
+        "producing"
+      ],
+      "de": "verwenden"
+    },
+    "appropriately": {
+      "lemma": "appropriately",
+      "pos": "adverb",
+      "definition": "in a way that is suitable or correct",
+      "synonyms": [
+        "correctly",
+        "fittingly",
+        "properly"
+      ],
+      "de": "angemessen, passend"
+    },
+    "conversation": {
+      "lemma": "conversation",
+      "pos": "noun",
+      "definition": "an informal talk between people",
+      "synonyms": [
+        "talk",
+        "chat",
+        "dialogue"
+      ],
+      "de": "das Gespräch"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to finish something by adding the missing part",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate in meaning",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "präzise, genau"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language that has a meaning",
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words that express one idea",
+      "synonyms": [
+        "expression",
+        "wording",
+        "term"
+      ],
+      "de": "die Wendung, der Ausdruck"
+    },
+    "qualified": {
+      "lemma": "qualify",
+      "pos": "verb",
+      "definition": "to limit or modify a statement so it is less general",
+      "synonyms": [
+        "limited",
+        "modified",
+        "tempered"
+      ],
+      "de": "einschränken, relativieren"
+    },
+    "captured": {
+      "lemma": "capture",
+      "pos": "verb",
+      "definition": "to record in sound or pictures",
+      "synonyms": [
+        "recorded",
+        "documented",
+        "caught"
+      ],
+      "de": "festhalten, aufzeichnen"
+    },
+    "asked": {
+      "lemma": "ask",
+      "pos": "verb",
+      "definition": "to put a question to someone",
+      "synonyms": [
+        "questioned",
+        "queried",
+        "quizzed"
+      ],
+      "de": "fragen"
+    },
+    "revealed": {
+      "lemma": "reveal",
+      "pos": "verb",
+      "definition": "to make known",
+      "synonyms": [
+        "disclosed",
+        "showed",
+        "indicated"
+      ],
+      "de": "verraten, preisgeben"
+    },
+    "source": {
+      "lemma": "source",
+      "pos": "noun",
+      "definition": "where information comes from",
+      "synonyms": [
+        "origin",
+        "basis",
+        "provenance"
+      ],
+      "de": "die Quelle"
+    },
+    "answer": {
+      "lemma": "answer",
+      "pos": "verb",
+      "definition": "to reply to a question",
+      "synonyms": [
+        "reply",
+        "respond",
+        "say"
+      ],
+      "de": "antworten"
+    },
+    "reaffirmed": {
+      "lemma": "reaffirm",
+      "pos": "verb",
+      "definition": "to state again that something is true",
+      "synonyms": [
+        "confirmed",
+        "restated",
+        "upheld"
+      ],
+      "de": "bekräftigen"
+    },
+    "overturned": {
+      "lemma": "overturn",
+      "pos": "verb",
+      "definition": "to reverse or show to be wrong",
+      "synonyms": [
+        "reversed",
+        "refuted",
+        "overthrew"
+      ],
+      "de": "umstoßen, widerlegen"
+    },
+    "extended": {
+      "lemma": "extend",
+      "pos": "verb",
+      "definition": "to make a claim apply more widely",
+      "synonyms": [
+        "broadened",
+        "widened",
+        "expanded"
+      ],
+      "de": "ausweiten, erweitern"
+    }
+  }
+}

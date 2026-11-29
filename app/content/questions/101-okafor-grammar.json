@@ -1,0 +1,639 @@
+{
+  "id": "q-okafor-grammar",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "Grammars of little-studied languages tend to acquire the standing of settled authorities: later scholars cite them for decades, often without checking their analyses against new recordings. Linguist Teresa Okafor's 2019 description of a language spoken in the Cameroon highlands seems designed to resist that fate. Its final chapter is devoted to verb forms that, Okafor writes, \"fit none of the rules proposed in earlier chapters,\" an ending that encourages readers to regard the whole book as ______"
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "authoritative.",
+    "B": "provisional.",
+    "C": "inscrutable.",
+    "D": "equivocal."
+  },
+  "answer": "B",
+  "explanation": "The first sentence names the fate Okafor's book is \"designed to resist\": being treated as a settled authority that no one rechecks. Ending with forms that fit none of her own rules tells readers that her analysis is not final. A book regarded as \"provisional\" (in place for now, open to revision) is exactly the opposite of a settled authority.",
+  "why": {
+    "A": "Opposite. Being treated as an authority is the fate the book is designed to resist.",
+    "C": "Transfers a detail to the wrong target. Certain verb forms resist her rules, but nothing suggests the book as a whole is impossible to understand.",
+    "D": "Near-synonym trap for \"uncommitted\". Equivocal means vague or deliberately noncommittal, but Okafor states her rules plainly and says outright where they fail; the point is that her account is open to revision, not that it is evasive."
+  },
+  "glossary": {
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Wahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part of something",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "following reasonably from what came before",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate in meaning",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "präzise, genau"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language that has meaning",
+      "synonyms": [
+        "term",
+        "expression",
+        "vocable"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words that go together",
+      "synonyms": [
+        "expression",
+        "wording",
+        "locution"
+      ],
+      "de": "die Wendung, der Ausdruck"
+    },
+    "whole": {
+      "lemma": "whole",
+      "pos": "noun",
+      "definition": "the complete thing ('as a whole' = taken all together)",
+      "synonyms": [
+        "entirety",
+        "totality",
+        "sum"
+      ],
+      "de": "das Ganze"
+    },
+    "linguist": {
+      "lemma": "linguist",
+      "pos": "noun",
+      "definition": "a scientist who studies language",
+      "synonyms": [
+        "language scientist",
+        "philologist",
+        "grammarian"
+      ],
+      "de": "der Linguist, die Linguistin"
+    },
+    "languages": {
+      "lemma": "language",
+      "pos": "noun",
+      "definition": "the system of words and grammar used by a people",
+      "synonyms": [
+        "tongue",
+        "speech",
+        "idiom"
+      ],
+      "de": "die Sprache"
+    },
+    "language": {
+      "lemma": "language",
+      "pos": "noun",
+      "definition": "the system of words and grammar used by a people",
+      "synonyms": [
+        "tongue",
+        "speech",
+        "idiom"
+      ],
+      "de": "die Sprache"
+    },
+    "grammars": {
+      "lemma": "grammar",
+      "pos": "noun",
+      "definition": "a book that describes the rules and structures of a language",
+      "synonyms": [
+        "grammar book",
+        "language description",
+        "handbook"
+      ],
+      "de": "die Grammatik"
+    },
+    "teresa": {
+      "lemma": "Teresa",
+      "pos": "proper noun",
+      "definition": "first name of Teresa Okafor, a linguist mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Linguistin"
+    },
+    "okafor": {
+      "lemma": "Okafor",
+      "pos": "proper noun",
+      "definition": "surname of Teresa Okafor, a linguist mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Linguistin"
+    },
+    "description": {
+      "lemma": "description",
+      "pos": "noun",
+      "definition": "a piece of writing that says what something is like",
+      "synonyms": [
+        "account",
+        "portrayal",
+        "report"
+      ],
+      "de": "die Beschreibung"
+    },
+    "spoken": {
+      "lemma": "speak",
+      "pos": "verb",
+      "definition": "to use a language when talking",
+      "synonyms": [
+        "use",
+        "talk",
+        "utter"
+      ],
+      "de": "sprechen"
+    },
+    "cameroon": {
+      "lemma": "Cameroon",
+      "pos": "proper noun",
+      "definition": "a country in west-central Africa",
+      "synonyms": [],
+      "de": "Kamerun"
+    },
+    "highlands": {
+      "lemma": "highland",
+      "pos": "noun",
+      "definition": "an area of high, hilly or mountainous land",
+      "synonyms": [
+        "uplands",
+        "hill country",
+        "plateau"
+      ],
+      "de": "das Hochland"
+    },
+    "provisional": {
+      "lemma": "provisional",
+      "pos": "adjective",
+      "definition": "in place for now but likely to be changed later",
+      "synonyms": [
+        "temporary",
+        "interim",
+        "tentative"
+      ],
+      "de": "vorläufig"
+    },
+    "earlier": {
+      "lemma": "earlier",
+      "pos": "adjective",
+      "definition": "happening before something else",
+      "synonyms": [
+        "previous",
+        "prior",
+        "former"
+      ],
+      "de": "früher"
+    },
+    "final": {
+      "lemma": "final",
+      "pos": "adjective",
+      "definition": "coming at the end; last",
+      "synonyms": [
+        "last",
+        "closing",
+        "concluding"
+      ],
+      "de": "letzte, abschließend"
+    },
+    "tend": {
+      "lemma": "tend",
+      "pos": "verb",
+      "definition": "to usually do something",
+      "synonyms": [
+        "be inclined",
+        "be apt",
+        "be prone"
+      ],
+      "de": "dazu neigen"
+    },
+    "authorities": {
+      "lemma": "authority",
+      "pos": "noun",
+      "definition": "a person or group with official power",
+      "synonyms": [
+        "leadership",
+        "officials",
+        "establishment"
+      ],
+      "de": "die Obrigkeit, die Autorität"
+    },
+    "rules": {
+      "lemma": "rule",
+      "pos": "noun",
+      "definition": "a statement of a regular pattern in a language",
+      "synonyms": [
+        "pattern",
+        "principle",
+        "generalization"
+      ],
+      "de": "die Regel"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adjective",
+      "definition": "coming after in time",
+      "synonyms": [
+        "subsequent",
+        "following",
+        "future"
+      ],
+      "de": "später"
+    },
+    "devoted": {
+      "lemma": "devote",
+      "pos": "verb",
+      "definition": "to give over entirely to a purpose",
+      "synonyms": [
+        "dedicate",
+        "give",
+        "assign"
+      ],
+      "de": "widmen"
+    },
+    "book": {
+      "lemma": "book",
+      "pos": "noun",
+      "definition": "a written work; one of the parts of the Bible",
+      "synonyms": [
+        "volume",
+        "text",
+        "work"
+      ],
+      "de": "das Buch"
+    },
+    "scholars": {
+      "lemma": "scholar",
+      "pos": "noun",
+      "definition": "a person who studies a subject in depth",
+      "synonyms": [
+        "academic",
+        "expert",
+        "researcher"
+      ],
+      "de": "der Gelehrte, die Wissenschaftlerin"
+    },
+    "little-studied": {
+      "lemma": "little-studied",
+      "pos": "adjective",
+      "definition": "that few scholars have researched",
+      "synonyms": [
+        "under-researched",
+        "neglected",
+        "obscure"
+      ],
+      "de": "wenig erforscht"
+    },
+    "acquire": {
+      "lemma": "acquire",
+      "pos": "verb",
+      "definition": "to come to have",
+      "synonyms": [
+        "gain",
+        "obtain",
+        "take on"
+      ],
+      "de": "erlangen, erwerben"
+    },
+    "standing": {
+      "lemma": "standing",
+      "pos": "noun",
+      "definition": "status or reputation",
+      "synonyms": [
+        "status",
+        "position",
+        "reputation"
+      ],
+      "de": "das Ansehen, der Rang"
+    },
+    "settled": {
+      "lemma": "settled",
+      "pos": "adjective",
+      "definition": "fixed and no longer open to question",
+      "synonyms": [
+        "established",
+        "fixed",
+        "decided"
+      ],
+      "de": "feststehend, unumstößlich"
+    },
+    "cite": {
+      "lemma": "cite",
+      "pos": "verb",
+      "definition": "to refer to as an authority or source",
+      "synonyms": [
+        "quote",
+        "refer to",
+        "mention"
+      ],
+      "de": "zitieren, anführen"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "decennium"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "checking": {
+      "lemma": "check",
+      "pos": "verb",
+      "definition": "to examine to make sure something is correct",
+      "synonyms": [
+        "verify",
+        "test",
+        "examine"
+      ],
+      "de": "überprüfen"
+    },
+    "analyses": {
+      "lemma": "analysis",
+      "pos": "noun",
+      "definition": "a detailed study of how something works",
+      "synonyms": [
+        "examination",
+        "study",
+        "interpretation"
+      ],
+      "de": "die Analyse"
+    },
+    "recordings": {
+      "lemma": "recording",
+      "pos": "noun",
+      "definition": "sound or video captured for later listening",
+      "synonyms": [
+        "record",
+        "tape",
+        "audio"
+      ],
+      "de": "die Aufnahme"
+    },
+    "seems": {
+      "lemma": "seem",
+      "pos": "verb",
+      "definition": "to appear to be",
+      "synonyms": [
+        "appear",
+        "look",
+        "come across as"
+      ],
+      "de": "scheinen"
+    },
+    "designed": {
+      "lemma": "design",
+      "pos": "verb",
+      "definition": "to plan something for a particular purpose",
+      "synonyms": [
+        "intend",
+        "plan",
+        "devise"
+      ],
+      "de": "konzipieren, gestalten"
+    },
+    "resist": {
+      "lemma": "resist",
+      "pos": "verb",
+      "definition": "to withstand or not give way to",
+      "synonyms": [
+        "withstand",
+        "defy",
+        "avoid"
+      ],
+      "de": "sich widersetzen, widerstehen"
+    },
+    "fate": {
+      "lemma": "fate",
+      "pos": "noun",
+      "definition": "what happens to someone or something in the end",
+      "synonyms": [
+        "destiny",
+        "lot",
+        "outcome"
+      ],
+      "de": "das Schicksal"
+    },
+    "verb": {
+      "lemma": "verb",
+      "pos": "noun",
+      "definition": "a word that describes an action or state",
+      "synonyms": [
+        "action word",
+        "predicate"
+      ],
+      "de": "das Verb"
+    },
+    "forms": {
+      "lemma": "form",
+      "pos": "noun",
+      "definition": "one of the shapes a word can take",
+      "synonyms": [
+        "variant",
+        "inflection",
+        "shape"
+      ],
+      "de": "die Form"
+    },
+    "writes": {
+      "lemma": "write",
+      "pos": "verb",
+      "definition": "to put words on paper",
+      "synonyms": [
+        "state",
+        "pen",
+        "note"
+      ],
+      "de": "schreiben"
+    },
+    "fit": {
+      "lemma": "fit",
+      "pos": "verb",
+      "definition": "to match or conform to",
+      "synonyms": [
+        "match",
+        "suit",
+        "conform to"
+      ],
+      "de": "passen (zu)"
+    },
+    "proposed": {
+      "lemma": "propose",
+      "pos": "verb",
+      "definition": "to put forward for consideration",
+      "synonyms": [
+        "suggest",
+        "put forward",
+        "advance"
+      ],
+      "de": "vorschlagen, aufstellen"
+    },
+    "chapters": {
+      "lemma": "chapter",
+      "pos": "noun",
+      "definition": "a main division of a book",
+      "synonyms": [
+        "section",
+        "part",
+        "division"
+      ],
+      "de": "das Kapitel"
+    },
+    "chapter": {
+      "lemma": "chapter",
+      "pos": "noun",
+      "definition": "a main division of a book",
+      "synonyms": [
+        "section",
+        "part",
+        "division"
+      ],
+      "de": "das Kapitel"
+    },
+    "ending": {
+      "lemma": "ending",
+      "pos": "noun",
+      "definition": "the final part of something",
+      "synonyms": [
+        "conclusion",
+        "close",
+        "finale"
+      ],
+      "de": "der Schluss, das Ende"
+    },
+    "encourages": {
+      "lemma": "encourage",
+      "pos": "verb",
+      "definition": "to make someone more likely to do something",
+      "synonyms": [
+        "prompt",
+        "lead",
+        "invite"
+      ],
+      "de": "ermutigen, anregen"
+    },
+    "readers": {
+      "lemma": "reader",
+      "pos": "noun",
+      "definition": "a person who reads",
+      "synonyms": [
+        "audience",
+        "reviewer",
+        "user"
+      ],
+      "de": "der Leser, die Leserin"
+    },
+    "regard": {
+      "lemma": "regard",
+      "pos": "verb",
+      "definition": "to think of in a certain way",
+      "synonyms": [
+        "consider",
+        "view",
+        "see"
+      ],
+      "de": "betrachten, ansehen"
+    },
+    "authoritative": {
+      "lemma": "authoritative",
+      "pos": "adjective",
+      "definition": "accepted as reliable and final",
+      "synonyms": [
+        "definitive",
+        "reliable",
+        "official"
+      ],
+      "de": "maßgeblich, autoritativ"
+    },
+    "inscrutable": {
+      "lemma": "inscrutable",
+      "pos": "adjective",
+      "definition": "impossible to understand",
+      "synonyms": [
+        "incomprehensible",
+        "baffling",
+        "enigmatic"
+      ],
+      "de": "unergründlich, rätselhaft"
+    },
+    "equivocal": {
+      "lemma": "equivocal",
+      "pos": "adjective",
+      "definition": "vague or noncommittal, open to more than one reading",
+      "synonyms": [
+        "ambiguous",
+        "noncommittal",
+        "evasive"
+      ],
+      "de": "zweideutig, unentschieden"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "recently made or obtained",
+      "synonyms": [
+        "fresh",
+        "recent",
+        "latest"
+      ],
+      "de": "neu"
+    },
+    "none": {
+      "lemma": "none",
+      "pos": "pronoun",
+      "definition": "not any",
+      "synonyms": [
+        "not one",
+        "no one",
+        "nothing"
+      ],
+      "de": "keine, keiner"
+    }
+  }
+}

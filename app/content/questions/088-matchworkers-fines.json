@@ -1,0 +1,364 @@
+{
+  "id": "q-matchworkers-fines",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "Fined for offenses as minor as talking on the factory floor, ______ Within weeks, the company agreed to abolish the fines."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "the women and girls who made matches at Bryant & May's East London factory walked out in July 1888.",
+    "B": "Bryant & May's East London match factory was abandoned by the women and girls who worked there in July 1888.",
+    "C": "a walkout by the women and girls who made matches at Bryant & May's East London factory began in July 1888.",
+    "D": "July 1888 brought a walkout by the women and girls who made matches at Bryant & May's East London factory."
+  },
+  "answer": "A",
+  "explanation": "The opening modifier \"Fined for offenses as minor as talking on the factory floor\" must be followed directly by the people who were fined. Only A puts \"the women and girls\" right after the comma as the subject of the main clause.",
+  "why": {
+    "B": "Dangling modifier. The subject is the factory, so the sentence says the factory was fined for talking.",
+    "C": "Dangling modifier. The subject is \"a walkout,\" and a walkout cannot be fined; the workers appear only inside a prepositional phrase.",
+    "D": "Dangling modifier. The subject is \"July 1888,\" so the sentence says a month was fined."
+  },
+  "glossary": {
+    "fined": {
+      "lemma": "fine",
+      "pos": "verb",
+      "definition": "to punish by taking a sum of money",
+      "synonyms": [
+        "penalized",
+        "charged",
+        "docked"
+      ],
+      "de": "mit einer Geldstrafe belegt"
+    },
+    "offenses": {
+      "lemma": "offense",
+      "pos": "noun",
+      "definition": "breaches of a rule",
+      "synonyms": [
+        "violations",
+        "infractions",
+        "misdeeds"
+      ],
+      "de": "der Verstoß"
+    },
+    "minor": {
+      "lemma": "minor",
+      "pos": "adjective",
+      "definition": "small and unimportant",
+      "synonyms": [
+        "trivial",
+        "petty",
+        "slight"
+      ],
+      "de": "geringfügig"
+    },
+    "talking": {
+      "lemma": "talk",
+      "pos": "verb",
+      "definition": "to speak with someone",
+      "synonyms": [
+        "chatting",
+        "speaking",
+        "conversing"
+      ],
+      "de": "reden"
+    },
+    "factory": {
+      "lemma": "factory",
+      "pos": "noun",
+      "definition": "a building where goods are made by machine or by hand in large numbers",
+      "synonyms": [
+        "works",
+        "plant",
+        "mill"
+      ],
+      "de": "die Fabrik"
+    },
+    "floor": {
+      "lemma": "floor",
+      "pos": "noun",
+      "definition": "the main working area of a factory",
+      "synonyms": [
+        "shop floor",
+        "workroom"
+      ],
+      "de": "die Werkhalle, der Boden"
+    },
+    "weeks": {
+      "lemma": "week",
+      "pos": "noun",
+      "definition": "periods of seven days",
+      "synonyms": [
+        "sennights"
+      ],
+      "de": "die Wochen"
+    },
+    "company": {
+      "lemma": "company",
+      "pos": "noun",
+      "definition": "a business firm",
+      "synonyms": [
+        "firm",
+        "business",
+        "enterprise"
+      ],
+      "de": "die Firma, das Unternehmen"
+    },
+    "agreed": {
+      "lemma": "agree",
+      "pos": "verb",
+      "definition": "to consent to do something",
+      "synonyms": [
+        "consented",
+        "accepted",
+        "promised"
+      ],
+      "de": "stimmte zu"
+    },
+    "abolish": {
+      "lemma": "abolish",
+      "pos": "verb",
+      "definition": "to end a practice officially",
+      "synonyms": [
+        "end",
+        "eliminate",
+        "do away with"
+      ],
+      "de": "abschaffen"
+    },
+    "fines": {
+      "lemma": "fine",
+      "pos": "noun",
+      "definition": "sums of money taken as a punishment",
+      "synonyms": [
+        "penalties",
+        "charges",
+        "deductions"
+      ],
+      "de": "die Geldstrafe"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers offered",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Wahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so the text is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigt"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a written passage",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "complies",
+        "agrees",
+        "matches"
+      ],
+      "de": "entspricht"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule of how something, such as writing, is done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "practice"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "generally accepted as correct and normal",
+      "synonyms": [
+        "accepted",
+        "established",
+        "conventional"
+      ],
+      "de": "Standard-, maßgeblich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language; also, from England",
+      "synonyms": [
+        "English language"
+      ],
+      "de": "Englisch; englisch"
+    },
+    "women": {
+      "lemma": "woman",
+      "pos": "noun",
+      "definition": "adult female people",
+      "synonyms": [
+        "ladies",
+        "females"
+      ],
+      "de": "die Frauen"
+    },
+    "girls": {
+      "lemma": "girl",
+      "pos": "noun",
+      "definition": "female children or young women",
+      "synonyms": [
+        "young women",
+        "lasses"
+      ],
+      "de": "die Mädchen"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or manufacture",
+      "synonyms": [
+        "produced",
+        "manufactured",
+        "assembled"
+      ],
+      "de": "stellten her"
+    },
+    "matches": {
+      "lemma": "match",
+      "pos": "noun",
+      "definition": "small sticks that burst into flame when struck",
+      "synonyms": [
+        "matchsticks",
+        "lucifers"
+      ],
+      "de": "die Streichhölzer"
+    },
+    "bryant": {
+      "lemma": "Bryant",
+      "pos": "proper noun",
+      "definition": "part of Bryant & May, a London match-making company",
+      "synonyms": [],
+      "de": "Teil des Firmennamens Bryant & May"
+    },
+    "east": {
+      "lemma": "East",
+      "pos": "proper noun",
+      "definition": "part of the name East London, a poor industrial district of London",
+      "synonyms": [],
+      "de": "Ost-"
+    },
+    "london": {
+      "lemma": "London",
+      "pos": "proper noun",
+      "definition": "the capital of the United Kingdom",
+      "synonyms": [],
+      "de": "London"
+    },
+    "walked": {
+      "lemma": "walk",
+      "pos": "verb",
+      "definition": "to leave work as a protest (with \"out\")",
+      "synonyms": [
+        "struck",
+        "went on strike",
+        "left"
+      ],
+      "de": "traten in den Streik"
+    },
+    "july": {
+      "lemma": "July",
+      "pos": "proper noun",
+      "definition": "the seventh month of the year",
+      "synonyms": [],
+      "de": "der Juli"
+    },
+    "match": {
+      "lemma": "match",
+      "pos": "noun",
+      "definition": "a small stick that bursts into flame when struck; used like an adjective here",
+      "synonyms": [
+        "matchstick",
+        "lucifer"
+      ],
+      "de": "das Streichholz, Streichholz-"
+    },
+    "abandoned": {
+      "lemma": "abandon",
+      "pos": "verb",
+      "definition": "to leave a place or job completely",
+      "synonyms": [
+        "deserted",
+        "left",
+        "quit"
+      ],
+      "de": "verlassen"
+    },
+    "worked": {
+      "lemma": "work",
+      "pos": "verb",
+      "definition": "to do a paid job",
+      "synonyms": [
+        "labored",
+        "were employed",
+        "toiled"
+      ],
+      "de": "arbeiteten"
+    },
+    "walkout": {
+      "lemma": "walkout",
+      "pos": "noun",
+      "definition": "a strike in which workers leave their workplace",
+      "synonyms": [
+        "strike",
+        "stoppage",
+        "work stoppage"
+      ],
+      "de": "der Streik, die Arbeitsniederlegung"
+    },
+    "began": {
+      "lemma": "begin",
+      "pos": "verb",
+      "definition": "to start",
+      "synonyms": [
+        "started",
+        "commenced",
+        "broke out"
+      ],
+      "de": "begann"
+    },
+    "brought": {
+      "lemma": "bring",
+      "pos": "verb",
+      "definition": "to cause to happen or come",
+      "synonyms": [
+        "produced",
+        "saw",
+        "yielded"
+      ],
+      "de": "brachte"
+    }
+  }
+}

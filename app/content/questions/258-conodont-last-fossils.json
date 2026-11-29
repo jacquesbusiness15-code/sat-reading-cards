@@ -1,0 +1,1162 @@
+{
+  "id": "q-conodont-last-fossils",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "blocks": [
+    {
+      "text": "In many rock sections spanning the end-Triassic extinction, the last fossils of a group lie well below the layer that marks the extinction itself, a pattern some researchers have taken to mean that certain groups vanished before the crisis began. Such gaps are partly expected, however, even for a group that survived right up to the boundary: the sparser a group's fossils are in each layer, the more likely its final layers are to yield none, so its last recorded appearance tends to fall short of its true last occurrence. Applying a statistical correction for this bias to a section in British Columbia, paleontologist Mireille Tanaka-Ruiz found that the gap below the boundary for conodonts (eel-like animals known mainly from tiny, sparsely scattered toothlike fossils) was no larger than chance alone would produce, whereas the gap for the abundant ammonoids remained."
+    }
+  ],
+  "question": "Which choice best describes the overall structure of the text?",
+  "choices": {
+    "A": "It notes a pattern taken as evidence for a claim, explains why that pattern would arise even if the claim were false, and reports that this explanation suffices for a sparsely preserved group but not for a common one.",
+    "B": "It describes a claim drawn from a pattern in the fossil record, introduces a sampling bias that casts doubt on the claim, and reports that correcting for the bias erased the gap for the group whose fossils are most plentiful.",
+    "C": "Explaining how the scarcity of a group's fossils in each layer affects where its last appearance is recorded, the text then shows this effect at work in the toothlike fossils of conodonts.",
+    "D": "Presenting a debate over whether certain groups vanished before the end-Triassic crisis, the text then shows that the ammonoids, at least, survived right up to the boundary."
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "The text moves in three steps. First, a pattern (last fossils well below the extinction layer) and the claim drawn from it (some groups vanished early). Second, a reason the pattern would appear even if those groups lived to the boundary: the sparser a group's fossils, the more its last recorded appearance falls short. Third, a test with a split result, buried in the final clause: for conodonts, whose fossils are \"sparsely scattered,\" the gap is \"no larger than chance alone would produce,\" but for the \"abundant ammonoids\" it \"remained.\" Matching the two groups to the sampling rule shows that the explanation works for the sparsely preserved group and fails for the common one, as A says.",
+  "why": {
+    "B": "The strongest trap: its first two steps are accurate and it sounds suitably cautious, but it reverses the result. The correction removed the gap for the sparse conodonts; for the abundant ammonoids, the group with the most plentiful fossils, the gap remained.",
+    "C": "Accurate as far as it goes: the text does explain the sampling bias and the conodonts fit it. But it leaves out the claim the bias answers and the ammonoid result that the correction could not explain, so it does not describe the structure of the whole text.",
+    "D": "Reverses what the ammonoid result means. The ammonoid gap is the one that \"remained\" after the correction, which leaves open that they vanished before the crisis; nothing shows that they survived to the boundary."
+  },
+  "glossary": {
+    "rock": {
+      "lemma": "rock",
+      "pos": "noun",
+      "definition": "the hard solid material that forms the Earth's crust",
+      "synonyms": [
+        "stone",
+        "bedrock",
+        "mineral"
+      ],
+      "de": "das Gestein, der Fels"
+    },
+    "sections": {
+      "lemma": "section",
+      "pos": "noun",
+      "definition": "a sequence of rock layers exposed at one place and studied together",
+      "synonyms": [
+        "exposures",
+        "outcrops",
+        "sequences"
+      ],
+      "de": "das Profil, der Aufschluss"
+    },
+    "spanning": {
+      "lemma": "span",
+      "pos": "verb",
+      "definition": "to extend across a period of time",
+      "synonyms": [
+        "covering",
+        "crossing",
+        "bridging"
+      ],
+      "de": "umfassen, überspannen"
+    },
+    "end-triassic": {
+      "lemma": "end-Triassic",
+      "pos": "adjective",
+      "definition": "at the close of the Triassic period, about 201 million years ago",
+      "synonyms": [
+        "late Triassic",
+        "Triassic-Jurassic"
+      ],
+      "de": "endtriassisch"
+    },
+    "extinction": {
+      "lemma": "extinction",
+      "pos": "noun",
+      "definition": "the dying out of a species or group",
+      "synonyms": [
+        "dying out",
+        "disappearance",
+        "die-off"
+      ],
+      "de": "das Aussterben"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "adjective",
+      "definition": "final; coming at the end",
+      "synonyms": [
+        "final",
+        "closing",
+        "concluding"
+      ],
+      "de": "letzte(r)"
+    },
+    "fossils": {
+      "lemma": "fossil",
+      "pos": "noun",
+      "definition": "the remains or trace of an ancient living thing preserved in rock",
+      "synonyms": [
+        "petrified remains",
+        "preserved remains",
+        "relic"
+      ],
+      "de": "das Fossil, die Versteinerung"
+    },
+    "group": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a set of related kinds of living things",
+      "synonyms": [
+        "taxon",
+        "lineage",
+        "clade"
+      ],
+      "de": "die Gruppe"
+    },
+    "lie": {
+      "lemma": "lie",
+      "pos": "verb",
+      "definition": "to be located in a place",
+      "synonyms": [
+        "be located",
+        "be situated",
+        "sit"
+      ],
+      "de": "liegen"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "by a large amount (\"well below\")",
+      "synonyms": [
+        "far",
+        "much",
+        "considerably"
+      ],
+      "de": "weit, deutlich"
+    },
+    "layer": {
+      "lemma": "layer",
+      "pos": "noun",
+      "definition": "a level of material lying over or under another",
+      "synonyms": [
+        "stratum",
+        "bed",
+        "level"
+      ],
+      "de": "die Schicht"
+    },
+    "marks": {
+      "lemma": "mark",
+      "pos": "verb",
+      "definition": "to show the position or time of something",
+      "synonyms": [
+        "indicates",
+        "signals",
+        "denotes"
+      ],
+      "de": "markieren, kennzeichnen"
+    },
+    "pattern": {
+      "lemma": "pattern",
+      "pos": "noun",
+      "definition": "a regular way in which something happens",
+      "synonyms": [
+        "trend",
+        "tendency",
+        "order"
+      ],
+      "de": "das Muster"
+    },
+    "researchers": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies something carefully to find out new facts",
+      "synonyms": [
+        "scientist",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Forscher, die Forscherin"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to understand something in a certain way (\"take to mean\")",
+      "synonyms": [
+        "interpreted",
+        "understood",
+        "read"
+      ],
+      "de": "auffassen, verstehen"
+    },
+    "mean": {
+      "lemma": "mean",
+      "pos": "verb",
+      "definition": "to show or signify",
+      "synonyms": [
+        "indicate",
+        "signify",
+        "imply"
+      ],
+      "de": "bedeuten"
+    },
+    "certain": {
+      "lemma": "certain",
+      "pos": "adjective",
+      "definition": "particular but not named",
+      "synonyms": [
+        "particular",
+        "specific",
+        "some"
+      ],
+      "de": "bestimmte"
+    },
+    "groups": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of things put together",
+      "synonyms": [
+        "sets",
+        "categories",
+        "classes"
+      ],
+      "de": "die Gruppe"
+    },
+    "vanished": {
+      "lemma": "vanish",
+      "pos": "verb",
+      "definition": "to disappear completely",
+      "synonyms": [
+        "disappeared",
+        "died out",
+        "faded"
+      ],
+      "de": "verschwinden"
+    },
+    "crisis": {
+      "lemma": "crisis",
+      "pos": "noun",
+      "definition": "a time of sudden great danger or disaster",
+      "synonyms": [
+        "catastrophe",
+        "disaster",
+        "upheaval"
+      ],
+      "de": "die Krise"
+    },
+    "began": {
+      "lemma": "begin",
+      "pos": "verb",
+      "definition": "to start",
+      "synonyms": [
+        "start",
+        "commence",
+        "get under way"
+      ],
+      "de": "beginnen"
+    },
+    "gaps": {
+      "lemma": "gap",
+      "pos": "noun",
+      "definition": "a stretch of rock with no fossils of a group, between its last fossil and the boundary",
+      "synonyms": [
+        "intervals",
+        "spaces",
+        "breaks"
+      ],
+      "de": "die Lücke"
+    },
+    "partly": {
+      "lemma": "partly",
+      "pos": "adverb",
+      "definition": "to some extent, not completely",
+      "synonyms": [
+        "partially",
+        "in part",
+        "somewhat"
+      ],
+      "de": "teilweise"
+    },
+    "expected": {
+      "lemma": "expected",
+      "pos": "adjective",
+      "definition": "thought likely to happen",
+      "synonyms": [
+        "anticipated",
+        "predicted",
+        "awaited"
+      ],
+      "de": "erwartet"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "but; despite that",
+      "synonyms": [
+        "though",
+        "yet",
+        "nevertheless"
+      ],
+      "de": "jedoch"
+    },
+    "survived": {
+      "lemma": "survive",
+      "pos": "verb",
+      "definition": "to stay alive in spite of a danger",
+      "synonyms": [
+        "lived",
+        "endured",
+        "pulled through"
+      ],
+      "de": "überleben"
+    },
+    "right": {
+      "lemma": "right",
+      "pos": "adverb",
+      "definition": "all the way; exactly (\"right up to\")",
+      "synonyms": [
+        "all the way",
+        "directly",
+        "exactly"
+      ],
+      "de": "bis ganz, genau"
+    },
+    "boundary": {
+      "lemma": "boundary",
+      "pos": "noun",
+      "definition": "the layer that marks the line between two geological periods",
+      "synonyms": [
+        "border",
+        "limit",
+        "dividing line"
+      ],
+      "de": "die Grenze"
+    },
+    "sparser": {
+      "lemma": "sparse",
+      "pos": "adjective",
+      "definition": "few and widely spread out",
+      "synonyms": [
+        "thinner",
+        "scarcer",
+        "scantier"
+      ],
+      "de": "spärlich, dünn gesät"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adjective",
+      "definition": "probable; expected to happen",
+      "synonyms": [
+        "probable",
+        "apt",
+        "liable"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "final": {
+      "lemma": "final",
+      "pos": "adjective",
+      "definition": "coming at the end; last",
+      "synonyms": [
+        "last",
+        "closing",
+        "concluding"
+      ],
+      "de": "letzte, abschließend"
+    },
+    "layers": {
+      "lemma": "layer",
+      "pos": "noun",
+      "definition": "a level of material lying over or under another",
+      "synonyms": [
+        "stratum",
+        "level",
+        "band"
+      ],
+      "de": "die Schicht"
+    },
+    "yield": {
+      "lemma": "yield",
+      "pos": "verb",
+      "definition": "to produce or give as a result",
+      "synonyms": [
+        "produce",
+        "give",
+        "deliver"
+      ],
+      "de": "hervorbringen, ergeben"
+    },
+    "none": {
+      "lemma": "none",
+      "pos": "pronoun",
+      "definition": "not any",
+      "synonyms": [
+        "not one",
+        "nothing",
+        "zero"
+      ],
+      "de": "keine"
+    },
+    "recorded": {
+      "lemma": "recorded",
+      "pos": "adjective",
+      "definition": "written down or preserved as evidence",
+      "synonyms": [
+        "documented",
+        "registered",
+        "observed"
+      ],
+      "de": "verzeichnet, belegt"
+    },
+    "appearance": {
+      "lemma": "appearance",
+      "pos": "noun",
+      "definition": "the presence of something in a record (\"last appearance\")",
+      "synonyms": [
+        "occurrence",
+        "showing",
+        "presence"
+      ],
+      "de": "das Auftreten, das Vorkommen"
+    },
+    "tends": {
+      "lemma": "tend",
+      "pos": "verb",
+      "definition": "usually does something",
+      "synonyms": [
+        "inclines",
+        "is apt",
+        "is likely"
+      ],
+      "de": "neigen, dazu neigen"
+    },
+    "fall": {
+      "lemma": "fall short",
+      "pos": "verb",
+      "definition": "to fail to reach a point (\"fall short of\")",
+      "synonyms": [
+        "stop short",
+        "lag",
+        "miss"
+      ],
+      "de": "zurückbleiben (hinter)"
+    },
+    "short": {
+      "lemma": "short",
+      "pos": "adverb",
+      "definition": "before reaching a point (\"fall short of\")",
+      "synonyms": [
+        "shy",
+        "before",
+        "under"
+      ],
+      "de": "zu kurz, vorher"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "definition": "real, as opposed to how it looks or is measured (\"true north\" = the direction of the North Pole)",
+      "synonyms": [
+        "actual",
+        "real",
+        "geographic"
+      ],
+      "de": "geografisch, wahr"
+    },
+    "occurrence": {
+      "lemma": "occurrence",
+      "pos": "noun",
+      "definition": "the presence or existence of something at a given time",
+      "synonyms": [
+        "presence",
+        "existence",
+        "appearance"
+      ],
+      "de": "das Vorkommen"
+    },
+    "applying": {
+      "lemma": "apply",
+      "pos": "verb",
+      "definition": "to use a method in a particular case",
+      "synonyms": [
+        "using",
+        "employing",
+        "implementing"
+      ],
+      "de": "anwenden"
+    },
+    "statistical": {
+      "lemma": "statistical",
+      "pos": "adjective",
+      "definition": "using mathematics to study numbers and chance",
+      "synonyms": [
+        "mathematical",
+        "numerical",
+        "quantitative"
+      ],
+      "de": "statistisch"
+    },
+    "correction": {
+      "lemma": "correction",
+      "pos": "noun",
+      "definition": "an adjustment that removes a known error",
+      "synonyms": [
+        "adjustment",
+        "compensation",
+        "fix"
+      ],
+      "de": "die Korrektur"
+    },
+    "bias": {
+      "lemma": "bias",
+      "pos": "noun",
+      "definition": "a built-in tendency that makes results wrong in one direction",
+      "synonyms": [
+        "distortion",
+        "skew",
+        "error"
+      ],
+      "de": "die Verzerrung"
+    },
+    "section": {
+      "lemma": "section",
+      "pos": "noun",
+      "definition": "a sequence of rock layers exposed at one place and studied together",
+      "synonyms": [
+        "exposure",
+        "outcrop",
+        "sequence"
+      ],
+      "de": "das Profil, der Aufschluss"
+    },
+    "british": {
+      "lemma": "British Columbia",
+      "pos": "proper noun",
+      "definition": "part of the name British Columbia, a province of western Canada",
+      "synonyms": [],
+      "de": "British Columbia (kanadische Provinz)"
+    },
+    "columbia": {
+      "lemma": "British Columbia",
+      "pos": "proper noun",
+      "definition": "part of the name British Columbia, a province of western Canada",
+      "synonyms": [],
+      "de": "British Columbia (kanadische Provinz)"
+    },
+    "paleontologist": {
+      "lemma": "paleontologist",
+      "pos": "noun",
+      "definition": "a scientist who studies fossils and ancient life",
+      "synonyms": [
+        "fossil scientist",
+        "palaeontologist"
+      ],
+      "de": "der Paläontologe, die Paläontologin"
+    },
+    "mireille": {
+      "lemma": "Mireille Tanaka-Ruiz",
+      "pos": "proper noun",
+      "definition": "first name of Mireille Tanaka-Ruiz, a paleontologist in the text",
+      "synonyms": [],
+      "de": "Mireille (Vorname)"
+    },
+    "tanaka-ruiz": {
+      "lemma": "Tanaka-Ruiz",
+      "pos": "proper noun",
+      "definition": "family name of the paleontologist in the text",
+      "synonyms": [],
+      "de": "Tanaka-Ruiz (Nachname)"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover by research",
+      "synonyms": [
+        "discovered",
+        "observed",
+        "detected"
+      ],
+      "de": "finden, feststellen"
+    },
+    "gap": {
+      "lemma": "gap",
+      "pos": "noun",
+      "definition": "a stretch of rock with no fossils of a group, between its last fossil and the boundary",
+      "synonyms": [
+        "interval",
+        "space",
+        "break"
+      ],
+      "de": "die Lücke"
+    },
+    "conodonts": {
+      "lemma": "conodont",
+      "pos": "noun",
+      "definition": "an extinct eel-like sea animal known mostly from tiny toothlike fossils",
+      "synonyms": [
+        "conodont animals"
+      ],
+      "de": "der Conodont"
+    },
+    "eel-like": {
+      "lemma": "eel-like",
+      "pos": "adjective",
+      "definition": "long and thin like an eel",
+      "synonyms": [
+        "eel-shaped",
+        "serpentine",
+        "wormlike"
+      ],
+      "de": "aalartig"
+    },
+    "animals": {
+      "lemma": "animal",
+      "pos": "noun",
+      "definition": "a living creature that is not a plant or person",
+      "synonyms": [
+        "creatures",
+        "beasts",
+        "fauna"
+      ],
+      "de": "das Tier"
+    },
+    "known": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "to be familiar with something from evidence (\"known from\")",
+      "synonyms": [
+        "recognized",
+        "identified",
+        "documented"
+      ],
+      "de": "kennen, bekannt sein"
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "adverb",
+      "definition": "mostly; more than anything else",
+      "synonyms": [
+        "mostly",
+        "chiefly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "tiny": {
+      "lemma": "tiny",
+      "pos": "adjective",
+      "definition": "very small",
+      "synonyms": [
+        "minute",
+        "minuscule",
+        "miniature"
+      ],
+      "de": "winzig"
+    },
+    "sparsely": {
+      "lemma": "sparsely",
+      "pos": "adverb",
+      "definition": "thinly; in small numbers spread far apart",
+      "synonyms": [
+        "thinly",
+        "scantily",
+        "rarely"
+      ],
+      "de": "spärlich, vereinzelt"
+    },
+    "scattered": {
+      "lemma": "scattered",
+      "pos": "adjective",
+      "definition": "spread far apart in small numbers",
+      "synonyms": [
+        "dispersed",
+        "spread out",
+        "strewn"
+      ],
+      "de": "verstreut"
+    },
+    "toothlike": {
+      "lemma": "toothlike",
+      "pos": "adjective",
+      "definition": "shaped like a tooth",
+      "synonyms": [
+        "tooth-shaped",
+        "dental",
+        "denticle-like"
+      ],
+      "de": "zahnartig"
+    },
+    "larger": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big (larger = bigger)",
+      "synonyms": [
+        "bigger",
+        "greater",
+        "wider"
+      ],
+      "de": "groß (größer)"
+    },
+    "chance": {
+      "lemma": "chance",
+      "pos": "noun",
+      "definition": "the way things happen without a cause that can be seen; randomness",
+      "synonyms": [
+        "randomness",
+        "luck",
+        "accident"
+      ],
+      "de": "der Zufall"
+    },
+    "alone": {
+      "lemma": "alone",
+      "pos": "adverb",
+      "definition": "only, with nothing else",
+      "synonyms": [
+        "only",
+        "solely",
+        "exclusively"
+      ],
+      "de": "allein"
+    },
+    "produce": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to make or create something",
+      "synonyms": [
+        "make",
+        "create",
+        "generate"
+      ],
+      "de": "erzeugen, hervorbringen"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand (shows a contrast)",
+      "synonyms": [
+        "while",
+        "although",
+        "but"
+      ],
+      "de": "während, wohingegen"
+    },
+    "abundant": {
+      "de": "reichlich, üppig",
+      "definition": "existing in large quantities",
+      "lemma": "abundant",
+      "pos": "adjective",
+      "synonyms": [
+        "plentiful",
+        "lavish",
+        "ample"
+      ]
+    },
+    "ammonoids": {
+      "lemma": "ammonoid",
+      "pos": "noun",
+      "definition": "an extinct sea animal with a coiled shell, related to squid",
+      "synonyms": [
+        "ammonites",
+        "cephalopods"
+      ],
+      "de": "der Ammonoid"
+    },
+    "remained": {
+      "lemma": "remain",
+      "pos": "verb",
+      "definition": "to continue to exist; to stay",
+      "synonyms": [
+        "persisted",
+        "stayed",
+        "lingered"
+      ],
+      "de": "bestehen bleiben"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "describes": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "depict",
+        "characterize"
+      ],
+      "de": "beschreiben"
+    },
+    "overall": {
+      "lemma": "overall",
+      "pos": "adjective",
+      "definition": "taking everything into account",
+      "synonyms": [
+        "general",
+        "total",
+        "whole"
+      ],
+      "de": "gesamt"
+    },
+    "structure": {
+      "lemma": "structure",
+      "pos": "noun",
+      "definition": "the way the parts of something are organized",
+      "synonyms": [
+        "organization",
+        "arrangement",
+        "layout"
+      ],
+      "de": "die Struktur, der Aufbau"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to mention or point out",
+      "synonyms": [
+        "mentions",
+        "points out",
+        "observes"
+      ],
+      "de": "erwähnen, feststellen"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show whether something is true",
+      "synonyms": [
+        "proof",
+        "support",
+        "data"
+      ],
+      "de": "der Beweis, die Belege"
+    },
+    "claim": {
+      "lemma": "claim",
+      "pos": "noun",
+      "definition": "a statement that something is true",
+      "synonyms": [
+        "assertion",
+        "statement",
+        "contention"
+      ],
+      "de": "die Behauptung"
+    },
+    "explains": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give a reason for something",
+      "synonyms": [
+        "clarify",
+        "account for",
+        "illustrate"
+      ],
+      "de": "erklären"
+    },
+    "arise": {
+      "lemma": "arise",
+      "pos": "verb",
+      "definition": "to begin to exist; to come into being",
+      "synonyms": [
+        "emerge",
+        "develop",
+        "appear",
+        "originate"
+      ],
+      "de": "entstehen, aufkommen"
+    },
+    "false": {
+      "lemma": "false",
+      "pos": "adjective",
+      "definition": "not true",
+      "synonyms": [
+        "untrue",
+        "incorrect",
+        "wrong"
+      ],
+      "de": "falsch"
+    },
+    "reports": {
+      "lemma": "report",
+      "pos": "verb",
+      "definition": "to tell what was found",
+      "synonyms": [
+        "relates",
+        "states",
+        "describes"
+      ],
+      "de": "berichten"
+    },
+    "explanation": {
+      "lemma": "explanation",
+      "pos": "noun",
+      "definition": "a reason or account that makes something clear",
+      "synonyms": [
+        "account",
+        "reason",
+        "interpretation"
+      ],
+      "de": "die Erklärung"
+    },
+    "suffices": {
+      "lemma": "suffice",
+      "pos": "verb",
+      "definition": "to be enough",
+      "synonyms": [
+        "is enough",
+        "serves",
+        "does"
+      ],
+      "de": "genügen, ausreichen"
+    },
+    "preserved": {
+      "lemma": "preserve",
+      "pos": "verb",
+      "definition": "to keep remains from decaying, as in fossils",
+      "synonyms": [
+        "fossilized",
+        "kept",
+        "conserved"
+      ],
+      "de": "erhalten"
+    },
+    "common": {
+      "lemma": "common",
+      "pos": "adjective",
+      "definition": "found in large numbers",
+      "synonyms": [
+        "plentiful",
+        "abundant",
+        "widespread"
+      ],
+      "de": "häufig"
+    },
+    "drawn": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "to take or form a conclusion from something",
+      "synonyms": [
+        "derived",
+        "taken",
+        "inferred"
+      ],
+      "de": "ziehen, ableiten"
+    },
+    "fossil": {
+      "lemma": "fossil",
+      "pos": "adjective",
+      "definition": "preserved in rock from an ancient time",
+      "synonyms": [
+        "petrified",
+        "ancient",
+        "fossilized"
+      ],
+      "de": "fossil, versteinert"
+    },
+    "record": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "the body of preserved evidence (\"fossil record\")",
+      "synonyms": [
+        "archive",
+        "evidence",
+        "register"
+      ],
+      "de": "der Befund, die Überlieferung"
+    },
+    "introduces": {
+      "lemma": "introduce",
+      "pos": "verb",
+      "definition": "to bring something up for the first time",
+      "synonyms": [
+        "present",
+        "bring in",
+        "raise"
+      ],
+      "de": "einführen, vorbringen"
+    },
+    "sampling": {
+      "lemma": "sampling",
+      "pos": "noun",
+      "definition": "the taking of a limited part to stand for the whole",
+      "synonyms": [
+        "selection",
+        "testing",
+        "surveying"
+      ],
+      "de": "die Stichprobenerhebung"
+    },
+    "casts": {
+      "lemma": "cast",
+      "pos": "verb",
+      "definition": "to cause something to appear (cast doubt on = make uncertain)",
+      "synonyms": [
+        "throws",
+        "raises",
+        "puts"
+      ],
+      "de": "werfen (Zweifel auf)"
+    },
+    "doubt": {
+      "lemma": "doubt",
+      "pos": "noun",
+      "definition": "a feeling of not being sure (\"cast doubt on\")",
+      "synonyms": [
+        "uncertainty",
+        "suspicion",
+        "skepticism"
+      ],
+      "de": "der Zweifel"
+    },
+    "correcting": {
+      "lemma": "correct",
+      "pos": "verb",
+      "definition": "to adjust something to remove an error",
+      "synonyms": [
+        "adjusting",
+        "compensating",
+        "fixing"
+      ],
+      "de": "korrigieren"
+    },
+    "erased": {
+      "lemma": "erase",
+      "pos": "verb",
+      "definition": "to remove completely",
+      "synonyms": [
+        "removed",
+        "eliminated",
+        "wiped out"
+      ],
+      "de": "beseitigen, auslöschen"
+    },
+    "plentiful": {
+      "lemma": "plentiful",
+      "pos": "adjective",
+      "definition": "existing in large numbers",
+      "synonyms": [
+        "abundant",
+        "copious",
+        "ample"
+      ],
+      "de": "reichlich, zahlreich"
+    },
+    "explaining": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to make something clear",
+      "synonyms": [
+        "clarify",
+        "interpret",
+        "expound"
+      ],
+      "de": "erklären"
+    },
+    "scarcity": {
+      "lemma": "scarcity",
+      "pos": "noun",
+      "definition": "a shortage; the state of being scarce",
+      "synonyms": [
+        "shortage",
+        "lack",
+        "dearth"
+      ],
+      "de": "der Mangel, die Knappheit"
+    },
+    "affects": {
+      "lemma": "affect",
+      "pos": "verb",
+      "definition": "to have an influence on something",
+      "synonyms": [
+        "influences",
+        "impacts",
+        "alters"
+      ],
+      "de": "beeinflussen, sich auswirken auf"
+    },
+    "shows": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to make clear; to prove",
+      "synonyms": [
+        "demonstrates",
+        "reveals",
+        "indicates"
+      ],
+      "de": "zeigen"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a result or influence",
+      "synonyms": [
+        "result",
+        "influence",
+        "impact"
+      ],
+      "de": "die Wirkung, der Effekt"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "operation; action (\"at work\" = operating)",
+      "synonyms": [
+        "action",
+        "operation",
+        "play"
+      ],
+      "de": "die Wirkung (\"am Werk\")"
+    },
+    "presenting": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to set out or describe",
+      "synonyms": [
+        "setting out",
+        "introducing",
+        "describing"
+      ],
+      "de": "darstellen, vorstellen"
+    },
+    "debate": {
+      "lemma": "debate",
+      "pos": "noun",
+      "definition": "a discussion in which people hold different views",
+      "synonyms": [
+        "dispute",
+        "argument",
+        "controversy"
+      ],
+      "de": "die Debatte"
+    }
+  }
+}

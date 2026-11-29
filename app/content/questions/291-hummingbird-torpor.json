@@ -1,0 +1,863 @@
+{
+  "id": "q-hummingbird-torpor",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Many hummingbirds survive cold nights by entering torpor, a state in which body temperature and metabolic rate drop sharply. Because a torpid bird cannot flee predators and must spend energy rewarming at dawn, torpor has generally been viewed as an emergency measure, taken only when a bird's reserves are too low to last the night. At an autumn migration stopover, ecologist Paulina Okonkwo-Reyes found that rufous hummingbirds arriving lean entered torpor on most nights, as that view predicts. So did birds that had fed heavily (many carried several nights' worth of fat), though, until they neared a typical departure weight; from then on they stayed warm through the night, even on the study's coldest nights, when doing so burned the most fat. These observations suggest that, at least during migration, ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "a well-fed bird's choice to stay warm may hinge more on how close it is to leaving than on how cold the night is.",
+    "B": "a bird probably stays warm once its fat reserves are large enough to cover the cost of even a cold night.",
+    "C": "birds near departure weight probably stay warm because a torpid bird must spend energy rewarming at dawn.",
+    "D": "the emergency view may hold for birds that have fed heavily but not for those arriving at the stopover lean."
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "Two details must be combined. Birds that had fed heavily kept entering torpor although \"many carried several nights' worth of fat\", so having enough fat for the night did not make them stay warm; they stopped only when they \"neared a typical departure weight\", and then stayed warm even on the coldest nights, when warmth cost the most. What changed their behavior was nearness to departure, not the night's cold, which is what A says.",
+  "why": {
+    "B": "The strongest trap: it fits the last sentence (heavy birds stay warm) and sounds like a refined version of the emergency view. But the parenthesis says many heavily fed birds already had several nights' worth of fat and still entered torpor, so enough fat for a cold night was not what made birds stay warm.",
+    "C": "It takes a cost the text mentions and makes it the reason, but the cost of rewarming applies to every torpid bird, and the text says staying warm on cold nights \"burned the most fat\", so saving energy cannot explain why near-departure birds stay warm.",
+    "D": "It reverses the groups. Lean birds behaved \"as that view predicts\"; it was the heavily fed birds whose torpor the emergency view cannot explain."
+  },
+  "glossary": {
+    "hummingbirds": {
+      "lemma": "hummingbird",
+      "pos": "noun",
+      "definition": "a very small, brightly colored bird that beats its wings fast enough to hover and feeds on flower nectar",
+      "synonyms": [
+        "hummers",
+        "trochilids",
+        "colibris"
+      ],
+      "de": "der Kolibri"
+    },
+    "survive": {
+      "lemma": "survive",
+      "pos": "verb",
+      "definition": "to stay alive through something difficult",
+      "synonyms": [
+        "endure",
+        "outlast",
+        "live through"
+      ],
+      "de": "überleben"
+    },
+    "cold": {
+      "lemma": "cold",
+      "pos": "adjective",
+      "definition": "at a low temperature",
+      "synonyms": [
+        "chilly",
+        "freezing",
+        "cool"
+      ],
+      "de": "kalt"
+    },
+    "nights": {
+      "lemma": "night",
+      "pos": "noun",
+      "definition": "the time of darkness between evening and morning",
+      "synonyms": [
+        "nighttimes",
+        "evenings"
+      ],
+      "de": "die Nacht"
+    },
+    "entering": {
+      "lemma": "enter",
+      "pos": "verb",
+      "definition": "to begin to be in a certain state",
+      "synonyms": [
+        "going into",
+        "passing into",
+        "sinking into"
+      ],
+      "de": "eintreten, übergehen in"
+    },
+    "torpor": {
+      "lemma": "torpor",
+      "pos": "noun",
+      "definition": "a state like deep sleep in which an animal's body temperature and activity drop to save energy",
+      "synonyms": [
+        "dormancy",
+        "inactivity",
+        "stupor"
+      ],
+      "de": "die Starre, der Torpor"
+    },
+    "state": {
+      "lemma": "state",
+      "pos": "noun",
+      "definition": "the condition something is in",
+      "synonyms": [
+        "condition",
+        "mode",
+        "situation"
+      ],
+      "de": "der Zustand"
+    },
+    "body": {
+      "lemma": "body",
+      "pos": "noun",
+      "definition": "the physical form of an animal or person",
+      "synonyms": [
+        "frame",
+        "physique",
+        "organism"
+      ],
+      "de": "der Körper"
+    },
+    "temperature": {
+      "lemma": "temperature",
+      "pos": "noun",
+      "definition": "how hot or cold something is",
+      "synonyms": [
+        "heat",
+        "warmth",
+        "degree"
+      ],
+      "de": "die Temperatur"
+    },
+    "metabolic": {
+      "lemma": "metabolic",
+      "pos": "adjective",
+      "definition": "having to do with metabolism, the chemical processes by which a body turns food into energy",
+      "synonyms": [
+        "bodily",
+        "physiological",
+        "energetic"
+      ],
+      "de": "Stoffwechsel-, metabolisch"
+    },
+    "rate": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "the speed at which something happens",
+      "synonyms": [
+        "speed",
+        "pace",
+        "level"
+      ],
+      "de": "die Rate"
+    },
+    "drop": {
+      "lemma": "drop",
+      "pos": "verb",
+      "definition": "to fall to a lower level",
+      "synonyms": [
+        "fall",
+        "decline",
+        "decrease"
+      ],
+      "de": "sinken, fallen"
+    },
+    "sharply": {
+      "lemma": "sharply",
+      "pos": "adverb",
+      "definition": "suddenly and by a large amount",
+      "synonyms": [
+        "steeply",
+        "dramatically",
+        "abruptly"
+      ],
+      "de": "stark, steil"
+    },
+    "torpid": {
+      "lemma": "torpid",
+      "pos": "adjective",
+      "definition": "in torpor: inactive, with body temperature and activity greatly lowered",
+      "synonyms": [
+        "dormant",
+        "inactive",
+        "sluggish"
+      ],
+      "de": "starr, im Starrezustand"
+    },
+    "bird": {
+      "lemma": "bird",
+      "pos": "noun",
+      "definition": "an animal with feathers and wings that lays eggs",
+      "synonyms": [
+        "fowl",
+        "avian",
+        "feathered creature"
+      ],
+      "de": "der Vogel"
+    },
+    "flee": {
+      "lemma": "flee",
+      "pos": "verb",
+      "definition": "to run or fly away from danger",
+      "synonyms": [
+        "escape",
+        "run away",
+        "fly off"
+      ],
+      "de": "fliehen"
+    },
+    "predators": {
+      "lemma": "predator",
+      "pos": "noun",
+      "definition": "an animal that hunts and eats other animals",
+      "synonyms": [
+        "hunters",
+        "killers",
+        "carnivores"
+      ],
+      "de": "der Fressfeind, das Raubtier"
+    },
+    "spend": {
+      "lemma": "spend",
+      "pos": "verb",
+      "definition": "to use up energy, money or effort",
+      "synonyms": [
+        "use up",
+        "expend",
+        "consume"
+      ],
+      "de": "aufwenden, verbrauchen"
+    },
+    "energy": {
+      "lemma": "energy",
+      "pos": "noun",
+      "definition": "the power a body takes from food and uses to stay warm and active",
+      "synonyms": [
+        "fuel",
+        "power",
+        "vigor"
+      ],
+      "de": "die Energie"
+    },
+    "rewarming": {
+      "lemma": "rewarm",
+      "pos": "verb",
+      "definition": "to warm up again",
+      "synonyms": [
+        "reheating",
+        "warming up",
+        "thawing"
+      ],
+      "de": "das Wiederaufwärmen"
+    },
+    "dawn": {
+      "lemma": "dawn",
+      "pos": "noun",
+      "definition": "the time in the early morning when light first appears",
+      "synonyms": [
+        "daybreak",
+        "sunrise",
+        "first light"
+      ],
+      "de": "die Morgendämmerung"
+    },
+    "generally": {
+      "lemma": "generally",
+      "pos": "adverb",
+      "definition": "by most people; widely",
+      "synonyms": [
+        "usually",
+        "commonly",
+        "widely"
+      ],
+      "de": "allgemein"
+    },
+    "viewed": {
+      "lemma": "view",
+      "pos": "verb",
+      "definition": "to regard something in a particular way",
+      "synonyms": [
+        "regarded",
+        "seen",
+        "considered"
+      ],
+      "de": "betrachten, ansehen"
+    },
+    "emergency": {
+      "lemma": "emergency",
+      "pos": "noun",
+      "definition": "a sudden dangerous situation needing quick action",
+      "synonyms": [
+        "crisis",
+        "exigency",
+        "predicament"
+      ],
+      "de": "der Notfall"
+    },
+    "measure": {
+      "lemma": "measure",
+      "pos": "noun",
+      "definition": "an action taken to deal with a problem",
+      "synonyms": [
+        "step",
+        "action",
+        "means"
+      ],
+      "de": "die Maßnahme"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to carry out an action (\"take a measure\")",
+      "synonyms": [
+        "adopted",
+        "carried out",
+        "used"
+      ],
+      "de": "ergreifen (eine Maßnahme)"
+    },
+    "reserves": {
+      "lemma": "reserve",
+      "pos": "noun",
+      "definition": "a supply kept for later use; here, the energy stored in the body as fat",
+      "synonyms": [
+        "stores",
+        "stockpiles",
+        "supplies"
+      ],
+      "de": "die Reserve"
+    },
+    "low": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "small in amount or level",
+      "synonyms": [
+        "small",
+        "scant",
+        "depleted"
+      ],
+      "de": "niedrig"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "verb",
+      "definition": "to be enough for a certain time",
+      "synonyms": [
+        "suffice",
+        "hold out",
+        "get through"
+      ],
+      "de": "reichen, ausreichen"
+    },
+    "night": {
+      "lemma": "night",
+      "pos": "noun",
+      "definition": "the time of darkness between evening and morning",
+      "synonyms": [
+        "nighttime",
+        "darkness"
+      ],
+      "de": "die Nacht"
+    },
+    "ecologist": {
+      "lemma": "ecologist",
+      "pos": "noun",
+      "definition": "a scientist who studies living things and their surroundings",
+      "synonyms": [
+        "biologist",
+        "naturalist",
+        "environmental scientist"
+      ],
+      "de": "der Ökologe, die Ökologin"
+    },
+    "paulina": {
+      "lemma": "Paulina",
+      "pos": "proper noun",
+      "definition": "first name of the ecologist in the text",
+      "synonyms": [],
+      "de": "Paulina (Vorname)"
+    },
+    "okonkwo-reyes": {
+      "lemma": "Okonkwo-Reyes",
+      "pos": "proper noun",
+      "definition": "family name of the ecologist in the text",
+      "synonyms": [],
+      "de": "Okonkwo-Reyes (Nachname)"
+    },
+    "rufous": {
+      "lemma": "rufous",
+      "pos": "adjective",
+      "definition": "reddish brown; in \"rufous hummingbird\", a small reddish-brown hummingbird of western North America",
+      "synonyms": [
+        "reddish-brown",
+        "russet",
+        "rust-colored"
+      ],
+      "de": "rotbraun"
+    },
+    "autumn": {
+      "lemma": "autumn",
+      "pos": "noun",
+      "definition": "the season between summer and winter",
+      "synonyms": [
+        "fall",
+        "harvest time"
+      ],
+      "de": "der Herbst"
+    },
+    "migration": {
+      "lemma": "migration",
+      "pos": "noun",
+      "definition": "the seasonal journey of animals from one region to another",
+      "synonyms": [
+        "seasonal movement",
+        "passage",
+        "trek"
+      ],
+      "de": "der Zug, die Wanderung"
+    },
+    "stopover": {
+      "lemma": "stopover",
+      "pos": "noun",
+      "definition": "a place where migrating birds stop for a while to rest and feed",
+      "synonyms": [
+        "stop",
+        "staging site",
+        "layover"
+      ],
+      "de": "der Rastplatz, die Zwischenstation"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to learn something through study or research",
+      "synonyms": [
+        "discovered",
+        "determined",
+        "established"
+      ],
+      "de": "herausfinden"
+    },
+    "birds": {
+      "lemma": "bird",
+      "pos": "noun",
+      "definition": "an animal with feathers and wings that lays eggs",
+      "synonyms": [
+        "fowl",
+        "avians",
+        "feathered creatures"
+      ],
+      "de": "der Vogel"
+    },
+    "entered": {
+      "lemma": "enter",
+      "pos": "verb",
+      "definition": "to begin to be in a certain state",
+      "synonyms": [
+        "went into",
+        "passed into",
+        "sank into"
+      ],
+      "de": "eintreten, übergehen in"
+    },
+    "heavily": {
+      "lemma": "heavily",
+      "pos": "adverb",
+      "definition": "in large amounts",
+      "synonyms": [
+        "abundantly",
+        "copiously",
+        "greatly"
+      ],
+      "de": "stark, reichlich"
+    },
+    "fat": {
+      "lemma": "fat",
+      "pos": "noun",
+      "definition": "the oily substance in the body that stores energy",
+      "synonyms": [
+        "body fat",
+        "blubber",
+        "lipid"
+      ],
+      "de": "das Fett"
+    },
+    "typical": {
+      "lemma": "typical",
+      "pos": "adjective",
+      "definition": "usual for a particular group",
+      "synonyms": [
+        "usual",
+        "normal",
+        "standard"
+      ],
+      "de": "typisch"
+    },
+    "departure": {
+      "lemma": "departure",
+      "pos": "noun",
+      "definition": "the act of leaving a place",
+      "synonyms": [
+        "leaving",
+        "setting out",
+        "exit"
+      ],
+      "de": "der Aufbruch, der Abflug"
+    },
+    "weight": {
+      "lemma": "weight",
+      "pos": "noun",
+      "definition": "how heavy something is",
+      "synonyms": [
+        "heaviness",
+        "mass",
+        "body mass"
+      ],
+      "de": "das Gewicht"
+    },
+    "stayed": {
+      "lemma": "stay",
+      "pos": "verb",
+      "definition": "to remain in the same state",
+      "synonyms": [
+        "remained",
+        "kept",
+        "continued"
+      ],
+      "de": "bleiben"
+    },
+    "warm": {
+      "lemma": "warm",
+      "pos": "adjective",
+      "definition": "fairly hot; here, at normal body temperature",
+      "synonyms": [
+        "heated",
+        "toasty",
+        "unchilled"
+      ],
+      "de": "warm"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers to pick from",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahlmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows correct reasoning",
+      "synonyms": [
+        "rationally",
+        "reasonably",
+        "coherently"
+      ],
+      "de": "logisch"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "probably": {
+      "lemma": "probably",
+      "pos": "adverb",
+      "definition": "very likely",
+      "synonyms": [
+        "likely",
+        "presumably",
+        "most likely"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "arriving": {
+      "lemma": "arrive",
+      "pos": "verb",
+      "definition": "to come to a place",
+      "synonyms": [
+        "coming",
+        "landing",
+        "reaching"
+      ],
+      "de": "ankommen"
+    },
+    "lean": {
+      "lemma": "lean",
+      "pos": "adjective",
+      "definition": "thin; with little fat on the body",
+      "synonyms": [
+        "thin",
+        "slim",
+        "spare"
+      ],
+      "de": "mager"
+    },
+    "view": {
+      "lemma": "view",
+      "pos": "noun",
+      "definition": "an opinion or theory about something",
+      "synonyms": [
+        "position",
+        "theory",
+        "opinion"
+      ],
+      "de": "die Ansicht"
+    },
+    "predicts": {
+      "lemma": "predict",
+      "pos": "verb",
+      "definition": "to say what will happen before it does",
+      "synonyms": [
+        "forecasts",
+        "foresees",
+        "anticipates"
+      ],
+      "de": "vorhersagen"
+    },
+    "fed": {
+      "lemma": "feed",
+      "pos": "verb",
+      "definition": "(of an animal) to eat",
+      "synonyms": [
+        "eaten",
+        "foraged",
+        "dined"
+      ],
+      "de": "fressen, Nahrung aufnehmen"
+    },
+    "carried": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to have something on or in the body",
+      "synonyms": [
+        "bore",
+        "had",
+        "held"
+      ],
+      "de": "tragen"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere"
+    },
+    "worth": {
+      "lemma": "worth",
+      "pos": "noun",
+      "definition": "an amount enough for a certain time (\"several nights' worth\")",
+      "synonyms": [
+        "supply",
+        "amount",
+        "quantity"
+      ],
+      "de": "die Menge (für eine bestimmte Zeit)"
+    },
+    "neared": {
+      "lemma": "near",
+      "pos": "verb",
+      "definition": "to come close to",
+      "synonyms": [
+        "approached",
+        "drew near",
+        "closed in on"
+      ],
+      "de": "sich nähern"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a piece of research",
+      "synonyms": [
+        "investigation",
+        "research",
+        "survey"
+      ],
+      "de": "die Studie"
+    },
+    "coldest": {
+      "lemma": "cold",
+      "pos": "adjective",
+      "definition": "at a low temperature (coldest = most cold)",
+      "synonyms": [
+        "chilliest",
+        "iciest",
+        "most freezing"
+      ],
+      "de": "kälteste"
+    },
+    "burned": {
+      "lemma": "burn",
+      "pos": "verb",
+      "definition": "to use up fuel or energy",
+      "synonyms": [
+        "used up",
+        "consumed",
+        "spent"
+      ],
+      "de": "verbrennen, verbrauchen"
+    },
+    "observations": {
+      "lemma": "observation",
+      "pos": "noun",
+      "definition": "something learned by watching carefully",
+      "synonyms": [
+        "findings",
+        "notes",
+        "data"
+      ],
+      "de": "die Beobachtung"
+    },
+    "well-fed": {
+      "lemma": "well-fed",
+      "pos": "adjective",
+      "definition": "having eaten plenty",
+      "synonyms": [
+        "fattened",
+        "well-nourished",
+        "plump"
+      ],
+      "de": "wohlgenährt"
+    },
+    "stay": {
+      "lemma": "stay",
+      "pos": "verb",
+      "definition": "to remain in the same state",
+      "synonyms": [
+        "remain",
+        "keep",
+        "continue"
+      ],
+      "de": "bleiben"
+    },
+    "stays": {
+      "lemma": "stay",
+      "pos": "verb",
+      "definition": "to remain in the same state",
+      "synonyms": [
+        "remains",
+        "keeps",
+        "continues"
+      ],
+      "de": "bleiben"
+    },
+    "hinge": {
+      "lemma": "hinge",
+      "pos": "verb",
+      "definition": "\"hinge on\" = to depend on",
+      "synonyms": [
+        "depend",
+        "turn",
+        "rest"
+      ],
+      "de": "abhängen (von)"
+    },
+    "close": {
+      "lemma": "close",
+      "pos": "adjective",
+      "definition": "near",
+      "synonyms": [
+        "near",
+        "nigh",
+        "approaching"
+      ],
+      "de": "nahe"
+    },
+    "leaving": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to go away from a place",
+      "synonyms": [
+        "departing",
+        "setting off",
+        "going"
+      ],
+      "de": "aufbrechen, verlassen"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big",
+      "synonyms": [
+        "big",
+        "ample",
+        "sizable"
+      ],
+      "de": "groß"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "adverb",
+      "definition": "to the degree needed",
+      "synonyms": [
+        "sufficiently",
+        "adequately",
+        "amply"
+      ],
+      "de": "genug"
+    },
+    "cover": {
+      "lemma": "cover",
+      "pos": "verb",
+      "definition": "to be enough to pay for something",
+      "synonyms": [
+        "meet",
+        "pay for",
+        "offset"
+      ],
+      "de": "decken"
+    },
+    "cost": {
+      "lemma": "cost",
+      "pos": "noun",
+      "definition": "what must be spent to get or do something",
+      "synonyms": [
+        "price",
+        "expense",
+        "toll"
+      ],
+      "de": "die Kosten"
+    },
+    "hold": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to be true or valid",
+      "synonyms": [
+        "apply",
+        "be valid",
+        "stand"
+      ],
+      "de": "zutreffen, gelten"
+    }
+  }
+}

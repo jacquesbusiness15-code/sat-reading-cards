@@ -1,0 +1,700 @@
+{
+  "id": "q-servant-nondomination",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "In the tradition that runs from Thomas Hobbes, a person is free insofar as no one actually interferes with her choices. Political theorist Anwen Morgan, defending an older republican view, argues that this standard misjudges a familiar case: the servant of a kindly master who never once overrules her counts, by the Hobbesian measure, as entirely free. What makes the servant unfree, Morgan contends, is not any act of interference but the master's standing power to interfere whenever he pleases. ______ a law that restrains citizens but that they themselves control through fair procedures leaves their freedom intact on her account, since such a law, unlike the master, cannot be wielded at whim."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Similarly,",
+    "B": "Conversely,",
+    "C": "For example,",
+    "D": "Nevertheless,"
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "The servant case shows freedom lost without any interference: the master never overrules her, but his power to interfere \"whenever he pleases\" makes her unfree. The sentence after the blank gives the reverse case: a law does interfere (it \"restrains citizens\"), yet freedom stays intact because citizens control it and it cannot be used \"at whim.\" Interference without unfreedom is the mirror image of unfreedom without interference, so \"Conversely\" is the logical transition.",
+  "why": {
+    "A": "Would say the law case works the same way as the servant case. The two cases point in opposite directions: in one, freedom is lost with no interference; in the other, there is interference but no loss of freedom.",
+    "C": "Would make the law an example of the master's standing power to interfere at will. The law is the opposite of such power, because citizens control it and it \"cannot be wielded at whim.\"",
+    "D": "The strongest trap. A law that restrains people but leaves them free sounds surprising, so a contrast word seems to fit. But Morgan has just said that the master's power to act \"whenever he pleases\" is what takes freedom away. A law that cannot act at whim therefore follows from her account rather than going against it, so nothing needs \"nevertheless.\""
+  },
+  "glossary": {
+    "tradition": {
+      "lemma": "tradition",
+      "pos": "noun",
+      "definition": "a line of thinking handed down from earlier thinkers",
+      "synonyms": [
+        "school of thought",
+        "heritage",
+        "lineage"
+      ],
+      "de": "die Tradition, die Denkschule"
+    },
+    "runs": {
+      "lemma": "run",
+      "pos": "verb",
+      "definition": "to extend or continue (here: a tradition that goes back to someone)",
+      "synonyms": [
+        "extends",
+        "stretches",
+        "descends"
+      ],
+      "de": "reichen, sich erstrecken"
+    },
+    "thomas": {
+      "lemma": "Thomas",
+      "pos": "proper noun",
+      "definition": "a first name (Thomas Hobbes, English philosopher, 1588–1679)",
+      "synonyms": [],
+      "de": "Thomas"
+    },
+    "hobbes": {
+      "lemma": "Hobbes",
+      "pos": "proper noun",
+      "definition": "Thomas Hobbes, an English political philosopher (1588–1679)",
+      "synonyms": [],
+      "de": "Hobbes"
+    },
+    "person": {
+      "lemma": "person",
+      "pos": "noun",
+      "definition": "a human being",
+      "synonyms": [
+        "individual",
+        "human",
+        "someone"
+      ],
+      "de": "die Person, der Mensch"
+    },
+    "free": {
+      "lemma": "free",
+      "pos": "adjective",
+      "definition": "not controlled or limited by anyone else",
+      "synonyms": [
+        "independent",
+        "at liberty",
+        "unconstrained"
+      ],
+      "de": "frei"
+    },
+    "insofar": {
+      "lemma": "insofar",
+      "pos": "adverb",
+      "definition": "to the degree that (\"insofar as\")",
+      "synonyms": [
+        "to the extent",
+        "in so far",
+        "inasmuch"
+      ],
+      "de": "insofern, soweit"
+    },
+    "actually": {
+      "lemma": "actually",
+      "pos": "adverb",
+      "definition": "in fact, really (not just possibly)",
+      "synonyms": [
+        "really",
+        "in fact",
+        "truly"
+      ],
+      "de": "tatsächlich, wirklich"
+    },
+    "interferes": {
+      "lemma": "interfere",
+      "pos": "verb",
+      "definition": "to get involved in and block or change what someone else does",
+      "synonyms": [
+        "intervenes",
+        "meddles",
+        "intrudes"
+      ],
+      "de": "sich einmischen, eingreifen"
+    },
+    "choices": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "a decision about what to do",
+      "synonyms": [
+        "decisions",
+        "options",
+        "selections"
+      ],
+      "de": "die Entscheidung, die Wahl"
+    },
+    "political": {
+      "lemma": "political",
+      "pos": "adjective",
+      "definition": "having to do with government and power in society",
+      "synonyms": [
+        "civic",
+        "governmental"
+      ],
+      "de": "politisch"
+    },
+    "theorist": {
+      "lemma": "theorist",
+      "pos": "noun",
+      "definition": "a person who develops ideas and theories about a subject",
+      "synonyms": [
+        "thinker",
+        "philosopher",
+        "scholar"
+      ],
+      "de": "der Theoretiker, die Theoretikerin"
+    },
+    "anwen": {
+      "lemma": "Anwen",
+      "pos": "proper noun",
+      "definition": "a first name (Anwen Morgan, an invented political theorist)",
+      "synonyms": [],
+      "de": "Anwen"
+    },
+    "morgan": {
+      "lemma": "Morgan",
+      "pos": "proper noun",
+      "definition": "a family name (Anwen Morgan, an invented political theorist)",
+      "synonyms": [],
+      "de": "Morgan"
+    },
+    "defending": {
+      "lemma": "defend",
+      "pos": "verb",
+      "definition": "to argue in support of an idea",
+      "synonyms": [
+        "supporting",
+        "upholding",
+        "championing"
+      ],
+      "de": "verteidigen"
+    },
+    "older": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "having existed for a longer time",
+      "synonyms": [
+        "earlier",
+        "former",
+        "more ancient"
+      ],
+      "de": "älter"
+    },
+    "republican": {
+      "lemma": "republican",
+      "pos": "adjective",
+      "definition": "of the political tradition (from ancient Rome) that sees freedom as not being under anyone's arbitrary power",
+      "synonyms": [
+        "civic",
+        "commonwealth"
+      ],
+      "de": "republikanisch"
+    },
+    "view": {
+      "lemma": "view",
+      "pos": "noun",
+      "definition": "a way of thinking about something",
+      "synonyms": [
+        "position",
+        "opinion",
+        "outlook"
+      ],
+      "de": "die Ansicht, die Auffassung"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons for an opinion",
+      "synonyms": [
+        "contends",
+        "maintains",
+        "claims"
+      ],
+      "de": "argumentieren, die These vertreten"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "noun",
+      "definition": "a rule used to judge or measure something",
+      "synonyms": [
+        "criterion",
+        "measure",
+        "yardstick"
+      ],
+      "de": "der Maßstab"
+    },
+    "misjudges": {
+      "lemma": "misjudge",
+      "pos": "verb",
+      "definition": "to judge or assess wrongly",
+      "synonyms": [
+        "misreads",
+        "misassesses",
+        "gets wrong"
+      ],
+      "de": "falsch beurteilen"
+    },
+    "familiar": {
+      "lemma": "familiar",
+      "pos": "adjective",
+      "definition": "well known",
+      "synonyms": [
+        "well-known",
+        "common",
+        "recognizable"
+      ],
+      "de": "bekannt, vertraut"
+    },
+    "case": {
+      "lemma": "case",
+      "pos": "noun",
+      "definition": "an example or situation",
+      "synonyms": [
+        "example",
+        "situation",
+        "instance"
+      ],
+      "de": "der Fall"
+    },
+    "servant": {
+      "lemma": "servant",
+      "pos": "noun",
+      "definition": "a person who works for and obeys a master in his household",
+      "synonyms": [
+        "attendant",
+        "domestic",
+        "maid"
+      ],
+      "de": "der Diener, die Dienerin"
+    },
+    "kindly": {
+      "lemma": "kindly",
+      "pos": "adjective",
+      "definition": "kind and gentle",
+      "synonyms": [
+        "kind",
+        "gentle",
+        "benevolent"
+      ],
+      "de": "gütig, freundlich"
+    },
+    "master": {
+      "lemma": "master",
+      "pos": "noun",
+      "definition": "a man who has servants working for him and power over them",
+      "synonyms": [
+        "lord",
+        "employer",
+        "owner"
+      ],
+      "de": "der Herr, der Dienstherr"
+    },
+    "overrules": {
+      "lemma": "overrule",
+      "pos": "verb",
+      "definition": "to reject someone's decision by using one's higher authority",
+      "synonyms": [
+        "overturns",
+        "countermands",
+        "vetoes"
+      ],
+      "de": "sich hinwegsetzen über, überstimmen"
+    },
+    "counts": {
+      "lemma": "count",
+      "pos": "verb",
+      "definition": "to be regarded or considered as something",
+      "synonyms": [
+        "qualifies",
+        "rates",
+        "is considered"
+      ],
+      "de": "gelten (als)"
+    },
+    "hobbesian": {
+      "lemma": "Hobbesian",
+      "pos": "adjective",
+      "definition": "of or following the ideas of Thomas Hobbes",
+      "synonyms": [
+        "Hobbes-style",
+        "Hobbes's"
+      ],
+      "de": "hobbesianisch, nach Hobbes"
+    },
+    "measure": {
+      "lemma": "measure",
+      "pos": "noun",
+      "definition": "a standard used to judge something",
+      "synonyms": [
+        "standard",
+        "criterion",
+        "yardstick"
+      ],
+      "de": "der Maßstab"
+    },
+    "entirely": {
+      "lemma": "entirely",
+      "pos": "adverb",
+      "definition": "completely",
+      "synonyms": [
+        "completely",
+        "wholly",
+        "fully"
+      ],
+      "de": "völlig, ganz"
+    },
+    "makes": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause something to be a certain way",
+      "synonyms": [
+        "renders",
+        "causes",
+        "turns"
+      ],
+      "de": "machen"
+    },
+    "unfree": {
+      "lemma": "unfree",
+      "pos": "adjective",
+      "definition": "not free; under someone else's power",
+      "synonyms": [
+        "subject",
+        "dominated",
+        "in bondage"
+      ],
+      "de": "unfrei"
+    },
+    "contends": {
+      "lemma": "contend",
+      "pos": "verb",
+      "definition": "to argue that something is true",
+      "synonyms": [
+        "argues",
+        "maintains",
+        "claims"
+      ],
+      "de": "behaupten, die Ansicht vertreten"
+    },
+    "act": {
+      "lemma": "act",
+      "pos": "noun",
+      "definition": "something that someone does",
+      "synonyms": [
+        "deed",
+        "action",
+        "step"
+      ],
+      "de": "die Handlung, der Akt"
+    },
+    "interference": {
+      "lemma": "interference",
+      "pos": "noun",
+      "definition": "the act of getting involved and blocking or changing what someone does",
+      "synonyms": [
+        "intervention",
+        "meddling",
+        "intrusion"
+      ],
+      "de": "die Einmischung, der Eingriff"
+    },
+    "standing": {
+      "lemma": "standing",
+      "pos": "adjective",
+      "definition": "lasting all the time, always there",
+      "synonyms": [
+        "permanent",
+        "ongoing",
+        "constant"
+      ],
+      "de": "ständig, dauerhaft"
+    },
+    "power": {
+      "lemma": "power",
+      "pos": "noun",
+      "definition": "the ability to control people or events",
+      "synonyms": [
+        "ability",
+        "capacity",
+        "authority"
+      ],
+      "de": "die Macht"
+    },
+    "interfere": {
+      "lemma": "interfere",
+      "pos": "verb",
+      "definition": "to get involved in and block or change what someone else does",
+      "synonyms": [
+        "intervene",
+        "meddle",
+        "intrude"
+      ],
+      "de": "sich einmischen, eingreifen"
+    },
+    "whenever": {
+      "lemma": "whenever",
+      "pos": "conjunction",
+      "definition": "at any time that",
+      "synonyms": [
+        "any time",
+        "at whatever time"
+      ],
+      "de": "wann immer"
+    },
+    "pleases": {
+      "lemma": "please",
+      "pos": "verb",
+      "definition": "to want or choose (\"whenever he pleases\" = whenever he wants)",
+      "synonyms": [
+        "wishes",
+        "likes",
+        "chooses"
+      ],
+      "de": "belieben, wollen"
+    },
+    "law": {
+      "lemma": "law",
+      "pos": "noun",
+      "definition": "a rule made by a government that everyone must follow",
+      "synonyms": [
+        "statute",
+        "rule",
+        "act"
+      ],
+      "de": "das Gesetz"
+    },
+    "restrains": {
+      "lemma": "restrain",
+      "pos": "verb",
+      "definition": "to keep someone from doing something",
+      "synonyms": [
+        "limits",
+        "curbs",
+        "holds back"
+      ],
+      "de": "einschränken, zurückhalten"
+    },
+    "citizens": {
+      "lemma": "citizen",
+      "pos": "noun",
+      "definition": "a member of a state with rights and duties",
+      "synonyms": [
+        "members",
+        "nationals",
+        "subjects"
+      ],
+      "de": "der Bürger, die Bürgerin"
+    },
+    "control": {
+      "lemma": "control",
+      "pos": "verb",
+      "definition": "to have power over and direct something",
+      "synonyms": [
+        "direct",
+        "govern",
+        "manage"
+      ],
+      "de": "kontrollieren, steuern"
+    },
+    "fair": {
+      "lemma": "fair",
+      "pos": "adjective",
+      "definition": "treating everyone equally and justly",
+      "synonyms": [
+        "just",
+        "impartial",
+        "even-handed"
+      ],
+      "de": "fair, gerecht"
+    },
+    "procedures": {
+      "lemma": "procedure",
+      "pos": "noun",
+      "definition": "an official way of doing something",
+      "synonyms": [
+        "processes",
+        "methods",
+        "rules"
+      ],
+      "de": "das Verfahren"
+    },
+    "leaves": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to let something stay in a certain state",
+      "synonyms": [
+        "keeps",
+        "lets remain",
+        "allows to stay"
+      ],
+      "de": "lassen"
+    },
+    "freedom": {
+      "lemma": "freedom",
+      "pos": "noun",
+      "definition": "the state of being free",
+      "synonyms": [
+        "liberty",
+        "independence",
+        "autonomy"
+      ],
+      "de": "die Freiheit"
+    },
+    "intact": {
+      "lemma": "intact",
+      "pos": "adjective",
+      "definition": "not damaged or reduced",
+      "synonyms": [
+        "undamaged",
+        "whole",
+        "unharmed"
+      ],
+      "de": "unversehrt, intakt"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "noun",
+      "definition": "an explanation or description of how something is (here: someone's theory or version)",
+      "synonyms": [
+        "view",
+        "version",
+        "explanation"
+      ],
+      "de": "die Darstellung, die Sichtweise"
+    },
+    "unlike": {
+      "lemma": "unlike",
+      "pos": "preposition",
+      "definition": "different from",
+      "synonyms": [
+        "in contrast to",
+        "as opposed to",
+        "differing from"
+      ],
+      "de": "anders als, im Gegensatz zu"
+    },
+    "wielded": {
+      "lemma": "wield",
+      "pos": "verb",
+      "definition": "to use power or a tool",
+      "synonyms": [
+        "used",
+        "exercised",
+        "exerted"
+      ],
+      "de": "ausüben, handhaben"
+    },
+    "whim": {
+      "lemma": "whim",
+      "pos": "noun",
+      "definition": "a sudden wish with no good reason (\"at whim\" = just as one likes)",
+      "synonyms": [
+        "caprice",
+        "fancy",
+        "impulse"
+      ],
+      "de": "die Laune"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "similarly": {
+      "lemma": "similarly",
+      "pos": "adverb",
+      "definition": "in the same way",
+      "synonyms": [
+        "likewise",
+        "in the same way",
+        "correspondingly"
+      ],
+      "de": "ähnlich, ebenso"
+    },
+    "conversely": {
+      "lemma": "conversely",
+      "pos": "adverb",
+      "definition": "used to introduce the reverse or opposite case",
+      "synonyms": [
+        "on the other hand",
+        "in reverse",
+        "oppositely"
+      ],
+      "de": "umgekehrt"
+    },
+    "example": {
+      "lemma": "example",
+      "pos": "noun",
+      "definition": "one case that shows what a group is like (\"for example\" = as one case)",
+      "synonyms": [
+        "instance",
+        "case",
+        "illustration"
+      ],
+      "de": "das Beispiel (\"zum Beispiel\")"
+    },
+    "nevertheless": {
+      "lemma": "nevertheless",
+      "pos": "adverb",
+      "definition": "in spite of what has just been said",
+      "synonyms": [
+        "nonetheless",
+        "even so",
+        "all the same"
+      ],
+      "de": "trotzdem, dennoch"
+    }
+  }
+}

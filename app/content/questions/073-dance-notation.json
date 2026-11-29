@@ -1,0 +1,948 @@
+{
+  "id": "q-dance-notation",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "blocks": [
+    {
+      "label": "Text 1",
+      "text": "Before written systems for recording dance were developed, a choreographer's work survived only in the memories of the dancers who performed it. Notation, which records each movement as a symbol on a staff resembling a musical score, has changed that. Many dance scholars hold that a work preserved in a detailed score can be reconstructed faithfully, decades after its premiere, by any company that learns to read it."
+    },
+    {
+      "label": "Text 2",
+      "text": "Dance historian Imani Okoro compared two recent stagings of a 1936 solo, both built from its only surviving score. One company learned the solo entirely from the notation; the other also consulted two elderly dancers who had performed it shortly after its premiere. The stagings matched almost exactly in the steps, directions, and timings that the score records. Yet viewers who had seen the original production in their youth consistently described only the second staging as recognizably the same dance."
+    }
+  ],
+  "question": "Based on the texts, how would Okoro (Text 2) most likely respond to the view of the scholars presented in Text 1?",
+  "choices": {
+    "A": "By arguing that notation records steps and timing less accurately than the scholars assume",
+    "B": "By recommending that companies rely on the memories of former dancers rather than on scores",
+    "C": "By agreeing with the scholars, since both stagings reproduced what the score records almost exactly",
+    "D": "By suggesting that a faithful reconstruction may depend on knowledge that a score alone does not supply"
+  },
+  "answer": "D",
+  "explanation": "Text 1 says any company that can read a detailed score can reconstruct a work faithfully. In Text 2, both companies reproduced everything the score records almost exactly, yet viewers who had seen the original recognized only the staging that also drew on dancers who had performed it. Whatever made the difference was not in the score, so Okoro would say the score by itself may not be enough.",
+  "why": {
+    "A": "Contradicts Text 2. The two stagings matched almost exactly in the steps and timings the score records, so the notation did its job there.",
+    "B": "Overreaches. The second company used the dancers' memories in addition to the score, not instead of it; Text 2 gives no reason to drop scores.",
+    "C": "Half right. The stagings did reproduce the score, but viewers recognized only one of them as the same dance, which is evidence against the scholars' claim."
+  },
+  "glossary": {
+    "written": {
+      "lemma": "written",
+      "pos": "adjective",
+      "definition": "set down in writing or in symbols on paper",
+      "synonyms": [
+        "recorded",
+        "set down",
+        "documented"
+      ],
+      "de": "schriftlich"
+    },
+    "systems": {
+      "lemma": "system",
+      "pos": "noun",
+      "definition": "an organized set of methods or rules",
+      "synonyms": [
+        "method",
+        "scheme",
+        "framework"
+      ],
+      "de": "das System"
+    },
+    "recording": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to write down information so it can be used later",
+      "synonyms": [
+        "note",
+        "log",
+        "document",
+        "register"
+      ],
+      "de": "aufzeichnen, erfassen"
+    },
+    "dance": {
+      "lemma": "dance",
+      "pos": "noun",
+      "definition": "the art of moving the body to music in planned steps",
+      "synonyms": [
+        "choreography",
+        "ballet",
+        "movement"
+      ],
+      "de": "der Tanz"
+    },
+    "developed": {
+      "lemma": "develop",
+      "pos": "verb",
+      "definition": "to create something new over time",
+      "synonyms": [
+        "create",
+        "devise",
+        "invent"
+      ],
+      "de": "entwickeln"
+    },
+    "choreographer": {
+      "lemma": "choreographer",
+      "pos": "noun",
+      "definition": "a person who creates the steps and movements of a dance",
+      "synonyms": [
+        "dance-maker",
+        "dance designer"
+      ],
+      "de": "der Choreograf, die Choreografin"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "writing or art that someone has produced",
+      "synonyms": [
+        "writing",
+        "output",
+        "pieces"
+      ],
+      "de": "das Werk, die Arbeiten"
+    },
+    "survived": {
+      "lemma": "survive",
+      "pos": "verb",
+      "definition": "to continue to exist",
+      "synonyms": [
+        "endure",
+        "last",
+        "persist"
+      ],
+      "de": "überleben, überdauern"
+    },
+    "memories": {
+      "lemma": "memory",
+      "pos": "noun",
+      "definition": "the ability to remember, or something remembered",
+      "synonyms": [
+        "recollection",
+        "remembrance",
+        "recall"
+      ],
+      "de": "die Erinnerung, das Gedächtnis"
+    },
+    "dancers": {
+      "lemma": "dancer",
+      "pos": "noun",
+      "definition": "a person who dances, especially as a job",
+      "synonyms": [
+        "performer",
+        "ballerina",
+        "hoofer"
+      ],
+      "de": "der Tänzer, die Tänzerin"
+    },
+    "performed": {
+      "lemma": "perform",
+      "pos": "verb",
+      "definition": "to present a dance, play or piece of music to an audience",
+      "synonyms": [
+        "present",
+        "stage",
+        "dance"
+      ],
+      "de": "aufführen"
+    },
+    "notation": {
+      "lemma": "notation",
+      "pos": "noun",
+      "definition": "a system of written symbols used to record music or dance",
+      "synonyms": [
+        "symbols",
+        "script",
+        "score"
+      ],
+      "de": "die Notation, die Notenschrift"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to put information down in writing or symbols so it can be kept",
+      "synonyms": [
+        "write down",
+        "note",
+        "document"
+      ],
+      "de": "aufzeichnen, festhalten"
+    },
+    "movement": {
+      "lemma": "movement",
+      "pos": "noun",
+      "definition": "a change of position or a motion of the body",
+      "synonyms": [
+        "motion",
+        "action",
+        "gesture"
+      ],
+      "de": "die Bewegung"
+    },
+    "symbol": {
+      "lemma": "symbol",
+      "pos": "noun",
+      "definition": "a mark or sign that stands for something",
+      "synonyms": [
+        "sign",
+        "mark",
+        "character"
+      ],
+      "de": "das Symbol, das Zeichen"
+    },
+    "staff": {
+      "lemma": "staff",
+      "pos": "noun",
+      "definition": "a set of horizontal lines on which notes or symbols are written",
+      "synonyms": [
+        "stave",
+        "lines"
+      ],
+      "de": "das Notensystem, die Notenlinien"
+    },
+    "resembling": {
+      "lemma": "resemble",
+      "pos": "verb",
+      "definition": "to look like or be similar to something",
+      "synonyms": [
+        "look like",
+        "be similar to",
+        "mirror"
+      ],
+      "de": "ähneln, gleichen"
+    },
+    "musical": {
+      "lemma": "musical",
+      "pos": "adjective",
+      "definition": "relating to music",
+      "synonyms": [
+        "harmonic",
+        "melodic",
+        "tonal"
+      ],
+      "de": "musikalisch"
+    },
+    "score": {
+      "lemma": "score",
+      "pos": "noun",
+      "definition": "the written form of a piece of music or dance, showing all the parts",
+      "synonyms": [
+        "sheet music",
+        "notation",
+        "chart"
+      ],
+      "de": "die Partitur"
+    },
+    "changed": {
+      "lemma": "change",
+      "pos": "verb",
+      "definition": "to make something different",
+      "synonyms": [
+        "alter",
+        "transform",
+        "modify"
+      ],
+      "de": "verändern, ändern"
+    },
+    "scholars": {
+      "lemma": "scholar",
+      "pos": "noun",
+      "definition": "a person who studies a subject in depth, especially at a university",
+      "synonyms": [
+        "academic",
+        "researcher",
+        "expert"
+      ],
+      "de": "der Gelehrte, der Wissenschaftler"
+    },
+    "hold": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to believe or claim that something is true",
+      "synonyms": [
+        "believe",
+        "maintain",
+        "claim",
+        "contend"
+      ],
+      "de": "die Ansicht vertreten, behaupten"
+    },
+    "preserved": {
+      "lemma": "preserve",
+      "pos": "verb",
+      "definition": "to keep something in its original state",
+      "synonyms": [
+        "keep",
+        "save",
+        "conserve"
+      ],
+      "de": "bewahren, erhalten"
+    },
+    "detailed": {
+      "lemma": "detailed",
+      "pos": "adjective",
+      "definition": "including many small facts or parts",
+      "synonyms": [
+        "thorough",
+        "precise",
+        "full"
+      ],
+      "de": "detailliert, ausführlich"
+    },
+    "reconstructed": {
+      "lemma": "reconstruct",
+      "pos": "verb",
+      "definition": "to rebuild or recreate something that is missing, based on evidence",
+      "synonyms": [
+        "rebuild",
+        "recreate",
+        "restore"
+      ],
+      "de": "rekonstruieren"
+    },
+    "faithfully": {
+      "lemma": "faithfully",
+      "pos": "adverb",
+      "definition": "accurately, exactly like the original",
+      "synonyms": [
+        "accurately",
+        "exactly",
+        "truly"
+      ],
+      "de": "originalgetreu, genau"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "generation"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "premiere": {
+      "lemma": "premiere",
+      "pos": "noun",
+      "definition": "the first public performance of a work",
+      "synonyms": [
+        "opening",
+        "debut",
+        "first performance"
+      ],
+      "de": "die Uraufführung, die Premiere"
+    },
+    "company": {
+      "lemma": "company",
+      "pos": "noun",
+      "definition": "a group of dancers, actors or singers who perform together",
+      "synonyms": [
+        "troupe",
+        "ensemble",
+        "group"
+      ],
+      "de": "die Compagnie, das Ensemble"
+    },
+    "learns": {
+      "lemma": "learn",
+      "pos": "verb",
+      "definition": "to gain a skill by study or practice",
+      "synonyms": [
+        "master",
+        "pick up",
+        "acquire"
+      ],
+      "de": "lernen"
+    },
+    "read": {
+      "lemma": "read",
+      "pos": "verb",
+      "definition": "to look at and understand written words",
+      "synonyms": [
+        "peruse",
+        "study",
+        "look at"
+      ],
+      "de": "lesen"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "imani": {
+      "lemma": "Imani",
+      "pos": "proper noun",
+      "definition": "first name of Imani Okoro, a dance historian mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Tanzhistorikerin"
+    },
+    "okoro": {
+      "lemma": "Okoro",
+      "pos": "proper noun",
+      "definition": "surname of Imani Okoro, a dance historian mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Tanzhistorikerin"
+    },
+    "compared": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to look at things to see how they are alike or different",
+      "synonyms": [
+        "contrast",
+        "set side by side",
+        "weigh"
+      ],
+      "de": "vergleichen"
+    },
+    "recent": {
+      "lemma": "recent",
+      "pos": "adjective",
+      "definition": "happening a short time ago",
+      "synonyms": [
+        "new",
+        "latest",
+        "current"
+      ],
+      "de": "neu, jüngst"
+    },
+    "stagings": {
+      "lemma": "staging",
+      "pos": "noun",
+      "definition": "a production of a dance or play",
+      "synonyms": [
+        "production",
+        "performance",
+        "presentation"
+      ],
+      "de": "die Inszenierung"
+    },
+    "solo": {
+      "lemma": "solo",
+      "pos": "noun",
+      "definition": "a dance or piece performed by one person alone",
+      "synonyms": [
+        "single performance",
+        "one-person piece"
+      ],
+      "de": "das Solo"
+    },
+    "built": {
+      "lemma": "build",
+      "pos": "verb",
+      "definition": "to make or create something step by step from parts",
+      "synonyms": [
+        "construct",
+        "create",
+        "assemble"
+      ],
+      "de": "aufbauen, erstellen"
+    },
+    "surviving": {
+      "lemma": "surviving",
+      "pos": "adjective",
+      "definition": "still existing today",
+      "synonyms": [
+        "remaining",
+        "extant",
+        "existing"
+      ],
+      "de": "erhalten"
+    },
+    "learned": {
+      "lemma": "learn",
+      "pos": "verb",
+      "definition": "to gain knowledge or a skill by study or experience",
+      "synonyms": [
+        "acquired",
+        "picked up",
+        "mastered"
+      ],
+      "de": "lernen, erlernen"
+    },
+    "entirely": {
+      "lemma": "entirely",
+      "pos": "adverb",
+      "definition": "completely",
+      "synonyms": [
+        "completely",
+        "wholly",
+        "totally"
+      ],
+      "de": "völlig, gänzlich"
+    },
+    "consulted": {
+      "lemma": "consult",
+      "pos": "verb",
+      "definition": "to ask someone for information or advice",
+      "synonyms": [
+        "ask",
+        "seek advice from",
+        "confer with"
+      ],
+      "de": "zu Rate ziehen, befragen"
+    },
+    "elderly": {
+      "lemma": "elderly",
+      "pos": "adjective",
+      "definition": "old",
+      "synonyms": [
+        "aged",
+        "old",
+        "senior"
+      ],
+      "de": "betagt, älter"
+    },
+    "shortly": {
+      "lemma": "shortly",
+      "pos": "adverb",
+      "definition": "soon; a short time",
+      "synonyms": [
+        "soon",
+        "not long",
+        "briefly"
+      ],
+      "de": "kurz"
+    },
+    "matched": {
+      "lemma": "match",
+      "pos": "verb",
+      "definition": "to be the same as something else",
+      "synonyms": [
+        "correspond",
+        "agree",
+        "coincide"
+      ],
+      "de": "übereinstimmen"
+    },
+    "exactly": {
+      "lemma": "exactly",
+      "pos": "adverb",
+      "definition": "precisely, without any difference",
+      "synonyms": [
+        "precisely",
+        "perfectly",
+        "accurately"
+      ],
+      "de": "genau, exakt"
+    },
+    "steps": {
+      "lemma": "step",
+      "pos": "noun",
+      "definition": "a movement of the feet in dancing",
+      "synonyms": [
+        "move",
+        "pace",
+        "figure"
+      ],
+      "de": "der Schritt, der Tanzschritt"
+    },
+    "directions": {
+      "lemma": "direction",
+      "pos": "noun",
+      "definition": "the way in which something moves or faces",
+      "synonyms": [
+        "orientation",
+        "course",
+        "way"
+      ],
+      "de": "die Richtung"
+    },
+    "timings": {
+      "lemma": "timing",
+      "pos": "noun",
+      "definition": "the length of time and moment at which each movement happens",
+      "synonyms": [
+        "duration",
+        "rhythm",
+        "tempo"
+      ],
+      "de": "das Timing, die zeitliche Abfolge"
+    },
+    "viewers": {
+      "lemma": "viewer",
+      "pos": "noun",
+      "definition": "a person who looks at something, such as a picture",
+      "synonyms": [
+        "observer",
+        "onlooker",
+        "spectator"
+      ],
+      "de": "der Betrachter, die Betrachterin"
+    },
+    "seen": {
+      "lemma": "see",
+      "pos": "verb",
+      "definition": "to notice with the eyes",
+      "synonyms": [
+        "observed",
+        "spotted",
+        "witnessed"
+      ],
+      "de": "sehen"
+    },
+    "original": {
+      "lemma": "original",
+      "pos": "adjective",
+      "definition": "existing at first, before any change",
+      "synonyms": [
+        "initial",
+        "first",
+        "earlier"
+      ],
+      "de": "ursprünglich"
+    },
+    "production": {
+      "lemma": "production",
+      "pos": "noun",
+      "definition": "the process of making something",
+      "synonyms": [
+        "making",
+        "creation",
+        "manufacture"
+      ],
+      "de": "die Herstellung, die Produktion"
+    },
+    "youth": {
+      "lemma": "youth",
+      "pos": "noun",
+      "definition": "the time of life when someone is young",
+      "synonyms": [
+        "youngness",
+        "adolescence",
+        "early years"
+      ],
+      "de": "die Jugend"
+    },
+    "consistently": {
+      "lemma": "consistently",
+      "pos": "adverb",
+      "definition": "always in the same way; regularly",
+      "synonyms": [
+        "regularly",
+        "uniformly",
+        "reliably",
+        "systematically"
+      ],
+      "de": "einheitlich, durchgängig"
+    },
+    "described": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "characterize",
+        "depict"
+      ],
+      "de": "beschreiben"
+    },
+    "staging": {
+      "lemma": "staging",
+      "pos": "noun",
+      "definition": "a production of a dance or play",
+      "synonyms": [
+        "production",
+        "performance",
+        "presentation"
+      ],
+      "de": "die Inszenierung"
+    },
+    "recognizably": {
+      "lemma": "recognizably",
+      "pos": "adverb",
+      "definition": "in a way that can be recognized",
+      "synonyms": [
+        "identifiably",
+        "clearly",
+        "unmistakably"
+      ],
+      "de": "erkennbar"
+    },
+    "based": {
+      "lemma": "base",
+      "pos": "verb",
+      "definition": "used in \"based on\": using something as the reason or starting point",
+      "synonyms": [
+        "founded",
+        "grounded",
+        "relying"
+      ],
+      "de": "basierend (auf), ausgehend (von)"
+    },
+    "texts": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a written passage",
+      "synonyms": [
+        "passages",
+        "writings",
+        "excerpts"
+      ],
+      "de": "der Text"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "respond": {
+      "lemma": "respond",
+      "pos": "verb",
+      "definition": "to react or reply to something",
+      "synonyms": [
+        "reply",
+        "react",
+        "answer"
+      ],
+      "de": "reagieren, antworten"
+    },
+    "view": {
+      "lemma": "view",
+      "pos": "noun",
+      "definition": "an opinion or way of thinking about something",
+      "synonyms": [
+        "opinion",
+        "position",
+        "belief",
+        "perspective"
+      ],
+      "de": "die Ansicht, die Auffassung"
+    },
+    "presented": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to show or describe something to others",
+      "synonyms": [
+        "described",
+        "put forward",
+        "offered",
+        "stated"
+      ],
+      "de": "darlegen, präsentieren"
+    },
+    "arguing": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons to support an opinion",
+      "synonyms": [
+        "claiming",
+        "contending",
+        "maintaining"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "timing": {
+      "lemma": "timing",
+      "pos": "noun",
+      "definition": "the choice of when something happens",
+      "synonyms": [
+        "schedule",
+        "scheduling",
+        "time"
+      ],
+      "de": "der Zeitpunkt, das Timing"
+    },
+    "accurately": {
+      "lemma": "accurately",
+      "pos": "adverb",
+      "definition": "correctly and exactly",
+      "synonyms": [
+        "precisely",
+        "correctly",
+        "exactly"
+      ],
+      "de": "genau, korrekt"
+    },
+    "assume": {
+      "lemma": "assume",
+      "pos": "verb",
+      "definition": "to believe something is true without proof",
+      "synonyms": [
+        "suppose",
+        "presume",
+        "take for granted"
+      ],
+      "de": "annehmen"
+    },
+    "recommending": {
+      "lemma": "recommend",
+      "pos": "verb",
+      "definition": "to advise that something be done",
+      "synonyms": [
+        "advise",
+        "urge",
+        "advocate"
+      ],
+      "de": "empfehlen"
+    },
+    "companies": {
+      "lemma": "company",
+      "pos": "noun",
+      "definition": "a group of dancers, actors or singers who perform together",
+      "synonyms": [
+        "troupe",
+        "ensemble",
+        "group"
+      ],
+      "de": "die Compagnie, das Ensemble"
+    },
+    "rely": {
+      "lemma": "rely",
+      "pos": "verb",
+      "definition": "to depend on something ('rely on')",
+      "synonyms": [
+        "depend",
+        "count",
+        "lean"
+      ],
+      "de": "sich verlassen (auf)"
+    },
+    "former": {
+      "lemma": "former",
+      "pos": "adjective",
+      "definition": "having been something in the past",
+      "synonyms": [
+        "onetime",
+        "previous",
+        "ex-"
+      ],
+      "de": "ehemalig"
+    },
+    "scores": {
+      "lemma": "score",
+      "pos": "noun",
+      "definition": "the written form of a piece of music, showing all the parts",
+      "synonyms": [
+        "sheet music",
+        "music",
+        "notation"
+      ],
+      "de": "die Partitur, die Noten"
+    },
+    "agreeing": {
+      "lemma": "agree",
+      "pos": "verb",
+      "definition": "to have the same opinion as someone",
+      "synonyms": [
+        "concurring",
+        "accepting",
+        "going along with"
+      ],
+      "de": "zustimmen, übereinstimmen"
+    },
+    "reproduced": {
+      "lemma": "reproduce",
+      "pos": "verb",
+      "definition": "to make something again so that it is the same as before",
+      "synonyms": [
+        "re-create",
+        "copy",
+        "duplicate"
+      ],
+      "de": "wiedergeben, nachbilden"
+    },
+    "suggesting": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to put forward an idea for consideration",
+      "synonyms": [
+        "proposing",
+        "implying",
+        "indicating"
+      ],
+      "de": "nahelegen, andeuten, vorschlagen"
+    },
+    "faithful": {
+      "lemma": "faithful",
+      "pos": "adjective",
+      "definition": "accurate; true to the facts",
+      "synonyms": [
+        "accurate",
+        "true",
+        "exact"
+      ],
+      "de": "getreu, genau"
+    },
+    "reconstruction": {
+      "lemma": "reconstruction",
+      "pos": "noun",
+      "definition": "the act of building or forming again",
+      "synonyms": [
+        "re-creation",
+        "rebuilding",
+        "restoration"
+      ],
+      "de": "die Rekonstruktion"
+    },
+    "depend": {
+      "lemma": "depend",
+      "pos": "verb",
+      "definition": "to be caused or controlled by something (\"depend on\")",
+      "synonyms": [
+        "rely",
+        "rest",
+        "hinge"
+      ],
+      "de": "abhängen (von)"
+    },
+    "knowledge": {
+      "lemma": "knowledge",
+      "pos": "noun",
+      "definition": "information and understanding about a subject",
+      "synonyms": [
+        "understanding",
+        "expertise",
+        "know-how"
+      ],
+      "de": "das Wissen, die Kenntnisse"
+    },
+    "alone": {
+      "lemma": "alone",
+      "pos": "adverb",
+      "definition": "only; without anything else",
+      "synonyms": [
+        "only",
+        "solely",
+        "by itself"
+      ],
+      "de": "allein"
+    },
+    "supply": {
+      "lemma": "supply",
+      "pos": "verb",
+      "definition": "to provide something that is needed",
+      "synonyms": [
+        "provide",
+        "furnish",
+        "give"
+      ],
+      "de": "bereitstellen, liefern"
+    }
+  }
+}

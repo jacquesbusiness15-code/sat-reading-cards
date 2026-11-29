@@ -1,0 +1,950 @@
+{
+  "id": "q-seanchai-episodes",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "blocks": [
+    {
+      "text": "Early twentieth-century collectors of Irish folktales often assumed that a skilled storyteller, or seanchaí, preserved a tale by repeating it word for word, and they prized transcriptions that seemed to capture a single fixed wording. Folklorist Nuala Carberry compared seven recordings of the same tale made from one storyteller over nearly two decades. No two versions shared more than a few consecutive sentences; the storyteller's phrasing, descriptive passages, and even the names of minor characters shifted from one performance to the next. Across all seven recordings, however, the tale's episodes occurred in exactly the same order, and each episode ended at the same turning point."
+    }
+  ],
+  "question": "Which choice best states the main idea of the text?",
+  "choices": {
+    "A": "Collectors' belief that Irish storytellers memorized tales word for word has been shown to be mistaken for Irish storytelling generally.",
+    "B": "The storyteller Carberry recorded appears to have treated the structure of the tale, rather than its wording, as what had to stay constant.",
+    "C": "The storyteller altered the tale's wording freely but kept its central episodes, leaving out minor ones as each performance required.",
+    "D": "Carberry's recordings show that the storyteller deliberately adjusted each telling to suit the particular audience who was present."
+  },
+  "answer": "B",
+  "explanation": "The text sets up an old assumption (tales were kept word for word) and then gives Carberry's evidence. The wording changed in every telling, but \"the tale's episodes occurred in exactly the same order\" and each ended at the same turning point. What stayed fixed was the structure, not the words. B says this and stays with the one storyteller she recorded.",
+  "why": {
+    "A": "Overgeneralizes. Seven recordings of one storyteller cannot show anything about Irish storytelling generally.",
+    "C": "Half right. The wording did change, but nothing says episodes were dropped; all seven versions had the same episodes in the same order. Only minor characters' names shifted.",
+    "D": "Plausible in the real world, but the text never mentions the audiences or why the wording changed."
+  },
+  "glossary": {
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "happening near the beginning of a period",
+      "synonyms": [
+        "first",
+        "initial",
+        "opening"
+      ],
+      "de": "früh"
+    },
+    "twentieth-century": {
+      "lemma": "twentieth-century",
+      "pos": "adjective",
+      "definition": "from the years 1901 to 2000",
+      "synonyms": [
+        "modern",
+        "nineteen-hundreds"
+      ],
+      "de": "aus dem 20. Jahrhundert"
+    },
+    "collectors": {
+      "lemma": "collector",
+      "pos": "noun",
+      "definition": "a person who gathers things, such as folk tales, to record or keep them",
+      "synonyms": [
+        "gatherer",
+        "compiler",
+        "recorder"
+      ],
+      "de": "der Sammler, die Sammlerin"
+    },
+    "irish": {
+      "lemma": "Irish",
+      "pos": "adjective",
+      "definition": "from or relating to Ireland",
+      "synonyms": [
+        "of Ireland",
+        "Hibernian",
+        "Gaelic"
+      ],
+      "de": "irisch"
+    },
+    "folktales": {
+      "lemma": "folktale",
+      "pos": "noun",
+      "definition": "a traditional story passed on by word of mouth",
+      "synonyms": [
+        "folk story",
+        "legend",
+        "fable"
+      ],
+      "de": "das Volksmärchen, die Volkserzählung"
+    },
+    "assumed": {
+      "lemma": "assume",
+      "pos": "verb",
+      "definition": "to believe something is true without proof",
+      "synonyms": [
+        "supposed",
+        "presumed",
+        "took for granted"
+      ],
+      "de": "annehmen, voraussetzen"
+    },
+    "skilled": {
+      "lemma": "skilled",
+      "pos": "adjective",
+      "definition": "having the ability to do something well",
+      "synonyms": [
+        "expert",
+        "accomplished",
+        "able"
+      ],
+      "de": "geschickt, erfahren"
+    },
+    "storyteller": {
+      "lemma": "storyteller",
+      "pos": "noun",
+      "definition": "a person who tells stories",
+      "synonyms": [
+        "narrator",
+        "teller",
+        "raconteur"
+      ],
+      "de": "der Geschichtenerzähler, die Erzählerin"
+    },
+    "seanchaí": {
+      "lemma": "seanchaí",
+      "pos": "noun",
+      "definition": "(Irish) a traditional storyteller",
+      "synonyms": [
+        "storyteller",
+        "tale-teller",
+        "bard"
+      ],
+      "de": "der Seanchaí, der traditionelle irische Erzähler"
+    },
+    "preserved": {
+      "lemma": "preserve",
+      "pos": "verb",
+      "definition": "to keep something in its original state",
+      "synonyms": [
+        "kept",
+        "maintained",
+        "conserved"
+      ],
+      "de": "bewahren, erhalten"
+    },
+    "tale": {
+      "lemma": "tale",
+      "pos": "noun",
+      "definition": "a story",
+      "synonyms": [
+        "story",
+        "narrative",
+        "yarn"
+      ],
+      "de": "die Erzählung, die Geschichte"
+    },
+    "repeating": {
+      "lemma": "repeat",
+      "pos": "verb",
+      "definition": "to say or do something again",
+      "synonyms": [
+        "reciting",
+        "restating",
+        "reproducing"
+      ],
+      "de": "wiederholen"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language; 'word for word' means in exactly the same words",
+      "synonyms": [
+        "term",
+        "expression",
+        "vocable"
+      ],
+      "de": "das Wort (Wort für Wort)"
+    },
+    "prized": {
+      "lemma": "prize",
+      "pos": "verb",
+      "definition": "to value something highly",
+      "synonyms": [
+        "valued",
+        "treasured",
+        "cherished"
+      ],
+      "de": "schätzen, hochhalten"
+    },
+    "transcriptions": {
+      "lemma": "transcription",
+      "pos": "noun",
+      "definition": "a written copy of spoken words",
+      "synonyms": [
+        "written record",
+        "copy",
+        "transcript"
+      ],
+      "de": "die Abschrift, die Niederschrift"
+    },
+    "seemed": {
+      "lemma": "seem",
+      "pos": "verb",
+      "definition": "to give the impression of being something",
+      "synonyms": [
+        "appeared",
+        "looked",
+        "gave the impression"
+      ],
+      "de": "scheinen"
+    },
+    "capture": {
+      "lemma": "capture",
+      "pos": "verb",
+      "definition": "to record something accurately in writing or sound",
+      "synonyms": [
+        "record",
+        "preserve",
+        "catch"
+      ],
+      "de": "festhalten, einfangen"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "definition": "only one",
+      "synonyms": [
+        "one",
+        "sole",
+        "solitary"
+      ],
+      "de": "einzig, einzeln"
+    },
+    "fixed": {
+      "lemma": "fixed",
+      "pos": "adjective",
+      "definition": "not changing",
+      "synonyms": [
+        "set",
+        "unchanging",
+        "permanent"
+      ],
+      "de": "fest, unveränderlich"
+    },
+    "wording": {
+      "lemma": "wording",
+      "pos": "noun",
+      "definition": "the exact words used to say something",
+      "synonyms": [
+        "phrasing",
+        "language",
+        "expression"
+      ],
+      "de": "der Wortlaut"
+    },
+    "folklorist": {
+      "lemma": "folklorist",
+      "pos": "noun",
+      "definition": "a person who studies folk traditions, such as tales and songs",
+      "synonyms": [
+        "folk scholar",
+        "ethnographer",
+        "collector"
+      ],
+      "de": "der Volkskundler, die Volkskundlerin"
+    },
+    "nuala": {
+      "lemma": "Nuala",
+      "pos": "proper noun",
+      "definition": "first name of Nuala Carberry, a folklorist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Volkskundlerin"
+    },
+    "carberry": {
+      "lemma": "Carberry",
+      "pos": "proper noun",
+      "definition": "surname of Nuala Carberry, a folklorist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Volkskundlerin"
+    },
+    "compared": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to look at things to see how they are alike or different",
+      "synonyms": [
+        "contrasted",
+        "set side by side",
+        "weighed"
+      ],
+      "de": "vergleichen"
+    },
+    "recordings": {
+      "lemma": "recording",
+      "pos": "noun",
+      "definition": "sound captured so that it can be played again",
+      "synonyms": [
+        "audio record",
+        "tape",
+        "transcript"
+      ],
+      "de": "die Aufnahme, die Tonaufnahme"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to create or produce",
+      "synonyms": [
+        "produced",
+        "created",
+        "taken"
+      ],
+      "de": "machen, anfertigen"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost",
+      "synonyms": [
+        "almost",
+        "close to",
+        "practically"
+      ],
+      "de": "fast, beinahe"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "decennium"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "versions": {
+      "lemma": "version",
+      "pos": "noun",
+      "definition": "a particular form of a story that differs from others",
+      "synonyms": [
+        "variant",
+        "telling",
+        "rendition"
+      ],
+      "de": "die Fassung, die Version"
+    },
+    "shared": {
+      "lemma": "share",
+      "pos": "verb",
+      "definition": "to have something in common",
+      "synonyms": [
+        "had in common",
+        "held jointly",
+        "used together"
+      ],
+      "de": "teilen, gemeinsam haben"
+    },
+    "consecutive": {
+      "lemma": "consecutive",
+      "pos": "adjective",
+      "definition": "following one after another without a break",
+      "synonyms": [
+        "successive",
+        "sequential",
+        "in a row"
+      ],
+      "de": "aufeinanderfolgend"
+    },
+    "sentences": {
+      "lemma": "sentence",
+      "pos": "noun",
+      "definition": "a group of words that expresses a complete thought",
+      "synonyms": [
+        "statement",
+        "clause",
+        "line"
+      ],
+      "de": "der Satz"
+    },
+    "phrasing": {
+      "lemma": "phrasing",
+      "pos": "noun",
+      "definition": "the way something is expressed in words",
+      "synonyms": [
+        "wording",
+        "expression",
+        "diction"
+      ],
+      "de": "die Formulierung"
+    },
+    "descriptive": {
+      "lemma": "descriptive",
+      "pos": "adjective",
+      "definition": "describing what something is like",
+      "synonyms": [
+        "depictive",
+        "illustrative",
+        "pictorial"
+      ],
+      "de": "beschreibend"
+    },
+    "passages": {
+      "lemma": "passage",
+      "pos": "noun",
+      "definition": "a section of a speech or text",
+      "synonyms": [
+        "section",
+        "part",
+        "segment"
+      ],
+      "de": "die Passage, der Abschnitt"
+    },
+    "names": {
+      "lemma": "name",
+      "pos": "noun",
+      "definition": "a word by which a person is called",
+      "synonyms": [
+        "title",
+        "designation",
+        "label"
+      ],
+      "de": "der Name"
+    },
+    "minor": {
+      "lemma": "minor",
+      "pos": "adjective",
+      "definition": "less important",
+      "synonyms": [
+        "secondary",
+        "lesser",
+        "small"
+      ],
+      "de": "Neben-, unbedeutend"
+    },
+    "characters": {
+      "lemma": "character",
+      "pos": "noun",
+      "definition": "a person in a story",
+      "synonyms": [
+        "figure",
+        "personage",
+        "role"
+      ],
+      "de": "die Figur"
+    },
+    "shifted": {
+      "lemma": "shift",
+      "pos": "verb",
+      "definition": "to change",
+      "synonyms": [
+        "changed",
+        "varied",
+        "altered"
+      ],
+      "de": "sich verschieben, wechseln"
+    },
+    "performance": {
+      "lemma": "performance",
+      "pos": "noun",
+      "definition": "an act of presenting a story or play to an audience",
+      "synonyms": [
+        "telling",
+        "rendition",
+        "presentation"
+      ],
+      "de": "der Vortrag, die Aufführung"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "definition": "coming immediately after",
+      "synonyms": [
+        "following",
+        "subsequent",
+        "succeeding"
+      ],
+      "de": "nächste(r)"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a contrast",
+      "synonyms": [
+        "nevertheless",
+        "yet",
+        "still"
+      ],
+      "de": "jedoch"
+    },
+    "episodes": {
+      "lemma": "episode",
+      "pos": "noun",
+      "definition": "one event or section in a longer story",
+      "synonyms": [
+        "scene",
+        "incident",
+        "part"
+      ],
+      "de": "die Episode"
+    },
+    "occurred": {
+      "lemma": "occur",
+      "pos": "verb",
+      "definition": "to happen or appear",
+      "synonyms": [
+        "happened",
+        "appeared",
+        "came"
+      ],
+      "de": "vorkommen, geschehen"
+    },
+    "exactly": {
+      "lemma": "exactly",
+      "pos": "adverb",
+      "definition": "precisely",
+      "synonyms": [
+        "precisely",
+        "just",
+        "entirely"
+      ],
+      "de": "genau"
+    },
+    "order": {
+      "lemma": "order",
+      "pos": "noun",
+      "definition": "the way things are arranged one after another",
+      "synonyms": [
+        "sequence",
+        "arrangement",
+        "succession"
+      ],
+      "de": "die Reihenfolge"
+    },
+    "episode": {
+      "lemma": "episode",
+      "pos": "noun",
+      "definition": "one event or section in a longer story",
+      "synonyms": [
+        "scene",
+        "incident",
+        "part"
+      ],
+      "de": "die Episode"
+    },
+    "ended": {
+      "lemma": "end",
+      "pos": "verb",
+      "definition": "to come to a finish",
+      "synonyms": [
+        "finished",
+        "stopped",
+        "concluded"
+      ],
+      "de": "enden"
+    },
+    "turning": {
+      "lemma": "turning",
+      "pos": "adjective",
+      "definition": "in 'turning point': a moment when things change decisively",
+      "synonyms": [
+        "pivotal",
+        "decisive",
+        "critical"
+      ],
+      "de": "Wende- (Wendepunkt)"
+    },
+    "point": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "a particular moment (turning point = moment of decisive change)",
+      "synonyms": [
+        "moment",
+        "juncture",
+        "stage"
+      ],
+      "de": "der Punkt"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "selection"
+      ],
+      "de": "die Auswahlmöglichkeit, die Antwortoption"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most suitably or accurately (best describes = describes most accurately)",
+      "synonyms": [
+        "most accurately",
+        "most fully",
+        "most suitably"
+      ],
+      "de": "am besten"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to say something clearly and formally",
+      "synonyms": [
+        "declares",
+        "expresses",
+        "sets out"
+      ],
+      "de": "darlegen, aussagen"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important; central",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, zentral"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought, point or concept",
+      "synonyms": [
+        "notion",
+        "point",
+        "concept"
+      ],
+      "de": "die Idee, der Gedanke"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "belief": {
+      "lemma": "belief",
+      "pos": "noun",
+      "definition": "an idea that someone holds to be true",
+      "synonyms": [
+        "assumption",
+        "conviction",
+        "view"
+      ],
+      "de": "die Überzeugung, der Glaube"
+    },
+    "storytellers": {
+      "lemma": "storyteller",
+      "pos": "noun",
+      "definition": "a person who tells stories",
+      "synonyms": [
+        "narrator",
+        "teller",
+        "raconteur"
+      ],
+      "de": "der Geschichtenerzähler, die Erzählerin"
+    },
+    "memorized": {
+      "lemma": "memorize",
+      "pos": "verb",
+      "definition": "to learn something so you remember it exactly",
+      "synonyms": [
+        "learned by heart",
+        "committed to memory",
+        "learned"
+      ],
+      "de": "auswendig lernen"
+    },
+    "tales": {
+      "lemma": "tale",
+      "pos": "noun",
+      "definition": "a story",
+      "synonyms": [
+        "story",
+        "narrative",
+        "yarn"
+      ],
+      "de": "die Erzählung, die Geschichte"
+    },
+    "shown": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove something with evidence",
+      "synonyms": [
+        "proven",
+        "demonstrated",
+        "established"
+      ],
+      "de": "zeigen, nachweisen"
+    },
+    "mistaken": {
+      "lemma": "mistaken",
+      "pos": "adjective",
+      "definition": "wrong",
+      "synonyms": [
+        "wrong",
+        "incorrect",
+        "erroneous"
+      ],
+      "de": "falsch, irrig"
+    },
+    "storytelling": {
+      "lemma": "storytelling",
+      "pos": "noun",
+      "definition": "the art of telling stories",
+      "synonyms": [
+        "narration",
+        "narrative art",
+        "tale-telling"
+      ],
+      "de": "das Geschichtenerzählen"
+    },
+    "generally": {
+      "lemma": "generally",
+      "pos": "adverb",
+      "definition": "as a whole; in general",
+      "synonyms": [
+        "in general",
+        "overall",
+        "as a whole"
+      ],
+      "de": "allgemein, insgesamt"
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to capture sound so it can be played again",
+      "synonyms": [
+        "taped",
+        "captured",
+        "documented"
+      ],
+      "de": "aufnehmen"
+    },
+    "appears": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to seem",
+      "synonyms": [
+        "seems",
+        "looks",
+        "gives the impression"
+      ],
+      "de": "scheinen"
+    },
+    "treated": {
+      "lemma": "treat",
+      "pos": "verb",
+      "definition": "to regard something in a certain way",
+      "synonyms": [
+        "regarded",
+        "considered",
+        "handled"
+      ],
+      "de": "behandeln, betrachten"
+    },
+    "structure": {
+      "lemma": "structure",
+      "pos": "noun",
+      "definition": "the way the parts of something are arranged",
+      "synonyms": [
+        "framework",
+        "arrangement",
+        "organization"
+      ],
+      "de": "die Struktur, der Aufbau"
+    },
+    "stay": {
+      "lemma": "stay",
+      "pos": "verb",
+      "definition": "to remain in the same state",
+      "synonyms": [
+        "remain",
+        "continue",
+        "keep"
+      ],
+      "de": "bleiben"
+    },
+    "constant": {
+      "lemma": "constant",
+      "pos": "adjective",
+      "definition": "not changing",
+      "synonyms": [
+        "unchanging",
+        "fixed",
+        "steady"
+      ],
+      "de": "konstant, gleichbleibend"
+    },
+    "altered": {
+      "lemma": "alter",
+      "pos": "verb",
+      "definition": "to change",
+      "synonyms": [
+        "changed",
+        "modified",
+        "adjusted"
+      ],
+      "de": "verändern"
+    },
+    "freely": {
+      "lemma": "freely",
+      "pos": "adverb",
+      "definition": "without restriction",
+      "synonyms": [
+        "liberally",
+        "openly",
+        "without limits"
+      ],
+      "de": "frei"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to make something stay in a certain state",
+      "synonyms": [
+        "held",
+        "maintained",
+        "preserved"
+      ],
+      "de": "halten, bewahren"
+    },
+    "central": {
+      "lemma": "central",
+      "pos": "adjective",
+      "definition": "most important; main",
+      "synonyms": [
+        "main",
+        "key",
+        "core"
+      ],
+      "de": "zentral"
+    },
+    "leaving": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to not include something (leave out = omit)",
+      "synonyms": [
+        "omitting",
+        "dropping",
+        "cutting"
+      ],
+      "de": "weglassen (leave out)"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used instead of repeating a noun (minor ones = minor episodes)",
+      "synonyms": [
+        "those",
+        "the others"
+      ],
+      "de": "die (als Ersatz für ein Nomen)"
+    },
+    "required": {
+      "lemma": "require",
+      "pos": "verb",
+      "definition": "to need",
+      "synonyms": [
+        "needed",
+        "demanded",
+        "called for"
+      ],
+      "de": "erfordern"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove something with evidence",
+      "synonyms": [
+        "demonstrate",
+        "prove",
+        "establish"
+      ],
+      "de": "zeigen"
+    },
+    "deliberately": {
+      "lemma": "deliberately",
+      "pos": "adverb",
+      "definition": "on purpose",
+      "synonyms": [
+        "intentionally",
+        "consciously",
+        "knowingly"
+      ],
+      "de": "absichtlich, bewusst"
+    },
+    "adjusted": {
+      "lemma": "adjust",
+      "pos": "verb",
+      "definition": "to change something slightly to make it fit",
+      "synonyms": [
+        "adapted",
+        "modified",
+        "tailored"
+      ],
+      "de": "anpassen"
+    },
+    "telling": {
+      "lemma": "telling",
+      "pos": "noun",
+      "definition": "one act of telling a story",
+      "synonyms": [
+        "rendition",
+        "narration",
+        "version"
+      ],
+      "de": "die Erzählung, das Erzählen"
+    },
+    "suit": {
+      "lemma": "suit",
+      "pos": "verb",
+      "definition": "to be right or appropriate for someone",
+      "synonyms": [
+        "fit",
+        "please",
+        "match"
+      ],
+      "de": "passen zu, anpassen an"
+    },
+    "particular": {
+      "lemma": "particular",
+      "pos": "adjective",
+      "definition": "specific; this one and not another",
+      "synonyms": [
+        "specific",
+        "certain",
+        "individual"
+      ],
+      "de": "bestimmt, besondere(r)"
+    },
+    "audience": {
+      "lemma": "audience",
+      "pos": "noun",
+      "definition": "the people listening to a performance",
+      "synonyms": [
+        "listeners",
+        "spectators",
+        "public"
+      ],
+      "de": "das Publikum"
+    },
+    "present": {
+      "lemma": "present",
+      "pos": "adjective",
+      "definition": "being in a place",
+      "synonyms": [
+        "there",
+        "in attendance",
+        "on hand"
+      ],
+      "de": "anwesend"
+    }
+  }
+}

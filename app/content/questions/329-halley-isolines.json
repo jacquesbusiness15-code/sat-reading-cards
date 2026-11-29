@@ -1,0 +1,417 @@
+{
+  "id": "q-halley-isolines",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "Sailors steering by compass had to correct for magnetic variation, the angle between magnetic north and true north, which differs from place to place. Among the first printed maps to join points of equal variation with continuous curves was Edmond Halley's 1701 chart of the Atlantic______ knew, would not stay accurate for long, since the variation at any given place slowly shifts from decade to decade."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "Atlantic, its curves, as Halley himself",
+    "B": "Atlantic: its curves—as Halley himself",
+    "C": "Atlantic; its curves as Halley himself",
+    "D": "Atlantic; its curves, as Halley himself"
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "The sentence before the blank is inverted: its subject, \"Edmond Halley's 1701 chart of the Atlantic,\" comes after its verb \"was,\" and \"Among the first printed maps…\" is not an introductory phrase but the start of a complete independent clause. The words after the blank (\"its curves … would not stay accurate for long\") form a second independent clause, so a semicolon is needed between them. Inside that clause, \"as Halley himself knew\" is closed by the comma already in the text after \"knew,\" so it must also open with a comma. Only D does both.",
+  "why": {
+    "A": "The interrupter is opened correctly with a comma, but the comma after \"Atlantic\" is a comma splice. The inverted clause reads like an introductory phrase (\"Among the first printed maps…\"), yet it contains the verb \"was\" and its subject and is complete on its own.",
+    "B": "The colon can join the two independent clauses, but the interrupter opens with a dash and closes with the comma after \"knew\"; a dash and a comma cannot make a pair.",
+    "C": "The semicolon is right, but \"as Halley himself knew\" has no opening comma, so the comma after \"knew\" is left unmatched and splits the subject \"its curves\" from its verb \"would not stay.\""
+  },
+  "glossary": {
+    "sailors": {
+      "lemma": "sailor",
+      "pos": "noun",
+      "definition": "a person who works on a ship",
+      "synonyms": [
+        "seaman",
+        "mariner",
+        "seafarer"
+      ],
+      "de": "der Seemann, der Matrose"
+    },
+    "steering": {
+      "lemma": "steer",
+      "pos": "verb",
+      "definition": "to guide a ship in a direction",
+      "synonyms": [
+        "navigating",
+        "guiding",
+        "piloting"
+      ],
+      "de": "steuern"
+    },
+    "compass": {
+      "lemma": "compass",
+      "pos": "noun",
+      "definition": "a tool with a magnetic needle that points north, used to find direction",
+      "synonyms": [
+        "magnetic needle",
+        "direction finder",
+        "navigational instrument"
+      ],
+      "de": "der Kompass"
+    },
+    "correct": {
+      "lemma": "correct",
+      "pos": "verb",
+      "definition": "to adjust a reading to make up for a known error (\"correct for\")",
+      "synonyms": [
+        "adjust",
+        "compensate",
+        "allow"
+      ],
+      "de": "korrigieren, ausgleichen"
+    },
+    "magnetic": {
+      "lemma": "magnetic",
+      "pos": "adjective",
+      "definition": "relating to the earth's magnetism, which a compass needle follows",
+      "synonyms": [
+        "magnetized",
+        "geomagnetic"
+      ],
+      "de": "magnetisch"
+    },
+    "variation": {
+      "lemma": "variation",
+      "pos": "noun",
+      "definition": "in navigation, the angle by which a compass needle points away from true north",
+      "synonyms": [
+        "declination",
+        "deviation",
+        "offset"
+      ],
+      "de": "die Missweisung, die Deklination"
+    },
+    "angle": {
+      "lemma": "angle",
+      "pos": "noun",
+      "definition": "the space between two lines or directions that meet, measured in degrees",
+      "synonyms": [
+        "bearing",
+        "inclination",
+        "divergence"
+      ],
+      "de": "der Winkel"
+    },
+    "north": {
+      "lemma": "north",
+      "pos": "noun",
+      "definition": "the direction toward the North Pole (\"true north\") or the direction a compass needle points (\"magnetic north\")",
+      "synonyms": [
+        "northward",
+        "northern direction",
+        "the pole"
+      ],
+      "de": "der Norden"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "definition": "real, as opposed to how it looks or is measured (\"true north\" = the direction of the North Pole)",
+      "synonyms": [
+        "actual",
+        "real",
+        "geographic"
+      ],
+      "de": "geografisch, wahr"
+    },
+    "differs": {
+      "lemma": "differ",
+      "pos": "verb",
+      "definition": "to be not the same",
+      "synonyms": [
+        "varies",
+        "changes",
+        "diverges"
+      ],
+      "de": "sich unterscheiden"
+    },
+    "place": {
+      "lemma": "place",
+      "pos": "noun",
+      "definition": "a particular location",
+      "synonyms": [
+        "location",
+        "spot",
+        "position"
+      ],
+      "de": "der Ort, die Stelle"
+    },
+    "printed": {
+      "lemma": "printed",
+      "pos": "adjective",
+      "definition": "made on a printing press, in many copies",
+      "synonyms": [
+        "published",
+        "press-made",
+        "typeset"
+      ],
+      "de": "gedruckt"
+    },
+    "maps": {
+      "lemma": "map",
+      "pos": "noun",
+      "definition": "drawings of an area showing its features",
+      "synonyms": [
+        "charts",
+        "plans"
+      ],
+      "de": "die Karte"
+    },
+    "join": {
+      "lemma": "join",
+      "pos": "verb",
+      "definition": "to connect things with a line",
+      "synonyms": [
+        "connect",
+        "link",
+        "unite"
+      ],
+      "de": "verbinden"
+    },
+    "points": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "an exact place on a map",
+      "synonyms": [
+        "spots",
+        "locations",
+        "positions"
+      ],
+      "de": "der Punkt"
+    },
+    "equal": {
+      "lemma": "equal",
+      "pos": "adjective",
+      "definition": "the same in size or amount",
+      "synonyms": [
+        "identical",
+        "matching",
+        "equivalent"
+      ],
+      "de": "gleich"
+    },
+    "continuous": {
+      "lemma": "continuous",
+      "pos": "adjective",
+      "definition": "unbroken; going on without gaps",
+      "synonyms": [
+        "unbroken",
+        "uninterrupted",
+        "connected"
+      ],
+      "de": "durchgehend, ununterbrochen"
+    },
+    "curves": {
+      "lemma": "curve",
+      "pos": "noun",
+      "definition": "a line or shape that bends smoothly",
+      "synonyms": [
+        "arc",
+        "bend",
+        "arch"
+      ],
+      "de": "die Kurve, der Bogen"
+    },
+    "edmond": {
+      "lemma": "Edmond",
+      "pos": "proper noun",
+      "definition": "first name of Edmond Halley (1656–1742), an English astronomer",
+      "synonyms": [],
+      "de": "Edmond (Vorname)"
+    },
+    "halley": {
+      "lemma": "Halley",
+      "pos": "proper noun",
+      "definition": "Edmond Halley, an English astronomer who also mapped the earth's magnetism",
+      "synonyms": [],
+      "de": "Halley"
+    },
+    "chart": {
+      "lemma": "chart",
+      "pos": "noun",
+      "definition": "a map used by sailors",
+      "synonyms": [
+        "sea map",
+        "nautical map",
+        "map"
+      ],
+      "de": "die Seekarte"
+    },
+    "atlantic": {
+      "lemma": "Atlantic",
+      "pos": "proper noun",
+      "definition": "the Atlantic Ocean, between Europe and Africa and the Americas",
+      "synonyms": [],
+      "de": "der Atlantik"
+    },
+    "knew": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "to be aware of a fact",
+      "synonyms": [
+        "understood",
+        "realized",
+        "recognized"
+      ],
+      "de": "wissen"
+    },
+    "stay": {
+      "lemma": "stay",
+      "pos": "verb",
+      "definition": "to remain in the same state",
+      "synonyms": [
+        "remain",
+        "continue",
+        "keep"
+      ],
+      "de": "bleiben"
+    },
+    "accurate": {
+      "lemma": "accurate",
+      "pos": "adjective",
+      "definition": "correct and true in every detail",
+      "synonyms": [
+        "correct",
+        "precise",
+        "exact"
+      ],
+      "de": "zutreffend, genau"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "for ages",
+        "for a long time",
+        "for years"
+      ],
+      "de": "seit Langem, lange"
+    },
+    "given": {
+      "lemma": "given",
+      "pos": "adjective",
+      "definition": "specific; particular",
+      "synonyms": [
+        "particular",
+        "specific",
+        "certain"
+      ],
+      "de": "bestimmt, gegeben"
+    },
+    "slowly": {
+      "lemma": "slowly",
+      "pos": "adverb",
+      "definition": "at a low speed",
+      "synonyms": [
+        "gradually",
+        "unhurriedly",
+        "sluggishly"
+      ],
+      "de": "langsam"
+    },
+    "shifts": {
+      "lemma": "shift",
+      "pos": "verb",
+      "definition": "to change position or direction slightly",
+      "synonyms": [
+        "changes",
+        "moves",
+        "drifts"
+      ],
+      "de": "sich verschieben"
+    },
+    "decade": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years (\"from decade to decade\" = over the decades)",
+      "synonyms": [
+        "ten years",
+        "decennium"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    }
+  }
+}

@@ -1,0 +1,850 @@
+{
+  "id": "q-ballot-order",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "blocks": [
+    {
+      "text": "Candidates listed first on a ballot often receive a small boost in votes, a pattern known as the ballot order effect. Many political scientists attribute the boost to inattentive voters who simply mark the first name they see. [[Yet in local elections in which the order of names rotated from one precinct to the next, political scientist Dana Whitcomb found that the boost nearly disappeared in races that had received extensive newspaper coverage.]] Whitcomb has since begun comparing voters who report having read nothing about a race with those who followed it closely."
+    }
+  ],
+  "question": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+  "choices": {
+    "A": "It presents evidence that the ballot order effect is weaker in local elections than in national ones.",
+    "B": "It reports a pattern suggesting that the effect may stem from something narrower than voters' general inattention.",
+    "C": "It describes the method that earlier researchers used to establish that the ballot order effect exists.",
+    "D": "It offers a finding that undermines the claim that a ballot order effect occurs in elections at all."
+  },
+  "answer": "B",
+  "explanation": "\"Yet\" marks the sentence as a challenge to the view that the boost comes from inattentive voters in general. If the boost \"nearly disappeared\" in heavily covered races, it seems tied to how little voters know about a specific race, which is why Whitcomb then compares voters who read nothing about a race with those who followed it.",
+  "why": {
+    "A": "Compares the wrong things. All the races in the sentence are local; the contrast is between heavily covered and other races, not local and national elections.",
+    "C": "Half right. Rotating names is part of the study's design, but the sentence reports Whitcomb's result, not how earlier researchers established the effect.",
+    "D": "Overstates. The boost disappeared only in races with extensive coverage, so the finding limits the effect rather than denying it exists."
+  },
+  "glossary": {
+    "candidates": {
+      "lemma": "candidate",
+      "pos": "noun",
+      "definition": "a person who is trying to be elected to a position",
+      "synonyms": [
+        "nominee",
+        "contender",
+        "office seeker"
+      ],
+      "de": "der Kandidat, die Kandidatin"
+    },
+    "listed": {
+      "lemma": "list",
+      "pos": "verb",
+      "definition": "to put a name in a list",
+      "synonyms": [
+        "enter",
+        "record",
+        "place"
+      ],
+      "de": "aufführen, auflisten"
+    },
+    "ballot": {
+      "lemma": "ballot",
+      "pos": "noun",
+      "definition": "the paper or form on which voters mark their choices in an election",
+      "synonyms": [
+        "voting paper",
+        "voting form"
+      ],
+      "de": "der Stimmzettel"
+    },
+    "receive": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to get something that is given",
+      "synonyms": [
+        "get",
+        "gain",
+        "obtain"
+      ],
+      "de": "erhalten, bekommen"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size or amount",
+      "synonyms": [
+        "slight",
+        "modest",
+        "minor"
+      ],
+      "de": "klein, gering"
+    },
+    "boost": {
+      "lemma": "boost",
+      "pos": "noun",
+      "definition": "an increase that helps someone",
+      "synonyms": [
+        "increase",
+        "lift",
+        "gain"
+      ],
+      "de": "der Schub, der Zuwachs"
+    },
+    "votes": {
+      "lemma": "vote",
+      "pos": "noun",
+      "definition": "a formal choice made by a voter in an election",
+      "synonyms": [
+        "ballot",
+        "choice",
+        "voice"
+      ],
+      "de": "die Stimme (Wählerstimme)"
+    },
+    "pattern": {
+      "lemma": "pattern",
+      "pos": "noun",
+      "definition": "a regular way in which something happens",
+      "synonyms": [
+        "regularity",
+        "trend",
+        "tendency"
+      ],
+      "de": "das Muster"
+    },
+    "known": {
+      "lemma": "known",
+      "pos": "adjective",
+      "definition": "called or named (\"known as\")",
+      "synonyms": [
+        "called",
+        "named",
+        "referred to"
+      ],
+      "de": "bekannt (als)"
+    },
+    "order": {
+      "lemma": "order",
+      "pos": "noun",
+      "definition": "the arrangement of things one after another",
+      "synonyms": [
+        "sequence",
+        "arrangement",
+        "position"
+      ],
+      "de": "die Reihenfolge"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a change or result that something causes",
+      "synonyms": [
+        "impact",
+        "influence",
+        "consequence"
+      ],
+      "de": "die Wirkung, der Effekt"
+    },
+    "political": {
+      "lemma": "political",
+      "pos": "adjective",
+      "definition": "relating to government, elections and power",
+      "synonyms": [
+        "governmental",
+        "civic",
+        "public"
+      ],
+      "de": "politisch"
+    },
+    "scientists": {
+      "lemma": "scientist",
+      "pos": "noun",
+      "definition": "a person who studies a subject in a systematic way; \"political scientists\" study government and politics",
+      "synonyms": [
+        "researcher",
+        "scholar",
+        "expert"
+      ],
+      "de": "der Wissenschaftler, die Wissenschaftlerin"
+    },
+    "attribute": {
+      "lemma": "attribute",
+      "pos": "verb",
+      "definition": "to say that something is caused by something (\"attribute to\")",
+      "synonyms": [
+        "ascribe",
+        "credit",
+        "trace"
+      ],
+      "de": "zuschreiben, zurückführen (auf)"
+    },
+    "inattentive": {
+      "lemma": "inattentive",
+      "pos": "adjective",
+      "definition": "not paying attention",
+      "synonyms": [
+        "careless",
+        "distracted",
+        "unfocused"
+      ],
+      "de": "unaufmerksam"
+    },
+    "voters": {
+      "lemma": "voter",
+      "pos": "noun",
+      "definition": "a person who votes in an election",
+      "synonyms": [
+        "elector",
+        "citizen",
+        "member of the electorate"
+      ],
+      "de": "der Wähler, die Wählerin"
+    },
+    "simply": {
+      "lemma": "simply",
+      "pos": "adverb",
+      "definition": "only; just",
+      "synonyms": [
+        "just",
+        "merely",
+        "only"
+      ],
+      "de": "einfach, bloß"
+    },
+    "mark": {
+      "lemma": "mark",
+      "pos": "verb",
+      "definition": "to put a sign next to a choice, e.g. on a ballot",
+      "synonyms": [
+        "tick",
+        "check",
+        "indicate"
+      ],
+      "de": "ankreuzen, markieren"
+    },
+    "name": {
+      "lemma": "name",
+      "pos": "noun",
+      "definition": "the word by which a person is known",
+      "synonyms": [
+        "title",
+        "label",
+        "designation"
+      ],
+      "de": "der Name"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "definition": "to notice with the eyes",
+      "synonyms": [
+        "notice",
+        "spot",
+        "view"
+      ],
+      "de": "sehen"
+    },
+    "local": {
+      "lemma": "local",
+      "pos": "adjective",
+      "definition": "relating to a town or district rather than the whole country",
+      "synonyms": [
+        "municipal",
+        "regional",
+        "community"
+      ],
+      "de": "lokal, kommunal"
+    },
+    "elections": {
+      "lemma": "election",
+      "pos": "noun",
+      "definition": "an event in which people vote to choose someone for an office",
+      "synonyms": [
+        "vote",
+        "poll",
+        "ballot"
+      ],
+      "de": "die Wahl"
+    },
+    "names": {
+      "lemma": "name",
+      "pos": "noun",
+      "definition": "the word by which a person is known",
+      "synonyms": [
+        "title",
+        "label",
+        "designation"
+      ],
+      "de": "der Name"
+    },
+    "rotated": {
+      "lemma": "rotate",
+      "pos": "verb",
+      "definition": "to change positions in a regular sequence",
+      "synonyms": [
+        "alternate",
+        "shift",
+        "cycle"
+      ],
+      "de": "wechseln, rotieren"
+    },
+    "precinct": {
+      "lemma": "precinct",
+      "pos": "noun",
+      "definition": "one of the districts a city or county is divided into for voting",
+      "synonyms": [
+        "voting district",
+        "ward",
+        "district"
+      ],
+      "de": "der Wahlbezirk"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "definition": "coming right after another (\"from one ... to the next\")",
+      "synonyms": [
+        "following",
+        "subsequent",
+        "adjacent"
+      ],
+      "de": "nächste"
+    },
+    "scientist": {
+      "lemma": "scientist",
+      "pos": "noun",
+      "definition": "a person who studies a subject in a systematic way; a \"political scientist\" studies government and politics",
+      "synonyms": [
+        "researcher",
+        "scholar",
+        "expert"
+      ],
+      "de": "der Wissenschaftler, die Wissenschaftlerin"
+    },
+    "dana": {
+      "lemma": "Dana",
+      "pos": "proper noun",
+      "definition": "first name of Dana Whitcomb, a political scientist mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Politikwissenschaftlerin"
+    },
+    "whitcomb": {
+      "lemma": "Whitcomb",
+      "pos": "proper noun",
+      "definition": "surname of Dana Whitcomb, a political scientist mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Politikwissenschaftlerin"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost; not quite",
+      "synonyms": [
+        "almost",
+        "close to",
+        "practically"
+      ],
+      "de": "fast, beinahe"
+    },
+    "disappeared": {
+      "lemma": "disappear",
+      "pos": "verb",
+      "definition": "to stop existing or being noticeable",
+      "synonyms": [
+        "vanish",
+        "fade",
+        "go away"
+      ],
+      "de": "verschwinden"
+    },
+    "races": {
+      "lemma": "race",
+      "pos": "noun",
+      "definition": "a competition between candidates for an office",
+      "synonyms": [
+        "contest",
+        "election",
+        "campaign"
+      ],
+      "de": "das Rennen (Wahlkampf)"
+    },
+    "received": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to get or be given something",
+      "synonyms": [
+        "get",
+        "obtain",
+        "gain"
+      ],
+      "de": "erhalten, bekommen"
+    },
+    "extensive": {
+      "lemma": "extensive",
+      "pos": "adjective",
+      "definition": "large in amount; covering a lot",
+      "synonyms": [
+        "wide",
+        "thorough",
+        "broad"
+      ],
+      "de": "umfangreich, ausführlich"
+    },
+    "newspaper": {
+      "lemma": "newspaper",
+      "pos": "noun",
+      "definition": "a printed publication with news, usually daily or weekly",
+      "synonyms": [
+        "paper",
+        "press",
+        "daily"
+      ],
+      "de": "die Zeitung"
+    },
+    "coverage": {
+      "lemma": "coverage",
+      "pos": "noun",
+      "definition": "the reporting of a subject in the news",
+      "synonyms": [
+        "reporting",
+        "news attention",
+        "reportage"
+      ],
+      "de": "die Berichterstattung"
+    },
+    "begun": {
+      "lemma": "begin",
+      "pos": "verb",
+      "definition": "to start doing something",
+      "synonyms": [
+        "started",
+        "commenced",
+        "set out"
+      ],
+      "de": "beginnen, anfangen"
+    },
+    "comparing": {
+      "lemma": "compare",
+      "pos": "verb",
+      "definition": "to show how things are alike or different",
+      "synonyms": [
+        "contrasting",
+        "measuring",
+        "setting against"
+      ],
+      "de": "vergleichen"
+    },
+    "report": {
+      "lemma": "report",
+      "pos": "verb",
+      "definition": "to say something about oneself, e.g. in a survey",
+      "synonyms": [
+        "state",
+        "say",
+        "indicate"
+      ],
+      "de": "angeben, berichten"
+    },
+    "read": {
+      "lemma": "read",
+      "pos": "verb",
+      "definition": "to look at and understand written words",
+      "synonyms": [
+        "look at",
+        "study",
+        "go through"
+      ],
+      "de": "lesen"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "definition": "not anything",
+      "synonyms": [
+        "not anything",
+        "none",
+        "zero"
+      ],
+      "de": "nichts"
+    },
+    "race": {
+      "lemma": "race",
+      "pos": "noun",
+      "definition": "a competition between candidates for an office",
+      "synonyms": [
+        "contest",
+        "election",
+        "campaign"
+      ],
+      "de": "das Rennen (Wahlkampf)"
+    },
+    "followed": {
+      "lemma": "follow",
+      "pos": "verb",
+      "definition": "to pay attention to how something develops",
+      "synonyms": [
+        "tracked",
+        "kept up with",
+        "watched"
+      ],
+      "de": "verfolgen"
+    },
+    "closely": {
+      "lemma": "closely",
+      "pos": "adverb",
+      "definition": "with careful attention",
+      "synonyms": [
+        "carefully",
+        "attentively",
+        "in detail"
+      ],
+      "de": "genau, aufmerksam"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most suitably",
+        "ideally"
+      ],
+      "de": "am besten"
+    },
+    "describes": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "characterize",
+        "depict"
+      ],
+      "de": "beschreiben"
+    },
+    "function": {
+      "lemma": "function",
+      "pos": "noun",
+      "definition": "the purpose or role something has",
+      "synonyms": [
+        "role",
+        "purpose",
+        "job"
+      ],
+      "de": "die Funktion"
+    },
+    "underlined": {
+      "lemma": "underlined",
+      "pos": "adjective",
+      "definition": "with a line drawn under it",
+      "synonyms": [
+        "underscored",
+        "marked"
+      ],
+      "de": "unterstrichen"
+    },
+    "sentence": {
+      "lemma": "sentence",
+      "pos": "noun",
+      "definition": "a group of words that expresses a complete thought",
+      "synonyms": [
+        "statement",
+        "clause"
+      ],
+      "de": "der Satz"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing",
+      "synonyms": [
+        "passage",
+        "writing",
+        "piece"
+      ],
+      "de": "der Text"
+    },
+    "whole": {
+      "lemma": "whole",
+      "pos": "noun",
+      "definition": "the complete thing; \"as a whole\" means considered all together",
+      "synonyms": [
+        "entirety",
+        "total",
+        "sum"
+      ],
+      "de": "das Ganze"
+    },
+    "presents": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to show or offer something for others to consider",
+      "synonyms": [
+        "offer",
+        "introduce",
+        "put forward"
+      ],
+      "de": "präsentieren, darstellen"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show whether something is true",
+      "synonyms": [
+        "proof",
+        "support",
+        "data"
+      ],
+      "de": "der Beweis, die Belege"
+    },
+    "weaker": {
+      "lemma": "weak",
+      "pos": "adjective",
+      "definition": "less strong (weaker = smaller in effect)",
+      "synonyms": [
+        "smaller",
+        "fainter",
+        "less strong"
+      ],
+      "de": "schwächer"
+    },
+    "national": {
+      "lemma": "national",
+      "pos": "adjective",
+      "definition": "relating to a whole country",
+      "synonyms": [
+        "central",
+        "federal",
+        "countrywide"
+      ],
+      "de": "national, Staats-"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used instead of repeating a noun (\"national ones\" = national elections)",
+      "synonyms": [
+        "those",
+        "such"
+      ],
+      "de": "solche (statt eines Nomens)"
+    },
+    "reports": {
+      "lemma": "report",
+      "pos": "noun",
+      "definition": "a document that gives information about something",
+      "synonyms": [
+        "statement",
+        "summary",
+        "account"
+      ],
+      "de": "der Bericht"
+    },
+    "suggesting": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to indicate that something is probably true",
+      "synonyms": [
+        "indicating",
+        "implying",
+        "pointing to"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "stem": {
+      "lemma": "stem",
+      "pos": "verb",
+      "definition": "to come from or be caused by (\"stem from\")",
+      "synonyms": [
+        "arise",
+        "result",
+        "come"
+      ],
+      "de": "herrühren, stammen (von)"
+    },
+    "something": {
+      "lemma": "something",
+      "pos": "pronoun",
+      "definition": "a thing that is not named",
+      "synonyms": [
+        "a thing",
+        "a factor",
+        "anything"
+      ],
+      "de": "etwas"
+    },
+    "narrower": {
+      "lemma": "narrow",
+      "pos": "adjective",
+      "definition": "limited in range or scope (narrower = more limited)",
+      "synonyms": [
+        "more limited",
+        "more specific",
+        "more restricted"
+      ],
+      "de": "enger, begrenzter"
+    },
+    "general": {
+      "lemma": "general",
+      "pos": "adjective",
+      "definition": "widespread; not limited to one case",
+      "synonyms": [
+        "overall",
+        "broad",
+        "usual"
+      ],
+      "de": "allgemein"
+    },
+    "inattention": {
+      "lemma": "inattention",
+      "pos": "noun",
+      "definition": "failure to pay attention",
+      "synonyms": [
+        "carelessness",
+        "distraction",
+        "neglect"
+      ],
+      "de": "die Unaufmerksamkeit"
+    },
+    "method": {
+      "lemma": "method",
+      "pos": "noun",
+      "definition": "a way of doing something, especially in research",
+      "synonyms": [
+        "technique",
+        "procedure",
+        "approach"
+      ],
+      "de": "die Methode"
+    },
+    "earlier": {
+      "lemma": "earlier",
+      "pos": "adjective",
+      "definition": "from a previous time",
+      "synonyms": [
+        "previous",
+        "prior",
+        "former"
+      ],
+      "de": "früher, vorherig"
+    },
+    "researchers": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies something carefully to discover facts",
+      "synonyms": [
+        "scholar",
+        "investigator",
+        "scientist"
+      ],
+      "de": "der Forscher, die Forscherin"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "utilize"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "establish": {
+      "lemma": "establish",
+      "pos": "verb",
+      "definition": "to show that something is true",
+      "synonyms": [
+        "prove",
+        "demonstrate",
+        "confirm"
+      ],
+      "de": "nachweisen, belegen"
+    },
+    "exists": {
+      "lemma": "exist",
+      "pos": "verb",
+      "definition": "to be real; to be present",
+      "synonyms": [
+        "is real",
+        "occurs",
+        "is present"
+      ],
+      "de": "existieren, bestehen"
+    },
+    "offers": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to give or provide something",
+      "synonyms": [
+        "provide",
+        "present",
+        "supply"
+      ],
+      "de": "anbieten, liefern"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "result",
+        "discovery",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "undermines": {
+      "lemma": "undermine",
+      "pos": "verb",
+      "definition": "to weaken a claim or make it less believable",
+      "synonyms": [
+        "weakens",
+        "erodes",
+        "subverts"
+      ],
+      "de": "untergraben, schwächen"
+    },
+    "claim": {
+      "lemma": "claim",
+      "pos": "verb",
+      "definition": "to say that something is true",
+      "synonyms": [
+        "assert",
+        "maintain",
+        "state"
+      ],
+      "de": "behaupten"
+    },
+    "occurs": {
+      "lemma": "occur",
+      "pos": "verb",
+      "definition": "to happen",
+      "synonyms": [
+        "happens",
+        "takes place",
+        "arises"
+      ],
+      "de": "vorkommen, auftreten"
+    }
+  }
+}

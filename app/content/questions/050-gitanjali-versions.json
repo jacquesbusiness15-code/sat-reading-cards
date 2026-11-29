@@ -1,0 +1,670 @@
+{
+  "id": "q-gitanjali-versions",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "Rabindranath Tagore (1861–1941) was a Bengali poet, novelist, and composer."
+    },
+    {
+      "kind": "note",
+      "text": "In 1910, he published Gitanjali, a collection of poems written in Bengali verse."
+    },
+    {
+      "kind": "note",
+      "text": "In 1912, an English version titled Gitanjali: Song Offerings appeared in London."
+    },
+    {
+      "kind": "note",
+      "text": "Tagore prepared the English version himself, rendering the poems in prose rather than verse."
+    },
+    {
+      "kind": "note",
+      "text": "The English version also included poems drawn from several of his other Bengali collections."
+    },
+    {
+      "kind": "note",
+      "text": "In 1913, Tagore became the first non-European writer to receive the Nobel Prize in Literature."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to emphasize how the English Gitanjali differed from the Bengali original. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Unlike the Bengali Gitanjali, which was written in verse, the English version Tagore prepared in 1912 was in prose and included poems from several of his other collections.",
+    "B": "Tagore prepared the English Gitanjali himself in 1912, rendering its poems in prose, the same form he had used for the Bengali original two years earlier.",
+    "C": "Like the Bengali Gitanjali of 1910, the English version that appeared in London in 1912 was a collection of Tagore's poems prepared by Tagore himself.",
+    "D": "The Bengali Gitanjali drew on poems from several of Tagore's other collections, which the English version, rendered in prose, left out entirely."
+  },
+  "answer": "A",
+  "explanation": "The goal is a difference between the two versions. A names two from the notes, both correctly: the Bengali original was in verse while the English version was in prose, and only the English version added poems from his other Bengali collections.",
+  "why": {
+    "B": "Uses the prose note but gets the comparison wrong: the notes say the Bengali Gitanjali was written in verse, so prose was a difference, not \"the same form\".",
+    "C": "Accurate, but it stresses what the versions share, which is the opposite of the goal.",
+    "D": "Uses the note about added poems but swaps the versions. It was the English version that drew on Tagore's other collections."
+  },
+  "glossary": {
+    "rabindranath": {
+      "lemma": "Rabindranath",
+      "pos": "proper noun",
+      "definition": "first name of Rabindranath Tagore (1861–1941), an Indian writer",
+      "synonyms": [],
+      "de": "Vorname von Rabindranath Tagore"
+    },
+    "tagore": {
+      "lemma": "Tagore",
+      "pos": "proper noun",
+      "definition": "Rabindranath Tagore (1861–1941), Bengali poet and Nobel laureate",
+      "synonyms": [],
+      "de": "Tagore, bengalischer Dichter"
+    },
+    "bengali": {
+      "lemma": "Bengali",
+      "pos": "adjective",
+      "definition": "from Bengal, or in its language, Bengali",
+      "synonyms": [
+        "Bangla",
+        "of Bengal"
+      ],
+      "de": "bengalisch"
+    },
+    "poet": {
+      "lemma": "poet",
+      "pos": "noun",
+      "definition": "a person who writes poems",
+      "synonyms": [
+        "versifier",
+        "bard",
+        "lyricist"
+      ],
+      "de": "der Dichter"
+    },
+    "novelist": {
+      "lemma": "novelist",
+      "pos": "noun",
+      "definition": "a person who writes novels",
+      "synonyms": [
+        "author",
+        "writer",
+        "fiction writer"
+      ],
+      "de": "der Romanautor"
+    },
+    "composer": {
+      "lemma": "composer",
+      "pos": "noun",
+      "definition": "a person who writes music",
+      "synonyms": [
+        "songwriter",
+        "musician",
+        "music writer"
+      ],
+      "de": "der Komponist"
+    },
+    "published": {
+      "lemma": "publish",
+      "pos": "verb",
+      "definition": "to produce and sell a book for the public",
+      "synonyms": [
+        "issued",
+        "released",
+        "brought out"
+      ],
+      "de": "veröffentlichen"
+    },
+    "gitanjali": {
+      "lemma": "Gitanjali",
+      "pos": "proper noun",
+      "definition": "a collection of poems by Tagore; the title means 'song offering'",
+      "synonyms": [],
+      "de": "Gitanjali (Gedichtsammlung Tagores)"
+    },
+    "collection": {
+      "lemma": "collection",
+      "pos": "noun",
+      "definition": "a group of writings published together",
+      "synonyms": [
+        "anthology",
+        "volume",
+        "compilation"
+      ],
+      "de": "die Sammlung"
+    },
+    "poems": {
+      "lemma": "poem",
+      "pos": "noun",
+      "definition": "a piece of writing in lines, often with rhythm or rhyme",
+      "synonyms": [
+        "verse",
+        "lyric",
+        "song"
+      ],
+      "de": "das Gedicht"
+    },
+    "written": {
+      "lemma": "write",
+      "pos": "verb",
+      "definition": "to create a text",
+      "synonyms": [
+        "composed",
+        "penned",
+        "created"
+      ],
+      "de": "schreiben, verfassen"
+    },
+    "verse": {
+      "lemma": "verse",
+      "pos": "noun",
+      "definition": "writing arranged in lines with rhythm and meter",
+      "synonyms": [
+        "poetry",
+        "rhyme",
+        "meter"
+      ],
+      "de": "der Vers, die gebundene Sprache"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [
+        "English language"
+      ],
+      "de": "Englisch"
+    },
+    "version": {
+      "lemma": "version",
+      "pos": "noun",
+      "definition": "a particular form of a text that differs from others",
+      "synonyms": [
+        "edition",
+        "rendering",
+        "form"
+      ],
+      "de": "die Fassung, die Version"
+    },
+    "titled": {
+      "lemma": "titled",
+      "pos": "adjective",
+      "definition": "having a particular name or title",
+      "synonyms": [
+        "called",
+        "named",
+        "entitled"
+      ],
+      "de": "mit dem Titel"
+    },
+    "song": {
+      "lemma": "song",
+      "pos": "noun",
+      "definition": "a short poem set to music; part of the title Song Offerings",
+      "synonyms": [
+        "lyric",
+        "hymn",
+        "chant"
+      ],
+      "de": "das Lied"
+    },
+    "offerings": {
+      "lemma": "offering",
+      "pos": "noun",
+      "definition": "something given as a gift, especially to God",
+      "synonyms": [
+        "gift",
+        "tribute",
+        "dedication"
+      ],
+      "de": "die Gabe, das Opfer"
+    },
+    "appeared": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to be published or become available",
+      "synonyms": [
+        "came out",
+        "was published",
+        "emerged"
+      ],
+      "de": "erscheinen"
+    },
+    "london": {
+      "lemma": "London",
+      "pos": "proper noun",
+      "definition": "the capital city of England",
+      "synonyms": [],
+      "de": "London"
+    },
+    "prepared": {
+      "lemma": "prepare",
+      "pos": "verb",
+      "definition": "to make something ready",
+      "synonyms": [
+        "produced",
+        "made",
+        "readied"
+      ],
+      "de": "vorbereiten, anfertigen"
+    },
+    "rendering": {
+      "lemma": "render",
+      "pos": "verb",
+      "definition": "to express something in a particular form or language",
+      "synonyms": [
+        "putting",
+        "translating",
+        "expressing"
+      ],
+      "de": "wiedergeben, übertragen"
+    },
+    "prose": {
+      "lemma": "prose",
+      "pos": "noun",
+      "definition": "ordinary written language, not in verse",
+      "synonyms": [
+        "plain writing",
+        "non-verse"
+      ],
+      "de": "die Prosa"
+    },
+    "included": {
+      "lemma": "include",
+      "pos": "verb",
+      "definition": "to contain something as part of a whole",
+      "synonyms": [
+        "contained",
+        "took in",
+        "featured"
+      ],
+      "de": "enthalten"
+    },
+    "drawn": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "to take from a source",
+      "synonyms": [
+        "taken",
+        "selected",
+        "gathered"
+      ],
+      "de": "entnehmen, schöpfen"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "adjective",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a number of",
+        "various",
+        "some"
+      ],
+      "de": "mehrere"
+    },
+    "collections": {
+      "lemma": "collection",
+      "pos": "noun",
+      "definition": "a group of writings published together",
+      "synonyms": [
+        "anthology",
+        "volume",
+        "compilation"
+      ],
+      "de": "die Sammlung"
+    },
+    "became": {
+      "lemma": "become",
+      "pos": "verb",
+      "definition": "to begin to be",
+      "synonyms": [
+        "turned into",
+        "grew into",
+        "came to be"
+      ],
+      "de": "werden"
+    },
+    "non-european": {
+      "lemma": "non-European",
+      "pos": "adjective",
+      "definition": "not from Europe",
+      "synonyms": [
+        "from outside Europe",
+        "extra-European"
+      ],
+      "de": "außereuropäisch"
+    },
+    "writer": {
+      "lemma": "writer",
+      "pos": "noun",
+      "definition": "a person who writes books or poems",
+      "synonyms": [
+        "author",
+        "novelist",
+        "poet"
+      ],
+      "de": "der Schriftsteller, die Schriftstellerin"
+    },
+    "receive": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to be given something",
+      "synonyms": [
+        "get",
+        "be awarded",
+        "win"
+      ],
+      "de": "erhalten, bekommen"
+    },
+    "nobel": {
+      "lemma": "Nobel",
+      "pos": "proper noun",
+      "definition": "the Nobel Prize, an international award founded by Alfred Nobel",
+      "synonyms": [],
+      "de": "Nobel (Nobelpreis)"
+    },
+    "prize": {
+      "lemma": "prize",
+      "pos": "noun",
+      "definition": "an award for an achievement",
+      "synonyms": [
+        "award",
+        "honor",
+        "distinction"
+      ],
+      "de": "der Preis"
+    },
+    "literature": {
+      "lemma": "literature",
+      "pos": "noun",
+      "definition": "written works valued as art, such as novels and poetry",
+      "synonyms": [
+        "writing",
+        "letters",
+        "belles-lettres"
+      ],
+      "de": "die Literatur"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "exploring"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that is written or talked about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner",
+        "scholar"
+      ],
+      "de": "der Schüler, die Schülerin; der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (take notes)",
+      "synonyms": [
+        "written down",
+        "recorded",
+        "jotted down"
+      ],
+      "de": "machen (Notizen), aufschreiben"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "short written records of facts, made to help remember them",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish or intend to do something",
+      "synonyms": [
+        "wishes",
+        "intends",
+        "aims"
+      ],
+      "de": "wollen, möchten"
+    },
+    "emphasize": {
+      "lemma": "emphasize",
+      "pos": "verb",
+      "definition": "to give special importance to something",
+      "synonyms": [
+        "stress",
+        "highlight",
+        "underline"
+      ],
+      "de": "betonen, hervorheben"
+    },
+    "differed": {
+      "lemma": "differ",
+      "pos": "verb",
+      "definition": "to be unlike something else",
+      "synonyms": [
+        "varied",
+        "contrasted",
+        "departed"
+      ],
+      "de": "sich unterscheiden"
+    },
+    "original": {
+      "lemma": "original",
+      "pos": "noun",
+      "definition": "the first version from which copies or translations are made",
+      "synonyms": [
+        "source",
+        "prototype",
+        "first version"
+      ],
+      "de": "das Original"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "selection"
+      ],
+      "de": "die Auswahlmöglichkeit, die Antwortoption"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that achieves the intended result",
+      "synonyms": [
+        "successfully",
+        "efficiently",
+        "well"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employs",
+        "applies",
+        "draws on"
+      ],
+      "de": "verwenden, nutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the matter in question",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, einschlägig"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "complete"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "an aim or purpose",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "unlike": {
+      "lemma": "unlike",
+      "pos": "preposition",
+      "definition": "different from",
+      "synonyms": [
+        "in contrast to",
+        "as opposed to",
+        "differing from"
+      ],
+      "de": "anders als, im Gegensatz zu"
+    },
+    "form": {
+      "lemma": "form",
+      "pos": "noun",
+      "definition": "the type or style in which something is written, such as verse or prose",
+      "synonyms": [
+        "mode",
+        "style",
+        "format"
+      ],
+      "de": "die Form"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employed",
+        "applied",
+        "adopted"
+      ],
+      "de": "verwenden"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelvemonth",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "earlier": {
+      "lemma": "earlier",
+      "pos": "adverb",
+      "definition": "at a time before",
+      "synonyms": [
+        "before",
+        "previously",
+        "sooner"
+      ],
+      "de": "früher"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "definition": "similar to; in the same way as",
+      "synonyms": [
+        "similar to",
+        "just as",
+        "as with"
+      ],
+      "de": "wie, genau wie"
+    },
+    "drew": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "to take from a source (draw on = use)",
+      "synonyms": [
+        "took",
+        "relied",
+        "built"
+      ],
+      "de": "schöpfen (aus)"
+    },
+    "rendered": {
+      "lemma": "render",
+      "pos": "verb",
+      "definition": "to express something in a particular form or language",
+      "synonyms": [
+        "put",
+        "translated",
+        "expressed"
+      ],
+      "de": "wiedergeben, übertragen"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to not include something (leave out = omit)",
+      "synonyms": [
+        "omitted",
+        "dropped",
+        "excluded"
+      ],
+      "de": "weglassen (leave out)"
+    },
+    "entirely": {
+      "lemma": "entirely",
+      "pos": "adverb",
+      "definition": "completely",
+      "synonyms": [
+        "completely",
+        "wholly",
+        "totally"
+      ],
+      "de": "völlig, ganz"
+    }
+  }
+}

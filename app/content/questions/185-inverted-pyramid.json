@@ -1,0 +1,690 @@
+{
+  "id": "q-inverted-pyramid",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "The \"inverted pyramid,\" in which a news story opens with its most important facts, is often traced to Civil War correspondents who, fearing that a telegraph line might be cut mid-report, sent the essentials first. Media historian Grant Ellery finds that account too tidy. In a sample of 600 wartime dispatches, he found that most still opened with chronological narration, and the summary lead became common only after 1890. ______ he locates the form's origin less in the war than in the later arrival of rotary presses and multiple daily editions, which pushed editors to favor stories that could be cut from the bottom without losing their point."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Nevertheless,",
+    "B": "Moreover,",
+    "C": "Accordingly,",
+    "D": "Similarly,"
+  },
+  "answer": "C",
+  "explanation": "Ellery's data (most war dispatches were chronological; the summary lead spread only after 1890) lead to his conclusion: the form's origin lies in the presses that arrived after 1890, not the war. \"Accordingly\" introduces a conclusion that follows from the evidence just given.",
+  "why": {
+    "A": "The strongest trap, since Ellery's view contrasts with the usual telegraph story. But that contrast is already stated (\"too tidy\"); the blank links his data to his conclusion, and \"nevertheless\" would wrongly suggest he holds his view despite his own findings.",
+    "B": "\"Moreover\" adds a further, separate point. Relocating the origin to the years after 1890 is not an extra finding but what Ellery concludes from the dispatches.",
+    "D": "\"Similarly\" introduces a parallel case. The sentence about presses is not like the dispatch sample; it is the explanation the sample points to."
+  },
+  "glossary": {
+    "inverted": {
+      "lemma": "inverted",
+      "pos": "adjective",
+      "definition": "upside down",
+      "synonyms": [
+        "upside-down",
+        "reversed",
+        "overturned"
+      ],
+      "de": "umgekehrt"
+    },
+    "pyramid": {
+      "lemma": "pyramid",
+      "pos": "noun",
+      "definition": "a shape with a wide base that narrows to a point (\"inverted pyramid\" = a news story with the most important facts first)",
+      "synonyms": [
+        "triangle",
+        "cone"
+      ],
+      "de": "die Pyramide"
+    },
+    "news": {
+      "lemma": "news",
+      "pos": "noun",
+      "definition": "reports of recent events (\"news story\" = a report in a newspaper)",
+      "synonyms": [
+        "reports",
+        "current events",
+        "tidings"
+      ],
+      "de": "die Nachrichten"
+    },
+    "story": {
+      "lemma": "story",
+      "pos": "noun",
+      "definition": "an account or explanation of how something happened",
+      "synonyms": [
+        "account",
+        "narrative",
+        "version"
+      ],
+      "de": "die Geschichte, die Darstellung"
+    },
+    "opens": {
+      "lemma": "open",
+      "pos": "verb",
+      "definition": "to begin",
+      "synonyms": [
+        "begins",
+        "starts",
+        "leads off"
+      ],
+      "de": "beginnen, eröffnen"
+    },
+    "important": {
+      "lemma": "important",
+      "pos": "adjective",
+      "definition": "having great value or effect",
+      "synonyms": [
+        "significant",
+        "essential",
+        "crucial"
+      ],
+      "de": "wichtig"
+    },
+    "facts": {
+      "lemma": "fact",
+      "pos": "noun",
+      "definition": "a thing that is known to be true",
+      "synonyms": [
+        "truth",
+        "reality",
+        "detail"
+      ],
+      "de": "die Tatsache, das Faktum"
+    },
+    "traced": {
+      "lemma": "trace",
+      "pos": "verb",
+      "definition": "to find the origin of something",
+      "synonyms": [
+        "attributed",
+        "linked",
+        "dated back"
+      ],
+      "de": "zurückführen"
+    },
+    "civil": {
+      "lemma": "Civil",
+      "pos": "proper noun",
+      "definition": "part of \"Civil War\" (1861–1865), the war in the United States between North and South",
+      "synonyms": [],
+      "de": "Bürger- (Bürgerkrieg)"
+    },
+    "war": {
+      "lemma": "war",
+      "pos": "noun",
+      "definition": "armed fighting between groups",
+      "synonyms": [
+        "conflict",
+        "warfare",
+        "combat"
+      ],
+      "de": "der Krieg"
+    },
+    "correspondents": {
+      "lemma": "correspondent",
+      "pos": "noun",
+      "definition": "a journalist who reports from a particular place",
+      "synonyms": [
+        "reporters",
+        "journalists",
+        "newsmen"
+      ],
+      "de": "der Korrespondent"
+    },
+    "fearing": {
+      "lemma": "fear",
+      "pos": "verb",
+      "definition": "to be afraid that something will happen",
+      "synonyms": [
+        "dreading",
+        "worrying",
+        "anticipating"
+      ],
+      "de": "befürchten"
+    },
+    "telegraph": {
+      "lemma": "telegraph",
+      "pos": "noun",
+      "definition": "a system for sending messages over wires using electric signals",
+      "synonyms": [
+        "wire service",
+        "cable"
+      ],
+      "de": "der Telegraf"
+    },
+    "line": {
+      "lemma": "line",
+      "pos": "noun",
+      "definition": "a wire carrying telegraph or telephone signals",
+      "synonyms": [
+        "wire",
+        "cable",
+        "connection"
+      ],
+      "de": "die Leitung"
+    },
+    "cut": {
+      "lemma": "cut",
+      "pos": "verb",
+      "definition": "to break (a line); to shorten (a text)",
+      "synonyms": [
+        "severed",
+        "shortened",
+        "trimmed"
+      ],
+      "de": "durchtrennen, kürzen"
+    },
+    "mid-report": {
+      "lemma": "mid-report",
+      "pos": "adverb",
+      "definition": "in the middle of sending a report",
+      "synonyms": [
+        "midway",
+        "partway through"
+      ],
+      "de": "mitten in der Meldung"
+    },
+    "sent": {
+      "lemma": "send",
+      "pos": "verb",
+      "definition": "to cause a message to go somewhere",
+      "synonyms": [
+        "transmitted",
+        "dispatched",
+        "filed"
+      ],
+      "de": "senden"
+    },
+    "essentials": {
+      "lemma": "essential",
+      "pos": "noun",
+      "definition": "the most important facts or things",
+      "synonyms": [
+        "basics",
+        "key points",
+        "fundamentals"
+      ],
+      "de": "das Wesentliche"
+    },
+    "media": {
+      "lemma": "media",
+      "pos": "noun",
+      "definition": "newspapers, radio and other ways of giving news to the public",
+      "synonyms": [
+        "press",
+        "news outlets",
+        "journalism"
+      ],
+      "de": "die Medien"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "grant": {
+      "lemma": "Grant",
+      "pos": "proper noun",
+      "definition": "first name of Grant Ellery, a media historian mentioned in the text",
+      "synonyms": [],
+      "de": "Grant"
+    },
+    "ellery": {
+      "lemma": "Ellery",
+      "pos": "proper noun",
+      "definition": "family name of the media historian Grant Ellery",
+      "synonyms": [],
+      "de": "Ellery"
+    },
+    "finds": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to judge or consider something to be a certain way",
+      "synonyms": [
+        "considers",
+        "judges",
+        "deems"
+      ],
+      "de": "finden, halten für"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "noun",
+      "definition": "an explanation or description of how something happened",
+      "synonyms": [
+        "explanation",
+        "version",
+        "story"
+      ],
+      "de": "die Darstellung, die Erklärung"
+    },
+    "tidy": {
+      "lemma": "tidy",
+      "pos": "adjective",
+      "definition": "too neat and simple to be fully true",
+      "synonyms": [
+        "neat",
+        "pat",
+        "simplistic"
+      ],
+      "de": "zu glatt, ordentlich"
+    },
+    "sample": {
+      "lemma": "sample",
+      "pos": "noun",
+      "definition": "a small part or example taken for study",
+      "synonyms": [
+        "specimen",
+        "piece",
+        "swatch"
+      ],
+      "de": "die Probe"
+    },
+    "wartime": {
+      "lemma": "wartime",
+      "pos": "adjective",
+      "definition": "written or happening during a war",
+      "synonyms": [
+        "war",
+        "battle-time"
+      ],
+      "de": "Kriegs-"
+    },
+    "dispatches": {
+      "lemma": "dispatch",
+      "pos": "noun",
+      "definition": "a report sent by a journalist from a distant place",
+      "synonyms": [
+        "reports",
+        "bulletins",
+        "communiqués"
+      ],
+      "de": "die Depesche, der Bericht"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "opened": {
+      "lemma": "open",
+      "pos": "verb",
+      "definition": "to begin",
+      "synonyms": [
+        "began",
+        "started",
+        "led off"
+      ],
+      "de": "beginnen"
+    },
+    "chronological": {
+      "lemma": "chronological",
+      "pos": "adjective",
+      "definition": "in the order in which events happened",
+      "synonyms": [
+        "sequential",
+        "time-ordered",
+        "consecutive"
+      ],
+      "de": "chronologisch"
+    },
+    "narration": {
+      "lemma": "narration",
+      "pos": "noun",
+      "definition": "the telling of a story or events",
+      "synonyms": [
+        "storytelling",
+        "account",
+        "recounting"
+      ],
+      "de": "die Erzählung"
+    },
+    "summary": {
+      "lemma": "summary",
+      "pos": "noun",
+      "definition": "a short statement of the main points (\"summary lead\" = an opening sentence that sums up the story)",
+      "synonyms": [
+        "synopsis",
+        "digest",
+        "outline"
+      ],
+      "de": "die Zusammenfassung"
+    },
+    "lead": {
+      "lemma": "lead",
+      "pos": "noun",
+      "definition": "the opening sentence or paragraph of a news story",
+      "synonyms": [
+        "opening",
+        "intro",
+        "first paragraph"
+      ],
+      "de": "der Vorspann, der Einstieg"
+    },
+    "became": {
+      "lemma": "become",
+      "pos": "verb",
+      "definition": "to begin to be",
+      "synonyms": [
+        "grow",
+        "turn",
+        "come to be"
+      ],
+      "de": "werden"
+    },
+    "common": {
+      "lemma": "common",
+      "pos": "adjective",
+      "definition": "widely shared or used",
+      "synonyms": [
+        "widespread",
+        "usual",
+        "popular"
+      ],
+      "de": "verbreitet, üblich"
+    },
+    "locates": {
+      "lemma": "locate",
+      "pos": "verb",
+      "definition": "to say where something is or comes from",
+      "synonyms": [
+        "places",
+        "finds",
+        "situates"
+      ],
+      "de": "verorten"
+    },
+    "form": {
+      "lemma": "form",
+      "pos": "noun",
+      "definition": "a type or structure (here, the inverted-pyramid style)",
+      "synonyms": [
+        "structure",
+        "format",
+        "style"
+      ],
+      "de": "die Form"
+    },
+    "origin": {
+      "lemma": "origin",
+      "pos": "noun",
+      "definition": "the point where something begins",
+      "synonyms": [
+        "source",
+        "beginning",
+        "root"
+      ],
+      "de": "der Ursprung"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "at a time after the events",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "then"
+      ],
+      "de": "später"
+    },
+    "arrival": {
+      "lemma": "arrival",
+      "pos": "noun",
+      "definition": "the act of reaching a place",
+      "synonyms": [
+        "coming",
+        "appearance",
+        "landing"
+      ],
+      "de": "die Ankunft"
+    },
+    "rotary": {
+      "lemma": "rotary",
+      "pos": "adjective",
+      "definition": "working by turning around a center (\"rotary press\" = a fast printing press with rolling cylinders)",
+      "synonyms": [
+        "rotating",
+        "revolving",
+        "spinning"
+      ],
+      "de": "Rotations-"
+    },
+    "presses": {
+      "lemma": "press",
+      "pos": "noun",
+      "definition": "a machine for printing",
+      "synonyms": [
+        "printing presses",
+        "printers"
+      ],
+      "de": "die Druckmaschine, die Presse"
+    },
+    "multiple": {
+      "lemma": "multiple",
+      "pos": "adjective",
+      "definition": "more than one",
+      "synonyms": [
+        "several",
+        "many",
+        "numerous"
+      ],
+      "de": "mehrere, mehrfach"
+    },
+    "daily": {
+      "lemma": "daily",
+      "pos": "adjective",
+      "definition": "appearing every day",
+      "synonyms": [
+        "everyday",
+        "day-to-day",
+        "quotidian"
+      ],
+      "de": "täglich, Tages-"
+    },
+    "editions": {
+      "lemma": "edition",
+      "pos": "noun",
+      "definition": "all the copies of a newspaper printed at one time",
+      "synonyms": [
+        "issues",
+        "printings",
+        "runs"
+      ],
+      "de": "die Ausgabe"
+    },
+    "pushed": {
+      "lemma": "push",
+      "pos": "verb",
+      "definition": "to encourage or force someone to do something",
+      "synonyms": [
+        "pressed",
+        "drove",
+        "urged"
+      ],
+      "de": "drängen"
+    },
+    "editors": {
+      "lemma": "editor",
+      "pos": "noun",
+      "definition": "a person who prepares a newspaper and decides what goes in it",
+      "synonyms": [
+        "newspaper editors",
+        "copy editors"
+      ],
+      "de": "der Redakteur"
+    },
+    "favor": {
+      "lemma": "favor",
+      "pos": "verb",
+      "definition": "to prefer",
+      "synonyms": [
+        "prefer",
+        "choose",
+        "support"
+      ],
+      "de": "bevorzugen"
+    },
+    "stories": {
+      "lemma": "story",
+      "pos": "noun",
+      "definition": "a news report in a newspaper",
+      "synonyms": [
+        "articles",
+        "reports",
+        "pieces"
+      ],
+      "de": "der Artikel, der Bericht"
+    },
+    "bottom": {
+      "lemma": "bottom",
+      "pos": "noun",
+      "definition": "the lowest part or end",
+      "synonyms": [
+        "end",
+        "foot",
+        "base"
+      ],
+      "de": "das Ende, der untere Teil"
+    },
+    "losing": {
+      "lemma": "lose",
+      "pos": "verb",
+      "definition": "to stop having something",
+      "synonyms": [
+        "giving up",
+        "forfeiting",
+        "shedding"
+      ],
+      "de": "verlieren"
+    },
+    "point": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "the main meaning or purpose",
+      "synonyms": [
+        "meaning",
+        "gist",
+        "sense"
+      ],
+      "de": "der Sinn, die Aussage"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "nevertheless": {
+      "lemma": "nevertheless",
+      "pos": "adverb",
+      "definition": "in spite of that",
+      "synonyms": [
+        "nonetheless",
+        "even so",
+        "still"
+      ],
+      "de": "dennoch, trotzdem"
+    },
+    "moreover": {
+      "lemma": "moreover",
+      "pos": "adverb",
+      "definition": "in addition; used to add a further point",
+      "synonyms": [
+        "furthermore",
+        "besides",
+        "in addition"
+      ],
+      "de": "außerdem, zudem"
+    },
+    "accordingly": {
+      "lemma": "accordingly",
+      "pos": "adverb",
+      "definition": "as a result; in a way that fits what came before",
+      "synonyms": [
+        "consequently",
+        "therefore",
+        "so"
+      ],
+      "de": "dementsprechend"
+    },
+    "similarly": {
+      "lemma": "similarly",
+      "pos": "adverb",
+      "definition": "in a like way",
+      "synonyms": [
+        "likewise",
+        "in the same way",
+        "correspondingly"
+      ],
+      "de": "ähnlich, gleichermaßen"
+    }
+  }
+}

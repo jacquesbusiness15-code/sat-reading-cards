@@ -1,0 +1,698 @@
+{
+  "id": "q-four-day-week",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "Since 2019, dozens of firms have experimented with a four-day workweek at unchanged pay. Critics have suggested that the arrangement suits office-based knowledge work but offers little to employees in physically demanding jobs. Drawing on a trial that included firms in four sectors, sociologist Marisol Ugarte argues the opposite: the shorter week may help most precisely where it was expected to help least, on the factory floor."
+    }
+  ],
+  "chart": {
+    "kind": "bar",
+    "title": "Employees reporting frequent burnout before and after a four-day-week trial",
+    "yLabel": "Employees reporting burnout",
+    "unit": "%",
+    "categories": [
+      "Software",
+      "Finance",
+      "Retail",
+      "Manufacturing"
+    ],
+    "series": [
+      {
+        "name": "Before trial",
+        "values": [
+          50,
+          60,
+          56,
+          64
+        ]
+      },
+      {
+        "name": "After trial",
+        "values": [
+          30,
+          42,
+          36,
+          40
+        ]
+      }
+    ]
+  },
+  "question": "Which choice most effectively uses data from the graph to support Ugarte's argument?",
+  "choices": {
+    "A": "In manufacturing, the share of employees reporting burnout fell by 24 percentage points, a larger drop than in any of the other three sectors.",
+    "B": "Before the trial, manufacturing had the highest share of employees reporting burnout of the four sectors, 64 percent.",
+    "C": "After the trial, the share of manufacturing employees reporting burnout, 40 percent, was still higher than the share in software, 30 percent.",
+    "D": "Retail, another sector with physically demanding work, saw the share reporting burnout fall by 20 points, the same drop as in software."
+  },
+  "answer": "A",
+  "explanation": "Ugarte says the shorter week helps most on the factory floor. Help is the change from before to after: manufacturing fell 64 → 40 (24 points), more than software (20), finance (18) or retail (20). Only A compares those drops.",
+  "why": {
+    "B": "Level, not change. A high starting burnout rate shows the need was great, not that the trial helped most there.",
+    "C": "True but against the claim. A higher level after the trial does not show a larger benefit, and the comparison seems to favor office work.",
+    "D": "Half right. It shows a hands-on sector gained as much as software, which answers the critics, but not that the factory floor gained most."
+  },
+  "glossary": {
+    "dozens": {
+      "lemma": "dozen",
+      "pos": "noun",
+      "definition": "a group of twelve ('dozens' = many, several groups of twelve)",
+      "synonyms": [
+        "many",
+        "scores",
+        "numerous"
+      ],
+      "de": "das Dutzend"
+    },
+    "firms": {
+      "lemma": "firm",
+      "pos": "noun",
+      "definition": "a business or company",
+      "synonyms": [
+        "company",
+        "business",
+        "employer"
+      ],
+      "de": "die Firma, das Unternehmen"
+    },
+    "experimented": {
+      "lemma": "experiment",
+      "pos": "verb",
+      "definition": "to try something new to see how it works",
+      "synonyms": [
+        "tested",
+        "tried",
+        "trialed"
+      ],
+      "de": "experimentieren"
+    },
+    "four-day": {
+      "lemma": "four-day",
+      "pos": "adjective",
+      "definition": "lasting four days",
+      "synonyms": [
+        "shortened",
+        "compressed"
+      ],
+      "de": "Vier-Tage-"
+    },
+    "workweek": {
+      "lemma": "workweek",
+      "pos": "noun",
+      "definition": "the days of the week on which people work",
+      "synonyms": [
+        "working week",
+        "work schedule"
+      ],
+      "de": "die Arbeitswoche"
+    },
+    "unchanged": {
+      "lemma": "unchanged",
+      "pos": "adjective",
+      "definition": "not changed; the same as before",
+      "synonyms": [
+        "unaltered",
+        "the same",
+        "constant"
+      ],
+      "de": "unverändert"
+    },
+    "pay": {
+      "lemma": "pay",
+      "pos": "noun",
+      "definition": "money received for work",
+      "synonyms": [
+        "wages",
+        "salary",
+        "earnings"
+      ],
+      "de": "der Lohn"
+    },
+    "critics": {
+      "lemma": "critic",
+      "pos": "noun",
+      "definition": "a person who points out faults",
+      "synonyms": [
+        "skeptics",
+        "opponents",
+        "detractors"
+      ],
+      "de": "die Kritiker"
+    },
+    "suggested": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to put forward an idea",
+      "synonyms": [
+        "proposed",
+        "claimed",
+        "argued"
+      ],
+      "de": "behaupten, nahelegen"
+    },
+    "arrangement": {
+      "lemma": "arrangement",
+      "pos": "noun",
+      "definition": "a plan for how something is organized",
+      "synonyms": [
+        "setup",
+        "scheme",
+        "system"
+      ],
+      "de": "die Regelung"
+    },
+    "suits": {
+      "lemma": "suit",
+      "pos": "verb",
+      "definition": "to be right for",
+      "synonyms": [
+        "fits",
+        "matches",
+        "benefits"
+      ],
+      "de": "passen zu"
+    },
+    "office-based": {
+      "lemma": "office-based",
+      "pos": "adjective",
+      "definition": "done mainly in an office",
+      "synonyms": [
+        "desk-based",
+        "white-collar",
+        "clerical"
+      ],
+      "de": "Büro-"
+    },
+    "knowledge": {
+      "lemma": "knowledge",
+      "pos": "noun",
+      "definition": "information and understanding about a subject",
+      "synonyms": [
+        "understanding",
+        "expertise",
+        "know-how"
+      ],
+      "de": "das Wissen, die Kenntnisse"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "the activity done in a job",
+      "synonyms": [
+        "labor",
+        "employment",
+        "jobs"
+      ],
+      "de": "die Arbeit"
+    },
+    "offers": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to give or provide something",
+      "synonyms": [
+        "provide",
+        "give",
+        "present"
+      ],
+      "de": "anbieten, liefern"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "pronoun",
+      "definition": "not much",
+      "synonyms": [
+        "not much",
+        "hardly anything"
+      ],
+      "de": "wenig"
+    },
+    "employees": {
+      "lemma": "employee",
+      "pos": "noun",
+      "definition": "a person who works for a company for pay",
+      "synonyms": [
+        "worker",
+        "staff member",
+        "hire"
+      ],
+      "de": "der Mitarbeiter, die Angestellte"
+    },
+    "physically": {
+      "lemma": "physically",
+      "pos": "adverb",
+      "definition": "in a way that concerns the body",
+      "synonyms": [
+        "bodily",
+        "manually"
+      ],
+      "de": "körperlich"
+    },
+    "demanding": {
+      "lemma": "demanding",
+      "pos": "adjective",
+      "definition": "needing much skill or effort",
+      "synonyms": [
+        "difficult",
+        "challenging",
+        "exacting"
+      ],
+      "de": "anspruchsvoll"
+    },
+    "jobs": {
+      "lemma": "job",
+      "pos": "noun",
+      "definition": "a paid position of work",
+      "synonyms": [
+        "positions",
+        "occupations",
+        "posts"
+      ],
+      "de": "die Jobs, die Stellen"
+    },
+    "drawing": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "'draw on' = to use as a source",
+      "synonyms": [
+        "using",
+        "relying",
+        "basing"
+      ],
+      "de": "sich stützen auf"
+    },
+    "trial": {
+      "lemma": "trial",
+      "pos": "noun",
+      "definition": "a test of how well something works",
+      "synonyms": [
+        "test",
+        "experiment",
+        "study"
+      ],
+      "de": "der Versuch, die Studie"
+    },
+    "included": {
+      "lemma": "include",
+      "pos": "verb",
+      "definition": "to contain as a part",
+      "synonyms": [
+        "contained",
+        "featured",
+        "incorporated"
+      ],
+      "de": "enthalten, beinhalten"
+    },
+    "sectors": {
+      "lemma": "sector",
+      "pos": "noun",
+      "definition": "a part of the economy, such as retail",
+      "synonyms": [
+        "industries",
+        "fields",
+        "branches"
+      ],
+      "de": "die Branchen"
+    },
+    "sociologist": {
+      "lemma": "sociologist",
+      "pos": "noun",
+      "definition": "an expert who studies human society and social groups",
+      "synonyms": [
+        "social scientist",
+        "social researcher"
+      ],
+      "de": "der Soziologe, die Soziologin"
+    },
+    "marisol": {
+      "lemma": "Marisol",
+      "pos": "proper noun",
+      "definition": "first name of the sociologist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Soziologin"
+    },
+    "ugarte": {
+      "lemma": "Ugarte",
+      "pos": "proper noun",
+      "definition": "family name of the sociologist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Soziologin"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "opposite": {
+      "lemma": "opposite",
+      "pos": "noun",
+      "definition": "the completely different view",
+      "synonyms": [
+        "reverse",
+        "contrary",
+        "converse"
+      ],
+      "de": "das Gegenteil"
+    },
+    "shorter": {
+      "lemma": "short",
+      "pos": "adjective",
+      "definition": "lasting a small amount of time",
+      "synonyms": [
+        "brief",
+        "quick"
+      ],
+      "de": "kurz"
+    },
+    "week": {
+      "lemma": "week",
+      "pos": "noun",
+      "definition": "a period of seven days",
+      "synonyms": [
+        "seven days"
+      ],
+      "de": "die Woche"
+    },
+    "help": {
+      "lemma": "help",
+      "pos": "verb",
+      "definition": "to make something better or easier",
+      "synonyms": [
+        "benefit",
+        "aid",
+        "assist"
+      ],
+      "de": "helfen"
+    },
+    "precisely": {
+      "lemma": "precisely",
+      "pos": "adverb",
+      "definition": "exactly",
+      "synonyms": [
+        "exactly",
+        "just",
+        "specifically"
+      ],
+      "de": "genau"
+    },
+    "expected": {
+      "lemma": "expect",
+      "pos": "verb",
+      "definition": "to think something is likely",
+      "synonyms": [
+        "predicted",
+        "anticipated",
+        "assumed"
+      ],
+      "de": "erwarten"
+    },
+    "factory": {
+      "lemma": "factory",
+      "pos": "noun",
+      "definition": "a building where goods are made by machines",
+      "synonyms": [
+        "plant",
+        "works",
+        "mill"
+      ],
+      "de": "die Fabrik"
+    },
+    "floor": {
+      "lemma": "floor",
+      "pos": "noun",
+      "definition": "the main working area of a factory",
+      "synonyms": [
+        "shop floor",
+        "workroom"
+      ],
+      "de": "die Werkhalle, der Boden"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and numbers collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ],
+      "de": "die Daten"
+    },
+    "graph": {
+      "lemma": "graph",
+      "pos": "noun",
+      "definition": "a drawing that shows numbers as bars or lines",
+      "synonyms": [
+        "chart",
+        "diagram",
+        "plot"
+      ],
+      "de": "das Diagramm"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to give evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim and the reasons given for it",
+      "synonyms": [
+        "case",
+        "contention",
+        "reasoning"
+      ],
+      "de": "das Argument"
+    },
+    "manufacturing": {
+      "lemma": "manufacturing",
+      "pos": "noun",
+      "definition": "the making of goods in large numbers",
+      "synonyms": [
+        "production",
+        "industry",
+        "fabrication"
+      ],
+      "de": "die Herstellung, die Produktion"
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "noun",
+      "definition": "the part of a group, given as a percent",
+      "synonyms": [
+        "proportion",
+        "portion",
+        "fraction"
+      ],
+      "de": "der Anteil"
+    },
+    "reporting": {
+      "lemma": "report",
+      "pos": "verb",
+      "definition": "to say or describe, as in a survey",
+      "synonyms": [
+        "stating",
+        "describing",
+        "saying"
+      ],
+      "de": "angeben"
+    },
+    "burnout": {
+      "lemma": "burnout",
+      "pos": "noun",
+      "definition": "exhaustion caused by long-term stress at work",
+      "synonyms": [
+        "exhaustion",
+        "fatigue",
+        "stress"
+      ],
+      "de": "das Burnout"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become lower in amount",
+      "synonyms": [
+        "dropped",
+        "declined",
+        "decreased"
+      ],
+      "de": "fielen, sanken"
+    },
+    "percentage": {
+      "lemma": "percentage",
+      "pos": "noun",
+      "definition": "an amount expressed as parts of one hundred ('percentage points')",
+      "synonyms": [
+        "proportion",
+        "share",
+        "rate"
+      ],
+      "de": "der Prozentsatz (Prozentpunkte)"
+    },
+    "points": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "a unit on a scale (here, one percentage point)",
+      "synonyms": [
+        "units",
+        "steps"
+      ],
+      "de": "die Punkte"
+    },
+    "larger": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big (larger = bigger)",
+      "synonyms": [
+        "bigger",
+        "greater"
+      ],
+      "de": "groß (größer)"
+    },
+    "drop": {
+      "lemma": "drop",
+      "pos": "noun",
+      "definition": "a fall to a lower level",
+      "synonyms": [
+        "decrease",
+        "decline",
+        "fall"
+      ],
+      "de": "der Rückgang, das Absinken"
+    },
+    "highest": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "great in amount (highest = greatest)",
+      "synonyms": [
+        "greatest",
+        "largest",
+        "top"
+      ],
+      "de": "höchste"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "definition": "parts out of every hundred",
+      "synonyms": [
+        "per cent",
+        "percentage"
+      ],
+      "de": "das Prozent"
+    },
+    "higher": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater in amount or strength",
+      "synonyms": [
+        "greater",
+        "stronger",
+        "increased"
+      ],
+      "de": "höher"
+    },
+    "software": {
+      "lemma": "software",
+      "pos": "noun",
+      "definition": "computer programs; here, the industry that makes them",
+      "synonyms": [
+        "programs",
+        "tech",
+        "IT"
+      ],
+      "de": "die Software(branche)"
+    },
+    "retail": {
+      "lemma": "retail",
+      "pos": "noun",
+      "definition": "the business of selling goods to the public in shops",
+      "synonyms": [
+        "shops",
+        "stores",
+        "selling"
+      ],
+      "de": "der Einzelhandel"
+    },
+    "sector": {
+      "lemma": "sector",
+      "pos": "noun",
+      "definition": "a part of the economy, such as retail",
+      "synonyms": [
+        "industry",
+        "field",
+        "branch"
+      ],
+      "de": "die Branche"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "definition": "to experience; to be the place or time of",
+      "synonyms": [
+        "experienced",
+        "underwent",
+        "witnessed"
+      ],
+      "de": "erleben, verzeichnen"
+    },
+    "fall": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become lower in amount",
+      "synonyms": [
+        "drop",
+        "decline",
+        "decrease"
+      ],
+      "de": "sinken"
+    }
+  }
+}

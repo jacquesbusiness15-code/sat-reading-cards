@@ -1,0 +1,941 @@
+{
+  "id": "q-thasos-die-count",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "Ancient coins were struck by hand between two engraved metal dies, and each die wore out after striking many coins."
+    },
+    {
+      "kind": "note",
+      "text": "A die study sorts surviving coins by the die that struck them, in order to count how many dies a mint used; multiplying that number by an estimate of how many coins one die could strike gives a rough figure for the mint's total output."
+    },
+    {
+      "kind": "note",
+      "text": "Numismatist Claudia Renner identified 312 obverse dies (the dies for the front of the coin) among surviving silver coins of the Greek island of Thasos from the fifth century BCE."
+    },
+    {
+      "kind": "note",
+      "text": "Renner's count implies an output of roughly 3 million to 9 million coins (estimates of how many coins one die could strike run from about 10,000 to 30,000)."
+    },
+    {
+      "kind": "note",
+      "text": "Forty of the 312 dies are known from only a single surviving coin, which suggests that some dies left no surviving coins and that the true number of dies was higher."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to present Renner's estimate of the mint's output and explain why the estimate spans such a wide range. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Roughly 3 million to 9 million coins is the output Renner's count implies, though since 40 of her 312 dies survive on just one coin each, the true number of dies, and thus of coins, was likely higher.",
+    "B": "Because estimates of how many coins one die could strike run from about 10,000 to 30,000, output figures based on a count of dies, such as Renner's, can differ by a factor of three.",
+    "C": "Renner's 312 dies point to an output of roughly 3 million to 9 million coins, a spread that reflects uncertainty over how many coins one die could strike, anywhere from about 10,000 to 30,000.",
+    "D": "Counting 312 obverse dies, the dies for the front of the coin, Renner arrived at an output for fifth-century BCE Thasos of roughly 3 million to 9 million coins."
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "The goal has two parts: Renner's estimate and the reason it spans so wide a range. The reason sits in the parenthesis of the fourth note: estimates of how many coins one die could strike run from about 10,000 to 30,000, so multiplying 312 dies by them gives a low figure and a high figure three times apart. Choice C gives the estimate and traces the spread to that uncertainty.",
+  "why": {
+    "A": "The strongest trap. It gives the estimate and a real source of uncertainty, but the single-coin dies suggest the die count, and so the whole estimate, is too low; that would shift the range upward, not explain why it is three times as wide at the top as at the bottom.",
+    "B": "It gives the right reason for a wide range, but it never states Renner's estimate, so only half of the goal is met.",
+    "D": "It gives the estimate and explains the term \"obverse,\" but it offers no reason why the estimate spans such a wide range."
+  },
+  "glossary": {
+    "ancient": {
+      "lemma": "ancient",
+      "pos": "adjective",
+      "definition": "belonging to the very distant past",
+      "synonyms": [
+        "antique",
+        "early",
+        "archaic"
+      ],
+      "de": "antik, alt"
+    },
+    "coins": {
+      "lemma": "coin",
+      "pos": "noun",
+      "definition": "a small flat piece of metal used as money",
+      "synonyms": [
+        "piece",
+        "specimen",
+        "token"
+      ],
+      "de": "die Münze"
+    },
+    "struck": {
+      "lemma": "strike",
+      "pos": "verb",
+      "definition": "to make a coin by stamping metal",
+      "synonyms": [
+        "mint",
+        "stamp",
+        "coin"
+      ],
+      "de": "prägen"
+    },
+    "hand": {
+      "lemma": "hand",
+      "pos": "noun",
+      "definition": "the part of the arm used for holding (\"by hand\" = by a person, not a machine)",
+      "synonyms": [
+        "manually",
+        "palm"
+      ],
+      "de": "die Hand (\"von Hand\")"
+    },
+    "engraved": {
+      "lemma": "engrave",
+      "pos": "verb",
+      "definition": "to cut a design into a hard surface",
+      "synonyms": [
+        "carved",
+        "incised",
+        "etched"
+      ],
+      "de": "gravieren"
+    },
+    "metal": {
+      "lemma": "metal",
+      "pos": "noun",
+      "definition": "a hard, shiny substance such as iron, copper or mercury that conducts electricity",
+      "synonyms": [
+        "metallic element",
+        "metallic substance"
+      ],
+      "de": "das Metall"
+    },
+    "dies": {
+      "lemma": "die",
+      "pos": "noun",
+      "definition": "a metal block with a design cut into it, used to stamp coins",
+      "synonyms": [
+        "stamps",
+        "molds",
+        "punches"
+      ],
+      "de": "der Prägestempel"
+    },
+    "die": {
+      "lemma": "die",
+      "pos": "noun",
+      "definition": "a metal block with a design cut into it, used to stamp coins",
+      "synonyms": [
+        "stamp",
+        "mold",
+        "punch"
+      ],
+      "de": "der Prägestempel"
+    },
+    "wore": {
+      "lemma": "wear",
+      "pos": "verb",
+      "definition": "to become damaged by use (\"wear out\")",
+      "synonyms": [
+        "eroded",
+        "degraded",
+        "weakened"
+      ],
+      "de": "sich abnutzen"
+    },
+    "striking": {
+      "lemma": "strike",
+      "pos": "verb",
+      "definition": "to make a coin by stamping metal",
+      "synonyms": [
+        "stamping",
+        "minting",
+        "coining"
+      ],
+      "de": "prägen"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a detailed piece of research on a subject",
+      "synonyms": [
+        "analysis",
+        "survey",
+        "investigation"
+      ],
+      "de": "die Studie, die Untersuchung"
+    },
+    "sorts": {
+      "lemma": "sort",
+      "pos": "verb",
+      "definition": "to arrange into groups",
+      "synonyms": [
+        "groups",
+        "classifies",
+        "arranges"
+      ],
+      "de": "sortieren"
+    },
+    "surviving": {
+      "lemma": "surviving",
+      "pos": "adjective",
+      "definition": "still existing today",
+      "synonyms": [
+        "remaining",
+        "extant",
+        "existing"
+      ],
+      "de": "erhalten, überliefert"
+    },
+    "order": {
+      "lemma": "order",
+      "pos": "noun",
+      "definition": "in order to = for the purpose of",
+      "synonyms": [
+        "purpose",
+        "aim"
+      ],
+      "de": "die Ordnung (in order to = um zu)"
+    },
+    "count": {
+      "lemma": "count",
+      "pos": "noun",
+      "definition": "the total number reached by counting",
+      "synonyms": [
+        "tally",
+        "total",
+        "number"
+      ],
+      "de": "die Zählung, die Anzahl"
+    },
+    "mint": {
+      "lemma": "mint",
+      "pos": "noun",
+      "definition": "a place where coins are made",
+      "synonyms": [
+        "coin factory",
+        "moneyer's workshop"
+      ],
+      "de": "die Münzstätte"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employed",
+        "utilized",
+        "applied"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "multiplying": {
+      "lemma": "multiply",
+      "pos": "verb",
+      "definition": "to find the product of two numbers",
+      "synonyms": [
+        "times",
+        "scaling",
+        "computing"
+      ],
+      "de": "multiplizieren"
+    },
+    "number": {
+      "lemma": "number",
+      "pos": "noun",
+      "definition": "an amount or total counted",
+      "synonyms": [
+        "count",
+        "quantity",
+        "total"
+      ],
+      "de": "die Anzahl, die Zahl"
+    },
+    "estimate": {
+      "lemma": "estimate",
+      "pos": "verb",
+      "definition": "to calculate roughly the size or amount of something",
+      "synonyms": [
+        "gauge",
+        "approximate",
+        "assess"
+      ],
+      "de": "schätzen"
+    },
+    "strike": {
+      "lemma": "strike",
+      "pos": "verb",
+      "definition": "to make a coin by stamping metal",
+      "synonyms": [
+        "mint",
+        "stamp",
+        "coin"
+      ],
+      "de": "prägen"
+    },
+    "gives": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to produce or yield a result",
+      "synonyms": [
+        "yields",
+        "produces",
+        "provides"
+      ],
+      "de": "ergeben"
+    },
+    "rough": {
+      "lemma": "rough",
+      "pos": "adjective",
+      "definition": "approximate; not exact",
+      "synonyms": [
+        "approximate",
+        "loose",
+        "ballpark"
+      ],
+      "de": "grob, ungefähr"
+    },
+    "figure": {
+      "lemma": "figure",
+      "pos": "noun",
+      "definition": "a number",
+      "synonyms": [
+        "number",
+        "value",
+        "amount"
+      ],
+      "de": "die Zahl"
+    },
+    "total": {
+      "lemma": "total",
+      "pos": "adjective",
+      "definition": "complete; counting everything",
+      "synonyms": [
+        "overall",
+        "entire",
+        "whole"
+      ],
+      "de": "gesamt, Gesamt-"
+    },
+    "output": {
+      "lemma": "output",
+      "pos": "noun",
+      "definition": "the amount of goods produced",
+      "synonyms": [
+        "production",
+        "products",
+        "yield"
+      ],
+      "de": "die Produktion, der Ausstoß"
+    },
+    "numismatist": {
+      "lemma": "numismatist",
+      "pos": "noun",
+      "definition": "an expert who studies coins and money",
+      "synonyms": [
+        "coin expert",
+        "coin scholar",
+        "coin specialist"
+      ],
+      "de": "der Numismatiker, die Numismatikerin"
+    },
+    "claudia": {
+      "lemma": "Claudia",
+      "pos": "proper noun",
+      "definition": "first name of Claudia Renner, an invented numismatist in the notes",
+      "synonyms": [],
+      "de": "Claudia"
+    },
+    "renner": {
+      "lemma": "Renner",
+      "pos": "proper noun",
+      "definition": "family name of Claudia Renner, an invented numismatist in the notes",
+      "synonyms": [],
+      "de": "Renner"
+    },
+    "identified": {
+      "lemma": "identify",
+      "pos": "verb",
+      "definition": "to recognize and name something",
+      "synonyms": [
+        "recognized",
+        "picked out",
+        "distinguished"
+      ],
+      "de": "identifizieren"
+    },
+    "obverse": {
+      "lemma": "obverse",
+      "pos": "adjective",
+      "definition": "for the front side of a coin",
+      "synonyms": [
+        "front",
+        "face",
+        "head"
+      ],
+      "de": "Vorderseiten- (Avers)"
+    },
+    "front": {
+      "lemma": "front",
+      "pos": "noun",
+      "definition": "the side of a coin that faces forward, usually with a head",
+      "synonyms": [
+        "face",
+        "obverse",
+        "head side"
+      ],
+      "de": "die Vorderseite"
+    },
+    "coin": {
+      "lemma": "coin",
+      "pos": "noun",
+      "definition": "a small flat piece of metal used as money",
+      "synonyms": [
+        "piece",
+        "token",
+        "specie"
+      ],
+      "de": "die Münze"
+    },
+    "silver": {
+      "lemma": "silver",
+      "pos": "noun",
+      "definition": "a valuable shiny gray-white metal",
+      "synonyms": [
+        "precious metal",
+        "sterling"
+      ],
+      "de": "das Silber"
+    },
+    "greek": {
+      "lemma": "Greek",
+      "pos": "adjective",
+      "definition": "from or of Greece",
+      "synonyms": [
+        "Hellenic",
+        "of Greece"
+      ],
+      "de": "griechisch"
+    },
+    "island": {
+      "lemma": "island",
+      "pos": "noun",
+      "definition": "a piece of land surrounded by water",
+      "synonyms": [
+        "isle",
+        "islet"
+      ],
+      "de": "die Insel"
+    },
+    "thasos": {
+      "lemma": "Thasos",
+      "pos": "proper noun",
+      "definition": "a Greek island in the northern Aegean Sea",
+      "synonyms": [],
+      "de": "Thasos"
+    },
+    "fifth": {
+      "lemma": "fifth",
+      "pos": "adjective",
+      "definition": "coming after four others in order (the fifth century = the 400s)",
+      "synonyms": [
+        "5th"
+      ],
+      "de": "fünfte"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "age",
+        "era"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "bce": {
+      "lemma": "BCE",
+      "pos": "abbreviation",
+      "definition": "before the Common Era; used for years before year 1",
+      "synonyms": [
+        "BC",
+        "before Christ"
+      ],
+      "de": "v. u. Z. (vor unserer Zeitrechnung)"
+    },
+    "implies": {
+      "lemma": "imply",
+      "pos": "verb",
+      "definition": "to suggest something without stating it directly",
+      "synonyms": [
+        "suggest",
+        "indicate",
+        "point to"
+      ],
+      "de": "implizieren, nahelegen"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "approximately",
+      "synonyms": [
+        "about",
+        "approximately",
+        "around"
+      ],
+      "de": "ungefähr, etwa"
+    },
+    "million": {
+      "lemma": "million",
+      "pos": "number",
+      "definition": "the number 1,000,000",
+      "synonyms": [
+        "thousand thousand",
+        "1,000,000"
+      ],
+      "de": "die Million"
+    },
+    "estimates": {
+      "lemma": "estimate",
+      "pos": "noun",
+      "definition": "a careful guess about an amount",
+      "synonyms": [
+        "calculations",
+        "approximations",
+        "assessments"
+      ],
+      "de": "die Schätzung"
+    },
+    "run": {
+      "lemma": "run",
+      "pos": "verb",
+      "definition": "(of a road) to lead or extend in a certain direction",
+      "synonyms": [
+        "lead",
+        "go",
+        "extend"
+      ],
+      "de": "verlaufen, führen"
+    },
+    "forty": {
+      "lemma": "forty",
+      "pos": "number",
+      "definition": "the number 40",
+      "synonyms": [
+        "40",
+        "two score"
+      ],
+      "de": "vierzig"
+    },
+    "known": {
+      "lemma": "known",
+      "pos": "adjective",
+      "definition": "recognized or familiar",
+      "synonyms": [
+        "recognized",
+        "established",
+        "familiar"
+      ],
+      "de": "bekannt"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "definition": "only one",
+      "synonyms": [
+        "one",
+        "sole",
+        "lone",
+        "individual"
+      ],
+      "de": "einzig, einzeln"
+    },
+    "suggests": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to indicate that something is probably true",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to leave behind; to produce as a remaining trace",
+      "synonyms": [
+        "left behind",
+        "produced",
+        "bequeathed"
+      ],
+      "de": "hinterlassen"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "definition": "in accordance with fact; correct",
+      "synonyms": [
+        "accurate",
+        "correct",
+        "factual"
+      ],
+      "de": "wahr, zutreffend"
+    },
+    "higher": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater in amount or strength",
+      "synonyms": [
+        "greater",
+        "stronger",
+        "increased"
+      ],
+      "de": "höher"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (\"take notes\")",
+      "synonyms": [
+        "written",
+        "jotted",
+        "made"
+      ],
+      "de": "(Notizen) machen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short written record of facts, made while studying",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "present": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to introduce or show something to others",
+      "synonyms": [
+        "introduce",
+        "show",
+        "describe"
+      ],
+      "de": "vorstellen, präsentieren"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give the reason for something",
+      "synonyms": [
+        "account for",
+        "clarify",
+        "make clear"
+      ],
+      "de": "erklären"
+    },
+    "spans": {
+      "lemma": "span",
+      "pos": "verb",
+      "definition": "to stretch across from one side to the other",
+      "synonyms": [
+        "crosses",
+        "bridges",
+        "stretches over"
+      ],
+      "de": "überspannt"
+    },
+    "wide": {
+      "lemma": "wide",
+      "pos": "adjective",
+      "definition": "covering a large distance between its limits",
+      "synonyms": [
+        "broad",
+        "large",
+        "extensive"
+      ],
+      "de": "weit, breit"
+    },
+    "range": {
+      "lemma": "range",
+      "pos": "noun / verb",
+      "definition": "the span between the lowest and highest values; to extend between them (\"range from\")",
+      "synonyms": [
+        "span",
+        "spread",
+        "extend"
+      ],
+      "de": "die Spanne; reichen von"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "survive": {
+      "lemma": "survive",
+      "pos": "verb",
+      "definition": "to continue to exist",
+      "synonyms": [
+        "remain",
+        "last",
+        "endure"
+      ],
+      "de": "erhalten bleiben"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "figures": {
+      "lemma": "figure",
+      "pos": "noun",
+      "definition": "a number",
+      "synonyms": [
+        "numbers",
+        "totals",
+        "amounts"
+      ],
+      "de": "die Zahl"
+    },
+    "based": {
+      "lemma": "base",
+      "pos": "verb",
+      "definition": "used in \"based on\": using something as the reason or starting point",
+      "synonyms": [
+        "founded",
+        "grounded",
+        "relying"
+      ],
+      "de": "basierend (auf), ausgehend (von)"
+    },
+    "differ": {
+      "lemma": "differ",
+      "pos": "verb",
+      "definition": "to be not the same",
+      "synonyms": [
+        "vary",
+        "diverge",
+        "contrast"
+      ],
+      "de": "sich unterscheiden"
+    },
+    "factor": {
+      "lemma": "factor",
+      "pos": "noun",
+      "definition": "the number by which one amount is multiplied to give another (\"a factor of three\")",
+      "synonyms": [
+        "multiple",
+        "ratio",
+        "times"
+      ],
+      "de": "der Faktor"
+    },
+    "point": {
+      "lemma": "point",
+      "pos": "verb",
+      "definition": "to indicate (\"point to\")",
+      "synonyms": [
+        "indicate",
+        "suggest",
+        "signal"
+      ],
+      "de": "hindeuten"
+    },
+    "spread": {
+      "lemma": "spread",
+      "pos": "noun",
+      "definition": "the distance between the lowest and highest values",
+      "synonyms": [
+        "range",
+        "span",
+        "gap"
+      ],
+      "de": "die Spanne"
+    },
+    "reflects": {
+      "lemma": "reflect",
+      "pos": "verb",
+      "definition": "to be a result or sign of something",
+      "synonyms": [
+        "indicate",
+        "show",
+        "express"
+      ],
+      "de": "widerspiegeln"
+    },
+    "uncertainty": {
+      "lemma": "uncertainty",
+      "pos": "noun",
+      "definition": "the state of not being known for sure",
+      "synonyms": [
+        "doubt",
+        "unpredictability",
+        "vagueness"
+      ],
+      "de": "die Unsicherheit"
+    },
+    "anywhere": {
+      "lemma": "anywhere",
+      "pos": "adverb",
+      "definition": "in any place at all",
+      "synonyms": [
+        "in any place",
+        "at all"
+      ],
+      "de": "irgendwo"
+    },
+    "counting": {
+      "lemma": "count",
+      "pos": "verb",
+      "definition": "to find the total number of something",
+      "synonyms": [
+        "tally",
+        "number",
+        "add up"
+      ],
+      "de": "zählen"
+    },
+    "arrived": {
+      "lemma": "arrive",
+      "pos": "verb",
+      "definition": "to reach a result (\"arrive at\")",
+      "synonyms": [
+        "reached",
+        "came to",
+        "obtained"
+      ],
+      "de": "gelangen zu"
+    },
+    "fifth-century": {
+      "lemma": "fifth-century",
+      "pos": "adjective",
+      "definition": "from the fifth century (the 400s)",
+      "synonyms": [
+        "5th-century"
+      ],
+      "de": "aus dem fünften Jahrhundert"
+    }
+  }
+}

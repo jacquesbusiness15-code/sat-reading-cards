@@ -1,0 +1,751 @@
+{
+  "id": "q-zirconia-crack-tips",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "Most ceramics are hard but brittle: once a crack starts, it tends to run straight through. Zirconia ceramics are an exception, because the stress at a crack's tip converts nearby grains into a bulkier crystal form, and the swelling grains press the crack's faces together. Testing zirconia samples alongside ordinary alumina, materials scientist Tomasz Kowalczyk found that both developed surface flaws at similar rates under load, but in zirconia the cracks stopped advancing within a fraction of a millimeter. When he later heated the zirconia samples, the grains reverted to their original form and the cracks, never bonded shut, gaped open again. His results indicate that the transformation works chiefly to ______ cracks."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "forestall",
+    "B": "arrest",
+    "C": "mend",
+    "D": "conceal"
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "Each part of Kowalczyk's results removes one choice. Zirconia and alumina \"developed surface flaws at similar rates,\" so the transformation does not keep cracks from forming. The heating test shows the cracks were \"never bonded shut,\" so they were not repaired. What zirconia did differently is that its cracks \"stopped advancing within a fraction of a millimeter.\" To arrest a crack, in this sense, is to stop or check its progress, which is what the swelling grains do while leaving the crack itself in place.",
+  "why": {
+    "A": "To forestall is to prevent something before it happens. But zirconia developed flaws \"at similar rates\" to ordinary alumina, so cracks still formed; the transformation acted only after they had started.",
+    "C": "The strongest trap: the swelling grains \"press the crack's faces together,\" which sounds like closing a wound. But the heating test shows the faces were \"never bonded shut\" and gaped open again once the grains reverted, so the cracks were held, not repaired.",
+    "D": "Pressing a crack's faces together might make it harder to see, but the text never says anything about whether the cracks could be detected; its findings concern whether cracks form, spread and heal."
+  },
+  "glossary": {
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate in meaning",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "präzise, genau"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language that has a meaning",
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words that express one idea",
+      "synonyms": [
+        "expression",
+        "wording",
+        "term"
+      ],
+      "de": "die Wendung, der Ausdruck"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "ceramics": {
+      "lemma": "ceramic",
+      "pos": "noun",
+      "definition": "hard materials made by heating clay or minerals, such as porcelain",
+      "synonyms": [
+        "porcelain",
+        "pottery",
+        "earthenware"
+      ],
+      "de": "die Keramik"
+    },
+    "hard": {
+      "lemma": "hard",
+      "pos": "adjective",
+      "definition": "firm and difficult to scratch or dent",
+      "synonyms": [
+        "firm",
+        "rigid",
+        "solid"
+      ],
+      "de": "hart"
+    },
+    "brittle": {
+      "lemma": "brittle",
+      "pos": "adjective",
+      "definition": "hard but easily broken or cracked",
+      "synonyms": [
+        "fragile",
+        "breakable",
+        "crumbly"
+      ],
+      "de": "spröde"
+    },
+    "crack": {
+      "lemma": "crack",
+      "pos": "noun",
+      "definition": "a thin line where something has split without coming apart",
+      "synonyms": [
+        "fracture",
+        "fissure",
+        "split"
+      ],
+      "de": "der Riss"
+    },
+    "starts": {
+      "lemma": "start",
+      "pos": "verb",
+      "definition": "begins",
+      "synonyms": [
+        "begins",
+        "forms",
+        "appears"
+      ],
+      "de": "beginnen, entstehen"
+    },
+    "tends": {
+      "lemma": "tend",
+      "pos": "verb",
+      "definition": "usually does something",
+      "synonyms": [
+        "inclines",
+        "is apt",
+        "is likely"
+      ],
+      "de": "neigen, dazu neigen"
+    },
+    "run": {
+      "lemma": "run",
+      "pos": "verb",
+      "definition": "(of a crack) to spread quickly",
+      "synonyms": [
+        "spread",
+        "travel",
+        "extend"
+      ],
+      "de": "laufen, sich ausbreiten"
+    },
+    "straight": {
+      "lemma": "straight",
+      "pos": "adverb",
+      "definition": "directly, without stopping",
+      "synonyms": [
+        "directly",
+        "right",
+        "clean"
+      ],
+      "de": "geradewegs"
+    },
+    "zirconia": {
+      "lemma": "zirconia",
+      "pos": "noun",
+      "definition": "zirconium dioxide, a white ceramic material",
+      "synonyms": [
+        "zirconium dioxide",
+        "zirconium oxide",
+        "ceramic"
+      ],
+      "de": "das Zirkonoxid"
+    },
+    "exception": {
+      "lemma": "exception",
+      "pos": "noun",
+      "definition": "a case that does not follow the general rule",
+      "synonyms": [
+        "exclusion",
+        "anomaly",
+        "special case"
+      ],
+      "de": "die Ausnahme"
+    },
+    "stress": {
+      "lemma": "stress",
+      "pos": "noun",
+      "definition": "(in materials) force acting on a body that tends to deform it",
+      "synonyms": [
+        "strain",
+        "tension",
+        "load"
+      ],
+      "de": "die Spannung"
+    },
+    "tip": {
+      "lemma": "tip",
+      "pos": "noun",
+      "definition": "the pointed end of something",
+      "synonyms": [
+        "end",
+        "point",
+        "front"
+      ],
+      "de": "die Spitze"
+    },
+    "converts": {
+      "lemma": "convert",
+      "pos": "verb",
+      "definition": "changes into a different form",
+      "synonyms": [
+        "changes",
+        "transforms",
+        "turns"
+      ],
+      "de": "umwandeln"
+    },
+    "nearby": {
+      "lemma": "nearby",
+      "pos": "adjective",
+      "definition": "close by",
+      "synonyms": [
+        "adjacent",
+        "neighboring",
+        "close"
+      ],
+      "de": "nahe gelegen, benachbart"
+    },
+    "grains": {
+      "lemma": "grain",
+      "pos": "noun",
+      "definition": "the tiny crystals that make up a solid material",
+      "synonyms": [
+        "crystals",
+        "particles",
+        "granules"
+      ],
+      "de": "das Korn, das Kristallkorn"
+    },
+    "bulkier": {
+      "lemma": "bulky",
+      "pos": "adjective",
+      "definition": "(bulkier) taking up more space",
+      "synonyms": [
+        "larger",
+        "more voluminous",
+        "bigger"
+      ],
+      "de": "sperriger, voluminöser"
+    },
+    "crystal": {
+      "lemma": "crystal",
+      "pos": "noun",
+      "definition": "a solid whose atoms are arranged in a regular repeating pattern",
+      "synonyms": [
+        "lattice",
+        "crystalline form"
+      ],
+      "de": "der Kristall"
+    },
+    "form": {
+      "lemma": "form",
+      "pos": "noun",
+      "definition": "a type or structure of something",
+      "synonyms": [
+        "structure",
+        "shape",
+        "arrangement"
+      ],
+      "de": "die Form"
+    },
+    "swelling": {
+      "lemma": "swelling",
+      "pos": "adjective",
+      "definition": "growing larger",
+      "synonyms": [
+        "expanding",
+        "enlarging",
+        "growing"
+      ],
+      "de": "anschwellend, sich ausdehnend"
+    },
+    "press": {
+      "lemma": "press",
+      "pos": "verb",
+      "definition": "to push firmly against something",
+      "synonyms": [
+        "push",
+        "squeeze",
+        "force"
+      ],
+      "de": "drücken"
+    },
+    "faces": {
+      "lemma": "face",
+      "pos": "noun",
+      "definition": "the surfaces on either side of a crack",
+      "synonyms": [
+        "surfaces",
+        "sides",
+        "walls"
+      ],
+      "de": "die Fläche"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "definition": "into contact with each other",
+      "synonyms": [
+        "jointly",
+        "closer"
+      ],
+      "de": "zusammen"
+    },
+    "testing": {
+      "lemma": "test",
+      "pos": "verb",
+      "definition": "trying out to see how something behaves",
+      "synonyms": [
+        "trying",
+        "examining",
+        "checking"
+      ],
+      "de": "testen, prüfen"
+    },
+    "samples": {
+      "lemma": "sample",
+      "pos": "noun",
+      "definition": "small pieces taken to be tested",
+      "synonyms": [
+        "specimens",
+        "pieces",
+        "examples"
+      ],
+      "de": "die Probe"
+    },
+    "alongside": {
+      "lemma": "alongside",
+      "pos": "preposition",
+      "definition": "together with; next to",
+      "synonyms": [
+        "beside",
+        "next to",
+        "together with"
+      ],
+      "de": "neben"
+    },
+    "ordinary": {
+      "lemma": "ordinary",
+      "pos": "adjective",
+      "definition": "normal; usual",
+      "synonyms": [
+        "common",
+        "regular",
+        "standard"
+      ],
+      "de": "gewöhnlich"
+    },
+    "alumina": {
+      "lemma": "alumina",
+      "pos": "noun",
+      "definition": "aluminum oxide, a common ceramic material",
+      "synonyms": [
+        "aluminum oxide",
+        "corundum",
+        "ceramic"
+      ],
+      "de": "das Aluminiumoxid"
+    },
+    "materials": {
+      "lemma": "material",
+      "pos": "noun",
+      "definition": "substances from which things are made; \"materials scientist\" = expert on them",
+      "synonyms": [
+        "substances",
+        "matter"
+      ],
+      "de": "die Werkstoffe"
+    },
+    "scientist": {
+      "lemma": "scientist",
+      "pos": "noun",
+      "definition": "a person who studies science",
+      "synonyms": [
+        "researcher",
+        "investigator",
+        "expert"
+      ],
+      "de": "der Wissenschaftler"
+    },
+    "tomasz": {
+      "lemma": "Tomasz",
+      "pos": "proper noun",
+      "definition": "first name of Tomasz Kowalczyk, an imaginary scientist",
+      "synonyms": [],
+      "de": "Tomasz (Vorname)"
+    },
+    "kowalczyk": {
+      "lemma": "Kowalczyk",
+      "pos": "proper noun",
+      "definition": "surname of Tomasz Kowalczyk, an imaginary scientist",
+      "synonyms": [],
+      "de": "Kowalczyk (Nachname)"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "discovered by study",
+      "synonyms": [
+        "discovered",
+        "learned",
+        "determined"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "developed": {
+      "lemma": "develop",
+      "pos": "verb",
+      "definition": "came to have",
+      "synonyms": [
+        "formed",
+        "acquired",
+        "grew"
+      ],
+      "de": "entwickeln, bekommen"
+    },
+    "surface": {
+      "lemma": "surface",
+      "pos": "noun",
+      "definition": "the outside layer of something",
+      "synonyms": [
+        "exterior",
+        "outside",
+        "top"
+      ],
+      "de": "die Oberfläche"
+    },
+    "flaws": {
+      "lemma": "flaw",
+      "pos": "noun",
+      "definition": "small faults or defects",
+      "synonyms": [
+        "defects",
+        "faults",
+        "imperfections"
+      ],
+      "de": "der Fehler, der Defekt"
+    },
+    "similar": {
+      "lemma": "similar",
+      "pos": "adjective",
+      "definition": "almost the same",
+      "synonyms": [
+        "alike",
+        "comparable",
+        "close"
+      ],
+      "de": "ähnlich"
+    },
+    "rates": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "how often something happens in a given time",
+      "synonyms": [
+        "frequencies",
+        "speeds",
+        "levels"
+      ],
+      "de": "die Rate"
+    },
+    "load": {
+      "lemma": "load",
+      "pos": "noun",
+      "definition": "the weight or force that something bears",
+      "synonyms": [
+        "weight",
+        "strain",
+        "burden"
+      ],
+      "de": "die Last, die Belastung"
+    },
+    "cracks": {
+      "lemma": "crack",
+      "pos": "noun",
+      "definition": "thin lines where something has split",
+      "synonyms": [
+        "fractures",
+        "fissures",
+        "splits"
+      ],
+      "de": "der Riss"
+    },
+    "stopped": {
+      "lemma": "stop",
+      "pos": "verb",
+      "definition": "ceased",
+      "synonyms": [
+        "ceased",
+        "halted",
+        "quit"
+      ],
+      "de": "aufhören, anhalten"
+    },
+    "advancing": {
+      "lemma": "advance",
+      "pos": "verb",
+      "definition": "moving forward",
+      "synonyms": [
+        "progressing",
+        "spreading",
+        "moving on"
+      ],
+      "de": "voranschreiten"
+    },
+    "fraction": {
+      "lemma": "fraction",
+      "pos": "noun",
+      "definition": "a small part of something",
+      "synonyms": [
+        "part",
+        "portion",
+        "bit"
+      ],
+      "de": "der Bruchteil"
+    },
+    "millimeter": {
+      "lemma": "millimeter",
+      "pos": "noun",
+      "definition": "one thousandth of a meter",
+      "synonyms": [
+        "mm",
+        "thousandth of a meter"
+      ],
+      "de": "der Millimeter"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "afterward",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "then"
+      ],
+      "de": "später"
+    },
+    "heated": {
+      "lemma": "heat",
+      "pos": "verb",
+      "definition": "made hot",
+      "synonyms": [
+        "warmed",
+        "baked",
+        "fired"
+      ],
+      "de": "erhitzen"
+    },
+    "reverted": {
+      "lemma": "revert",
+      "pos": "verb",
+      "definition": "went back to an earlier state",
+      "synonyms": [
+        "returned",
+        "went back",
+        "regressed"
+      ],
+      "de": "zurückkehren"
+    },
+    "original": {
+      "lemma": "original",
+      "pos": "adjective",
+      "definition": "existing first; earlier",
+      "synonyms": [
+        "first",
+        "initial",
+        "earlier"
+      ],
+      "de": "ursprünglich"
+    },
+    "bonded": {
+      "lemma": "bond",
+      "pos": "verb",
+      "definition": "joined firmly together",
+      "synonyms": [
+        "joined",
+        "fused",
+        "stuck"
+      ],
+      "de": "verbinden, verkleben"
+    },
+    "shut": {
+      "lemma": "shut",
+      "pos": "adjective",
+      "definition": "closed",
+      "synonyms": [
+        "closed",
+        "sealed",
+        "fastened"
+      ],
+      "de": "geschlossen"
+    },
+    "gaped": {
+      "lemma": "gape",
+      "pos": "verb",
+      "definition": "opened wide",
+      "synonyms": [
+        "yawned",
+        "split",
+        "opened"
+      ],
+      "de": "klaffen"
+    },
+    "open": {
+      "lemma": "open",
+      "pos": "adjective",
+      "definition": "not closed",
+      "synonyms": [
+        "apart",
+        "agape",
+        "ajar"
+      ],
+      "de": "offen"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "what a study finds",
+      "synonyms": [
+        "findings",
+        "outcomes",
+        "data"
+      ],
+      "de": "das Ergebnis"
+    },
+    "indicate": {
+      "lemma": "indicate",
+      "pos": "verb",
+      "definition": "point to; suggest",
+      "synonyms": [
+        "show",
+        "suggest",
+        "signal"
+      ],
+      "de": "darauf hindeuten"
+    },
+    "transformation": {
+      "lemma": "transformation",
+      "pos": "noun",
+      "definition": "a complete change in form",
+      "synonyms": [
+        "change",
+        "conversion",
+        "shift"
+      ],
+      "de": "die Umwandlung"
+    },
+    "works": {
+      "lemma": "work",
+      "pos": "verb",
+      "definition": "functions; acts",
+      "synonyms": [
+        "functions",
+        "operates",
+        "acts"
+      ],
+      "de": "wirken, funktionieren"
+    },
+    "chiefly": {
+      "lemma": "chiefly",
+      "pos": "adverb",
+      "definition": "mainly",
+      "synonyms": [
+        "mainly",
+        "mostly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "forestall": {
+      "lemma": "forestall",
+      "pos": "verb",
+      "definition": "to prevent something by acting before it happens",
+      "synonyms": [
+        "prevent",
+        "preempt",
+        "head off"
+      ],
+      "de": "verhindern, zuvorkommen"
+    },
+    "arrest": {
+      "lemma": "arrest",
+      "pos": "verb",
+      "definition": "to stop the progress of something",
+      "synonyms": [
+        "halt",
+        "check",
+        "stop"
+      ],
+      "de": "aufhalten, stoppen"
+    },
+    "mend": {
+      "lemma": "mend",
+      "pos": "verb",
+      "definition": "to repair",
+      "synonyms": [
+        "repair",
+        "fix",
+        "heal"
+      ],
+      "de": "reparieren, flicken"
+    },
+    "conceal": {
+      "lemma": "conceal",
+      "pos": "verb",
+      "definition": "to hide",
+      "synonyms": [
+        "hide",
+        "mask",
+        "cover"
+      ],
+      "de": "verbergen"
+    }
+  }
+}

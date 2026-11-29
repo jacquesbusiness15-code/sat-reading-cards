@@ -1,0 +1,1005 @@
+{
+  "id": "q-priming-nitrogen",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "blocks": [
+    {
+      "text": "Adding fresh plant material to soil can, paradoxically, speed the loss of carbon the soil already holds: sugars released by roots feed microbes, which then also break down organic matter that has persisted for decades (and that, unlike the sugars, contains most of the soil's nitrogen), a phenomenon known as the priming effect. Since priming could offset the carbon that crops add to farmland, soil scientist Marta Lindqvist added sugar to soils from twelve farms. The loss of old carbon rose sharply in soils low in nitrogen but barely changed in soils that had received heavy nitrogen fertilizer for decades, soils whose microbial communities, she notes, long fertilization has also reshaped. When she supplied nitrogen along with the sugar to the low-nitrogen soils, though, the extra loss largely disappeared within the same incubation."
+    }
+  ],
+  "question": "Which choice best states the main idea of the text?",
+  "choices": {
+    "A": "Long-term fertilization appears to dampen priming, possibly because decades of added nitrogen have reshaped the community of microbes in the soil.",
+    "B": "Root sugars seem to speed carbon loss mainly by feeding microbes that would otherwise be too few to break down much of the soil's old organic matter.",
+    "C": "How much old carbon a farm soil loses when fed sugar seems to depend on how much decades-old organic matter that soil contains to begin with.",
+    "D": "Microbes seem to attack a soil's long-stored organic matter chiefly as a source of a nutrient that they cannot readily obtain in any other way."
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "Two details combine. The parenthesis says the old organic matter, unlike the sugars, \"contains most of the soil's nitrogen.\" And when Lindqvist supplied nitrogen along with the sugar to low-nitrogen soils, the extra loss \"largely disappeared within the same incubation.\" Microbes fed sugar break down the old matter only when they lack nitrogen, so they seem to attack it for that nutrient. D says this without naming nitrogen.",
+  "why": {
+    "A": "The strongest trap: the text does mention that long fertilization reshaped the microbes of the fertilized soils. But adding nitrogen to the low-nitrogen soils removed the extra loss within the same incubation, far too fast for the microbial community to have been reshaped. So nitrogen supply, not long-term change, is what matters.",
+    "B": "This matches the first sentence's account (sugars \"feed microbes\"), but the last finding rules it out: with nitrogen added, the sugar still fed the microbes, yet the extra loss disappeared. A shortage of microbes cannot explain that.",
+    "C": "Names the wrong variable. Lindqvist's contrast is between soils low and high in nitrogen, and her test changed only the nitrogen supplied to the same soils; the amount of old organic matter was never compared."
+  },
+  "glossary": {
+    "adding": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to put something with something else",
+      "synonyms": [
+        "include",
+        "attach",
+        "append"
+      ],
+      "de": "hinzufügen"
+    },
+    "fresh": {
+      "lemma": "fresh",
+      "pos": "adjective",
+      "definition": "new; just added",
+      "synonyms": [
+        "new",
+        "newly applied",
+        "additional"
+      ],
+      "de": "frisch, neu"
+    },
+    "plant": {
+      "de": "die Pflanze",
+      "definition": "a living thing that grows in the ground, such as a flower or tree",
+      "lemma": "plant",
+      "pos": "noun",
+      "synonyms": [
+        "flora",
+        "vegetation",
+        "herb"
+      ]
+    },
+    "material": {
+      "lemma": "material",
+      "pos": "noun",
+      "definition": "the substance something is made from",
+      "synonyms": [
+        "substance",
+        "matter",
+        "stuff"
+      ],
+      "de": "das Material"
+    },
+    "soil": {
+      "lemma": "soil",
+      "pos": "noun",
+      "definition": "the top layer of earth in which plants grow",
+      "synonyms": [
+        "earth",
+        "ground",
+        "dirt"
+      ],
+      "de": "der Boden, die Erde"
+    },
+    "paradoxically": {
+      "lemma": "paradoxically",
+      "pos": "adverb",
+      "definition": "in a way that seems to contradict itself",
+      "synonyms": [
+        "surprisingly",
+        "ironically",
+        "contrary to expectation"
+      ],
+      "de": "paradoxerweise"
+    },
+    "speed": {
+      "lemma": "speed",
+      "pos": "verb",
+      "definition": "to make something happen faster",
+      "synonyms": [
+        "hasten",
+        "accelerate",
+        "quicken"
+      ],
+      "de": "beschleunigen"
+    },
+    "loss": {
+      "lemma": "loss",
+      "pos": "noun",
+      "definition": "the state of no longer having something valuable",
+      "synonyms": [
+        "deprivation",
+        "damage",
+        "forfeiture"
+      ],
+      "de": "der Verlust"
+    },
+    "carbon": {
+      "lemma": "carbon",
+      "pos": "noun",
+      "definition": "a chemical element found in all living things; stored in plants and soil",
+      "synonyms": [
+        "C"
+      ],
+      "de": "der Kohlenstoff"
+    },
+    "holds": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to contain or keep something",
+      "synonyms": [
+        "contains",
+        "stores",
+        "keeps"
+      ],
+      "de": "enthalten, speichern"
+    },
+    "sugars": {
+      "lemma": "sugar",
+      "pos": "noun",
+      "definition": "a sweet substance such as glucose",
+      "synonyms": [
+        "sweeteners",
+        "saccharides",
+        "carbohydrates"
+      ],
+      "de": "der Zucker"
+    },
+    "released": {
+      "lemma": "release",
+      "pos": "verb",
+      "definition": "to let a substance escape into the air or surroundings",
+      "synonyms": [
+        "emit",
+        "give off",
+        "discharge"
+      ],
+      "de": "freisetzen, abgeben"
+    },
+    "roots": {
+      "lemma": "root",
+      "pos": "noun",
+      "definition": "the part of a plant that grows underground",
+      "synonyms": [
+        "rootlet",
+        "tuber",
+        "rhizome"
+      ],
+      "de": "die Wurzel"
+    },
+    "feed": {
+      "lemma": "feed",
+      "pos": "verb",
+      "definition": "to give food to",
+      "synonyms": [
+        "nourish",
+        "provision",
+        "nurture"
+      ],
+      "de": "füttern"
+    },
+    "microbes": {
+      "lemma": "microbe",
+      "pos": "noun",
+      "definition": "a living thing too small to see without a microscope",
+      "synonyms": [
+        "microorganism",
+        "bacterium",
+        "germ"
+      ],
+      "de": "die Mikrobe"
+    },
+    "break": {
+      "lemma": "break",
+      "pos": "verb",
+      "definition": "\"break down\" = to destroy chemically, little by little",
+      "synonyms": [
+        "decompose",
+        "degrade",
+        "destroy"
+      ],
+      "de": "zersetzen (\"break down\")"
+    },
+    "organic": {
+      "lemma": "organic",
+      "pos": "adjective",
+      "definition": "made from living things such as plants or animals",
+      "synonyms": [
+        "natural",
+        "biological",
+        "plant-based"
+      ],
+      "de": "organisch"
+    },
+    "matter": {
+      "lemma": "matter",
+      "pos": "noun",
+      "definition": "physical substance (\"organic matter\": material from dead plants and animals)",
+      "synonyms": [
+        "material",
+        "substance",
+        "stuff"
+      ],
+      "de": "die Substanz, das Material"
+    },
+    "persisted": {
+      "lemma": "persist",
+      "pos": "verb",
+      "definition": "to continue to exist",
+      "synonyms": [
+        "endured",
+        "lasted",
+        "remained"
+      ],
+      "de": "fortbestehen, bestehen bleiben"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "generation"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "unlike": {
+      "lemma": "unlike",
+      "pos": "preposition",
+      "definition": "in contrast to; different from",
+      "synonyms": [
+        "in contrast to",
+        "different from",
+        "as opposed to"
+      ],
+      "de": "im Gegensatz zu, anders als"
+    },
+    "contains": {
+      "lemma": "contain",
+      "pos": "verb",
+      "definition": "to have something inside it or as a part of it",
+      "synonyms": [
+        "hold",
+        "include",
+        "have"
+      ],
+      "de": "enthalten, beherbergen"
+    },
+    "nitrogen": {
+      "lemma": "nitrogen",
+      "pos": "noun",
+      "definition": "a chemical element that plants need to grow",
+      "synonyms": [
+        "N"
+      ],
+      "de": "der Stickstoff"
+    },
+    "phenomenon": {
+      "lemma": "phenomenon",
+      "pos": "noun",
+      "definition": "a fact or event that can be observed",
+      "synonyms": [
+        "occurrence",
+        "event",
+        "fact"
+      ],
+      "de": "das Phänomen, die Erscheinung"
+    },
+    "known": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "\"known as\" = called by a name",
+      "synonyms": [
+        "called",
+        "named",
+        "termed"
+      ],
+      "de": "bekannt (als)"
+    },
+    "priming": {
+      "lemma": "priming",
+      "pos": "noun",
+      "definition": "\"priming effect\": the speeding up of the breakdown of old soil matter when fresh food is added for microbes",
+      "synonyms": [
+        "kick-starting",
+        "stimulation"
+      ],
+      "de": "das Priming"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a change that results from a cause",
+      "synonyms": [
+        "result",
+        "consequence",
+        "impact"
+      ],
+      "de": "der Effekt, die Wirkung"
+    },
+    "offset": {
+      "lemma": "offset",
+      "pos": "verb",
+      "definition": "to balance one effect with an opposite one",
+      "synonyms": [
+        "counterbalance",
+        "cancel out",
+        "neutralize"
+      ],
+      "de": "ausgleichen"
+    },
+    "crops": {
+      "lemma": "crop",
+      "pos": "noun",
+      "definition": "a plant grown in large amounts by farmers",
+      "synonyms": [
+        "produce",
+        "plant",
+        "harvest"
+      ],
+      "de": "die Feldfrucht, die Nutzpflanze"
+    },
+    "add": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to put something with something else",
+      "synonyms": [
+        "attach",
+        "include",
+        "append"
+      ],
+      "de": "hinzufügen"
+    },
+    "farmland": {
+      "lemma": "farmland",
+      "pos": "noun",
+      "definition": "land used for farming",
+      "synonyms": [
+        "fields",
+        "cropland",
+        "arable land"
+      ],
+      "de": "das Ackerland"
+    },
+    "scientist": {
+      "lemma": "scientist",
+      "pos": "noun",
+      "definition": "a person who studies the natural world in a systematic way",
+      "synonyms": [
+        "researcher",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Wissenschaftler, die Wissenschaftlerin"
+    },
+    "marta": {
+      "lemma": "Marta",
+      "pos": "proper noun",
+      "definition": "first name of the invented soil scientist Marta Lindqvist in the text",
+      "synonyms": [],
+      "de": "Marta (Vorname)"
+    },
+    "lindqvist": {
+      "lemma": "Lindqvist",
+      "pos": "proper noun",
+      "definition": "family name of the invented soil scientist Marta Lindqvist in the text",
+      "synonyms": [],
+      "de": "Lindqvist (Nachname)"
+    },
+    "added": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to put something in as an extra part",
+      "synonyms": [
+        "mixed in",
+        "put in",
+        "included"
+      ],
+      "de": "hinzufügen"
+    },
+    "sugar": {
+      "lemma": "sugar",
+      "pos": "noun",
+      "definition": "a sweet substance that living things use for energy",
+      "synonyms": [
+        "glucose",
+        "sucrose",
+        "sweetener"
+      ],
+      "de": "der Zucker"
+    },
+    "soils": {
+      "lemma": "soil",
+      "pos": "noun",
+      "definition": "the top layer of the earth in which plants grow",
+      "synonyms": [
+        "earth",
+        "ground",
+        "dirt"
+      ],
+      "de": "der Boden, die Erde"
+    },
+    "twelve": {
+      "lemma": "twelve",
+      "pos": "number",
+      "definition": "the number 12",
+      "synonyms": [
+        "a dozen",
+        "12"
+      ],
+      "de": "zwölf"
+    },
+    "farms": {
+      "lemma": "farm",
+      "pos": "noun",
+      "definition": "an area of land used for growing crops or raising animals",
+      "synonyms": [
+        "holdings",
+        "ranches",
+        "homesteads"
+      ],
+      "de": "der Bauernhof, der Betrieb"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "having lived for a long time",
+      "synonyms": [
+        "aged",
+        "ancient",
+        "mature"
+      ],
+      "de": "alt"
+    },
+    "rose": {
+      "lemma": "rise",
+      "pos": "verb",
+      "definition": "to go up in amount",
+      "synonyms": [
+        "increased",
+        "climbed",
+        "went up"
+      ],
+      "de": "stiegen"
+    },
+    "sharply": {
+      "lemma": "sharply",
+      "pos": "adverb",
+      "definition": "suddenly and strongly",
+      "synonyms": [
+        "steeply",
+        "abruptly",
+        "markedly"
+      ],
+      "de": "stark, steil"
+    },
+    "low": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "small in amount (\"low in nitrogen\": containing little nitrogen)",
+      "synonyms": [
+        "poor",
+        "deficient",
+        "scant"
+      ],
+      "de": "arm (an), niedrig"
+    },
+    "barely": {
+      "lemma": "barely",
+      "pos": "adverb",
+      "definition": "only just; almost not",
+      "synonyms": [
+        "hardly",
+        "scarcely",
+        "only just"
+      ],
+      "de": "kaum"
+    },
+    "changed": {
+      "lemma": "change",
+      "pos": "verb",
+      "definition": "to become different",
+      "synonyms": [
+        "altered",
+        "grown different",
+        "transformed"
+      ],
+      "de": "sich verändern"
+    },
+    "received": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to get or be given something",
+      "synonyms": [
+        "get",
+        "obtain",
+        "take in"
+      ],
+      "de": "erhalten, empfangen"
+    },
+    "heavy": {
+      "lemma": "heavy",
+      "pos": "adjective",
+      "definition": "great in amount or force",
+      "synonyms": [
+        "intense",
+        "severe",
+        "torrential"
+      ],
+      "de": "stark, heftig"
+    },
+    "fertilizer": {
+      "lemma": "fertilizer",
+      "pos": "noun",
+      "definition": "a substance added to soil to help plants grow",
+      "synonyms": [
+        "plant food",
+        "manure"
+      ],
+      "de": "der Dünger"
+    },
+    "microbial": {
+      "de": "mikrobiell",
+      "definition": "relating to microbes, living things too small to be seen without a microscope",
+      "lemma": "microbial",
+      "pos": "adjective",
+      "synonyms": [
+        "microorganismal",
+        "bacterial"
+      ]
+    },
+    "communities": {
+      "lemma": "community",
+      "pos": "noun",
+      "definition": "a group of living things that live together in one place",
+      "synonyms": [
+        "populations",
+        "assemblages"
+      ],
+      "de": "die Gemeinschaft"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to mention or point out",
+      "synonyms": [
+        "remarks",
+        "observes",
+        "points out"
+      ],
+      "de": "anmerken, feststellen"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a great amount of time",
+      "synonyms": [
+        "lengthily",
+        "for ages",
+        "protractedly"
+      ],
+      "de": "lange"
+    },
+    "fertilization": {
+      "lemma": "fertilization",
+      "pos": "noun",
+      "definition": "the adding of substances to soil to help plants grow",
+      "synonyms": [
+        "manuring",
+        "feeding",
+        "enrichment"
+      ],
+      "de": "die Düngung"
+    },
+    "reshaped": {
+      "lemma": "reshape",
+      "pos": "verb",
+      "definition": "to change the form of something",
+      "synonyms": [
+        "reworked",
+        "remodeled",
+        "rearranged"
+      ],
+      "de": "umgestalten"
+    },
+    "supplied": {
+      "lemma": "supply",
+      "pos": "verb",
+      "definition": "to provide something that is needed",
+      "synonyms": [
+        "provide",
+        "give",
+        "furnish"
+      ],
+      "de": "liefern, bereitstellen"
+    },
+    "low-nitrogen": {
+      "lemma": "low-nitrogen",
+      "pos": "adjective",
+      "definition": "containing little nitrogen",
+      "synonyms": [
+        "nitrogen-poor",
+        "nitrogen-deficient"
+      ],
+      "de": "stickstoffarm"
+    },
+    "extra": {
+      "lemma": "extra",
+      "pos": "adjective",
+      "definition": "more than usual; additional",
+      "synonyms": [
+        "additional",
+        "further",
+        "added"
+      ],
+      "de": "zusätzlich"
+    },
+    "largely": {
+      "lemma": "largely",
+      "pos": "adverb",
+      "definition": "mostly; to a great extent",
+      "synonyms": [
+        "mostly",
+        "mainly",
+        "chiefly"
+      ],
+      "de": "weitgehend"
+    },
+    "disappeared": {
+      "lemma": "disappear",
+      "pos": "verb",
+      "definition": "to stop existing or being seen",
+      "synonyms": [
+        "vanished",
+        "faded",
+        "went away"
+      ],
+      "de": "verschwinden"
+    },
+    "incubation": {
+      "lemma": "incubation",
+      "pos": "noun",
+      "definition": "a period in which samples are kept under controlled conditions in a laboratory",
+      "synonyms": [
+        "trial run",
+        "test period"
+      ],
+      "de": "die Inkubation"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to express something in words",
+      "synonyms": [
+        "expresses",
+        "says",
+        "declares"
+      ],
+      "de": "darlegen, ausdrücken"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or point being expressed",
+      "synonyms": [
+        "point",
+        "concept",
+        "message"
+      ],
+      "de": "die Idee, der Gedanke"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "long-term": {
+      "lemma": "long-term",
+      "pos": "adjective",
+      "definition": "lasting for a long time",
+      "synonyms": [
+        "lasting",
+        "durable",
+        "enduring"
+      ],
+      "de": "langfristig"
+    },
+    "appears": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to seem",
+      "synonyms": [
+        "seems",
+        "looks",
+        "comes across"
+      ],
+      "de": "scheinen"
+    },
+    "dampen": {
+      "lemma": "dampen",
+      "pos": "verb",
+      "definition": "to make something weaker or less strong",
+      "synonyms": [
+        "weaken",
+        "reduce",
+        "muffle"
+      ],
+      "de": "dämpfen, abschwächen"
+    },
+    "possibly": {
+      "lemma": "possibly",
+      "pos": "adverb",
+      "definition": "perhaps",
+      "synonyms": [
+        "perhaps",
+        "maybe",
+        "conceivably"
+      ],
+      "de": "möglicherweise"
+    },
+    "community": {
+      "lemma": "community",
+      "pos": "noun",
+      "definition": "a group of living things that live together in one place",
+      "synonyms": [
+        "population",
+        "assemblage"
+      ],
+      "de": "die Gemeinschaft"
+    },
+    "root": {
+      "lemma": "root",
+      "pos": "noun",
+      "definition": "the part of a plant that grows under the ground",
+      "synonyms": [
+        "rootstock",
+        "tuber",
+        "radix"
+      ],
+      "de": "die Wurzel"
+    },
+    "seem": {
+      "lemma": "seem",
+      "pos": "verb",
+      "definition": "to appear to be, judging from what is known",
+      "synonyms": [
+        "appear",
+        "look",
+        "come across as"
+      ],
+      "de": "scheinen"
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "adverb",
+      "definition": "mostly; more than anything else",
+      "synonyms": [
+        "mostly",
+        "chiefly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "feeding": {
+      "lemma": "feed",
+      "pos": "verb",
+      "definition": "giving food to",
+      "synonyms": [
+        "nourishing",
+        "supplying",
+        "fueling"
+      ],
+      "de": "füttern, ernähren"
+    },
+    "otherwise": {
+      "lemma": "otherwise",
+      "pos": "adverb",
+      "definition": "in other circumstances; if not for this",
+      "synonyms": [
+        "else",
+        "if not",
+        "in other conditions"
+      ],
+      "de": "sonst, andernfalls"
+    },
+    "farm": {
+      "lemma": "farm",
+      "pos": "noun",
+      "definition": "land and buildings used for growing crops or raising animals",
+      "synonyms": [
+        "homestead",
+        "ranch",
+        "holding"
+      ],
+      "de": "der Bauernhof"
+    },
+    "loses": {
+      "lemma": "lose",
+      "pos": "verb",
+      "definition": "to have less of something than before",
+      "synonyms": [
+        "sheds",
+        "forfeits",
+        "gives up"
+      ],
+      "de": "verlieren"
+    },
+    "fed": {
+      "lemma": "feed",
+      "pos": "verb",
+      "definition": "given food",
+      "synonyms": [
+        "nourished",
+        "supplied",
+        "given"
+      ],
+      "de": "füttern"
+    },
+    "seems": {
+      "lemma": "seem",
+      "pos": "verb",
+      "definition": "to appear to be, judging from what is known",
+      "synonyms": [
+        "appear",
+        "look",
+        "come across as"
+      ],
+      "de": "scheinen"
+    },
+    "depend": {
+      "lemma": "depend",
+      "pos": "verb",
+      "definition": "\"depend on\" = to be caused or decided by something",
+      "synonyms": [
+        "rest",
+        "hinge",
+        "rely"
+      ],
+      "de": "abhängen (von)"
+    },
+    "decades-old": {
+      "lemma": "decades-old",
+      "pos": "adjective",
+      "definition": "having existed for several decades",
+      "synonyms": [
+        "long-standing",
+        "aged",
+        "old"
+      ],
+      "de": "jahrzehntealt"
+    },
+    "begin": {
+      "lemma": "begin",
+      "pos": "verb",
+      "definition": "\"to begin with\": at the start, before anything is added",
+      "synonyms": [
+        "start",
+        "commence"
+      ],
+      "de": "beginnen (\"to begin with\": von vornherein)"
+    },
+    "attack": {
+      "lemma": "attack",
+      "pos": "verb",
+      "definition": "to begin to eat or damage something",
+      "synonyms": [
+        "assail",
+        "set upon",
+        "consume"
+      ],
+      "de": "angreifen, befallen"
+    },
+    "long-stored": {
+      "lemma": "long-stored",
+      "pos": "adjective",
+      "definition": "kept for a long time",
+      "synonyms": [
+        "long-held",
+        "old",
+        "aged"
+      ],
+      "de": "lange gespeichert"
+    },
+    "chiefly": {
+      "lemma": "chiefly",
+      "pos": "adverb",
+      "definition": "mainly; more than anything else",
+      "synonyms": [
+        "mainly",
+        "mostly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "source": {
+      "lemma": "source",
+      "pos": "noun",
+      "definition": "a place or thing from which something can be obtained",
+      "synonyms": [
+        "supply",
+        "origin",
+        "wellspring"
+      ],
+      "de": "die Quelle"
+    },
+    "nutrient": {
+      "lemma": "nutrient",
+      "pos": "noun",
+      "definition": "a substance that living things need to grow",
+      "synonyms": [
+        "nourishment",
+        "food"
+      ],
+      "de": "der Nährstoff"
+    },
+    "readily": {
+      "lemma": "readily",
+      "pos": "adverb",
+      "definition": "easily; without difficulty",
+      "synonyms": [
+        "easily",
+        "quickly",
+        "freely"
+      ],
+      "de": "leicht, ohne Weiteres"
+    },
+    "obtain": {
+      "lemma": "obtain",
+      "pos": "verb",
+      "definition": "to get something, often with effort",
+      "synonyms": [
+        "acquire",
+        "get",
+        "secure"
+      ],
+      "de": "erhalten, beschaffen"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "a method of doing something",
+      "synonyms": [
+        "method",
+        "means",
+        "technique"
+      ],
+      "de": "die Art, die Methode"
+    }
+  }
+}

@@ -1,0 +1,634 @@
+{
+  "id": "q-indoor-stage-candles",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Elizabethan playhouses such as the Globe were open to the sky, and plays were performed in the afternoon to make use of daylight; scenes set at night were signaled by actors carrying torches or by lines describing the darkness. Indoor theaters, which became fashionable in London after 1609, could be lit with candles and so offered some control over how bright the stage appeared. ______ candlelight remained dim and expensive, and theater historian Rosalind Achebe has found that indoor companies continued to rely heavily on spoken cues to establish scenes set at night."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Accordingly,",
+    "B": "Granted,",
+    "C": "Still,",
+    "D": "Instead,"
+  },
+  "answer": "C",
+  "explanation": "The sentence before the blank says candles gave indoor theaters \"some control\" over light, which suggests they no longer needed the old spoken cues. The blank sentence limits that advantage: candlelight was dim and costly, and companies kept relying on spoken cues. \"Still\" introduces a point that holds despite what was just said.",
+  "why": {
+    "A": "\"Accordingly\" signals a result. Dim, costly candlelight and the continued use of spoken cues do not follow from the new control over light; they qualify it.",
+    "B": "The strongest trap. \"Granted\" concedes a point before the writer turns back to the main argument. Here no turn follows: the sentence goes on (\"and\") to Achebe's finding, which continues the limitation. The blank sentence is itself the writer's counterpoint, not a concession.",
+    "D": "\"Instead\" introduces something that replaces what came before. Indoor theaters did use candles; the blank sentence limits how much they helped rather than replacing them."
+  },
+  "glossary": {
+    "open": {
+      "lemma": "open",
+      "pos": "adjective",
+      "definition": "not enclosed or covered",
+      "synonyms": [
+        "uncovered",
+        "clear",
+        "unenclosed"
+      ],
+      "de": "offen, frei"
+    },
+    "plays": {
+      "lemma": "play",
+      "pos": "noun",
+      "definition": "a story written to be performed by actors on a stage",
+      "synonyms": [
+        "drama",
+        "stage work",
+        "piece"
+      ],
+      "de": "das Theaterstück"
+    },
+    "performed": {
+      "lemma": "perform",
+      "pos": "verb",
+      "definition": "to present a play to an audience",
+      "synonyms": [
+        "staged",
+        "put on",
+        "acted"
+      ],
+      "de": "aufführen"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "\"make use of\": to use something",
+      "synonyms": [
+        "put to use",
+        "use",
+        "exploit"
+      ],
+      "de": "machen (make use of = nutzen)"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "noun",
+      "definition": "the act of using something",
+      "synonyms": [
+        "employment",
+        "application",
+        "circulation"
+      ],
+      "de": "der Gebrauch, die Verwendung"
+    },
+    "daylight": {
+      "lemma": "daylight",
+      "pos": "noun",
+      "definition": "the natural light of the day",
+      "synonyms": [
+        "daytime",
+        "sunlight",
+        "day"
+      ],
+      "de": "das Tageslicht"
+    },
+    "scenes": {
+      "lemma": "scene",
+      "pos": "noun",
+      "definition": "a part of a play in which events happen in one place",
+      "synonyms": [
+        "episode",
+        "section",
+        "act"
+      ],
+      "de": "die Szene"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "verb",
+      "definition": "\"be set\": (of a story or scene) to take place at a particular time or place",
+      "synonyms": [
+        "placed",
+        "located",
+        "situated"
+      ],
+      "de": "spielen (a scene set at night = eine Szene, die nachts spielt)"
+    },
+    "night": {
+      "lemma": "night",
+      "pos": "noun",
+      "definition": "the time of darkness between evening and morning",
+      "synonyms": [
+        "nighttime",
+        "darkness"
+      ],
+      "de": "die Nacht"
+    },
+    "signaled": {
+      "lemma": "signal",
+      "pos": "verb",
+      "definition": "to show or indicate something",
+      "synonyms": [
+        "indicate",
+        "mark",
+        "show"
+      ],
+      "de": "anzeigen, signalisieren"
+    },
+    "actors": {
+      "lemma": "actor",
+      "pos": "noun",
+      "definition": "a person who performs in plays or films",
+      "synonyms": [
+        "performer",
+        "player",
+        "thespian"
+      ],
+      "de": "der Schauspieler"
+    },
+    "carrying": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to move something from one place to another",
+      "synonyms": [
+        "conveying",
+        "transporting",
+        "bearing"
+      ],
+      "de": "tragend, führend"
+    },
+    "lines": {
+      "lemma": "line",
+      "pos": "noun",
+      "definition": "the words an actor speaks in a play",
+      "synonyms": [
+        "speech",
+        "words",
+        "dialogue"
+      ],
+      "de": "der Text, der Satz (einer Rolle)"
+    },
+    "describing": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "characterizing",
+        "depicting",
+        "explaining"
+      ],
+      "de": "beschreiben"
+    },
+    "became": {
+      "lemma": "become",
+      "pos": "verb",
+      "definition": "to begin to be",
+      "synonyms": [
+        "grow",
+        "turn",
+        "come to be"
+      ],
+      "de": "werden"
+    },
+    "london": {
+      "lemma": "London",
+      "pos": "proper noun",
+      "definition": "the capital of England",
+      "synonyms": [],
+      "de": "Hauptstadt Englands"
+    },
+    "offered": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to provide or make something available",
+      "synonyms": [
+        "provide",
+        "give",
+        "afford"
+      ],
+      "de": "bieten"
+    },
+    "control": {
+      "lemma": "control",
+      "pos": "noun",
+      "definition": "the power to decide how something works",
+      "synonyms": [
+        "command",
+        "mastery",
+        "management"
+      ],
+      "de": "die Kontrolle"
+    },
+    "bright": {
+      "lemma": "bright",
+      "pos": "adjective",
+      "definition": "reflecting or giving off much light",
+      "synonyms": [
+        "shining",
+        "brilliant",
+        "luminous"
+      ],
+      "de": "hell, glänzend"
+    },
+    "stage": {
+      "lemma": "stage",
+      "pos": "noun",
+      "definition": "the raised area where musicians or actors perform",
+      "synonyms": [
+        "platform",
+        "podium"
+      ],
+      "de": "die Bühne"
+    },
+    "appeared": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to be shown or present somewhere",
+      "synonyms": [
+        "show",
+        "feature",
+        "be displayed"
+      ],
+      "de": "erscheinen, stehen"
+    },
+    "remained": {
+      "lemma": "remain",
+      "pos": "verb",
+      "definition": "to stay in the same state",
+      "synonyms": [
+        "stay",
+        "continue",
+        "persist"
+      ],
+      "de": "bleiben"
+    },
+    "dim": {
+      "lemma": "dim",
+      "pos": "adjective",
+      "definition": "not bright; giving little light",
+      "synonyms": [
+        "faint",
+        "weak",
+        "low"
+      ],
+      "de": "schwach, gedämpft"
+    },
+    "theater": {
+      "lemma": "theater",
+      "pos": "noun",
+      "definition": "plays and drama as an art form (used before a noun)",
+      "synonyms": [
+        "drama",
+        "stage",
+        "theatre"
+      ],
+      "de": "das Theater"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "rosalind": {
+      "lemma": "Rosalind",
+      "pos": "proper noun",
+      "definition": "first name of Rosalind Achebe, the theater historian in the text",
+      "synonyms": [],
+      "de": "Rosalind"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "companies": {
+      "lemma": "company",
+      "pos": "noun",
+      "definition": "a group of actors who perform together",
+      "synonyms": [
+        "troupe",
+        "ensemble",
+        "cast"
+      ],
+      "de": "die Theatertruppe"
+    },
+    "continued": {
+      "lemma": "continue",
+      "pos": "verb",
+      "definition": "to keep going without stopping",
+      "synonyms": [
+        "persisted",
+        "lasted",
+        "went on"
+      ],
+      "de": "andauern"
+    },
+    "rely": {
+      "lemma": "rely",
+      "pos": "verb",
+      "definition": "to depend on something ('rely on')",
+      "synonyms": [
+        "depend",
+        "count",
+        "lean"
+      ],
+      "de": "sich verlassen (auf)"
+    },
+    "heavily": {
+      "lemma": "heavily",
+      "pos": "adverb",
+      "definition": "to a great degree; in large amounts",
+      "synonyms": [
+        "substantially",
+        "greatly",
+        "extensively"
+      ],
+      "de": "stark, in großem Umfang"
+    },
+    "spoken": {
+      "lemma": "spoken",
+      "pos": "adjective",
+      "definition": "said aloud in words",
+      "synonyms": [
+        "verbal",
+        "oral",
+        "voiced"
+      ],
+      "de": "gesprochen"
+    },
+    "establish": {
+      "lemma": "establish",
+      "pos": "verb",
+      "definition": "to make something clear to an audience",
+      "synonyms": [
+        "set up",
+        "indicate",
+        "convey"
+      ],
+      "de": "festlegen, deutlich machen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "accordingly": {
+      "lemma": "accordingly",
+      "pos": "adverb",
+      "definition": "as a result; in a way that fits what came before",
+      "synonyms": [
+        "consequently",
+        "therefore",
+        "so"
+      ],
+      "de": "dementsprechend"
+    },
+    "granted": {
+      "lemma": "granted",
+      "pos": "adverb",
+      "definition": "used to admit that something is true before making a contrasting point",
+      "synonyms": [
+        "admittedly",
+        "true",
+        "certainly"
+      ],
+      "de": "zugegeben"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative; in place of that",
+      "synonyms": [
+        "rather",
+        "alternatively",
+        "in its place"
+      ],
+      "de": "stattdessen"
+    },
+    "elizabethan": {
+      "lemma": "Elizabethan",
+      "pos": "adjective",
+      "definition": "from the time of Queen Elizabeth I of England (1558–1603)",
+      "synonyms": [
+        "sixteenth-century",
+        "Tudor",
+        "Renaissance"
+      ],
+      "de": "elisabethanisch"
+    },
+    "playhouses": {
+      "lemma": "playhouse",
+      "pos": "noun",
+      "definition": "a theater building",
+      "synonyms": [
+        "theater",
+        "auditorium",
+        "house"
+      ],
+      "de": "das Schauspielhaus"
+    },
+    "globe": {
+      "lemma": "Globe",
+      "pos": "proper noun",
+      "definition": "the Globe Theatre, a famous open-air playhouse in London",
+      "synonyms": [],
+      "de": "das Globe Theatre"
+    },
+    "sky": {
+      "lemma": "sky",
+      "pos": "noun",
+      "definition": "the space above the earth",
+      "synonyms": [
+        "heavens",
+        "open air",
+        "firmament"
+      ],
+      "de": "der Himmel"
+    },
+    "afternoon": {
+      "lemma": "afternoon",
+      "pos": "noun",
+      "definition": "the time between midday and evening",
+      "synonyms": [
+        "midday",
+        "daytime",
+        "post meridiem"
+      ],
+      "de": "der Nachmittag"
+    },
+    "torches": {
+      "lemma": "torch",
+      "pos": "noun",
+      "definition": "a stick with a burning end, carried to give light",
+      "synonyms": [
+        "flare",
+        "brand",
+        "flambeau"
+      ],
+      "de": "die Fackel"
+    },
+    "darkness": {
+      "lemma": "darkness",
+      "pos": "noun",
+      "definition": "the state of having no light",
+      "synonyms": [
+        "dark",
+        "blackness",
+        "gloom"
+      ],
+      "de": "die Dunkelheit"
+    },
+    "indoor": {
+      "lemma": "indoor",
+      "pos": "adjective",
+      "definition": "inside a building, not in the open air",
+      "synonyms": [
+        "interior",
+        "roofed",
+        "inside"
+      ],
+      "de": "Innen-, überdacht"
+    },
+    "theaters": {
+      "lemma": "theater",
+      "pos": "noun",
+      "definition": "a building in which plays are performed",
+      "synonyms": [
+        "playhouse",
+        "auditorium",
+        "hall"
+      ],
+      "de": "das Theater"
+    },
+    "fashionable": {
+      "lemma": "fashionable",
+      "pos": "adjective",
+      "definition": "popular at a particular time",
+      "synonyms": [
+        "popular",
+        "stylish",
+        "in vogue"
+      ],
+      "de": "modisch, in Mode"
+    },
+    "lit": {
+      "lemma": "light",
+      "pos": "verb",
+      "definition": "to give light to a place",
+      "synonyms": [
+        "illuminate",
+        "brighten",
+        "light up"
+      ],
+      "de": "beleuchten"
+    },
+    "candles": {
+      "lemma": "candle",
+      "pos": "noun",
+      "definition": "a stick of wax with a wick that burns to give light",
+      "synonyms": [
+        "taper",
+        "wax light",
+        "light"
+      ],
+      "de": "die Kerze"
+    },
+    "candlelight": {
+      "lemma": "candlelight",
+      "pos": "noun",
+      "definition": "light from candles",
+      "synonyms": [
+        "candle glow",
+        "taper light"
+      ],
+      "de": "das Kerzenlicht"
+    },
+    "expensive": {
+      "lemma": "expensive",
+      "pos": "adjective",
+      "definition": "costing a lot of money",
+      "synonyms": [
+        "costly",
+        "dear",
+        "pricey"
+      ],
+      "de": "teuer"
+    },
+    "achebe": {
+      "lemma": "Achebe",
+      "pos": "proper noun",
+      "definition": "family name of Rosalind Achebe, the theater historian in the text",
+      "synonyms": [],
+      "de": "Achebe"
+    },
+    "cues": {
+      "lemma": "cue",
+      "pos": "noun",
+      "definition": "a signal that tells an audience or actor something",
+      "synonyms": [
+        "signal",
+        "hint",
+        "prompt"
+      ],
+      "de": "das Signal, der Hinweis"
+    }
+  }
+}

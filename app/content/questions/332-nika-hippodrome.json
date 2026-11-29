@@ -1,0 +1,454 @@
+{
+  "id": "q-nika-hippodrome",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "In January 532, the Blues and the Greens, rival chariot-racing factions that had long divided Constantinople, joined forces against Emperor Justinian I in what became known as the Nika revolt. By the time Belisarius and Mundus, the generals whom Justinian had ordered to restore order, sealed the exits of the Hippodrome, the combined mob of Blues and Greens massed inside ______ emperor: Hypatius, a nephew of the former emperor Anastasius I."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "had already proclaimed its own",
+    "B": "already proclaimed its own",
+    "C": "had already proclaimed their own",
+    "D": "already proclaimed their own"
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "Two things must be right. The subject is \"the combined mob\" (\"massed inside\" only describes it; \"of Blues and Greens\" sits inside the subject phrase), a singular collective noun, so the pronoun is \"its.\" And \"by the time\" the generals \"sealed\" the exits (a past action), the proclaiming was already finished, so the verb takes the past perfect: \"had already proclaimed.\" Only A has both.",
+  "why": {
+    "B": "Tense error. \"Its\" correctly refers to the singular \"mob,\" but the simple past \"proclaimed\" puts the proclamation on the same level as \"sealed\"; with \"by the time ... sealed,\" the earlier, completed action needs \"had proclaimed.\"",
+    "C": "Pronoun agreement error. The past perfect is right, but \"their\" is plural, pulled by the nearby \"Blues and Greens\"; the noun the pronoun refers to is the singular \"mob.\"",
+    "D": "Two errors. \"Their\" does not agree with the singular \"mob,\" and the simple past \"proclaimed\" does not show that the proclamation came before the sealing of the exits."
+  },
+  "glossary": {
+    "january": {
+      "lemma": "January",
+      "pos": "proper noun",
+      "definition": "the first month of the year",
+      "synonyms": [],
+      "de": "der Januar"
+    },
+    "blues": {
+      "lemma": "Blues",
+      "pos": "proper noun",
+      "definition": "one of the two main chariot-racing factions of Constantinople",
+      "synonyms": [],
+      "de": "die Blauen"
+    },
+    "greens": {
+      "lemma": "Greens",
+      "pos": "proper noun",
+      "definition": "one of the two main chariot-racing factions of Constantinople",
+      "synonyms": [],
+      "de": "die Grünen"
+    },
+    "rival": {
+      "lemma": "rival",
+      "pos": "adjective",
+      "definition": "competing with another for the same thing",
+      "synonyms": [
+        "competing",
+        "opposing",
+        "contending"
+      ],
+      "de": "rivalisierend, Gegen-"
+    },
+    "chariot-racing": {
+      "lemma": "chariot-racing",
+      "pos": "adjective",
+      "definition": "of races between light two-wheeled carts pulled by horses",
+      "synonyms": [
+        "racing",
+        "circus",
+        "hippodrome"
+      ],
+      "de": "Wagenrenn-"
+    },
+    "factions": {
+      "lemma": "faction",
+      "pos": "noun",
+      "definition": "an organized group within a larger body, often in conflict with others",
+      "synonyms": [
+        "party",
+        "camp",
+        "clique"
+      ],
+      "de": "die Partei, die Fraktion"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "lengthily",
+        "for ages",
+        "persistently"
+      ],
+      "de": "lange"
+    },
+    "divided": {
+      "lemma": "divide",
+      "pos": "verb",
+      "definition": "to split people into opposing groups",
+      "synonyms": [
+        "split",
+        "separate",
+        "polarize"
+      ],
+      "de": "spalten, entzweien"
+    },
+    "constantinople": {
+      "lemma": "Constantinople",
+      "pos": "proper noun",
+      "definition": "the capital of the Byzantine Empire, today Istanbul",
+      "synonyms": [],
+      "de": "Konstantinopel"
+    },
+    "joined": {
+      "lemma": "join",
+      "pos": "verb",
+      "definition": "to come together (\"join forces\" = to unite)",
+      "synonyms": [
+        "unite",
+        "combine",
+        "ally"
+      ],
+      "de": "vereinen"
+    },
+    "forces": {
+      "lemma": "force",
+      "pos": "noun",
+      "definition": "strength or power (\"join forces\" = to work together)",
+      "synonyms": [
+        "strength",
+        "power",
+        "might"
+      ],
+      "de": "die Kräfte"
+    },
+    "emperor": {
+      "lemma": "emperor",
+      "pos": "noun",
+      "definition": "the ruler of an empire",
+      "synonyms": [
+        "monarch",
+        "sovereign",
+        "ruler"
+      ],
+      "de": "der Kaiser"
+    },
+    "justinian": {
+      "lemma": "Justinian",
+      "pos": "proper noun",
+      "definition": "Justinian I, Byzantine emperor from 527 to 565",
+      "synonyms": [],
+      "de": "Justinian"
+    },
+    "became": {
+      "lemma": "become",
+      "pos": "verb",
+      "definition": "to come to be",
+      "synonyms": [
+        "grow into",
+        "turn into",
+        "come to be"
+      ],
+      "de": "werden"
+    },
+    "known": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "to call by a name (\"became known as\" = came to be called)",
+      "synonyms": [
+        "call",
+        "name",
+        "term"
+      ],
+      "de": "bekannt"
+    },
+    "nika": {
+      "lemma": "Nika",
+      "pos": "proper noun",
+      "definition": "Greek \"Conquer!\", the rioters' cry, which named the revolt of 532",
+      "synonyms": [],
+      "de": "Nika"
+    },
+    "revolt": {
+      "lemma": "revolt",
+      "pos": "noun",
+      "definition": "a violent uprising against a ruler",
+      "synonyms": [
+        "uprising",
+        "rebellion",
+        "riot"
+      ],
+      "de": "der Aufstand"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "a moment (\"by the time\" = before or when)",
+      "synonyms": [
+        "moment",
+        "point",
+        "juncture"
+      ],
+      "de": "die Zeit"
+    },
+    "belisarius": {
+      "lemma": "Belisarius",
+      "pos": "proper noun",
+      "definition": "Justinian's leading general",
+      "synonyms": [],
+      "de": "Belisar"
+    },
+    "mundus": {
+      "lemma": "Mundus",
+      "pos": "proper noun",
+      "definition": "a general who served Justinian",
+      "synonyms": [],
+      "de": "Mundus"
+    },
+    "generals": {
+      "lemma": "general",
+      "pos": "noun",
+      "definition": "a high-ranking army commander",
+      "synonyms": [
+        "commander",
+        "officer",
+        "marshal"
+      ],
+      "de": "der General"
+    },
+    "ordered": {
+      "lemma": "order",
+      "pos": "verb",
+      "definition": "to command someone to do something",
+      "synonyms": [
+        "command",
+        "instruct",
+        "direct"
+      ],
+      "de": "befehlen"
+    },
+    "restore": {
+      "lemma": "restore",
+      "pos": "verb",
+      "definition": "to bring back",
+      "synonyms": [
+        "reestablish",
+        "bring back",
+        "reinstate"
+      ],
+      "de": "wiederherstellen"
+    },
+    "order": {
+      "lemma": "order",
+      "pos": "noun",
+      "definition": "a peaceful state in which laws are obeyed",
+      "synonyms": [
+        "peace",
+        "control",
+        "calm"
+      ],
+      "de": "die Ordnung"
+    },
+    "sealed": {
+      "lemma": "seal",
+      "pos": "verb",
+      "definition": "to close tightly so that no one can get out",
+      "synonyms": [
+        "close",
+        "shut",
+        "block"
+      ],
+      "de": "versperren, abriegeln"
+    },
+    "exits": {
+      "lemma": "exit",
+      "pos": "noun",
+      "definition": "a way out",
+      "synonyms": [
+        "way out",
+        "doorway",
+        "outlet"
+      ],
+      "de": "der Ausgang"
+    },
+    "hippodrome": {
+      "lemma": "Hippodrome",
+      "pos": "proper noun",
+      "definition": "the great stadium for chariot races in Constantinople",
+      "synonyms": [],
+      "de": "das Hippodrom"
+    },
+    "combined": {
+      "lemma": "combined",
+      "pos": "adjective",
+      "definition": "joined together into one",
+      "synonyms": [
+        "joint",
+        "united",
+        "merged"
+      ],
+      "de": "vereint, gemeinsam"
+    },
+    "mob": {
+      "lemma": "mob",
+      "pos": "noun",
+      "definition": "a large, disorderly and often violent crowd",
+      "synonyms": [
+        "crowd",
+        "throng",
+        "rabble"
+      ],
+      "de": "der Mob, die aufgebrachte Menge"
+    },
+    "massed": {
+      "lemma": "mass",
+      "pos": "verb",
+      "definition": "to gather together in a large crowd",
+      "synonyms": [
+        "gather",
+        "crowd",
+        "assemble"
+      ],
+      "de": "sich zusammenballen, versammelt sein"
+    },
+    "inside": {
+      "lemma": "inside",
+      "pos": "adverb",
+      "definition": "within a building or place",
+      "synonyms": [
+        "indoors",
+        "within",
+        "in"
+      ],
+      "de": "drinnen"
+    },
+    "hypatius": {
+      "lemma": "Hypatius",
+      "pos": "proper noun",
+      "definition": "a nephew of Emperor Anastasius I, crowned by the rioters in 532",
+      "synonyms": [],
+      "de": "Hypatios"
+    },
+    "nephew": {
+      "lemma": "nephew",
+      "pos": "noun",
+      "definition": "the son of one's brother or sister",
+      "synonyms": [
+        "sister's son",
+        "brother's son",
+        "kinsman"
+      ],
+      "de": "der Neffe"
+    },
+    "former": {
+      "lemma": "former",
+      "pos": "adjective",
+      "definition": "earlier; of the past",
+      "synonyms": [
+        "previous",
+        "earlier",
+        "onetime"
+      ],
+      "de": "ehemalig"
+    },
+    "anastasius": {
+      "lemma": "Anastasius",
+      "pos": "proper noun",
+      "definition": "Anastasius I, Byzantine emperor from 491 to 518",
+      "synonyms": [],
+      "de": "Anastasios"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "proclaimed": {
+      "lemma": "proclaim",
+      "pos": "verb",
+      "definition": "to announce officially that someone holds a title",
+      "synonyms": [
+        "declare",
+        "name",
+        "acclaim"
+      ],
+      "de": "ausrufen"
+    }
+  }
+}

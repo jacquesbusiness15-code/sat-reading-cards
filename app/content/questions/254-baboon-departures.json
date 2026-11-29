@@ -1,0 +1,686 @@
+{
+  "id": "q-baboon-departures",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "Collective movement among olive baboons was long described as despotic: a troop, it was thought, goes wherever its dominant male goes. GPS collars fitted to nearly every adult in a Kenyan troop by ecologist Tomas Reinholt and colleagues suggest otherwise. Animals of any rank could start a departure, and when initiators set off in three or four directions at once, the troop generally ended up following whichever of them had drawn the most early followers, even when that group was a small fraction of the troop and most members had yet to stir. The direction of travel, then, was settled by something closer to ______ than to command."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "initiative",
+    "B": "majority",
+    "C": "plurality",
+    "D": "consensus"
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "The troop followed \"whichever\" of three or four initiators \"had drawn the most early followers,\" even when that group was \"a small fraction of the troop.\" Winning by having more support than any rival option, without needing more than half, is what \"plurality\" means. Two details must be combined: there were several competing options, and the winning one could have far less than half of the troop.",
+  "why": {
+    "A": "The text does say that animals \"of any rank could start a departure,\" so initiative is real. But starting a move did not settle where the troop went: several animals started at once, and the deciding factor was which one drew the most followers.",
+    "B": "The strongest trap, because the troop did go the way that had the most support. But a majority is more than half, and the text says the winning group could be \"a small fraction of the troop,\" so the decision did not require one.",
+    "D": "\"Consensus\" means general agreement. The direction was settled while \"most members had yet to stir,\" so the troop as a whole had not agreed to anything before the matter was decided."
+  },
+  "glossary": {
+    "collective": {
+      "lemma": "collective",
+      "pos": "adjective",
+      "definition": "done by a group acting together",
+      "synonyms": [
+        "joint",
+        "group",
+        "shared"
+      ],
+      "de": "kollektiv, gemeinsam"
+    },
+    "movement": {
+      "lemma": "movement",
+      "pos": "noun",
+      "definition": "travel from one place to another",
+      "synonyms": [
+        "travel",
+        "motion",
+        "migration"
+      ],
+      "de": "die Bewegung, die Fortbewegung"
+    },
+    "olive": {
+      "lemma": "olive baboon",
+      "pos": "adjective",
+      "definition": "in \"olive baboon\": a large, greenish-gray baboon of African savannas",
+      "synonyms": [
+        "greenish",
+        "olive-colored",
+        "olive-green"
+      ],
+      "de": "Anubis- (Pavian)"
+    },
+    "baboons": {
+      "lemma": "baboon",
+      "pos": "noun",
+      "definition": "large ground-dwelling monkeys of Africa that live in troops",
+      "synonyms": [
+        "monkeys",
+        "primates",
+        "simians"
+      ],
+      "de": "der Pavian"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "lengthily",
+        "for ages",
+        "extensively"
+      ],
+      "de": "lange"
+    },
+    "described": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "said to be of a certain kind",
+      "synonyms": [
+        "characterized",
+        "portrayed",
+        "depicted"
+      ],
+      "de": "beschrieben"
+    },
+    "despotic": {
+      "lemma": "despotic",
+      "pos": "adjective",
+      "definition": "ruled by one individual with total power",
+      "synonyms": [
+        "tyrannical",
+        "autocratic",
+        "dictatorial"
+      ],
+      "de": "despotisch"
+    },
+    "troop": {
+      "lemma": "troop",
+      "pos": "noun",
+      "definition": "a group of monkeys that live together",
+      "synonyms": [
+        "band",
+        "group",
+        "troupe"
+      ],
+      "de": "die Horde, der Trupp"
+    },
+    "thought": {
+      "lemma": "think",
+      "pos": "verb",
+      "definition": "believed",
+      "synonyms": [
+        "believed",
+        "supposed",
+        "assumed"
+      ],
+      "de": "gedacht, angenommen"
+    },
+    "goes": {
+      "lemma": "go",
+      "pos": "verb",
+      "definition": "moves or travels",
+      "synonyms": [
+        "travels",
+        "heads",
+        "moves"
+      ],
+      "de": "geht"
+    },
+    "wherever": {
+      "lemma": "wherever",
+      "pos": "conjunction",
+      "definition": "to whatever place",
+      "synonyms": [
+        "anywhere",
+        "to any place",
+        "wheresoever"
+      ],
+      "de": "wohin auch immer"
+    },
+    "dominant": {
+      "lemma": "dominant",
+      "pos": "adjective",
+      "definition": "highest in rank and power",
+      "synonyms": [
+        "top-ranking",
+        "alpha",
+        "ruling"
+      ],
+      "de": "dominant, ranghöchst"
+    },
+    "male": {
+      "lemma": "male",
+      "pos": "noun",
+      "definition": "a male animal",
+      "synonyms": [
+        "he",
+        "bull",
+        "man"
+      ],
+      "de": "das Männchen"
+    },
+    "gps": {
+      "lemma": "GPS",
+      "pos": "noun",
+      "definition": "Global Positioning System, satellite tracking that records an exact position",
+      "synonyms": [
+        "satellite tracking",
+        "positioning",
+        "geolocation"
+      ],
+      "de": "das GPS"
+    },
+    "collars": {
+      "lemma": "collar",
+      "pos": "noun",
+      "definition": "bands fitted around an animal's neck, here carrying tracking devices",
+      "synonyms": [
+        "neckbands",
+        "tags",
+        "bands"
+      ],
+      "de": "das Halsband"
+    },
+    "fitted": {
+      "lemma": "fit",
+      "pos": "verb",
+      "definition": "attached so that it stays in place",
+      "synonyms": [
+        "attached",
+        "put on",
+        "fastened"
+      ],
+      "de": "angelegt"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost",
+      "synonyms": [
+        "almost",
+        "practically",
+        "virtually"
+      ],
+      "de": "fast, beinahe"
+    },
+    "adult": {
+      "lemma": "adult",
+      "pos": "noun",
+      "definition": "a fully grown animal",
+      "synonyms": [
+        "grown-up",
+        "mature animal",
+        "full-grown animal"
+      ],
+      "de": "das erwachsene Tier"
+    },
+    "kenyan": {
+      "lemma": "Kenyan",
+      "pos": "proper noun",
+      "definition": "from Kenya, a country in East Africa",
+      "synonyms": [],
+      "de": "kenianisch"
+    },
+    "ecologist": {
+      "lemma": "ecologist",
+      "pos": "noun",
+      "definition": "a scientist who studies how living things relate to each other and their surroundings",
+      "synonyms": [
+        "biologist",
+        "naturalist",
+        "environmental scientist"
+      ],
+      "de": "der Ökologe, die Ökologin"
+    },
+    "tomas": {
+      "lemma": "Tomas Reinholt",
+      "pos": "proper noun",
+      "definition": "first name of the invented ecologist Tomas Reinholt",
+      "synonyms": [],
+      "de": "Tomas (Vorname)"
+    },
+    "reinholt": {
+      "lemma": "Reinholt",
+      "pos": "proper noun",
+      "definition": "Tomas Reinholt, an invented ecologist",
+      "synonyms": [],
+      "de": "Reinholt (Nachname)"
+    },
+    "colleagues": {
+      "lemma": "colleague",
+      "pos": "noun",
+      "definition": "people who work together",
+      "synonyms": [
+        "coworkers",
+        "associates",
+        "collaborators"
+      ],
+      "de": "der Kollege, die Kollegin"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "indicate without proving",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen, andeuten"
+    },
+    "otherwise": {
+      "lemma": "otherwise",
+      "pos": "adverb",
+      "definition": "something different",
+      "synonyms": [
+        "differently",
+        "the opposite",
+        "contrarily"
+      ],
+      "de": "etwas anderes"
+    },
+    "animals": {
+      "lemma": "animal",
+      "pos": "noun",
+      "definition": "living creatures that can move; here, baboons",
+      "synonyms": [
+        "creatures",
+        "beasts",
+        "individuals"
+      ],
+      "de": "das Tier"
+    },
+    "rank": {
+      "lemma": "rank",
+      "pos": "noun",
+      "definition": "position in a social order",
+      "synonyms": [
+        "status",
+        "standing",
+        "position"
+      ],
+      "de": "der Rang"
+    },
+    "start": {
+      "lemma": "start",
+      "pos": "verb",
+      "definition": "begin",
+      "synonyms": [
+        "begin",
+        "initiate",
+        "launch"
+      ],
+      "de": "beginnen, auslösen"
+    },
+    "departure": {
+      "lemma": "departure",
+      "pos": "noun",
+      "definition": "a setting off from a place",
+      "synonyms": [
+        "leaving",
+        "setting off",
+        "exit"
+      ],
+      "de": "der Aufbruch"
+    },
+    "initiators": {
+      "lemma": "initiator",
+      "pos": "noun",
+      "definition": "those who start something; here, baboons that start a move",
+      "synonyms": [
+        "starters",
+        "instigators",
+        "leaders"
+      ],
+      "de": "der Initiator, die Initiatorin"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "verb",
+      "definition": "in \"set off\": started a journey",
+      "synonyms": [
+        "started",
+        "began",
+        "headed"
+      ],
+      "de": "brachen (auf)"
+    },
+    "directions": {
+      "lemma": "direction",
+      "pos": "noun",
+      "definition": "the ways something can move or point",
+      "synonyms": [
+        "courses",
+        "bearings",
+        "headings"
+      ],
+      "de": "die Richtung"
+    },
+    "generally": {
+      "lemma": "generally",
+      "pos": "adverb",
+      "definition": "in most cases",
+      "synonyms": [
+        "usually",
+        "mostly",
+        "as a rule"
+      ],
+      "de": "meist, im Allgemeinen"
+    },
+    "ended": {
+      "lemma": "end",
+      "pos": "verb",
+      "definition": "in \"ended up\": finally came to be",
+      "synonyms": [
+        "finished",
+        "wound up",
+        "came"
+      ],
+      "de": "endete"
+    },
+    "following": {
+      "lemma": "follow",
+      "pos": "verb",
+      "definition": "going after someone",
+      "synonyms": [
+        "trailing",
+        "pursuing",
+        "going after"
+      ],
+      "de": "folgend"
+    },
+    "whichever": {
+      "lemma": "whichever",
+      "pos": "determiner",
+      "definition": "any one that; the one that",
+      "synonyms": [
+        "whatever",
+        "any",
+        "the one that"
+      ],
+      "de": "welche(r) auch immer"
+    },
+    "drawn": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "attracted",
+      "synonyms": [
+        "attracted",
+        "gathered",
+        "pulled in"
+      ],
+      "de": "angezogen"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "coming at the beginning",
+      "synonyms": [
+        "initial",
+        "first",
+        "prompt"
+      ],
+      "de": "früh"
+    },
+    "followers": {
+      "lemma": "follower",
+      "pos": "noun",
+      "definition": "those who go after a leader",
+      "synonyms": [
+        "adherents",
+        "trailers",
+        "supporters"
+      ],
+      "de": "der Anhänger, die Anhängerin"
+    },
+    "group": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of animals together",
+      "synonyms": [
+        "band",
+        "set",
+        "party"
+      ],
+      "de": "die Gruppe"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "minor",
+        "slight"
+      ],
+      "de": "klein"
+    },
+    "fraction": {
+      "lemma": "fraction",
+      "pos": "noun",
+      "definition": "a small part of a whole",
+      "synonyms": [
+        "portion",
+        "part",
+        "share"
+      ],
+      "de": "der Bruchteil"
+    },
+    "members": {
+      "lemma": "member",
+      "pos": "noun",
+      "definition": "individuals who belong to a group",
+      "synonyms": [
+        "individuals",
+        "constituents",
+        "participants"
+      ],
+      "de": "das Mitglied"
+    },
+    "stir": {
+      "lemma": "stir",
+      "pos": "verb",
+      "definition": "begin to move",
+      "synonyms": [
+        "move",
+        "budge",
+        "rouse"
+      ],
+      "de": "sich regen, sich rühren"
+    },
+    "direction": {
+      "lemma": "direction",
+      "pos": "noun",
+      "definition": "the way something moves",
+      "synonyms": [
+        "course",
+        "bearing",
+        "heading"
+      ],
+      "de": "die Richtung"
+    },
+    "travel": {
+      "lemma": "travel",
+      "pos": "noun",
+      "definition": "movement from one place to another",
+      "synonyms": [
+        "journey",
+        "movement",
+        "passage"
+      ],
+      "de": "die Wanderung, die Reise"
+    },
+    "settled": {
+      "lemma": "settle",
+      "pos": "verb",
+      "definition": "decided",
+      "synonyms": [
+        "decided",
+        "determined",
+        "resolved"
+      ],
+      "de": "entschieden"
+    },
+    "something": {
+      "lemma": "something",
+      "pos": "pronoun",
+      "definition": "a thing not named exactly",
+      "synonyms": [
+        "a thing",
+        "anything",
+        "an item"
+      ],
+      "de": "etwas"
+    },
+    "closer": {
+      "lemma": "close",
+      "pos": "adjective",
+      "definition": "more like, nearer to",
+      "synonyms": [
+        "nearer",
+        "more similar",
+        "more akin"
+      ],
+      "de": "näher"
+    },
+    "command": {
+      "lemma": "command",
+      "pos": "noun",
+      "definition": "control by orders from one leader",
+      "synonyms": [
+        "order",
+        "authority",
+        "rule"
+      ],
+      "de": "der Befehl, die Befehlsgewalt"
+    },
+    "initiative": {
+      "lemma": "initiative",
+      "pos": "noun",
+      "definition": "the act of being the first to start something",
+      "synonyms": [
+        "enterprise",
+        "lead",
+        "first step"
+      ],
+      "de": "die Initiative"
+    },
+    "majority": {
+      "lemma": "majority",
+      "pos": "noun",
+      "definition": "more than half of a group",
+      "synonyms": [
+        "greater part",
+        "bulk",
+        "larger share"
+      ],
+      "de": "die Mehrheit"
+    },
+    "plurality": {
+      "lemma": "plurality",
+      "pos": "noun",
+      "definition": "the largest share among several options, even if less than half",
+      "synonyms": [
+        "relative majority",
+        "largest share",
+        "most votes"
+      ],
+      "de": "die relative Mehrheit"
+    },
+    "consensus": {
+      "lemma": "consensus",
+      "pos": "noun",
+      "definition": "general agreement of a whole group",
+      "synonyms": [
+        "agreement",
+        "accord",
+        "unanimity"
+      ],
+      "de": "der Konsens"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "fills in the missing part so that it is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigt"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "genau, präzise"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language",
+      "synonyms": [
+        "term",
+        "expression",
+        "vocable"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words that belong together",
+      "synonyms": [
+        "expression",
+        "wording",
+        "locution"
+      ],
+      "de": "der Ausdruck, die Wendung"
+    }
+  }
+}

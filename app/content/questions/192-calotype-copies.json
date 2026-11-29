@@ -1,0 +1,677 @@
+{
+  "id": "q-calotype-copies",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "The daguerreotype, announced in 1839, formed a photograph directly on a polished, silver-coated copper plate."
+    },
+    {
+      "kind": "note",
+      "text": "Each daguerreotype was one of a kind: it could be copied only by photographing it again."
+    },
+    {
+      "kind": "note",
+      "text": "The calotype, patented in 1841, produced a negative image on paper."
+    },
+    {
+      "kind": "note",
+      "text": "Any number of positive prints could be made from a single calotype negative."
+    },
+    {
+      "kind": "note",
+      "text": "Calotype prints were less sharp than daguerreotypes because the fibers of the paper blurred fine detail."
+    },
+    {
+      "kind": "note",
+      "text": "Historian Corinne Sabatier notes that the first commercially published books with photographic illustrations used calotype prints."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to explain an advantage the calotype had over the daguerreotype to an audience unfamiliar with both processes. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Calotypes, which produced negative images on paper, yielded prints that were less sharp than daguerreotypes because the paper's fibers blurred fine detail.",
+    "B": "Any number of prints could be made from a single calotype negative, and the first commercially published books with photographic illustrations, Sabatier notes, used calotype prints.",
+    "C": "The daguerreotype was announced in 1839 and the calotype was patented in 1841; the first used a silver-coated copper plate, the second a paper negative.",
+    "D": "While a daguerreotype, formed directly on a silver-coated copper plate, was one of a kind, a calotype produced a paper negative from which any number of prints could be made."
+  },
+  "answer": "D",
+  "explanation": "The goal needs an advantage of the calotype measured against the daguerreotype, explained so that a reader who knows neither process can follow. Choice D briefly says what each process is (a photograph \"formed directly on a silver-coated copper plate\"; \"a paper negative\") and draws the contrast that makes the calotype better: one daguerreotype was \"one of a kind,\" while one calotype negative gave \"any number of prints.\"",
+  "why": {
+    "A": "Compares the two processes, but the difference it names (less sharp prints) is a disadvantage of the calotype, not an advantage.",
+    "B": "The strongest trap. It gives the calotype's strength and Sabatier's point about early illustrated books, but it never mentions the daguerreotype, so there is no advantage over anything, and it does not explain what a negative is for an unfamiliar reader.",
+    "C": "Introduces both processes with dates and materials, but it states no advantage at all."
+  },
+  "glossary": {
+    "daguerreotype": {
+      "lemma": "daguerreotype",
+      "pos": "noun",
+      "definition": "an early photograph made directly on a silver-coated copper plate",
+      "synonyms": [
+        "plate photograph",
+        "early photograph"
+      ],
+      "de": "die Daguerreotypie"
+    },
+    "announced": {
+      "lemma": "announce",
+      "pos": "verb",
+      "definition": "to make something known publicly",
+      "synonyms": [
+        "made public",
+        "revealed",
+        "unveiled"
+      ],
+      "de": "bekannt geben, ankündigen"
+    },
+    "formed": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to make or create",
+      "synonyms": [
+        "created",
+        "made",
+        "produced"
+      ],
+      "de": "bilden, erzeugen"
+    },
+    "photograph": {
+      "lemma": "photograph",
+      "pos": "noun",
+      "definition": "a picture made with a camera",
+      "synonyms": [
+        "photo",
+        "picture",
+        "image"
+      ],
+      "de": "die Fotografie, das Foto"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "in a clear, immediate way, without anything in between",
+      "synonyms": [
+        "straightforwardly",
+        "immediately",
+        "plainly"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "polished": {
+      "lemma": "polished",
+      "pos": "adjective",
+      "definition": "made smooth and shiny by rubbing",
+      "synonyms": [
+        "shiny",
+        "burnished",
+        "smooth"
+      ],
+      "de": "poliert"
+    },
+    "silver-coated": {
+      "lemma": "silver-coated",
+      "pos": "adjective",
+      "definition": "covered with a thin layer of silver",
+      "synonyms": [
+        "silvered",
+        "silver-plated"
+      ],
+      "de": "versilbert"
+    },
+    "copper": {
+      "lemma": "copper",
+      "pos": "noun",
+      "definition": "a reddish-brown metal",
+      "synonyms": [
+        "Cu",
+        "red metal"
+      ],
+      "de": "das Kupfer"
+    },
+    "plate": {
+      "lemma": "plate",
+      "pos": "noun",
+      "definition": "a thin flat sheet of metal",
+      "synonyms": [
+        "sheet",
+        "panel",
+        "slab"
+      ],
+      "de": "die Platte"
+    },
+    "kind": {
+      "lemma": "kind",
+      "pos": "noun",
+      "definition": "a type (\"one of a kind\" = the only one)",
+      "synonyms": [
+        "type",
+        "sort"
+      ],
+      "de": "die Art (\"einzigartig\")"
+    },
+    "copied": {
+      "lemma": "copy",
+      "pos": "verb",
+      "definition": "to make another one exactly like something",
+      "synonyms": [
+        "reproduced",
+        "duplicated",
+        "replicated"
+      ],
+      "de": "kopieren, vervielfältigen"
+    },
+    "photographing": {
+      "lemma": "photograph",
+      "pos": "verb",
+      "definition": "to take a picture of something with a camera",
+      "synonyms": [
+        "shooting",
+        "taking a picture of",
+        "capturing"
+      ],
+      "de": "fotografieren"
+    },
+    "calotype": {
+      "lemma": "calotype",
+      "pos": "noun",
+      "definition": "an early photographic process that made a negative on paper",
+      "synonyms": [
+        "paper negative process",
+        "talbotype"
+      ],
+      "de": "die Kalotypie"
+    },
+    "patented": {
+      "lemma": "patent",
+      "pos": "verb",
+      "definition": "to get the legal right to be the only one to make or sell an invention",
+      "synonyms": [
+        "registered",
+        "licensed",
+        "protected"
+      ],
+      "de": "patentieren"
+    },
+    "produced": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to make or create",
+      "synonyms": [
+        "made",
+        "created",
+        "yielded"
+      ],
+      "de": "herstellen, erzeugen"
+    },
+    "negative": {
+      "lemma": "negative",
+      "pos": "adjective",
+      "definition": "(of a photograph) with light and dark reversed",
+      "synonyms": [
+        "reversed",
+        "inverted"
+      ],
+      "de": "negativ, Negativ-"
+    },
+    "image": {
+      "lemma": "image",
+      "pos": "noun",
+      "definition": "a picture produced by a camera",
+      "synonyms": [
+        "picture",
+        "photograph",
+        "likeness"
+      ],
+      "de": "das Bild"
+    },
+    "paper": {
+      "lemma": "paper",
+      "pos": "noun",
+      "definition": "thin material made from wood or cloth, used for writing and printing",
+      "synonyms": [
+        "sheets",
+        "stationery"
+      ],
+      "de": "das Papier"
+    },
+    "number": {
+      "lemma": "number",
+      "pos": "noun",
+      "definition": "an amount or total counted",
+      "synonyms": [
+        "count",
+        "quantity",
+        "total"
+      ],
+      "de": "die Anzahl, die Zahl"
+    },
+    "positive": {
+      "lemma": "positive",
+      "pos": "adjective",
+      "definition": "(of a photograph) with light and dark as in real life",
+      "synonyms": [
+        "true-tone",
+        "normal"
+      ],
+      "de": "positiv, Positiv-"
+    },
+    "prints": {
+      "lemma": "print",
+      "pos": "noun",
+      "definition": "a photograph made on paper from a negative",
+      "synonyms": [
+        "copies",
+        "photographs",
+        "impressions"
+      ],
+      "de": "der Abzug"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or create something from a material",
+      "synonyms": [
+        "produce",
+        "create",
+        "fashion"
+      ],
+      "de": "herstellen, machen"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "definition": "only one",
+      "synonyms": [
+        "one",
+        "sole",
+        "lone",
+        "individual"
+      ],
+      "de": "einzig, einzeln"
+    },
+    "sharp": {
+      "lemma": "sharp",
+      "pos": "adjective",
+      "definition": "clear, with fine details easy to see",
+      "synonyms": [
+        "crisp",
+        "clear",
+        "distinct"
+      ],
+      "de": "scharf"
+    },
+    "daguerreotypes": {
+      "lemma": "daguerreotype",
+      "pos": "noun",
+      "definition": "an early photograph made directly on a silver-coated copper plate",
+      "synonyms": [
+        "plate photographs",
+        "early photographs"
+      ],
+      "de": "die Daguerreotypie"
+    },
+    "fibers": {
+      "lemma": "fiber",
+      "pos": "noun",
+      "definition": "a thin thread of material, here in the paper",
+      "synonyms": [
+        "threads",
+        "strands",
+        "filaments"
+      ],
+      "de": "die Faser"
+    },
+    "blurred": {
+      "lemma": "blur",
+      "pos": "verb",
+      "definition": "to make something unclear and less sharp",
+      "synonyms": [
+        "smudged",
+        "clouded",
+        "fuzzed"
+      ],
+      "de": "verwischen, unscharf machen"
+    },
+    "fine": {
+      "lemma": "fine",
+      "pos": "adjective",
+      "definition": "very small and delicate",
+      "synonyms": [
+        "delicate",
+        "minute",
+        "tiny"
+      ],
+      "de": "fein"
+    },
+    "detail": {
+      "lemma": "detail",
+      "pos": "noun",
+      "definition": "the small parts of an image",
+      "synonyms": [
+        "particulars",
+        "features",
+        "minutiae"
+      ],
+      "de": "das Detail"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "corinne": {
+      "lemma": "Corinne",
+      "pos": "proper noun",
+      "definition": "first name of Corinne Sabatier, a historian in the notes",
+      "synonyms": [],
+      "de": "Corinne"
+    },
+    "sabatier": {
+      "lemma": "Sabatier",
+      "pos": "proper noun",
+      "definition": "family name of Corinne Sabatier, a historian in the notes",
+      "synonyms": [],
+      "de": "Sabatier"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun / verb",
+      "definition": "noun: short pieces of writing to remember information; verb (\"Sabatier notes\"): to point out",
+      "synonyms": [
+        "jottings",
+        "records",
+        "points out"
+      ],
+      "de": "die Notiz; bemerken"
+    },
+    "commercially": {
+      "lemma": "commercially",
+      "pos": "adverb",
+      "definition": "in terms of sales and money",
+      "synonyms": [
+        "financially",
+        "economically",
+        "in sales"
+      ],
+      "de": "kommerziell, geschäftlich"
+    },
+    "published": {
+      "lemma": "publish",
+      "pos": "verb",
+      "definition": "to print and distribute a text for the public",
+      "synonyms": [
+        "print",
+        "issue",
+        "release"
+      ],
+      "de": "veröffentlichen"
+    },
+    "books": {
+      "lemma": "book",
+      "pos": "noun",
+      "definition": "a written work printed on pages bound together",
+      "synonyms": [
+        "volumes",
+        "publications",
+        "titles"
+      ],
+      "de": "das Buch"
+    },
+    "photographic": {
+      "lemma": "photographic",
+      "pos": "adjective",
+      "definition": "made with photography",
+      "synonyms": [
+        "photo",
+        "camera-made"
+      ],
+      "de": "fotografisch"
+    },
+    "illustrations": {
+      "lemma": "illustration",
+      "pos": "noun",
+      "definition": "a picture in a book",
+      "synonyms": [
+        "pictures",
+        "images",
+        "plates"
+      ],
+      "de": "die Illustration, die Abbildung"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employed",
+        "utilized",
+        "applied"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "written down",
+        "made",
+        "jotted down"
+      ],
+      "de": "(Notizen) machen, anfertigen"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give the reason for something",
+      "synonyms": [
+        "account for",
+        "clarify",
+        "make clear"
+      ],
+      "de": "erklären"
+    },
+    "advantage": {
+      "lemma": "advantage",
+      "pos": "noun",
+      "definition": "something that puts one in a better position than others",
+      "synonyms": [
+        "edge",
+        "benefit",
+        "superiority"
+      ],
+      "de": "der Vorteil"
+    },
+    "audience": {
+      "lemma": "audience",
+      "pos": "noun",
+      "definition": "the people who read or listen to something",
+      "synonyms": [
+        "readers",
+        "listeners",
+        "public"
+      ],
+      "de": "das Publikum, die Leserschaft"
+    },
+    "unfamiliar": {
+      "lemma": "unfamiliar",
+      "pos": "adjective",
+      "definition": "not knowing about something",
+      "synonyms": [
+        "unacquainted",
+        "new to",
+        "unaware of"
+      ],
+      "de": "nicht vertraut, unbekannt"
+    },
+    "processes": {
+      "lemma": "process",
+      "pos": "noun",
+      "definition": "a method of doing or making something",
+      "synonyms": [
+        "methods",
+        "techniques",
+        "procedures"
+      ],
+      "de": "das Verfahren"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "calotypes": {
+      "lemma": "calotype",
+      "pos": "noun",
+      "definition": "an early photograph made by the paper negative process",
+      "synonyms": [
+        "paper negatives",
+        "talbotypes"
+      ],
+      "de": "die Kalotypie"
+    },
+    "images": {
+      "lemma": "image",
+      "pos": "noun",
+      "definition": "a picture or representation of something",
+      "synonyms": [
+        "picture",
+        "depiction",
+        "illustration"
+      ],
+      "de": "das Bild, die Abbildung"
+    },
+    "yielded": {
+      "lemma": "yield",
+      "pos": "verb",
+      "definition": "to produce",
+      "synonyms": [
+        "produced",
+        "gave",
+        "generated"
+      ],
+      "de": "ergeben, liefern"
+    }
+  }
+}

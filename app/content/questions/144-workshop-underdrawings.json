@@ -1,0 +1,981 @@
+{
+  "id": "q-workshop-underdrawings",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "blocks": [
+    {
+      "text": "Because the panels produced in the workshop of the fifteenth-century Flemish painter Dieric Aelbrecht are remarkably uniform in finish, art historians have generally assumed that assistants painted them from his designs, with Aelbrecht himself contributing little beyond the initial drawings. Infrared imaging, which reveals the underdrawing hidden beneath a painting's surface layers, complicates this account. In a study of nineteen panels, conservator Lotte Haverkamp found that the underdrawings vary considerably, some fluent and heavily revised, others stiff and apparently traced, while the painted surfaces show no corresponding variation. Haverkamp proposes that the uniform finish was itself a deliberate product of the workshop, a polish applied over quite different working processes, and therefore cannot by itself reveal who did what."
+    }
+  ],
+  "question": "Which choice best states the main idea of the text?",
+  "choices": {
+    "A": "According to Haverkamp, Aelbrecht himself painted the panels whose underdrawings are fluent and heavily revised, while assistants painted the rest.",
+    "B": "Infrared imaging reveals that Aelbrecht's assistants were far more skilled draftsmen than art historians had previously believed them to be.",
+    "C": "Haverkamp's findings suggest that the panels' uniform surfaces conceal varied working methods, making uniformity unreliable evidence of authorship.",
+    "D": "Art historians were right that assistants painted the panels, although infrared imaging shows that they sometimes traced Aelbrecht's designs."
+  },
+  "answer": "C",
+  "explanation": "The traditional view infers authorship from the uniform finish. Haverkamp finds varied underdrawings beneath identical-looking surfaces and concludes that the finish was a deliberate polish that \"cannot by itself reveal who did what\". C states that conclusion without assigning any panel to anyone.",
+  "why": {
+    "A": "Overreaches. Haverkamp attributes no panel to Aelbrecht; her point is that the surface cannot settle who did what.",
+    "B": "Unsupported. The text compares no one's skill, and stiff, traced underdrawings hardly suggest unexpected skill.",
+    "D": "Half right at best. Some underdrawings look traced, but Haverkamp's point is that the surface evidence cannot confirm the traditional attribution, not that it was correct."
+  },
+  "glossary": {
+    "panels": {
+      "lemma": "panel",
+      "pos": "noun",
+      "definition": "a flat board of wood on which a picture is painted",
+      "synonyms": [
+        "board",
+        "panel painting",
+        "tablet"
+      ],
+      "de": "die Tafel, das Tafelbild"
+    },
+    "produced": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to make or create something",
+      "synonyms": [
+        "made",
+        "created",
+        "turned out"
+      ],
+      "de": "herstellen, anfertigen"
+    },
+    "workshop": {
+      "lemma": "workshop",
+      "pos": "noun",
+      "definition": "a place where a group of artists or craftspeople work together",
+      "synonyms": [
+        "studio",
+        "atelier",
+        "workroom"
+      ],
+      "de": "die Werkstatt, das Atelier"
+    },
+    "fifteenth-century": {
+      "lemma": "fifteenth-century",
+      "pos": "adjective",
+      "definition": "from the fifteenth century, the 1400s",
+      "synonyms": [
+        "of the 1400s"
+      ],
+      "de": "aus dem 15. Jahrhundert"
+    },
+    "flemish": {
+      "lemma": "Flemish",
+      "pos": "proper noun",
+      "definition": "from Flanders, the northern part of present-day Belgium",
+      "synonyms": [],
+      "de": "flämisch"
+    },
+    "painter": {
+      "lemma": "painter",
+      "pos": "noun",
+      "definition": "an artist who paints pictures",
+      "synonyms": [
+        "artist",
+        "master"
+      ],
+      "de": "der Maler, die Malerin"
+    },
+    "dieric": {
+      "lemma": "Dieric",
+      "pos": "proper noun",
+      "definition": "first name of Dieric Aelbrecht, a painter in the text",
+      "synonyms": [],
+      "de": "Dieric (Vorname)"
+    },
+    "aelbrecht": {
+      "lemma": "Aelbrecht",
+      "pos": "proper noun",
+      "definition": "surname of Dieric Aelbrecht, a fifteenth-century Flemish painter in the text",
+      "synonyms": [],
+      "de": "Aelbrecht (Nachname)"
+    },
+    "remarkably": {
+      "lemma": "remarkably",
+      "pos": "adverb",
+      "definition": "to a surprising or unusual degree",
+      "synonyms": [
+        "surprisingly",
+        "strikingly",
+        "extraordinarily"
+      ],
+      "de": "bemerkenswert, erstaunlich"
+    },
+    "uniform": {
+      "lemma": "uniform",
+      "pos": "adjective",
+      "definition": "the same throughout; not varying",
+      "synonyms": [
+        "consistent",
+        "even",
+        "identical",
+        "homogeneous"
+      ],
+      "de": "einheitlich, gleichförmig"
+    },
+    "finish": {
+      "lemma": "finish",
+      "pos": "noun",
+      "definition": "the final surface and look of a painted or made object",
+      "synonyms": [
+        "surface",
+        "polish",
+        "appearance"
+      ],
+      "de": "die Oberfläche, der letzte Schliff"
+    },
+    "art": {
+      "lemma": "art",
+      "pos": "noun",
+      "definition": "paintings, drawings and other visual works as a subject of study",
+      "synonyms": [
+        "fine art",
+        "visual art"
+      ],
+      "de": "die Kunst"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "generally": {
+      "lemma": "generally",
+      "pos": "adverb",
+      "definition": "usually; by most people",
+      "synonyms": [
+        "usually",
+        "commonly",
+        "widely"
+      ],
+      "de": "allgemein, gewöhnlich"
+    },
+    "assumed": {
+      "lemma": "assume",
+      "pos": "verb",
+      "definition": "to believe something is true without proof",
+      "synonyms": [
+        "suppose",
+        "presume",
+        "take for granted"
+      ],
+      "de": "annehmen, voraussetzen"
+    },
+    "assistants": {
+      "lemma": "assistant",
+      "pos": "noun",
+      "definition": "a person who helps a master with work",
+      "synonyms": [
+        "helper",
+        "aide",
+        "apprentice"
+      ],
+      "de": "der Gehilfe, der Assistent"
+    },
+    "painted": {
+      "lemma": "paint",
+      "pos": "verb",
+      "definition": "to put a picture or design on a surface with paint",
+      "synonyms": [
+        "decorate",
+        "color",
+        "mark"
+      ],
+      "de": "bemalen"
+    },
+    "designs": {
+      "lemma": "design",
+      "pos": "noun",
+      "definition": "a drawing or plan from which a work is made",
+      "synonyms": [
+        "plan",
+        "drawing",
+        "pattern",
+        "sketch"
+      ],
+      "de": "der Entwurf"
+    },
+    "contributing": {
+      "lemma": "contribute",
+      "pos": "verb",
+      "definition": "to give or add something to a shared work",
+      "synonyms": [
+        "adding",
+        "supplying",
+        "providing"
+      ],
+      "de": "beitragen"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "pronoun",
+      "definition": "only a small amount; not much",
+      "synonyms": [
+        "not much",
+        "hardly anything",
+        "scarcely anything"
+      ],
+      "de": "wenig"
+    },
+    "initial": {
+      "lemma": "initial",
+      "pos": "adjective",
+      "definition": "coming at the beginning",
+      "synonyms": [
+        "first",
+        "early",
+        "preliminary"
+      ],
+      "de": "anfänglich, erste"
+    },
+    "drawings": {
+      "lemma": "drawing",
+      "pos": "noun",
+      "definition": "a picture made with a pencil, pen or brush in lines",
+      "synonyms": [
+        "sketch",
+        "design",
+        "study"
+      ],
+      "de": "die Zeichnung"
+    },
+    "infrared": {
+      "lemma": "infrared",
+      "pos": "adjective",
+      "definition": "using light just beyond red, invisible to the human eye",
+      "synonyms": [
+        "IR",
+        "heat-sensing"
+      ],
+      "de": "Infrarot-"
+    },
+    "imaging": {
+      "lemma": "imaging",
+      "pos": "noun",
+      "definition": "the making of pictures of something, often of what the eye cannot see",
+      "synonyms": [
+        "scanning",
+        "photography",
+        "visualization"
+      ],
+      "de": "die Bildgebung"
+    },
+    "reveals": {
+      "lemma": "reveal",
+      "pos": "verb",
+      "definition": "to make something known that was hidden",
+      "synonyms": [
+        "shows",
+        "discloses",
+        "uncovers"
+      ],
+      "de": "enthüllen, offenbaren"
+    },
+    "underdrawing": {
+      "lemma": "underdrawing",
+      "pos": "noun",
+      "definition": "the drawing an artist makes on a surface before painting over it",
+      "synonyms": [
+        "preliminary drawing",
+        "sketch",
+        "layout"
+      ],
+      "de": "die Unterzeichnung"
+    },
+    "hidden": {
+      "lemma": "hidden",
+      "pos": "adjective",
+      "definition": "not able to be seen",
+      "synonyms": [
+        "concealed",
+        "covered",
+        "invisible"
+      ],
+      "de": "verborgen"
+    },
+    "beneath": {
+      "lemma": "beneath",
+      "pos": "preposition",
+      "definition": "under; below",
+      "synonyms": [
+        "under",
+        "below",
+        "underneath"
+      ],
+      "de": "unter, unterhalb"
+    },
+    "painting": {
+      "lemma": "painting",
+      "pos": "noun",
+      "definition": "a picture made with paint",
+      "synonyms": [
+        "picture",
+        "artwork",
+        "canvas"
+      ],
+      "de": "das Gemälde, das Bild"
+    },
+    "surface": {
+      "lemma": "surface",
+      "pos": "noun",
+      "definition": "the outside or top layer of something",
+      "synonyms": [
+        "exterior",
+        "face",
+        "outside"
+      ],
+      "de": "die Oberfläche"
+    },
+    "layers": {
+      "lemma": "layer",
+      "pos": "noun",
+      "definition": "a level of material lying over or under another",
+      "synonyms": [
+        "stratum",
+        "bed",
+        "level"
+      ],
+      "de": "die Schicht"
+    },
+    "complicates": {
+      "lemma": "complicate",
+      "pos": "verb",
+      "definition": "to make something less simple or clear",
+      "synonyms": [
+        "muddy",
+        "confuse",
+        "challenge"
+      ],
+      "de": "verkomplizieren, erschweren"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "noun",
+      "definition": "an explanation or description of events",
+      "synonyms": [
+        "explanation",
+        "version",
+        "interpretation"
+      ],
+      "de": "die Darstellung, die Erklärung"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a detailed piece of research on a subject",
+      "synonyms": [
+        "research",
+        "investigation",
+        "analysis"
+      ],
+      "de": "die Studie, die Untersuchung"
+    },
+    "nineteen": {
+      "lemma": "nineteen",
+      "pos": "number",
+      "definition": "the number 19",
+      "synonyms": [
+        "19"
+      ],
+      "de": "neunzehn"
+    },
+    "conservator": {
+      "lemma": "conservator",
+      "pos": "noun",
+      "definition": "a person whose job is to protect and repair works of art",
+      "synonyms": [
+        "restorer",
+        "preserver",
+        "curator"
+      ],
+      "de": "der Restaurator, die Restauratorin"
+    },
+    "lotte": {
+      "lemma": "Lotte",
+      "pos": "proper noun",
+      "definition": "first name of Lotte Haverkamp, a conservator in the text",
+      "synonyms": [],
+      "de": "Lotte (Vorname)"
+    },
+    "haverkamp": {
+      "lemma": "Haverkamp",
+      "pos": "proper noun",
+      "definition": "surname of Lotte Haverkamp, a conservator in the text",
+      "synonyms": [],
+      "de": "Haverkamp (Nachname)"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "underdrawings": {
+      "lemma": "underdrawing",
+      "pos": "noun",
+      "definition": "the drawing an artist makes on a surface before painting over it",
+      "synonyms": [
+        "preliminary drawing",
+        "sketch",
+        "layout"
+      ],
+      "de": "die Unterzeichnung"
+    },
+    "vary": {
+      "lemma": "vary",
+      "pos": "verb",
+      "definition": "to be different from one another",
+      "synonyms": [
+        "differ",
+        "diverge",
+        "range"
+      ],
+      "de": "variieren, sich unterscheiden"
+    },
+    "considerably": {
+      "lemma": "considerably",
+      "pos": "adverb",
+      "definition": "by a large amount",
+      "synonyms": [
+        "significantly",
+        "substantially",
+        "much"
+      ],
+      "de": "erheblich, beträchtlich"
+    },
+    "fluent": {
+      "lemma": "fluent",
+      "pos": "adjective",
+      "definition": "able to speak a language easily and well",
+      "synonyms": [
+        "proficient",
+        "articulate",
+        "skilled"
+      ],
+      "de": "fließend"
+    },
+    "heavily": {
+      "lemma": "heavily",
+      "pos": "adverb",
+      "definition": "to a great degree; in large amounts",
+      "synonyms": [
+        "substantially",
+        "greatly",
+        "extensively"
+      ],
+      "de": "stark, in großem Umfang"
+    },
+    "revised": {
+      "lemma": "revise",
+      "pos": "verb",
+      "definition": "to change or alter something",
+      "synonyms": [
+        "altered",
+        "modified",
+        "amended"
+      ],
+      "de": "überarbeiten, abändern"
+    },
+    "others": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "definition": "other people",
+      "synonyms": [
+        "other people",
+        "the rest"
+      ],
+      "de": "andere"
+    },
+    "stiff": {
+      "lemma": "stiff",
+      "pos": "adjective",
+      "definition": "awkward and not relaxed or natural",
+      "synonyms": [
+        "rigid",
+        "wooden",
+        "stilted",
+        "labored"
+      ],
+      "de": "steif, ungelenk"
+    },
+    "apparently": {
+      "lemma": "apparently",
+      "pos": "adverb",
+      "definition": "as far as one can tell from the evidence",
+      "synonyms": [
+        "seemingly",
+        "evidently",
+        "it appears"
+      ],
+      "de": "offenbar, anscheinend"
+    },
+    "traced": {
+      "lemma": "trace",
+      "pos": "verb",
+      "definition": "to find out where something came from",
+      "synonyms": [
+        "track down",
+        "follow back",
+        "identify"
+      ],
+      "de": "zurückverfolgen"
+    },
+    "surfaces": {
+      "lemma": "surface",
+      "pos": "noun",
+      "definition": "the outside or top layer of something",
+      "synonyms": [
+        "exterior",
+        "face",
+        "outside"
+      ],
+      "de": "die Oberfläche"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to have a visible sign or feature",
+      "synonyms": [
+        "display",
+        "exhibit",
+        "reveal"
+      ],
+      "de": "zeigen, aufweisen"
+    },
+    "corresponding": {
+      "lemma": "corresponding",
+      "pos": "adjective",
+      "definition": "matching or similar",
+      "synonyms": [
+        "matching",
+        "equivalent",
+        "parallel"
+      ],
+      "de": "entsprechend"
+    },
+    "variation": {
+      "lemma": "variation",
+      "pos": "noun",
+      "definition": "a difference between things of the same kind",
+      "synonyms": [
+        "difference",
+        "variety",
+        "diversity"
+      ],
+      "de": "die Abweichung, die Variation"
+    },
+    "proposes": {
+      "lemma": "propose",
+      "pos": "verb",
+      "definition": "to suggest an idea for others to consider",
+      "synonyms": [
+        "suggest",
+        "put forward",
+        "offer"
+      ],
+      "de": "vorschlagen"
+    },
+    "deliberate": {
+      "lemma": "deliberate",
+      "pos": "adjective",
+      "definition": "done on purpose",
+      "synonyms": [
+        "intentional",
+        "intended",
+        "planned",
+        "conscious"
+      ],
+      "de": "bewusst, absichtlich"
+    },
+    "product": {
+      "lemma": "product",
+      "pos": "noun",
+      "definition": "something that results from a process or effort",
+      "synonyms": [
+        "result",
+        "outcome",
+        "creation"
+      ],
+      "de": "das Produkt, das Ergebnis"
+    },
+    "polish": {
+      "lemma": "polish",
+      "pos": "noun",
+      "definition": "a refined, skilled quality",
+      "synonyms": [
+        "refinement",
+        "finish",
+        "elegance"
+      ],
+      "de": "der Schliff, die Eleganz"
+    },
+    "applied": {
+      "lemma": "apply",
+      "pos": "verb",
+      "definition": "to put a substance onto a surface",
+      "synonyms": [
+        "laid on",
+        "spread",
+        "coated"
+      ],
+      "de": "auftragen"
+    },
+    "different": {
+      "lemma": "different",
+      "pos": "adjective",
+      "definition": "not the same as another",
+      "synonyms": [
+        "distinct",
+        "various",
+        "separate"
+      ],
+      "de": "verschieden, unterschiedlich"
+    },
+    "working": {
+      "lemma": "working",
+      "pos": "adjective",
+      "definition": "relating to how a task is carried out ('working processes')",
+      "synonyms": [
+        "operational",
+        "practical",
+        "production"
+      ],
+      "de": "Arbeits-"
+    },
+    "processes": {
+      "lemma": "process",
+      "pos": "noun",
+      "definition": "a series of steps taken to make something",
+      "synonyms": [
+        "procedure",
+        "method",
+        "technique"
+      ],
+      "de": "der Prozess, das Verfahren"
+    },
+    "therefore": {
+      "lemma": "therefore",
+      "pos": "adverb",
+      "definition": "for that reason; as a result",
+      "synonyms": [
+        "thus",
+        "consequently",
+        "hence"
+      ],
+      "de": "deshalb, daher"
+    },
+    "reveal": {
+      "lemma": "reveal",
+      "pos": "verb",
+      "definition": "to make known",
+      "synonyms": [
+        "show",
+        "disclose",
+        "expose"
+      ],
+      "de": "enthüllen, zeigen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to express something clearly in words",
+      "synonyms": [
+        "express",
+        "declare",
+        "say"
+      ],
+      "de": "darlegen, angeben"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or point being expressed",
+      "synonyms": [
+        "point",
+        "concept",
+        "message"
+      ],
+      "de": "die Idee, der Gedanke"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "according": {
+      "lemma": "according",
+      "pos": "preposition",
+      "definition": "'according to': as stated by",
+      "synonyms": [
+        "as reported by",
+        "in the view of",
+        "per"
+      ],
+      "de": "laut, gemäß"
+    },
+    "rest": {
+      "lemma": "rest",
+      "pos": "noun",
+      "definition": "'the rest': the remaining ones",
+      "synonyms": [
+        "remainder",
+        "others",
+        "balance"
+      ],
+      "de": "der Rest, die übrigen"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "a great deal"
+      ],
+      "de": "weit, viel"
+    },
+    "skilled": {
+      "lemma": "skilled",
+      "pos": "adjective",
+      "definition": "having the ability to do something well",
+      "synonyms": [
+        "expert",
+        "accomplished",
+        "able"
+      ],
+      "de": "geschickt, erfahren"
+    },
+    "draftsmen": {
+      "lemma": "draftsman",
+      "pos": "noun",
+      "definition": "a person who draws skillfully",
+      "synonyms": [
+        "drawer",
+        "sketcher",
+        "artist"
+      ],
+      "de": "der Zeichner"
+    },
+    "previously": {
+      "lemma": "previously",
+      "pos": "adverb",
+      "definition": "before; earlier",
+      "synonyms": [
+        "formerly",
+        "before",
+        "earlier"
+      ],
+      "de": "zuvor, bisher"
+    },
+    "believed": {
+      "lemma": "believe",
+      "pos": "verb",
+      "definition": "to think that something is true",
+      "synonyms": [
+        "think",
+        "suppose",
+        "hold"
+      ],
+      "de": "glauben"
+    },
+    "findings": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "result",
+        "discovery",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show or point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "conceal": {
+      "lemma": "conceal",
+      "pos": "verb",
+      "definition": "to hide something so that others cannot see it",
+      "synonyms": [
+        "hide",
+        "cover up",
+        "mask"
+      ],
+      "de": "verbergen, verheimlichen"
+    },
+    "varied": {
+      "lemma": "varied",
+      "pos": "adjective",
+      "definition": "differing from one another",
+      "synonyms": [
+        "diverse",
+        "differing",
+        "assorted"
+      ],
+      "de": "unterschiedlich, verschieden"
+    },
+    "methods": {
+      "lemma": "method",
+      "pos": "noun",
+      "definition": "a particular way of doing something",
+      "synonyms": [
+        "technique",
+        "procedure",
+        "approach"
+      ],
+      "de": "die Methode"
+    },
+    "making": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or create something",
+      "synonyms": [
+        "produce",
+        "create",
+        "shoot"
+      ],
+      "de": "machen, drehen"
+    },
+    "uniformity": {
+      "lemma": "uniformity",
+      "pos": "noun",
+      "definition": "the quality of being the same throughout",
+      "synonyms": [
+        "sameness",
+        "consistency",
+        "evenness"
+      ],
+      "de": "die Einheitlichkeit, die Gleichförmigkeit"
+    },
+    "unreliable": {
+      "lemma": "unreliable",
+      "pos": "adjective",
+      "definition": "not able to be trusted",
+      "synonyms": [
+        "untrustworthy",
+        "doubtful",
+        "questionable"
+      ],
+      "de": "unzuverlässig"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show whether something is true",
+      "synonyms": [
+        "proof",
+        "support",
+        "data"
+      ],
+      "de": "der Beweis, die Belege"
+    },
+    "authorship": {
+      "lemma": "authorship",
+      "pos": "noun",
+      "definition": "the fact of being the person who made a work",
+      "synonyms": [
+        "origin",
+        "creation",
+        "attribution"
+      ],
+      "de": "die Urheberschaft"
+    },
+    "right": {
+      "lemma": "right",
+      "pos": "adjective",
+      "definition": "correct",
+      "synonyms": [
+        "correct",
+        "accurate",
+        "justified"
+      ],
+      "de": "richtig ('recht haben')"
+    },
+    "shows": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove or make clear",
+      "synonyms": [
+        "demonstrate",
+        "prove",
+        "reveal"
+      ],
+      "de": "zeigen, nachweisen"
+    },
+    "sometimes": {
+      "lemma": "sometimes",
+      "pos": "adverb",
+      "definition": "on some occasions but not always",
+      "synonyms": [
+        "occasionally",
+        "at times",
+        "now and then"
+      ],
+      "de": "manchmal"
+    }
+  }
+}

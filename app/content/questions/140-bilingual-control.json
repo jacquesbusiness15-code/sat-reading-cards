@@ -1,0 +1,1120 @@
+{
+  "id": "q-bilingual-control",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "blocks": [
+    {
+      "text": "For years, a widely cited line of research held that bilingual people outperform monolinguals on tasks requiring them to ignore distracting information, presumably because constantly managing two languages exercises the mind's control systems. Several large recent studies, however, have failed to find any such advantage. Psychologist Lena Szabo argues that these failures do not show that bilingualism lacks cognitive effects; the trouble, she contends, is that researchers have treated bilinguals as a single group. In her data, bilinguals who switched between languages many times a day showed modest gains on control tasks, while equally fluent bilinguals who kept each language to a separate setting, such as one at home and one at work, showed none. Studies mixing the two kinds of speakers, she notes, would be expected to yield inconsistent results."
+    }
+  ],
+  "question": "Which choice best states the main idea of the text?",
+  "choices": {
+    "A": "Szabo suggests that mixed findings about a bilingual advantage may stem from grouping together bilinguals whose language habits differ.",
+    "B": "Recent large studies have established that speaking two languages provides no advantage on tasks that require ignoring distractions.",
+    "C": "Bilinguals who use one language at home and another at work are less fluent than bilinguals who switch between languages often.",
+    "D": "Frequent language switching, Szabo argues, is the most effective way for adults to strengthen their mental control."
+  },
+  "answer": "A",
+  "explanation": "After the concession (large studies found no advantage), Szabo's point is that \"bilingual\" hides two groups: frequent switchers show modest gains, separate-setting users none, so pooled studies give mixed results. A states this with her hedge.",
+  "why": {
+    "B": "Takes the concession for the conclusion. Szabo argues that the null results do not show bilingualism lacks effects.",
+    "C": "Contradicted. The text calls the two groups \"equally fluent\"; they differ in how they use their languages.",
+    "D": "Overreaches. Szabo found modest gains among frequent switchers but compared no methods of strengthening mental control."
+  },
+  "glossary": {
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "twelvemonth"
+      ],
+      "de": "das Jahr"
+    },
+    "widely": {
+      "lemma": "widely",
+      "pos": "adverb",
+      "definition": "by many people; over a large area",
+      "synonyms": [
+        "broadly",
+        "extensively",
+        "commonly"
+      ],
+      "de": "weithin, vielfach"
+    },
+    "cited": {
+      "lemma": "cited",
+      "pos": "adjective",
+      "definition": "mentioned or quoted as an authority or example",
+      "synonyms": [
+        "quoted",
+        "referenced",
+        "mentioned"
+      ],
+      "de": "zitiert"
+    },
+    "line": {
+      "lemma": "line",
+      "pos": "noun",
+      "definition": "a series of connected studies or ideas",
+      "synonyms": [
+        "series",
+        "strand",
+        "body"
+      ],
+      "de": "die Reihe, der Strang"
+    },
+    "research": {
+      "lemma": "research",
+      "pos": "noun",
+      "definition": "careful study done to discover new facts",
+      "synonyms": [
+        "study",
+        "investigation",
+        "inquiry"
+      ],
+      "de": "die Forschung"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to claim or believe that something is true",
+      "synonyms": [
+        "maintain",
+        "claim",
+        "assert"
+      ],
+      "de": "behaupten, vertreten"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "definition": "persons; human beings",
+      "synonyms": [
+        "persons",
+        "individuals",
+        "humans"
+      ],
+      "de": "die Menschen, die Leute"
+    },
+    "ignore": {
+      "lemma": "ignore",
+      "pos": "verb",
+      "definition": "to pay no attention to something",
+      "synonyms": [
+        "disregard",
+        "overlook",
+        "neglect"
+      ],
+      "de": "ignorieren"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "languages": {
+      "lemma": "language",
+      "pos": "noun",
+      "definition": "a system of words and grammar used by a group of people to communicate",
+      "synonyms": [
+        "tongue",
+        "speech",
+        "idiom"
+      ],
+      "de": "die Sprache"
+    },
+    "mind": {
+      "lemma": "mind",
+      "pos": "noun",
+      "definition": "the part of a person that thinks and feels",
+      "synonyms": [
+        "consciousness",
+        "intellect",
+        "psyche"
+      ],
+      "de": "der Geist, das Bewusstsein"
+    },
+    "control": {
+      "lemma": "control",
+      "pos": "noun",
+      "definition": "the ability to direct and manage one's attention and actions",
+      "synonyms": [
+        "regulation",
+        "management",
+        "self-command"
+      ],
+      "de": "die Kontrolle, die Steuerung"
+    },
+    "systems": {
+      "lemma": "system",
+      "pos": "noun",
+      "definition": "a set of connected parts that work together",
+      "synonyms": [
+        "networks",
+        "structures",
+        "arrangements"
+      ],
+      "de": "das System"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not a lot",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big in size or amount",
+      "synonyms": [
+        "big",
+        "great",
+        "considerable"
+      ],
+      "de": "groß"
+    },
+    "recent": {
+      "lemma": "recent",
+      "pos": "adjective",
+      "definition": "happening a short time ago",
+      "synonyms": [
+        "new",
+        "latest",
+        "current"
+      ],
+      "de": "neu, jüngst"
+    },
+    "studies": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a piece of research",
+      "synonyms": [
+        "research",
+        "investigation",
+        "inquiry"
+      ],
+      "de": "die Studie"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a contrast with what was said before",
+      "synonyms": [
+        "but",
+        "yet",
+        "nevertheless"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "failed": {
+      "lemma": "fail",
+      "pos": "verb",
+      "definition": "to not succeed in doing something",
+      "synonyms": [
+        "not manage",
+        "miss",
+        "fall short"
+      ],
+      "de": "scheitern, nicht gelingen"
+    },
+    "find": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover by searching",
+      "synonyms": [
+        "locate",
+        "discover",
+        "identify"
+      ],
+      "de": "finden"
+    },
+    "advantage": {
+      "lemma": "advantage",
+      "pos": "noun",
+      "definition": "something that puts one in a better position than others",
+      "synonyms": [
+        "edge",
+        "benefit",
+        "superiority"
+      ],
+      "de": "der Vorteil"
+    },
+    "psychologist": {
+      "lemma": "psychologist",
+      "pos": "noun",
+      "definition": "an expert who studies the mind and behavior",
+      "synonyms": [
+        "behavioral scientist",
+        "mind researcher"
+      ],
+      "de": "der Psychologe, die Psychologin"
+    },
+    "lena": {
+      "lemma": "Lena",
+      "pos": "proper noun",
+      "definition": "first name of Lena Szabo, a psychologist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Psychologin"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove or make clear",
+      "synonyms": [
+        "prove",
+        "demonstrate",
+        "establish"
+      ],
+      "de": "zeigen, beweisen"
+    },
+    "lacks": {
+      "lemma": "lack",
+      "pos": "verb",
+      "definition": "to be without something",
+      "synonyms": [
+        "miss",
+        "want",
+        "be without"
+      ],
+      "de": "fehlen, entbehren"
+    },
+    "cognitive": {
+      "lemma": "cognitive",
+      "pos": "adjective",
+      "definition": "relating to thinking, learning and memory",
+      "synonyms": [
+        "mental",
+        "intellectual",
+        "psychological"
+      ],
+      "de": "kognitiv"
+    },
+    "contends": {
+      "lemma": "contend",
+      "pos": "verb",
+      "definition": "to argue that something is true",
+      "synonyms": [
+        "argue",
+        "maintain",
+        "claim"
+      ],
+      "de": "behaupten, die Ansicht vertreten"
+    },
+    "researchers": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies something carefully to find out new facts",
+      "synonyms": [
+        "scientist",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Forscher, die Forscherin"
+    },
+    "treated": {
+      "lemma": "treat",
+      "pos": "verb",
+      "definition": "to regard something in a particular way",
+      "synonyms": [
+        "regard",
+        "consider",
+        "view"
+      ],
+      "de": "behandeln, betrachten"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "definition": "just one",
+      "synonyms": [
+        "one",
+        "sole",
+        "lone"
+      ],
+      "de": "einzig, einzeln"
+    },
+    "group": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of things considered together",
+      "synonyms": [
+        "set",
+        "cluster",
+        "batch"
+      ],
+      "de": "die Gruppe"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and measurements collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "findings"
+      ],
+      "de": "die Daten"
+    },
+    "switched": {
+      "lemma": "switch",
+      "pos": "verb",
+      "definition": "to change from one thing to another",
+      "synonyms": [
+        "changed",
+        "moved",
+        "converted"
+      ],
+      "de": "umgestiegen, gewechselt"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "an occasion when something happens",
+      "synonyms": [
+        "occasion",
+        "instance",
+        "moment"
+      ],
+      "de": "das Mal, die Gelegenheit"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period of twenty-four hours, or the time when it is light",
+      "synonyms": [
+        "daytime",
+        "twenty-four hours"
+      ],
+      "de": "der Tag"
+    },
+    "showed": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to have a visible sign of something",
+      "synonyms": [
+        "display",
+        "reveal",
+        "exhibit"
+      ],
+      "de": "zeigen, aufweisen"
+    },
+    "modest": {
+      "lemma": "modest",
+      "pos": "adjective",
+      "definition": "limited; not claiming too much",
+      "synonyms": [
+        "limited",
+        "moderate",
+        "restrained"
+      ],
+      "de": "bescheiden, gemäßigt"
+    },
+    "gains": {
+      "lemma": "gain",
+      "pos": "noun",
+      "definition": "an increase or benefit",
+      "synonyms": [
+        "benefits",
+        "profits",
+        "advantages"
+      ],
+      "de": "der Gewinn, der Zuwachs"
+    },
+    "equally": {
+      "lemma": "equally",
+      "pos": "adverb",
+      "definition": "to the same degree",
+      "synonyms": [
+        "evenly",
+        "alike",
+        "just as much"
+      ],
+      "de": "gleichermaßen"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to limit something to a certain place (\"keep to\")",
+      "synonyms": [
+        "confine",
+        "restrict",
+        "limit"
+      ],
+      "de": "beschränken"
+    },
+    "language": {
+      "lemma": "language",
+      "pos": "noun",
+      "definition": "a system of words and grammar used by a group of people to communicate",
+      "synonyms": [
+        "tongue",
+        "speech",
+        "idiom"
+      ],
+      "de": "die Sprache"
+    },
+    "separate": {
+      "lemma": "separate",
+      "pos": "adjective",
+      "definition": "different and not joined together",
+      "synonyms": [
+        "distinct",
+        "different",
+        "independent"
+      ],
+      "de": "getrennt, verschieden"
+    },
+    "setting": {
+      "lemma": "setting",
+      "pos": "noun",
+      "definition": "the place or situation in which something happens",
+      "synonyms": [
+        "context",
+        "environment",
+        "situation"
+      ],
+      "de": "das Umfeld, der Rahmen"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "noun",
+      "definition": "the place where one lives (\"at home\")",
+      "synonyms": [
+        "house",
+        "household",
+        "residence"
+      ],
+      "de": "das Zuhause"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "the place where one has a job (\"at work\")",
+      "synonyms": [
+        "workplace",
+        "job",
+        "office"
+      ],
+      "de": "die Arbeit"
+    },
+    "none": {
+      "lemma": "none",
+      "pos": "pronoun",
+      "definition": "not any (here: no gains at all)",
+      "synonyms": [
+        "not any",
+        "nothing",
+        "zero"
+      ],
+      "de": "keine"
+    },
+    "kinds": {
+      "lemma": "kind",
+      "pos": "noun",
+      "definition": "a type or sort",
+      "synonyms": [
+        "types",
+        "sorts",
+        "varieties"
+      ],
+      "de": "die Art, die Sorte"
+    },
+    "speakers": {
+      "lemma": "speaker",
+      "pos": "noun",
+      "definition": "a person who speaks a particular language",
+      "synonyms": [
+        "user",
+        "talker"
+      ],
+      "de": "der Sprecher"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to mention or point out",
+      "synonyms": [
+        "observe",
+        "remark",
+        "point out"
+      ],
+      "de": "bemerken, feststellen"
+    },
+    "expected": {
+      "lemma": "expect",
+      "pos": "verb",
+      "definition": "to think that something will or should happen",
+      "synonyms": [
+        "anticipate",
+        "await",
+        "count on"
+      ],
+      "de": "erwarten"
+    },
+    "yield": {
+      "lemma": "yield",
+      "pos": "verb",
+      "definition": "to produce a result",
+      "synonyms": [
+        "produce",
+        "give",
+        "generate"
+      ],
+      "de": "ergeben, liefern"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "what is found at the end of an experiment or study",
+      "synonyms": [
+        "findings",
+        "outcomes",
+        "data"
+      ],
+      "de": "das Ergebnis"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to express something clearly in words",
+      "synonyms": [
+        "express",
+        "declare",
+        "say"
+      ],
+      "de": "darlegen, angeben"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or point being expressed",
+      "synonyms": [
+        "point",
+        "concept",
+        "message"
+      ],
+      "de": "die Idee, der Gedanke"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "suggests": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to make something seem likely",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen, hindeuten auf"
+    },
+    "findings": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "result",
+        "discovery",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "stem": {
+      "lemma": "stem",
+      "pos": "verb",
+      "definition": "to come from or be caused by (\"stem from\")",
+      "synonyms": [
+        "arise",
+        "result",
+        "come"
+      ],
+      "de": "herrühren, stammen (von)"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "definition": "as a whole; in combination",
+      "synonyms": [
+        "combined",
+        "jointly",
+        "collectively"
+      ],
+      "de": "zusammen"
+    },
+    "habits": {
+      "lemma": "habit",
+      "pos": "noun",
+      "definition": "a settled way of acting or thinking that is repeated without effort",
+      "synonyms": [
+        "custom",
+        "tendency",
+        "routine"
+      ],
+      "de": "die Gewohnheit"
+    },
+    "differ": {
+      "lemma": "differ",
+      "pos": "verb",
+      "definition": "to be not the same",
+      "synonyms": [
+        "vary",
+        "diverge",
+        "contrast"
+      ],
+      "de": "sich unterscheiden"
+    },
+    "established": {
+      "lemma": "establish",
+      "pos": "verb",
+      "definition": "to prove that something is true",
+      "synonyms": [
+        "prove",
+        "demonstrate",
+        "confirm"
+      ],
+      "de": "nachweisen, belegen"
+    },
+    "require": {
+      "lemma": "require",
+      "pos": "verb",
+      "definition": "to need",
+      "synonyms": [
+        "need",
+        "demand",
+        "call for"
+      ],
+      "de": "erfordern"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "noun",
+      "definition": "the act of using something",
+      "synonyms": [
+        "employment",
+        "application",
+        "circulation"
+      ],
+      "de": "der Gebrauch, die Verwendung"
+    },
+    "switching": {
+      "lemma": "switch",
+      "pos": "verb",
+      "definition": "to change from one thing to another",
+      "synonyms": [
+        "changing",
+        "converting",
+        "moving"
+      ],
+      "de": "umstellen, wechseln"
+    },
+    "effective": {
+      "lemma": "effective",
+      "pos": "adjective",
+      "definition": "producing the desired result",
+      "synonyms": [
+        "successful",
+        "useful",
+        "potent"
+      ],
+      "de": "wirksam, effektiv"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "a method of doing something",
+      "synonyms": [
+        "means",
+        "method",
+        "approach"
+      ],
+      "de": "der Weg, die Methode"
+    },
+    "adults": {
+      "lemma": "adult",
+      "pos": "noun",
+      "definition": "a fully grown person",
+      "synonyms": [
+        "grown-up",
+        "mature person"
+      ],
+      "de": "der/die Erwachsene"
+    },
+    "bilingual": {
+      "lemma": "bilingual",
+      "pos": "adjective",
+      "definition": "able to use two languages",
+      "synonyms": [
+        "two-language",
+        "dual-language"
+      ],
+      "de": "zweisprachig"
+    },
+    "outperform": {
+      "lemma": "outperform",
+      "pos": "verb",
+      "definition": "to do better than someone",
+      "synonyms": [
+        "surpass",
+        "outdo",
+        "beat"
+      ],
+      "de": "übertreffen"
+    },
+    "monolinguals": {
+      "lemma": "monolingual",
+      "pos": "noun",
+      "definition": "a person who uses only one language",
+      "synonyms": [
+        "one-language speaker",
+        "unilingual"
+      ],
+      "de": "der/die Einsprachige"
+    },
+    "tasks": {
+      "lemma": "task",
+      "pos": "noun",
+      "definition": "a piece of work to be done, here in a psychology test",
+      "synonyms": [
+        "exercise",
+        "assignment",
+        "test"
+      ],
+      "de": "die Aufgabe"
+    },
+    "requiring": {
+      "lemma": "require",
+      "pos": "verb",
+      "definition": "to need",
+      "synonyms": [
+        "need",
+        "demand",
+        "call for"
+      ],
+      "de": "erfordern"
+    },
+    "distracting": {
+      "lemma": "distracting",
+      "pos": "adjective",
+      "definition": "drawing attention away from what one should focus on",
+      "synonyms": [
+        "diverting",
+        "disturbing",
+        "interfering"
+      ],
+      "de": "ablenkend"
+    },
+    "presumably": {
+      "lemma": "presumably",
+      "pos": "adverb",
+      "definition": "as one may reasonably suppose",
+      "synonyms": [
+        "probably",
+        "supposedly",
+        "apparently"
+      ],
+      "de": "vermutlich"
+    },
+    "constantly": {
+      "lemma": "constantly",
+      "pos": "adverb",
+      "definition": "all the time",
+      "synonyms": [
+        "always",
+        "continually",
+        "nonstop"
+      ],
+      "de": "ständig"
+    },
+    "managing": {
+      "lemma": "manage",
+      "pos": "verb",
+      "definition": "to control and keep something in order",
+      "synonyms": [
+        "handle",
+        "control",
+        "juggle"
+      ],
+      "de": "bewältigen, steuern"
+    },
+    "exercises": {
+      "lemma": "exercise",
+      "pos": "verb",
+      "definition": "to use something so that it becomes stronger",
+      "synonyms": [
+        "train",
+        "work out",
+        "strengthen"
+      ],
+      "de": "trainieren"
+    },
+    "szabo": {
+      "lemma": "Szabo",
+      "pos": "proper noun",
+      "definition": "surname of Lena Szabo, a psychologist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Psychologin"
+    },
+    "failures": {
+      "lemma": "failure",
+      "pos": "noun",
+      "definition": "a lack of success",
+      "synonyms": [
+        "miss",
+        "non-success",
+        "breakdown"
+      ],
+      "de": "das Scheitern, der Fehlschlag"
+    },
+    "bilingualism": {
+      "lemma": "bilingualism",
+      "pos": "noun",
+      "definition": "the ability to use two languages",
+      "synonyms": [
+        "two-language ability",
+        "dual fluency"
+      ],
+      "de": "die Zweisprachigkeit"
+    },
+    "effects": {
+      "lemma": "effect",
+      "pos": "noun",
+      "definition": "a change caused by something",
+      "synonyms": [
+        "result",
+        "consequence",
+        "impact"
+      ],
+      "de": "die Wirkung"
+    },
+    "trouble": {
+      "lemma": "trouble",
+      "pos": "noun",
+      "definition": "the cause of a problem",
+      "synonyms": [
+        "problem",
+        "difficulty",
+        "flaw"
+      ],
+      "de": "das Problem"
+    },
+    "bilinguals": {
+      "lemma": "bilingual",
+      "pos": "noun",
+      "definition": "a person who uses two languages",
+      "synonyms": [
+        "two-language speaker",
+        "dual speaker"
+      ],
+      "de": "der/die Zweisprachige"
+    },
+    "fluent": {
+      "lemma": "fluent",
+      "pos": "adjective",
+      "definition": "able to speak a language easily and well",
+      "synonyms": [
+        "articulate",
+        "proficient",
+        "expert"
+      ],
+      "de": "fließend, sprachgewandt"
+    },
+    "mixing": {
+      "lemma": "mix",
+      "pos": "verb",
+      "definition": "to combine different things together",
+      "synonyms": [
+        "combine",
+        "blend",
+        "pool"
+      ],
+      "de": "mischen"
+    },
+    "inconsistent": {
+      "lemma": "inconsistent",
+      "pos": "adjective",
+      "definition": "not staying the same; disagreeing with each other",
+      "synonyms": [
+        "contradictory",
+        "variable",
+        "conflicting"
+      ],
+      "de": "widersprüchlich, uneinheitlich"
+    },
+    "mixed": {
+      "lemma": "mixed",
+      "pos": "adjective",
+      "definition": "partly good and partly bad; not all the same",
+      "synonyms": [
+        "inconsistent",
+        "varied",
+        "uneven"
+      ],
+      "de": "gemischt, uneinheitlich"
+    },
+    "grouping": {
+      "lemma": "group",
+      "pos": "verb",
+      "definition": "to put people or things together in one group",
+      "synonyms": [
+        "lump",
+        "classify",
+        "pool"
+      ],
+      "de": "zusammenfassen, gruppieren"
+    },
+    "speaking": {
+      "lemma": "speak",
+      "pos": "verb",
+      "definition": "to be able to use a language",
+      "synonyms": [
+        "use",
+        "know",
+        "talk"
+      ],
+      "de": "sprechen"
+    },
+    "provides": {
+      "lemma": "provide",
+      "pos": "verb",
+      "definition": "to give something",
+      "synonyms": [
+        "give",
+        "supply",
+        "offer"
+      ],
+      "de": "bieten, verschaffen"
+    },
+    "ignoring": {
+      "lemma": "ignore",
+      "pos": "verb",
+      "definition": "to pay no attention to something",
+      "synonyms": [
+        "disregard",
+        "overlook",
+        "tune out"
+      ],
+      "de": "ignorieren"
+    },
+    "distractions": {
+      "lemma": "distraction",
+      "pos": "noun",
+      "definition": "something that draws attention away from a task",
+      "synonyms": [
+        "interruption",
+        "diversion",
+        "disturbance"
+      ],
+      "de": "die Ablenkung"
+    },
+    "switch": {
+      "lemma": "switch",
+      "pos": "verb",
+      "definition": "to change from one thing to another",
+      "synonyms": [
+        "change",
+        "shift",
+        "alternate"
+      ],
+      "de": "wechseln"
+    },
+    "frequent": {
+      "lemma": "frequent",
+      "pos": "adjective",
+      "definition": "happening or doing something often",
+      "synonyms": [
+        "regular",
+        "common",
+        "habitual"
+      ],
+      "de": "häufig"
+    },
+    "strengthen": {
+      "lemma": "strengthen",
+      "pos": "verb",
+      "definition": "to make something stronger",
+      "synonyms": [
+        "reinforce",
+        "boost",
+        "build up"
+      ],
+      "de": "stärken"
+    },
+    "mental": {
+      "lemma": "mental",
+      "pos": "adjective",
+      "definition": "relating to the mind",
+      "synonyms": [
+        "cognitive",
+        "intellectual",
+        "psychological"
+      ],
+      "de": "geistig, mental"
+    }
+  }
+}

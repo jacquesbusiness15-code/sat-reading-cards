@@ -1,0 +1,721 @@
+{
+  "id": "q-ringlet-upslope",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "As the climate warms, many mountain species are expected to move upslope, but a species can appear to shift its range simply by disappearing from its lowest, warmest sites. Ecologist Paola Ferreira-Lund repeated butterfly counts along transects (fixed survey routes) first walked in 1995–1999, when no mountain ringlets were found above 1,600 meters, though museum specimens show that the species once lived as high as 1,900 meters. She argues that the ringlet is not merely losing ground at its lower edge but now occupies sites higher than any where it has ever been recorded."
+    }
+  ],
+  "chart": {
+    "kind": "bar",
+    "title": "Mountain ringlets counted per transect walk",
+    "yLabel": "Butterflies counted (average)",
+    "categories": [
+      "1,000 m",
+      "1,400 m",
+      "1,800 m",
+      "2,100 m"
+    ],
+    "series": [
+      {
+        "name": "1995–1999",
+        "values": [
+          15,
+          17,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "2020–2024",
+        "values": [
+          4,
+          12,
+          8,
+          3
+        ]
+      }
+    ]
+  },
+  "question": "Which choice most effectively uses data from the graph to support Ferreira-Lund's argument?",
+  "choices": {
+    "A": "Counts at 1,000 meters fell from 15 to 4 butterflies, while counts at 1,400 meters fell much less sharply, from 17 to 12.",
+    "B": "Ringlets turned up in the recent surveys at 2,100 meters, though only 3 butterflies were counted there per walk on average.",
+    "C": "At 1,800 meters, where the surveys of 1995–1999 found no ringlets at all, the recent surveys counted an average of 8 per walk.",
+    "D": "Even in the recent surveys, more ringlets were counted at 1,400 meters than at 1,800 and 2,100 meters combined."
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "The claim is that the ringlet now lives higher than it has \"ever been recorded.\" The 1995–1999 surveys found none above 1,600 meters, but the \"though\" clause adds that museum specimens put the species as high as 1,900 meters, so the highest record is 1,900 meters. Only the 2,100-meter transects lie above it, and the ringlet now appears there, even if in small numbers. B is the only choice about a site above every earlier record.",
+  "why": {
+    "A": "True, but it shows the pattern of the other explanation. Heavier losses at the lowest site are what a species merely losing ground at its lower edge would show.",
+    "C": "The strongest trap: a jump from 0 to 8 where the 1995–1999 surveys found none looks like new ground. But museum specimens show the species once lived up to 1,900 meters, so 1,800 meters is a return to old ground, not a site higher than any on record.",
+    "D": "True but unresponsive. Where most ringlets live says nothing about whether any now live above their highest recorded site."
+  },
+  "glossary": {
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employs",
+        "applies",
+        "draws on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and numbers collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ],
+      "de": "die Daten"
+    },
+    "graph": {
+      "lemma": "graph",
+      "pos": "noun",
+      "definition": "a drawing that shows numbers as bars or lines",
+      "synonyms": [
+        "chart",
+        "diagram",
+        "plot"
+      ],
+      "de": "das Diagramm"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to give evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim backed by reasons",
+      "synonyms": [
+        "case",
+        "contention",
+        "position"
+      ],
+      "de": "das Argument, die These"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to claim and give reasons for",
+      "synonyms": [
+        "contends",
+        "maintains",
+        "claims"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to go down in amount",
+      "synonyms": [
+        "dropped",
+        "declined",
+        "decreased"
+      ],
+      "de": "fielen, sanken"
+    },
+    "climate": {
+      "lemma": "climate",
+      "pos": "noun",
+      "definition": "the usual weather of a region over many years",
+      "synonyms": [
+        "weather pattern",
+        "conditions",
+        "atmosphere"
+      ],
+      "de": "das Klima"
+    },
+    "warms": {
+      "lemma": "warm",
+      "pos": "verb",
+      "definition": "to become warmer",
+      "synonyms": [
+        "heats up",
+        "grows warmer"
+      ],
+      "de": "sich erwärmen"
+    },
+    "mountain": {
+      "lemma": "mountain",
+      "pos": "noun",
+      "definition": "a very high hill; here used before a noun",
+      "synonyms": [
+        "peak",
+        "alpine",
+        "highland"
+      ],
+      "de": "der Berg; Berg-"
+    },
+    "species": {
+      "lemma": "species",
+      "pos": "noun",
+      "definition": "a group of living things of the same kind",
+      "synonyms": [
+        "kind",
+        "type",
+        "variety"
+      ],
+      "de": "die Art"
+    },
+    "expected": {
+      "lemma": "expect",
+      "pos": "verb",
+      "definition": "to think something will happen",
+      "synonyms": [
+        "predicted",
+        "anticipated",
+        "forecast"
+      ],
+      "de": "erwartet"
+    },
+    "move": {
+      "lemma": "move",
+      "pos": "verb",
+      "definition": "to go to another place",
+      "synonyms": [
+        "shift",
+        "relocate",
+        "migrate"
+      ],
+      "de": "sich verlagern, ziehen"
+    },
+    "upslope": {
+      "lemma": "upslope",
+      "pos": "adverb",
+      "definition": "toward higher ground on a mountain",
+      "synonyms": [
+        "uphill",
+        "upward",
+        "higher up"
+      ],
+      "de": "hangaufwärts"
+    },
+    "appear": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to seem",
+      "synonyms": [
+        "seem",
+        "look",
+        "come across"
+      ],
+      "de": "scheinen"
+    },
+    "shift": {
+      "lemma": "shift",
+      "pos": "verb",
+      "definition": "to move to a different position",
+      "synonyms": [
+        "move",
+        "change",
+        "relocate"
+      ],
+      "de": "verschieben"
+    },
+    "range": {
+      "lemma": "range",
+      "pos": "noun",
+      "definition": "the area where a species lives",
+      "synonyms": [
+        "territory",
+        "distribution",
+        "habitat"
+      ],
+      "de": "das Verbreitungsgebiet"
+    },
+    "simply": {
+      "lemma": "simply",
+      "pos": "adverb",
+      "definition": "only; just",
+      "synonyms": [
+        "merely",
+        "just",
+        "only"
+      ],
+      "de": "einfach, bloß"
+    },
+    "disappearing": {
+      "lemma": "disappear",
+      "pos": "verb",
+      "definition": "to stop being present",
+      "synonyms": [
+        "vanishing",
+        "dying out",
+        "fading"
+      ],
+      "de": "verschwinden"
+    },
+    "lowest": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "at the smallest height",
+      "synonyms": [
+        "bottommost",
+        "deepest"
+      ],
+      "de": "niedrigste"
+    },
+    "warmest": {
+      "lemma": "warm",
+      "pos": "adjective",
+      "definition": "having the highest temperature",
+      "synonyms": [
+        "hottest",
+        "mildest"
+      ],
+      "de": "wärmste"
+    },
+    "sites": {
+      "lemma": "site",
+      "pos": "noun",
+      "definition": "places where something is found",
+      "synonyms": [
+        "places",
+        "locations",
+        "spots"
+      ],
+      "de": "die Standorte, die Fundorte"
+    },
+    "ground": {
+      "lemma": "ground",
+      "pos": "noun",
+      "definition": "area or territory ('gain ground' = spread into new areas)",
+      "synonyms": [
+        "territory",
+        "terrain",
+        "area"
+      ],
+      "de": "das Terrain, das Gebiet"
+    },
+    "ecologist": {
+      "lemma": "ecologist",
+      "pos": "noun",
+      "definition": "a scientist who studies living things and their surroundings",
+      "synonyms": [
+        "environmental scientist",
+        "biologist",
+        "naturalist"
+      ],
+      "de": "der Ökologe, die Ökologin"
+    },
+    "paola": {
+      "lemma": "Paola",
+      "pos": "proper noun",
+      "definition": "first name of the ecologist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Ökologin"
+    },
+    "ferreira-lund": {
+      "lemma": "Ferreira-Lund",
+      "pos": "proper noun",
+      "definition": "family name of the ecologist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Ökologin"
+    },
+    "repeated": {
+      "lemma": "repeat",
+      "pos": "verb",
+      "definition": "to do again",
+      "synonyms": [
+        "redid",
+        "duplicated",
+        "replicated"
+      ],
+      "de": "wiederholte"
+    },
+    "butterfly": {
+      "lemma": "butterfly",
+      "pos": "noun",
+      "definition": "an insect with large colored wings; here used before a noun",
+      "synonyms": [
+        "lepidopteran"
+      ],
+      "de": "der Schmetterling; Schmetterlings-"
+    },
+    "counts": {
+      "lemma": "count",
+      "pos": "noun",
+      "definition": "numbers found by counting",
+      "synonyms": [
+        "tallies",
+        "totals",
+        "censuses"
+      ],
+      "de": "die Zählungen"
+    },
+    "transects": {
+      "lemma": "transect",
+      "pos": "noun",
+      "definition": "fixed lines or routes along which scientists record what they see",
+      "synonyms": [
+        "survey lines",
+        "routes",
+        "tracks"
+      ],
+      "de": "die Transekte"
+    },
+    "fixed": {
+      "lemma": "fixed",
+      "pos": "adjective",
+      "definition": "set and not changing",
+      "synonyms": [
+        "set",
+        "permanent",
+        "established"
+      ],
+      "de": "fest"
+    },
+    "survey": {
+      "lemma": "survey",
+      "pos": "noun",
+      "definition": "a careful count or study of an area; here used before a noun",
+      "synonyms": [
+        "census",
+        "inspection",
+        "study"
+      ],
+      "de": "die Erhebung; Erhebungs-"
+    },
+    "routes": {
+      "lemma": "route",
+      "pos": "noun",
+      "definition": "ways or paths from one place to another",
+      "synonyms": [
+        "paths",
+        "courses",
+        "tracks"
+      ],
+      "de": "die Routen, die Strecken"
+    },
+    "walked": {
+      "lemma": "walk",
+      "pos": "verb",
+      "definition": "to go along on foot",
+      "synonyms": [
+        "trod",
+        "covered",
+        "hiked"
+      ],
+      "de": "begangen"
+    },
+    "meters": {
+      "lemma": "meter",
+      "pos": "noun",
+      "definition": "a unit of length (100 centimeters)",
+      "synonyms": [
+        "metres",
+        "m"
+      ],
+      "de": "die Meter"
+    },
+    "ringlet": {
+      "lemma": "ringlet",
+      "pos": "noun",
+      "definition": "a small brown butterfly with ring-shaped spots on its wings",
+      "synonyms": [
+        "satyrid butterfly",
+        "brown butterfly"
+      ],
+      "de": "der Mohrenfalter"
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to note officially that something was seen",
+      "synonyms": [
+        "documented",
+        "noted",
+        "registered"
+      ],
+      "de": "nachgewiesen, verzeichnet"
+    },
+    "merely": {
+      "lemma": "merely",
+      "pos": "adverb",
+      "definition": "only; just",
+      "synonyms": [
+        "only",
+        "just",
+        "simply"
+      ],
+      "de": "lediglich, bloß"
+    },
+    "losing": {
+      "lemma": "lose",
+      "pos": "verb",
+      "definition": "to no longer have",
+      "synonyms": [
+        "giving up",
+        "shedding",
+        "ceding"
+      ],
+      "de": "verlieren"
+    },
+    "butterflies": {
+      "lemma": "butterfly",
+      "pos": "noun",
+      "definition": "insects with large colored wings",
+      "synonyms": [
+        "lepidopterans"
+      ],
+      "de": "die Schmetterlinge"
+    },
+    "surveys": {
+      "lemma": "survey",
+      "pos": "noun",
+      "definition": "careful counts or studies of an area",
+      "synonyms": [
+        "censuses",
+        "inspections",
+        "studies"
+      ],
+      "de": "die Erhebungen"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover by looking",
+      "synonyms": [
+        "discovered",
+        "detected",
+        "located"
+      ],
+      "de": "fanden"
+    },
+    "ringlets": {
+      "lemma": "ringlet",
+      "pos": "noun",
+      "definition": "small brown butterflies with ring-shaped spots on their wings",
+      "synonyms": [
+        "satyrid butterflies",
+        "brown butterflies"
+      ],
+      "de": "die Mohrenfalter"
+    },
+    "museum": {
+      "lemma": "museum",
+      "pos": "noun",
+      "definition": "a building where objects of scientific or historical interest are kept; here used before a noun",
+      "synonyms": [
+        "collection",
+        "gallery",
+        "archive"
+      ],
+      "de": "das Museum; Museums-"
+    },
+    "specimens": {
+      "lemma": "specimen",
+      "pos": "noun",
+      "definition": "individual animals or plants collected and kept for study",
+      "synonyms": [
+        "samples",
+        "examples",
+        "preserved individuals"
+      ],
+      "de": "die Belegexemplare, die Präparate"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove; to make clear",
+      "synonyms": [
+        "prove",
+        "demonstrate",
+        "reveal"
+      ],
+      "de": "zeigen, belegen"
+    },
+    "lived": {
+      "lemma": "live",
+      "pos": "verb",
+      "definition": "to have a home in a place",
+      "synonyms": [
+        "dwelt",
+        "resided",
+        "occurred"
+      ],
+      "de": "lebte"
+    },
+    "high": {
+      "lemma": "high",
+      "pos": "adverb",
+      "definition": "at a great height",
+      "synonyms": [
+        "far up",
+        "aloft"
+      ],
+      "de": "hoch"
+    },
+    "lower": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "nearer the bottom",
+      "synonyms": [
+        "bottom",
+        "downslope",
+        "nether"
+      ],
+      "de": "untere"
+    },
+    "edge": {
+      "lemma": "edge",
+      "pos": "noun",
+      "definition": "the outer limit of an area",
+      "synonyms": [
+        "limit",
+        "margin",
+        "border"
+      ],
+      "de": "der Rand"
+    },
+    "occupies": {
+      "lemma": "occupy",
+      "pos": "verb",
+      "definition": "to live in or fill a place",
+      "synonyms": [
+        "inhabits",
+        "fills",
+        "holds"
+      ],
+      "de": "besiedelt, bewohnt"
+    },
+    "higher": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "at a greater height",
+      "synonyms": [
+        "loftier",
+        "more elevated",
+        "upper"
+      ],
+      "de": "höher"
+    },
+    "sharply": {
+      "lemma": "sharply",
+      "pos": "adverb",
+      "definition": "suddenly and by a large amount",
+      "synonyms": [
+        "steeply",
+        "markedly",
+        "dramatically"
+      ],
+      "de": "stark, scharf"
+    },
+    "turned": {
+      "lemma": "turn up",
+      "pos": "phrasal verb",
+      "definition": "'turned up' = appeared; were found",
+      "synonyms": [
+        "appeared",
+        "showed up",
+        "were found"
+      ],
+      "de": "tauchten auf"
+    },
+    "recent": {
+      "lemma": "recent",
+      "pos": "adjective",
+      "definition": "happening not long ago",
+      "synonyms": [
+        "latest",
+        "new",
+        "current"
+      ],
+      "de": "jüngste, neuere"
+    },
+    "counted": {
+      "lemma": "count",
+      "pos": "verb",
+      "definition": "to find the number of",
+      "synonyms": [
+        "tallied",
+        "numbered",
+        "recorded"
+      ],
+      "de": "gezählt"
+    },
+    "per": {
+      "lemma": "per",
+      "pos": "preposition",
+      "definition": "for each",
+      "synonyms": [
+        "for each",
+        "for every",
+        "a"
+      ],
+      "de": "pro, je"
+    },
+    "walk": {
+      "lemma": "walk",
+      "pos": "noun",
+      "definition": "one trip on foot along a route",
+      "synonyms": [
+        "trip",
+        "round",
+        "pass"
+      ],
+      "de": "die Begehung"
+    },
+    "average": {
+      "lemma": "average",
+      "pos": "noun",
+      "definition": "the typical amount, found by dividing a total by the number of cases",
+      "synonyms": [
+        "mean",
+        "norm",
+        "typical figure"
+      ],
+      "de": "der Durchschnitt"
+    },
+    "combined": {
+      "lemma": "combine",
+      "pos": "verb",
+      "definition": "to add together",
+      "synonyms": [
+        "added together",
+        "together",
+        "in total"
+      ],
+      "de": "zusammen, kombiniert"
+    }
+  }
+}

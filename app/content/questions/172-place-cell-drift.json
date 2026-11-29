@@ -1,0 +1,726 @@
+{
+  "id": "q-place-cell-drift",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Place cells in the rodent hippocampus, a brain region involved in memory and navigation, fire when an animal occupies a particular location, and for decades researchers assumed that each cell's preferred location, once established, stayed fixed. Recordings that follow the same neurons for weeks have complicated this picture. In a 2021 study, neuroscientist Hiro Tanabe found that the set of cells encoding a given spot in a familiar enclosure changed gradually from one day to the next, even though the animals navigated the enclosure as accurately as ever. ______ the map remained usable while the neurons making it up were steadily replaced, a pattern researchers now call representational drift."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "In fact,",
+    "B": "In other words,",
+    "C": "However,",
+    "D": "For instance,"
+  },
+  "answer": "B",
+  "explanation": "The sentence before the blank reports two findings: the cells coding a spot kept changing, and the animals still navigated accurately. The blank sentence says the same thing in more general terms (\"the map remained usable while the neurons making it up were steadily replaced\") and gives it a name. It adds no new evidence, so \"In other words\" is the right signal for a restatement.",
+  "why": {
+    "A": "The strongest trap. \"In fact\" introduces a stronger or more surprising claim that goes beyond what came before. The blank sentence only rephrases Tanabe's finding; it does not push it further.",
+    "C": "\"However\" signals a contrast with the previous sentence. The tension between changing cells and stable navigation exists inside both sentences, but the blank sentence agrees with the one before it.",
+    "D": "\"For instance\" introduces a specific example of a general claim. The blank sentence is more general than the study before it, not an example of it."
+  },
+  "glossary": {
+    "place": {
+      "lemma": "place",
+      "pos": "noun",
+      "definition": "a location; \"place cell\" = a brain cell that fires in a particular location",
+      "synonyms": [
+        "location",
+        "position",
+        "spot"
+      ],
+      "de": "der Ort"
+    },
+    "cells": {
+      "lemma": "cell",
+      "pos": "noun",
+      "definition": "the smallest living unit of an animal or plant; here, nerve cells in the brain",
+      "synonyms": [
+        "neuron",
+        "unit",
+        "nerve cell"
+      ],
+      "de": "die Zelle"
+    },
+    "brain": {
+      "lemma": "brain",
+      "pos": "noun",
+      "definition": "the organ inside the head that controls thought and the body",
+      "synonyms": [
+        "mind",
+        "cerebrum"
+      ],
+      "de": "das Gehirn"
+    },
+    "region": {
+      "lemma": "region",
+      "pos": "noun",
+      "definition": "a part of the body or brain",
+      "synonyms": [
+        "area",
+        "zone",
+        "part"
+      ],
+      "de": "die Region, der Bereich"
+    },
+    "memory": {
+      "lemma": "memory",
+      "pos": "noun",
+      "definition": "the mind's ability to store and bring back information; also a single stored item",
+      "synonyms": [
+        "recollection",
+        "remembrance",
+        "mind"
+      ],
+      "de": "das Gedächtnis, die Erinnerung"
+    },
+    "fire": {
+      "lemma": "fire",
+      "pos": "verb",
+      "definition": "(of a nerve cell) to send an electrical signal",
+      "synonyms": [
+        "discharge",
+        "signal",
+        "spike"
+      ],
+      "de": "feuern"
+    },
+    "animal": {
+      "lemma": "animal",
+      "pos": "noun",
+      "definition": "a living creature that is not a plant or person",
+      "synonyms": [
+        "creature",
+        "beast",
+        "organism"
+      ],
+      "de": "das Tier"
+    },
+    "particular": {
+      "lemma": "particular",
+      "pos": "adjective",
+      "definition": "specific; this one and not another",
+      "synonyms": [
+        "specific",
+        "certain",
+        "individual"
+      ],
+      "de": "bestimmt, besondere(r)"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "generation"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "researchers": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies something carefully to find out new facts",
+      "synonyms": [
+        "scientist",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Forscher, die Forscherin"
+    },
+    "assumed": {
+      "lemma": "assume",
+      "pos": "verb",
+      "definition": "to believe something is true without proof",
+      "synonyms": [
+        "suppose",
+        "presume",
+        "take for granted"
+      ],
+      "de": "annehmen, voraussetzen"
+    },
+    "preferred": {
+      "lemma": "preferred",
+      "pos": "adjective",
+      "definition": "liked or chosen most; favored",
+      "synonyms": [
+        "favored",
+        "favorite",
+        "chosen"
+      ],
+      "de": "bevorzugt"
+    },
+    "established": {
+      "lemma": "establish",
+      "pos": "verb",
+      "definition": "to set up something so that it lasts",
+      "synonyms": [
+        "set up",
+        "fix",
+        "settle"
+      ],
+      "de": "festlegen, etablieren"
+    },
+    "stayed": {
+      "lemma": "stay",
+      "pos": "verb",
+      "definition": "to remain in the same place or state",
+      "synonyms": [
+        "remained",
+        "kept",
+        "continued"
+      ],
+      "de": "bleiben"
+    },
+    "fixed": {
+      "lemma": "fixed",
+      "pos": "adjective",
+      "definition": "not changing",
+      "synonyms": [
+        "set",
+        "unchanging",
+        "permanent"
+      ],
+      "de": "fest, unveränderlich"
+    },
+    "recordings": {
+      "lemma": "recording",
+      "pos": "noun",
+      "definition": "measurements of electrical activity captured by instruments",
+      "synonyms": [
+        "measurement",
+        "registration",
+        "trace"
+      ],
+      "de": "die Aufzeichnung, die Ableitung"
+    },
+    "follow": {
+      "lemma": "follow",
+      "pos": "verb",
+      "definition": "to keep track of something over time",
+      "synonyms": [
+        "track",
+        "monitor",
+        "trace"
+      ],
+      "de": "verfolgen"
+    },
+    "neurons": {
+      "lemma": "neuron",
+      "pos": "noun",
+      "definition": "a nerve cell that carries signals in the brain and body",
+      "synonyms": [
+        "nerve cells",
+        "brain cells"
+      ],
+      "de": "die Neuronen, die Nervenzellen"
+    },
+    "weeks": {
+      "lemma": "week",
+      "pos": "noun",
+      "definition": "a period of seven days",
+      "synonyms": [
+        "seven days"
+      ],
+      "de": "die Woche"
+    },
+    "picture": {
+      "lemma": "picture",
+      "pos": "noun",
+      "definition": "an idea or impression of a situation",
+      "synonyms": [
+        "impression",
+        "view",
+        "image"
+      ],
+      "de": "das Bild"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a detailed piece of research on a subject",
+      "synonyms": [
+        "research",
+        "investigation",
+        "analysis"
+      ],
+      "de": "die Studie, die Untersuchung"
+    },
+    "neuroscientist": {
+      "lemma": "neuroscientist",
+      "pos": "noun",
+      "definition": "a scientist who studies the brain and nervous system",
+      "synonyms": [
+        "brain scientist",
+        "neurobiologist"
+      ],
+      "de": "der Neurowissenschaftler, die Neurowissenschaftlerin"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "noun",
+      "definition": "a group of things that belong together",
+      "synonyms": [
+        "group",
+        "collection",
+        "cluster"
+      ],
+      "de": "die Gruppe, die Menge"
+    },
+    "given": {
+      "lemma": "given",
+      "pos": "adjective",
+      "definition": "specific; particular",
+      "synonyms": [
+        "particular",
+        "specific",
+        "certain"
+      ],
+      "de": "bestimmt, gegeben"
+    },
+    "spot": {
+      "lemma": "spot",
+      "pos": "noun",
+      "definition": "a particular place",
+      "synonyms": [
+        "place",
+        "location",
+        "site"
+      ],
+      "de": "die Stelle"
+    },
+    "familiar": {
+      "lemma": "familiar",
+      "pos": "adjective",
+      "definition": "well known",
+      "synonyms": [
+        "known",
+        "common",
+        "standard"
+      ],
+      "de": "vertraut, bekannt"
+    },
+    "enclosure": {
+      "lemma": "enclosure",
+      "pos": "noun",
+      "definition": "a fenced or walled area where animals are kept",
+      "synonyms": [
+        "pen",
+        "compound",
+        "cage"
+      ],
+      "de": "das Gehege"
+    },
+    "changed": {
+      "lemma": "change",
+      "pos": "verb",
+      "definition": "to become different",
+      "synonyms": [
+        "altered",
+        "grown different",
+        "transformed"
+      ],
+      "de": "sich verändern"
+    },
+    "gradually": {
+      "lemma": "gradually",
+      "pos": "adverb",
+      "definition": "slowly, little by little",
+      "synonyms": [
+        "slowly",
+        "steadily",
+        "progressively"
+      ],
+      "de": "allmählich"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period of twenty-four hours",
+      "synonyms": [
+        "twenty-four hours",
+        "date",
+        "daytime"
+      ],
+      "de": "der Tag"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "definition": "coming immediately after",
+      "synonyms": [
+        "following",
+        "subsequent",
+        "succeeding"
+      ],
+      "de": "nächste(r)"
+    },
+    "animals": {
+      "lemma": "animal",
+      "pos": "noun",
+      "definition": "a living creature that is not a plant or person",
+      "synonyms": [
+        "creatures",
+        "beasts",
+        "fauna"
+      ],
+      "de": "das Tier"
+    },
+    "accurately": {
+      "lemma": "accurately",
+      "pos": "adverb",
+      "definition": "correctly and exactly",
+      "synonyms": [
+        "precisely",
+        "correctly",
+        "exactly"
+      ],
+      "de": "genau, korrekt"
+    },
+    "map": {
+      "lemma": "map",
+      "pos": "noun",
+      "definition": "a mental picture of a space that lets one find one's way",
+      "synonyms": [
+        "chart",
+        "plan",
+        "layout"
+      ],
+      "de": "die Karte"
+    },
+    "remained": {
+      "lemma": "remain",
+      "pos": "verb",
+      "definition": "to stay in the same state",
+      "synonyms": [
+        "stay",
+        "continue",
+        "persist"
+      ],
+      "de": "bleiben"
+    },
+    "making": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "\"make up\": to form or be the parts of something",
+      "synonyms": [
+        "form",
+        "compose",
+        "constitute"
+      ],
+      "de": "bilden (make up)"
+    },
+    "steadily": {
+      "lemma": "steadily",
+      "pos": "adverb",
+      "definition": "gradually and continuously",
+      "synonyms": [
+        "continuously",
+        "gradually",
+        "constantly"
+      ],
+      "de": "stetig"
+    },
+    "replaced": {
+      "lemma": "replace",
+      "pos": "verb",
+      "definition": "to take the place of something",
+      "synonyms": [
+        "succeed",
+        "supersede",
+        "substitute for"
+      ],
+      "de": "ersetzen"
+    },
+    "pattern": {
+      "lemma": "pattern",
+      "pos": "noun",
+      "definition": "a regular way in which something happens or appears",
+      "synonyms": [
+        "trend",
+        "regularity",
+        "tendency"
+      ],
+      "de": "das Muster"
+    },
+    "drift": {
+      "lemma": "drift",
+      "pos": "noun",
+      "definition": "a slow, gradual change or movement",
+      "synonyms": [
+        "shift",
+        "movement",
+        "wandering"
+      ],
+      "de": "die Drift, die Verschiebung"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "fact": {
+      "lemma": "fact",
+      "pos": "noun",
+      "definition": "something that is true; \"in fact\" means actually",
+      "synonyms": [
+        "truth",
+        "reality",
+        "actuality"
+      ],
+      "de": "die Tatsache; tatsächlich (in fact)"
+    },
+    "words": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a unit of language (in \"In other words\": said differently, to restate)",
+      "synonyms": [
+        "terms",
+        "expressions"
+      ],
+      "de": "das Wort (\"mit anderen Worten\")"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "but; used to introduce a point that contrasts with what came before",
+      "synonyms": [
+        "but",
+        "yet",
+        "nonetheless"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "instance": {
+      "lemma": "instance",
+      "pos": "noun",
+      "definition": "an example (in \"For instance\": for example)",
+      "synonyms": [
+        "example",
+        "case",
+        "illustration"
+      ],
+      "de": "das Beispiel (\"zum Beispiel\")"
+    },
+    "cell": {
+      "lemma": "cell",
+      "pos": "noun",
+      "definition": "the smallest living unit of an animal or plant; here, a nerve cell",
+      "synonyms": [
+        "neuron",
+        "unit",
+        "nerve cell"
+      ],
+      "de": "die Zelle"
+    },
+    "rodent": {
+      "lemma": "rodent",
+      "pos": "noun",
+      "definition": "a small animal with sharp front teeth, such as a rat or mouse (used before a noun)",
+      "synonyms": [
+        "rat",
+        "mouse",
+        "gnawing mammal"
+      ],
+      "de": "das Nagetier"
+    },
+    "hippocampus": {
+      "lemma": "hippocampus",
+      "pos": "noun",
+      "definition": "a curved part of the brain important for memory and finding one's way",
+      "synonyms": [
+        "brain region",
+        "memory center",
+        "seahorse-shaped structure"
+      ],
+      "de": "der Hippocampus"
+    },
+    "involved": {
+      "lemma": "involved",
+      "pos": "adjective",
+      "definition": "taking part in or playing a role in something",
+      "synonyms": [
+        "engaged",
+        "concerned",
+        "participating"
+      ],
+      "de": "beteiligt"
+    },
+    "navigation": {
+      "lemma": "navigation",
+      "pos": "noun",
+      "definition": "finding one's way from place to place",
+      "synonyms": [
+        "wayfinding",
+        "orientation",
+        "steering"
+      ],
+      "de": "die Navigation, die Orientierung"
+    },
+    "occupies": {
+      "lemma": "occupy",
+      "pos": "verb",
+      "definition": "to be in a particular place",
+      "synonyms": [
+        "be in",
+        "inhabit",
+        "fill"
+      ],
+      "de": "sich befinden in, einnehmen"
+    },
+    "location": {
+      "lemma": "location",
+      "pos": "noun",
+      "definition": "a particular place or position",
+      "synonyms": [
+        "place",
+        "spot",
+        "position"
+      ],
+      "de": "der Ort, die Stelle"
+    },
+    "complicated": {
+      "lemma": "complicate",
+      "pos": "verb",
+      "definition": "to make something less simple or clear",
+      "synonyms": [
+        "muddy",
+        "confuse",
+        "cloud"
+      ],
+      "de": "verkomplizieren"
+    },
+    "hiro": {
+      "lemma": "Hiro",
+      "pos": "proper noun",
+      "definition": "first name of Hiro Tanabe, the neuroscientist in the text",
+      "synonyms": [],
+      "de": "Hiro"
+    },
+    "tanabe": {
+      "lemma": "Tanabe",
+      "pos": "proper noun",
+      "definition": "family name of Hiro Tanabe, the neuroscientist in the text",
+      "synonyms": [],
+      "de": "Tanabe"
+    },
+    "encoding": {
+      "lemma": "encode",
+      "pos": "verb",
+      "definition": "to represent information in a coded form, as brain cells do",
+      "synonyms": [
+        "represent",
+        "code",
+        "register"
+      ],
+      "de": "kodieren, verschlüsseln"
+    },
+    "navigated": {
+      "lemma": "navigate",
+      "pos": "verb",
+      "definition": "to find one's way through a place",
+      "synonyms": [
+        "find one's way",
+        "steer",
+        "get around"
+      ],
+      "de": "navigieren, sich zurechtfinden"
+    },
+    "usable": {
+      "lemma": "usable",
+      "pos": "adjective",
+      "definition": "able to be used",
+      "synonyms": [
+        "workable",
+        "functional",
+        "serviceable"
+      ],
+      "de": "brauchbar, nutzbar"
+    },
+    "call": {
+      "lemma": "call",
+      "pos": "verb",
+      "definition": "to give someone or something a name",
+      "synonyms": [
+        "name",
+        "term",
+        "label"
+      ],
+      "de": "nennen, bezeichnen"
+    },
+    "representational": {
+      "lemma": "representational",
+      "pos": "adjective",
+      "definition": "relating to the way something is represented",
+      "synonyms": [
+        "representative",
+        "symbolic",
+        "depictive"
+      ],
+      "de": "repräsentational, Repräsentations-"
+    }
+  }
+}

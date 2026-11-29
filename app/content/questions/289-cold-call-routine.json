@@ -1,0 +1,889 @@
+{
+  "id": "q-cold-call-routine",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Instructors who cold-call—that is, who call on students who have not raised their hands—are often thought to discourage participation by making students anxious. Yet in a study of 60 college seminars, education researcher Talia Quaresma found that students in seminars with frequent cold-calling volunteered answers more and more often as the term went on, whereas volunteering stayed flat in seminars with little cold-calling. Quaresma considered whether the threat of being called on simply pushes students to prepare, but students in the two kinds of seminars reported spending nearly identical time on the readings. And in seminars where instructors cold-called mainly students whose recent answers had been weak, volunteering did not rise, even among the students called on most often. Taken together, these findings suggest that frequent cold-calling increases volunteering ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "mostly by giving the students who are called on practice in speaking, which makes later volunteering feel less daunting.",
+    "B": "because the prospect of being called on pushes students to prepare for each seminar, leaving them readier to answer.",
+    "C": "even though many observers expect that being called on without warning will make students anxious in seminars.",
+    "D": "in part by making being called on seem an ordinary feature of the seminar rather than a judgment about any one student."
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "Two findings narrow the explanation. Preparation is ruled out, since students in both kinds of seminars spent \"nearly identical time on the readings.\" And cold-calling aimed at students with weak answers produced no rise, \"even among the students called on most often.\" What distinguishes the seminars that worked is that calls were spread across the class rather than aimed at particular students, which suggests that cold-calling helps when being called on feels routine rather than like a verdict on someone.",
+  "why": {
+    "A": "The strongest trap. A practice account is cautious and plausible, but the last sentence defeats it: the students who were called on most in the targeted seminars got the most practice, yet their volunteering did not rise.",
+    "B": "Reuses the text's own wording for the explanation Quaresma tested and rejected: the two kinds of seminars reported nearly identical reading time, so extra preparation cannot account for the difference.",
+    "C": "True but unresponsive. The text does mention this common expectation, but it is the view the findings push against, not a conclusion about how cold-calling raises volunteering."
+  },
+  "glossary": {
+    "call": {
+      "lemma": "call",
+      "pos": "verb",
+      "definition": "\"call on\": to ask a particular person to speak",
+      "synonyms": [
+        "ask",
+        "pick",
+        "name"
+      ],
+      "de": "aufrufen"
+    },
+    "students": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying",
+      "synonyms": [
+        "pupils",
+        "learners"
+      ],
+      "de": "die Studierenden, die Schüler"
+    },
+    "raised": {
+      "lemma": "raise",
+      "pos": "verb",
+      "definition": "to lift up",
+      "synonyms": [
+        "lifted",
+        "put up",
+        "held up"
+      ],
+      "de": "heben"
+    },
+    "hands": {
+      "lemma": "hand",
+      "pos": "noun",
+      "definition": "the part of the body at the end of the arm",
+      "synonyms": [
+        "palms",
+        "fists"
+      ],
+      "de": "die Hand"
+    },
+    "thought": {
+      "lemma": "think",
+      "pos": "verb",
+      "definition": "believed or supposed (\"thought to\": believed by experts to)",
+      "synonyms": [
+        "believed",
+        "supposed",
+        "considered"
+      ],
+      "de": "vermutet, angenommen (man nimmt an)"
+    },
+    "discourage": {
+      "lemma": "discourage",
+      "pos": "verb",
+      "definition": "to make someone less likely to do something",
+      "synonyms": [
+        "deter",
+        "dampen",
+        "dissuade"
+      ],
+      "de": "entmutigen, abhalten"
+    },
+    "participation": {
+      "lemma": "participation",
+      "pos": "noun",
+      "definition": "the act of taking part in something",
+      "synonyms": [
+        "involvement",
+        "membership",
+        "enrollment"
+      ],
+      "de": "die Teilnahme"
+    },
+    "making": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or create something",
+      "synonyms": [
+        "produce",
+        "create",
+        "shoot"
+      ],
+      "de": "machen, drehen"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a detailed piece of research on a subject",
+      "synonyms": [
+        "research",
+        "investigation",
+        "analysis"
+      ],
+      "de": "die Studie, die Untersuchung"
+    },
+    "college": {
+      "lemma": "college",
+      "pos": "noun",
+      "definition": "a school for higher education after high school",
+      "synonyms": [
+        "university",
+        "academy"
+      ],
+      "de": "das College, die Hochschule"
+    },
+    "education": {
+      "lemma": "education",
+      "pos": "noun",
+      "definition": "the process of teaching and learning; its study",
+      "synonyms": [
+        "teaching",
+        "schooling",
+        "pedagogy"
+      ],
+      "de": "die Bildung, die Erziehungswissenschaft"
+    },
+    "researcher": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies something carefully to discover facts",
+      "synonyms": [
+        "scholar",
+        "investigator",
+        "scientist"
+      ],
+      "de": "der Forscher, die Forscherin"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "frequent": {
+      "lemma": "frequent",
+      "pos": "adjective",
+      "definition": "happening or doing something often",
+      "synonyms": [
+        "regular",
+        "common",
+        "habitual"
+      ],
+      "de": "häufig"
+    },
+    "term": {
+      "lemma": "term",
+      "pos": "noun",
+      "definition": "one of the periods of a school or college year",
+      "synonyms": [
+        "semester",
+        "session",
+        "quarter"
+      ],
+      "de": "das Semester"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "definition": "\"went on\": continued, passed",
+      "synonyms": [
+        "continued",
+        "proceeded",
+        "passed"
+      ],
+      "de": "weitergehen, voranschreiten"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand (shows a contrast)",
+      "synonyms": [
+        "while",
+        "although",
+        "but"
+      ],
+      "de": "während, wohingegen"
+    },
+    "stayed": {
+      "lemma": "stay",
+      "pos": "verb",
+      "definition": "to remain in the same place or state",
+      "synonyms": [
+        "remained",
+        "kept",
+        "continued"
+      ],
+      "de": "bleiben"
+    },
+    "flat": {
+      "lemma": "flat",
+      "pos": "adjective",
+      "definition": "not rising or falling; unchanged",
+      "synonyms": [
+        "level",
+        "steady",
+        "unchanged"
+      ],
+      "de": "gleichbleibend"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "definition": "not much",
+      "synonyms": [
+        "scant",
+        "slight",
+        "minimal"
+      ],
+      "de": "wenig"
+    },
+    "considered": {
+      "lemma": "consider",
+      "pos": "verb",
+      "definition": "to think of something in a certain way",
+      "synonyms": [
+        "regarded",
+        "judged",
+        "deemed"
+      ],
+      "de": "halten für, betrachten"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "definition": "\"called on\": asked by name to speak",
+      "synonyms": [
+        "asked",
+        "picked",
+        "named"
+      ],
+      "de": "aufrufen"
+    },
+    "simply": {
+      "lemma": "simply",
+      "pos": "adverb",
+      "definition": "only; just",
+      "synonyms": [
+        "merely",
+        "only",
+        "just"
+      ],
+      "de": "einfach, bloß"
+    },
+    "pushes": {
+      "lemma": "push",
+      "pos": "verb",
+      "definition": "to strongly encourage someone to do something",
+      "synonyms": [
+        "drives",
+        "urges",
+        "spurs"
+      ],
+      "de": "drängen, antreiben"
+    },
+    "prepare": {
+      "lemma": "prepare",
+      "pos": "verb",
+      "definition": "to get ready in advance",
+      "synonyms": [
+        "get ready",
+        "study",
+        "practice"
+      ],
+      "de": "sich vorbereiten"
+    },
+    "kinds": {
+      "lemma": "kind",
+      "pos": "noun",
+      "definition": "a type or sort",
+      "synonyms": [
+        "types",
+        "sorts",
+        "varieties"
+      ],
+      "de": "die Art, die Sorte"
+    },
+    "reported": {
+      "lemma": "report",
+      "pos": "verb",
+      "definition": "to tell people about something that happened",
+      "synonyms": [
+        "tell",
+        "describe",
+        "relate"
+      ],
+      "de": "berichten, schildern"
+    },
+    "spending": {
+      "lemma": "spend",
+      "pos": "verb",
+      "definition": "to use time doing something",
+      "synonyms": [
+        "using",
+        "devoting",
+        "putting in"
+      ],
+      "de": "verbringen"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost; not quite",
+      "synonyms": [
+        "almost",
+        "practically",
+        "virtually"
+      ],
+      "de": "fast, beinahe"
+    },
+    "identical": {
+      "lemma": "identical",
+      "pos": "adjective",
+      "definition": "exactly the same in every way",
+      "synonyms": [
+        "the same",
+        "matching",
+        "equal"
+      ],
+      "de": "identisch, gleich"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "a particular period in history; \"at the time\" means then, in that period",
+      "synonyms": [
+        "period",
+        "era",
+        "day"
+      ],
+      "de": "die Zeit (damals)"
+    },
+    "readings": {
+      "lemma": "reading",
+      "pos": "noun",
+      "definition": "a text assigned to be read for a class",
+      "synonyms": [
+        "assigned texts",
+        "assignments",
+        "texts"
+      ],
+      "de": "die Lektüre"
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "adverb",
+      "definition": "mostly; more than anything else",
+      "synonyms": [
+        "mostly",
+        "chiefly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "recent": {
+      "lemma": "recent",
+      "pos": "adjective",
+      "definition": "happening a short time ago",
+      "synonyms": [
+        "new",
+        "latest",
+        "current"
+      ],
+      "de": "neu, jüngst"
+    },
+    "weak": {
+      "lemma": "weak",
+      "pos": "adjective",
+      "definition": "not strong; easily broken or not working well",
+      "synonyms": [
+        "feeble",
+        "faint",
+        "frail"
+      ],
+      "de": "schwach"
+    },
+    "rise": {
+      "lemma": "rise",
+      "pos": "verb",
+      "definition": "to increase",
+      "synonyms": [
+        "increase",
+        "grow",
+        "climb"
+      ],
+      "de": "steigen"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to consider (\"taken together\" = considered as a whole)",
+      "synonyms": [
+        "consider",
+        "regard",
+        "view"
+      ],
+      "de": "nehmen, betrachten (\"zusammengenommen\")"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "definition": "as a whole; in combination",
+      "synonyms": [
+        "combined",
+        "jointly",
+        "collectively"
+      ],
+      "de": "zusammen"
+    },
+    "findings": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "result",
+        "discovery",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show or point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "increases": {
+      "lemma": "increase",
+      "pos": "verb",
+      "definition": "to make larger in amount",
+      "synonyms": [
+        "raises",
+        "boosts",
+        "enlarges"
+      ],
+      "de": "erhöht"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "mostly": {
+      "lemma": "mostly",
+      "pos": "adverb",
+      "definition": "mainly; most of the time",
+      "synonyms": [
+        "mainly",
+        "largely",
+        "chiefly"
+      ],
+      "de": "hauptsächlich, meist"
+    },
+    "giving": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to provide someone with something",
+      "synonyms": [
+        "providing",
+        "offering",
+        "granting"
+      ],
+      "de": "geben, verschaffen"
+    },
+    "practice": {
+      "lemma": "practice",
+      "pos": "noun",
+      "definition": "repeated activity done to learn or improve",
+      "synonyms": [
+        "training",
+        "rehearsal",
+        "drill"
+      ],
+      "de": "die Übung"
+    },
+    "speaking": {
+      "lemma": "speak",
+      "pos": "verb",
+      "definition": "to talk out loud",
+      "synonyms": [
+        "talking",
+        "answering aloud",
+        "voicing"
+      ],
+      "de": "sprechen"
+    },
+    "makes": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause someone to be or feel something",
+      "synonyms": [
+        "causes",
+        "renders",
+        "leaves"
+      ],
+      "de": "machen, bewirken"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adjective",
+      "definition": "coming at a time after something else",
+      "synonyms": [
+        "subsequent",
+        "following",
+        "more recent"
+      ],
+      "de": "später"
+    },
+    "feel": {
+      "lemma": "feel",
+      "pos": "verb",
+      "definition": "to notice through the body",
+      "synonyms": [
+        "sense",
+        "perceive",
+        "notice"
+      ],
+      "de": "spüren"
+    },
+    "leaving": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to cause someone to be in a certain state",
+      "synonyms": [
+        "making",
+        "rendering"
+      ],
+      "de": "zurücklassen, machen"
+    },
+    "answer": {
+      "lemma": "answer",
+      "pos": "verb",
+      "definition": "to reply to",
+      "synonyms": [
+        "respond to",
+        "reply to",
+        "address"
+      ],
+      "de": "beantworten"
+    },
+    "observers": {
+      "lemma": "observer",
+      "pos": "noun",
+      "definition": "a person who watches events closely and comments on them",
+      "synonyms": [
+        "commentator",
+        "onlooker",
+        "watcher"
+      ],
+      "de": "der Beobachter"
+    },
+    "warning": {
+      "lemma": "warning",
+      "pos": "noun",
+      "definition": "something that tells of possible danger",
+      "synonyms": [
+        "caution",
+        "alert",
+        "signal"
+      ],
+      "de": "die Warnung"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or give (\"make recommendations\")",
+      "synonyms": [
+        "give",
+        "offer",
+        "put forward"
+      ],
+      "de": "machen, abgeben"
+    },
+    "part": {
+      "lemma": "part",
+      "pos": "noun",
+      "definition": "a portion of something; 'in part' means partly",
+      "synonyms": [
+        "portion",
+        "share",
+        "degree"
+      ],
+      "de": "der Teil; zum Teil"
+    },
+    "seem": {
+      "lemma": "seem",
+      "pos": "verb",
+      "definition": "to appear to be true",
+      "synonyms": [
+        "appear",
+        "look",
+        "strike one as"
+      ],
+      "de": "scheinen"
+    },
+    "ordinary": {
+      "lemma": "ordinary",
+      "pos": "adjective",
+      "definition": "normal and usual",
+      "synonyms": [
+        "normal",
+        "usual",
+        "routine"
+      ],
+      "de": "gewöhnlich"
+    },
+    "feature": {
+      "lemma": "feature",
+      "pos": "noun",
+      "definition": "a typical part of something",
+      "synonyms": [
+        "part",
+        "element",
+        "aspect"
+      ],
+      "de": "das Merkmal, der Bestandteil"
+    },
+    "judgment": {
+      "lemma": "judgment",
+      "pos": "noun",
+      "definition": "an opinion formed about someone",
+      "synonyms": [
+        "verdict",
+        "assessment",
+        "evaluation"
+      ],
+      "de": "das Urteil"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "instructors": {
+      "lemma": "instructor",
+      "pos": "noun",
+      "definition": "a teacher, especially at a college",
+      "synonyms": [
+        "teachers",
+        "lecturers",
+        "tutors"
+      ],
+      "de": "der Dozent"
+    },
+    "cold-call": {
+      "lemma": "cold-call",
+      "pos": "verb",
+      "definition": "to call on a student who has not raised a hand",
+      "synonyms": [
+        "call on unasked",
+        "pick at random"
+      ],
+      "de": "unaufgefordert aufrufen"
+    },
+    "anxious": {
+      "lemma": "anxious",
+      "pos": "adjective",
+      "definition": "worried and nervous",
+      "synonyms": [
+        "nervous",
+        "uneasy",
+        "worried"
+      ],
+      "de": "ängstlich, nervös"
+    },
+    "seminars": {
+      "lemma": "seminar",
+      "pos": "noun",
+      "definition": "a small college class based on discussion",
+      "synonyms": [
+        "discussion classes",
+        "tutorials",
+        "workshops"
+      ],
+      "de": "das Seminar"
+    },
+    "talia": {
+      "lemma": "Talia",
+      "pos": "proper noun",
+      "definition": "first name of Talia Quaresma, an education researcher in the text (an invented scholar)",
+      "synonyms": [],
+      "de": "Talia"
+    },
+    "quaresma": {
+      "lemma": "Quaresma",
+      "pos": "proper noun",
+      "definition": "family name of Talia Quaresma, an education researcher in the text (an invented scholar)",
+      "synonyms": [],
+      "de": "Quaresma"
+    },
+    "cold-calling": {
+      "lemma": "cold-calling",
+      "pos": "noun",
+      "definition": "the practice of calling on students who have not raised their hands",
+      "synonyms": [
+        "calling on students unasked",
+        "random calling"
+      ],
+      "de": "das unaufgeforderte Aufrufen"
+    },
+    "volunteered": {
+      "lemma": "volunteer",
+      "pos": "verb",
+      "definition": "to offer something without being asked",
+      "synonyms": [
+        "offered",
+        "put forward",
+        "proffered"
+      ],
+      "de": "freiwillig anbieten"
+    },
+    "answers": {
+      "lemma": "answer",
+      "pos": "noun",
+      "definition": "a reply to a question",
+      "synonyms": [
+        "replies",
+        "responses"
+      ],
+      "de": "die Antwort"
+    },
+    "volunteering": {
+      "lemma": "volunteer",
+      "pos": "verb",
+      "definition": "to offer answers without being asked",
+      "synonyms": [
+        "offering",
+        "speaking up",
+        "putting forward"
+      ],
+      "de": "sich freiwillig melden"
+    },
+    "threat": {
+      "lemma": "threat",
+      "pos": "noun",
+      "definition": "the chance that something unwelcome will happen",
+      "synonyms": [
+        "risk",
+        "danger",
+        "prospect"
+      ],
+      "de": "die Drohung, die Gefahr"
+    },
+    "cold-called": {
+      "lemma": "cold-call",
+      "pos": "verb",
+      "definition": "to call on a student who has not raised a hand",
+      "synonyms": [
+        "called on unasked",
+        "picked at random"
+      ],
+      "de": "unaufgefordert aufrufen"
+    },
+    "daunting": {
+      "lemma": "daunting",
+      "pos": "adjective",
+      "definition": "making someone feel nervous or afraid to try",
+      "synonyms": [
+        "intimidating",
+        "off-putting",
+        "scary"
+      ],
+      "de": "entmutigend, einschüchternd"
+    },
+    "prospect": {
+      "lemma": "prospect",
+      "pos": "noun",
+      "definition": "the possibility that something will happen",
+      "synonyms": [
+        "possibility",
+        "likelihood",
+        "chance"
+      ],
+      "de": "die Aussicht"
+    },
+    "seminar": {
+      "lemma": "seminar",
+      "pos": "noun",
+      "definition": "a small college class based on discussion",
+      "synonyms": [
+        "discussion class",
+        "tutorial",
+        "workshop"
+      ],
+      "de": "das Seminar"
+    },
+    "readier": {
+      "lemma": "ready",
+      "pos": "adjective",
+      "definition": "prepared (readier = more prepared)",
+      "synonyms": [
+        "more prepared",
+        "better equipped"
+      ],
+      "de": "bereiter, besser vorbereitet"
+    },
+    "expect": {
+      "lemma": "expect",
+      "pos": "verb",
+      "definition": "to think something will happen",
+      "synonyms": [
+        "anticipate",
+        "predict",
+        "suppose"
+      ],
+      "de": "erwarten"
+    }
+  }
+}

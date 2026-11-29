@@ -1,0 +1,344 @@
+{
+  "id": "q-tidal-faults",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "Earthquakes are usually pictured as the release of strain built up over centuries, so the finding that the Moon's tides, which flex Earth's crust a few centimeters twice daily______ surprised many seismologists when it was first reported."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "daily, can trigger quakes on already stressed faults,",
+    "B": "daily—can trigger quakes on already stressed faults",
+    "C": "daily can trigger quakes on already stressed faults,",
+    "D": "daily, can trigger quakes on already stressed faults"
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "The clause \"which flex Earth's crust a few centimeters twice daily\" opened with a comma after \"tides,\" so it closes with a comma after \"daily.\" The long subject \"the finding that the Moon's tides … can trigger quakes on already stressed faults\" then runs straight into its verb \"surprised,\" with no punctuation between them.",
+  "why": {
+    "A": "Looks balanced, but the comma after \"daily\" already closes the \"which\" clause. The second comma falls between the subject (\"the finding …\") and its verb (\"surprised\").",
+    "B": "Mismatched pair. The \"which\" clause opened with a comma, so a dash cannot close it.",
+    "C": "Wrong in both places. The \"which\" clause is never closed, and a comma cuts the subject off from its verb \"surprised.\""
+  },
+  "glossary": {
+    "earthquakes": {
+      "lemma": "earthquake",
+      "pos": "noun",
+      "definition": "a sudden shaking of the ground caused by movement in the earth",
+      "synonyms": [
+        "quake",
+        "tremor",
+        "seism"
+      ],
+      "de": "das Erdbeben"
+    },
+    "usually": {
+      "lemma": "usually",
+      "pos": "adverb",
+      "definition": "in most cases",
+      "synonyms": [
+        "normally",
+        "generally",
+        "commonly"
+      ],
+      "de": "gewöhnlich, meist"
+    },
+    "pictured": {
+      "lemma": "picture",
+      "pos": "verb",
+      "definition": "to imagine or think of something in a certain way",
+      "synonyms": [
+        "imagine",
+        "envision",
+        "conceive of"
+      ],
+      "de": "sich vorstellen"
+    },
+    "release": {
+      "lemma": "release",
+      "pos": "noun",
+      "definition": "the sudden letting go of something held back",
+      "synonyms": [
+        "discharge",
+        "letting go",
+        "outburst"
+      ],
+      "de": "die Freisetzung, die Entladung"
+    },
+    "strain": {
+      "lemma": "strain",
+      "pos": "noun",
+      "definition": "force that stretches or squeezes rock",
+      "synonyms": [
+        "stress",
+        "tension",
+        "pressure"
+      ],
+      "de": "die Spannung, die Verformung"
+    },
+    "built": {
+      "lemma": "build",
+      "pos": "verb",
+      "definition": "used in \"build up\": to increase gradually",
+      "synonyms": [
+        "accumulate",
+        "grow",
+        "mount"
+      ],
+      "de": "sich aufbauen (\"build up\")"
+    },
+    "centuries": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of 100 years",
+      "synonyms": [
+        "hundred years",
+        "age",
+        "era"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered by research",
+      "synonyms": [
+        "result",
+        "discovery",
+        "conclusion"
+      ],
+      "de": "der Befund, die Erkenntnis"
+    },
+    "moon": {
+      "lemma": "Moon",
+      "pos": "proper noun",
+      "definition": "the natural satellite that circles the earth",
+      "synonyms": [],
+      "de": "der Mond"
+    },
+    "earth": {
+      "lemma": "Earth",
+      "pos": "proper noun",
+      "definition": "the planet we live on",
+      "synonyms": [],
+      "de": "die Erde"
+    },
+    "crust": {
+      "lemma": "crust",
+      "pos": "noun",
+      "definition": "the hard outer layer of the earth",
+      "synonyms": [
+        "outer layer",
+        "shell",
+        "lithosphere"
+      ],
+      "de": "die Erdkruste"
+    },
+    "centimeters": {
+      "lemma": "centimeter",
+      "pos": "noun",
+      "definition": "one hundredth of a meter",
+      "synonyms": [
+        "cm",
+        "hundredth of a meter"
+      ],
+      "de": "der Zentimeter"
+    },
+    "twice": {
+      "lemma": "twice",
+      "pos": "adverb",
+      "definition": "two times",
+      "synonyms": [
+        "two times",
+        "doubly"
+      ],
+      "de": "zweimal"
+    },
+    "stressed": {
+      "lemma": "stressed",
+      "pos": "adjective",
+      "definition": "under strong force or pressure (of rock)",
+      "synonyms": [
+        "strained",
+        "loaded",
+        "under pressure"
+      ],
+      "de": "unter Spannung stehend"
+    },
+    "faults": {
+      "lemma": "fault",
+      "pos": "noun",
+      "definition": "a crack in the earth's crust along which rock can move",
+      "synonyms": [
+        "fracture",
+        "rift",
+        "break"
+      ],
+      "de": "die Verwerfung, die Störung"
+    },
+    "surprised": {
+      "lemma": "surprise",
+      "pos": "verb",
+      "definition": "to make someone feel that something is unexpected",
+      "synonyms": [
+        "astonish",
+        "startle",
+        "amaze"
+      ],
+      "de": "überraschen"
+    },
+    "seismologists": {
+      "lemma": "seismologist",
+      "pos": "noun",
+      "definition": "a scientist who studies earthquakes",
+      "synonyms": [
+        "earthquake scientist",
+        "geophysicist"
+      ],
+      "de": "der Seismologe, die Seismologin"
+    },
+    "reported": {
+      "lemma": "report",
+      "pos": "verb",
+      "definition": "to make results known publicly",
+      "synonyms": [
+        "publish",
+        "announce",
+        "present"
+      ],
+      "de": "berichten, veröffentlichen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "tides": {
+      "lemma": "tide",
+      "pos": "noun",
+      "definition": "the regular rise and fall of the sea, and the matching pull of the Moon that also bends the land",
+      "synonyms": [
+        "tidal force",
+        "ebb and flow",
+        "lunar pull"
+      ],
+      "de": "die Gezeiten"
+    },
+    "flex": {
+      "lemma": "flex",
+      "pos": "verb",
+      "definition": "to bend something slightly and let it spring back",
+      "synonyms": [
+        "bend",
+        "stretch",
+        "deform"
+      ],
+      "de": "biegen, verformen"
+    },
+    "daily": {
+      "lemma": "daily",
+      "pos": "adverb",
+      "definition": "every day ('twice daily' = two times a day)",
+      "synonyms": [
+        "every day",
+        "per day",
+        "each day"
+      ],
+      "de": "täglich"
+    },
+    "trigger": {
+      "lemma": "trigger",
+      "pos": "verb",
+      "definition": "to cause something to start suddenly",
+      "synonyms": [
+        "set off",
+        "spark",
+        "provoke"
+      ],
+      "de": "auslösen"
+    },
+    "quakes": {
+      "lemma": "quake",
+      "pos": "noun",
+      "definition": "an earthquake",
+      "synonyms": [
+        "earthquake",
+        "tremor",
+        "seism"
+      ],
+      "de": "das Beben"
+    }
+  }
+}

@@ -1,0 +1,746 @@
+{
+  "id": "q-beethoven-metronome",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Beethoven was among the first composers to supply metronome markings for his works, and many of his markings for fast movements are so quick that performers have long dismissed them as mistakes. One common explanation blames his metronome: a device whose sliding weight had slipped, for instance, ticks too slowly at every setting, which would have led a composer to choose numbers that are too high. Musicologist Tobias Lindqvist points out, however, that Beethoven set the markings for his slow movements with the same metronome during the same years, and modern performers generally find those markings natural, sometimes even a little slow. Lindqvist's observation thus implies that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "Beethoven's fast-movement markings accurately record the tempos at which he expected performers to play those movements.",
+    "B": "his metronome probably ticked too quickly rather than too slowly during the years in which he used it.",
+    "C": "a faulty metronome is unlikely to explain why Beethoven's markings for fast movements seem so quick.",
+    "D": "modern performers tend to play Beethoven's slow movements somewhat faster than the composer intended."
+  },
+  "answer": "C",
+  "explanation": "A slipped weight makes the device tick too slowly \"at every setting\", so it would have inflated the slow-movement markings as well. Those markings seem natural or even slow, so the fault the explanation needs does not show up where it should. That rules out the metronome as the explanation, and C says only that. It leaves open other explanations of the fast markings.",
+  "why": {
+    "A": "Overreaches. Ruling out one explanation for the quick markings does not show that they are accurate; other causes of error remain possible.",
+    "B": "Unsupported. The observation counts against a slow-ticking device but gives no evidence of the opposite fault, which would not explain fast markings either.",
+    "D": "Reverses the evidence. Performers find the slow markings natural or a little slow, which says nothing about playing those movements too fast."
+  },
+  "glossary": {
+    "composers": {
+      "lemma": "composer",
+      "pos": "noun",
+      "definition": "a person who writes music",
+      "synonyms": [
+        "songwriter",
+        "musician",
+        "author"
+      ],
+      "de": "der Komponist, die Komponistin"
+    },
+    "supply": {
+      "lemma": "supply",
+      "pos": "verb",
+      "definition": "to provide something that is needed",
+      "synonyms": [
+        "provide",
+        "furnish",
+        "give"
+      ],
+      "de": "bereitstellen, liefern"
+    },
+    "works": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "a piece of music, writing or art",
+      "synonyms": [
+        "composition",
+        "piece",
+        "opus"
+      ],
+      "de": "das Werk"
+    },
+    "fast": {
+      "lemma": "fast",
+      "pos": "adjective",
+      "definition": "(of music) played at a quick speed",
+      "synonyms": [
+        "quick",
+        "rapid",
+        "brisk"
+      ],
+      "de": "schnell"
+    },
+    "movements": {
+      "lemma": "movement",
+      "pos": "noun",
+      "definition": "one of the main separate sections of a long piece of music",
+      "synonyms": [
+        "section",
+        "part",
+        "passage"
+      ],
+      "de": "der Satz (Musik)"
+    },
+    "performers": {
+      "lemma": "performer",
+      "pos": "noun",
+      "definition": "a person who sings or recites before an audience",
+      "synonyms": [
+        "singer",
+        "artist",
+        "reciter"
+      ],
+      "de": "der Vortragende, der Sänger"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a great amount of time",
+      "synonyms": [
+        "for ages",
+        "for years"
+      ],
+      "de": "lange"
+    },
+    "dismissed": {
+      "lemma": "dismiss",
+      "pos": "verb",
+      "definition": "to decide that something is not worth thinking about",
+      "synonyms": [
+        "reject",
+        "ignore",
+        "brush aside"
+      ],
+      "de": "abtun, verwerfen"
+    },
+    "mistakes": {
+      "lemma": "mistake",
+      "pos": "noun",
+      "definition": "something done wrongly; an error",
+      "synonyms": [
+        "error",
+        "slip",
+        "blunder"
+      ],
+      "de": "der Fehler"
+    },
+    "common": {
+      "lemma": "common",
+      "pos": "adjective",
+      "definition": "widely held or often found",
+      "synonyms": [
+        "widespread",
+        "usual",
+        "popular"
+      ],
+      "de": "verbreitet, gängig"
+    },
+    "explanation": {
+      "lemma": "explanation",
+      "pos": "noun",
+      "definition": "a reason or account that makes something clear",
+      "synonyms": [
+        "account",
+        "reason",
+        "interpretation"
+      ],
+      "de": "die Erklärung"
+    },
+    "weight": {
+      "lemma": "weight",
+      "pos": "noun",
+      "definition": "a heavy piece that is part of a device",
+      "synonyms": [
+        "counterweight",
+        "bob",
+        "mass"
+      ],
+      "de": "das Gewicht"
+    },
+    "instance": {
+      "lemma": "instance",
+      "pos": "noun",
+      "definition": "an example (in \"For instance\": for example)",
+      "synonyms": [
+        "example",
+        "case",
+        "illustration"
+      ],
+      "de": "das Beispiel (\"zum Beispiel\")"
+    },
+    "slowly": {
+      "lemma": "slowly",
+      "pos": "adverb",
+      "definition": "at a low speed",
+      "synonyms": [
+        "gradually",
+        "unhurriedly",
+        "sluggishly"
+      ],
+      "de": "langsam"
+    },
+    "setting": {
+      "lemma": "setting",
+      "pos": "noun",
+      "definition": "a position of the controls on a device",
+      "synonyms": [
+        "position",
+        "level",
+        "adjustment"
+      ],
+      "de": "die Einstellung"
+    },
+    "led": {
+      "lemma": "lead",
+      "pos": "verb",
+      "definition": "to cause someone to do something",
+      "synonyms": [
+        "cause",
+        "prompt",
+        "drive"
+      ],
+      "de": "veranlassen, führen zu"
+    },
+    "composer": {
+      "lemma": "composer",
+      "pos": "noun",
+      "definition": "a person who writes music",
+      "synonyms": [
+        "songwriter",
+        "musician",
+        "music writer"
+      ],
+      "de": "der Komponist"
+    },
+    "choose": {
+      "lemma": "choose",
+      "pos": "verb",
+      "definition": "to pick one from several possibilities",
+      "synonyms": [
+        "select",
+        "decide",
+        "pick"
+      ],
+      "de": "wählen, sich entscheiden"
+    },
+    "numbers": {
+      "lemma": "number",
+      "pos": "noun",
+      "definition": "a figure such as 120 (here, a tempo marking)",
+      "synonyms": [
+        "figure",
+        "value",
+        "numeral"
+      ],
+      "de": "die Zahl"
+    },
+    "high": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater than normal in level",
+      "synonyms": [
+        "elevated",
+        "raised",
+        "abundant"
+      ],
+      "de": "hoch"
+    },
+    "musicologist": {
+      "lemma": "musicologist",
+      "pos": "noun",
+      "definition": "a scholar who studies music and its history",
+      "synonyms": [
+        "music historian",
+        "music scholar"
+      ],
+      "de": "der Musikwissenschaftler, die Musikwissenschaftlerin"
+    },
+    "lindqvist": {
+      "lemma": "Lindqvist",
+      "pos": "proper noun",
+      "definition": "surname of Tobias Lindqvist, a musicologist in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Musikwissenschaftlers"
+    },
+    "points": {
+      "lemma": "point",
+      "pos": "verb",
+      "definition": "to direct attention to something (point out = mention)",
+      "synonyms": [
+        "notes",
+        "indicates",
+        "shows"
+      ],
+      "de": "hinweisen (point out)"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a contrast with what was said before",
+      "synonyms": [
+        "but",
+        "yet",
+        "nevertheless"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "verb",
+      "definition": "to decide on and fix a value or level",
+      "synonyms": [
+        "fix",
+        "establish",
+        "determine"
+      ],
+      "de": "festlegen"
+    },
+    "slow": {
+      "lemma": "slow",
+      "pos": "adjective",
+      "definition": "moving or played at a low speed",
+      "synonyms": [
+        "unhurried",
+        "leisurely",
+        "measured"
+      ],
+      "de": "langsam"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "twelvemonth"
+      ],
+      "de": "das Jahr"
+    },
+    "modern": {
+      "lemma": "modern",
+      "pos": "adjective",
+      "definition": "living or existing now, not long ago",
+      "synonyms": [
+        "present-day",
+        "contemporary",
+        "current"
+      ],
+      "de": "heutig, modern"
+    },
+    "generally": {
+      "lemma": "generally",
+      "pos": "adverb",
+      "definition": "usually; by most people",
+      "synonyms": [
+        "usually",
+        "commonly",
+        "widely"
+      ],
+      "de": "allgemein, gewöhnlich"
+    },
+    "find": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover by searching",
+      "synonyms": [
+        "locate",
+        "discover",
+        "identify"
+      ],
+      "de": "finden"
+    },
+    "natural": {
+      "lemma": "natural",
+      "pos": "adjective",
+      "definition": "feeling right and unforced",
+      "synonyms": [
+        "comfortable",
+        "unforced",
+        "easy"
+      ],
+      "de": "natürlich, ungezwungen"
+    },
+    "sometimes": {
+      "lemma": "sometimes",
+      "pos": "adverb",
+      "definition": "on some occasions but not always",
+      "synonyms": [
+        "occasionally",
+        "at times",
+        "now and then"
+      ],
+      "de": "manchmal"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adverb",
+      "definition": "slightly; to a small degree (\"a little slow\")",
+      "synonyms": [
+        "slightly",
+        "somewhat",
+        "a bit"
+      ],
+      "de": "ein wenig, etwas"
+    },
+    "observation": {
+      "lemma": "observation",
+      "pos": "noun",
+      "definition": "a remark or comment based on something noticed",
+      "synonyms": [
+        "remark",
+        "comment",
+        "point"
+      ],
+      "de": "die Feststellung, die Bemerkung"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "accurately": {
+      "lemma": "accurately",
+      "pos": "adverb",
+      "definition": "in a correct and exact way",
+      "synonyms": [
+        "correctly",
+        "exactly",
+        "precisely"
+      ],
+      "de": "genau, zutreffend"
+    },
+    "record": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "to write down so that it is kept",
+      "synonyms": [
+        "note",
+        "document",
+        "register"
+      ],
+      "de": "festhalten, verzeichnen"
+    },
+    "expected": {
+      "lemma": "expect",
+      "pos": "verb",
+      "definition": "to think that something will or should happen",
+      "synonyms": [
+        "anticipate",
+        "await",
+        "count on"
+      ],
+      "de": "erwarten"
+    },
+    "play": {
+      "lemma": "play",
+      "pos": "verb",
+      "definition": "to perform a piece of music",
+      "synonyms": [
+        "perform",
+        "render",
+        "execute"
+      ],
+      "de": "spielen"
+    },
+    "probably": {
+      "lemma": "probably",
+      "pos": "adverb",
+      "definition": "very likely",
+      "synonyms": [
+        "likely",
+        "presumably",
+        "most likely"
+      ],
+      "de": "wahrscheinlich, vermutlich"
+    },
+    "quickly": {
+      "lemma": "quickly",
+      "pos": "adverb",
+      "definition": "fast; in a short time",
+      "synonyms": [
+        "rapidly",
+        "fast",
+        "swiftly"
+      ],
+      "de": "schnell"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employed",
+        "utilized",
+        "applied"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "unlikely": {
+      "lemma": "unlikely",
+      "pos": "adjective",
+      "definition": "not probable",
+      "synonyms": [
+        "improbable",
+        "doubtful",
+        "not expected"
+      ],
+      "de": "unwahrscheinlich"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to make clear how or why something is so",
+      "synonyms": [
+        "clarify",
+        "account for",
+        "make clear"
+      ],
+      "de": "erklären"
+    },
+    "seem": {
+      "lemma": "seem",
+      "pos": "verb",
+      "definition": "to give the impression of being something",
+      "synonyms": [
+        "appear",
+        "look"
+      ],
+      "de": "scheinen, wirken"
+    },
+    "tend": {
+      "lemma": "tend",
+      "pos": "verb",
+      "definition": "to be likely to behave or be a certain way",
+      "synonyms": [
+        "be inclined",
+        "be apt",
+        "be likely"
+      ],
+      "de": "dazu neigen, tendieren"
+    },
+    "faster": {
+      "lemma": "fast",
+      "pos": "adverb",
+      "definition": "quickly (faster = more quickly)",
+      "synonyms": [
+        "quickly",
+        "rapidly",
+        "swiftly"
+      ],
+      "de": "schnell (schneller)"
+    },
+    "intended": {
+      "lemma": "intend",
+      "pos": "verb",
+      "definition": "to plan for something to be used in a particular way",
+      "synonyms": [
+        "mean",
+        "design",
+        "aim"
+      ],
+      "de": "beabsichtigen, vorsehen"
+    },
+    "beethoven": {
+      "lemma": "Beethoven",
+      "pos": "proper noun",
+      "definition": "Ludwig van Beethoven (1770 to 1827), a German composer",
+      "synonyms": [],
+      "de": "Ludwig van Beethoven (deutscher Komponist)"
+    },
+    "metronome": {
+      "lemma": "metronome",
+      "pos": "noun",
+      "definition": "a device that ticks at a chosen, steady speed to show the tempo of music",
+      "synonyms": [
+        "timekeeper",
+        "tempo clock",
+        "pacer"
+      ],
+      "de": "das Metronom"
+    },
+    "markings": {
+      "lemma": "marking",
+      "pos": "noun",
+      "definition": "a sign or number written on a score telling performers how to play",
+      "synonyms": [
+        "indication",
+        "notation",
+        "direction"
+      ],
+      "de": "die Angabe, die Bezeichnung"
+    },
+    "quick": {
+      "lemma": "quick",
+      "pos": "adjective",
+      "definition": "fast",
+      "synonyms": [
+        "fast",
+        "rapid",
+        "brisk"
+      ],
+      "de": "schnell"
+    },
+    "blames": {
+      "lemma": "blame",
+      "pos": "verb",
+      "definition": "to say that something is the cause of a problem",
+      "synonyms": [
+        "fault",
+        "hold responsible",
+        "attribute to"
+      ],
+      "de": "verantwortlich machen"
+    },
+    "device": {
+      "lemma": "device",
+      "pos": "noun",
+      "definition": "a machine or tool made for a particular purpose",
+      "synonyms": [
+        "instrument",
+        "apparatus",
+        "gadget"
+      ],
+      "de": "das Gerät"
+    },
+    "sliding": {
+      "lemma": "sliding",
+      "pos": "adjective",
+      "definition": "moving smoothly along a surface",
+      "synonyms": [
+        "movable",
+        "gliding",
+        "adjustable"
+      ],
+      "de": "verschiebbar, gleitend"
+    },
+    "slipped": {
+      "lemma": "slip",
+      "pos": "verb",
+      "definition": "to slide out of the right position",
+      "synonyms": [
+        "slide",
+        "shift",
+        "move"
+      ],
+      "de": "verrutschen"
+    },
+    "ticks": {
+      "lemma": "tick",
+      "pos": "verb",
+      "definition": "to make a short, regular clicking sound",
+      "synonyms": [
+        "click",
+        "beat",
+        "tap"
+      ],
+      "de": "ticken"
+    },
+    "tobias": {
+      "lemma": "Tobias",
+      "pos": "proper noun",
+      "definition": "first name of Tobias Lindqvist, a musicologist in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Musikwissenschaftlers"
+    },
+    "implies": {
+      "lemma": "imply",
+      "pos": "verb",
+      "definition": "to suggest something without saying it directly",
+      "synonyms": [
+        "suggest",
+        "indicate",
+        "point to"
+      ],
+      "de": "nahelegen, implizieren"
+    },
+    "fast-movement": {
+      "lemma": "fast-movement",
+      "pos": "adjective",
+      "definition": "belonging to the fast sections of a piece of music",
+      "synonyms": [
+        "quick-section",
+        "allegro"
+      ],
+      "de": "für schnelle Sätze"
+    },
+    "tempos": {
+      "lemma": "tempo",
+      "pos": "noun",
+      "definition": "the speed at which a piece of music is played",
+      "synonyms": [
+        "pace",
+        "speed",
+        "rate"
+      ],
+      "de": "das Tempo"
+    },
+    "ticked": {
+      "lemma": "tick",
+      "pos": "verb",
+      "definition": "to make a short, regular clicking sound",
+      "synonyms": [
+        "click",
+        "beat",
+        "tap"
+      ],
+      "de": "ticken"
+    },
+    "faulty": {
+      "lemma": "faulty",
+      "pos": "adjective",
+      "definition": "not working properly",
+      "synonyms": [
+        "defective",
+        "broken",
+        "malfunctioning"
+      ],
+      "de": "fehlerhaft, defekt"
+    },
+    "somewhat": {
+      "lemma": "somewhat",
+      "pos": "adverb",
+      "definition": "to some degree; a little",
+      "synonyms": [
+        "slightly",
+        "rather",
+        "a bit"
+      ],
+      "de": "etwas, ein wenig"
+    }
+  }
+}

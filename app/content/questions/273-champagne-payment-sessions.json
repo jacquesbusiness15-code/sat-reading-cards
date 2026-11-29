@@ -1,0 +1,1007 @@
+{
+  "id": "q-champagne-payment-sessions",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "blocks": [
+    {
+      "text": "The Champagne fairs, a cycle of six markets held each year in four towns east of Paris, were for much of the thirteenth century the place where Italian and Flemish merchants met to exchange cloth, spices, and silver. Historians usually date their decline to about 1285, citing a sharp fall in the tolls that the counts of Champagne levied on goods entering the fairs, and they blame a new sea route from Genoa to Bruges, which let Italian traders bypass the long overland journey. Historian Mathieu Darras does not contest the drop in tolls. Noting that merchants could settle debts at the fairs' payment sessions without bringing any goods (and so without paying any toll), he turned instead to notarial records, which show those sessions drawing as many participants in 1310 as in 1270, though fewer of them were Flemish."
+    }
+  ],
+  "question": "Which choice best states the main idea of the text?",
+  "choices": {
+    "A": "Darras argues that the fairs began to decline later than historians assume, since the number of merchants attending them held steady until at least 1310.",
+    "B": "Darras implies that the evidence behind the usual date for the fairs' decline could not register an activity that kept drawing merchants to them.",
+    "C": "Darras accepts that the fairs' trade in goods shrank after about 1285, as the fall in the tolls collected by the counts of Champagne indicates.",
+    "D": "Darras's records suggest that the new sea route did more harm to the Flemish merchants' business at the fairs than to that of the Italians."
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "The key detail sits in a parenthesis. The usual date rests on tolls, which were charged on goods \"entering the fairs\"; but merchants could settle debts at the payment sessions \"without bringing any goods (and so without paying any toll).\" Toll records therefore could not show whether merchants kept coming to settle accounts, which is why Darras turned to notarial records, and those show the sessions as busy in 1310 as in 1270. B states this point, that the usual evidence was blind to the fairs' financial business, without repeating the text's wording.",
+  "why": {
+    "A": "The strongest trap. The notarial records count only participants in the payment sessions, not everyone who came to the fairs, and Darras \"does not contest the drop in tolls,\" which shows that fewer goods, and so presumably fewer goods-bringing merchants, came after 1285. He does not claim that the decline as a whole began later.",
+    "C": "True, but it is the point Darras concedes, not the point of the text. His argument is about what the toll evidence leaves out; this choice stops at the part he grants.",
+    "D": "The right detail, the wrong conclusion. Fewer Flemish merchants attended the payment sessions in 1310, but the text never links that change to the sea route, and it gives no comparison of how the route affected Flemish and Italian business."
+  },
+  "glossary": {
+    "champagne": {
+      "lemma": "Champagne",
+      "pos": "proper noun",
+      "definition": "a region of northeastern France",
+      "synonyms": [],
+      "de": "die Champagne"
+    },
+    "fairs": {
+      "lemma": "fair",
+      "pos": "noun",
+      "definition": "a large market held at regular times, where traders from far away meet",
+      "synonyms": [
+        "market",
+        "trade fair",
+        "mart"
+      ],
+      "de": "die Messe, der Jahrmarkt"
+    },
+    "cycle": {
+      "lemma": "cycle",
+      "pos": "noun",
+      "definition": "a series of events repeated in the same order",
+      "synonyms": [
+        "round",
+        "series",
+        "rotation"
+      ],
+      "de": "der Zyklus"
+    },
+    "markets": {
+      "lemma": "market",
+      "pos": "noun",
+      "definition": "a place where people meet to buy and sell goods",
+      "synonyms": [
+        "marketplaces",
+        "bazaars",
+        "fairs"
+      ],
+      "de": "der Markt"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to organize and run an event",
+      "synonyms": [
+        "staged",
+        "conducted",
+        "convened"
+      ],
+      "de": "abhalten"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "towns": {
+      "lemma": "town",
+      "pos": "noun",
+      "definition": "settlements larger than villages",
+      "synonyms": [
+        "municipalities",
+        "boroughs"
+      ],
+      "de": "die Stadt"
+    },
+    "east": {
+      "lemma": "east",
+      "pos": "adverb",
+      "definition": "in the direction of the sunrise ('east of' = to the east of)",
+      "synonyms": [
+        "eastward",
+        "easterly"
+      ],
+      "de": "östlich"
+    },
+    "paris": {
+      "lemma": "Paris",
+      "pos": "proper noun",
+      "definition": "the capital city of France",
+      "synonyms": [],
+      "de": "Paris"
+    },
+    "thirteenth": {
+      "lemma": "thirteenth",
+      "pos": "adjective",
+      "definition": "coming after twelve others in order; here, the 1200s",
+      "synonyms": [
+        "13th"
+      ],
+      "de": "dreizehnte"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "age",
+        "era"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "place": {
+      "lemma": "place",
+      "pos": "noun",
+      "definition": "a particular location",
+      "synonyms": [
+        "site",
+        "venue",
+        "spot"
+      ],
+      "de": "der Ort"
+    },
+    "italian": {
+      "lemma": "Italian",
+      "pos": "proper noun",
+      "definition": "from Italy",
+      "synonyms": [
+        "of Italy"
+      ],
+      "de": "italienisch"
+    },
+    "flemish": {
+      "lemma": "Flemish",
+      "pos": "proper noun",
+      "definition": "from Flanders, the northern part of present-day Belgium",
+      "synonyms": [],
+      "de": "flämisch"
+    },
+    "merchants": {
+      "lemma": "merchant",
+      "pos": "noun",
+      "definition": "a person who buys and sells goods as a business",
+      "synonyms": [
+        "trader",
+        "dealer",
+        "businessman"
+      ],
+      "de": "der Kaufmann, der Händler"
+    },
+    "met": {
+      "lemma": "meet",
+      "pos": "verb",
+      "definition": "to come together in the same place",
+      "synonyms": [
+        "gathered",
+        "came together",
+        "assembled"
+      ],
+      "de": "sich treffen"
+    },
+    "exchange": {
+      "lemma": "exchange",
+      "pos": "noun",
+      "definition": "the act of giving something and receiving something in return (\"in exchange for\")",
+      "synonyms": [
+        "return",
+        "trade",
+        "swap"
+      ],
+      "de": "der Austausch (\"im Austausch für\")"
+    },
+    "cloth": {
+      "lemma": "cloth",
+      "pos": "noun",
+      "definition": "material made by weaving threads",
+      "synonyms": [
+        "fabric",
+        "textile",
+        "material"
+      ],
+      "de": "der Stoff, das Tuch"
+    },
+    "spices": {
+      "lemma": "spice",
+      "pos": "noun",
+      "definition": "a dried plant substance, such as pepper, used to flavor food",
+      "synonyms": [
+        "seasoning",
+        "flavoring",
+        "condiment"
+      ],
+      "de": "das Gewürz"
+    },
+    "silver": {
+      "lemma": "silver",
+      "pos": "noun",
+      "definition": "a valuable shiny gray-white metal",
+      "synonyms": [
+        "precious metal",
+        "sterling"
+      ],
+      "de": "das Silber"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "usually": {
+      "lemma": "usually",
+      "pos": "adverb",
+      "definition": "in most cases",
+      "synonyms": [
+        "normally",
+        "generally",
+        "typically"
+      ],
+      "de": "gewöhnlich, meistens"
+    },
+    "date": {
+      "lemma": "date",
+      "pos": "noun",
+      "definition": "a particular time when something happened",
+      "synonyms": [
+        "time",
+        "point",
+        "moment"
+      ],
+      "de": "das Datum, der Zeitpunkt"
+    },
+    "decline": {
+      "lemma": "decline",
+      "pos": "noun",
+      "definition": "a decrease in amount or quality",
+      "synonyms": [
+        "decrease",
+        "drop",
+        "fall"
+      ],
+      "de": "der Rückgang"
+    },
+    "citing": {
+      "lemma": "cite",
+      "pos": "verb",
+      "definition": "to name something as evidence",
+      "synonyms": [
+        "quoting",
+        "pointing to",
+        "referring to"
+      ],
+      "de": "anführen, zitieren"
+    },
+    "sharp": {
+      "lemma": "sharp",
+      "pos": "adjective",
+      "definition": "sudden and large",
+      "synonyms": [
+        "steep",
+        "abrupt",
+        "marked"
+      ],
+      "de": "stark, steil"
+    },
+    "fall": {
+      "lemma": "fall",
+      "pos": "noun",
+      "definition": "a drop to a lower amount",
+      "synonyms": [
+        "drop",
+        "decline",
+        "decrease"
+      ],
+      "de": "der Rückgang"
+    },
+    "tolls": {
+      "lemma": "toll",
+      "pos": "noun",
+      "definition": "a fee charged for bringing goods into a place",
+      "synonyms": [
+        "duty",
+        "levy",
+        "fee"
+      ],
+      "de": "der Zoll, die Abgabe"
+    },
+    "counts": {
+      "lemma": "count",
+      "pos": "noun",
+      "definition": "a nobleman of high rank who ruled a region",
+      "synonyms": [
+        "earl",
+        "nobleman",
+        "lord"
+      ],
+      "de": "der Graf"
+    },
+    "levied": {
+      "lemma": "levy",
+      "pos": "verb",
+      "definition": "to officially demand a payment or charge",
+      "synonyms": [
+        "impose",
+        "charge",
+        "exact"
+      ],
+      "de": "erheben, auferlegen"
+    },
+    "goods": {
+      "lemma": "goods",
+      "pos": "noun",
+      "definition": "things that are made to be sold or traded",
+      "synonyms": [
+        "merchandise",
+        "wares",
+        "products"
+      ],
+      "de": "die Waren"
+    },
+    "entering": {
+      "lemma": "enter",
+      "pos": "verb",
+      "definition": "to go into",
+      "synonyms": [
+        "going into",
+        "walking into",
+        "coming into"
+      ],
+      "de": "Betreten"
+    },
+    "blame": {
+      "lemma": "blame",
+      "pos": "verb",
+      "definition": "to say that something is the cause of something bad",
+      "synonyms": [
+        "hold responsible",
+        "fault",
+        "attribute to"
+      ],
+      "de": "verantwortlich machen"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "recently started or arrived",
+      "synonyms": [
+        "recent",
+        "fresh",
+        "newly founded"
+      ],
+      "de": "neu"
+    },
+    "sea": {
+      "lemma": "sea",
+      "pos": "noun",
+      "definition": "the salt water that covers most of the earth",
+      "synonyms": [
+        "ocean",
+        "the deep"
+      ],
+      "de": "das Meer, die See"
+    },
+    "route": {
+      "lemma": "route",
+      "pos": "noun",
+      "definition": "a way of reaching a goal",
+      "synonyms": [
+        "path",
+        "avenue",
+        "channel"
+      ],
+      "de": "der Weg, die Route"
+    },
+    "genoa": {
+      "lemma": "Genoa",
+      "pos": "proper noun",
+      "definition": "a port city in northwestern Italy",
+      "synonyms": [],
+      "de": "Genua"
+    },
+    "bruges": {
+      "lemma": "Bruges",
+      "pos": "proper noun",
+      "definition": "a trading city in Flanders, in present-day Belgium",
+      "synonyms": [],
+      "de": "Brügge"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "definition": "to allow",
+      "synonyms": [
+        "allow",
+        "permit"
+      ],
+      "de": "lassen"
+    },
+    "traders": {
+      "lemma": "trader",
+      "pos": "noun",
+      "definition": "a person who buys and sells goods",
+      "synonyms": [
+        "merchants",
+        "dealers",
+        "sellers"
+      ],
+      "de": "der Händler"
+    },
+    "bypass": {
+      "lemma": "bypass",
+      "pos": "verb",
+      "definition": "to go around something instead of through it",
+      "synonyms": [
+        "avoid",
+        "skirt",
+        "circumvent"
+      ],
+      "de": "umgehen"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "for ages",
+        "for a long time",
+        "for years"
+      ],
+      "de": "seit Langem, lange"
+    },
+    "overland": {
+      "lemma": "overland",
+      "pos": "adjective",
+      "definition": "traveling by land rather than by sea",
+      "synonyms": [
+        "land",
+        "by road",
+        "inland"
+      ],
+      "de": "Überland-, auf dem Landweg"
+    },
+    "journey": {
+      "lemma": "journey",
+      "pos": "noun",
+      "definition": "a trip from one place to another",
+      "synonyms": [
+        "trip",
+        "voyage",
+        "expedition"
+      ],
+      "de": "die Reise"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "mathieu": {
+      "lemma": "Mathieu",
+      "pos": "proper noun",
+      "definition": "first name of Mathieu Darras, a historian in the text",
+      "synonyms": [],
+      "de": "Mathieu"
+    },
+    "darras": {
+      "lemma": "Darras",
+      "pos": "proper noun",
+      "definition": "surname of Mathieu Darras, a historian in the text",
+      "synonyms": [],
+      "de": "Darras"
+    },
+    "contest": {
+      "lemma": "contest",
+      "pos": "verb",
+      "definition": "to argue that something is wrong",
+      "synonyms": [
+        "dispute",
+        "challenge",
+        "question"
+      ],
+      "de": "bestreiten"
+    },
+    "drop": {
+      "lemma": "drop",
+      "pos": "noun",
+      "definition": "a fall to a lower level",
+      "synonyms": [
+        "decrease",
+        "decline",
+        "fall"
+      ],
+      "de": "der Rückgang, das Absinken"
+    },
+    "noting": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to mention or point out",
+      "synonyms": [
+        "mention",
+        "observe",
+        "point out"
+      ],
+      "de": "anmerken, darauf hinweisen"
+    },
+    "settle": {
+      "lemma": "settle",
+      "pos": "verb",
+      "definition": "to pay what is owed",
+      "synonyms": [
+        "pay",
+        "clear",
+        "discharge"
+      ],
+      "de": "begleichen"
+    },
+    "debts": {
+      "lemma": "debt",
+      "pos": "noun",
+      "definition": "something owed to someone",
+      "synonyms": [
+        "obligation",
+        "liability",
+        "dues"
+      ],
+      "de": "die Schuld"
+    },
+    "payment": {
+      "lemma": "payment",
+      "pos": "noun",
+      "definition": "the act of paying money owed",
+      "synonyms": [
+        "settlement",
+        "remittance",
+        "paying"
+      ],
+      "de": "die Zahlung"
+    },
+    "sessions": {
+      "lemma": "session",
+      "pos": "noun",
+      "definition": "a period set aside for a particular activity",
+      "synonyms": [
+        "meeting",
+        "sitting",
+        "period"
+      ],
+      "de": "die Sitzung"
+    },
+    "bringing": {
+      "lemma": "bring",
+      "pos": "verb",
+      "definition": "to carry something with you to a place",
+      "synonyms": [
+        "carrying",
+        "taking",
+        "transporting"
+      ],
+      "de": "mitbringen"
+    },
+    "paying": {
+      "lemma": "pay",
+      "pos": "verb",
+      "definition": "to give money that is owed or charged",
+      "synonyms": [
+        "handing over",
+        "remitting",
+        "settling"
+      ],
+      "de": "zahlen"
+    },
+    "toll": {
+      "lemma": "toll",
+      "pos": "noun",
+      "definition": "a fee charged for bringing goods into a place",
+      "synonyms": [
+        "duty",
+        "levy",
+        "fee"
+      ],
+      "de": "der Zoll, die Abgabe"
+    },
+    "turned": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "'turn to' = to go to something for help or information",
+      "synonyms": [
+        "went",
+        "resorted",
+        "looked"
+      ],
+      "de": "sich zuwenden"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative; in place of that",
+      "synonyms": [
+        "rather",
+        "alternatively",
+        "in its place"
+      ],
+      "de": "stattdessen"
+    },
+    "notarial": {
+      "lemma": "notarial",
+      "pos": "adjective",
+      "definition": "written or kept by a notary, an official who records contracts and debts",
+      "synonyms": [
+        "legal",
+        "official",
+        "certified"
+      ],
+      "de": "notariell"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "a written account kept as evidence of something",
+      "synonyms": [
+        "document",
+        "register",
+        "file"
+      ],
+      "de": "die Aufzeichnung, das Register"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to make clear; to prove",
+      "synonyms": [
+        "reveal",
+        "demonstrate",
+        "indicate"
+      ],
+      "de": "zeigen"
+    },
+    "drawing": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "to attract people",
+      "synonyms": [
+        "attracting",
+        "pulling in",
+        "bringing in"
+      ],
+      "de": "anziehen"
+    },
+    "participants": {
+      "lemma": "participant",
+      "pos": "noun",
+      "definition": "a person who takes part in a study or activity",
+      "synonyms": [
+        "subject",
+        "member",
+        "volunteer"
+      ],
+      "de": "der Teilnehmer, die Teilnehmerin"
+    },
+    "fewer": {
+      "lemma": "few",
+      "pos": "adjective",
+      "definition": "a smaller number of",
+      "synonyms": [
+        "less",
+        "not as many"
+      ],
+      "de": "weniger"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to express something clearly in words",
+      "synonyms": [
+        "express",
+        "declare",
+        "say"
+      ],
+      "de": "darlegen, angeben"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or point being expressed",
+      "synonyms": [
+        "point",
+        "concept",
+        "message"
+      ],
+      "de": "die Idee, der Gedanke"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "began": {
+      "lemma": "begin",
+      "pos": "verb",
+      "definition": "to start doing something",
+      "synonyms": [
+        "start",
+        "commence",
+        "set out"
+      ],
+      "de": "beginnen, anfangen"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adjective",
+      "definition": "coming at a time after something else",
+      "synonyms": [
+        "subsequent",
+        "following",
+        "more recent"
+      ],
+      "de": "später"
+    },
+    "assume": {
+      "lemma": "assume",
+      "pos": "verb",
+      "definition": "to believe something is true without proof",
+      "synonyms": [
+        "suppose",
+        "presume",
+        "take for granted"
+      ],
+      "de": "annehmen"
+    },
+    "number": {
+      "lemma": "number",
+      "pos": "noun",
+      "definition": "an amount or total counted",
+      "synonyms": [
+        "count",
+        "quantity",
+        "total"
+      ],
+      "de": "die Anzahl, die Zahl"
+    },
+    "attending": {
+      "lemma": "attend",
+      "pos": "verb",
+      "definition": "to go to an event",
+      "synonyms": [
+        "going to",
+        "visiting",
+        "frequenting"
+      ],
+      "de": "besuchen, teilnehmen an"
+    },
+    "steady": {
+      "lemma": "steady",
+      "pos": "adjective",
+      "definition": "continuing at the same rate",
+      "synonyms": [
+        "constant",
+        "continuous",
+        "regular"
+      ],
+      "de": "stetig, gleichmäßig"
+    },
+    "implies": {
+      "lemma": "imply",
+      "pos": "verb",
+      "definition": "to suggest something without stating it directly",
+      "synonyms": [
+        "suggest",
+        "indicate",
+        "point to"
+      ],
+      "de": "implizieren, nahelegen"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show whether something is true",
+      "synonyms": [
+        "proof",
+        "support",
+        "data"
+      ],
+      "de": "der Beweis, die Belege"
+    },
+    "usual": {
+      "lemma": "usual",
+      "pos": "adjective",
+      "definition": "normal; happening most often",
+      "synonyms": [
+        "normal",
+        "typical",
+        "ordinary"
+      ],
+      "de": "üblich, gewöhnlich"
+    },
+    "register": {
+      "lemma": "register",
+      "pos": "verb",
+      "definition": "to record or show (as a measurement does)",
+      "synonyms": [
+        "record",
+        "detect",
+        "show"
+      ],
+      "de": "erfassen, registrieren"
+    },
+    "activity": {
+      "lemma": "activity",
+      "pos": "noun",
+      "definition": "something that people do; a kind of business",
+      "synonyms": [
+        "business",
+        "pursuit",
+        "undertaking"
+      ],
+      "de": "die Tätigkeit, das Geschäft"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to make something stay in a certain state",
+      "synonyms": [
+        "hold",
+        "maintain",
+        "leave"
+      ],
+      "de": "halten"
+    },
+    "accepts": {
+      "lemma": "accept",
+      "pos": "verb",
+      "definition": "to agree that something is true or correct",
+      "synonyms": [
+        "agrees with",
+        "endorses",
+        "grants"
+      ],
+      "de": "akzeptieren, anerkennen"
+    },
+    "trade": {
+      "lemma": "trade",
+      "pos": "noun",
+      "definition": "the buying and selling of goods",
+      "synonyms": [
+        "commerce",
+        "business",
+        "exchange"
+      ],
+      "de": "der Handel"
+    },
+    "shrank": {
+      "lemma": "shrink",
+      "pos": "verb",
+      "definition": "to become smaller",
+      "synonyms": [
+        "dwindled",
+        "contracted",
+        "declined"
+      ],
+      "de": "schrumpfen"
+    },
+    "collected": {
+      "lemma": "collect",
+      "pos": "verb",
+      "definition": "to gather things together",
+      "synonyms": [
+        "gathered",
+        "recorded",
+        "assembled"
+      ],
+      "de": "sammeln"
+    },
+    "indicates": {
+      "lemma": "indicate",
+      "pos": "verb",
+      "definition": "to show or suggest something",
+      "synonyms": [
+        "shows",
+        "signals",
+        "suggests"
+      ],
+      "de": "anzeigen, darauf hindeuten"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show or point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "harm": {
+      "lemma": "harm",
+      "pos": "noun",
+      "definition": "damage or injury",
+      "synonyms": [
+        "damage",
+        "injury",
+        "hurt"
+      ],
+      "de": "der Schaden"
+    },
+    "business": {
+      "lemma": "business",
+      "pos": "noun",
+      "definition": "buying and selling; trade (\"business partner\")",
+      "synonyms": [
+        "trade",
+        "commerce",
+        "enterprise"
+      ],
+      "de": "das Geschäft"
+    },
+    "italians": {
+      "lemma": "Italian",
+      "pos": "proper noun",
+      "definition": "people from Italy",
+      "synonyms": [],
+      "de": "die Italiener"
+    }
+  }
+}

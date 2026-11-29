@@ -1,0 +1,351 @@
+{
+  "id": "q-coastal-survey",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "Drawing on interviews with more than 2,000 residents of Kenya's coastal counties, ______ that residents trust locally elected officials far more than they trust officials appointed by the national government."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "the survey's results indicate",
+    "B": "political scientist Amina Wekesa concluded",
+    "C": "the conclusion reached by political scientist Amina Wekesa was",
+    "D": "it was concluded by political scientist Amina Wekesa"
+  },
+  "answer": "B",
+  "explanation": "The opening phrase \"Drawing on interviews...\" must modify the person who drew on the interviews, so that person must come right after the comma as the subject. Only B makes Wekesa the subject.",
+  "why": {
+    "A": "Dangling modifier: the results did not draw on interviews; a researcher did.",
+    "C": "Dangling modifier: the subject is \"the conclusion,\" which cannot draw on interviews, even though Wekesa's name appears later.",
+    "D": "Dangling modifier: the subject is the empty \"it,\" and the passive voice pushes Wekesa out of the subject position."
+  },
+  "glossary": {
+    "drawing": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "to use something as a source (\"draw on\")",
+      "synonyms": [
+        "using",
+        "relying on",
+        "basing"
+      ],
+      "de": "sich stützen (auf)"
+    },
+    "interviews": {
+      "lemma": "interview",
+      "pos": "noun",
+      "definition": "a meeting in which someone is asked questions for research",
+      "synonyms": [
+        "conversation",
+        "questioning",
+        "consultation"
+      ],
+      "de": "das Interview, die Befragung"
+    },
+    "residents": {
+      "lemma": "resident",
+      "pos": "noun",
+      "definition": "a person who lives in a particular place",
+      "synonyms": [
+        "inhabitant",
+        "local",
+        "dweller"
+      ],
+      "de": "der Bewohner, die Einwohnerin"
+    },
+    "kenya": {
+      "lemma": "Kenya",
+      "pos": "proper noun",
+      "definition": "a country in East Africa",
+      "synonyms": [],
+      "de": "Kenia"
+    },
+    "coastal": {
+      "lemma": "coastal",
+      "pos": "adjective",
+      "definition": "on or near the coast",
+      "synonyms": [
+        "seaside",
+        "shore",
+        "littoral"
+      ],
+      "de": "Küsten-, an der Küste"
+    },
+    "counties": {
+      "lemma": "county",
+      "pos": "noun",
+      "definition": "a region of a country with its own local government",
+      "synonyms": [
+        "district",
+        "region",
+        "province"
+      ],
+      "de": "der Bezirk, das County"
+    },
+    "trust": {
+      "lemma": "trust",
+      "pos": "noun",
+      "definition": "the belief that someone is honest and reliable",
+      "synonyms": [
+        "confidence",
+        "faith",
+        "reliance"
+      ],
+      "de": "das Vertrauen"
+    },
+    "locally": {
+      "lemma": "locally",
+      "pos": "adverb",
+      "definition": "by or in the local area",
+      "synonyms": [
+        "in the area",
+        "regionally",
+        "by the community"
+      ],
+      "de": "vor Ort, lokal"
+    },
+    "elected": {
+      "lemma": "elect",
+      "pos": "verb",
+      "definition": "to choose someone for an office by voting",
+      "synonyms": [
+        "vote in",
+        "choose",
+        "select"
+      ],
+      "de": "wählen"
+    },
+    "officials": {
+      "lemma": "official",
+      "pos": "noun",
+      "definition": "a person who holds a position of authority in government",
+      "synonyms": [
+        "officeholder",
+        "administrator",
+        "authority"
+      ],
+      "de": "der Amtsträger, die Amtsträgerin"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "greatly"
+      ],
+      "de": "weit, viel"
+    },
+    "appointed": {
+      "lemma": "appoint",
+      "pos": "verb",
+      "definition": "to choose someone for a job without a vote",
+      "synonyms": [
+        "name",
+        "assign",
+        "designate"
+      ],
+      "de": "ernennen"
+    },
+    "national": {
+      "lemma": "national",
+      "pos": "adjective",
+      "definition": "relating to a whole country",
+      "synonyms": [
+        "central",
+        "federal",
+        "countrywide"
+      ],
+      "de": "national, Staats-"
+    },
+    "government": {
+      "lemma": "government",
+      "pos": "noun",
+      "definition": "the group of people who rule a country",
+      "synonyms": [
+        "administration",
+        "state",
+        "authorities"
+      ],
+      "de": "die Regierung"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to finish something by adding what is missing",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing",
+      "synonyms": [
+        "passage",
+        "writing",
+        "piece"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "match"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "correct",
+        "accepted",
+        "formal"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "survey": {
+      "lemma": "survey",
+      "pos": "noun",
+      "definition": "a set of questions asked of many people to find out their views",
+      "synonyms": [
+        "poll",
+        "questionnaire",
+        "study"
+      ],
+      "de": "die Umfrage"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "what is found at the end of a study",
+      "synonyms": [
+        "finding",
+        "outcome",
+        "conclusion"
+      ],
+      "de": "das Ergebnis"
+    },
+    "indicate": {
+      "lemma": "indicate",
+      "pos": "verb",
+      "definition": "to show or suggest",
+      "synonyms": [
+        "show",
+        "suggest",
+        "point to"
+      ],
+      "de": "zeigen, hindeuten auf"
+    },
+    "political": {
+      "lemma": "political",
+      "pos": "adjective",
+      "definition": "relating to government, elections and power",
+      "synonyms": [
+        "governmental",
+        "civic",
+        "public"
+      ],
+      "de": "politisch"
+    },
+    "scientist": {
+      "lemma": "scientist",
+      "pos": "noun",
+      "definition": "a person who studies a subject in a systematic way; a \"political scientist\" studies government and politics",
+      "synonyms": [
+        "researcher",
+        "scholar",
+        "expert"
+      ],
+      "de": "der Wissenschaftler, die Wissenschaftlerin"
+    },
+    "amina": {
+      "lemma": "Amina",
+      "pos": "proper noun",
+      "definition": "first name of Amina Wekesa, a political scientist mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Politikwissenschaftlerin"
+    },
+    "wekesa": {
+      "lemma": "Wekesa",
+      "pos": "proper noun",
+      "definition": "surname of Amina Wekesa, a political scientist mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Politikwissenschaftlerin"
+    },
+    "concluded": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "definition": "to decide that something is true after considering evidence",
+      "synonyms": [
+        "inferred",
+        "determined",
+        "judged"
+      ],
+      "de": "folgern, zu dem Schluss kommen"
+    },
+    "conclusion": {
+      "lemma": "conclusion",
+      "pos": "noun",
+      "definition": "a judgment reached after considering evidence",
+      "synonyms": [
+        "inference",
+        "judgment",
+        "verdict"
+      ],
+      "de": "die Schlussfolgerung"
+    },
+    "reached": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at a decision or result",
+      "synonyms": [
+        "arrived at",
+        "came to",
+        "drew"
+      ],
+      "de": "erreichen, gelangen zu"
+    }
+  }
+}

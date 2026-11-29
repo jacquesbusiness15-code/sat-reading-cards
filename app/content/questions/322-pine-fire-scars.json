@@ -1,0 +1,536 @@
+{
+  "id": "q-pine-fire-scars",
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "blocks": [
+    {
+      "text": "A low surface fire often wounds a ponderosa pine without killing it, burning through the bark at the base of the trunk and leaving a scar that later fires tend to reopen. A single old tree can therefore carry dozens of such ______ matching them across hundreds of stumps, forest ecologist Rosa Ibarra dated fires in New Mexico's Jemez Mountains to within a single season."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "marks; each one a crescent of new wood that the tree grew over the wound; by",
+    "B": "marks, each one a crescent of new wood that the tree grew over the wound, by",
+    "C": "marks, each one a crescent of new wood that the tree grew over the wound; by",
+    "D": "marks; each one a crescent of new wood that the tree grew over the wound, and by"
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "Two boundaries are tested. First, \"each one a crescent of new wood that the tree grew over the wound\" has no main verb (\"grew\" belongs to the \"that\" clause), so it is an absolute phrase describing the marks and attaches to the first clause with a comma. Second, \"by matching them …, forest ecologist Rosa Ibarra dated fires …\" is a new independent clause, so it must be separated from the first one by a semicolon (or a period), not a comma. Only C gets both right.",
+  "why": {
+    "A": "The second semicolon is right, but the first one cuts off \"each one a crescent …\" as if it were a clause; it has no main verb, so it is left standing alone between two semicolons.",
+    "B": "The comma before the absolute phrase is right, but the comma after \"wound\" joins two independent clauses (\"A single old tree can … carry\" and \"Rosa Ibarra dated\"): a comma splice hidden behind the long phrase.",
+    "D": "After the semicolon, the verbless phrase \"each one a crescent …\" is joined by \"and\" to a full clause, as if the two were equals; the absolute phrase belongs with the first clause, set off by a comma."
+  },
+  "glossary": {
+    "low": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "staying close to the ground",
+      "synonyms": [
+        "ground-level",
+        "short",
+        "shallow"
+      ],
+      "de": "niedrig"
+    },
+    "surface": {
+      "lemma": "surface",
+      "pos": "noun",
+      "definition": "the top layer of the ground (\"surface fire\" = a fire that burns along the forest floor)",
+      "synonyms": [
+        "ground",
+        "floor",
+        "top layer"
+      ],
+      "de": "die Oberfläche, Boden-"
+    },
+    "fire": {
+      "lemma": "fire",
+      "pos": "noun",
+      "definition": "burning that produces flames",
+      "synonyms": [
+        "blaze",
+        "flames",
+        "burn"
+      ],
+      "de": "das Feuer, der Brand"
+    },
+    "wounds": {
+      "lemma": "wound",
+      "pos": "verb",
+      "definition": "to injure",
+      "synonyms": [
+        "injures",
+        "damages",
+        "hurts"
+      ],
+      "de": "verletzen, verwunden"
+    },
+    "ponderosa": {
+      "lemma": "ponderosa",
+      "pos": "noun",
+      "definition": "a tall pine tree of western North America (\"ponderosa pine\")",
+      "synonyms": [
+        "western yellow pine",
+        "bull pine"
+      ],
+      "de": "die Gelbkiefer"
+    },
+    "pine": {
+      "lemma": "pine",
+      "pos": "noun",
+      "definition": "an evergreen tree with needles and cones",
+      "synonyms": [
+        "conifer",
+        "evergreen",
+        "pine tree"
+      ],
+      "de": "die Kiefer"
+    },
+    "killing": {
+      "lemma": "kill",
+      "pos": "verb",
+      "definition": "to cause to die",
+      "synonyms": [
+        "destroy",
+        "slay",
+        "end the life of"
+      ],
+      "de": "töten, absterben lassen"
+    },
+    "burning": {
+      "lemma": "burn",
+      "pos": "verb",
+      "definition": "to destroy or damage with fire",
+      "synonyms": [
+        "scorching",
+        "charring",
+        "searing"
+      ],
+      "de": "brennen, verbrennen"
+    },
+    "bark": {
+      "lemma": "bark",
+      "pos": "noun",
+      "definition": "the hard outer covering of a tree trunk",
+      "synonyms": [
+        "rind",
+        "outer layer",
+        "cortex"
+      ],
+      "de": "die Rinde"
+    },
+    "base": {
+      "lemma": "base",
+      "pos": "noun",
+      "definition": "the lowest part of something",
+      "synonyms": [
+        "bottom",
+        "foot",
+        "foundation"
+      ],
+      "de": "der Fuß, die Basis"
+    },
+    "trunk": {
+      "lemma": "trunk",
+      "pos": "noun",
+      "definition": "the main woody stem of a tree",
+      "synonyms": [
+        "stem",
+        "bole",
+        "stock"
+      ],
+      "de": "der Stamm"
+    },
+    "leaving": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to cause something to remain behind",
+      "synonyms": [
+        "producing",
+        "creating",
+        "depositing"
+      ],
+      "de": "hinterlassen"
+    },
+    "scar": {
+      "lemma": "scar",
+      "pos": "noun",
+      "definition": "a mark left on a tree or skin after a wound heals",
+      "synonyms": [
+        "mark",
+        "blemish",
+        "healed wound"
+      ],
+      "de": "die Narbe"
+    },
+    "later": {
+      "lemma": "late",
+      "pos": "adjective",
+      "definition": "coming after in time (\"later\" = subsequent)",
+      "synonyms": [
+        "subsequent",
+        "following",
+        "future"
+      ],
+      "de": "später"
+    },
+    "fires": {
+      "lemma": "fire",
+      "pos": "noun",
+      "definition": "burning that produces flames",
+      "synonyms": [
+        "blazes",
+        "burns",
+        "wildfires"
+      ],
+      "de": "das Feuer, der Brand"
+    },
+    "tend": {
+      "lemma": "tend",
+      "pos": "verb",
+      "definition": "to be likely to do something",
+      "synonyms": [
+        "be inclined",
+        "be apt",
+        "usually do"
+      ],
+      "de": "dazu neigen, tendieren"
+    },
+    "reopen": {
+      "lemma": "reopen",
+      "pos": "verb",
+      "definition": "to open again",
+      "synonyms": [
+        "open up again",
+        "break open again",
+        "reexpose"
+      ],
+      "de": "wieder öffnen"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "definition": "only one",
+      "synonyms": [
+        "sole",
+        "lone",
+        "individual"
+      ],
+      "de": "einzeln, einzig"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "having lived for a long time",
+      "synonyms": [
+        "aged",
+        "ancient",
+        "mature"
+      ],
+      "de": "alt"
+    },
+    "tree": {
+      "lemma": "tree",
+      "pos": "noun",
+      "definition": "a tall plant with a woody trunk and branches",
+      "synonyms": [
+        "timber plant",
+        "sapling",
+        "woody plant"
+      ],
+      "de": "der Baum"
+    },
+    "therefore": {
+      "lemma": "therefore",
+      "pos": "adverb",
+      "definition": "for that reason; as a result",
+      "synonyms": [
+        "thus",
+        "so",
+        "consequently"
+      ],
+      "de": "deshalb, daher"
+    },
+    "carry": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to have something on it",
+      "synonyms": [
+        "bear",
+        "hold",
+        "display"
+      ],
+      "de": "tragen"
+    },
+    "dozens": {
+      "lemma": "dozen",
+      "pos": "noun",
+      "definition": "\"dozens of\" = many (a dozen is twelve)",
+      "synonyms": [
+        "scores",
+        "many",
+        "lots"
+      ],
+      "de": "Dutzende"
+    },
+    "marks": {
+      "lemma": "mark",
+      "pos": "noun",
+      "definition": "a visible sign left on a surface",
+      "synonyms": [
+        "sign",
+        "trace",
+        "scar"
+      ],
+      "de": "das Zeichen, die Spur"
+    },
+    "crescent": {
+      "lemma": "crescent",
+      "pos": "noun",
+      "definition": "a curved shape like the thin new moon",
+      "synonyms": [
+        "arc",
+        "curve",
+        "half-moon"
+      ],
+      "de": "die Sichel, der Halbmond"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "recently made or grown",
+      "synonyms": [
+        "fresh",
+        "recent",
+        "young"
+      ],
+      "de": "neu"
+    },
+    "wood": {
+      "lemma": "wood",
+      "pos": "noun",
+      "definition": "the hard material that forms a tree's trunk and branches",
+      "synonyms": [
+        "timber",
+        "xylem",
+        "lumber"
+      ],
+      "de": "das Holz"
+    },
+    "grew": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "(of a plant) to produce by growing",
+      "synonyms": [
+        "produced",
+        "formed",
+        "developed"
+      ],
+      "de": "wachsen lassen, bilden"
+    },
+    "wound": {
+      "lemma": "wound",
+      "pos": "noun",
+      "definition": "an injury where the surface is broken",
+      "synonyms": [
+        "injury",
+        "cut",
+        "lesion"
+      ],
+      "de": "die Wunde"
+    },
+    "matching": {
+      "lemma": "match",
+      "pos": "verb",
+      "definition": "to find which things correspond to each other",
+      "synonyms": [
+        "pairing",
+        "lining up",
+        "comparing"
+      ],
+      "de": "abgleichen, zuordnen"
+    },
+    "hundreds": {
+      "lemma": "hundred",
+      "pos": "noun",
+      "definition": "\"hundreds of\" = a large number, between about 200 and 999",
+      "synonyms": [
+        "scores",
+        "many",
+        "a great number"
+      ],
+      "de": "Hunderte"
+    },
+    "stumps": {
+      "lemma": "stump",
+      "pos": "noun",
+      "definition": "the bottom part of a tree left in the ground after it is cut",
+      "synonyms": [
+        "stub",
+        "remnant",
+        "butt"
+      ],
+      "de": "der Baumstumpf"
+    },
+    "forest": {
+      "lemma": "forest",
+      "pos": "noun",
+      "definition": "a large area covered with trees",
+      "synonyms": [
+        "woodland",
+        "woods",
+        "timberland"
+      ],
+      "de": "der Wald, Forst-"
+    },
+    "ecologist": {
+      "lemma": "ecologist",
+      "pos": "noun",
+      "definition": "a scientist who studies how living things relate to their environment",
+      "synonyms": [
+        "environmental scientist",
+        "naturalist",
+        "biologist"
+      ],
+      "de": "der Ökologe"
+    },
+    "rosa": {
+      "lemma": "Rosa",
+      "pos": "proper noun",
+      "definition": "a woman's first name",
+      "synonyms": [],
+      "de": "Rosa (Vorname)"
+    },
+    "ibarra": {
+      "lemma": "Ibarra",
+      "pos": "proper noun",
+      "definition": "a family name",
+      "synonyms": [],
+      "de": "Ibarra (Nachname)"
+    },
+    "dated": {
+      "lemma": "date",
+      "pos": "verb",
+      "definition": "to find out when something happened",
+      "synonyms": [
+        "timed",
+        "placed in time",
+        "fixed the date of"
+      ],
+      "de": "datieren"
+    },
+    "mexico": {
+      "lemma": "Mexico",
+      "pos": "proper noun",
+      "definition": "\"New Mexico\": a state in the southwestern United States",
+      "synonyms": [],
+      "de": "(New) Mexico"
+    },
+    "jemez": {
+      "lemma": "Jemez",
+      "pos": "proper noun",
+      "definition": "the Jemez Mountains, a mountain range in New Mexico",
+      "synonyms": [],
+      "de": "Jemez"
+    },
+    "mountains": {
+      "lemma": "mountain",
+      "pos": "noun",
+      "definition": "a very high hill",
+      "synonyms": [
+        "peak",
+        "range",
+        "height"
+      ],
+      "de": "der Berg, das Gebirge"
+    },
+    "season": {
+      "lemma": "season",
+      "pos": "noun",
+      "definition": "one of the parts of the year, such as spring or summer",
+      "synonyms": [
+        "time of year",
+        "period",
+        "quarter"
+      ],
+      "de": "die Jahreszeit"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language; also, of England or written in English",
+      "synonyms": [],
+      "de": "Englisch; englisch"
+    }
+  }
+}

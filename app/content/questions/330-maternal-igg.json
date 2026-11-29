@@ -1,0 +1,557 @@
+{
+  "id": "q-maternal-igg",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "A newborn's immune system needs months to build up a working supply of antibodies, and in the meantime it relies on borrowed protection. IgG, the most abundant antibody a pregnant woman's body produces, is the only one of the five antibody classes found in human blood that ______ way across the placenta in significant amounts, and the maternal IgG an infant is born with lingers for several months, which is one reason the measles vaccine is usually delayed until about a child's first birthday."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "make their",
+    "B": "makes its",
+    "C": "make its",
+    "D": "makes their"
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "The relative clause could seem to modify the nearby plural \"the five antibody classes found in human blood,\" but \"the only\" marks the clause as the one thing that picks IgG out from the other four classes: IgG is the only one that crosses. So \"that\" refers to \"one\" (IgG), and the verb and the pronoun must both be singular: \"the only one of the five antibody classes … that makes its way.\" Compare \"one of the five classes that make their way,\" without \"the only\": there the clause describes the classes, and the plural would be right.",
+  "why": {
+    "A": "The plural fits the nearest noun phrase, \"the five antibody classes found in human blood,\" and would be right in \"one of the classes that make their way.\" But \"the only one … that\" makes the clause describe the single class IgG; all five classes do not cross the placenta, so the plural says something the sentence cannot mean.",
+    "C": "The singular \"its\" is right, but the verb \"make\" is plural, so it does not agree with \"that,\" which refers to the singular \"one.\" The verb and the pronoun must agree with each other too.",
+    "D": "The singular verb \"makes\" is right, but the plural \"their\" does not agree with its antecedent, the singular \"one\" (IgG); it agrees with \"classes\" instead."
+  },
+  "glossary": {
+    "newborn": {
+      "lemma": "newborn",
+      "pos": "noun",
+      "definition": "a baby that has just been born",
+      "synonyms": [
+        "neonate",
+        "baby",
+        "infant"
+      ],
+      "de": "das Neugeborene"
+    },
+    "immune": {
+      "lemma": "immune",
+      "pos": "adjective",
+      "definition": "relating to the body's defense against disease (\"immune system\")",
+      "synonyms": [
+        "defensive",
+        "protective",
+        "immunological"
+      ],
+      "de": "Immun-"
+    },
+    "system": {
+      "lemma": "system",
+      "pos": "noun",
+      "definition": "a set of organs and cells in the body that work together",
+      "synonyms": [
+        "network",
+        "apparatus",
+        "organization"
+      ],
+      "de": "das System"
+    },
+    "needs": {
+      "lemma": "need",
+      "pos": "verb",
+      "definition": "to require",
+      "synonyms": [
+        "requires",
+        "uses",
+        "calls for"
+      ],
+      "de": "brauchen, benötigen"
+    },
+    "months": {
+      "lemma": "month",
+      "pos": "noun",
+      "definition": "one of the twelve periods into which a year is divided",
+      "synonyms": [
+        "four weeks",
+        "calendar month"
+      ],
+      "de": "der Monat"
+    },
+    "build": {
+      "lemma": "build",
+      "pos": "verb",
+      "definition": "to make something grow over time (\"build up\" = increase step by step)",
+      "synonyms": [
+        "develop",
+        "accumulate",
+        "increase"
+      ],
+      "de": "aufbauen"
+    },
+    "working": {
+      "lemma": "working",
+      "pos": "adjective",
+      "definition": "able to do its job; functioning",
+      "synonyms": [
+        "functioning",
+        "effective",
+        "operational"
+      ],
+      "de": "funktionierend"
+    },
+    "supply": {
+      "lemma": "supply",
+      "pos": "noun",
+      "definition": "an amount of something that is available for use",
+      "synonyms": [
+        "stock",
+        "store",
+        "reserve"
+      ],
+      "de": "der Vorrat"
+    },
+    "antibodies": {
+      "lemma": "antibody",
+      "pos": "noun",
+      "definition": "a protein made by the immune system that attaches to a germ and helps destroy it",
+      "synonyms": [
+        "immunoglobulin",
+        "defense protein",
+        "protective protein"
+      ],
+      "de": "der Antikörper"
+    },
+    "meantime": {
+      "lemma": "meantime",
+      "pos": "noun",
+      "definition": "the time between two events (\"in the meantime\" = until then)",
+      "synonyms": [
+        "interim",
+        "meanwhile",
+        "interval"
+      ],
+      "de": "die Zwischenzeit"
+    },
+    "relies": {
+      "lemma": "rely",
+      "pos": "verb",
+      "definition": "to depend on something (\"rely on\")",
+      "synonyms": [
+        "depends",
+        "counts",
+        "leans"
+      ],
+      "de": "sich verlassen (auf), angewiesen sein"
+    },
+    "borrowed": {
+      "lemma": "borrowed",
+      "pos": "adjective",
+      "definition": "taken from someone else for a time",
+      "synonyms": [
+        "lent",
+        "loaned",
+        "second-hand"
+      ],
+      "de": "geliehen"
+    },
+    "protection": {
+      "lemma": "protection",
+      "pos": "noun",
+      "definition": "something that keeps a person safe from harm or disease",
+      "synonyms": [
+        "defense",
+        "shield",
+        "safeguard"
+      ],
+      "de": "der Schutz"
+    },
+    "igg": {
+      "lemma": "IgG",
+      "pos": "proper noun",
+      "definition": "immunoglobulin G, the most common class of antibody in the blood and the only one that crosses the placenta",
+      "synonyms": [],
+      "de": "IgG (Immunglobulin G)"
+    },
+    "abundant": {
+      "lemma": "abundant",
+      "pos": "adjective",
+      "definition": "present in large amounts; most plentiful",
+      "synonyms": [
+        "plentiful",
+        "common",
+        "copious"
+      ],
+      "de": "reichlich vorhanden, häufig"
+    },
+    "antibody": {
+      "lemma": "antibody",
+      "pos": "noun",
+      "definition": "a protein made by the immune system that attaches to a germ and helps destroy it",
+      "synonyms": [
+        "immunoglobulin",
+        "defense protein",
+        "protective protein"
+      ],
+      "de": "der Antikörper"
+    },
+    "pregnant": {
+      "lemma": "pregnant",
+      "pos": "adjective",
+      "definition": "carrying an unborn baby in the body",
+      "synonyms": [
+        "expecting",
+        "with child",
+        "gravid"
+      ],
+      "de": "schwanger"
+    },
+    "woman": {
+      "lemma": "woman",
+      "pos": "noun",
+      "definition": "an adult female person",
+      "synonyms": [
+        "lady",
+        "female",
+        "mother-to-be"
+      ],
+      "de": "die Frau"
+    },
+    "body": {
+      "lemma": "body",
+      "pos": "noun",
+      "definition": "the whole physical structure of a person",
+      "synonyms": [
+        "physique",
+        "frame",
+        "organism"
+      ],
+      "de": "der Körper"
+    },
+    "produces": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to make or create something",
+      "synonyms": [
+        "makes",
+        "generates",
+        "creates"
+      ],
+      "de": "herstellen, bilden"
+    },
+    "classes": {
+      "lemma": "class",
+      "pos": "noun",
+      "definition": "a group of things that share features; here, one of the main types of antibody",
+      "synonyms": [
+        "category",
+        "type",
+        "group"
+      ],
+      "de": "die Klasse"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to be present in a place (\"found in\" = occurring in)",
+      "synonyms": [
+        "present",
+        "occurring",
+        "located"
+      ],
+      "de": "vorkommen, finden"
+    },
+    "human": {
+      "lemma": "human",
+      "pos": "adjective",
+      "definition": "of or belonging to people",
+      "synonyms": [
+        "people's",
+        "mortal",
+        "anthropic"
+      ],
+      "de": "menschlich"
+    },
+    "blood": {
+      "lemma": "blood",
+      "pos": "noun",
+      "definition": "the red liquid that flows through the body",
+      "synonyms": [
+        "bloodstream",
+        "circulation",
+        "gore"
+      ],
+      "de": "das Blut"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "a route or path (\"make its way\" = travel, get through)",
+      "synonyms": [
+        "path",
+        "route",
+        "passage"
+      ],
+      "de": "der Weg"
+    },
+    "placenta": {
+      "lemma": "placenta",
+      "pos": "noun",
+      "definition": "the organ in the womb that connects mother and unborn baby and passes food and oxygen between them",
+      "synonyms": [
+        "afterbirth",
+        "womb organ",
+        "chorion"
+      ],
+      "de": "die Plazenta, der Mutterkuchen"
+    },
+    "significant": {
+      "lemma": "significant",
+      "pos": "adjective",
+      "definition": "large enough to matter",
+      "synonyms": [
+        "considerable",
+        "substantial",
+        "sizable"
+      ],
+      "de": "erheblich, bedeutend"
+    },
+    "amounts": {
+      "lemma": "amount",
+      "pos": "noun",
+      "definition": "a quantity of something",
+      "synonyms": [
+        "quantity",
+        "volume",
+        "measure"
+      ],
+      "de": "die Menge"
+    },
+    "maternal": {
+      "lemma": "maternal",
+      "pos": "adjective",
+      "definition": "coming from the mother",
+      "synonyms": [
+        "mother's",
+        "motherly",
+        "from the mother"
+      ],
+      "de": "mütterlich, von der Mutter"
+    },
+    "infant": {
+      "lemma": "infant",
+      "pos": "noun",
+      "definition": "a baby or very young child",
+      "synonyms": [
+        "baby",
+        "newborn",
+        "babe"
+      ],
+      "de": "der Säugling"
+    },
+    "born": {
+      "lemma": "bear",
+      "pos": "verb",
+      "definition": "\"be born\": to come out of the mother's body at the start of life",
+      "synonyms": [
+        "delivered",
+        "brought into the world"
+      ],
+      "de": "geboren werden"
+    },
+    "lingers": {
+      "lemma": "linger",
+      "pos": "verb",
+      "definition": "to stay longer than expected, slowly fading",
+      "synonyms": [
+        "remains",
+        "persists",
+        "lasts"
+      ],
+      "de": "verweilen, sich halten"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "reason": {
+      "lemma": "reason",
+      "pos": "noun",
+      "definition": "a cause that explains why something happened",
+      "synonyms": [
+        "cause",
+        "explanation",
+        "basis"
+      ],
+      "de": "der Grund"
+    },
+    "measles": {
+      "lemma": "measles",
+      "pos": "noun",
+      "definition": "an infectious disease caused by a virus, with fever and red spots",
+      "synonyms": [
+        "rubeola",
+        "morbilli"
+      ],
+      "de": "die Masern"
+    },
+    "vaccine": {
+      "lemma": "vaccine",
+      "pos": "noun",
+      "definition": "a substance given to train the body to resist a disease",
+      "synonyms": [
+        "inoculation",
+        "immunization",
+        "shot"
+      ],
+      "de": "der Impfstoff"
+    },
+    "usually": {
+      "lemma": "usually",
+      "pos": "adverb",
+      "definition": "in most cases",
+      "synonyms": [
+        "normally",
+        "generally",
+        "typically"
+      ],
+      "de": "gewöhnlich, meistens"
+    },
+    "delayed": {
+      "lemma": "delay",
+      "pos": "verb",
+      "definition": "to make something happen later than it could",
+      "synonyms": [
+        "postponed",
+        "put off",
+        "deferred"
+      ],
+      "de": "verschieben, hinauszögern"
+    },
+    "child": {
+      "lemma": "child",
+      "pos": "noun",
+      "definition": "a young human being",
+      "synonyms": [
+        "kid",
+        "youngster",
+        "minor"
+      ],
+      "de": "das Kind"
+    },
+    "birthday": {
+      "lemma": "birthday",
+      "pos": "noun",
+      "definition": "the yearly date of a person's birth (\"first birthday\" = age one)",
+      "synonyms": [
+        "anniversary of birth",
+        "natal day",
+        "birth date"
+      ],
+      "de": "der Geburtstag"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "comply",
+        "follow",
+        "obey",
+        "adhere"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something, such as writing, should be done",
+      "synonyms": [
+        "rule",
+        "norm",
+        "custom",
+        "standard"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as normal and correct (\"Standard English\" = the correct, formal form of English)",
+      "synonyms": [
+        "formal",
+        "correct",
+        "accepted"
+      ],
+      "de": "Standard-, standardsprachlich"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch (Sprache)"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "\"make one's way\": to travel or pass through",
+      "synonyms": [
+        "find",
+        "work",
+        "force"
+      ],
+      "de": "sich bahnen (\"make its way\")"
+    },
+    "makes": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "\"make one's way\": to travel or pass through",
+      "synonyms": [
+        "finds",
+        "works",
+        "forces"
+      ],
+      "de": "sich bahnen (\"make its way\")"
+    }
+  }
+}

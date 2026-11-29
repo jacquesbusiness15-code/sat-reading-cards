@@ -1,0 +1,586 @@
+{
+  "id": "q-roman-coin-hoards",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "Hoards of Roman coins unearthed in southern India have often been cited as evidence of trade between the empire and Indian ports. Numismatist Priya Venkatesan dated the coins in the hoards she examined and found that they fall into two distinct groups: coins struck in the early first century CE and coins of the late fourth and early fifth centuries. The later group is as large as the earlier one, but coins minted in the roughly three hundred years between them are nearly absent. Venkatesan therefore describes Roman commerce with southern India as ______."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "fitful",
+    "B": "fleeting",
+    "C": "waning",
+    "D": "lopsided"
+  },
+  "answer": "A",
+  "explanation": "The evidence is two large clusters of coins separated by about three centuries with almost nothing in between. Trade that started, stopped and started again is \"fitful\": irregular, occurring in spells rather than continuously.",
+  "why": {
+    "B": "Near-synonym trap. \"Fleeting\" means lasting only a short time, but coins from the first and the fifth centuries show trade recurring over a very long span.",
+    "C": "Half right. A gap after the first group might suggest decline, but \"waning\" means steadily shrinking, and the text says the later group \"is as large as the earlier one.\"",
+    "D": "True in the world, not in the text. Roman trade with India may well have been unbalanced, but the evidence here concerns when coins arrived, not whether the exchange was even."
+  },
+  "glossary": {
+    "hoards": {
+      "lemma": "hoard",
+      "pos": "noun",
+      "definition": "a hidden store of valuable things, such as coins, buried for safekeeping",
+      "synonyms": [
+        "cache",
+        "stash",
+        "treasure"
+      ],
+      "de": "der Hort, der Schatzfund"
+    },
+    "roman": {
+      "lemma": "Roman",
+      "pos": "adjective",
+      "definition": "from or relating to ancient Rome and its empire",
+      "synonyms": [
+        "of Rome",
+        "imperial",
+        "Latin"
+      ],
+      "de": "römisch"
+    },
+    "coins": {
+      "lemma": "coin",
+      "pos": "noun",
+      "definition": "a small flat piece of metal used as money",
+      "synonyms": [
+        "piece",
+        "specimen",
+        "token"
+      ],
+      "de": "die Münze"
+    },
+    "unearthed": {
+      "lemma": "unearth",
+      "pos": "verb",
+      "definition": "to find something by digging it out of the ground",
+      "synonyms": [
+        "dig up",
+        "excavate",
+        "uncover"
+      ],
+      "de": "ausgraben, zutage fördern"
+    },
+    "southern": {
+      "lemma": "southern",
+      "pos": "adjective",
+      "definition": "in or from the south of a region",
+      "synonyms": [
+        "south",
+        "meridional"
+      ],
+      "de": "südlich, Süd-"
+    },
+    "india": {
+      "lemma": "India",
+      "pos": "proper noun",
+      "definition": "a large country in South Asia",
+      "synonyms": [],
+      "de": "Indien"
+    },
+    "trade": {
+      "lemma": "trade",
+      "pos": "noun",
+      "definition": "the buying and selling of goods",
+      "synonyms": [
+        "commerce",
+        "business",
+        "exchange"
+      ],
+      "de": "der Handel"
+    },
+    "empire": {
+      "lemma": "empire",
+      "pos": "noun",
+      "definition": "a group of countries or peoples ruled by one ruler or government; here, the Roman Empire",
+      "synonyms": [
+        "realm",
+        "dominion",
+        "state"
+      ],
+      "de": "das Reich, das Imperium"
+    },
+    "indian": {
+      "lemma": "Indian",
+      "pos": "adjective",
+      "definition": "from or relating to India",
+      "synonyms": [
+        "South Asian",
+        "of India"
+      ],
+      "de": "indisch"
+    },
+    "ports": {
+      "lemma": "port",
+      "pos": "noun",
+      "definition": "a town or city with a harbor where ships load and unload goods",
+      "synonyms": [
+        "harbor",
+        "seaport",
+        "haven"
+      ],
+      "de": "der Hafen, die Hafenstadt"
+    },
+    "numismatist": {
+      "lemma": "numismatist",
+      "pos": "noun",
+      "definition": "an expert who studies coins and money",
+      "synonyms": [
+        "coin expert",
+        "coin scholar",
+        "coin specialist"
+      ],
+      "de": "der Numismatiker, die Numismatikerin"
+    },
+    "priya": {
+      "lemma": "Priya",
+      "pos": "proper noun",
+      "definition": "first name of Priya Venkatesan, a numismatist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Numismatikerin"
+    },
+    "venkatesan": {
+      "lemma": "Venkatesan",
+      "pos": "proper noun",
+      "definition": "surname of Priya Venkatesan, a numismatist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Numismatikerin"
+    },
+    "examined": {
+      "lemma": "examine",
+      "pos": "verb",
+      "definition": "to look at something closely in order to study it",
+      "synonyms": [
+        "inspect",
+        "study",
+        "analyze"
+      ],
+      "de": "untersuchen"
+    },
+    "minted": {
+      "lemma": "mint",
+      "pos": "verb",
+      "definition": "to make coins by stamping metal",
+      "synonyms": [
+        "strike",
+        "coin",
+        "issue"
+      ],
+      "de": "prägen"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adjective",
+      "definition": "coming at a time after something else",
+      "synonyms": [
+        "subsequent",
+        "following",
+        "more recent"
+      ],
+      "de": "später"
+    },
+    "commerce": {
+      "lemma": "commerce",
+      "pos": "noun",
+      "definition": "the activity of buying and selling goods, especially on a large scale",
+      "synonyms": [
+        "trade",
+        "business",
+        "exchange"
+      ],
+      "de": "der Handel"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate in meaning",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "präzise, genau"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language that has a meaning",
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words that express one idea",
+      "synonyms": [
+        "expression",
+        "wording",
+        "term"
+      ],
+      "de": "die Wendung, der Ausdruck"
+    },
+    "cited": {
+      "lemma": "cite",
+      "pos": "verb",
+      "definition": "to mention something as an example or as support for a claim",
+      "synonyms": [
+        "quote",
+        "refer to",
+        "mention"
+      ],
+      "de": "anführen, zitieren"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show whether something is true",
+      "synonyms": [
+        "proof",
+        "support",
+        "data"
+      ],
+      "de": "der Beweis, die Belege"
+    },
+    "dated": {
+      "lemma": "date",
+      "pos": "verb",
+      "definition": "to work out how old something is or when it was made",
+      "synonyms": [
+        "determine the age of",
+        "time",
+        "place in time"
+      ],
+      "de": "datieren"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "fall": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to belong to a particular group (\"fall into\")",
+      "synonyms": [
+        "divide",
+        "belong",
+        "sort"
+      ],
+      "de": "sich gliedern (in), fallen (in)"
+    },
+    "distinct": {
+      "lemma": "distinct",
+      "pos": "adjective",
+      "definition": "clearly separate and different",
+      "synonyms": [
+        "separate",
+        "discrete",
+        "different"
+      ],
+      "de": "deutlich getrennt, verschieden"
+    },
+    "groups": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of things considered together",
+      "synonyms": [
+        "set",
+        "cluster",
+        "batch"
+      ],
+      "de": "die Gruppe"
+    },
+    "struck": {
+      "lemma": "strike",
+      "pos": "verb",
+      "definition": "to make a coin by stamping metal",
+      "synonyms": [
+        "mint",
+        "stamp",
+        "coin"
+      ],
+      "de": "prägen"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "happening near the beginning of a period",
+      "synonyms": [
+        "initial",
+        "first",
+        "opening"
+      ],
+      "de": "früh"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "age",
+        "era"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "ce": {
+      "lemma": "CE",
+      "pos": "abbreviation",
+      "definition": "of the Common Era; used for years counted from year 1",
+      "synonyms": [
+        "AD",
+        "anno Domini"
+      ],
+      "de": "n. Chr., u. Z. (unserer Zeitrechnung)"
+    },
+    "late": {
+      "lemma": "late",
+      "pos": "adjective",
+      "definition": "near the end of a period",
+      "synonyms": [
+        "final",
+        "closing",
+        "end"
+      ],
+      "de": "spät"
+    },
+    "fourth": {
+      "lemma": "fourth",
+      "pos": "adjective",
+      "definition": "coming after three others in order (the fourth century = the 300s)",
+      "synonyms": [
+        "4th"
+      ],
+      "de": "vierte"
+    },
+    "fifth": {
+      "lemma": "fifth",
+      "pos": "adjective",
+      "definition": "coming after four others in order (the fifth century = the 400s)",
+      "synonyms": [
+        "5th"
+      ],
+      "de": "fünfte"
+    },
+    "centuries": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "ages"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "group": {
+      "lemma": "group",
+      "pos": "noun",
+      "definition": "a number of things considered together",
+      "synonyms": [
+        "set",
+        "cluster",
+        "batch"
+      ],
+      "de": "die Gruppe"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big in size or amount",
+      "synonyms": [
+        "big",
+        "great",
+        "sizeable"
+      ],
+      "de": "groß"
+    },
+    "earlier": {
+      "lemma": "earlier",
+      "pos": "adjective",
+      "definition": "coming before in time",
+      "synonyms": [
+        "previous",
+        "former",
+        "prior"
+      ],
+      "de": "früher"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "approximately",
+      "synonyms": [
+        "about",
+        "approximately",
+        "around"
+      ],
+      "de": "ungefähr, etwa"
+    },
+    "hundred": {
+      "lemma": "hundred",
+      "pos": "number",
+      "definition": "the number 100",
+      "synonyms": [
+        "one hundred",
+        "century"
+      ],
+      "de": "hundert"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost; not quite",
+      "synonyms": [
+        "almost",
+        "practically",
+        "virtually"
+      ],
+      "de": "fast, beinahe"
+    },
+    "absent": {
+      "lemma": "absent",
+      "pos": "adjective",
+      "definition": "not present",
+      "synonyms": [
+        "missing",
+        "lacking",
+        "nonexistent"
+      ],
+      "de": "abwesend, fehlend"
+    },
+    "therefore": {
+      "lemma": "therefore",
+      "pos": "adverb",
+      "definition": "for that reason",
+      "synonyms": [
+        "so",
+        "hence",
+        "consequently"
+      ],
+      "de": "daher, deshalb"
+    },
+    "describes": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "characterize",
+        "portray",
+        "depict"
+      ],
+      "de": "beschreiben, charakterisieren"
+    },
+    "fitful": {
+      "lemma": "fitful",
+      "pos": "adjective",
+      "definition": "happening in irregular bursts, stopping and starting",
+      "synonyms": [
+        "intermittent",
+        "sporadic",
+        "irregular"
+      ],
+      "de": "unregelmäßig, sprunghaft"
+    },
+    "fleeting": {
+      "lemma": "fleeting",
+      "pos": "adjective",
+      "definition": "lasting only a very short time",
+      "synonyms": [
+        "brief",
+        "short-lived",
+        "transient"
+      ],
+      "de": "flüchtig, kurzlebig"
+    },
+    "waning": {
+      "lemma": "waning",
+      "pos": "adjective",
+      "definition": "gradually becoming smaller or weaker",
+      "synonyms": [
+        "declining",
+        "dwindling",
+        "fading"
+      ],
+      "de": "schwindend, abnehmend"
+    },
+    "lopsided": {
+      "lemma": "lopsided",
+      "pos": "adjective",
+      "definition": "unequal, with one side much bigger or stronger than the other",
+      "synonyms": [
+        "unbalanced",
+        "uneven",
+        "one-sided"
+      ],
+      "de": "einseitig, unausgewogen"
+    }
+  }
+}

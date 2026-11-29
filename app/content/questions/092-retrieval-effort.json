@@ -1,0 +1,839 @@
+{
+  "id": "q-retrieval-effort",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "blocks": [
+    {
+      "text": "Retrieval practice (recalling information from memory rather than rereading it) reliably improves long-term retention, and many researchers attribute the benefit to effort: the harder a memory is to retrieve, the more the act of retrieving it strengthens it. [[If effort alone were responsible, however, a retrieval attempt that fails entirely should help most of all, since it demands the greatest strain.]] Cognitive psychologist Lena Varga found that students who tried and failed to recall a term before being shown it remembered it better a week later than students who simply studied it, but no better than students who had recalled it successfully."
+    }
+  ],
+  "question": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+  "choices": {
+    "A": "It draws out an implication of a proposed explanation, setting up findings that are then used to test that explanation.",
+    "B": "It presents experimental evidence that failed retrieval strengthens memory more than successful retrieval does.",
+    "C": "It explains why many researchers have come to doubt that retrieval practice improves long-term retention.",
+    "D": "It summarizes a conclusion Varga reached about students who failed to recall terms."
+  },
+  "answer": "A",
+  "explanation": "The sentence is a hypothetical (\"If effort alone were responsible... should help most of all\"): it spells out what the effort explanation predicts. The next sentence gives Varga's results, which can be checked against that prediction: failed attempts helped, but not more than successful ones.",
+  "why": {
+    "B": "Misreads a prediction as evidence. The sentence says what failed retrieval \"should\" do if the effort account were right; it reports no experiment, and Varga's results do not show failure beating success.",
+    "C": "Wrong target. The text says retrieval practice \"reliably improves\" retention; the sentence questions only one explanation of why.",
+    "D": "Wrong order and wrong status. The sentence comes before Varga is mentioned and is the author's reasoning, not a conclusion she reached."
+  },
+  "glossary": {
+    "retrieval": {
+      "lemma": "retrieval",
+      "pos": "noun",
+      "definition": "the act of bringing information back from memory",
+      "synonyms": [
+        "recall",
+        "recollection",
+        "remembering"
+      ],
+      "de": "der Abruf"
+    },
+    "practice": {
+      "lemma": "practice",
+      "pos": "noun",
+      "definition": "repeated activity done to learn or improve",
+      "synonyms": [
+        "training",
+        "rehearsal",
+        "drill"
+      ],
+      "de": "die Übung"
+    },
+    "recalling": {
+      "lemma": "recall",
+      "pos": "verb",
+      "definition": "to bring back into the mind from memory",
+      "synonyms": [
+        "remembering",
+        "retrieving",
+        "recollecting"
+      ],
+      "de": "sich erinnern, abrufen"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "details",
+        "data"
+      ],
+      "de": "die Information(en)"
+    },
+    "memory": {
+      "lemma": "memory",
+      "pos": "noun",
+      "definition": "the mind's ability to store and bring back information; also a single stored item",
+      "synonyms": [
+        "recollection",
+        "remembrance",
+        "mind"
+      ],
+      "de": "das Gedächtnis, die Erinnerung"
+    },
+    "rereading": {
+      "lemma": "reread",
+      "pos": "verb",
+      "definition": "to read something again",
+      "synonyms": [
+        "reviewing",
+        "going over",
+        "rereading"
+      ],
+      "de": "erneut lesen"
+    },
+    "reliably": {
+      "lemma": "reliably",
+      "pos": "adverb",
+      "definition": "in a way that happens consistently each time",
+      "synonyms": [
+        "consistently",
+        "dependably",
+        "regularly"
+      ],
+      "de": "zuverlässig"
+    },
+    "improves": {
+      "lemma": "improve",
+      "pos": "verb",
+      "definition": "to make better",
+      "synonyms": [
+        "enhances",
+        "boosts",
+        "strengthens"
+      ],
+      "de": "verbessern"
+    },
+    "long-term": {
+      "lemma": "long-term",
+      "pos": "adjective",
+      "definition": "lasting for a long time",
+      "synonyms": [
+        "lasting",
+        "durable",
+        "enduring"
+      ],
+      "de": "langfristig"
+    },
+    "retention": {
+      "lemma": "retention",
+      "pos": "noun",
+      "definition": "the ability to keep information in memory",
+      "synonyms": [
+        "remembering",
+        "recall",
+        "memory"
+      ],
+      "de": "das Behalten, die Speicherung"
+    },
+    "researchers": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies something to discover new facts",
+      "synonyms": [
+        "scientists",
+        "investigators",
+        "scholars"
+      ],
+      "de": "die Forschenden, die Wissenschaftler"
+    },
+    "attribute": {
+      "lemma": "attribute",
+      "pos": "verb",
+      "definition": "to say that something is caused by something else",
+      "synonyms": [
+        "ascribe",
+        "credit",
+        "assign"
+      ],
+      "de": "zuschreiben"
+    },
+    "benefit": {
+      "lemma": "benefit",
+      "pos": "noun",
+      "definition": "a helpful or good effect",
+      "synonyms": [
+        "advantage",
+        "gain",
+        "improvement"
+      ],
+      "de": "der Nutzen, der Vorteil"
+    },
+    "effort": {
+      "lemma": "effort",
+      "pos": "noun",
+      "definition": "the mental or physical work needed to do something",
+      "synonyms": [
+        "exertion",
+        "work",
+        "strain"
+      ],
+      "de": "die Anstrengung, die Mühe"
+    },
+    "harder": {
+      "lemma": "hard",
+      "pos": "adjective",
+      "definition": "difficult",
+      "synonyms": [
+        "more difficult",
+        "tougher",
+        "more demanding"
+      ],
+      "de": "schwerer, schwieriger"
+    },
+    "retrieve": {
+      "lemma": "retrieve",
+      "pos": "verb",
+      "definition": "to bring information back from memory",
+      "synonyms": [
+        "recall",
+        "recover",
+        "access"
+      ],
+      "de": "abrufen"
+    },
+    "act": {
+      "lemma": "act",
+      "pos": "noun",
+      "definition": "the doing of something",
+      "synonyms": [
+        "action",
+        "deed",
+        "process"
+      ],
+      "de": "der Akt, die Handlung"
+    },
+    "retrieving": {
+      "lemma": "retrieve",
+      "pos": "verb",
+      "definition": "to bring information back from memory",
+      "synonyms": [
+        "recalling",
+        "recovering",
+        "accessing"
+      ],
+      "de": "abrufen"
+    },
+    "strengthens": {
+      "lemma": "strengthen",
+      "pos": "verb",
+      "definition": "to make stronger",
+      "synonyms": [
+        "reinforces",
+        "fortifies",
+        "bolsters"
+      ],
+      "de": "stärken, festigen"
+    },
+    "alone": {
+      "lemma": "alone",
+      "pos": "adverb",
+      "definition": "only; without anything else",
+      "synonyms": [
+        "only",
+        "solely",
+        "by itself"
+      ],
+      "de": "allein"
+    },
+    "responsible": {
+      "lemma": "responsible",
+      "pos": "adjective",
+      "definition": "being the cause of something",
+      "synonyms": [
+        "accountable",
+        "to blame",
+        "causing"
+      ],
+      "de": "verantwortlich"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a statement that contrasts with what came before",
+      "synonyms": [
+        "nevertheless",
+        "yet",
+        "but"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "attempt": {
+      "lemma": "attempt",
+      "pos": "noun",
+      "definition": "an effort to do something",
+      "synonyms": [
+        "try",
+        "effort",
+        "bid"
+      ],
+      "de": "der Versuch"
+    },
+    "fails": {
+      "lemma": "fail",
+      "pos": "verb",
+      "definition": "to not succeed",
+      "synonyms": [
+        "falls short",
+        "misses",
+        "flops"
+      ],
+      "de": "scheitern, misslingen"
+    },
+    "entirely": {
+      "lemma": "entirely",
+      "pos": "adverb",
+      "definition": "completely",
+      "synonyms": [
+        "completely",
+        "totally",
+        "wholly"
+      ],
+      "de": "völlig, gänzlich"
+    },
+    "help": {
+      "lemma": "help",
+      "pos": "verb",
+      "definition": "to make something easier or better",
+      "synonyms": [
+        "aid",
+        "assist",
+        "benefit"
+      ],
+      "de": "helfen"
+    },
+    "demands": {
+      "lemma": "demand",
+      "pos": "verb",
+      "definition": "to require",
+      "synonyms": [
+        "requires",
+        "calls for",
+        "needs"
+      ],
+      "de": "erfordern, verlangen"
+    },
+    "greatest": {
+      "lemma": "great",
+      "pos": "adjective",
+      "definition": "largest in amount or importance",
+      "synonyms": [
+        "largest",
+        "biggest",
+        "utmost"
+      ],
+      "de": "größte"
+    },
+    "strain": {
+      "lemma": "strain",
+      "pos": "noun",
+      "definition": "great mental effort",
+      "synonyms": [
+        "exertion",
+        "stress",
+        "effort"
+      ],
+      "de": "die Anstrengung, die Belastung"
+    },
+    "cognitive": {
+      "lemma": "cognitive",
+      "pos": "adjective",
+      "definition": "relating to thinking, learning and memory",
+      "synonyms": [
+        "mental",
+        "intellectual",
+        "psychological"
+      ],
+      "de": "kognitiv"
+    },
+    "psychologist": {
+      "lemma": "psychologist",
+      "pos": "noun",
+      "definition": "a scientist who studies the mind and behavior",
+      "synonyms": [
+        "behavioral scientist",
+        "mind researcher"
+      ],
+      "de": "der Psychologe, die Psychologin"
+    },
+    "lena": {
+      "lemma": "Lena",
+      "pos": "proper noun",
+      "definition": "first name of the psychologist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Psychologin"
+    },
+    "varga": {
+      "lemma": "Varga",
+      "pos": "proper noun",
+      "definition": "family name of the psychologist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Psychologin"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discovered",
+        "determined",
+        "learned"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "students": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying",
+      "synonyms": [
+        "pupils",
+        "learners"
+      ],
+      "de": "die Studierenden, die Schüler"
+    },
+    "tried": {
+      "lemma": "try",
+      "pos": "verb",
+      "definition": "to make an effort to do something",
+      "synonyms": [
+        "attempted",
+        "sought",
+        "endeavored"
+      ],
+      "de": "versuchen"
+    },
+    "failed": {
+      "lemma": "fail",
+      "pos": "verb",
+      "definition": "to not succeed",
+      "synonyms": [
+        "did not manage",
+        "fell short",
+        "missed"
+      ],
+      "de": "scheitern"
+    },
+    "recall": {
+      "lemma": "recall",
+      "pos": "verb",
+      "definition": "to bring back into the mind from memory",
+      "synonyms": [
+        "remember",
+        "retrieve",
+        "recollect"
+      ],
+      "de": "sich erinnern an, abrufen"
+    },
+    "term": {
+      "lemma": "term",
+      "pos": "noun",
+      "definition": "a word with a particular meaning in a subject",
+      "synonyms": [
+        "word",
+        "expression",
+        "item"
+      ],
+      "de": "der Begriff, der Fachbegriff"
+    },
+    "shown": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to let someone see something",
+      "synonyms": [
+        "displayed",
+        "presented",
+        "given"
+      ],
+      "de": "zeigen"
+    },
+    "remembered": {
+      "lemma": "remember",
+      "pos": "verb",
+      "definition": "to keep something in the mind",
+      "synonyms": [
+        "recalled",
+        "retained",
+        "recollected"
+      ],
+      "de": "sich erinnern, behalten"
+    },
+    "better": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "to a greater degree; more successfully",
+      "synonyms": [
+        "more effectively",
+        "more fully",
+        "more successfully"
+      ],
+      "de": "besser"
+    },
+    "week": {
+      "lemma": "week",
+      "pos": "noun",
+      "definition": "a period of seven days",
+      "synonyms": [
+        "seven days"
+      ],
+      "de": "die Woche"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "at a time after the one mentioned",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "then"
+      ],
+      "de": "später"
+    },
+    "simply": {
+      "lemma": "simply",
+      "pos": "adverb",
+      "definition": "only; just",
+      "synonyms": [
+        "just",
+        "merely",
+        "only"
+      ],
+      "de": "einfach, bloß"
+    },
+    "studied": {
+      "lemma": "study",
+      "pos": "verb",
+      "definition": "to spend time learning something",
+      "synonyms": [
+        "reviewed",
+        "learned",
+        "read"
+      ],
+      "de": "lernen, studieren"
+    },
+    "recalled": {
+      "lemma": "recall",
+      "pos": "verb",
+      "definition": "to bring back into the mind from memory",
+      "synonyms": [
+        "remembered",
+        "retrieved",
+        "recollected"
+      ],
+      "de": "sich erinnern, abrufen"
+    },
+    "successfully": {
+      "lemma": "successfully",
+      "pos": "adverb",
+      "definition": "in a way that achieves the aim",
+      "synonyms": [
+        "effectively",
+        "correctly",
+        "without failure"
+      ],
+      "de": "erfolgreich"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most accurately or most suitably",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most suitably"
+      ],
+      "de": "am besten"
+    },
+    "describes": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like or what it does",
+      "synonyms": [
+        "characterizes",
+        "explains",
+        "depicts"
+      ],
+      "de": "beschreiben"
+    },
+    "function": {
+      "lemma": "function",
+      "pos": "noun",
+      "definition": "the job or purpose something has within a larger whole",
+      "synonyms": [
+        "role",
+        "purpose",
+        "job"
+      ],
+      "de": "die Funktion, die Aufgabe"
+    },
+    "underlined": {
+      "lemma": "underlined",
+      "pos": "adjective",
+      "definition": "marked with a line underneath",
+      "synonyms": [
+        "highlighted",
+        "marked",
+        "emphasized"
+      ],
+      "de": "unterstrichen"
+    },
+    "sentence": {
+      "lemma": "sentence",
+      "pos": "noun",
+      "definition": "a group of words that expresses a complete thought",
+      "synonyms": [
+        "statement",
+        "clause",
+        "line"
+      ],
+      "de": "der Satz"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing you read and answer questions about",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "whole": {
+      "lemma": "whole",
+      "pos": "noun",
+      "definition": "the complete thing, with all its parts",
+      "synonyms": [
+        "entirety",
+        "totality",
+        "sum"
+      ],
+      "de": "das Ganze"
+    },
+    "draws": {
+      "lemma": "draw",
+      "pos": "verb",
+      "definition": "\"draw out\": to bring out or make clear",
+      "synonyms": [
+        "brings out",
+        "develops",
+        "extracts"
+      ],
+      "de": "herausarbeiten, ableiten"
+    },
+    "implication": {
+      "lemma": "implication",
+      "pos": "noun",
+      "definition": "something that follows logically from an idea",
+      "synonyms": [
+        "consequence",
+        "inference",
+        "corollary"
+      ],
+      "de": "die Implikation, die Folgerung"
+    },
+    "proposed": {
+      "lemma": "propose",
+      "pos": "verb",
+      "definition": "to put forward an idea for consideration",
+      "synonyms": [
+        "suggested",
+        "advanced",
+        "offered"
+      ],
+      "de": "vorschlagen"
+    },
+    "explanation": {
+      "lemma": "explanation",
+      "pos": "noun",
+      "definition": "a reason given for why something happens",
+      "synonyms": [
+        "account",
+        "reason",
+        "theory"
+      ],
+      "de": "die Erklärung"
+    },
+    "setting": {
+      "lemma": "set",
+      "pos": "verb",
+      "definition": "\"set up\": to prepare the ground for something that follows",
+      "synonyms": [
+        "preparing",
+        "arranging",
+        "laying out"
+      ],
+      "de": "vorbereiten"
+    },
+    "findings": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "a result discovered through research",
+      "synonyms": [
+        "results",
+        "discoveries",
+        "conclusions"
+      ],
+      "de": "die Ergebnisse, die Befunde"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to put something into service for a purpose",
+      "synonyms": [
+        "employed",
+        "applied",
+        "utilized"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "test": {
+      "lemma": "test",
+      "pos": "verb",
+      "definition": "to check whether something is true",
+      "synonyms": [
+        "examine",
+        "check",
+        "assess"
+      ],
+      "de": "prüfen, testen"
+    },
+    "presents": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to show or offer something",
+      "synonyms": [
+        "offers",
+        "gives",
+        "introduces"
+      ],
+      "de": "vorlegen, präsentieren"
+    },
+    "experimental": {
+      "lemma": "experimental",
+      "pos": "adjective",
+      "definition": "coming from a scientific experiment",
+      "synonyms": [
+        "empirical",
+        "laboratory",
+        "research"
+      ],
+      "de": "experimentell"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts that show whether something is true",
+      "synonyms": [
+        "proof",
+        "data",
+        "support"
+      ],
+      "de": "der Beleg, die Beweise"
+    },
+    "successful": {
+      "lemma": "successful",
+      "pos": "adjective",
+      "definition": "achieving what was intended",
+      "synonyms": [
+        "effective",
+        "accomplished",
+        "correct"
+      ],
+      "de": "erfolgreich"
+    },
+    "explains": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to make something clear by giving details or reasons",
+      "synonyms": [
+        "clarifies",
+        "describes",
+        "accounts for"
+      ],
+      "de": "erklären"
+    },
+    "come": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "\"come to\": to reach a state gradually",
+      "synonyms": [
+        "grown",
+        "begun",
+        "arrived"
+      ],
+      "de": "dazu kommen, gelangen"
+    },
+    "doubt": {
+      "lemma": "doubt",
+      "pos": "verb",
+      "definition": "to feel uncertain that something is true",
+      "synonyms": [
+        "question",
+        "distrust",
+        "disbelieve"
+      ],
+      "de": "bezweifeln"
+    },
+    "conclusion": {
+      "lemma": "conclusion",
+      "pos": "noun",
+      "definition": "a judgment reached after considering evidence",
+      "synonyms": [
+        "verdict",
+        "inference",
+        "finding"
+      ],
+      "de": "die Schlussfolgerung"
+    },
+    "reached": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at a decision or result",
+      "synonyms": [
+        "arrived at",
+        "came to",
+        "drew"
+      ],
+      "de": "erreichen, gelangen zu"
+    },
+    "terms": {
+      "lemma": "term",
+      "pos": "noun",
+      "definition": "words with particular meanings in a subject",
+      "synonyms": [
+        "words",
+        "expressions",
+        "items"
+      ],
+      "de": "die Begriffe"
+    },
+    "summarizes": {
+      "lemma": "summarize",
+      "pos": "verb",
+      "definition": "to give the main points briefly",
+      "synonyms": [
+        "recapping",
+        "condensing",
+        "outlining"
+      ],
+      "de": "zusammenfassen"
+    }
+  }
+}

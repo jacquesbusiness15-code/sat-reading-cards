@@ -1,0 +1,602 @@
+{
+  "id": "q-varela-literacy",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "In 1877 Uruguay adopted an education law, promoted by the reformer José Pedro Varela, that made primary schooling free and compulsory. Historian Clara Etchegaray argues that the law transformed literacy chiefly outside the capital: Montevideo, she notes, already had a dense network of private and parish schools, whereas the rural departments had few schools of any kind before the reform."
+    }
+  ],
+  "chart": {
+    "kind": "line",
+    "title": "Estimated literacy rate among adults in Uruguay",
+    "yLabel": "Adults who could read",
+    "unit": "%",
+    "categories": [
+      "1860",
+      "1870",
+      "1880",
+      "1890",
+      "1900",
+      "1908"
+    ],
+    "series": [
+      {
+        "name": "Montevideo",
+        "values": [
+          48,
+          52,
+          55,
+          62,
+          68,
+          72
+        ]
+      },
+      {
+        "name": "Rural departments",
+        "values": [
+          18,
+          20,
+          22,
+          34,
+          44,
+          52
+        ]
+      }
+    ]
+  },
+  "question": "Which choice most effectively uses data from the graph to support Etchegaray's argument?",
+  "choices": {
+    "A": "In 1908 the rural literacy rate, 52 percent, exceeded the rate that Montevideo had reached in 1860, 48 percent.",
+    "B": "Montevideo's literacy rate rose in every decade shown, climbing from 48 percent in 1860 to 72 percent in 1908.",
+    "C": "Between 1860 and 1880, rural literacy rose by just 4 points, to 22 percent, less than half of Montevideo's 55 percent.",
+    "D": "From 1880 to 1908, rural literacy rose by 30 points, from 22 to 52 percent, while Montevideo's rose by 17, from 55 to 72 percent."
+  },
+  "answer": "D",
+  "explanation": "The claim is about what happened after the 1877 law, outside the capital compared with inside it. D compares the two regions' gains from 1880, the first point after the law, to 1908: 30 points rural against 17 in Montevideo.",
+  "why": {
+    "A": "Mismatched comparison. Setting one region in 1908 against the other in 1860 says nothing about which gained more after the law.",
+    "B": "Wrong series. Steady gains in the capital alone do not show that the law mattered more outside it.",
+    "C": "Wrong period. These years are almost all before the 1877 law, so they cannot show the law's effect."
+  },
+  "glossary": {
+    "uruguay": {
+      "lemma": "Uruguay",
+      "pos": "proper noun",
+      "definition": "a country in South America between Brazil and Argentina",
+      "synonyms": [],
+      "de": "Uruguay"
+    },
+    "adopted": {
+      "lemma": "adopt",
+      "pos": "verb",
+      "definition": "to pass or accept officially",
+      "synonyms": [
+        "passed",
+        "enacted",
+        "approved"
+      ],
+      "de": "verabschieden"
+    },
+    "education": {
+      "lemma": "education",
+      "pos": "noun",
+      "definition": "the process of teaching and learning; its study",
+      "synonyms": [
+        "teaching",
+        "schooling",
+        "pedagogy"
+      ],
+      "de": "die Bildung, die Erziehungswissenschaft"
+    },
+    "law": {
+      "lemma": "law",
+      "pos": "noun",
+      "definition": "a rule made by a government",
+      "synonyms": [
+        "act",
+        "statute",
+        "legislation"
+      ],
+      "de": "das Gesetz"
+    },
+    "promoted": {
+      "lemma": "promote",
+      "pos": "verb",
+      "definition": "to support and push for",
+      "synonyms": [
+        "championed",
+        "advocated",
+        "backed"
+      ],
+      "de": "fördern, sich einsetzen für"
+    },
+    "reformer": {
+      "lemma": "reformer",
+      "pos": "noun",
+      "definition": "a person who works to change and improve a system",
+      "synonyms": [
+        "campaigner",
+        "modernizer",
+        "activist"
+      ],
+      "de": "der Reformer"
+    },
+    "josé": {
+      "lemma": "José",
+      "pos": "proper noun",
+      "definition": "a Spanish first name",
+      "synonyms": [],
+      "de": "spanischer Vorname"
+    },
+    "pedro": {
+      "lemma": "Pedro",
+      "pos": "proper noun",
+      "definition": "second first name of the reformer José Pedro Varela",
+      "synonyms": [],
+      "de": "Vorname"
+    },
+    "varela": {
+      "lemma": "Varela",
+      "pos": "proper noun",
+      "definition": "family name of the Uruguayan school reformer José Pedro Varela",
+      "synonyms": [],
+      "de": "Nachname des uruguayischen Schulreformers"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause to become",
+      "synonyms": [
+        "rendered",
+        "turned"
+      ],
+      "de": "machen"
+    },
+    "primary": {
+      "lemma": "primary",
+      "pos": "adjective",
+      "definition": "for young children, the first stage of school",
+      "synonyms": [
+        "elementary",
+        "basic",
+        "first"
+      ],
+      "de": "Grund- (Primar-)"
+    },
+    "schooling": {
+      "lemma": "schooling",
+      "pos": "noun",
+      "definition": "education received at a school",
+      "synonyms": [
+        "education",
+        "instruction",
+        "training"
+      ],
+      "de": "die Schulbildung, die Ausbildung"
+    },
+    "free": {
+      "lemma": "free",
+      "pos": "adjective",
+      "definition": "costing nothing",
+      "synonyms": [
+        "free of charge",
+        "complimentary",
+        "gratis"
+      ],
+      "de": "kostenlos, gratis"
+    },
+    "compulsory": {
+      "lemma": "compulsory",
+      "pos": "adjective",
+      "definition": "required by law",
+      "synonyms": [
+        "mandatory",
+        "obligatory",
+        "required"
+      ],
+      "de": "verpflichtend"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "clara": {
+      "lemma": "Clara",
+      "pos": "proper noun",
+      "definition": "first name of the historian in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Historikerin"
+    },
+    "etchegaray": {
+      "lemma": "Etchegaray",
+      "pos": "proper noun",
+      "definition": "family name of the historian in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Historikerin"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "transformed": {
+      "lemma": "transform",
+      "pos": "verb",
+      "definition": "to change something completely",
+      "synonyms": [
+        "changed",
+        "reshaped",
+        "altered"
+      ],
+      "de": "verwandeln, umgestalten"
+    },
+    "literacy": {
+      "lemma": "literacy",
+      "pos": "noun",
+      "definition": "the ability to read and write",
+      "synonyms": [
+        "reading ability",
+        "education",
+        "learning"
+      ],
+      "de": "die Lese- und Schreibfähigkeit, die Alphabetisierung"
+    },
+    "chiefly": {
+      "lemma": "chiefly",
+      "pos": "adverb",
+      "definition": "mainly; mostly",
+      "synonyms": [
+        "mainly",
+        "primarily",
+        "principally"
+      ],
+      "de": "hauptsächlich, vor allem"
+    },
+    "outside": {
+      "lemma": "outside",
+      "pos": "preposition",
+      "definition": "not in a particular place",
+      "synonyms": [
+        "beyond",
+        "away from",
+        "apart from"
+      ],
+      "de": "außerhalb"
+    },
+    "capital": {
+      "lemma": "capital",
+      "pos": "noun",
+      "definition": "the city where a state's ruler and government are based",
+      "synonyms": [
+        "seat of government",
+        "chief city",
+        "metropolis"
+      ],
+      "de": "die Hauptstadt"
+    },
+    "montevideo": {
+      "lemma": "Montevideo",
+      "pos": "proper noun",
+      "definition": "the capital city of Uruguay",
+      "synonyms": [],
+      "de": "Montevideo"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to point out",
+      "synonyms": [
+        "observes",
+        "remarks",
+        "mentions"
+      ],
+      "de": "anmerken"
+    },
+    "dense": {
+      "lemma": "dense",
+      "pos": "adjective",
+      "definition": "with many parts close together",
+      "synonyms": [
+        "thick",
+        "close-knit",
+        "packed"
+      ],
+      "de": "dicht"
+    },
+    "network": {
+      "lemma": "network",
+      "pos": "noun",
+      "definition": "a large connected system",
+      "synonyms": [
+        "web",
+        "system",
+        "grid"
+      ],
+      "de": "das Netz"
+    },
+    "private": {
+      "lemma": "private",
+      "pos": "adjective",
+      "definition": "not run or paid for by the state",
+      "synonyms": [
+        "independent",
+        "nonpublic",
+        "fee-paying"
+      ],
+      "de": "privat"
+    },
+    "parish": {
+      "lemma": "parish",
+      "pos": "noun",
+      "definition": "a church district; here used before a noun",
+      "synonyms": [
+        "church",
+        "congregation"
+      ],
+      "de": "die Pfarrei; Pfarr-"
+    },
+    "schools": {
+      "lemma": "school",
+      "pos": "noun",
+      "definition": "a place where children are taught",
+      "synonyms": [
+        "academy",
+        "educational building"
+      ],
+      "de": "die Schule"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand (shows a contrast)",
+      "synonyms": [
+        "while",
+        "although",
+        "but"
+      ],
+      "de": "während, wohingegen"
+    },
+    "rural": {
+      "lemma": "rural",
+      "pos": "adjective",
+      "definition": "relating to the countryside",
+      "synonyms": [
+        "country",
+        "agricultural",
+        "pastoral"
+      ],
+      "de": "ländlich"
+    },
+    "departments": {
+      "lemma": "department",
+      "pos": "noun",
+      "definition": "a region of a country, like a province",
+      "synonyms": [
+        "provinces",
+        "regions",
+        "districts"
+      ],
+      "de": "die Departements, die Verwaltungsbezirke"
+    },
+    "kind": {
+      "lemma": "kind",
+      "pos": "noun",
+      "definition": "a type or sort",
+      "synonyms": [
+        "type",
+        "sort",
+        "variety"
+      ],
+      "de": "die Art"
+    },
+    "reform": {
+      "lemma": "reform",
+      "pos": "noun",
+      "definition": "a change that improves a system",
+      "synonyms": [
+        "improvement",
+        "change",
+        "overhaul"
+      ],
+      "de": "die Reform"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and numbers collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ],
+      "de": "die Daten"
+    },
+    "graph": {
+      "lemma": "graph",
+      "pos": "noun",
+      "definition": "a drawing that shows numbers as bars or lines",
+      "synonyms": [
+        "chart",
+        "diagram",
+        "plot"
+      ],
+      "de": "das Diagramm"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to give evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim and the reasons given for believing it",
+      "synonyms": [
+        "case",
+        "claim",
+        "reasoning",
+        "thesis"
+      ],
+      "de": "das Argument, die These"
+    },
+    "rate": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "the share of a group with some feature, given as a percent",
+      "synonyms": [
+        "level",
+        "proportion",
+        "percentage"
+      ],
+      "de": "die Quote, die Rate"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "definition": "parts out of every hundred",
+      "synonyms": [
+        "per cent",
+        "percentage"
+      ],
+      "de": "das Prozent"
+    },
+    "exceeded": {
+      "lemma": "exceed",
+      "pos": "verb",
+      "definition": "to be greater than",
+      "synonyms": [
+        "surpassed",
+        "topped",
+        "outstripped"
+      ],
+      "de": "übertreffen"
+    },
+    "reached": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at a level",
+      "synonyms": [
+        "attained",
+        "hit",
+        "got to"
+      ],
+      "de": "erreichen"
+    },
+    "rose": {
+      "lemma": "rise",
+      "pos": "verb",
+      "definition": "to become higher",
+      "synonyms": [
+        "climbed",
+        "increased",
+        "grew"
+      ],
+      "de": "steigen"
+    },
+    "decade": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "decennium"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "shown": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to display",
+      "synonyms": [
+        "displayed",
+        "presented",
+        "given"
+      ],
+      "de": "zeigen"
+    },
+    "climbing": {
+      "lemma": "climb",
+      "pos": "verb",
+      "definition": "to go up",
+      "synonyms": [
+        "rising",
+        "increasing",
+        "growing"
+      ],
+      "de": "steigen"
+    },
+    "points": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "a unit on a scale (here, one percentage point)",
+      "synonyms": [
+        "units",
+        "steps"
+      ],
+      "de": "die Punkte"
+    },
+    "half": {
+      "lemma": "half",
+      "pos": "noun",
+      "definition": "one of two equal parts",
+      "synonyms": [
+        "fifty percent",
+        "fraction"
+      ],
+      "de": "die Hälfte"
+    }
+  }
+}

@@ -1,0 +1,944 @@
+{
+  "id": "q-term-limit-expertise",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "blocks": [
+    {
+      "text": "Over the past three decades, more than a dozen US states have limited the number of terms that state legislators may serve, and studies consistently find that governors in these states gain influence over budgets at legislators' expense. Some scholars attribute this shift to incentives: lawmakers who know they must soon leave office focus on their next job rather than on scrutinizing the governor. Political scientist Teodora Ruiz contends instead that the main cause is lost expertise. In her view, term limits weaken legislatures chiefly by removing members before they can master the complex details of state budgets, not by changing what members want."
+    }
+  ],
+  "question": "Which finding, if true, would most directly support Ruiz's claim?",
+  "choices": {
+    "A": "In term-limited states, newcomers with years of experience as budget staff challenged governors' budgets about as often as veterans did in states without limits.",
+    "B": "Governors in term-limited states vetoed a larger share of the bills passed by their legislatures than did governors in states without term limits.",
+    "C": "Among legislators facing the same term limits, those who planned to run for another office spent more time on constituent work than those planning to retire.",
+    "D": "Over the same decades, term-limited legislatures passed fewer bills in total each session than did legislatures in states that had no term limits."
+  },
+  "answer": "A",
+  "explanation": "Ruiz says the problem is expertise, not motivation. Newcomers in term-limited states face the same short horizon as all their colleagues, so if the ones who arrived already knowing the budget still pushed back on governors like veterans elsewhere, expertise rather than incentives explains the difference. A isolates her variable.",
+  "why": {
+    "B": "Shows governors are powerful in term-limited states, which both explanations already accept; it does not tell expertise and incentives apart.",
+    "C": "Points the other way. Holding term limits constant, it shows that plans for a next job change how legislators use their time, which fits the incentive explanation Ruiz rejects.",
+    "D": "Concerns the number of bills, not budget influence or its cause, so it bears on neither explanation."
+  },
+  "glossary": {
+    "past": {
+      "lemma": "past",
+      "pos": "noun",
+      "definition": "the time before the present",
+      "synonyms": [
+        "history",
+        "former times",
+        "bygone days"
+      ],
+      "de": "die Vergangenheit"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "generation"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "dozen": {
+      "lemma": "dozen",
+      "pos": "noun",
+      "definition": "a group of twelve",
+      "synonyms": [
+        "twelve"
+      ],
+      "de": "das Dutzend"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to express something clearly in words",
+      "synonyms": [
+        "express",
+        "declare",
+        "say"
+      ],
+      "de": "darlegen, angeben"
+    },
+    "limited": {
+      "lemma": "limit",
+      "pos": "verb",
+      "definition": "to restrict the size or amount of something",
+      "synonyms": [
+        "restricted",
+        "capped",
+        "curbed"
+      ],
+      "de": "begrenzen, beschränken"
+    },
+    "number": {
+      "lemma": "number",
+      "pos": "noun",
+      "definition": "an amount or total counted",
+      "synonyms": [
+        "count",
+        "quantity",
+        "total"
+      ],
+      "de": "die Anzahl, die Zahl"
+    },
+    "terms": {
+      "lemma": "term",
+      "pos": "noun",
+      "definition": "a fixed period in office",
+      "synonyms": [
+        "tenure",
+        "period",
+        "stint"
+      ],
+      "de": "die Amtszeit"
+    },
+    "state": {
+      "lemma": "state",
+      "pos": "noun",
+      "definition": "one of the political units that make up the United States",
+      "synonyms": [
+        "province",
+        "region"
+      ],
+      "de": "der Bundesstaat"
+    },
+    "legislators": {
+      "lemma": "legislator",
+      "pos": "noun",
+      "definition": "a member of a body that makes laws",
+      "synonyms": [
+        "lawmaker",
+        "representative",
+        "assemblyman"
+      ],
+      "de": "der Abgeordnete, die Abgeordnete"
+    },
+    "serve": {
+      "lemma": "serve",
+      "pos": "verb",
+      "definition": "to hold an office for a period",
+      "synonyms": [
+        "hold office",
+        "sit",
+        "work"
+      ],
+      "de": "dienen, amtieren"
+    },
+    "studies": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a piece of research",
+      "synonyms": [
+        "research",
+        "investigation",
+        "inquiry"
+      ],
+      "de": "die Studie"
+    },
+    "consistently": {
+      "lemma": "consistently",
+      "pos": "adverb",
+      "definition": "always in the same way; regularly",
+      "synonyms": [
+        "regularly",
+        "uniformly",
+        "reliably",
+        "systematically"
+      ],
+      "de": "einheitlich, durchgängig"
+    },
+    "find": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover by searching",
+      "synonyms": [
+        "locate",
+        "discover",
+        "identify"
+      ],
+      "de": "finden"
+    },
+    "governors": {
+      "lemma": "governor",
+      "pos": "noun",
+      "definition": "the elected head of a US state",
+      "synonyms": [
+        "state executive",
+        "chief executive"
+      ],
+      "de": "der Gouverneur, die Gouverneurin"
+    },
+    "gain": {
+      "lemma": "gain",
+      "pos": "verb",
+      "definition": "to obtain more of something",
+      "synonyms": [
+        "acquire",
+        "win",
+        "obtain"
+      ],
+      "de": "gewinnen"
+    },
+    "influence": {
+      "lemma": "influence",
+      "pos": "noun",
+      "definition": "the power to affect how others think or act",
+      "synonyms": [
+        "impact",
+        "effect",
+        "sway"
+      ],
+      "de": "der Einfluss"
+    },
+    "budgets": {
+      "lemma": "budget",
+      "pos": "noun",
+      "definition": "a government's plan for how much money it will raise and spend",
+      "synonyms": [
+        "spending plan",
+        "financial plan",
+        "fiscal plan"
+      ],
+      "de": "der Haushalt, das Budget"
+    },
+    "expense": {
+      "lemma": "expense",
+      "pos": "noun",
+      "definition": "harm or loss to someone ('at someone's expense' = to their disadvantage)",
+      "synonyms": [
+        "cost",
+        "detriment",
+        "loss"
+      ],
+      "de": "die Kosten (auf Kosten von)"
+    },
+    "scholars": {
+      "lemma": "scholar",
+      "pos": "noun",
+      "definition": "a person who studies a subject in depth, especially at a university",
+      "synonyms": [
+        "academic",
+        "researcher",
+        "expert"
+      ],
+      "de": "der Gelehrte, der Wissenschaftler"
+    },
+    "attribute": {
+      "lemma": "attribute",
+      "pos": "verb",
+      "definition": "to say that something is caused by something (\"attribute to\")",
+      "synonyms": [
+        "ascribe",
+        "credit",
+        "trace"
+      ],
+      "de": "zuschreiben, zurückführen (auf)"
+    },
+    "shift": {
+      "lemma": "shift",
+      "pos": "noun",
+      "definition": "a change in position or direction",
+      "synonyms": [
+        "change",
+        "move",
+        "switch"
+      ],
+      "de": "die Verschiebung, der Wechsel"
+    },
+    "incentives": {
+      "lemma": "incentive",
+      "pos": "noun",
+      "definition": "something that motivates a person to act in a certain way",
+      "synonyms": [
+        "motive",
+        "motivation",
+        "inducement"
+      ],
+      "de": "der Anreiz"
+    },
+    "lawmakers": {
+      "lemma": "lawmaker",
+      "pos": "noun",
+      "definition": "a person who makes laws",
+      "synonyms": [
+        "legislator",
+        "representative"
+      ],
+      "de": "der Gesetzgeber, die Abgeordnete"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "to be aware that something is true",
+      "synonyms": [
+        "realize",
+        "be aware",
+        "understand"
+      ],
+      "de": "wissen"
+    },
+    "soon": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "definition": "a short time after",
+      "synonyms": [
+        "shortly",
+        "quickly",
+        "before long"
+      ],
+      "de": "bald, kurz (danach)"
+    },
+    "leave": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to go away from a place or position",
+      "synonyms": [
+        "quit",
+        "depart",
+        "exit"
+      ],
+      "de": "verlassen"
+    },
+    "office": {
+      "lemma": "office",
+      "pos": "noun",
+      "definition": "a position of authority in government",
+      "synonyms": [
+        "post",
+        "position",
+        "appointment"
+      ],
+      "de": "das Amt"
+    },
+    "focus": {
+      "lemma": "focus",
+      "pos": "verb",
+      "definition": "to give most attention to something ('focus on')",
+      "synonyms": [
+        "concentrate",
+        "center",
+        "fix"
+      ],
+      "de": "sich konzentrieren"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "definition": "coming immediately after",
+      "synonyms": [
+        "following",
+        "subsequent",
+        "succeeding"
+      ],
+      "de": "nächste(r)"
+    },
+    "job": {
+      "lemma": "job",
+      "pos": "noun",
+      "definition": "a paid position of work",
+      "synonyms": [
+        "position",
+        "post",
+        "occupation"
+      ],
+      "de": "die Stelle, der Job"
+    },
+    "scrutinizing": {
+      "lemma": "scrutinize",
+      "pos": "verb",
+      "definition": "to examine closely and critically",
+      "synonyms": [
+        "examine",
+        "inspect",
+        "check",
+        "probe"
+      ],
+      "de": "genau prüfen, kontrollieren"
+    },
+    "governor": {
+      "lemma": "governor",
+      "pos": "noun",
+      "definition": "the elected head of a US state",
+      "synonyms": [
+        "state executive",
+        "chief executive"
+      ],
+      "de": "der Gouverneur, die Gouverneurin"
+    },
+    "political": {
+      "lemma": "political",
+      "pos": "adjective",
+      "definition": "relating to government and power",
+      "synonyms": [
+        "governmental",
+        "civic",
+        "state"
+      ],
+      "de": "politisch"
+    },
+    "scientist": {
+      "lemma": "scientist",
+      "pos": "noun",
+      "definition": "a person who studies the natural world in a systematic way",
+      "synonyms": [
+        "researcher",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Wissenschaftler, die Wissenschaftlerin"
+    },
+    "teodora": {
+      "lemma": "Teodora",
+      "pos": "proper noun",
+      "definition": "first name of Teodora Ruiz, a political scientist in the text",
+      "synonyms": [],
+      "de": "Teodora (Vorname)"
+    },
+    "ruiz": {
+      "lemma": "Ruiz",
+      "pos": "proper noun",
+      "definition": "surname of Teodora Ruiz, a political scientist in the text",
+      "synonyms": [],
+      "de": "Ruiz (Nachname)"
+    },
+    "contends": {
+      "lemma": "contend",
+      "pos": "verb",
+      "definition": "to argue that something is true",
+      "synonyms": [
+        "argue",
+        "maintain",
+        "claim"
+      ],
+      "de": "behaupten, die Ansicht vertreten"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative; in place of that",
+      "synonyms": [
+        "rather",
+        "alternatively",
+        "in its place"
+      ],
+      "de": "stattdessen"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "cause": {
+      "lemma": "cause",
+      "pos": "noun",
+      "definition": "something that makes something else happen",
+      "synonyms": [
+        "source",
+        "reason",
+        "origin",
+        "root"
+      ],
+      "de": "die Ursache"
+    },
+    "lost": {
+      "lemma": "lost",
+      "pos": "adjective",
+      "definition": "no longer possessed",
+      "synonyms": [
+        "vanished",
+        "missing",
+        "forfeited"
+      ],
+      "de": "verloren"
+    },
+    "expertise": {
+      "lemma": "expertise",
+      "pos": "noun",
+      "definition": "expert knowledge or skill in a particular field",
+      "synonyms": [
+        "know-how",
+        "mastery",
+        "skill",
+        "proficiency"
+      ],
+      "de": "das Fachwissen, die Sachkenntnis"
+    },
+    "view": {
+      "lemma": "view",
+      "pos": "noun",
+      "definition": "an opinion or way of thinking about something",
+      "synonyms": [
+        "opinion",
+        "position",
+        "belief",
+        "perspective"
+      ],
+      "de": "die Ansicht, die Auffassung"
+    },
+    "term": {
+      "lemma": "term",
+      "pos": "noun",
+      "definition": "a fixed period in office; 'term limits' cap how many a person may serve",
+      "synonyms": [
+        "tenure",
+        "period",
+        "stint"
+      ],
+      "de": "die Amtszeit"
+    },
+    "limits": {
+      "lemma": "limit",
+      "pos": "noun",
+      "definition": "a legal restriction; here, a limit on how many terms officials may serve",
+      "synonyms": [
+        "restriction",
+        "cap",
+        "ceiling"
+      ],
+      "de": "die Begrenzung"
+    },
+    "weaken": {
+      "lemma": "weaken",
+      "pos": "verb",
+      "definition": "to make something less strong or convincing",
+      "synonyms": [
+        "undermine",
+        "diminish",
+        "impair"
+      ],
+      "de": "schwächen, entkräften"
+    },
+    "legislatures": {
+      "lemma": "legislature",
+      "pos": "noun",
+      "definition": "the body of people with the power to make laws",
+      "synonyms": [
+        "parliament",
+        "assembly",
+        "congress"
+      ],
+      "de": "die Legislative, das Parlament"
+    },
+    "chiefly": {
+      "lemma": "chiefly",
+      "pos": "adverb",
+      "definition": "mainly; mostly",
+      "synonyms": [
+        "mainly",
+        "primarily",
+        "principally"
+      ],
+      "de": "hauptsächlich, vor allem"
+    },
+    "removing": {
+      "lemma": "remove",
+      "pos": "verb",
+      "definition": "to take someone or something away",
+      "synonyms": [
+        "taking away",
+        "eliminating",
+        "withdrawing"
+      ],
+      "de": "entfernen"
+    },
+    "members": {
+      "lemma": "member",
+      "pos": "noun",
+      "definition": "a person who belongs to a group",
+      "synonyms": [
+        "insider",
+        "fellow",
+        "associate"
+      ],
+      "de": "das Mitglied"
+    },
+    "master": {
+      "lemma": "master",
+      "pos": "verb",
+      "definition": "to learn a skill completely",
+      "synonyms": [
+        "learn",
+        "grasp",
+        "acquire"
+      ],
+      "de": "beherrschen, meistern"
+    },
+    "complex": {
+      "lemma": "complex",
+      "pos": "adjective",
+      "definition": "having many connected parts; not simple",
+      "synonyms": [
+        "complicated",
+        "elaborate",
+        "intricate"
+      ],
+      "de": "komplex, vielschichtig"
+    },
+    "details": {
+      "lemma": "detail",
+      "pos": "noun",
+      "definition": "a small, individual fact or item",
+      "synonyms": [
+        "particular",
+        "specific",
+        "point"
+      ],
+      "de": "die Einzelheit, das Detail"
+    },
+    "changing": {
+      "lemma": "change",
+      "pos": "verb",
+      "definition": "to make something different",
+      "synonyms": [
+        "altering",
+        "modifying",
+        "shifting"
+      ],
+      "de": "verändern"
+    },
+    "want": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to have or do something",
+      "synonyms": [
+        "desire",
+        "wish",
+        "seek"
+      ],
+      "de": "wollen"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "discovery",
+        "result",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "definition": "in accordance with fact; correct",
+      "synonyms": [
+        "accurate",
+        "correct",
+        "factual"
+      ],
+      "de": "wahr, zutreffend"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "in a clear, immediate way, without anything in between",
+      "synonyms": [
+        "straightforwardly",
+        "immediately",
+        "plainly"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to agree with and argue in favor of something",
+      "synonyms": [
+        "back",
+        "endorse",
+        "agree with"
+      ],
+      "de": "unterstützen, befürworten"
+    },
+    "claim": {
+      "lemma": "claim",
+      "pos": "noun",
+      "definition": "a statement that something is true",
+      "synonyms": [
+        "assertion",
+        "contention",
+        "argument"
+      ],
+      "de": "die Behauptung, die These"
+    },
+    "term-limited": {
+      "lemma": "term-limited",
+      "pos": "adjective",
+      "definition": "having legal limits on how many terms officials may serve",
+      "synonyms": [
+        "subject to term limits"
+      ],
+      "de": "mit Amtszeitbegrenzung"
+    },
+    "newcomers": {
+      "lemma": "newcomer",
+      "pos": "noun",
+      "definition": "a person who has recently arrived in a place or group",
+      "synonyms": [
+        "outsider",
+        "new arrival",
+        "upstart"
+      ],
+      "de": "der Neuling, der Aufsteiger"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "experience": {
+      "lemma": "experience",
+      "pos": "noun",
+      "definition": "knowledge or skill gained by doing a job",
+      "synonyms": [
+        "practice",
+        "background",
+        "know-how"
+      ],
+      "de": "die Erfahrung"
+    },
+    "budget": {
+      "lemma": "budget",
+      "pos": "noun",
+      "definition": "a government's plan for spending; used before a noun ('budget staff')",
+      "synonyms": [
+        "spending plan",
+        "fiscal plan"
+      ],
+      "de": "der Haushalt, Haushalts-"
+    },
+    "staff": {
+      "lemma": "staff",
+      "pos": "noun",
+      "definition": "the people employed to help run an organization",
+      "synonyms": [
+        "employees",
+        "personnel",
+        "aides"
+      ],
+      "de": "das Personal, die Mitarbeiter"
+    },
+    "challenged": {
+      "lemma": "challenge",
+      "pos": "verb",
+      "definition": "to question whether something is true",
+      "synonyms": [
+        "dispute",
+        "contest",
+        "question"
+      ],
+      "de": "anfechten, in Frage stellen"
+    },
+    "veterans": {
+      "lemma": "veteran",
+      "pos": "noun",
+      "definition": "a person with long experience in a job",
+      "synonyms": [
+        "old hand",
+        "long-timer",
+        "old-timer"
+      ],
+      "de": "der Veteran, der alte Hase"
+    },
+    "vetoed": {
+      "lemma": "veto",
+      "pos": "verb",
+      "definition": "to reject a law passed by a legislature, using an official's power to stop it",
+      "synonyms": [
+        "reject",
+        "block",
+        "overrule"
+      ],
+      "de": "ein Veto einlegen gegen"
+    },
+    "larger": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big (larger = bigger)",
+      "synonyms": [
+        "bigger",
+        "greater"
+      ],
+      "de": "groß (größer)"
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "noun",
+      "definition": "a part of something that is divided among several people",
+      "synonyms": [
+        "portion",
+        "part",
+        "cut"
+      ],
+      "de": "der Anteil"
+    },
+    "bills": {
+      "lemma": "bill",
+      "pos": "noun",
+      "definition": "a proposed law put before a legislature",
+      "synonyms": [
+        "draft law",
+        "measure",
+        "proposal"
+      ],
+      "de": "der Gesetzentwurf"
+    },
+    "passed": {
+      "lemma": "pass",
+      "pos": "verb",
+      "definition": "to approve a law by voting for it",
+      "synonyms": [
+        "approved",
+        "enacted",
+        "adopted"
+      ],
+      "de": "verabschieden"
+    },
+    "facing": {
+      "lemma": "face",
+      "pos": "verb",
+      "definition": "to have to deal with a situation",
+      "synonyms": [
+        "confronting",
+        "subject to",
+        "dealing with"
+      ],
+      "de": "gegenüberstehen, betroffen sein von"
+    },
+    "planned": {
+      "lemma": "plan",
+      "pos": "verb",
+      "definition": "to intend to do something",
+      "synonyms": [
+        "intend",
+        "aim",
+        "mean"
+      ],
+      "de": "planen, vorhaben"
+    },
+    "run": {
+      "lemma": "run",
+      "pos": "verb",
+      "definition": "to be a candidate in an election ('run for')",
+      "synonyms": [
+        "stand",
+        "campaign",
+        "compete"
+      ],
+      "de": "kandidieren"
+    },
+    "spent": {
+      "lemma": "spend",
+      "pos": "verb",
+      "definition": "to use time doing something",
+      "synonyms": [
+        "passed",
+        "devoted",
+        "used"
+      ],
+      "de": "verbringen"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "the hours a person has available",
+      "synonyms": [
+        "hours",
+        "attention",
+        "effort"
+      ],
+      "de": "die Zeit"
+    },
+    "constituent": {
+      "lemma": "constituent",
+      "pos": "noun",
+      "definition": "a person a lawmaker represents; used before a noun ('constituent work')",
+      "synonyms": [
+        "voter",
+        "resident"
+      ],
+      "de": "der Wähler, Wahlkreis-"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "tasks done as part of a job",
+      "synonyms": [
+        "labor",
+        "duties",
+        "tasks"
+      ],
+      "de": "die Arbeit"
+    },
+    "planning": {
+      "lemma": "plan",
+      "pos": "verb",
+      "definition": "to intend to do something",
+      "synonyms": [
+        "intending",
+        "aiming",
+        "meaning"
+      ],
+      "de": "planen, vorhaben"
+    },
+    "retire": {
+      "lemma": "retire",
+      "pos": "verb",
+      "definition": "to leave one's job or office for good",
+      "synonyms": [
+        "step down",
+        "withdraw",
+        "leave office"
+      ],
+      "de": "in den Ruhestand gehen, ausscheiden"
+    },
+    "fewer": {
+      "lemma": "few",
+      "pos": "adjective",
+      "definition": "a smaller number of",
+      "synonyms": [
+        "less",
+        "not as many"
+      ],
+      "de": "weniger"
+    },
+    "total": {
+      "lemma": "total",
+      "pos": "noun",
+      "definition": "'in total': counting everything together",
+      "synonyms": [
+        "sum",
+        "whole",
+        "aggregate"
+      ],
+      "de": "die Gesamtzahl ('insgesamt')"
+    },
+    "session": {
+      "lemma": "session",
+      "pos": "noun",
+      "definition": "a period during which a legislature meets",
+      "synonyms": [
+        "sitting",
+        "meeting period",
+        "term"
+      ],
+      "de": "die Sitzungsperiode"
+    }
+  }
+}

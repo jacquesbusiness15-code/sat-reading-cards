@@ -1,0 +1,919 @@
+{
+  "id": "q-grass-bridge",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "blocks": [
+    {
+      "text": "Engineers commonly judge a structure by how long its materials last. By that measure, the Q'eswachaka bridge in Peru, a footbridge woven from grass rope that spans the Apurímac River, ought to be short-lived, since its fibers deteriorate quickly when exposed to sun and rain. [[Yet a bridge has crossed the gorge at this spot for centuries, because each year families from nearby communities take down the old span and weave a new one in a matter of days.]] Anthropologist Rosa Quispe argues that the bridge is therefore best understood as durable not in its materials but in the shared practice that renews it."
+    }
+  ],
+  "question": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+  "choices": {
+    "A": "It offers evidence that the engineering standard described in the first sentence is mistaken whenever it is applied to bridges.",
+    "B": "It explains why the bridge's grass fibers deteriorate so quickly under the conditions found in the gorge.",
+    "C": "It introduces a claim about the bridge that Quispe goes on to challenge in the final sentence of the text.",
+    "D": "It presents a fact that complicates the preceding assessment by pointing to a source of the bridge's longevity other than its materials."
+  },
+  "answer": "D",
+  "explanation": "The second sentence applies the engineers' standard and concludes the bridge \"ought to be short-lived.\" The underlined sentence answers with \"Yet\": a bridge has stood there for centuries because communities rebuild it every year. That complicates the assessment and points to a source of longevity (the yearly rebuilding) other than the grass. Quispe's final sentence then builds on it.",
+  "why": {
+    "A": "Overgeneralizes. The sentence complicates the standard for this one bridge. It does not show the standard is wrong for every bridge.",
+    "B": "Misreads the content. The cause of the fibers' decay (sun and rain) is given in the previous sentence. The underlined sentence explains why the bridge lasts anyway.",
+    "C": "Wrong relationship. Quispe does not challenge the underlined sentence; her conclusion (\"therefore\") rests on it."
+  },
+  "glossary": {
+    "engineers": {
+      "lemma": "engineer",
+      "pos": "noun",
+      "definition": "a person who designs and builds structures or machines",
+      "synonyms": [
+        "designer",
+        "builder",
+        "technician"
+      ],
+      "de": "der Ingenieur, die Ingenieurin"
+    },
+    "commonly": {
+      "lemma": "commonly",
+      "pos": "adverb",
+      "definition": "usually; by many people",
+      "synonyms": [
+        "usually",
+        "generally",
+        "often"
+      ],
+      "de": "üblicherweise, gewöhnlich"
+    },
+    "judge": {
+      "lemma": "judge",
+      "pos": "verb",
+      "definition": "to form an opinion about something's quality",
+      "synonyms": [
+        "assess",
+        "evaluate",
+        "rate"
+      ],
+      "de": "beurteilen"
+    },
+    "structure": {
+      "lemma": "structure",
+      "pos": "noun",
+      "definition": "something built, such as a bridge or building",
+      "synonyms": [
+        "construction",
+        "edifice",
+        "building"
+      ],
+      "de": "das Bauwerk"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a great amount of time (how long = for what amount of time)",
+      "synonyms": [
+        "lengthily",
+        "for ages"
+      ],
+      "de": "lange"
+    },
+    "materials": {
+      "lemma": "material",
+      "pos": "noun",
+      "definition": "the substance something is made from",
+      "synonyms": [
+        "substances",
+        "stuff",
+        "components"
+      ],
+      "de": "das Material, der Baustoff"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "verb",
+      "definition": "to continue to exist or work over time",
+      "synonyms": [
+        "endure",
+        "survive",
+        "hold up"
+      ],
+      "de": "halten, bestehen"
+    },
+    "measure": {
+      "lemma": "measure",
+      "pos": "noun",
+      "definition": "a standard used for judging something",
+      "synonyms": [
+        "standard",
+        "yardstick",
+        "criterion"
+      ],
+      "de": "der Maßstab"
+    },
+    "q'eswachaka": {
+      "lemma": "Q'eswachaka",
+      "pos": "proper noun",
+      "definition": "a grass-rope footbridge over the Apurímac River in Peru, rebuilt every year",
+      "synonyms": [],
+      "de": "Q'eswachaka (Grasseilbrücke in Peru)"
+    },
+    "bridge": {
+      "lemma": "bridge",
+      "pos": "noun",
+      "definition": "a structure that carries a path or road over a river or valley",
+      "synonyms": [
+        "span",
+        "crossing",
+        "viaduct"
+      ],
+      "de": "die Brücke"
+    },
+    "peru": {
+      "lemma": "Peru",
+      "pos": "proper noun",
+      "definition": "a country in western South America",
+      "synonyms": [],
+      "de": "Peru"
+    },
+    "footbridge": {
+      "lemma": "footbridge",
+      "pos": "noun",
+      "definition": "a bridge for people walking, not for vehicles",
+      "synonyms": [
+        "walkway",
+        "pedestrian bridge"
+      ],
+      "de": "die Fußgängerbrücke"
+    },
+    "woven": {
+      "lemma": "weave",
+      "pos": "verb",
+      "definition": "to make something by crossing threads or fibers over and under each other",
+      "synonyms": [
+        "plaited",
+        "braided",
+        "interlaced"
+      ],
+      "de": "geflochten, gewebt"
+    },
+    "grass": {
+      "lemma": "grass",
+      "pos": "noun",
+      "definition": "a common plant with thin green leaves; here its dried stems are twisted into rope",
+      "synonyms": [
+        "straw",
+        "thatch",
+        "reed"
+      ],
+      "de": "das Gras"
+    },
+    "rope": {
+      "lemma": "rope",
+      "pos": "noun",
+      "definition": "a strong, thick cord made by twisting fibers together",
+      "synonyms": [
+        "cord",
+        "cable",
+        "line"
+      ],
+      "de": "das Seil"
+    },
+    "spans": {
+      "lemma": "span",
+      "pos": "verb",
+      "definition": "to stretch across from one side to the other",
+      "synonyms": [
+        "crosses",
+        "bridges",
+        "stretches over"
+      ],
+      "de": "überspannt"
+    },
+    "apurímac": {
+      "lemma": "Apurímac",
+      "pos": "proper noun",
+      "definition": "a river in southern Peru",
+      "synonyms": [],
+      "de": "Apurímac (Fluss in Peru)"
+    },
+    "river": {
+      "lemma": "river",
+      "pos": "noun",
+      "definition": "a large natural stream of water flowing to the sea",
+      "synonyms": [
+        "stream",
+        "waterway",
+        "watercourse"
+      ],
+      "de": "der Fluss"
+    },
+    "ought": {
+      "lemma": "ought",
+      "pos": "verb",
+      "definition": "used to say what would be expected (ought to = should)",
+      "synonyms": [
+        "should",
+        "would be expected"
+      ],
+      "de": "sollte (eigentlich)"
+    },
+    "short-lived": {
+      "lemma": "short-lived",
+      "pos": "adjective",
+      "definition": "lasting only a short time",
+      "synonyms": [
+        "brief",
+        "fleeting",
+        "transient"
+      ],
+      "de": "kurzlebig"
+    },
+    "fibers": {
+      "lemma": "fiber",
+      "pos": "noun",
+      "definition": "a thin thread of plant material",
+      "synonyms": [
+        "threads",
+        "strands",
+        "filaments"
+      ],
+      "de": "die Faser"
+    },
+    "deteriorate": {
+      "lemma": "deteriorate",
+      "pos": "verb",
+      "definition": "to become worse in condition; to break down",
+      "synonyms": [
+        "decay",
+        "degrade",
+        "wear out"
+      ],
+      "de": "verfallen, sich zersetzen"
+    },
+    "quickly": {
+      "lemma": "quickly",
+      "pos": "adverb",
+      "definition": "fast; in a short time",
+      "synonyms": [
+        "rapidly",
+        "swiftly",
+        "fast"
+      ],
+      "de": "schnell"
+    },
+    "exposed": {
+      "lemma": "exposed",
+      "pos": "adjective",
+      "definition": "left without protection from something",
+      "synonyms": [
+        "unprotected",
+        "open",
+        "subjected"
+      ],
+      "de": "ausgesetzt"
+    },
+    "sun": {
+      "lemma": "sun",
+      "pos": "noun",
+      "definition": "the star that gives the earth light and heat; sunlight",
+      "synonyms": [
+        "sunlight",
+        "sunshine"
+      ],
+      "de": "die Sonne"
+    },
+    "rain": {
+      "lemma": "rain",
+      "pos": "noun",
+      "definition": "water that falls from clouds in drops",
+      "synonyms": [
+        "rainfall",
+        "showers",
+        "precipitation"
+      ],
+      "de": "der Regen"
+    },
+    "crossed": {
+      "lemma": "cross",
+      "pos": "verb",
+      "definition": "to go or stretch from one side to the other",
+      "synonyms": [
+        "spanned",
+        "traversed",
+        "bridged"
+      ],
+      "de": "überquert"
+    },
+    "gorge": {
+      "lemma": "gorge",
+      "pos": "noun",
+      "definition": "a deep, narrow valley with steep sides",
+      "synonyms": [
+        "canyon",
+        "ravine",
+        "chasm"
+      ],
+      "de": "die Schlucht"
+    },
+    "spot": {
+      "lemma": "spot",
+      "pos": "noun",
+      "definition": "a particular place",
+      "synonyms": [
+        "place",
+        "site",
+        "location"
+      ],
+      "de": "die Stelle"
+    },
+    "centuries": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "ages"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelvemonth",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "families": {
+      "lemma": "family",
+      "pos": "noun",
+      "definition": "a group of parents and their children",
+      "synonyms": [
+        "households",
+        "kin",
+        "clans"
+      ],
+      "de": "die Familie"
+    },
+    "nearby": {
+      "lemma": "nearby",
+      "pos": "adjective",
+      "definition": "not far away",
+      "synonyms": [
+        "neighboring",
+        "local",
+        "adjacent"
+      ],
+      "de": "nahegelegen, benachbart"
+    },
+    "communities": {
+      "lemma": "community",
+      "pos": "noun",
+      "definition": "a group of people living in the same area",
+      "synonyms": [
+        "villages",
+        "settlements",
+        "populations"
+      ],
+      "de": "die Gemeinde, die Gemeinschaft"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to remove (take down = remove a structure piece by piece)",
+      "synonyms": [
+        "remove",
+        "dismantle",
+        "pull down"
+      ],
+      "de": "(ab)nehmen, abbauen"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "definition": "having existed for a long time; worn out",
+      "synonyms": [
+        "worn",
+        "former",
+        "aged"
+      ],
+      "de": "alt"
+    },
+    "span": {
+      "lemma": "span",
+      "pos": "noun",
+      "definition": "the part of a bridge between its supports; the bridge itself",
+      "synonyms": [
+        "bridge",
+        "crossing",
+        "deck"
+      ],
+      "de": "die Brücke, das Brückenfeld"
+    },
+    "weave": {
+      "lemma": "weave",
+      "pos": "verb",
+      "definition": "to make something by crossing fibers over and under each other",
+      "synonyms": [
+        "plait",
+        "braid",
+        "interlace"
+      ],
+      "de": "flechten, weben"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "recently made",
+      "synonyms": [
+        "fresh",
+        "brand-new",
+        "replacement"
+      ],
+      "de": "neu"
+    },
+    "matter": {
+      "lemma": "matter",
+      "pos": "noun",
+      "definition": "an amount (in a matter of days = in only a few days)",
+      "synonyms": [
+        "space",
+        "question"
+      ],
+      "de": "die Sache (eine Sache von Tagen)"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period of twenty-four hours",
+      "synonyms": [
+        "twenty-four hours"
+      ],
+      "de": "der Tag"
+    },
+    "anthropologist": {
+      "lemma": "anthropologist",
+      "pos": "noun",
+      "definition": "a scientist who studies human societies and cultures",
+      "synonyms": [
+        "ethnographer",
+        "social scientist"
+      ],
+      "de": "der Anthropologe, die Anthropologin"
+    },
+    "rosa": {
+      "lemma": "Rosa",
+      "pos": "proper noun",
+      "definition": "first name of Rosa Quispe, an anthropologist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Anthropologin"
+    },
+    "quispe": {
+      "lemma": "Quispe",
+      "pos": "proper noun",
+      "definition": "surname of Rosa Quispe, an anthropologist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Anthropologin"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "contends",
+        "maintains",
+        "asserts"
+      ],
+      "de": "argumentiert, vertritt die Ansicht"
+    },
+    "therefore": {
+      "lemma": "therefore",
+      "pos": "adverb",
+      "definition": "for that reason; as a result",
+      "synonyms": [
+        "thus",
+        "consequently",
+        "hence"
+      ],
+      "de": "deshalb, folglich"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most accurately or most suitably",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most suitably"
+      ],
+      "de": "am besten"
+    },
+    "understood": {
+      "lemma": "understand",
+      "pos": "verb",
+      "definition": "to think of or interpret something in a certain way",
+      "synonyms": [
+        "interpreted",
+        "regarded",
+        "seen"
+      ],
+      "de": "verstanden"
+    },
+    "durable": {
+      "lemma": "durable",
+      "pos": "adjective",
+      "definition": "able to last a long time",
+      "synonyms": [
+        "lasting",
+        "long-lasting",
+        "enduring"
+      ],
+      "de": "dauerhaft, beständig"
+    },
+    "shared": {
+      "lemma": "shared",
+      "pos": "adjective",
+      "definition": "done or owned by a group together",
+      "synonyms": [
+        "common",
+        "communal",
+        "collective"
+      ],
+      "de": "gemeinsam"
+    },
+    "practice": {
+      "lemma": "practice",
+      "pos": "noun",
+      "definition": "something people do regularly as a custom",
+      "synonyms": [
+        "custom",
+        "tradition",
+        "ritual"
+      ],
+      "de": "die Praxis, der Brauch"
+    },
+    "renews": {
+      "lemma": "renew",
+      "pos": "verb",
+      "definition": "to replace something old with something new",
+      "synonyms": [
+        "restores",
+        "rebuilds",
+        "refreshes"
+      ],
+      "de": "erneuert"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "describes": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portrays",
+        "characterizes",
+        "explains"
+      ],
+      "de": "beschreibt"
+    },
+    "function": {
+      "lemma": "function",
+      "pos": "noun",
+      "definition": "the job or role something has",
+      "synonyms": [
+        "role",
+        "purpose",
+        "job"
+      ],
+      "de": "die Funktion, die Aufgabe"
+    },
+    "underlined": {
+      "lemma": "underlined",
+      "pos": "adjective",
+      "definition": "with a line drawn under it",
+      "synonyms": [
+        "marked",
+        "highlighted",
+        "emphasized"
+      ],
+      "de": "unterstrichen"
+    },
+    "sentence": {
+      "lemma": "sentence",
+      "pos": "noun",
+      "definition": "a group of words that forms a complete statement",
+      "synonyms": [
+        "statement",
+        "clause",
+        "line"
+      ],
+      "de": "der Satz"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "whole": {
+      "lemma": "whole",
+      "pos": "noun",
+      "definition": "the complete thing (as a whole = taken all together)",
+      "synonyms": [
+        "entirety",
+        "totality",
+        "sum"
+      ],
+      "de": "das Ganze"
+    },
+    "offers": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to present or provide",
+      "synonyms": [
+        "provides",
+        "gives",
+        "presents"
+      ],
+      "de": "bietet"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts that show whether something is true",
+      "synonyms": [
+        "proof",
+        "support",
+        "grounds"
+      ],
+      "de": "der Beleg, der Beweis"
+    },
+    "engineering": {
+      "lemma": "engineering",
+      "pos": "noun",
+      "definition": "the work of designing and building structures and machines; used here before a noun",
+      "synonyms": [
+        "construction",
+        "technical design"
+      ],
+      "de": "die Technik, Ingenieur-"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "noun",
+      "definition": "a level or rule used to judge something",
+      "synonyms": [
+        "criterion",
+        "yardstick",
+        "benchmark"
+      ],
+      "de": "der Maßstab"
+    },
+    "described": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "presented",
+        "stated",
+        "set out"
+      ],
+      "de": "beschrieben"
+    },
+    "mistaken": {
+      "lemma": "mistaken",
+      "pos": "adjective",
+      "definition": "wrong",
+      "synonyms": [
+        "wrong",
+        "incorrect",
+        "erroneous"
+      ],
+      "de": "falsch, irrig"
+    },
+    "whenever": {
+      "lemma": "whenever",
+      "pos": "conjunction",
+      "definition": "at any time that; every time that",
+      "synonyms": [
+        "every time",
+        "at any time",
+        "each time"
+      ],
+      "de": "immer wenn"
+    },
+    "applied": {
+      "lemma": "apply",
+      "pos": "verb",
+      "definition": "to use a rule or method in a particular case",
+      "synonyms": [
+        "used",
+        "employed",
+        "brought to bear"
+      ],
+      "de": "angewendet"
+    },
+    "bridges": {
+      "lemma": "bridge",
+      "pos": "noun",
+      "definition": "a structure that carries a path or road over a river or valley",
+      "synonyms": [
+        "spans",
+        "crossings",
+        "viaducts"
+      ],
+      "de": "die Brücke"
+    },
+    "explains": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to make clear why something happens",
+      "synonyms": [
+        "accounts for",
+        "clarifies",
+        "shows"
+      ],
+      "de": "erklärt"
+    },
+    "conditions": {
+      "lemma": "condition",
+      "pos": "noun",
+      "definition": "the situation or surroundings that affect something",
+      "synonyms": [
+        "circumstances",
+        "environment",
+        "situation"
+      ],
+      "de": "die Bedingung"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to be present in a place",
+      "synonyms": [
+        "located",
+        "present",
+        "encountered"
+      ],
+      "de": "vorgefunden"
+    },
+    "introduces": {
+      "lemma": "introduce",
+      "pos": "verb",
+      "definition": "to bring something up for the first time",
+      "synonyms": [
+        "presents",
+        "raises",
+        "brings in"
+      ],
+      "de": "führt ein"
+    },
+    "claim": {
+      "lemma": "claim",
+      "pos": "noun",
+      "definition": "a statement that something is true",
+      "synonyms": [
+        "assertion",
+        "contention",
+        "statement"
+      ],
+      "de": "die Behauptung"
+    },
+    "goes": {
+      "lemma": "go",
+      "pos": "verb",
+      "definition": "to continue (go on to = do something next)",
+      "synonyms": [
+        "proceeds",
+        "moves on",
+        "continues"
+      ],
+      "de": "geht (weiter)"
+    },
+    "challenge": {
+      "lemma": "challenge",
+      "pos": "verb",
+      "definition": "to question whether something is true",
+      "synonyms": [
+        "dispute",
+        "question",
+        "contest"
+      ],
+      "de": "in Frage stellen"
+    },
+    "final": {
+      "lemma": "final",
+      "pos": "adjective",
+      "definition": "coming at the end",
+      "synonyms": [
+        "last",
+        "closing",
+        "concluding"
+      ],
+      "de": "letzte, abschließend"
+    },
+    "presents": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to show or offer something for consideration",
+      "synonyms": [
+        "offers",
+        "introduces",
+        "sets out"
+      ],
+      "de": "stellt dar, präsentiert"
+    },
+    "fact": {
+      "lemma": "fact",
+      "pos": "noun",
+      "definition": "something known to be true",
+      "synonyms": [
+        "truth",
+        "reality",
+        "detail"
+      ],
+      "de": "die Tatsache"
+    },
+    "complicates": {
+      "lemma": "complicate",
+      "pos": "verb",
+      "definition": "to make something less simple or certain",
+      "synonyms": [
+        "muddies",
+        "challenges",
+        "qualifies"
+      ],
+      "de": "verkompliziert, erschwert"
+    },
+    "preceding": {
+      "lemma": "preceding",
+      "pos": "adjective",
+      "definition": "coming just before",
+      "synonyms": [
+        "previous",
+        "prior",
+        "foregoing"
+      ],
+      "de": "vorangehend"
+    },
+    "assessment": {
+      "lemma": "assessment",
+      "pos": "noun",
+      "definition": "a judgment about the quality or nature of something",
+      "synonyms": [
+        "evaluation",
+        "judgment",
+        "appraisal"
+      ],
+      "de": "die Beurteilung, die Einschätzung"
+    },
+    "pointing": {
+      "lemma": "point",
+      "pos": "verb",
+      "definition": "to direct attention to something",
+      "synonyms": [
+        "indicating",
+        "showing",
+        "drawing attention to"
+      ],
+      "de": "hinweisen"
+    },
+    "source": {
+      "lemma": "source",
+      "pos": "noun",
+      "definition": "where something comes from",
+      "synonyms": [
+        "origin",
+        "cause",
+        "root"
+      ],
+      "de": "die Quelle, der Ursprung"
+    },
+    "longevity": {
+      "lemma": "longevity",
+      "pos": "noun",
+      "definition": "long life; the fact of lasting a long time",
+      "synonyms": [
+        "durability",
+        "endurance",
+        "permanence"
+      ],
+      "de": "die Langlebigkeit"
+    }
+  }
+}

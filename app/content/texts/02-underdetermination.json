@@ -1,0 +1,2185 @@
+{
+  "id": "underdetermination",
+  "title": "What the Evidence Leaves Open",
+  "subject": "Philosophy of science",
+  "paragraphs": [
+    "A venerable picture of science holds that theories are tried before the tribunal of observation and that the verdict, when it comes, is unequivocal: a prediction fails, and the hypothesis that issued it stands refuted. The picture is salutary as an ideal, since it enjoins investigators to expose their conjectures to risk, but as a description of inferential practice it is conspicuously incomplete. Evidence constrains theory choice; it does not, by itself, consummate it.",
+    "The difficulty, articulated early in the twentieth century by Pierre Duhem and later generalized by Quine, is that no hypothesis confronts experience in isolation. To derive a testable consequence from a claim about planetary orbits, one must also assume a great deal about optics, about the instruments employed, and about the absence of perturbing bodies. When the predicted result fails to materialize, logic certifies only that something in this conjunction is false; it is silent as to which member is culpable. An ingenious defender may therefore exonerate a cherished theory indefinitely by impugning one of its auxiliary assumptions instead, and such maneuvers are not invariably disreputable: the anomalous motion of Uranus was resolved not by jettisoning Newtonian mechanics but by positing an unseen planet, which was duly found.",
+    "It will be objected that this latitude is merely notional, a logician's quibble with no purchase on working science, where rival theories that accommodate identical data are seldom actually on offer. The objection has force. Underdetermination in its most sweeping form, which asserts that empirically equivalent alternatives exist for every theory whatsoever, remains a contentious conjecture and not a demonstrated result, and those who brandish it to insinuate that scientific consensus is arbitrary trade on an equivocation between what is logically permissible and what is rationally defensible.",
+    "Yet the more modest thesis survives, and its implication is instructive rather than corrosive. Where evidence leaves several candidates standing, scientists adjudicate among them by appeal to virtues that are not themselves observational: parsimony, which disfavors the gratuitous multiplication of entities; coherence with established doctrine; fecundity in suggesting novel inquiries; and an aversion to ad hoc emendations contrived solely to forestall refutation. These criteria are neither capricious nor algorithmic. They cannot be ranked by any incontrovertible rule, and practitioners of equal acumen may weigh them differently, which is why protracted controversy is endemic to science and not an aberration within it. To concede as much is not to disparage empirical inquiry but to describe it accurately: judgment, disciplined by evidence yet irreducible to it, is the indispensable complement of observation."
+  ],
+  "glossary": {
+    "venerable": {
+      "lemma": "venerable",
+      "pos": "adjective",
+      "definition": "respected because of being old and long accepted",
+      "synonyms": [
+        "respected",
+        "time-honored",
+        "esteemed"
+      ],
+      "de": "altehrwürdig, ehrwürdig"
+    },
+    "picture": {
+      "lemma": "picture",
+      "pos": "noun",
+      "definition": "an idea of what something is like",
+      "synonyms": [
+        "image",
+        "idea",
+        "conception"
+      ],
+      "de": "das Bild, die Vorstellung"
+    },
+    "science": {
+      "lemma": "science",
+      "pos": "noun",
+      "definition": "the careful study of the natural world through tests and proof",
+      "synonyms": [
+        "research",
+        "scholarship",
+        "scientific study"
+      ],
+      "de": "die Wissenschaft, die Naturwissenschaft"
+    },
+    "holds": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to believe or state that something is true",
+      "synonyms": [
+        "believe",
+        "maintain",
+        "claim"
+      ],
+      "de": "behaupten, die Auffassung vertreten"
+    },
+    "theories": {
+      "lemma": "theory",
+      "pos": "noun",
+      "definition": "a set of ideas meant to explain why something happens",
+      "synonyms": [
+        "explanation",
+        "hypothesis",
+        "model"
+      ],
+      "de": "die Theorie"
+    },
+    "tried": {
+      "lemma": "try",
+      "pos": "verb",
+      "definition": "to examine and judge a case, as in a court",
+      "synonyms": [
+        "judge",
+        "examine",
+        "hear"
+      ],
+      "de": "vor Gericht stellen, verhandeln"
+    },
+    "tribunal": {
+      "lemma": "tribunal",
+      "pos": "noun",
+      "definition": "a court or group with the power to judge a question",
+      "synonyms": [
+        "court",
+        "panel",
+        "bench"
+      ],
+      "de": "das Gericht, das Tribunal"
+    },
+    "observation": {
+      "lemma": "observation",
+      "pos": "noun",
+      "definition": "the act of watching something carefully to learn about it",
+      "synonyms": [
+        "watching",
+        "monitoring",
+        "examination"
+      ],
+      "de": "die Beobachtung"
+    },
+    "verdict": {
+      "lemma": "verdict",
+      "pos": "noun",
+      "definition": "the decision reached at the end of a trial",
+      "synonyms": [
+        "judgment",
+        "decision",
+        "ruling"
+      ],
+      "de": "das Urteil, der Urteilsspruch"
+    },
+    "comes": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to arrive or happen at some point",
+      "synonyms": [
+        "arrive",
+        "happen",
+        "occur"
+      ],
+      "de": "kommen, eintreffen"
+    },
+    "unequivocal": {
+      "lemma": "unequivocal",
+      "pos": "adjective",
+      "definition": "completely clear, with only one possible meaning",
+      "synonyms": [
+        "clear",
+        "unambiguous",
+        "definite"
+      ],
+      "de": "eindeutig, unmissverständlich"
+    },
+    "prediction": {
+      "lemma": "prediction",
+      "pos": "noun",
+      "definition": "a statement about what will happen",
+      "synonyms": [
+        "forecast",
+        "projection",
+        "expectation"
+      ],
+      "de": "die Vorhersage, die Prognose"
+    },
+    "fails": {
+      "lemma": "fail",
+      "pos": "verb",
+      "definition": "to not succeed or not happen as expected",
+      "synonyms": [
+        "fall through",
+        "go wrong",
+        "miss"
+      ],
+      "de": "fehlschlagen, scheitern, nicht eintreffen"
+    },
+    "hypothesis": {
+      "lemma": "hypothesis",
+      "pos": "noun",
+      "definition": "an idea put forward to explain something, still to be tested",
+      "synonyms": [
+        "theory",
+        "assumption",
+        "proposal"
+      ],
+      "de": "die Hypothese, die Annahme"
+    },
+    "issued": {
+      "lemma": "issue",
+      "pos": "verb",
+      "definition": "to produce or give out something",
+      "synonyms": [
+        "produce",
+        "give out",
+        "put out"
+      ],
+      "de": "hervorbringen, ausgeben"
+    },
+    "stands": {
+      "lemma": "stand",
+      "pos": "verb",
+      "definition": "to be in a particular state or condition",
+      "synonyms": [
+        "be",
+        "remain",
+        "find itself"
+      ],
+      "de": "stehen, dastehen"
+    },
+    "refuted": {
+      "lemma": "refute",
+      "pos": "verb",
+      "definition": "to prove that an idea or statement is wrong",
+      "synonyms": [
+        "disprove",
+        "rebut",
+        "prove wrong"
+      ],
+      "de": "widerlegen"
+    },
+    "salutary": {
+      "lemma": "salutary",
+      "pos": "adjective",
+      "definition": "having a good effect, though perhaps not pleasant",
+      "synonyms": [
+        "beneficial",
+        "helpful",
+        "wholesome"
+      ],
+      "de": "heilsam, nützlich"
+    },
+    "ideal": {
+      "lemma": "ideal",
+      "pos": "noun",
+      "definition": "a perfect standard that people aim for",
+      "synonyms": [
+        "standard",
+        "model",
+        "goal"
+      ],
+      "de": "das Ideal, das Leitbild"
+    },
+    "enjoins": {
+      "lemma": "enjoin",
+      "pos": "verb",
+      "definition": "to tell someone firmly that they ought to do something",
+      "synonyms": [
+        "urge",
+        "instruct",
+        "order"
+      ],
+      "de": "auffordern, anhalten, gebieten"
+    },
+    "investigators": {
+      "lemma": "investigator",
+      "pos": "noun",
+      "definition": "a person who studies something to find out the truth",
+      "synonyms": [
+        "researcher",
+        "scientist",
+        "examiner"
+      ],
+      "de": "der Forscher, der Untersuchende"
+    },
+    "expose": {
+      "lemma": "expose",
+      "pos": "verb",
+      "definition": "to put something where it can be harmed or tested",
+      "synonyms": [
+        "subject",
+        "open",
+        "lay open"
+      ],
+      "de": "aussetzen"
+    },
+    "conjectures": {
+      "lemma": "conjecture",
+      "pos": "noun",
+      "definition": "a guess made without complete proof",
+      "synonyms": [
+        "guess",
+        "speculation",
+        "supposition"
+      ],
+      "de": "die Vermutung, die Mutmaßung"
+    },
+    "risk": {
+      "lemma": "risk",
+      "pos": "noun",
+      "definition": "the chance that something bad will happen",
+      "synonyms": [
+        "danger",
+        "hazard",
+        "chance"
+      ],
+      "de": "das Risiko, die Gefahr"
+    },
+    "description": {
+      "lemma": "description",
+      "pos": "noun",
+      "definition": "a statement that says what something is like",
+      "synonyms": [
+        "account",
+        "portrayal",
+        "picture"
+      ],
+      "de": "die Beschreibung"
+    },
+    "inferential": {
+      "lemma": "inferential",
+      "pos": "adjective",
+      "definition": "having to do with reasoning from what is known to a conclusion",
+      "synonyms": [
+        "deductive",
+        "reasoning-based",
+        "logical"
+      ],
+      "de": "schlussfolgernd, inferenziell"
+    },
+    "practice": {
+      "lemma": "practice",
+      "pos": "noun",
+      "definition": "the way something is really done, not just the idea of it",
+      "synonyms": [
+        "actual use",
+        "custom",
+        "procedure"
+      ],
+      "de": "die Praxis"
+    },
+    "conspicuously": {
+      "lemma": "conspicuously",
+      "pos": "adverb",
+      "definition": "in a way that is very easy to notice",
+      "synonyms": [
+        "obviously",
+        "noticeably",
+        "strikingly"
+      ],
+      "de": "auffallend, auffällig"
+    },
+    "incomplete": {
+      "lemma": "incomplete",
+      "pos": "adjective",
+      "definition": "not having all its parts; not finished",
+      "synonyms": [
+        "unfinished",
+        "partial",
+        "lacking"
+      ],
+      "de": "unvollständig"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show whether something is true",
+      "synonyms": [
+        "proof",
+        "data",
+        "facts"
+      ],
+      "de": "die Belege, das Beweismaterial, die Evidenz"
+    },
+    "constrains": {
+      "lemma": "constrain",
+      "pos": "verb",
+      "definition": "to limit what something can be or do",
+      "synonyms": [
+        "limit",
+        "restrict",
+        "narrow"
+      ],
+      "de": "einschränken, begrenzen"
+    },
+    "theory": {
+      "lemma": "theory",
+      "pos": "noun",
+      "definition": "a set of ideas meant to explain why something happens",
+      "synonyms": [
+        "explanation",
+        "hypothesis",
+        "model"
+      ],
+      "de": "die Theorie"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "the act of picking one thing out of several",
+      "synonyms": [
+        "selection",
+        "decision",
+        "pick"
+      ],
+      "de": "die Wahl, die Auswahl"
+    },
+    "consummate": {
+      "lemma": "consummate",
+      "pos": "verb",
+      "definition": "to bring something to completion",
+      "synonyms": [
+        "complete",
+        "finish",
+        "conclude"
+      ],
+      "de": "vollenden, zum Abschluss bringen"
+    },
+    "difficulty": {
+      "lemma": "difficulty",
+      "pos": "noun",
+      "definition": "a problem; something that is hard to deal with",
+      "synonyms": [
+        "problem",
+        "obstacle",
+        "trouble"
+      ],
+      "de": "die Schwierigkeit, das Problem"
+    },
+    "articulated": {
+      "lemma": "articulate",
+      "pos": "verb",
+      "definition": "to put an idea clearly into words",
+      "synonyms": [
+        "express",
+        "state",
+        "formulate"
+      ],
+      "de": "formulieren, ausdrücken"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adverb",
+      "definition": "near the beginning of a period of time",
+      "synonyms": [
+        "at the start",
+        "near the beginning",
+        "initially"
+      ],
+      "de": "früh, zu Beginn"
+    },
+    "twentieth": {
+      "lemma": "twentieth",
+      "pos": "adjective",
+      "definition": "coming after nineteen others in a series",
+      "synonyms": [
+        "20th"
+      ],
+      "de": "zwanzigste"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "pierre": {
+      "lemma": "Pierre",
+      "pos": "proper noun",
+      "definition": "the given name of Pierre Duhem, a French physicist and thinker",
+      "synonyms": [],
+      "de": "Vorname von Pierre Duhem"
+    },
+    "duhem": {
+      "lemma": "Duhem",
+      "pos": "proper noun",
+      "definition": "Pierre Duhem, a French physicist and thinker about how science works",
+      "synonyms": [],
+      "de": "französischer Physiker und Wissenschaftsphilosoph"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "at a time after the one just mentioned",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "after that"
+      ],
+      "de": "später"
+    },
+    "generalized": {
+      "lemma": "generalize",
+      "pos": "verb",
+      "definition": "to widen an idea so that it covers many more cases",
+      "synonyms": [
+        "broaden",
+        "extend",
+        "widen"
+      ],
+      "de": "verallgemeinern"
+    },
+    "quine": {
+      "lemma": "Quine",
+      "pos": "proper noun",
+      "definition": "W. V. O. Quine, an American thinker of the last hundred years",
+      "synonyms": [],
+      "de": "amerikanischer Philosoph und Logiker"
+    },
+    "confronts": {
+      "lemma": "confront",
+      "pos": "verb",
+      "definition": "to come face to face with something",
+      "synonyms": [
+        "face",
+        "meet",
+        "encounter"
+      ],
+      "de": "gegenübertreten, sich stellen"
+    },
+    "experience": {
+      "lemma": "experience",
+      "pos": "noun",
+      "definition": "what we see, hear and feel of the world",
+      "synonyms": [
+        "observation",
+        "perception",
+        "the senses"
+      ],
+      "de": "die Erfahrung"
+    },
+    "isolation": {
+      "lemma": "isolation",
+      "pos": "noun",
+      "definition": "the state of being alone and apart from other things",
+      "synonyms": [
+        "separation",
+        "solitude",
+        "detachment"
+      ],
+      "de": "die Isolation; in isolation: für sich allein"
+    },
+    "derive": {
+      "lemma": "derive",
+      "pos": "verb",
+      "definition": "to get something by reasoning from something else",
+      "synonyms": [
+        "deduce",
+        "infer",
+        "draw"
+      ],
+      "de": "ableiten, herleiten"
+    },
+    "testable": {
+      "lemma": "testable",
+      "pos": "adjective",
+      "definition": "able to be checked by an experiment",
+      "synonyms": [
+        "checkable",
+        "verifiable",
+        "examinable"
+      ],
+      "de": "überprüfbar, testbar"
+    },
+    "consequence": {
+      "lemma": "consequence",
+      "pos": "noun",
+      "definition": "something that follows as a result of something else",
+      "synonyms": [
+        "result",
+        "outcome",
+        "implication"
+      ],
+      "de": "die Folge, die Folgerung"
+    },
+    "claim": {
+      "lemma": "claim",
+      "pos": "noun",
+      "definition": "a statement that something is true, not yet proved",
+      "synonyms": [
+        "assertion",
+        "statement",
+        "thesis"
+      ],
+      "de": "die Behauptung, die Aussage"
+    },
+    "planetary": {
+      "lemma": "planetary",
+      "pos": "adjective",
+      "definition": "having to do with the large bodies that circle a star",
+      "synonyms": [
+        "of the planets",
+        "celestial"
+      ],
+      "de": "planetarisch, Planeten-"
+    },
+    "orbits": {
+      "lemma": "orbit",
+      "pos": "noun",
+      "definition": "the curved path of one body in space around another",
+      "synonyms": [
+        "path",
+        "course",
+        "circuit"
+      ],
+      "de": "die Umlaufbahn"
+    },
+    "assume": {
+      "lemma": "assume",
+      "pos": "verb",
+      "definition": "to take something as true without proof",
+      "synonyms": [
+        "suppose",
+        "presume",
+        "take for granted"
+      ],
+      "de": "annehmen, voraussetzen"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "definition": "large in amount or degree",
+      "synonyms": [
+        "large",
+        "big",
+        "considerable"
+      ],
+      "de": "groß, beträchtlich"
+    },
+    "deal": {
+      "lemma": "deal",
+      "pos": "noun",
+      "definition": "an amount; \"a great deal\" means a lot",
+      "synonyms": [
+        "amount",
+        "quantity",
+        "lot"
+      ],
+      "de": "die Menge; a great deal: sehr viel"
+    },
+    "optics": {
+      "lemma": "optics",
+      "pos": "noun",
+      "definition": "the science of light and how lenses work",
+      "synonyms": [
+        "science of light",
+        "study of light"
+      ],
+      "de": "die Optik"
+    },
+    "instruments": {
+      "lemma": "instrument",
+      "pos": "noun",
+      "definition": "a tool used for careful scientific work or measuring",
+      "synonyms": [
+        "tool",
+        "device",
+        "apparatus"
+      ],
+      "de": "das Instrument, das Messgerät"
+    },
+    "employed": {
+      "lemma": "employ",
+      "pos": "verb",
+      "definition": "to use something for a particular job",
+      "synonyms": [
+        "use",
+        "apply",
+        "utilize"
+      ],
+      "de": "verwenden, einsetzen"
+    },
+    "absence": {
+      "lemma": "absence",
+      "pos": "noun",
+      "definition": "the fact of something not being there",
+      "synonyms": [
+        "lack",
+        "nonexistence",
+        "want"
+      ],
+      "de": "die Abwesenheit, das Fehlen"
+    },
+    "perturbing": {
+      "lemma": "perturb",
+      "pos": "verb",
+      "definition": "to disturb the regular movement of something",
+      "synonyms": [
+        "disturb",
+        "disrupt",
+        "upset"
+      ],
+      "de": "stören, ablenken"
+    },
+    "bodies": {
+      "lemma": "body",
+      "pos": "noun",
+      "definition": "a large object in space, such as a star or moon",
+      "synonyms": [
+        "object",
+        "mass",
+        "celestial object"
+      ],
+      "de": "der Körper, der Himmelskörper"
+    },
+    "predicted": {
+      "lemma": "predicted",
+      "pos": "adjective",
+      "definition": "said in advance to be going to happen",
+      "synonyms": [
+        "expected",
+        "forecast",
+        "foreseen"
+      ],
+      "de": "vorhergesagt"
+    },
+    "result": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "something found or produced by a test or piece of reasoning",
+      "synonyms": [
+        "finding",
+        "outcome",
+        "conclusion"
+      ],
+      "de": "das Ergebnis, das Resultat"
+    },
+    "materialize": {
+      "lemma": "materialize",
+      "pos": "verb",
+      "definition": "to happen or appear as expected",
+      "synonyms": [
+        "happen",
+        "appear",
+        "occur"
+      ],
+      "de": "eintreten, sich einstellen"
+    },
+    "logic": {
+      "lemma": "logic",
+      "pos": "noun",
+      "definition": "the rules of correct reasoning",
+      "synonyms": [
+        "reasoning",
+        "rational thought",
+        "rules of inference"
+      ],
+      "de": "die Logik"
+    },
+    "certifies": {
+      "lemma": "certify",
+      "pos": "verb",
+      "definition": "to state officially that something is true",
+      "synonyms": [
+        "confirm",
+        "guarantee",
+        "attest"
+      ],
+      "de": "bescheinigen, bestätigen"
+    },
+    "something": {
+      "lemma": "something",
+      "pos": "pronoun",
+      "definition": "a thing that is not named or known",
+      "synonyms": [
+        "a thing",
+        "an item",
+        "one part"
+      ],
+      "de": "etwas"
+    },
+    "conjunction": {
+      "lemma": "conjunction",
+      "pos": "noun",
+      "definition": "a group of statements joined and taken together",
+      "synonyms": [
+        "combination",
+        "set",
+        "bundle"
+      ],
+      "de": "die Konjunktion, die Verknüpfung"
+    },
+    "false": {
+      "lemma": "false",
+      "pos": "adjective",
+      "definition": "not true; not matching the facts",
+      "synonyms": [
+        "untrue",
+        "wrong",
+        "incorrect"
+      ],
+      "de": "falsch, unwahr"
+    },
+    "silent": {
+      "lemma": "silent",
+      "pos": "adjective",
+      "definition": "saying nothing about a matter",
+      "synonyms": [
+        "mute",
+        "quiet",
+        "uninformative"
+      ],
+      "de": "stumm; is silent as to: sagt nichts über"
+    },
+    "member": {
+      "lemma": "member",
+      "pos": "noun",
+      "definition": "one of the things that make up a group",
+      "synonyms": [
+        "part",
+        "element",
+        "component"
+      ],
+      "de": "das Glied, das Element"
+    },
+    "culpable": {
+      "lemma": "culpable",
+      "pos": "adjective",
+      "definition": "deserving the blame for something",
+      "synonyms": [
+        "guilty",
+        "to blame",
+        "responsible"
+      ],
+      "de": "schuldig, verantwortlich"
+    },
+    "ingenious": {
+      "lemma": "ingenious",
+      "pos": "adjective",
+      "definition": "very clever and good at finding new ideas",
+      "synonyms": [
+        "clever",
+        "inventive",
+        "resourceful"
+      ],
+      "de": "einfallsreich, findig, scharfsinnig"
+    },
+    "defender": {
+      "lemma": "defender",
+      "pos": "noun",
+      "definition": "a person who argues in support of something",
+      "synonyms": [
+        "supporter",
+        "advocate",
+        "champion"
+      ],
+      "de": "der Verteidiger, der Verfechter"
+    },
+    "therefore": {
+      "lemma": "therefore",
+      "pos": "adverb",
+      "definition": "for that reason; as a result of this",
+      "synonyms": [
+        "so",
+        "thus",
+        "consequently"
+      ],
+      "de": "daher, deshalb, folglich"
+    },
+    "exonerate": {
+      "lemma": "exonerate",
+      "pos": "verb",
+      "definition": "to clear someone or something of blame",
+      "synonyms": [
+        "clear",
+        "absolve",
+        "acquit"
+      ],
+      "de": "entlasten, freisprechen"
+    },
+    "cherished": {
+      "lemma": "cherished",
+      "pos": "adjective",
+      "definition": "loved and held on to",
+      "synonyms": [
+        "beloved",
+        "treasured",
+        "favorite"
+      ],
+      "de": "lieb gewonnen, geschätzt"
+    },
+    "indefinitely": {
+      "lemma": "indefinitely",
+      "pos": "adverb",
+      "definition": "for a length of time with no fixed end",
+      "synonyms": [
+        "endlessly",
+        "forever",
+        "without limit"
+      ],
+      "de": "unbegrenzt, auf unbestimmte Zeit"
+    },
+    "impugning": {
+      "lemma": "impugn",
+      "pos": "verb",
+      "definition": "to raise doubts about whether something is true or sound",
+      "synonyms": [
+        "question",
+        "challenge",
+        "cast doubt on"
+      ],
+      "de": "anzweifeln, in Zweifel ziehen"
+    },
+    "auxiliary": {
+      "lemma": "auxiliary",
+      "pos": "adjective",
+      "definition": "giving extra support to the main thing",
+      "synonyms": [
+        "supporting",
+        "additional",
+        "secondary"
+      ],
+      "de": "Hilfs-, zusätzlich"
+    },
+    "assumptions": {
+      "lemma": "assumption",
+      "pos": "noun",
+      "definition": "something taken as true without proof",
+      "synonyms": [
+        "supposition",
+        "premise",
+        "presumption"
+      ],
+      "de": "die Annahme, die Voraussetzung"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "in place of something else",
+      "synonyms": [
+        "rather",
+        "in its place",
+        "as an alternative"
+      ],
+      "de": "stattdessen"
+    },
+    "maneuvers": {
+      "lemma": "maneuver",
+      "pos": "noun",
+      "definition": "a clever move made to gain an advantage or avoid a problem",
+      "synonyms": [
+        "move",
+        "tactic",
+        "trick"
+      ],
+      "de": "das Manöver, der Schachzug"
+    },
+    "invariably": {
+      "lemma": "invariably",
+      "pos": "adverb",
+      "definition": "every time, with no exceptions",
+      "synonyms": [
+        "always",
+        "every time",
+        "without exception"
+      ],
+      "de": "ausnahmslos, stets"
+    },
+    "disreputable": {
+      "lemma": "disreputable",
+      "pos": "adjective",
+      "definition": "not respectable; not to be trusted",
+      "synonyms": [
+        "shady",
+        "dishonorable",
+        "dubious"
+      ],
+      "de": "unseriös, anrüchig"
+    },
+    "anomalous": {
+      "lemma": "anomalous",
+      "pos": "adjective",
+      "definition": "different from what is normal or expected",
+      "synonyms": [
+        "irregular",
+        "abnormal",
+        "unusual"
+      ],
+      "de": "anomal, regelwidrig, abweichend"
+    },
+    "motion": {
+      "lemma": "motion",
+      "pos": "noun",
+      "definition": "the act or way of moving",
+      "synonyms": [
+        "movement",
+        "course",
+        "travel"
+      ],
+      "de": "die Bewegung"
+    },
+    "uranus": {
+      "lemma": "Uranus",
+      "pos": "proper noun",
+      "definition": "the seventh planet from the sun",
+      "synonyms": [],
+      "de": "der Uranus"
+    },
+    "resolved": {
+      "lemma": "resolve",
+      "pos": "verb",
+      "definition": "to find an answer to a problem",
+      "synonyms": [
+        "solve",
+        "settle",
+        "clear up"
+      ],
+      "de": "lösen, klären"
+    },
+    "jettisoning": {
+      "lemma": "jettison",
+      "pos": "verb",
+      "definition": "to throw away something that is no longer wanted",
+      "synonyms": [
+        "discard",
+        "abandon",
+        "throw out"
+      ],
+      "de": "über Bord werfen, aufgeben"
+    },
+    "newtonian": {
+      "lemma": "Newtonian",
+      "pos": "adjective",
+      "definition": "based on the laws of movement and gravity set out by Isaac Newton",
+      "synonyms": [
+        "classical",
+        "of Newton"
+      ],
+      "de": "newtonsch"
+    },
+    "mechanics": {
+      "lemma": "mechanics",
+      "pos": "noun",
+      "definition": "the part of physics that deals with movement and forces",
+      "synonyms": [
+        "physics of motion",
+        "dynamics"
+      ],
+      "de": "die Mechanik"
+    },
+    "positing": {
+      "lemma": "posit",
+      "pos": "verb",
+      "definition": "to suggest that something exists or is true, as a basis for reasoning",
+      "synonyms": [
+        "assume",
+        "propose",
+        "postulate"
+      ],
+      "de": "postulieren, annehmen"
+    },
+    "unseen": {
+      "lemma": "unseen",
+      "pos": "adjective",
+      "definition": "not yet noticed or looked at by anyone",
+      "synonyms": [
+        "undiscovered",
+        "unobserved",
+        "hidden"
+      ],
+      "de": "ungesehen, unentdeckt"
+    },
+    "planet": {
+      "lemma": "planet",
+      "pos": "noun",
+      "definition": "a large round body in space that moves around a star",
+      "synonyms": [
+        "world",
+        "celestial body"
+      ],
+      "de": "der Planet"
+    },
+    "duly": {
+      "lemma": "duly",
+      "pos": "adverb",
+      "definition": "as expected and at the proper time",
+      "synonyms": [
+        "as expected",
+        "properly",
+        "in due course"
+      ],
+      "de": "prompt, wie erwartet"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something by searching",
+      "synonyms": [
+        "discover",
+        "detect",
+        "locate"
+      ],
+      "de": "finden, entdecken"
+    },
+    "objected": {
+      "lemma": "object",
+      "pos": "verb",
+      "definition": "to say that you disagree, giving a reason",
+      "synonyms": [
+        "protest",
+        "argue",
+        "counter"
+      ],
+      "de": "einwenden"
+    },
+    "latitude": {
+      "lemma": "latitude",
+      "pos": "noun",
+      "definition": "freedom to choose what to do or think",
+      "synonyms": [
+        "freedom",
+        "leeway",
+        "room"
+      ],
+      "de": "der Spielraum, die Freiheit"
+    },
+    "merely": {
+      "lemma": "merely",
+      "pos": "adverb",
+      "definition": "only; nothing more than what is stated",
+      "synonyms": [
+        "only",
+        "just",
+        "simply"
+      ],
+      "de": "bloß, lediglich"
+    },
+    "notional": {
+      "lemma": "notional",
+      "pos": "adjective",
+      "definition": "existing only as an idea, not in real life",
+      "synonyms": [
+        "theoretical",
+        "hypothetical",
+        "abstract"
+      ],
+      "de": "rein theoretisch, gedacht"
+    },
+    "logician": {
+      "lemma": "logician",
+      "pos": "noun",
+      "definition": "a person who studies the rules of correct reasoning",
+      "synonyms": [
+        "reasoner",
+        "specialist in logic"
+      ],
+      "de": "der Logiker"
+    },
+    "quibble": {
+      "lemma": "quibble",
+      "pos": "noun",
+      "definition": "a small complaint about an unimportant point",
+      "synonyms": [
+        "nitpick",
+        "minor objection",
+        "petty complaint"
+      ],
+      "de": "die Spitzfindigkeit, die Haarspalterei"
+    },
+    "purchase": {
+      "lemma": "purchase",
+      "pos": "noun",
+      "definition": "a firm grip or hold on something",
+      "synonyms": [
+        "grip",
+        "hold",
+        "leverage"
+      ],
+      "de": "der Halt, der Ansatzpunkt"
+    },
+    "working": {
+      "lemma": "working",
+      "pos": "adjective",
+      "definition": "actually being done day to day",
+      "synonyms": [
+        "practical",
+        "everyday",
+        "actual"
+      ],
+      "de": "praktisch, tatsächlich betrieben"
+    },
+    "rival": {
+      "lemma": "rival",
+      "pos": "adjective",
+      "definition": "competing with another for the same position",
+      "synonyms": [
+        "competing",
+        "opposing",
+        "alternative"
+      ],
+      "de": "konkurrierend, rivalisierend"
+    },
+    "accommodate": {
+      "lemma": "accommodate",
+      "pos": "verb",
+      "definition": "to fit with something or make room for it",
+      "synonyms": [
+        "fit",
+        "account for",
+        "square with"
+      ],
+      "de": "in Einklang stehen mit, erklären können"
+    },
+    "identical": {
+      "lemma": "identical",
+      "pos": "adjective",
+      "definition": "exactly the same in every way",
+      "synonyms": [
+        "the same",
+        "equal",
+        "matching"
+      ],
+      "de": "identisch, genau gleich"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and measurements collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "findings"
+      ],
+      "de": "die Daten"
+    },
+    "seldom": {
+      "lemma": "seldom",
+      "pos": "adverb",
+      "definition": "not often; only once in a long while",
+      "synonyms": [
+        "rarely",
+        "hardly ever",
+        "infrequently"
+      ],
+      "de": "selten"
+    },
+    "actually": {
+      "lemma": "actually",
+      "pos": "adverb",
+      "definition": "in real fact, as things truly are",
+      "synonyms": [
+        "really",
+        "in fact",
+        "truly"
+      ],
+      "de": "tatsächlich, wirklich"
+    },
+    "offer": {
+      "lemma": "offer",
+      "pos": "noun",
+      "definition": "the state of being available; \"on offer\" means able to be had",
+      "synonyms": [
+        "availability",
+        "supply"
+      ],
+      "de": "das Angebot; on offer: verfügbar, im Angebot"
+    },
+    "objection": {
+      "lemma": "objection",
+      "pos": "noun",
+      "definition": "a reason given for disagreeing with something",
+      "synonyms": [
+        "protest",
+        "criticism",
+        "counterargument"
+      ],
+      "de": "der Einwand"
+    },
+    "force": {
+      "lemma": "force",
+      "pos": "noun",
+      "definition": "the power to convince people",
+      "synonyms": [
+        "weight",
+        "strength",
+        "persuasiveness"
+      ],
+      "de": "die Überzeugungskraft, das Gewicht"
+    },
+    "underdetermination": {
+      "lemma": "underdetermination",
+      "pos": "noun",
+      "definition": "the idea that the known facts fit more than one explanation",
+      "synonyms": [
+        "indeterminacy",
+        "evidential ambiguity"
+      ],
+      "de": "die Unterbestimmtheit, die Unterdeterminiertheit"
+    },
+    "sweeping": {
+      "lemma": "sweeping",
+      "pos": "adjective",
+      "definition": "covering everything; very wide in what it says",
+      "synonyms": [
+        "broad",
+        "far-reaching",
+        "all-embracing"
+      ],
+      "de": "pauschal, weitreichend, umfassend"
+    },
+    "form": {
+      "lemma": "form",
+      "pos": "noun",
+      "definition": "a particular version or kind of something",
+      "synonyms": [
+        "version",
+        "variety",
+        "kind"
+      ],
+      "de": "die Form, die Fassung"
+    },
+    "asserts": {
+      "lemma": "assert",
+      "pos": "verb",
+      "definition": "to state firmly that something is true",
+      "synonyms": [
+        "claim",
+        "state",
+        "maintain"
+      ],
+      "de": "behaupten"
+    },
+    "empirically": {
+      "lemma": "empirically",
+      "pos": "adverb",
+      "definition": "in terms of what can be seen and measured",
+      "synonyms": [
+        "observationally",
+        "experimentally",
+        "by observation"
+      ],
+      "de": "empirisch, erfahrungsgemäß"
+    },
+    "equivalent": {
+      "lemma": "equivalent",
+      "pos": "adjective",
+      "definition": "having the same value or effect as something else",
+      "synonyms": [
+        "equal",
+        "the same",
+        "matching"
+      ],
+      "de": "gleichwertig, äquivalent"
+    },
+    "alternatives": {
+      "lemma": "alternative",
+      "pos": "noun",
+      "definition": "another thing that could be chosen",
+      "synonyms": [
+        "option",
+        "substitute",
+        "other choice"
+      ],
+      "de": "die Alternative"
+    },
+    "exist": {
+      "lemma": "exist",
+      "pos": "verb",
+      "definition": "to be real; to be there",
+      "synonyms": [
+        "be",
+        "be real",
+        "occur"
+      ],
+      "de": "existieren, bestehen"
+    },
+    "whatsoever": {
+      "lemma": "whatsoever",
+      "pos": "adverb",
+      "definition": "of any kind at all",
+      "synonyms": [
+        "at all",
+        "of any kind",
+        "whatever"
+      ],
+      "de": "überhaupt, welcher Art auch immer"
+    },
+    "remains": {
+      "lemma": "remain",
+      "pos": "verb",
+      "definition": "to continue to be something",
+      "synonyms": [
+        "stay",
+        "continue to be",
+        "persist as"
+      ],
+      "de": "bleiben"
+    },
+    "contentious": {
+      "lemma": "contentious",
+      "pos": "adjective",
+      "definition": "likely to cause people to argue",
+      "synonyms": [
+        "controversial",
+        "disputed",
+        "debatable"
+      ],
+      "de": "umstritten, strittig"
+    },
+    "conjecture": {
+      "lemma": "conjecture",
+      "pos": "noun",
+      "definition": "a guess made without complete proof",
+      "synonyms": [
+        "guess",
+        "speculation",
+        "supposition"
+      ],
+      "de": "die Vermutung, die Mutmaßung"
+    },
+    "demonstrated": {
+      "lemma": "demonstrated",
+      "pos": "adjective",
+      "definition": "clearly shown to be true",
+      "synonyms": [
+        "proven",
+        "established",
+        "shown"
+      ],
+      "de": "bewiesen, nachgewiesen"
+    },
+    "brandish": {
+      "lemma": "brandish",
+      "pos": "verb",
+      "definition": "to wave something about as a threat or to show off",
+      "synonyms": [
+        "wave",
+        "flourish",
+        "wield"
+      ],
+      "de": "schwingen, ins Feld führen"
+    },
+    "insinuate": {
+      "lemma": "insinuate",
+      "pos": "verb",
+      "definition": "to suggest something unpleasant without saying it directly",
+      "synonyms": [
+        "imply",
+        "hint",
+        "suggest"
+      ],
+      "de": "andeuten, unterstellen, insinuieren"
+    },
+    "scientific": {
+      "lemma": "scientific",
+      "pos": "adjective",
+      "definition": "having to do with the careful, tested study of nature",
+      "synonyms": [
+        "scholarly",
+        "research-based",
+        "of science"
+      ],
+      "de": "wissenschaftlich"
+    },
+    "consensus": {
+      "lemma": "consensus",
+      "pos": "noun",
+      "definition": "an opinion that nearly everyone in a group shares",
+      "synonyms": [
+        "agreement",
+        "shared view",
+        "accord"
+      ],
+      "de": "der Konsens, die Übereinstimmung"
+    },
+    "arbitrary": {
+      "lemma": "arbitrary",
+      "pos": "adjective",
+      "definition": "chosen without any good reason",
+      "synonyms": [
+        "random",
+        "unjustified",
+        "groundless"
+      ],
+      "de": "willkürlich, beliebig"
+    },
+    "trade": {
+      "lemma": "trade",
+      "pos": "verb",
+      "definition": "to make unfair use of something; \"trade on\" means to exploit",
+      "synonyms": [
+        "exploit",
+        "take advantage of",
+        "capitalize on"
+      ],
+      "de": "ausnutzen; trade on: Kapital schlagen aus"
+    },
+    "equivocation": {
+      "lemma": "equivocation",
+      "pos": "noun",
+      "definition": "the misleading use of one word in two different senses",
+      "synonyms": [
+        "ambiguity",
+        "double meaning",
+        "wordplay"
+      ],
+      "de": "die Äquivokation, die Doppeldeutigkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "according to the rules of correct reasoning",
+      "synonyms": [
+        "rationally",
+        "by reasoning",
+        "in theory"
+      ],
+      "de": "logisch"
+    },
+    "permissible": {
+      "lemma": "permissible",
+      "pos": "adjective",
+      "definition": "allowed; not ruled out by the rules",
+      "synonyms": [
+        "allowed",
+        "acceptable",
+        "permitted"
+      ],
+      "de": "zulässig, erlaubt"
+    },
+    "rationally": {
+      "lemma": "rationally",
+      "pos": "adverb",
+      "definition": "in a way that is based on good reasons",
+      "synonyms": [
+        "reasonably",
+        "sensibly",
+        "logically"
+      ],
+      "de": "rational, vernünftigerweise"
+    },
+    "defensible": {
+      "lemma": "defensible",
+      "pos": "adjective",
+      "definition": "able to be supported with good reasons",
+      "synonyms": [
+        "justifiable",
+        "supportable",
+        "reasonable"
+      ],
+      "de": "vertretbar, haltbar"
+    },
+    "modest": {
+      "lemma": "modest",
+      "pos": "adjective",
+      "definition": "limited; not claiming too much",
+      "synonyms": [
+        "limited",
+        "moderate",
+        "restrained"
+      ],
+      "de": "bescheiden, gemäßigt"
+    },
+    "thesis": {
+      "lemma": "thesis",
+      "pos": "noun",
+      "definition": "a main idea that someone argues for",
+      "synonyms": [
+        "claim",
+        "argument",
+        "proposition"
+      ],
+      "de": "die These"
+    },
+    "survives": {
+      "lemma": "survive",
+      "pos": "verb",
+      "definition": "to continue to stand after an attack",
+      "synonyms": [
+        "endure",
+        "hold up",
+        "last"
+      ],
+      "de": "überleben, bestehen bleiben, standhalten"
+    },
+    "implication": {
+      "lemma": "implication",
+      "pos": "noun",
+      "definition": "something that follows from an idea without being stated",
+      "synonyms": [
+        "consequence",
+        "suggestion",
+        "upshot"
+      ],
+      "de": "die Implikation, die Folgerung"
+    },
+    "instructive": {
+      "lemma": "instructive",
+      "pos": "adjective",
+      "definition": "teaching you something useful or worth knowing",
+      "synonyms": [
+        "informative",
+        "enlightening",
+        "educational"
+      ],
+      "de": "lehrreich, aufschlussreich"
+    },
+    "corrosive": {
+      "lemma": "corrosive",
+      "pos": "adjective",
+      "definition": "slowly wearing something away or destroying it",
+      "synonyms": [
+        "destructive",
+        "damaging",
+        "undermining"
+      ],
+      "de": "zersetzend, zerstörerisch"
+    },
+    "leaves": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to let something stay in a certain state",
+      "synonyms": [
+        "keep",
+        "let stay",
+        "allow to remain"
+      ],
+      "de": "lassen, belassen"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not a lot",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "candidates": {
+      "lemma": "candidate",
+      "pos": "noun",
+      "definition": "one of the things that might be chosen",
+      "synonyms": [
+        "contender",
+        "option",
+        "possibility"
+      ],
+      "de": "der Kandidat, der Anwärter"
+    },
+    "standing": {
+      "lemma": "stand",
+      "pos": "verb",
+      "definition": "to stay in place and not be knocked down",
+      "synonyms": [
+        "remain",
+        "hold up",
+        "stay upright"
+      ],
+      "de": "stehen bleiben, bestehen bleiben"
+    },
+    "scientists": {
+      "lemma": "scientist",
+      "pos": "noun",
+      "definition": "a person whose job is studying the natural world",
+      "synonyms": [
+        "researcher",
+        "investigator",
+        "expert"
+      ],
+      "de": "der Wissenschaftler, die Wissenschaftlerin"
+    },
+    "adjudicate": {
+      "lemma": "adjudicate",
+      "pos": "verb",
+      "definition": "to judge between competing sides and decide",
+      "synonyms": [
+        "judge",
+        "decide",
+        "arbitrate"
+      ],
+      "de": "entscheiden, urteilen, schlichten"
+    },
+    "appeal": {
+      "lemma": "appeal",
+      "pos": "noun",
+      "definition": "the act of turning to something for support",
+      "synonyms": [
+        "recourse",
+        "reference",
+        "resort"
+      ],
+      "de": "die Berufung, der Rückgriff"
+    },
+    "virtues": {
+      "lemma": "virtue",
+      "pos": "noun",
+      "definition": "a good quality that makes something worth choosing",
+      "synonyms": [
+        "merit",
+        "strength",
+        "good quality"
+      ],
+      "de": "der Vorzug, die Tugend"
+    },
+    "observational": {
+      "lemma": "observational",
+      "pos": "adjective",
+      "definition": "based on what is seen or measured",
+      "synonyms": [
+        "empirical",
+        "observed",
+        "evidence-based"
+      ],
+      "de": "auf Beobachtung beruhend, Beobachtungs-"
+    },
+    "parsimony": {
+      "lemma": "parsimony",
+      "pos": "noun",
+      "definition": "the practice of explaining things with as little as possible",
+      "synonyms": [
+        "simplicity",
+        "economy",
+        "thrift"
+      ],
+      "de": "die Sparsamkeit, die Einfachheit"
+    },
+    "disfavors": {
+      "lemma": "disfavor",
+      "pos": "verb",
+      "definition": "to count against something or treat it as less good",
+      "synonyms": [
+        "count against",
+        "oppose",
+        "reject"
+      ],
+      "de": "ablehnen, benachteiligen"
+    },
+    "gratuitous": {
+      "lemma": "gratuitous",
+      "pos": "adjective",
+      "definition": "done without any need or good reason",
+      "synonyms": [
+        "unnecessary",
+        "needless",
+        "unjustified"
+      ],
+      "de": "unnötig, grundlos, überflüssig"
+    },
+    "multiplication": {
+      "lemma": "multiplication",
+      "pos": "noun",
+      "definition": "a large increase in the number of something",
+      "synonyms": [
+        "increase",
+        "proliferation",
+        "growth"
+      ],
+      "de": "die Vermehrung, die Vervielfachung"
+    },
+    "entities": {
+      "lemma": "entity",
+      "pos": "noun",
+      "definition": "a thing that has its own separate existence",
+      "synonyms": [
+        "thing",
+        "object",
+        "being"
+      ],
+      "de": "die Entität, das Ding, das Wesen"
+    },
+    "coherence": {
+      "lemma": "coherence",
+      "pos": "noun",
+      "definition": "the quality of fitting together well without conflict",
+      "synonyms": [
+        "consistency",
+        "agreement",
+        "harmony"
+      ],
+      "de": "die Kohärenz, die Stimmigkeit, der Einklang"
+    },
+    "established": {
+      "lemma": "established",
+      "pos": "adjective",
+      "definition": "accepted for a long time",
+      "synonyms": [
+        "accepted",
+        "recognized",
+        "settled"
+      ],
+      "de": "etabliert, anerkannt"
+    },
+    "doctrine": {
+      "lemma": "doctrine",
+      "pos": "noun",
+      "definition": "a set of beliefs that a group accepts and teaches",
+      "synonyms": [
+        "teaching",
+        "belief",
+        "principle"
+      ],
+      "de": "die Lehre, die Doktrin"
+    },
+    "fecundity": {
+      "lemma": "fecundity",
+      "pos": "noun",
+      "definition": "the power to produce many new ideas or results",
+      "synonyms": [
+        "fruitfulness",
+        "productivity",
+        "fertility"
+      ],
+      "de": "die Fruchtbarkeit, die Ergiebigkeit"
+    },
+    "suggesting": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to bring an idea into someone's mind",
+      "synonyms": [
+        "prompt",
+        "inspire",
+        "propose"
+      ],
+      "de": "anregen, nahelegen"
+    },
+    "novel": {
+      "lemma": "novel",
+      "pos": "adjective",
+      "definition": "new and different from what came before",
+      "synonyms": [
+        "new",
+        "fresh",
+        "original"
+      ],
+      "de": "neuartig, neu"
+    },
+    "inquiries": {
+      "lemma": "inquiry",
+      "pos": "noun",
+      "definition": "a careful search for knowledge or the truth",
+      "synonyms": [
+        "investigation",
+        "research",
+        "study"
+      ],
+      "de": "die Untersuchung, die Forschung"
+    },
+    "aversion": {
+      "lemma": "aversion",
+      "pos": "noun",
+      "definition": "a strong dislike of something",
+      "synonyms": [
+        "dislike",
+        "distaste",
+        "reluctance"
+      ],
+      "de": "die Abneigung, der Widerwille"
+    },
+    "ad": {
+      "lemma": "ad hoc",
+      "pos": "phrase",
+      "definition": "part of \"ad hoc\": made up for one special case only",
+      "synonyms": [
+        "improvised",
+        "makeshift",
+        "one-off"
+      ],
+      "de": "ad hoc, eigens für den Einzelfall"
+    },
+    "hoc": {
+      "lemma": "ad hoc",
+      "pos": "phrase",
+      "definition": "part of \"ad hoc\": made up for one special case only",
+      "synonyms": [
+        "improvised",
+        "makeshift",
+        "one-off"
+      ],
+      "de": "ad hoc, eigens für den Einzelfall"
+    },
+    "emendations": {
+      "lemma": "emendation",
+      "pos": "noun",
+      "definition": "a change made to correct or improve something",
+      "synonyms": [
+        "correction",
+        "revision",
+        "amendment"
+      ],
+      "de": "die Korrektur, die Berichtigung"
+    },
+    "contrived": {
+      "lemma": "contrive",
+      "pos": "verb",
+      "definition": "to make up something in a clever but artificial way",
+      "synonyms": [
+        "devise",
+        "invent",
+        "concoct"
+      ],
+      "de": "ersinnen, konstruieren"
+    },
+    "solely": {
+      "lemma": "solely",
+      "pos": "adverb",
+      "definition": "only; for no other reason",
+      "synonyms": [
+        "only",
+        "purely",
+        "exclusively"
+      ],
+      "de": "einzig, ausschließlich"
+    },
+    "forestall": {
+      "lemma": "forestall",
+      "pos": "verb",
+      "definition": "to stop something from happening by acting first",
+      "synonyms": [
+        "prevent",
+        "head off",
+        "avert"
+      ],
+      "de": "zuvorkommen, abwenden, verhindern"
+    },
+    "refutation": {
+      "lemma": "refutation",
+      "pos": "noun",
+      "definition": "proof that an idea or statement is wrong",
+      "synonyms": [
+        "disproof",
+        "rebuttal",
+        "falsification"
+      ],
+      "de": "die Widerlegung"
+    },
+    "criteria": {
+      "lemma": "criterion",
+      "pos": "noun",
+      "definition": "a standard used for judging or deciding",
+      "synonyms": [
+        "standard",
+        "measure",
+        "yardstick"
+      ],
+      "de": "das Kriterium, der Maßstab"
+    },
+    "capricious": {
+      "lemma": "capricious",
+      "pos": "adjective",
+      "definition": "changing suddenly for no good reason",
+      "synonyms": [
+        "arbitrary",
+        "whimsical",
+        "unpredictable"
+      ],
+      "de": "launenhaft, willkürlich"
+    },
+    "algorithmic": {
+      "lemma": "algorithmic",
+      "pos": "adjective",
+      "definition": "following a fixed set of steps, as a machine does",
+      "synonyms": [
+        "mechanical",
+        "rule-based",
+        "step-by-step"
+      ],
+      "de": "algorithmisch, mechanisch"
+    },
+    "ranked": {
+      "lemma": "rank",
+      "pos": "verb",
+      "definition": "to put things in order from best to worst",
+      "synonyms": [
+        "order",
+        "grade",
+        "rate"
+      ],
+      "de": "einstufen, in eine Rangfolge bringen"
+    },
+    "incontrovertible": {
+      "lemma": "incontrovertible",
+      "pos": "adjective",
+      "definition": "so clearly true that no one can argue with it",
+      "synonyms": [
+        "undeniable",
+        "indisputable",
+        "certain"
+      ],
+      "de": "unbestreitbar, unwiderlegbar"
+    },
+    "rule": {
+      "lemma": "rule",
+      "pos": "noun",
+      "definition": "a statement of what must or should be done",
+      "synonyms": [
+        "principle",
+        "law",
+        "guideline"
+      ],
+      "de": "die Regel"
+    },
+    "practitioners": {
+      "lemma": "practitioner",
+      "pos": "noun",
+      "definition": "a person who does skilled work in some field",
+      "synonyms": [
+        "professional",
+        "expert",
+        "specialist"
+      ],
+      "de": "der Praktiker, der Fachmann"
+    },
+    "equal": {
+      "lemma": "equal",
+      "pos": "adjective",
+      "definition": "the same in amount or level",
+      "synonyms": [
+        "the same",
+        "equivalent",
+        "matching"
+      ],
+      "de": "gleich, ebenbürtig"
+    },
+    "acumen": {
+      "lemma": "acumen",
+      "pos": "noun",
+      "definition": "the ability to judge well and quickly",
+      "synonyms": [
+        "sharpness",
+        "insight",
+        "shrewdness"
+      ],
+      "de": "der Scharfsinn, die Urteilskraft"
+    },
+    "weigh": {
+      "lemma": "weigh",
+      "pos": "verb",
+      "definition": "to consider how important something is",
+      "synonyms": [
+        "assess",
+        "evaluate",
+        "consider"
+      ],
+      "de": "gewichten, abwägen"
+    },
+    "differently": {
+      "lemma": "differently",
+      "pos": "adverb",
+      "definition": "in a way that is not the same",
+      "synonyms": [
+        "otherwise",
+        "in another way",
+        "variously"
+      ],
+      "de": "anders, unterschiedlich"
+    },
+    "protracted": {
+      "lemma": "protracted",
+      "pos": "adjective",
+      "definition": "lasting a long time, longer than expected",
+      "synonyms": [
+        "prolonged",
+        "lengthy",
+        "drawn-out"
+      ],
+      "de": "langwierig, sich hinziehend"
+    },
+    "controversy": {
+      "lemma": "controversy",
+      "pos": "noun",
+      "definition": "a long public disagreement about something",
+      "synonyms": [
+        "dispute",
+        "debate",
+        "disagreement"
+      ],
+      "de": "die Kontroverse, der Streit"
+    },
+    "endemic": {
+      "lemma": "endemic",
+      "pos": "adjective",
+      "definition": "regularly found in a certain place or activity",
+      "synonyms": [
+        "native",
+        "built-in",
+        "widespread"
+      ],
+      "de": "endemisch, fest verwurzelt, eigen"
+    },
+    "aberration": {
+      "lemma": "aberration",
+      "pos": "noun",
+      "definition": "something unusual that departs from what is normal",
+      "synonyms": [
+        "anomaly",
+        "deviation",
+        "exception"
+      ],
+      "de": "die Abweichung, die Verirrung"
+    },
+    "concede": {
+      "lemma": "concede",
+      "pos": "verb",
+      "definition": "to admit that something is true, often unwillingly",
+      "synonyms": [
+        "admit",
+        "grant",
+        "acknowledge"
+      ],
+      "de": "zugeben, einräumen"
+    },
+    "disparage": {
+      "lemma": "disparage",
+      "pos": "verb",
+      "definition": "to speak of something as having little worth",
+      "synonyms": [
+        "belittle",
+        "criticize",
+        "run down"
+      ],
+      "de": "herabsetzen, schlechtmachen"
+    },
+    "empirical": {
+      "lemma": "empirical",
+      "pos": "adjective",
+      "definition": "based on what can be seen and measured, not on ideas alone",
+      "synonyms": [
+        "observational",
+        "experimental",
+        "evidence-based"
+      ],
+      "de": "empirisch, erfahrungsbasiert"
+    },
+    "inquiry": {
+      "lemma": "inquiry",
+      "pos": "noun",
+      "definition": "a careful search for knowledge or the truth",
+      "synonyms": [
+        "investigation",
+        "research",
+        "study"
+      ],
+      "de": "die Untersuchung, die Forschung"
+    },
+    "describe": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "characterize",
+        "depict"
+      ],
+      "de": "beschreiben"
+    },
+    "accurately": {
+      "lemma": "accurately",
+      "pos": "adverb",
+      "definition": "in a correct and exact way",
+      "synonyms": [
+        "correctly",
+        "exactly",
+        "precisely"
+      ],
+      "de": "genau, zutreffend"
+    },
+    "judgment": {
+      "lemma": "judgment",
+      "pos": "noun",
+      "definition": "the ability to weigh things up and decide sensibly",
+      "synonyms": [
+        "discernment",
+        "good sense",
+        "wisdom"
+      ],
+      "de": "das Urteilsvermögen, die Urteilskraft"
+    },
+    "disciplined": {
+      "lemma": "discipline",
+      "pos": "verb",
+      "definition": "to keep something under firm control",
+      "synonyms": [
+        "control",
+        "restrain",
+        "regulate"
+      ],
+      "de": "disziplinieren, zügeln"
+    },
+    "irreducible": {
+      "lemma": "irreducible",
+      "pos": "adjective",
+      "definition": "not able to be made simpler or turned into something else",
+      "synonyms": [
+        "not reducible",
+        "basic",
+        "unsimplifiable"
+      ],
+      "de": "nicht zurückführbar, irreduzibel"
+    },
+    "indispensable": {
+      "lemma": "indispensable",
+      "pos": "adjective",
+      "definition": "so important that you cannot do without it",
+      "synonyms": [
+        "essential",
+        "necessary",
+        "vital"
+      ],
+      "de": "unverzichtbar, unentbehrlich"
+    },
+    "complement": {
+      "lemma": "complement",
+      "pos": "noun",
+      "definition": "something that goes with another thing to make it whole",
+      "synonyms": [
+        "counterpart",
+        "companion",
+        "completion"
+      ],
+      "de": "die Ergänzung, das Gegenstück"
+    }
+  }
+}

@@ -1,0 +1,658 @@
+{
+  "id": "q-finlay-mosquito",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "In 1881 the Cuban physician Carlos Finlay proposed that yellow fever is spread by mosquitoes, but his experiments were inconclusive, and few physicians accepted the idea. In 1898 the US public health physician Henry Rose Carter observed that after a first case appeared in a household, new cases followed only after roughly two weeks, a delay suggesting that the infection had to develop for a time outside the human body, perhaps inside an insect. ______ the US Army commission that arrived in Cuba in 1900 began not with mosquitoes but with a bacterium that an Italian researcher had blamed for the disease, turning to Finlay's hypothesis only after that lead proved false."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Accordingly,",
+    "B": "Moreover,",
+    "C": "In other words,",
+    "D": "Even so,"
+  },
+  "answer": "D",
+  "explanation": "Carter's observation pointed toward an insect carrier, which might lead one to expect the 1900 commission to start with mosquitoes. Instead it \"began not with mosquitoes but with a bacterium,\" turning to Finlay's idea only later. The last sentence goes against what Carter's finding suggested, so the concessive \"Even so\" fits.",
+  "why": {
+    "A": "The tempting trap on a quick read. \"Accordingly\" would mean the commission acted on Carter's observation, but the last sentence says it began with a bacterium, not mosquitoes.",
+    "B": "\"Moreover\" adds a further point supporting the insect idea, but the commission's bacterial lead cuts against it.",
+    "C": "\"In other words\" signals a restatement, but the last sentence reports a new event, not a rewording of Carter's finding."
+  },
+  "glossary": {
+    "cuban": {
+      "lemma": "Cuban",
+      "pos": "proper noun",
+      "definition": "from Cuba",
+      "synonyms": [
+        "of Cuba"
+      ],
+      "de": "kubanisch"
+    },
+    "physician": {
+      "lemma": "physician",
+      "pos": "noun",
+      "definition": "a doctor of medicine",
+      "synonyms": [
+        "doctor",
+        "medical practitioner"
+      ],
+      "de": "der Arzt"
+    },
+    "carlos": {
+      "lemma": "Carlos",
+      "pos": "proper noun",
+      "definition": "first name of Carlos Finlay (1833–1915), Cuban physician",
+      "synonyms": [],
+      "de": "Vorname von Carlos Finlay, kubanischer Arzt"
+    },
+    "finlay": {
+      "lemma": "Finlay",
+      "pos": "proper noun",
+      "definition": "Carlos Finlay (1833–1915), Cuban physician who first proposed that mosquitoes spread yellow fever",
+      "synonyms": [],
+      "de": "Carlos Finlay, kubanischer Arzt"
+    },
+    "proposed": {
+      "lemma": "propose",
+      "pos": "verb",
+      "definition": "to put forward an idea for consideration",
+      "synonyms": [
+        "suggested",
+        "put forward",
+        "advanced"
+      ],
+      "de": "schlug vor"
+    },
+    "yellow": {
+      "lemma": "yellow",
+      "pos": "adjective",
+      "definition": "of the color yellow; part of the disease name \"yellow fever\"",
+      "synonyms": [
+        "golden",
+        "amber"
+      ],
+      "de": "gelb"
+    },
+    "fever": {
+      "lemma": "fever",
+      "pos": "noun",
+      "definition": "a disease marked by high body temperature; here, yellow fever, a deadly tropical viral disease",
+      "synonyms": [
+        "illness",
+        "disease",
+        "ailment"
+      ],
+      "de": "das Fieber"
+    },
+    "spread": {
+      "lemma": "spread",
+      "pos": "verb",
+      "definition": "to pass a disease from one living thing to another",
+      "synonyms": [
+        "transmitted",
+        "carried",
+        "passed on"
+      ],
+      "de": "verbreitet, übertragen"
+    },
+    "mosquitoes": {
+      "lemma": "mosquito",
+      "pos": "noun",
+      "definition": "small flying insects that bite and suck blood",
+      "synonyms": [
+        "gnats",
+        "biting insects"
+      ],
+      "de": "die Stechmücke, der Moskito"
+    },
+    "experiments": {
+      "lemma": "experiment",
+      "pos": "noun",
+      "definition": "tests done to find out whether an idea is true",
+      "synonyms": [
+        "trials",
+        "tests",
+        "investigations"
+      ],
+      "de": "das Experiment"
+    },
+    "inconclusive": {
+      "lemma": "inconclusive",
+      "pos": "adjective",
+      "definition": "not leading to a firm result",
+      "synonyms": [
+        "indecisive",
+        "unresolved",
+        "ambiguous"
+      ],
+      "de": "nicht schlüssig, ergebnislos"
+    },
+    "physicians": {
+      "lemma": "physician",
+      "pos": "noun",
+      "definition": "doctors of medicine",
+      "synonyms": [
+        "doctors",
+        "medical practitioners"
+      ],
+      "de": "die Ärzte"
+    },
+    "accepted": {
+      "lemma": "accept",
+      "pos": "verb",
+      "definition": "to agree that something is true",
+      "synonyms": [
+        "believed",
+        "embraced",
+        "endorsed"
+      ],
+      "de": "akzeptierten"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a theory or proposal",
+      "synonyms": [
+        "theory",
+        "notion",
+        "hypothesis"
+      ],
+      "de": "die Idee"
+    },
+    "public": {
+      "lemma": "public",
+      "pos": "adjective",
+      "definition": "concerning the people as a whole",
+      "synonyms": [
+        "community",
+        "civic",
+        "population"
+      ],
+      "de": "öffentlich"
+    },
+    "health": {
+      "lemma": "health",
+      "pos": "noun",
+      "definition": "the state of being free from disease; \"public health\" is the protection of a population's health",
+      "synonyms": [
+        "well-being",
+        "hygiene",
+        "welfare"
+      ],
+      "de": "die Gesundheit"
+    },
+    "henry": {
+      "lemma": "Henry",
+      "pos": "proper noun",
+      "definition": "first name of Henry Rose Carter (1852–1925), US public health physician",
+      "synonyms": [],
+      "de": "Vorname von Henry Rose Carter"
+    },
+    "rose": {
+      "lemma": "Rose",
+      "pos": "proper noun",
+      "definition": "middle name of Henry Rose Carter",
+      "synonyms": [],
+      "de": "Zweitname von Henry Rose Carter"
+    },
+    "carter": {
+      "lemma": "Carter",
+      "pos": "proper noun",
+      "definition": "Henry Rose Carter (1852–1925), US physician who observed the delay before yellow fever spreads",
+      "synonyms": [],
+      "de": "Henry Rose Carter, US-amerikanischer Arzt"
+    },
+    "observed": {
+      "lemma": "observe",
+      "pos": "verb",
+      "definition": "to notice by watching carefully",
+      "synonyms": [
+        "noticed",
+        "noted",
+        "saw"
+      ],
+      "de": "beobachtete"
+    },
+    "case": {
+      "lemma": "case",
+      "pos": "noun",
+      "definition": "an instance of a disease in one person",
+      "synonyms": [
+        "instance",
+        "patient",
+        "occurrence"
+      ],
+      "de": "der Krankheitsfall"
+    },
+    "appeared": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to come into view; to occur",
+      "synonyms": [
+        "occurred",
+        "arose",
+        "emerged"
+      ],
+      "de": "auftrat"
+    },
+    "household": {
+      "lemma": "household",
+      "pos": "noun",
+      "definition": "the people living together in one home",
+      "synonyms": [
+        "home",
+        "family",
+        "dwelling"
+      ],
+      "de": "der Haushalt"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "additional; not existing before",
+      "synonyms": [
+        "further",
+        "fresh",
+        "additional"
+      ],
+      "de": "neu"
+    },
+    "cases": {
+      "lemma": "case",
+      "pos": "noun",
+      "definition": "instances of a disease in people",
+      "synonyms": [
+        "instances",
+        "patients",
+        "occurrences"
+      ],
+      "de": "die Krankheitsfälle"
+    },
+    "followed": {
+      "lemma": "follow",
+      "pos": "verb",
+      "definition": "to come after",
+      "synonyms": [
+        "came after",
+        "ensued",
+        "succeeded"
+      ],
+      "de": "folgten"
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "adverb",
+      "definition": "approximately",
+      "synonyms": [
+        "approximately",
+        "about",
+        "around"
+      ],
+      "de": "ungefähr"
+    },
+    "weeks": {
+      "lemma": "week",
+      "pos": "noun",
+      "definition": "periods of seven days",
+      "synonyms": [
+        "sennights"
+      ],
+      "de": "die Wochen"
+    },
+    "delay": {
+      "lemma": "delay",
+      "pos": "noun",
+      "definition": "a period of waiting",
+      "synonyms": [
+        "wait",
+        "interval",
+        "lag"
+      ],
+      "de": "die Verzögerung, die Wartezeit"
+    },
+    "suggesting": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to indicate without proving",
+      "synonyms": [
+        "indicating",
+        "implying",
+        "pointing to"
+      ],
+      "de": "nahelegend"
+    },
+    "infection": {
+      "lemma": "infection",
+      "pos": "noun",
+      "definition": "a disease-causing agent growing in a living thing",
+      "synonyms": [
+        "disease",
+        "contagion",
+        "virus"
+      ],
+      "de": "die Infektion"
+    },
+    "develop": {
+      "lemma": "develop",
+      "pos": "verb",
+      "definition": "to grow and mature",
+      "synonyms": [
+        "grow",
+        "mature",
+        "incubate"
+      ],
+      "de": "sich entwickeln"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "a period (in \"for a time\": for a while)",
+      "synonyms": [
+        "while",
+        "period",
+        "spell"
+      ],
+      "de": "die Zeit"
+    },
+    "outside": {
+      "lemma": "outside",
+      "pos": "preposition",
+      "definition": "beyond the limits of",
+      "synonyms": [
+        "beyond",
+        "out of",
+        "external to"
+      ],
+      "de": "außerhalb"
+    },
+    "human": {
+      "lemma": "human",
+      "pos": "adjective",
+      "definition": "of people",
+      "synonyms": [
+        "people's",
+        "mortal"
+      ],
+      "de": "menschlich"
+    },
+    "body": {
+      "lemma": "body",
+      "pos": "noun",
+      "definition": "the physical structure of a person",
+      "synonyms": [
+        "frame",
+        "physique",
+        "organism"
+      ],
+      "de": "der Körper"
+    },
+    "inside": {
+      "lemma": "inside",
+      "pos": "preposition",
+      "definition": "in the interior of",
+      "synonyms": [
+        "within",
+        "in"
+      ],
+      "de": "in, innerhalb"
+    },
+    "insect": {
+      "lemma": "insect",
+      "pos": "noun",
+      "definition": "a small animal with six legs",
+      "synonyms": [
+        "bug",
+        "creature"
+      ],
+      "de": "das Insekt"
+    },
+    "army": {
+      "lemma": "army",
+      "pos": "noun",
+      "definition": "the military land force of a nation",
+      "synonyms": [
+        "military",
+        "armed forces"
+      ],
+      "de": "die Armee"
+    },
+    "commission": {
+      "lemma": "commission",
+      "pos": "noun",
+      "definition": "a group appointed to investigate something",
+      "synonyms": [
+        "committee",
+        "board",
+        "panel"
+      ],
+      "de": "die Kommission"
+    },
+    "arrived": {
+      "lemma": "arrive",
+      "pos": "verb",
+      "definition": "to reach a place",
+      "synonyms": [
+        "came",
+        "landed",
+        "got there"
+      ],
+      "de": "kam an"
+    },
+    "cuba": {
+      "lemma": "Cuba",
+      "pos": "proper noun",
+      "definition": "a large island in the Caribbean, then under US military occupation",
+      "synonyms": [],
+      "de": "Kuba"
+    },
+    "began": {
+      "lemma": "begin",
+      "pos": "verb",
+      "definition": "to start",
+      "synonyms": [
+        "started",
+        "commenced",
+        "opened"
+      ],
+      "de": "begann"
+    },
+    "bacterium": {
+      "lemma": "bacterium",
+      "pos": "noun",
+      "definition": "a tiny single-celled organism, some kinds of which cause disease",
+      "synonyms": [
+        "microbe",
+        "germ",
+        "microorganism"
+      ],
+      "de": "das Bakterium"
+    },
+    "italian": {
+      "lemma": "Italian",
+      "pos": "proper noun",
+      "definition": "from Italy",
+      "synonyms": [
+        "of Italy"
+      ],
+      "de": "italienisch"
+    },
+    "researcher": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who carries out scientific study",
+      "synonyms": [
+        "scientist",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Forscher"
+    },
+    "blamed": {
+      "lemma": "blame",
+      "pos": "verb",
+      "definition": "to hold responsible for something bad",
+      "synonyms": [
+        "held responsible",
+        "faulted",
+        "accused"
+      ],
+      "de": "verantwortlich gemacht"
+    },
+    "disease": {
+      "lemma": "disease",
+      "pos": "noun",
+      "definition": "an illness",
+      "synonyms": [
+        "illness",
+        "sickness",
+        "malady"
+      ],
+      "de": "die Krankheit"
+    },
+    "turning": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "to direct one's attention to something new",
+      "synonyms": [
+        "moving on",
+        "switching",
+        "shifting"
+      ],
+      "de": "sich zuwenden"
+    },
+    "hypothesis": {
+      "lemma": "hypothesis",
+      "pos": "noun",
+      "definition": "an explanation proposed to be tested",
+      "synonyms": [
+        "theory",
+        "proposition",
+        "conjecture"
+      ],
+      "de": "die Hypothese"
+    },
+    "lead": {
+      "lemma": "lead",
+      "pos": "noun",
+      "definition": "a clue or line of inquiry",
+      "synonyms": [
+        "clue",
+        "line of inquiry",
+        "trail"
+      ],
+      "de": "die Spur"
+    },
+    "proved": {
+      "lemma": "prove",
+      "pos": "verb",
+      "definition": "to turn out to be",
+      "synonyms": [
+        "turned out",
+        "was shown",
+        "emerged as"
+      ],
+      "de": "erwies sich"
+    },
+    "false": {
+      "lemma": "false",
+      "pos": "adjective",
+      "definition": "not correct",
+      "synonyms": [
+        "wrong",
+        "mistaken",
+        "untrue"
+      ],
+      "de": "falsch"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers offered",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Wahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so the text is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigt"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a written passage",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "following clearly and sensibly from what comes before",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase linking one idea to the next",
+      "synonyms": [
+        "link",
+        "connective",
+        "bridge"
+      ],
+      "de": "der Übergang, die Überleitung"
+    },
+    "accordingly": {
+      "lemma": "accordingly",
+      "pos": "adverb",
+      "definition": "as a result; in a way that fits what came before",
+      "synonyms": [
+        "consequently",
+        "therefore",
+        "so"
+      ],
+      "de": "dementsprechend"
+    },
+    "moreover": {
+      "lemma": "moreover",
+      "pos": "adverb",
+      "definition": "in addition",
+      "synonyms": [
+        "furthermore",
+        "besides",
+        "also"
+      ],
+      "de": "außerdem"
+    },
+    "words": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "units of language (in \"in other words\": put differently)",
+      "synonyms": [
+        "terms",
+        "expressions"
+      ],
+      "de": "die Worte"
+    }
+  }
+}

@@ -1,0 +1,482 @@
+{
+  "id": "q-guild-edicts",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "Although the merchant guilds of Osaka during the Edo period (1603–1868) were formally bound by the shogunate's price edicts, historian Jun Takeda argues that the guilds rarely defied those edicts outright. Instead, they ______ them: guild ledgers list sale prices that conform to every edict, alongside credit terms that obliged buyers to pay considerably more than those prices."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "repudiated",
+    "B": "circumvented",
+    "C": "ratified",
+    "D": "promulgated"
+  },
+  "answer": "B",
+  "explanation": "The ledgers show prices that obey every edict, while the credit terms made buyers pay more anyway. The guilds got around the rules without breaking them. \"Circumvented\" means avoided a restriction without openly violating it. \"Rarely defied those edicts outright\" rules out open rejection.",
+  "why": {
+    "A": "\"Repudiated\" means openly rejected. That is the outright defiance the text says the guilds avoided.",
+    "C": "\"Ratified\" means formally approved. The guilds undermined the edicts, they did not endorse them.",
+    "D": "\"Promulgated\" means officially announced. That is what the shogunate did with the edicts, not what the guilds did."
+  },
+  "glossary": {
+    "merchant": {
+      "lemma": "merchant",
+      "pos": "noun",
+      "definition": "a person who buys and sells goods as a business",
+      "synonyms": [
+        "trader",
+        "dealer",
+        "businessman"
+      ],
+      "de": "der Kaufmann, der Händler"
+    },
+    "guilds": {
+      "lemma": "guild",
+      "pos": "noun",
+      "definition": "an organized association of merchants or craftsmen in the same trade",
+      "synonyms": [
+        "association",
+        "union",
+        "society"
+      ],
+      "de": "die Gilde, die Zunft"
+    },
+    "guild": {
+      "lemma": "guild",
+      "pos": "noun",
+      "definition": "an organized association of merchants or craftsmen in the same trade",
+      "synonyms": [
+        "association",
+        "union",
+        "society"
+      ],
+      "de": "die Gilde, die Zunft"
+    },
+    "osaka": {
+      "lemma": "Osaka",
+      "pos": "proper noun",
+      "definition": "a large commercial city in Japan",
+      "synonyms": [],
+      "de": "japanische Handelsstadt"
+    },
+    "edo": {
+      "lemma": "Edo",
+      "pos": "proper noun",
+      "definition": "the old name of Tokyo; the Edo period (1603–1868) was the time of rule by the Tokugawa shoguns",
+      "synonyms": [],
+      "de": "alter Name Tokios; Edo-Zeit (1603–1868) in Japan"
+    },
+    "period": {
+      "lemma": "period",
+      "pos": "noun",
+      "definition": "a particular length of time in history",
+      "synonyms": [
+        "era",
+        "age",
+        "epoch"
+      ],
+      "de": "die Periode, die Epoche, die Zeit"
+    },
+    "formally": {
+      "lemma": "formally",
+      "pos": "adverb",
+      "definition": "officially, according to the rules",
+      "synonyms": [
+        "officially",
+        "legally",
+        "technically"
+      ],
+      "de": "formell, offiziell"
+    },
+    "bound": {
+      "lemma": "bound",
+      "pos": "adjective",
+      "definition": "required by rule or law to do something",
+      "synonyms": [
+        "obliged",
+        "required",
+        "compelled"
+      ],
+      "de": "gebunden, verpflichtet"
+    },
+    "shogunate": {
+      "lemma": "shogunate",
+      "pos": "noun",
+      "definition": "the military government of Japan led by a shogun",
+      "synonyms": [
+        "military government",
+        "regime",
+        "administration"
+      ],
+      "de": "das Shogunat"
+    },
+    "price": {
+      "lemma": "price",
+      "pos": "noun",
+      "definition": "the amount of money for which something is sold",
+      "synonyms": [
+        "cost",
+        "charge",
+        "rate"
+      ],
+      "de": "der Preis"
+    },
+    "prices": {
+      "lemma": "price",
+      "pos": "noun",
+      "definition": "the amount of money for which something is sold",
+      "synonyms": [
+        "cost",
+        "charge",
+        "rate"
+      ],
+      "de": "der Preis"
+    },
+    "edicts": {
+      "lemma": "edict",
+      "pos": "noun",
+      "definition": "an official order given by a ruler or government",
+      "synonyms": [
+        "decree",
+        "order",
+        "command"
+      ],
+      "de": "das Edikt, der Erlass"
+    },
+    "edict": {
+      "lemma": "edict",
+      "pos": "noun",
+      "definition": "an official order given by a ruler or government",
+      "synonyms": [
+        "decree",
+        "order",
+        "command"
+      ],
+      "de": "das Edikt, der Erlass"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "jun": {
+      "lemma": "Jun",
+      "pos": "proper noun",
+      "definition": "first name of Jun Takeda, a historian mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Historikers"
+    },
+    "takeda": {
+      "lemma": "Takeda",
+      "pos": "proper noun",
+      "definition": "surname of Jun Takeda, a historian mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Historikers"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "rarely": {
+      "lemma": "rarely",
+      "pos": "adverb",
+      "definition": "not often",
+      "synonyms": [
+        "seldom",
+        "infrequently",
+        "hardly ever"
+      ],
+      "de": "selten"
+    },
+    "defied": {
+      "lemma": "defy",
+      "pos": "verb",
+      "definition": "to openly refuse to obey a rule or authority",
+      "synonyms": [
+        "disobey",
+        "resist",
+        "flout"
+      ],
+      "de": "sich widersetzen, missachten"
+    },
+    "outright": {
+      "lemma": "outright",
+      "pos": "adverb",
+      "definition": "openly and directly, not in a hidden way",
+      "synonyms": [
+        "openly",
+        "directly",
+        "completely"
+      ],
+      "de": "offen, unverhohlen"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative; in place of that",
+      "synonyms": [
+        "rather",
+        "alternatively",
+        "in its place"
+      ],
+      "de": "stattdessen"
+    },
+    "ledgers": {
+      "lemma": "ledger",
+      "pos": "noun",
+      "definition": "a book in which a business records money paid and received",
+      "synonyms": [
+        "account book",
+        "record",
+        "register"
+      ],
+      "de": "das Hauptbuch, das Geschäftsbuch"
+    },
+    "list": {
+      "lemma": "list",
+      "pos": "verb",
+      "definition": "to write down items one after another",
+      "synonyms": [
+        "record",
+        "itemize",
+        "enter"
+      ],
+      "de": "auflisten, verzeichnen"
+    },
+    "sale": {
+      "lemma": "sale",
+      "pos": "noun",
+      "definition": "the act of selling something",
+      "synonyms": [
+        "selling",
+        "deal",
+        "transaction"
+      ],
+      "de": "der Verkauf"
+    },
+    "conform": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow or agree with a rule or standard",
+      "synonyms": [
+        "comply",
+        "obey",
+        "match"
+      ],
+      "de": "entsprechen, sich anpassen"
+    },
+    "alongside": {
+      "lemma": "alongside",
+      "pos": "preposition",
+      "definition": "together with; next to",
+      "synonyms": [
+        "together with",
+        "beside",
+        "along with"
+      ],
+      "de": "neben, zusammen mit"
+    },
+    "credit": {
+      "lemma": "credit",
+      "pos": "noun",
+      "definition": "an arrangement that lets a buyer receive goods now and pay later",
+      "synonyms": [
+        "loan",
+        "deferred payment",
+        "financing"
+      ],
+      "de": "der Kredit"
+    },
+    "terms": {
+      "lemma": "term",
+      "pos": "noun",
+      "definition": "the conditions of an agreement or deal",
+      "synonyms": [
+        "conditions",
+        "provisions",
+        "stipulations"
+      ],
+      "de": "die Bedingungen, die Konditionen"
+    },
+    "obliged": {
+      "lemma": "oblige",
+      "pos": "verb",
+      "definition": "to force someone to do something by rule or agreement",
+      "synonyms": [
+        "require",
+        "compel",
+        "force"
+      ],
+      "de": "verpflichten, zwingen"
+    },
+    "buyers": {
+      "lemma": "buyer",
+      "pos": "noun",
+      "definition": "a person who buys something",
+      "synonyms": [
+        "purchaser",
+        "customer",
+        "client"
+      ],
+      "de": "der Käufer"
+    },
+    "pay": {
+      "lemma": "pay",
+      "pos": "verb",
+      "definition": "to give money for goods or services",
+      "synonyms": [
+        "spend",
+        "hand over",
+        "remit"
+      ],
+      "de": "bezahlen, zahlen"
+    },
+    "considerably": {
+      "lemma": "considerably",
+      "pos": "adverb",
+      "definition": "by a large amount",
+      "synonyms": [
+        "significantly",
+        "substantially",
+        "much"
+      ],
+      "de": "erheblich, beträchtlich"
+    },
+    "repudiated": {
+      "lemma": "repudiate",
+      "pos": "verb",
+      "definition": "to refuse to accept or to reject openly",
+      "synonyms": [
+        "reject",
+        "renounce",
+        "disown"
+      ],
+      "de": "zurückweisen, ablehnen"
+    },
+    "circumvented": {
+      "lemma": "circumvent",
+      "pos": "verb",
+      "definition": "to find a clever way around a rule without openly breaking it",
+      "synonyms": [
+        "evade",
+        "get around",
+        "bypass"
+      ],
+      "de": "umgehen"
+    },
+    "ratified": {
+      "lemma": "ratify",
+      "pos": "verb",
+      "definition": "to officially approve or confirm an agreement or law",
+      "synonyms": [
+        "approve",
+        "confirm",
+        "endorse"
+      ],
+      "de": "ratifizieren, bestätigen"
+    },
+    "promulgated": {
+      "lemma": "promulgate",
+      "pos": "verb",
+      "definition": "to officially announce or put a law into effect",
+      "synonyms": [
+        "proclaim",
+        "issue",
+        "decree"
+      ],
+      "de": "verkünden, erlassen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate in meaning",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "präzise, genau"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language that has a meaning",
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words that express one idea",
+      "synonyms": [
+        "expression",
+        "wording",
+        "term"
+      ],
+      "de": "die Wendung, der Ausdruck"
+    }
+  }
+}

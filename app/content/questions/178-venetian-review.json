@@ -1,0 +1,509 @@
+{
+  "id": "q-venetian-review",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Printers in sixteenth-century Venice did not need a license to publish most books, and historians once assumed that this freedom made censorship in the city largely ineffective. Recent archival work suggests that Venetian printers were far from unconstrained. ______ historian Paolo Venturini's study of Inquisition records found that between 1550 and 1600, printers in Venice submitted more manuscripts for voluntary review before publication than printers in Rome, where such review was required by law."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "In fact,",
+    "B": "In other words,",
+    "C": "However,",
+    "D": "Accordingly,"
+  },
+  "answer": "A",
+  "explanation": "The sentence before the blank makes a cautious claim: Venetian printers \"were far from unconstrained.\" Venturini's finding goes further and is surprising: printers who were not required to submit to review did so more often than printers who were. \"In fact\" introduces a point that confirms the previous claim and strengthens it.",
+  "why": {
+    "B": "\"In other words\" introduces a restatement. Venturini's comparison with Rome is new and more specific information, not a rephrasing of \"far from unconstrained.\"",
+    "C": "The strongest trap. The text does contain a contrast (with historians' old assumption, and between Venice and Rome), but the sentence before the blank already turned against the assumption. Venturini's finding agrees with that sentence, so \"However\" points the wrong way.",
+    "D": "\"Accordingly\" signals a result or an action that follows from what came before. Venturini's finding is evidence for the claim that printers were constrained, not a result of it."
+  },
+  "glossary": {
+    "printers": {
+      "lemma": "printer",
+      "pos": "noun",
+      "definition": "a person whose business is printing books and papers",
+      "synonyms": [
+        "typographer",
+        "publisher"
+      ],
+      "de": "der Drucker, der Buchdrucker"
+    },
+    "venice": {
+      "lemma": "Venice",
+      "pos": "proper noun",
+      "definition": "a city in northeastern Italy, in the Middle Ages a powerful independent trading republic",
+      "synonyms": [],
+      "de": "Venedig (Stadt in Italien, mittelalterliche Handelsrepublik)"
+    },
+    "need": {
+      "lemma": "need",
+      "pos": "verb",
+      "definition": "to have to have something",
+      "synonyms": [
+        "require",
+        "must have",
+        "want"
+      ],
+      "de": "brauchen"
+    },
+    "publish": {
+      "lemma": "publish",
+      "pos": "verb",
+      "definition": "to print and sell a book so the public can read it",
+      "synonyms": [
+        "issue",
+        "print",
+        "release"
+      ],
+      "de": "veröffentlichen"
+    },
+    "books": {
+      "lemma": "book",
+      "pos": "noun",
+      "definition": "a written work printed on pages bound together",
+      "synonyms": [
+        "volume",
+        "publication",
+        "title"
+      ],
+      "de": "das Buch"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "assumed": {
+      "lemma": "assume",
+      "pos": "verb",
+      "definition": "to believe something is true without proof",
+      "synonyms": [
+        "suppose",
+        "presume",
+        "take for granted"
+      ],
+      "de": "annehmen, voraussetzen"
+    },
+    "freedom": {
+      "lemma": "freedom",
+      "pos": "noun",
+      "definition": "the power to act, speak or choose without being controlled by others",
+      "synonyms": [
+        "liberty",
+        "right",
+        "independence"
+      ],
+      "de": "die Freiheit"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause something to be a certain way",
+      "synonyms": [
+        "render",
+        "cause to be",
+        "cause"
+      ],
+      "de": "machen (zu)"
+    },
+    "city": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large and important town",
+      "synonyms": [
+        "metropolis",
+        "town",
+        "urban center"
+      ],
+      "de": "die Stadt"
+    },
+    "largely": {
+      "lemma": "largely",
+      "pos": "adverb",
+      "definition": "mostly; to a great extent",
+      "synonyms": [
+        "mostly",
+        "mainly",
+        "for the most part"
+      ],
+      "de": "weitgehend, größtenteils"
+    },
+    "recent": {
+      "lemma": "recent",
+      "pos": "adjective",
+      "definition": "happening a short time ago",
+      "synonyms": [
+        "new",
+        "latest",
+        "current"
+      ],
+      "de": "neu, jüngst"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "research or study done on a subject",
+      "synonyms": [
+        "research",
+        "study",
+        "investigation"
+      ],
+      "de": "die Arbeit, die Forschung"
+    },
+    "suggests": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to indicate that something is probably true",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "a great deal"
+      ],
+      "de": "weit, viel"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "paolo": {
+      "lemma": "Paolo",
+      "pos": "proper noun",
+      "definition": "first name of Paolo Venturini, the historian in the text",
+      "synonyms": [],
+      "de": "Paolo"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a detailed piece of research on a subject",
+      "synonyms": [
+        "research",
+        "investigation",
+        "analysis"
+      ],
+      "de": "die Studie, die Untersuchung"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "an official written document that keeps information",
+      "synonyms": [
+        "document",
+        "file",
+        "register"
+      ],
+      "de": "die Akte, das Protokoll"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "manuscripts": {
+      "lemma": "manuscript",
+      "pos": "noun",
+      "definition": "a text written by hand",
+      "synonyms": [
+        "handwritten copy",
+        "draft",
+        "document"
+      ],
+      "de": "das Manuskript, die Handschrift"
+    },
+    "review": {
+      "lemma": "review",
+      "pos": "noun",
+      "definition": "an official examination of something before it is approved",
+      "synonyms": [
+        "inspection",
+        "examination",
+        "scrutiny"
+      ],
+      "de": "die Prüfung"
+    },
+    "publication": {
+      "lemma": "publication",
+      "pos": "noun",
+      "definition": "the act of printing and distributing a text",
+      "synonyms": [
+        "printing",
+        "release",
+        "issuing"
+      ],
+      "de": "die Veröffentlichung"
+    },
+    "required": {
+      "lemma": "require",
+      "pos": "verb",
+      "definition": "to make something necessary by a rule",
+      "synonyms": [
+        "demand",
+        "mandate",
+        "compel"
+      ],
+      "de": "vorschreiben"
+    },
+    "law": {
+      "lemma": "law",
+      "pos": "noun",
+      "definition": "a rule made by a government that everyone must follow",
+      "synonyms": [
+        "statute",
+        "regulation",
+        "rule"
+      ],
+      "de": "das Gesetz"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "fact": {
+      "lemma": "fact",
+      "pos": "noun",
+      "definition": "something that is true; \"in fact\" means actually",
+      "synonyms": [
+        "truth",
+        "reality",
+        "actuality"
+      ],
+      "de": "die Tatsache; tatsächlich (in fact)"
+    },
+    "words": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a unit of language (in \"In other words\": said differently, to restate)",
+      "synonyms": [
+        "terms",
+        "expressions"
+      ],
+      "de": "das Wort (\"mit anderen Worten\")"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "but; used to introduce a point that contrasts with what came before",
+      "synonyms": [
+        "but",
+        "yet",
+        "nonetheless"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "accordingly": {
+      "lemma": "accordingly",
+      "pos": "adverb",
+      "definition": "as a result; in a way that fits what came before",
+      "synonyms": [
+        "consequently",
+        "therefore",
+        "so"
+      ],
+      "de": "dementsprechend"
+    },
+    "sixteenth-century": {
+      "lemma": "sixteenth-century",
+      "pos": "adjective",
+      "definition": "from the sixteenth century (the 1500s)",
+      "synonyms": [
+        "1500s",
+        "Renaissance-era",
+        "early modern"
+      ],
+      "de": "des 16. Jahrhunderts"
+    },
+    "license": {
+      "lemma": "license",
+      "pos": "noun",
+      "definition": "official permission from a government to do something",
+      "synonyms": [
+        "permit",
+        "authorization",
+        "warrant"
+      ],
+      "de": "die Lizenz, die Genehmigung"
+    },
+    "censorship": {
+      "lemma": "censorship",
+      "pos": "noun",
+      "definition": "the control of what may be printed or said by an authority",
+      "synonyms": [
+        "suppression",
+        "restriction",
+        "control of publication"
+      ],
+      "de": "die Zensur"
+    },
+    "ineffective": {
+      "lemma": "ineffective",
+      "pos": "adjective",
+      "definition": "not producing the intended result",
+      "synonyms": [
+        "useless",
+        "futile",
+        "weak"
+      ],
+      "de": "unwirksam"
+    },
+    "archival": {
+      "lemma": "archival",
+      "pos": "adjective",
+      "definition": "relating to archives, collections of old documents",
+      "synonyms": [
+        "documentary",
+        "record-based",
+        "historical"
+      ],
+      "de": "Archiv-"
+    },
+    "venetian": {
+      "lemma": "Venetian",
+      "pos": "adjective",
+      "definition": "from or relating to Venice",
+      "synonyms": [
+        "of Venice",
+        "Venice-based"
+      ],
+      "de": "venezianisch"
+    },
+    "unconstrained": {
+      "lemma": "unconstrained",
+      "pos": "adjective",
+      "definition": "free from limits or control",
+      "synonyms": [
+        "unrestricted",
+        "free",
+        "unchecked"
+      ],
+      "de": "uneingeschränkt"
+    },
+    "venturini": {
+      "lemma": "Venturini",
+      "pos": "proper noun",
+      "definition": "family name of Paolo Venturini, the historian in the text",
+      "synonyms": [],
+      "de": "Venturini"
+    },
+    "inquisition": {
+      "lemma": "Inquisition",
+      "pos": "proper noun",
+      "definition": "the Catholic Church's court for judging heresy, which also controlled books",
+      "synonyms": [],
+      "de": "die Inquisition"
+    },
+    "submitted": {
+      "lemma": "submit",
+      "pos": "verb",
+      "definition": "to give something to an authority so it can be judged or approved",
+      "synonyms": [
+        "hand in",
+        "present",
+        "offer"
+      ],
+      "de": "einreichen, vorlegen"
+    },
+    "voluntary": {
+      "lemma": "voluntary",
+      "pos": "adjective",
+      "definition": "done by choice, not because one must",
+      "synonyms": [
+        "optional",
+        "unforced",
+        "willing"
+      ],
+      "de": "freiwillig"
+    },
+    "rome": {
+      "lemma": "Rome",
+      "pos": "proper noun",
+      "definition": "the capital of Italy and, in the sixteenth century, the seat of the pope",
+      "synonyms": [],
+      "de": "Rom"
+    }
+  }
+}

@@ -1,0 +1,781 @@
+{
+  "id": "q-varensky-censors",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "blocks": [
+    {
+      "text": "In the Russian Empire, a play had to be approved by government censors before it could be staged, and dramatists often revised their scripts in response to official demands. Ilya Varensky's 1868 drama The House by the Weir originally closed with the suicide of its heroine, but the version performed in Saint Petersburg ends instead with her reconciliation with her family. Theater historian Daniel Okafor argues that Varensky made the change to satisfy the censors rather than to please audiences."
+    }
+  ],
+  "question": "Which finding, if true, would most directly support Okafor's argument?",
+  "choices": {
+    "A": "Reviews of the Saint Petersburg production praised the reconciliation scene as the most moving moment in the play.",
+    "B": "Several other Russian plays of the same decade were revised by their authors to end with a reconciliation rather than a death.",
+    "C": "Varensky wrote to a friend that he disliked the new ending and considered it inferior to the one he had first written.",
+    "D": "A censor's report objecting to the suicide predates the first performance, whose approved script already ends in reconciliation."
+  },
+  "answer": "D",
+  "explanation": "Okafor must separate two possible causes: censors and audiences. In choice D the censor objects and the new ending is already in the approved script before any audience has seen the play. Audience reaction cannot have caused a change made before the first performance.",
+  "why": {
+    "A": "Audiences liked the new ending, which if anything fits the audience explanation. It does not show the censors caused the change.",
+    "B": "A broader pattern, but it does not say whether those revisions, or Varensky's, were driven by censors or by audiences.",
+    "C": "The strongest trap. It shows the change was made under some outside pressure, but that pressure could have come from audiences as easily as from censors."
+  },
+  "glossary": {
+    "russian": {
+      "lemma": "Russian",
+      "pos": "adjective",
+      "definition": "from or relating to Russia",
+      "synonyms": [
+        "of Russia",
+        "Muscovite",
+        "tsarist"
+      ],
+      "de": "russisch"
+    },
+    "empire": {
+      "lemma": "empire",
+      "pos": "noun",
+      "definition": "a group of countries or regions ruled by one ruler or government",
+      "synonyms": [
+        "realm",
+        "domain",
+        "kingdom"
+      ],
+      "de": "das Reich, das Kaiserreich"
+    },
+    "play": {
+      "lemma": "play",
+      "pos": "noun",
+      "definition": "a story written to be performed on a stage",
+      "synonyms": [
+        "drama",
+        "stage work",
+        "piece"
+      ],
+      "de": "das Theaterstück"
+    },
+    "approved": {
+      "lemma": "approve",
+      "pos": "verb",
+      "definition": "to officially accept or allow something",
+      "synonyms": [
+        "authorized",
+        "sanctioned",
+        "permitted"
+      ],
+      "de": "genehmigen"
+    },
+    "government": {
+      "lemma": "government",
+      "pos": "noun",
+      "definition": "the group of people who rule a country",
+      "synonyms": [
+        "state",
+        "administration",
+        "authorities"
+      ],
+      "de": "die Regierung"
+    },
+    "censors": {
+      "lemma": "censor",
+      "pos": "noun",
+      "definition": "an official who examines texts and removes or bans what is not allowed",
+      "synonyms": [
+        "examiner",
+        "inspector",
+        "official"
+      ],
+      "de": "der Zensor"
+    },
+    "staged": {
+      "lemma": "stage",
+      "pos": "verb",
+      "definition": "to present a play in a theater",
+      "synonyms": [
+        "performed",
+        "put on",
+        "produced"
+      ],
+      "de": "aufführen, inszenieren"
+    },
+    "dramatists": {
+      "lemma": "dramatist",
+      "pos": "noun",
+      "definition": "a person who writes plays",
+      "synonyms": [
+        "playwright",
+        "dramaturge",
+        "writer"
+      ],
+      "de": "der Dramatiker, die Dramatikerin"
+    },
+    "revised": {
+      "lemma": "revise",
+      "pos": "verb",
+      "definition": "to change a text to improve or correct it",
+      "synonyms": [
+        "reworked",
+        "edited",
+        "altered"
+      ],
+      "de": "überarbeiten"
+    },
+    "scripts": {
+      "lemma": "script",
+      "pos": "noun",
+      "definition": "the written text of a play",
+      "synonyms": [
+        "text",
+        "screenplay",
+        "book"
+      ],
+      "de": "das Textbuch, das Skript"
+    },
+    "response": {
+      "lemma": "response",
+      "pos": "noun",
+      "definition": "a reaction to something",
+      "synonyms": [
+        "reaction",
+        "answer",
+        "reply"
+      ],
+      "de": "die Reaktion, die Antwort"
+    },
+    "official": {
+      "lemma": "official",
+      "pos": "adjective",
+      "definition": "coming from a government or authority",
+      "synonyms": [
+        "governmental",
+        "formal",
+        "authorized"
+      ],
+      "de": "amtlich, offiziell"
+    },
+    "demands": {
+      "lemma": "demand",
+      "pos": "noun",
+      "definition": "a firm request that must be met",
+      "synonyms": [
+        "requirement",
+        "order",
+        "insistence"
+      ],
+      "de": "die Forderung"
+    },
+    "ilya": {
+      "lemma": "Ilya",
+      "pos": "proper noun",
+      "definition": "first name of Ilya Varensky, a playwright in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Dramatikers"
+    },
+    "varensky": {
+      "lemma": "Varensky",
+      "pos": "proper noun",
+      "definition": "surname of Ilya Varensky, a playwright in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Dramatikers"
+    },
+    "drama": {
+      "lemma": "drama",
+      "pos": "noun",
+      "definition": "a play for the theater",
+      "synonyms": [
+        "play",
+        "stage work",
+        "piece"
+      ],
+      "de": "das Drama, das Schauspiel"
+    },
+    "house": {
+      "lemma": "house",
+      "pos": "noun",
+      "definition": "a building where people live",
+      "synonyms": [
+        "home",
+        "dwelling",
+        "residence"
+      ],
+      "de": "das Haus"
+    },
+    "weir": {
+      "lemma": "weir",
+      "pos": "noun",
+      "definition": "a low wall built across a river to control the water",
+      "synonyms": [
+        "dam",
+        "barrage",
+        "sluice"
+      ],
+      "de": "das Wehr"
+    },
+    "originally": {
+      "lemma": "originally",
+      "pos": "adverb",
+      "definition": "at first; in the beginning",
+      "synonyms": [
+        "at first",
+        "initially",
+        "first"
+      ],
+      "de": "ursprünglich"
+    },
+    "closed": {
+      "lemma": "close",
+      "pos": "verb",
+      "definition": "to end",
+      "synonyms": [
+        "ended",
+        "finished",
+        "concluded"
+      ],
+      "de": "enden, schließen"
+    },
+    "suicide": {
+      "lemma": "suicide",
+      "pos": "noun",
+      "definition": "the act of killing oneself",
+      "synonyms": [
+        "self-destruction",
+        "taking one's own life"
+      ],
+      "de": "der Selbstmord, der Suizid"
+    },
+    "heroine": {
+      "lemma": "heroine",
+      "pos": "noun",
+      "definition": "the main female character in a story",
+      "synonyms": [
+        "protagonist",
+        "leading lady",
+        "lead"
+      ],
+      "de": "die Heldin"
+    },
+    "version": {
+      "lemma": "version",
+      "pos": "noun",
+      "definition": "a particular form of something that differs from others",
+      "synonyms": [
+        "form",
+        "variant",
+        "edition"
+      ],
+      "de": "die Fassung, die Version"
+    },
+    "performed": {
+      "lemma": "perform",
+      "pos": "verb",
+      "definition": "to present a play to an audience",
+      "synonyms": [
+        "staged",
+        "put on",
+        "acted"
+      ],
+      "de": "aufführen"
+    },
+    "saint": {
+      "lemma": "Saint",
+      "pos": "proper noun",
+      "definition": "part of the city name Saint Petersburg",
+      "synonyms": [],
+      "de": "Sankt (in Sankt Petersburg)"
+    },
+    "petersburg": {
+      "lemma": "Petersburg",
+      "pos": "proper noun",
+      "definition": "part of Saint Petersburg, then the capital of the Russian Empire",
+      "synonyms": [],
+      "de": "Petersburg (in Sankt Petersburg)"
+    },
+    "ends": {
+      "lemma": "end",
+      "pos": "verb",
+      "definition": "to finish in a certain way",
+      "synonyms": [
+        "finishes",
+        "concludes",
+        "closes"
+      ],
+      "de": "enden"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative to something else",
+      "synonyms": [
+        "rather",
+        "in its place",
+        "alternatively"
+      ],
+      "de": "stattdessen"
+    },
+    "reconciliation": {
+      "lemma": "reconciliation",
+      "pos": "noun",
+      "definition": "the act of becoming friends again after a quarrel",
+      "synonyms": [
+        "reunion",
+        "making peace",
+        "rapprochement"
+      ],
+      "de": "die Versöhnung"
+    },
+    "family": {
+      "lemma": "family",
+      "pos": "noun",
+      "definition": "parents, children and other relatives",
+      "synonyms": [
+        "relatives",
+        "kin",
+        "household"
+      ],
+      "de": "die Familie"
+    },
+    "theater": {
+      "lemma": "theater",
+      "pos": "noun",
+      "definition": "plays and drama as an art form",
+      "synonyms": [
+        "drama",
+        "stage",
+        "the boards"
+      ],
+      "de": "das Theater"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "chronicler",
+        "scholar of history",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "daniel": {
+      "lemma": "Daniel",
+      "pos": "proper noun",
+      "definition": "first name of Daniel Okafor, a theater historian in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Theaterhistorikers"
+    },
+    "okafor": {
+      "lemma": "Okafor",
+      "pos": "proper noun",
+      "definition": "surname of Daniel Okafor, a theater historian in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Theaterhistorikers"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "contends",
+        "claims",
+        "maintains"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to carry out (make a change)",
+      "synonyms": [
+        "carried out",
+        "effected",
+        "introduced"
+      ],
+      "de": "vornehmen"
+    },
+    "change": {
+      "lemma": "change",
+      "pos": "noun",
+      "definition": "an alteration",
+      "synonyms": [
+        "alteration",
+        "modification",
+        "revision"
+      ],
+      "de": "die Änderung"
+    },
+    "satisfy": {
+      "lemma": "satisfy",
+      "pos": "verb",
+      "definition": "to meet someone's demands or wishes",
+      "synonyms": [
+        "please",
+        "meet the demands of",
+        "appease"
+      ],
+      "de": "zufriedenstellen"
+    },
+    "please": {
+      "lemma": "please",
+      "pos": "verb",
+      "definition": "to make someone happy or satisfied",
+      "synonyms": [
+        "delight",
+        "gratify",
+        "satisfy"
+      ],
+      "de": "gefallen, erfreuen"
+    },
+    "audiences": {
+      "lemma": "audience",
+      "pos": "noun",
+      "definition": "the people watching a performance",
+      "synonyms": [
+        "spectators",
+        "viewers",
+        "public"
+      ],
+      "de": "das Publikum"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered through research",
+      "synonyms": [
+        "discovery",
+        "result",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "definition": "correct; in accordance with fact (if true = assuming it is a fact)",
+      "synonyms": [
+        "accurate",
+        "correct",
+        "factual"
+      ],
+      "de": "wahr, zutreffend"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "in a straight, immediate way without anything in between",
+      "synonyms": [
+        "immediately",
+        "straightforwardly",
+        "plainly"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to give evidence that a claim is true",
+      "synonyms": [
+        "back up",
+        "confirm",
+        "strengthen"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a reason or set of reasons given to show that something is true",
+      "synonyms": [
+        "case",
+        "claim",
+        "reasoning"
+      ],
+      "de": "das Argument, die Argumentation"
+    },
+    "reviews": {
+      "lemma": "review",
+      "pos": "noun",
+      "definition": "a critical article judging a play, book or film",
+      "synonyms": [
+        "critique",
+        "notice",
+        "assessment"
+      ],
+      "de": "die Kritik, die Rezension"
+    },
+    "production": {
+      "lemma": "production",
+      "pos": "noun",
+      "definition": "a staging of a play",
+      "synonyms": [
+        "staging",
+        "presentation",
+        "performance"
+      ],
+      "de": "die Inszenierung"
+    },
+    "praised": {
+      "lemma": "praise",
+      "pos": "verb",
+      "definition": "to express approval or admiration",
+      "synonyms": [
+        "acclaimed",
+        "commended",
+        "applauded"
+      ],
+      "de": "loben"
+    },
+    "scene": {
+      "lemma": "scene",
+      "pos": "noun",
+      "definition": "a part of a play set in one place and time",
+      "synonyms": [
+        "episode",
+        "section",
+        "sequence"
+      ],
+      "de": "die Szene"
+    },
+    "moving": {
+      "lemma": "moving",
+      "pos": "adjective",
+      "definition": "causing strong feelings, especially sadness or sympathy",
+      "synonyms": [
+        "touching",
+        "affecting",
+        "stirring"
+      ],
+      "de": "bewegend, ergreifend"
+    },
+    "moment": {
+      "lemma": "moment",
+      "pos": "noun",
+      "definition": "a short period of time; a particular point in a play",
+      "synonyms": [
+        "instant",
+        "point",
+        "passage"
+      ],
+      "de": "der Moment"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "adjective",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a number of",
+        "various",
+        "some"
+      ],
+      "de": "mehrere"
+    },
+    "plays": {
+      "lemma": "play",
+      "pos": "noun",
+      "definition": "a story written to be performed on a stage",
+      "synonyms": [
+        "drama",
+        "stage work",
+        "piece"
+      ],
+      "de": "das Theaterstück"
+    },
+    "decade": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "decennium"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "authors": {
+      "lemma": "author",
+      "pos": "noun",
+      "definition": "a writer of a book, play or other work",
+      "synonyms": [
+        "writer",
+        "creator",
+        "dramatist"
+      ],
+      "de": "der Autor, die Autorin"
+    },
+    "end": {
+      "lemma": "end",
+      "pos": "verb",
+      "definition": "to finish in a certain way",
+      "synonyms": [
+        "finish",
+        "conclude",
+        "close"
+      ],
+      "de": "enden"
+    },
+    "death": {
+      "lemma": "death",
+      "pos": "noun",
+      "definition": "the end of life",
+      "synonyms": [
+        "demise",
+        "passing",
+        "dying"
+      ],
+      "de": "der Tod"
+    },
+    "wrote": {
+      "lemma": "write",
+      "pos": "verb",
+      "definition": "to send a letter or message (write to someone)",
+      "synonyms": [
+        "corresponded",
+        "sent word",
+        "penned a letter"
+      ],
+      "de": "schreiben"
+    },
+    "friend": {
+      "lemma": "friend",
+      "pos": "noun",
+      "definition": "a person you know well and like",
+      "synonyms": [
+        "companion",
+        "confidant",
+        "ally"
+      ],
+      "de": "der Freund, die Freundin"
+    },
+    "disliked": {
+      "lemma": "dislike",
+      "pos": "verb",
+      "definition": "to not like something",
+      "synonyms": [
+        "disapproved of",
+        "objected to",
+        "resented"
+      ],
+      "de": "nicht mögen, ablehnen"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "recently made; different from the earlier one",
+      "synonyms": [
+        "recent",
+        "fresh",
+        "revised"
+      ],
+      "de": "neu"
+    },
+    "ending": {
+      "lemma": "ending",
+      "pos": "noun",
+      "definition": "the final part of a story or play",
+      "synonyms": [
+        "conclusion",
+        "finale",
+        "close"
+      ],
+      "de": "das Ende, der Schluss"
+    },
+    "considered": {
+      "lemma": "consider",
+      "pos": "verb",
+      "definition": "to think of something in a certain way",
+      "synonyms": [
+        "regarded",
+        "judged",
+        "deemed"
+      ],
+      "de": "halten für, betrachten"
+    },
+    "inferior": {
+      "lemma": "inferior",
+      "pos": "adjective",
+      "definition": "worse in quality",
+      "synonyms": [
+        "worse",
+        "poorer",
+        "lesser"
+      ],
+      "de": "minderwertig, schlechter"
+    },
+    "written": {
+      "lemma": "write",
+      "pos": "verb",
+      "definition": "to create a text",
+      "synonyms": [
+        "composed",
+        "penned",
+        "created"
+      ],
+      "de": "schreiben, verfassen"
+    },
+    "censor": {
+      "lemma": "censor",
+      "pos": "noun",
+      "definition": "an official who examines texts and removes or bans what is not allowed",
+      "synonyms": [
+        "examiner",
+        "inspector",
+        "official"
+      ],
+      "de": "der Zensor"
+    },
+    "report": {
+      "lemma": "report",
+      "pos": "noun",
+      "definition": "an official written account",
+      "synonyms": [
+        "statement",
+        "document",
+        "assessment"
+      ],
+      "de": "der Bericht, das Gutachten"
+    },
+    "objecting": {
+      "lemma": "object",
+      "pos": "verb",
+      "definition": "to say that you disapprove of something",
+      "synonyms": [
+        "protesting",
+        "complaining",
+        "opposing"
+      ],
+      "de": "Einwände erheben, beanstanden"
+    },
+    "performance": {
+      "lemma": "performance",
+      "pos": "noun",
+      "definition": "the act of presenting a play to an audience",
+      "synonyms": [
+        "staging",
+        "showing",
+        "presentation"
+      ],
+      "de": "die Aufführung, die Vorstellung"
+    },
+    "script": {
+      "lemma": "script",
+      "pos": "noun",
+      "definition": "the written text of a play",
+      "synonyms": [
+        "text",
+        "screenplay",
+        "book"
+      ],
+      "de": "das Textbuch, das Skript"
+    },
+    "predates": {
+      "lemma": "predate",
+      "pos": "verb",
+      "definition": "to come earlier in time than something else",
+      "synonyms": [
+        "precede",
+        "antedate",
+        "come before"
+      ],
+      "de": "zeitlich vorausgehen"
+    }
+  }
+}

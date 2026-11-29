@@ -1,0 +1,668 @@
+{
+  "id": "q-match-rebate",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "To a donor, a one-to-one match (the charity receives an extra dollar for each dollar given) and a 50 percent rebate (half of a gift is refunded) are financially equivalent: either way, each dollar the charity receives costs the donor fifty cents. Economist Hana Sato mailed appeals offering a rebate, a match, or neither to people who had never given to a particular charity and to people who had. She argues that a match attracts more first-time donors than an equivalent rebate does, whereas past donors respond to the two offers in much the same way."
+    }
+  ],
+  "chart": {
+    "kind": "bar",
+    "title": "Share of letter recipients who donated",
+    "yLabel": "Recipients who donated",
+    "unit": "%",
+    "categories": [
+      "No offer",
+      "50% rebate",
+      "1:1 match",
+      "2:1 match"
+    ],
+    "series": [
+      {
+        "name": "First-time donors",
+        "values": [
+          4,
+          5,
+          9,
+          9
+        ]
+      },
+      {
+        "name": "Past donors",
+        "values": [
+          22,
+          26,
+          27,
+          27
+        ]
+      }
+    ]
+  },
+  "question": "Which choice most effectively uses data from the graph to support Sato's argument?",
+  "choices": {
+    "A": "Past donors were more likely to give than first-time donors were under every condition shown, including the rebate and both matching offers.",
+    "B": "Among first-time donors, 9 percent gave under the 1:1 match but only 5 percent under the rebate, while among past donors the two offers differed by just 1 point.",
+    "C": "Doubling the match from 1:1 to 2:1 did not increase the share who gave among either first-time donors or past donors, which stayed at 9 and 27 percent.",
+    "D": "For first-time donors, the 1:1 match more than doubled the share who gave, from 4 percent with no offer to 9 percent with the match."
+  },
+  "answer": "B",
+  "explanation": "Sato's argument compares the match with the equivalent rebate (the 1:1 match, as the text explains) and says the difference matters for first-time donors but not for past donors. B makes exactly that comparison in both groups: 9 percent against 5 percent for first-time donors, 27 against 26 for past donors.",
+  "why": {
+    "A": "True but irrelevant. Past donors give more often under every offer, which says nothing about how the match compares with the rebate.",
+    "C": "True but off target. It concerns the size of the match, while Sato's argument is about a match against a rebate of equal value.",
+    "D": "Echo trap. It sounds like a strong result for matches, but it compares the match with no offer, not with the equivalent rebate, and it ignores past donors."
+  },
+  "glossary": {
+    "donor": {
+      "lemma": "donor",
+      "pos": "noun",
+      "definition": "a person who gives money to a cause",
+      "synonyms": [
+        "giver",
+        "contributor",
+        "benefactor"
+      ],
+      "de": "der Spender, die Spenderin"
+    },
+    "one-to-one": {
+      "lemma": "one-to-one",
+      "pos": "adjective",
+      "definition": "in which each unit is paired with exactly one other unit; here, one extra dollar for each dollar",
+      "synonyms": [
+        "one-for-one",
+        "matching",
+        "dollar-for-dollar"
+      ],
+      "de": "eins zu eins"
+    },
+    "match": {
+      "lemma": "match",
+      "pos": "noun",
+      "definition": "an offer in which a sponsor adds money equal to (or a multiple of) what a donor gives",
+      "synonyms": [
+        "matching gift",
+        "matching offer",
+        "top-up"
+      ],
+      "de": "die Verdopplung (einer Spende), der Spendenzuschuss"
+    },
+    "charity": {
+      "lemma": "charity",
+      "pos": "noun",
+      "definition": "an organization that collects money to help people in need",
+      "synonyms": [
+        "nonprofit",
+        "foundation",
+        "good cause"
+      ],
+      "de": "die Wohltätigkeitsorganisation"
+    },
+    "receives": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to get or be given something",
+      "synonyms": [
+        "get",
+        "obtain",
+        "be given"
+      ],
+      "de": "erhalten, bekommen"
+    },
+    "extra": {
+      "lemma": "extra",
+      "pos": "adjective",
+      "definition": "added; more than usual",
+      "synonyms": [
+        "additional",
+        "further",
+        "added"
+      ],
+      "de": "zusätzlich"
+    },
+    "dollar": {
+      "lemma": "dollar",
+      "pos": "noun",
+      "definition": "the money unit of the United States and some other countries",
+      "synonyms": [
+        "buck",
+        "greenback"
+      ],
+      "de": "der Dollar"
+    },
+    "given": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to hand over money to a cause; to donate",
+      "synonyms": [
+        "donated",
+        "contributed",
+        "handed over"
+      ],
+      "de": "spenden, geben"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "definition": "parts out of every hundred",
+      "synonyms": [
+        "per cent",
+        "percentage"
+      ],
+      "de": "das Prozent"
+    },
+    "rebate": {
+      "lemma": "rebate",
+      "pos": "noun",
+      "definition": "a partial refund of money already paid",
+      "synonyms": [
+        "refund",
+        "repayment",
+        "partial return"
+      ],
+      "de": "die Rückerstattung, der Rabatt"
+    },
+    "half": {
+      "lemma": "half",
+      "pos": "noun",
+      "definition": "one of two equal parts",
+      "synonyms": [
+        "fifty percent",
+        "fraction"
+      ],
+      "de": "die Hälfte"
+    },
+    "gift": {
+      "lemma": "gift",
+      "pos": "noun",
+      "definition": "money given to help a cause; a donation",
+      "synonyms": [
+        "donation",
+        "contribution",
+        "offering"
+      ],
+      "de": "die Spende"
+    },
+    "refunded": {
+      "lemma": "refund",
+      "pos": "verb",
+      "definition": "to pay money back to the person who paid it",
+      "synonyms": [
+        "repaid",
+        "reimbursed",
+        "returned"
+      ],
+      "de": "zurückerstatten"
+    },
+    "financially": {
+      "lemma": "financially",
+      "pos": "adverb",
+      "definition": "in terms of money",
+      "synonyms": [
+        "monetarily",
+        "economically",
+        "fiscally"
+      ],
+      "de": "finanziell"
+    },
+    "equivalent": {
+      "lemma": "equivalent",
+      "pos": "adjective",
+      "definition": "having the same value or effect as something else",
+      "synonyms": [
+        "equal",
+        "the same",
+        "matching"
+      ],
+      "de": "gleichwertig, äquivalent"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "a manner or method ('either way' = whichever is chosen)",
+      "synonyms": [
+        "manner",
+        "method",
+        "case"
+      ],
+      "de": "die Weise (so oder so)"
+    },
+    "costs": {
+      "lemma": "cost",
+      "pos": "verb",
+      "definition": "to require a payment of",
+      "synonyms": [
+        "sets back",
+        "requires",
+        "takes"
+      ],
+      "de": "kosten"
+    },
+    "fifty": {
+      "lemma": "fifty",
+      "pos": "numeral",
+      "definition": "the number 50",
+      "synonyms": [
+        "50"
+      ],
+      "de": "fünfzig"
+    },
+    "cents": {
+      "lemma": "cent",
+      "pos": "noun",
+      "definition": "one hundredth of a dollar",
+      "synonyms": [
+        "pennies"
+      ],
+      "de": "der Cent"
+    },
+    "economist": {
+      "lemma": "economist",
+      "pos": "noun",
+      "definition": "an expert who studies how money, trade and industry work",
+      "synonyms": [
+        "economic scholar",
+        "financial analyst"
+      ],
+      "de": "der Ökonom, die Ökonomin"
+    },
+    "hana": {
+      "lemma": "Hana",
+      "pos": "proper noun",
+      "definition": "first name of the economist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Ökonomin"
+    },
+    "sato": {
+      "lemma": "Sato",
+      "pos": "proper noun",
+      "definition": "family name of the economist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Ökonomin"
+    },
+    "mailed": {
+      "lemma": "mail",
+      "pos": "verb",
+      "definition": "to send by post",
+      "synonyms": [
+        "posted",
+        "sent",
+        "dispatched"
+      ],
+      "de": "per Post verschicken"
+    },
+    "appeals": {
+      "lemma": "appeal",
+      "pos": "noun",
+      "definition": "a serious request, especially for money for a cause",
+      "synonyms": [
+        "requests",
+        "solicitations",
+        "pleas"
+      ],
+      "de": "der Spendenaufruf"
+    },
+    "offering": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to present something for someone to accept or refuse",
+      "synonyms": [
+        "proposing",
+        "presenting",
+        "extending"
+      ],
+      "de": "anbieten"
+    },
+    "people": {
+      "lemma": "person",
+      "pos": "noun",
+      "definition": "human beings",
+      "synonyms": [
+        "persons",
+        "individuals",
+        "humans"
+      ],
+      "de": "die Menschen, die Leute"
+    },
+    "particular": {
+      "lemma": "particular",
+      "pos": "adjective",
+      "definition": "specific; this one and not another",
+      "synonyms": [
+        "specific",
+        "certain",
+        "individual"
+      ],
+      "de": "bestimmt, besondere(r)"
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons in support of a claim",
+      "synonyms": [
+        "claim",
+        "contend",
+        "maintain"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "attracts": {
+      "lemma": "attract",
+      "pos": "verb",
+      "definition": "to cause people to come or take part",
+      "synonyms": [
+        "draws",
+        "wins",
+        "brings in"
+      ],
+      "de": "anziehen, gewinnen"
+    },
+    "first-time": {
+      "lemma": "first-time",
+      "pos": "adjective",
+      "definition": "doing something for the first time",
+      "synonyms": [
+        "new",
+        "novice",
+        "debut"
+      ],
+      "de": "erstmalig"
+    },
+    "donors": {
+      "lemma": "donor",
+      "pos": "noun",
+      "definition": "people who give money to a cause",
+      "synonyms": [
+        "givers",
+        "contributors",
+        "benefactors"
+      ],
+      "de": "die Spender"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand (shows a contrast)",
+      "synonyms": [
+        "while",
+        "although",
+        "but"
+      ],
+      "de": "während, wohingegen"
+    },
+    "past": {
+      "lemma": "past",
+      "pos": "noun",
+      "definition": "the time before the present",
+      "synonyms": [
+        "history",
+        "former times",
+        "bygone days"
+      ],
+      "de": "die Vergangenheit"
+    },
+    "respond": {
+      "lemma": "respond",
+      "pos": "verb",
+      "definition": "to react to something",
+      "synonyms": [
+        "react",
+        "reply",
+        "answer"
+      ],
+      "de": "reagieren"
+    },
+    "offers": {
+      "lemma": "offer",
+      "pos": "noun",
+      "definition": "a proposal that someone can accept or refuse",
+      "synonyms": [
+        "proposals",
+        "deals",
+        "incentives"
+      ],
+      "de": "das Angebot"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit, die Wahl"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and measurements collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "findings"
+      ],
+      "de": "die Daten"
+    },
+    "graph": {
+      "lemma": "graph",
+      "pos": "noun",
+      "definition": "a drawing that shows how numbers relate, using lines or bars",
+      "synonyms": [
+        "chart",
+        "diagram",
+        "plot"
+      ],
+      "de": "das Diagramm, die Grafik"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to provide evidence that makes a claim more likely to be true",
+      "synonyms": [
+        "back up",
+        "bolster",
+        "corroborate"
+      ],
+      "de": "stützen, untermauern"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim and the reasons given for believing it",
+      "synonyms": [
+        "case",
+        "claim",
+        "reasoning",
+        "thesis"
+      ],
+      "de": "das Argument, die These"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adjective",
+      "definition": "probable; expected to happen ('more likely to give' = more often gave)",
+      "synonyms": [
+        "probable",
+        "apt",
+        "inclined"
+      ],
+      "de": "wahrscheinlich, geneigt"
+    },
+    "give": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to donate money",
+      "synonyms": [
+        "donate",
+        "contribute",
+        "pay in"
+      ],
+      "de": "spenden"
+    },
+    "condition": {
+      "lemma": "condition",
+      "pos": "noun",
+      "definition": "one of the set-ups compared in an experiment",
+      "synonyms": [
+        "treatment",
+        "setting",
+        "arm"
+      ],
+      "de": "die Bedingung, die Versuchsbedingung"
+    },
+    "shown": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to display, as in a graph",
+      "synonyms": [
+        "displayed",
+        "presented",
+        "depicted"
+      ],
+      "de": "zeigen, darstellen"
+    },
+    "including": {
+      "lemma": "include",
+      "pos": "verb",
+      "definition": "to contain as a part (\"including\": as well as)",
+      "synonyms": [
+        "comprising",
+        "counting",
+        "involving"
+      ],
+      "de": "einschließlich"
+    },
+    "matching": {
+      "lemma": "matching",
+      "pos": "adjective",
+      "definition": "in which a sponsor adds money in proportion to what a donor gives",
+      "synonyms": [
+        "matched",
+        "top-up",
+        "dollar-for-dollar"
+      ],
+      "de": "Verdopplungs-, aufstockend"
+    },
+    "gave": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to donate money",
+      "synonyms": [
+        "donated",
+        "contributed",
+        "paid in"
+      ],
+      "de": "spenden"
+    },
+    "differed": {
+      "lemma": "differ",
+      "pos": "verb",
+      "definition": "to be unlike something else",
+      "synonyms": [
+        "varied",
+        "contrasted",
+        "departed"
+      ],
+      "de": "sich unterscheiden"
+    },
+    "point": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "a unit on a scale; here, one percentage point",
+      "synonyms": [
+        "percentage point",
+        "unit"
+      ],
+      "de": "der Prozentpunkt"
+    },
+    "doubling": {
+      "lemma": "double",
+      "pos": "verb",
+      "definition": "to make twice as large",
+      "synonyms": [
+        "multiplying by two",
+        "duplicating",
+        "twofolding"
+      ],
+      "de": "verdoppeln"
+    },
+    "increase": {
+      "lemma": "increase",
+      "pos": "verb",
+      "definition": "to make larger in amount",
+      "synonyms": [
+        "raise",
+        "boost",
+        "lift"
+      ],
+      "de": "erhöhen, steigern"
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "noun",
+      "definition": "a part of something that is divided among several people",
+      "synonyms": [
+        "portion",
+        "part",
+        "cut"
+      ],
+      "de": "der Anteil"
+    },
+    "stayed": {
+      "lemma": "stay",
+      "pos": "verb",
+      "definition": "to remain in the same place or state",
+      "synonyms": [
+        "remained",
+        "kept",
+        "continued"
+      ],
+      "de": "bleiben"
+    },
+    "doubled": {
+      "lemma": "double",
+      "pos": "verb",
+      "definition": "to make twice as large",
+      "synonyms": [
+        "twofolded",
+        "duplicated"
+      ],
+      "de": "verdoppeln"
+    },
+    "offer": {
+      "lemma": "offer",
+      "pos": "noun",
+      "definition": "a proposal that someone can accept or refuse",
+      "synonyms": [
+        "proposal",
+        "deal",
+        "incentive"
+      ],
+      "de": "das Angebot"
+    }
+  }
+}

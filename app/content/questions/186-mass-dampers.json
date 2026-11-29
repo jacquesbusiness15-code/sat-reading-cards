@@ -1,0 +1,729 @@
+{
+  "id": "q-mass-dampers",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "A tuned mass damper is a heavy weight mounted inside a tall building to counter swaying caused by wind."
+    },
+    {
+      "kind": "note",
+      "text": "Taipei 101, completed in 2004, uses a 660-metric-ton steel sphere hung between floors 87 and 92."
+    },
+    {
+      "kind": "note",
+      "text": "The sphere swings opposite to the building's motion and is slowed by eight hydraulic pistons."
+    },
+    {
+      "kind": "note",
+      "text": "The Shanghai Tower, completed in 2015, uses a 1,000-metric-ton damper near its top."
+    },
+    {
+      "kind": "note",
+      "text": "The Shanghai Tower's damper is slowed by eddy-current magnets rather than pistons."
+    },
+    {
+      "kind": "note",
+      "text": "Engineers report that both dampers greatly reduce the sway that occupants feel."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to emphasize a difference in how the two buildings' dampers are slowed. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Whereas the 660-metric-ton sphere in Taipei 101 is slowed by eight hydraulic pistons, the 1,000-metric-ton damper in the Shanghai Tower is slowed by eddy-current magnets.",
+    "B": "The damper in the Shanghai Tower, which is slowed by eddy-current magnets, weighs 1,000 metric tons, far more than the 660-metric-ton sphere in Taipei 101.",
+    "C": "Although one is slowed by hydraulic pistons and the other by eddy-current magnets, the dampers in Taipei 101 and the Shanghai Tower both greatly reduce the sway occupants feel.",
+    "D": "In Taipei 101, the sphere is slowed by eight hydraulic pistons, while the damper in the Shanghai Tower, a building completed eleven years later, sits near its top."
+  },
+  "answer": "A",
+  "explanation": "The goal is one difference: how each damper is slowed. A makes that contrast the point of the sentence, with \"whereas\" setting hydraulic pistons (Taipei 101) against eddy-current magnets (Shanghai Tower). The weights are only descriptive detail.",
+  "why": {
+    "B": "Mentions the Shanghai Tower's magnets, but the contrast it draws is in weight (\"far more than\"), and it never says how the Taipei 101 damper is slowed.",
+    "C": "The strongest trap: it names both braking systems, but it places the difference in a subordinate \"although\" clause and emphasizes what the dampers share (both reduce sway), the opposite of the goal.",
+    "D": "Gives the Taipei 101 pistons, but the contrast \"while\" sets up is with the Shanghai damper's location and date, so the second braking system (the magnets) is missing."
+  },
+  "glossary": {
+    "tuned": {
+      "lemma": "tune",
+      "pos": "verb",
+      "definition": "to adjust something so that it works with something else",
+      "synonyms": [
+        "adjusted",
+        "calibrated",
+        "matched"
+      ],
+      "de": "abstimmen"
+    },
+    "mass": {
+      "lemma": "mass",
+      "pos": "noun",
+      "definition": "a heavy body or weight (\"tuned mass damper\")",
+      "synonyms": [
+        "weight",
+        "bulk",
+        "body"
+      ],
+      "de": "die Masse"
+    },
+    "damper": {
+      "lemma": "damper",
+      "pos": "noun",
+      "definition": "a device that reduces movement or shaking",
+      "synonyms": [
+        "shock absorber",
+        "stabilizer",
+        "buffer"
+      ],
+      "de": "der Dämpfer"
+    },
+    "heavy": {
+      "lemma": "heavy",
+      "pos": "adjective",
+      "definition": "weighing a lot",
+      "synonyms": [
+        "weighty",
+        "massive",
+        "hefty"
+      ],
+      "de": "schwer"
+    },
+    "weight": {
+      "lemma": "weight",
+      "pos": "noun",
+      "definition": "how heavy something is",
+      "synonyms": [
+        "heaviness",
+        "mass",
+        "load"
+      ],
+      "de": "das Gewicht"
+    },
+    "mounted": {
+      "lemma": "mount",
+      "pos": "verb",
+      "definition": "to fix something onto a support",
+      "synonyms": [
+        "fix",
+        "attach",
+        "set"
+      ],
+      "de": "montieren, befestigen"
+    },
+    "inside": {
+      "lemma": "inside",
+      "pos": "preposition",
+      "definition": "in the interior of",
+      "synonyms": [
+        "within",
+        "in"
+      ],
+      "de": "in, innerhalb"
+    },
+    "tall": {
+      "lemma": "tall",
+      "pos": "adjective",
+      "definition": "of great height",
+      "synonyms": [
+        "high",
+        "towering",
+        "lofty"
+      ],
+      "de": "hoch, groß"
+    },
+    "building": {
+      "lemma": "building",
+      "pos": "noun",
+      "definition": "a structure with walls and a roof",
+      "synonyms": [
+        "structure",
+        "edifice",
+        "tower"
+      ],
+      "de": "das Gebäude"
+    },
+    "counter": {
+      "lemma": "counter",
+      "pos": "verb",
+      "definition": "to act against something to reduce its effect",
+      "synonyms": [
+        "offset",
+        "resist",
+        "counteract"
+      ],
+      "de": "entgegenwirken"
+    },
+    "swaying": {
+      "lemma": "sway",
+      "pos": "verb",
+      "definition": "to move slowly from side to side",
+      "synonyms": [
+        "rocking",
+        "swinging",
+        "oscillating"
+      ],
+      "de": "schwanken"
+    },
+    "caused": {
+      "lemma": "cause",
+      "pos": "verb",
+      "definition": "to make something happen",
+      "synonyms": [
+        "produced",
+        "brought about",
+        "created"
+      ],
+      "de": "verursachen"
+    },
+    "wind": {
+      "lemma": "wind",
+      "pos": "noun",
+      "definition": "air moving across the earth",
+      "synonyms": [
+        "breeze",
+        "gust",
+        "air current"
+      ],
+      "de": "der Wind"
+    },
+    "taipei": {
+      "lemma": "Taipei",
+      "pos": "proper noun",
+      "definition": "the capital of Taiwan (\"Taipei 101\" = a 101-floor skyscraper there)",
+      "synonyms": [],
+      "de": "Taipei"
+    },
+    "completed": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to finish making something",
+      "synonyms": [
+        "finish",
+        "build",
+        "finalize"
+      ],
+      "de": "fertigstellen, vollenden"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "metric-ton": {
+      "lemma": "metric-ton",
+      "pos": "adjective",
+      "definition": "weighing a given number of metric tons (1 metric ton = 1,000 kg)",
+      "synonyms": [
+        "tonne",
+        "1,000-kilogram"
+      ],
+      "de": "Tonnen-"
+    },
+    "steel": {
+      "lemma": "steel",
+      "pos": "noun",
+      "definition": "a strong hard metal made of iron and carbon",
+      "synonyms": [
+        "iron alloy",
+        "metal"
+      ],
+      "de": "der Stahl"
+    },
+    "sphere": {
+      "lemma": "sphere",
+      "pos": "noun",
+      "definition": "a round object like a ball",
+      "synonyms": [
+        "ball",
+        "globe",
+        "orb"
+      ],
+      "de": "die Kugel"
+    },
+    "hung": {
+      "lemma": "hang",
+      "pos": "verb",
+      "definition": "to be attached at the top or side so that it can move",
+      "synonyms": [
+        "dangled",
+        "hinged",
+        "sat"
+      ],
+      "de": "hängen"
+    },
+    "floors": {
+      "lemma": "floor",
+      "pos": "noun",
+      "definition": "the flat surface you walk on in a room, or one level of a building",
+      "synonyms": [
+        "story",
+        "level",
+        "deck"
+      ],
+      "de": "der Boden, das Stockwerk"
+    },
+    "swings": {
+      "lemma": "swing",
+      "pos": "verb",
+      "definition": "to move back and forth while hanging",
+      "synonyms": [
+        "sways",
+        "rocks",
+        "oscillates"
+      ],
+      "de": "schwingen, pendeln"
+    },
+    "opposite": {
+      "lemma": "opposite",
+      "pos": "adverb",
+      "definition": "in the other direction (\"opposite to\")",
+      "synonyms": [
+        "counter",
+        "contrary",
+        "against"
+      ],
+      "de": "entgegengesetzt"
+    },
+    "motion": {
+      "lemma": "motion",
+      "pos": "noun",
+      "definition": "the act or way of moving",
+      "synonyms": [
+        "movement",
+        "course",
+        "travel"
+      ],
+      "de": "die Bewegung"
+    },
+    "slowed": {
+      "lemma": "slow",
+      "pos": "verb",
+      "definition": "to make something move less fast",
+      "synonyms": [
+        "braked",
+        "damped",
+        "checked"
+      ],
+      "de": "bremsen, verlangsamen"
+    },
+    "hydraulic": {
+      "lemma": "hydraulic",
+      "pos": "adjective",
+      "definition": "worked by the pressure of a liquid",
+      "synonyms": [
+        "fluid-driven",
+        "oil-pressure"
+      ],
+      "de": "hydraulisch"
+    },
+    "pistons": {
+      "lemma": "piston",
+      "pos": "noun",
+      "definition": "a part that moves up and down inside a tube to push or slow something",
+      "synonyms": [
+        "plungers",
+        "cylinders"
+      ],
+      "de": "der Kolben"
+    },
+    "shanghai": {
+      "lemma": "Shanghai",
+      "pos": "proper noun",
+      "definition": "a large city in eastern China",
+      "synonyms": [],
+      "de": "Shanghai"
+    },
+    "tower": {
+      "lemma": "tower",
+      "pos": "noun",
+      "definition": "a tall, narrow building",
+      "synonyms": [
+        "skyscraper",
+        "high-rise",
+        "spire"
+      ],
+      "de": "der Turm"
+    },
+    "top": {
+      "lemma": "top",
+      "pos": "noun",
+      "definition": "the highest part",
+      "synonyms": [
+        "summit",
+        "peak",
+        "upper end"
+      ],
+      "de": "die Spitze"
+    },
+    "eddy-current": {
+      "lemma": "eddy-current",
+      "pos": "adjective",
+      "definition": "using swirling electric currents, created by moving metal near magnets, to slow motion",
+      "synonyms": [
+        "magnetic braking",
+        "induction"
+      ],
+      "de": "Wirbelstrom-"
+    },
+    "magnets": {
+      "lemma": "magnet",
+      "pos": "noun",
+      "definition": "a piece of metal that pulls iron toward it",
+      "synonyms": [
+        "lodestones",
+        "electromagnets"
+      ],
+      "de": "der Magnet"
+    },
+    "engineers": {
+      "lemma": "engineer",
+      "pos": "noun",
+      "definition": "a person who designs machines, roads or other structures",
+      "synonyms": [
+        "designers",
+        "planners",
+        "technicians"
+      ],
+      "de": "der Ingenieur, die Ingenieurin"
+    },
+    "report": {
+      "lemma": "report",
+      "pos": "verb",
+      "definition": "to say what one has found",
+      "synonyms": [
+        "state",
+        "announce",
+        "indicate"
+      ],
+      "de": "berichten"
+    },
+    "dampers": {
+      "lemma": "damper",
+      "pos": "noun",
+      "definition": "a device that reduces movement or shaking",
+      "synonyms": [
+        "shock absorbers",
+        "stabilizers",
+        "buffers"
+      ],
+      "de": "der Dämpfer"
+    },
+    "greatly": {
+      "lemma": "greatly",
+      "pos": "adverb",
+      "definition": "very much",
+      "synonyms": [
+        "considerably",
+        "hugely",
+        "substantially"
+      ],
+      "de": "stark, erheblich"
+    },
+    "reduce": {
+      "lemma": "reduce",
+      "pos": "verb",
+      "definition": "to make something smaller in amount",
+      "synonyms": [
+        "lower",
+        "decrease",
+        "cut"
+      ],
+      "de": "verringern, senken"
+    },
+    "sway": {
+      "lemma": "sway",
+      "pos": "noun",
+      "definition": "slow movement from side to side",
+      "synonyms": [
+        "swaying",
+        "rocking",
+        "oscillation"
+      ],
+      "de": "das Schwanken"
+    },
+    "occupants": {
+      "lemma": "occupant",
+      "pos": "noun",
+      "definition": "a person who is in a building",
+      "synonyms": [
+        "residents",
+        "users",
+        "inhabitants"
+      ],
+      "de": "der Nutzer, der Bewohner"
+    },
+    "feel": {
+      "lemma": "feel",
+      "pos": "verb",
+      "definition": "to notice through the body",
+      "synonyms": [
+        "sense",
+        "perceive",
+        "notice"
+      ],
+      "de": "spüren"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "written down",
+        "made",
+        "jotted down"
+      ],
+      "de": "(Notizen) machen, anfertigen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short piece of writing that helps you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "emphasize": {
+      "lemma": "emphasize",
+      "pos": "verb",
+      "definition": "to give special importance to something",
+      "synonyms": [
+        "stress",
+        "highlight",
+        "underline"
+      ],
+      "de": "betonen, hervorheben"
+    },
+    "difference": {
+      "lemma": "difference",
+      "pos": "noun",
+      "definition": "the way in which two things are not the same",
+      "synonyms": [
+        "gap",
+        "disparity",
+        "contrast"
+      ],
+      "de": "der Unterschied"
+    },
+    "buildings": {
+      "lemma": "building",
+      "pos": "noun",
+      "definition": "a structure with walls and a roof, such as a house or museum",
+      "synonyms": [
+        "structure",
+        "edifice",
+        "construction"
+      ],
+      "de": "das Gebäude"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "definition": "while on the other hand (shows a contrast)",
+      "synonyms": [
+        "while",
+        "although",
+        "but"
+      ],
+      "de": "während, wohingegen"
+    },
+    "weighs": {
+      "lemma": "weigh",
+      "pos": "verb",
+      "definition": "to have a certain weight",
+      "synonyms": [
+        "has a mass of",
+        "comes to",
+        "measures"
+      ],
+      "de": "wiegen"
+    },
+    "metric": {
+      "lemma": "metric",
+      "pos": "adjective",
+      "definition": "using the system based on meters and kilograms (\"metric ton\" = 1,000 kg)",
+      "synonyms": [
+        "decimal",
+        "SI"
+      ],
+      "de": "metrisch"
+    },
+    "tons": {
+      "lemma": "ton",
+      "pos": "noun",
+      "definition": "a unit of weight (a metric ton is 1,000 kilograms)",
+      "synonyms": [
+        "tonnes"
+      ],
+      "de": "die Tonne"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "a great deal"
+      ],
+      "de": "weit, viel"
+    },
+    "eleven": {
+      "lemma": "eleven",
+      "pos": "numeral",
+      "definition": "the number 11",
+      "synonyms": [
+        "11"
+      ],
+      "de": "elf"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "at a time after the events",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "then"
+      ],
+      "de": "später"
+    },
+    "sits": {
+      "lemma": "sit",
+      "pos": "verb",
+      "definition": "to be placed in a particular position",
+      "synonyms": [
+        "is located",
+        "rests",
+        "stands"
+      ],
+      "de": "sich befinden"
+    }
+  }
+}

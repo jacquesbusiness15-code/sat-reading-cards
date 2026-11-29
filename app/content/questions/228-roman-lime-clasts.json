@@ -1,0 +1,800 @@
+{
+  "id": "q-roman-lime-clasts",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "Roman concrete often contains small white chunks of lime known as lime clasts."
+    },
+    {
+      "kind": "note",
+      "text": "Scholars long treated the clasts as evidence of careless mixing or poor-quality ingredients."
+    },
+    {
+      "kind": "note",
+      "text": "Materials scientist Lena Ferraro proposed that the clasts formed through \"hot mixing,\" in which quicklime (a highly reactive form of lime) is combined directly with water and other ingredients, releasing intense heat."
+    },
+    {
+      "kind": "note",
+      "text": "When cracks form and water seeps in, the clasts can dissolve and recrystallize as calcium carbonate, filling the cracks."
+    },
+    {
+      "kind": "note",
+      "text": "In Ferraro's tests, cracked samples made by hot mixing sealed within two weeks; cracked samples made without quicklime never sealed."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to present the experimental evidence that lime clasts help Roman concrete repair itself, to an audience unfamiliar with lime clasts. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "In Ferraro's tests, cracked samples of concrete made by hot mixing sealed within two weeks, while cracked samples made without quicklime never sealed at all.",
+    "B": "Lime clasts, small white chunks of lime in Roman concrete, may help it repair itself: in Ferraro's tests, cracked hot-mixed samples sealed within two weeks, but quicklime-free ones never did.",
+    "C": "Lime clasts, small white chunks of lime found in Roman concrete, can dissolve when water seeps into cracks and then recrystallize as calcium carbonate, filling the cracks.",
+    "D": "Small white chunks of lime in Roman concrete, lime clasts were long treated as signs of careless mixing, but Ferraro proposed that they formed through hot mixing with quicklime."
+  },
+  "answer": "B",
+  "hard": true,
+  "explanation": "Two parts: experimental evidence that the clasts help the concrete repair itself, and an explanation of what lime clasts are for readers who do not know them. B defines lime clasts (small white chunks of lime in Roman concrete) and gives the test result from note 5.",
+  "why": {
+    "A": "It gives the experimental evidence, but it never mentions lime clasts, let alone explains them, so this audience cannot see what the result shows.",
+    "C": "The strongest trap: it explains the clasts to a new reader and describes how the repair works, but that mechanism (note 4) is not experimental evidence; the tests in note 5 are missing.",
+    "D": "It explains what lime clasts are, but it presents how scholars have viewed their origin, not evidence that they help the concrete repair itself."
+  },
+  "glossary": {
+    "roman": {
+      "lemma": "Roman",
+      "pos": "adjective",
+      "definition": "of ancient Rome and its empire",
+      "synonyms": [
+        "ancient Roman",
+        "Latin",
+        "imperial"
+      ],
+      "de": "römisch"
+    },
+    "concrete": {
+      "lemma": "concrete",
+      "pos": "noun",
+      "definition": "a hard building material made from lime or cement, water and stones",
+      "synonyms": [
+        "cement",
+        "mortar",
+        "masonry"
+      ],
+      "de": "der Beton"
+    },
+    "contains": {
+      "lemma": "contain",
+      "pos": "verb",
+      "definition": "to have something inside",
+      "synonyms": [
+        "holds",
+        "includes",
+        "incorporates"
+      ],
+      "de": "enthalten"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "minor"
+      ],
+      "de": "klein"
+    },
+    "white": {
+      "lemma": "white",
+      "pos": "adjective",
+      "definition": "of the colour of milk or snow",
+      "synonyms": [
+        "pale",
+        "chalky"
+      ],
+      "de": "weiß"
+    },
+    "chunks": {
+      "lemma": "chunk",
+      "pos": "noun",
+      "definition": "a thick, solid piece of something",
+      "synonyms": [
+        "lumps",
+        "pieces",
+        "bits"
+      ],
+      "de": "der Brocken, das Stück"
+    },
+    "lime": {
+      "lemma": "lime",
+      "pos": "noun",
+      "definition": "a white substance made by heating limestone, used in building",
+      "synonyms": [
+        "calcium oxide",
+        "quicklime",
+        "whitewash"
+      ],
+      "de": "der Kalk"
+    },
+    "known": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "to be called or named (\"known as\")",
+      "synonyms": [
+        "called",
+        "named",
+        "termed"
+      ],
+      "de": "bekannt als"
+    },
+    "clasts": {
+      "lemma": "clast",
+      "pos": "noun",
+      "definition": "a small piece or grain of material inside a rock or concrete",
+      "synonyms": [
+        "fragments",
+        "grains",
+        "particles"
+      ],
+      "de": "der Klast, das Bruchstück"
+    },
+    "scholars": {
+      "lemma": "scholar",
+      "pos": "noun",
+      "definition": "a person who studies a subject in depth",
+      "synonyms": [
+        "academics",
+        "researchers",
+        "experts"
+      ],
+      "de": "der Gelehrte, der Wissenschaftler"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "for ages",
+        "for years",
+        "lengthily"
+      ],
+      "de": "lange"
+    },
+    "treated": {
+      "lemma": "treat",
+      "pos": "verb",
+      "definition": "to regard or consider something in a certain way",
+      "synonyms": [
+        "regarded",
+        "considered",
+        "viewed"
+      ],
+      "de": "behandeln, betrachten"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show something is true",
+      "synonyms": [
+        "proof",
+        "sign",
+        "indication"
+      ],
+      "de": "der Beweis, das Anzeichen"
+    },
+    "careless": {
+      "lemma": "careless",
+      "pos": "adjective",
+      "definition": "not taking enough care",
+      "synonyms": [
+        "sloppy",
+        "negligent",
+        "slapdash"
+      ],
+      "de": "nachlässig, sorglos"
+    },
+    "mixing": {
+      "lemma": "mixing",
+      "pos": "noun",
+      "definition": "combining substances so that they blend",
+      "synonyms": [
+        "blending",
+        "combining",
+        "stirring"
+      ],
+      "de": "das Mischen"
+    },
+    "poor-quality": {
+      "lemma": "poor-quality",
+      "pos": "adjective",
+      "definition": "of a low standard",
+      "synonyms": [
+        "inferior",
+        "low-grade",
+        "substandard"
+      ],
+      "de": "minderwertig"
+    },
+    "ingredients": {
+      "lemma": "ingredient",
+      "pos": "noun",
+      "definition": "one of the substances that make up a mixture",
+      "synonyms": [
+        "components",
+        "constituents",
+        "elements"
+      ],
+      "de": "der Bestandteil, die Zutat"
+    },
+    "materials": {
+      "lemma": "materials science",
+      "pos": "noun",
+      "definition": "(in \"materials scientist\") the study of what substances are made of and how they behave",
+      "synonyms": [
+        "substances",
+        "matter"
+      ],
+      "de": "die Materialwissenschaft"
+    },
+    "scientist": {
+      "lemma": "scientist",
+      "pos": "noun",
+      "definition": "a person who works in science",
+      "synonyms": [
+        "researcher",
+        "expert"
+      ],
+      "de": "der Wissenschaftler"
+    },
+    "lena": {
+      "lemma": "Lena Ferraro",
+      "pos": "proper noun",
+      "definition": "first name of the scientist in the notes (an invented researcher)",
+      "synonyms": [],
+      "de": "Lena (Vorname)"
+    },
+    "ferraro": {
+      "lemma": "Ferraro",
+      "pos": "proper noun",
+      "definition": "family name of the scientist in the notes",
+      "synonyms": [],
+      "de": "Ferraro (Nachname)"
+    },
+    "proposed": {
+      "lemma": "propose",
+      "pos": "verb",
+      "definition": "to put forward an idea for consideration",
+      "synonyms": [
+        "suggested",
+        "put forward",
+        "advanced"
+      ],
+      "de": "vorschlagen"
+    },
+    "formed": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come into being; to take shape",
+      "synonyms": [
+        "developed",
+        "arose",
+        "came about"
+      ],
+      "de": "entstehen, sich bilden"
+    },
+    "hot": {
+      "lemma": "hot",
+      "pos": "adjective",
+      "definition": "very warm; here, \"hot mixing\" is mixing that produces heat",
+      "synonyms": [
+        "heated",
+        "warm"
+      ],
+      "de": "heiß"
+    },
+    "quicklime": {
+      "lemma": "quicklime",
+      "pos": "noun",
+      "definition": "a strongly reactive form of lime that gives off heat when water is added",
+      "synonyms": [
+        "burnt lime",
+        "calcium oxide"
+      ],
+      "de": "der Branntkalk, der Ätzkalk"
+    },
+    "highly": {
+      "lemma": "highly",
+      "pos": "adverb",
+      "definition": "very; to a high degree",
+      "synonyms": [
+        "very",
+        "extremely",
+        "strongly"
+      ],
+      "de": "hoch, stark"
+    },
+    "reactive": {
+      "lemma": "reactive",
+      "pos": "adjective",
+      "definition": "tending to react chemically with other substances",
+      "synonyms": [
+        "volatile",
+        "unstable",
+        "active"
+      ],
+      "de": "reaktionsfreudig, reaktiv"
+    },
+    "form": {
+      "lemma": "form",
+      "pos": "noun",
+      "definition": "a type or kind of something",
+      "synonyms": [
+        "type",
+        "kind",
+        "variety"
+      ],
+      "de": "die Form, die Art"
+    },
+    "combined": {
+      "lemma": "combine",
+      "pos": "verb",
+      "definition": "to join or mix together",
+      "synonyms": [
+        "mixed",
+        "joined",
+        "blended"
+      ],
+      "de": "kombinieren, vermischen"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "without anything in between",
+      "synonyms": [
+        "straight",
+        "immediately",
+        "at once"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid that forms rain, rivers and seas",
+      "synonyms": [
+        "H2O",
+        "moisture"
+      ],
+      "de": "das Wasser"
+    },
+    "releasing": {
+      "lemma": "release",
+      "pos": "verb",
+      "definition": "letting something out",
+      "synonyms": [
+        "giving off",
+        "emitting",
+        "producing"
+      ],
+      "de": "freisetzen"
+    },
+    "intense": {
+      "lemma": "intense",
+      "pos": "adjective",
+      "definition": "very strong",
+      "synonyms": [
+        "extreme",
+        "fierce",
+        "powerful"
+      ],
+      "de": "intensiv, stark"
+    },
+    "heat": {
+      "lemma": "heat",
+      "pos": "noun",
+      "definition": "high temperature; warmth",
+      "synonyms": [
+        "warmth",
+        "hotness"
+      ],
+      "de": "die Hitze, die Wärme"
+    },
+    "cracks": {
+      "lemma": "crack",
+      "pos": "noun",
+      "definition": "a thin break in a hard surface",
+      "synonyms": [
+        "fissures",
+        "splits",
+        "fractures"
+      ],
+      "de": "der Riss"
+    },
+    "seeps": {
+      "lemma": "seep",
+      "pos": "verb",
+      "definition": "to flow slowly through small openings",
+      "synonyms": [
+        "trickles",
+        "leaks",
+        "oozes"
+      ],
+      "de": "sickern"
+    },
+    "dissolve": {
+      "lemma": "dissolve",
+      "pos": "verb",
+      "definition": "to break down and mix into a liquid",
+      "synonyms": [
+        "melt",
+        "liquefy",
+        "disperse"
+      ],
+      "de": "sich auflösen"
+    },
+    "recrystallize": {
+      "lemma": "recrystallize",
+      "pos": "verb",
+      "definition": "to form crystals again after dissolving",
+      "synonyms": [
+        "re-form crystals",
+        "resolidify"
+      ],
+      "de": "rekristallisieren"
+    },
+    "calcium": {
+      "lemma": "calcium carbonate",
+      "pos": "noun",
+      "definition": "(in \"calcium carbonate\") the hard white mineral of chalk and limestone",
+      "synonyms": [
+        "limestone",
+        "chalk"
+      ],
+      "de": "das Calcium"
+    },
+    "carbonate": {
+      "lemma": "calcium carbonate",
+      "pos": "noun",
+      "definition": "(in \"calcium carbonate\") the hard white mineral of chalk and limestone",
+      "synonyms": [
+        "limestone",
+        "chalk"
+      ],
+      "de": "das Carbonat, das Calciumcarbonat"
+    },
+    "filling": {
+      "lemma": "fill",
+      "pos": "verb",
+      "definition": "making a space full",
+      "synonyms": [
+        "plugging",
+        "sealing",
+        "closing"
+      ],
+      "de": "füllen"
+    },
+    "tests": {
+      "lemma": "test",
+      "pos": "noun",
+      "definition": "an experiment to find out how something works",
+      "synonyms": [
+        "experiments",
+        "trials",
+        "trial runs"
+      ],
+      "de": "der Test, der Versuch"
+    },
+    "cracked": {
+      "lemma": "cracked",
+      "pos": "adjective",
+      "definition": "having thin breaks in the surface",
+      "synonyms": [
+        "fractured",
+        "split",
+        "broken"
+      ],
+      "de": "gerissen, mit Rissen"
+    },
+    "samples": {
+      "lemma": "sample",
+      "pos": "noun",
+      "definition": "a small piece made or taken for testing",
+      "synonyms": [
+        "specimens",
+        "test pieces"
+      ],
+      "de": "die Probe"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce by putting materials together",
+      "synonyms": [
+        "produced",
+        "prepared",
+        "mixed"
+      ],
+      "de": "herstellen"
+    },
+    "sealed": {
+      "lemma": "seal",
+      "pos": "verb",
+      "definition": "to close up completely so that nothing gets through",
+      "synonyms": [
+        "closed",
+        "plugged",
+        "healed"
+      ],
+      "de": "sich schließen, abdichten"
+    },
+    "weeks": {
+      "lemma": "week",
+      "pos": "noun",
+      "definition": "a period of seven days",
+      "synonyms": [
+        "seven days"
+      ],
+      "de": "die Woche"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "written down",
+        "made",
+        "jotted down"
+      ],
+      "de": "(Notizen) machen, anfertigen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short piece of writing that helps you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "present": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to show or describe something to others",
+      "synonyms": [
+        "set out",
+        "describe",
+        "introduce"
+      ],
+      "de": "darstellen"
+    },
+    "experimental": {
+      "lemma": "experimental",
+      "pos": "adjective",
+      "definition": "coming from scientific experiments",
+      "synonyms": [
+        "empirical",
+        "test-based",
+        "laboratory"
+      ],
+      "de": "experimentell"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "signs": {
+      "lemma": "sign",
+      "pos": "noun",
+      "definition": "something that shows that something else exists or is true",
+      "synonyms": [
+        "indications",
+        "marks",
+        "evidence"
+      ],
+      "de": "das Zeichen, das Anzeichen"
+    },
+    "hot-mixed": {
+      "lemma": "hot-mixed",
+      "pos": "adjective",
+      "definition": "made by hot mixing, with quicklime added directly to water",
+      "synonyms": [
+        "heat-mixed",
+        "quicklime-mixed"
+      ],
+      "de": "heiß gemischt"
+    },
+    "help": {
+      "lemma": "help",
+      "pos": "verb",
+      "definition": "to make something easier or possible",
+      "synonyms": [
+        "aid",
+        "assist",
+        "enable"
+      ],
+      "de": "helfen"
+    },
+    "repair": {
+      "lemma": "repair",
+      "pos": "verb",
+      "definition": "to fix something that is damaged",
+      "synonyms": [
+        "mend",
+        "fix",
+        "restore"
+      ],
+      "de": "reparieren"
+    },
+    "audience": {
+      "lemma": "audience",
+      "pos": "noun",
+      "definition": "the people who read or hear something",
+      "synonyms": [
+        "readers",
+        "listeners",
+        "public"
+      ],
+      "de": "das Publikum, die Leserschaft"
+    },
+    "unfamiliar": {
+      "lemma": "unfamiliar",
+      "pos": "adjective",
+      "definition": "not having knowledge of something",
+      "synonyms": [
+        "unacquainted",
+        "new to",
+        "uninformed"
+      ],
+      "de": "nicht vertraut"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "quicklime-free": {
+      "lemma": "quicklime-free",
+      "pos": "adjective",
+      "definition": "made without quicklime",
+      "synonyms": [
+        "without quicklime",
+        "quicklime-less"
+      ],
+      "de": "ohne Branntkalk"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "definition": "used instead of repeating a noun (\"ones\" = samples)",
+      "synonyms": [
+        "those",
+        "samples"
+      ],
+      "de": "die (Proben)"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to be present in a place (\"found in\")",
+      "synonyms": [
+        "present",
+        "located",
+        "existing"
+      ],
+      "de": "vorkommen, sich finden"
+    }
+  }
+}

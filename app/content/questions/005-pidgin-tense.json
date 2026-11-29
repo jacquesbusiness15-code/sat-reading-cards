@@ -1,0 +1,1002 @@
+{
+  "id": "q-pidgin-tense",
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "blocks": [
+    {
+      "label": "Text 1",
+      "text": "Many linguists hold that pidgins—simplified contact languages that arise when speakers with no common tongue must communicate—are invariably structurally impoverished, lacking grammatical machinery, such as consistent tense marking, that native languages possess. On this view, such machinery emerges only after a pidgin acquires native speakers and becomes a creole."
+    },
+    {
+      "label": "Text 2",
+      "text": "Examining a century of trade records and missionary transcriptions from a pidgin once spoken along the Gulf of Guinea, linguist Teodor Vass found that adult speakers who had learned the language as a second tongue had begun marking future events with a single particle, which appears before the verb in nearly every recorded sentence about the future. Throughout the period the records cover, the pidgin was used chiefly at seasonal markets, where traders from different language communities met for a few weeks each year before returning home."
+    }
+  ],
+  "question": "Based on the texts, how would Vass (Text 2) most likely respond to the view presented in Text 1?",
+  "choices": {
+    "A": "By agreeing that pidgins lack consistent tense marking but questioning whether creoles develop such marking",
+    "B": "By arguing that the distinction between pidgins and creoles is not useful for describing contact languages",
+    "C": "By suggesting that the language he studied was already a creole, since its speakers marked tense consistently",
+    "D": "By contending that at least some grammatical machinery can develop in a contact language before it has native speakers"
+  },
+  "answer": "D",
+  "explanation": "Text 1 says tense marking appears only after a pidgin gets native speakers. Vass found regular tense marking among adults who had learned the pidgin as a second tongue, at a time when it was used only for a few weeks a year at seasonal markets. In those conditions no one could have been raised speaking it as a first language, so it had no native speakers yet. At least one case contradicts the \"only after\" claim. The cautious \"at least some\" matches one documented case.",
+  "why": {
+    "A": "Half right in the wrong direction. Vass's evidence goes against the claim that pidgins lack consistent tense marking, and he says nothing about creoles.",
+    "B": "Goes too far. Vass's finding concerns when grammar develops, not whether the pidgin/creole distinction is useful.",
+    "C": "Reverses the logic. By Text 1's definition a creole has native speakers; a language used only at seasonal markets by adults who went home to other languages had no native speakers. He would challenge the view, not reclassify the language to fit it."
+  },
+  "glossary": {
+    "linguists": {
+      "lemma": "linguist",
+      "pos": "noun",
+      "definition": "a scientist who studies language",
+      "synonyms": [
+        "language scientist",
+        "language expert",
+        "philologist"
+      ],
+      "de": "der Sprachwissenschaftler, der Linguist"
+    },
+    "hold": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to believe or claim that something is true",
+      "synonyms": [
+        "believe",
+        "maintain",
+        "claim",
+        "contend"
+      ],
+      "de": "die Ansicht vertreten, behaupten"
+    },
+    "pidgins": {
+      "lemma": "pidgin",
+      "pos": "noun",
+      "definition": "a simple mixed language used by people who have no language in common",
+      "synonyms": [
+        "contact language",
+        "trade language",
+        "lingua franca"
+      ],
+      "de": "die Pidginsprache"
+    },
+    "simplified": {
+      "lemma": "simplify",
+      "pos": "verb",
+      "definition": "made simpler or easier, with fewer complicated parts",
+      "synonyms": [
+        "reduced",
+        "streamlined",
+        "basic"
+      ],
+      "de": "vereinfacht"
+    },
+    "contact": {
+      "lemma": "contact",
+      "pos": "noun",
+      "definition": "meeting and communication between groups of people (here in \"contact language\": a language that arises when groups meet)",
+      "synonyms": [
+        "interaction",
+        "encounter",
+        "communication"
+      ],
+      "de": "der Kontakt (Kontaktsprache)"
+    },
+    "languages": {
+      "lemma": "language",
+      "pos": "noun",
+      "definition": "a system of words and grammar used by a group of people to communicate",
+      "synonyms": [
+        "tongue",
+        "speech",
+        "idiom"
+      ],
+      "de": "die Sprache"
+    },
+    "arise": {
+      "lemma": "arise",
+      "pos": "verb",
+      "definition": "to begin to exist; to come into being",
+      "synonyms": [
+        "emerge",
+        "develop",
+        "appear",
+        "originate"
+      ],
+      "de": "entstehen, aufkommen"
+    },
+    "speakers": {
+      "lemma": "speaker",
+      "pos": "noun",
+      "definition": "a person who speaks a particular language",
+      "synonyms": [
+        "user",
+        "talker"
+      ],
+      "de": "der Sprecher"
+    },
+    "common": {
+      "lemma": "common",
+      "pos": "adjective",
+      "definition": "shared by two or more people or groups",
+      "synonyms": [
+        "shared",
+        "mutual",
+        "joint"
+      ],
+      "de": "gemeinsam"
+    },
+    "tongue": {
+      "lemma": "tongue",
+      "pos": "noun",
+      "definition": "a language",
+      "synonyms": [
+        "language",
+        "speech",
+        "idiom"
+      ],
+      "de": "die Sprache, die Zunge (gehoben für Sprache)"
+    },
+    "communicate": {
+      "lemma": "communicate",
+      "pos": "verb",
+      "definition": "to share information or ideas with others",
+      "synonyms": [
+        "talk",
+        "converse",
+        "exchange ideas"
+      ],
+      "de": "kommunizieren, sich verständigen"
+    },
+    "invariably": {
+      "lemma": "invariably",
+      "pos": "adverb",
+      "definition": "always, in every case, without exception",
+      "synonyms": [
+        "always",
+        "without exception",
+        "consistently"
+      ],
+      "de": "ausnahmslos, stets"
+    },
+    "structurally": {
+      "lemma": "structurally",
+      "pos": "adverb",
+      "definition": "in terms of how the parts of something are built or organized",
+      "synonyms": [
+        "organizationally",
+        "formally",
+        "in structure"
+      ],
+      "de": "strukturell"
+    },
+    "impoverished": {
+      "lemma": "impoverished",
+      "pos": "adjective",
+      "definition": "poor; lacking in richness or important parts",
+      "synonyms": [
+        "poor",
+        "deficient",
+        "depleted",
+        "meager"
+      ],
+      "de": "verarmt, dürftig"
+    },
+    "lacking": {
+      "lemma": "lack",
+      "pos": "verb",
+      "definition": "not having something that is needed or expected",
+      "synonyms": [
+        "missing",
+        "without",
+        "short of"
+      ],
+      "de": "ohne, mangelnd (etwas nicht haben)"
+    },
+    "grammatical": {
+      "lemma": "grammatical",
+      "pos": "adjective",
+      "definition": "relating to grammar, the rules for forming words and sentences",
+      "synonyms": [
+        "syntactic",
+        "structural",
+        "linguistic"
+      ],
+      "de": "grammatisch, grammatikalisch"
+    },
+    "machinery": {
+      "lemma": "machinery",
+      "pos": "noun",
+      "definition": "a system of parts that work together (here: the tools or structures of a language's grammar)",
+      "synonyms": [
+        "apparatus",
+        "mechanism",
+        "system"
+      ],
+      "de": "die Mechanismen, der Apparat"
+    },
+    "consistent": {
+      "lemma": "consistent",
+      "pos": "adjective",
+      "definition": "always done in the same way; regular",
+      "synonyms": [
+        "regular",
+        "uniform",
+        "systematic",
+        "steady"
+      ],
+      "de": "einheitlich, konsequent"
+    },
+    "tense": {
+      "lemma": "tense",
+      "pos": "noun",
+      "definition": "a verb form that shows the time of an action (past, present, future)",
+      "synonyms": [
+        "verb time",
+        "time marking"
+      ],
+      "de": "die Zeitform, das Tempus"
+    },
+    "marking": {
+      "lemma": "marking",
+      "pos": "noun",
+      "definition": "the use of a word part or small word to show a grammatical feature",
+      "synonyms": [
+        "indication",
+        "signaling",
+        "labeling"
+      ],
+      "de": "die Markierung, die Kennzeichnung"
+    },
+    "native": {
+      "lemma": "native",
+      "pos": "adjective",
+      "definition": "learned as one's first language from birth (native speaker: someone who grew up speaking the language)",
+      "synonyms": [
+        "first",
+        "mother",
+        "indigenous"
+      ],
+      "de": "Mutter- (Muttersprache, Muttersprachler)"
+    },
+    "possess": {
+      "lemma": "possess",
+      "pos": "verb",
+      "definition": "to have or own something",
+      "synonyms": [
+        "have",
+        "own",
+        "hold"
+      ],
+      "de": "besitzen"
+    },
+    "view": {
+      "lemma": "view",
+      "pos": "noun",
+      "definition": "an opinion or way of thinking about something",
+      "synonyms": [
+        "opinion",
+        "position",
+        "belief",
+        "perspective"
+      ],
+      "de": "die Ansicht, die Auffassung"
+    },
+    "emerges": {
+      "lemma": "emerge",
+      "pos": "verb",
+      "definition": "to come into existence; to appear",
+      "synonyms": [
+        "arises",
+        "develops",
+        "appears",
+        "forms"
+      ],
+      "de": "entstehen, auftauchen"
+    },
+    "pidgin": {
+      "lemma": "pidgin",
+      "pos": "noun",
+      "definition": "a simple mixed language used by people who have no language in common",
+      "synonyms": [
+        "contact language",
+        "trade language",
+        "lingua franca"
+      ],
+      "de": "die Pidginsprache"
+    },
+    "acquires": {
+      "lemma": "acquire",
+      "pos": "verb",
+      "definition": "to get or gain something",
+      "synonyms": [
+        "gains",
+        "obtains",
+        "develops"
+      ],
+      "de": "erwerben, bekommen"
+    },
+    "becomes": {
+      "lemma": "become",
+      "pos": "verb",
+      "definition": "to begin to be something; to change into",
+      "synonyms": [
+        "turns into",
+        "develops into",
+        "grows into"
+      ],
+      "de": "werden"
+    },
+    "creole": {
+      "lemma": "creole",
+      "pos": "noun",
+      "definition": "a full language that develops from a pidgin when children learn it as their first language",
+      "synonyms": [
+        "mixed language",
+        "native contact language"
+      ],
+      "de": "die Kreolsprache"
+    },
+    "examining": {
+      "lemma": "examine",
+      "pos": "verb",
+      "definition": "to look at something carefully in order to learn about it",
+      "synonyms": [
+        "studying",
+        "analyzing",
+        "inspecting",
+        "investigating"
+      ],
+      "de": "untersuchen, prüfen"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years"
+      ],
+      "de": "das Jahrhundert"
+    },
+    "trade": {
+      "lemma": "trade",
+      "pos": "noun",
+      "definition": "the buying and selling of goods",
+      "synonyms": [
+        "commerce",
+        "business",
+        "exchange"
+      ],
+      "de": "der Handel"
+    },
+    "records": {
+      "lemma": "record",
+      "pos": "noun",
+      "definition": "written documents that keep information about past events",
+      "synonyms": [
+        "documents",
+        "files",
+        "accounts",
+        "archives"
+      ],
+      "de": "die Aufzeichnungen, die Unterlagen"
+    },
+    "missionary": {
+      "lemma": "missionary",
+      "pos": "adjective",
+      "definition": "relating to people sent to another country to spread their religion",
+      "synonyms": [
+        "evangelical",
+        "religious"
+      ],
+      "de": "Missions-, missionarisch"
+    },
+    "transcriptions": {
+      "lemma": "transcription",
+      "pos": "noun",
+      "definition": "a written copy of spoken words",
+      "synonyms": [
+        "written record",
+        "copy",
+        "transcript"
+      ],
+      "de": "die Transkription, die Niederschrift"
+    },
+    "spoken": {
+      "lemma": "speak",
+      "pos": "verb",
+      "definition": "used for talking (said of a language)",
+      "synonyms": [
+        "used",
+        "talked",
+        "uttered"
+      ],
+      "de": "gesprochen"
+    },
+    "gulf": {
+      "lemma": "Gulf",
+      "pos": "proper noun",
+      "definition": "part of the name \"Gulf of Guinea\"; a gulf is a large area of sea partly surrounded by land",
+      "synonyms": [
+        "bay",
+        "inlet"
+      ],
+      "de": "der Golf (Golf von Guinea)"
+    },
+    "guinea": {
+      "lemma": "Guinea",
+      "pos": "proper noun",
+      "definition": "part of the name \"Gulf of Guinea\", the sea area off the coast of West Africa",
+      "synonyms": [],
+      "de": "Guinea (Golf von Guinea, Meeresgebiet vor Westafrika)"
+    },
+    "linguist": {
+      "lemma": "linguist",
+      "pos": "noun",
+      "definition": "a scientist who studies language",
+      "synonyms": [
+        "language scientist",
+        "language expert",
+        "philologist"
+      ],
+      "de": "der Sprachwissenschaftler, der Linguist"
+    },
+    "teodor": {
+      "lemma": "Teodor",
+      "pos": "proper noun",
+      "definition": "first name of the linguist Teodor Vass",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Linguisten"
+    },
+    "vass": {
+      "lemma": "Vass",
+      "pos": "proper noun",
+      "definition": "Teodor Vass, the linguist whose research is described in Text 2",
+      "synonyms": [],
+      "de": "fiktiver Linguist"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discovered",
+        "learned",
+        "determined",
+        "observed"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "adult": {
+      "lemma": "adult",
+      "pos": "adjective",
+      "definition": "fully grown; no longer a child",
+      "synonyms": [
+        "grown-up",
+        "mature"
+      ],
+      "de": "erwachsen"
+    },
+    "learned": {
+      "lemma": "learn",
+      "pos": "verb",
+      "definition": "to gain knowledge or a skill by study or experience",
+      "synonyms": [
+        "acquired",
+        "picked up",
+        "mastered"
+      ],
+      "de": "lernen, erlernen"
+    },
+    "language": {
+      "lemma": "language",
+      "pos": "noun",
+      "definition": "a system of words and grammar used by a group of people to communicate",
+      "synonyms": [
+        "tongue",
+        "speech",
+        "idiom"
+      ],
+      "de": "die Sprache"
+    },
+    "begun": {
+      "lemma": "begin",
+      "pos": "verb",
+      "definition": "to start doing something",
+      "synonyms": [
+        "started",
+        "commenced",
+        "initiated"
+      ],
+      "de": "anfangen, beginnen"
+    },
+    "future": {
+      "lemma": "future",
+      "pos": "noun",
+      "definition": "the time that will come after now",
+      "synonyms": [
+        "time to come",
+        "days ahead",
+        "what lies ahead"
+      ],
+      "de": "die Zukunft"
+    },
+    "events": {
+      "lemma": "event",
+      "pos": "noun",
+      "definition": "something that happens",
+      "synonyms": [
+        "happenings",
+        "occurrences",
+        "incidents"
+      ],
+      "de": "das Ereignis"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "definition": "only one",
+      "synonyms": [
+        "one",
+        "sole",
+        "lone",
+        "individual"
+      ],
+      "de": "einzig, einzeln"
+    },
+    "particle": {
+      "lemma": "particle",
+      "pos": "noun",
+      "definition": "a short word that has a grammatical function but does not change form",
+      "synonyms": [
+        "function word",
+        "grammatical word",
+        "marker"
+      ],
+      "de": "die Partikel"
+    },
+    "appears": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to be found or seen in a certain place",
+      "synonyms": [
+        "occurs",
+        "is found",
+        "shows up"
+      ],
+      "de": "erscheinen, vorkommen"
+    },
+    "verb": {
+      "lemma": "verb",
+      "pos": "noun",
+      "definition": "a word that describes an action or state, such as \"run\" or \"be\"",
+      "synonyms": [
+        "action word",
+        "predicate"
+      ],
+      "de": "das Verb"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost; not quite",
+      "synonyms": [
+        "almost",
+        "practically",
+        "virtually"
+      ],
+      "de": "fast, beinahe"
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "verb",
+      "definition": "written down so that it can be kept",
+      "synonyms": [
+        "documented",
+        "written down",
+        "noted"
+      ],
+      "de": "aufgezeichnet, festgehalten"
+    },
+    "sentence": {
+      "lemma": "sentence",
+      "pos": "noun",
+      "definition": "a group of words that expresses a complete thought",
+      "synonyms": [
+        "statement",
+        "utterance",
+        "clause"
+      ],
+      "de": "der Satz"
+    },
+    "throughout": {
+      "lemma": "throughout",
+      "pos": "preposition",
+      "definition": "during the whole of a period of time",
+      "synonyms": [
+        "during",
+        "all through",
+        "for the whole of"
+      ],
+      "de": "während des gesamten, hindurch"
+    },
+    "period": {
+      "lemma": "period",
+      "pos": "noun",
+      "definition": "a length of time",
+      "synonyms": [
+        "time",
+        "era",
+        "span",
+        "stretch"
+      ],
+      "de": "der Zeitraum"
+    },
+    "cover": {
+      "lemma": "cover",
+      "pos": "verb",
+      "definition": "to deal with or include a certain time or topic",
+      "synonyms": [
+        "include",
+        "span",
+        "document",
+        "deal with"
+      ],
+      "de": "umfassen, abdecken"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employed",
+        "utilized",
+        "applied"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "chiefly": {
+      "lemma": "chiefly",
+      "pos": "adverb",
+      "definition": "mainly; mostly",
+      "synonyms": [
+        "mainly",
+        "mostly",
+        "primarily",
+        "principally"
+      ],
+      "de": "hauptsächlich, vor allem"
+    },
+    "seasonal": {
+      "lemma": "seasonal",
+      "pos": "adjective",
+      "definition": "happening only at a certain time of the year",
+      "synonyms": [
+        "periodic",
+        "yearly",
+        "occasional"
+      ],
+      "de": "saisonal, jahreszeitlich"
+    },
+    "markets": {
+      "lemma": "market",
+      "pos": "noun",
+      "definition": "a place where people meet to buy and sell goods",
+      "synonyms": [
+        "marketplaces",
+        "bazaars",
+        "fairs"
+      ],
+      "de": "der Markt"
+    },
+    "traders": {
+      "lemma": "trader",
+      "pos": "noun",
+      "definition": "a person who buys and sells goods",
+      "synonyms": [
+        "merchants",
+        "dealers",
+        "sellers"
+      ],
+      "de": "der Händler"
+    },
+    "different": {
+      "lemma": "different",
+      "pos": "adjective",
+      "definition": "not the same as another",
+      "synonyms": [
+        "distinct",
+        "various",
+        "separate"
+      ],
+      "de": "verschieden, unterschiedlich"
+    },
+    "communities": {
+      "lemma": "community",
+      "pos": "noun",
+      "definition": "a group of people who share something, such as a language or place",
+      "synonyms": [
+        "groups",
+        "populations",
+        "societies"
+      ],
+      "de": "die Gemeinschaft"
+    },
+    "met": {
+      "lemma": "meet",
+      "pos": "verb",
+      "definition": "to come together in the same place",
+      "synonyms": [
+        "gathered",
+        "came together",
+        "assembled"
+      ],
+      "de": "sich treffen"
+    },
+    "weeks": {
+      "lemma": "week",
+      "pos": "noun",
+      "definition": "a period of seven days",
+      "synonyms": [
+        "seven days"
+      ],
+      "de": "die Woche"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "returning": {
+      "lemma": "return",
+      "pos": "verb",
+      "definition": "to go back to a place",
+      "synonyms": [
+        "going back",
+        "coming back",
+        "heading back"
+      ],
+      "de": "zurückkehren"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "adverb",
+      "definition": "to the place where one lives",
+      "synonyms": [
+        "homeward",
+        "back"
+      ],
+      "de": "nach Hause"
+    },
+    "based": {
+      "lemma": "base",
+      "pos": "verb",
+      "definition": "used in \"based on\": using something as the reason or starting point",
+      "synonyms": [
+        "founded",
+        "grounded",
+        "relying"
+      ],
+      "de": "basierend (auf), ausgehend (von)"
+    },
+    "texts": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a written passage",
+      "synonyms": [
+        "passages",
+        "writings",
+        "excerpts"
+      ],
+      "de": "der Text"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a written passage",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "respond": {
+      "lemma": "respond",
+      "pos": "verb",
+      "definition": "to react or reply to something",
+      "synonyms": [
+        "reply",
+        "react",
+        "answer"
+      ],
+      "de": "reagieren, antworten"
+    },
+    "presented": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to show or describe something to others",
+      "synonyms": [
+        "described",
+        "put forward",
+        "offered",
+        "stated"
+      ],
+      "de": "darlegen, präsentieren"
+    },
+    "agreeing": {
+      "lemma": "agree",
+      "pos": "verb",
+      "definition": "to have the same opinion as someone",
+      "synonyms": [
+        "concurring",
+        "accepting",
+        "going along with"
+      ],
+      "de": "zustimmen, übereinstimmen"
+    },
+    "lack": {
+      "lemma": "lack",
+      "pos": "verb",
+      "definition": "to not have something that is needed or expected",
+      "synonyms": [
+        "be without",
+        "miss",
+        "be short of"
+      ],
+      "de": "nicht haben, fehlen"
+    },
+    "questioning": {
+      "lemma": "question",
+      "pos": "verb",
+      "definition": "to express doubt about something",
+      "synonyms": [
+        "doubting",
+        "challenging",
+        "disputing"
+      ],
+      "de": "in Frage stellen, anzweifeln"
+    },
+    "creoles": {
+      "lemma": "creole",
+      "pos": "noun",
+      "definition": "a full language that develops from a pidgin when children learn it as their first language",
+      "synonyms": [
+        "mixed languages",
+        "native contact languages"
+      ],
+      "de": "die Kreolsprache"
+    },
+    "develop": {
+      "lemma": "develop",
+      "pos": "verb",
+      "definition": "to grow or come into existence gradually",
+      "synonyms": [
+        "evolve",
+        "form",
+        "emerge",
+        "arise"
+      ],
+      "de": "sich entwickeln, entstehen"
+    },
+    "arguing": {
+      "lemma": "argue",
+      "pos": "verb",
+      "definition": "to give reasons to support an opinion",
+      "synonyms": [
+        "claiming",
+        "contending",
+        "maintaining"
+      ],
+      "de": "argumentieren, behaupten"
+    },
+    "distinction": {
+      "lemma": "distinction",
+      "pos": "noun",
+      "definition": "a difference that is made between two things",
+      "synonyms": [
+        "difference",
+        "contrast",
+        "division",
+        "separation"
+      ],
+      "de": "die Unterscheidung"
+    },
+    "useful": {
+      "lemma": "useful",
+      "pos": "adjective",
+      "definition": "helpful for a purpose",
+      "synonyms": [
+        "helpful",
+        "valuable",
+        "practical"
+      ],
+      "de": "nützlich, sinnvoll"
+    },
+    "describing": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "characterizing",
+        "depicting",
+        "explaining"
+      ],
+      "de": "beschreiben"
+    },
+    "suggesting": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to put forward an idea for consideration",
+      "synonyms": [
+        "proposing",
+        "implying",
+        "indicating"
+      ],
+      "de": "nahelegen, andeuten, vorschlagen"
+    },
+    "studied": {
+      "lemma": "study",
+      "pos": "verb",
+      "definition": "to examine something carefully in order to learn about it",
+      "synonyms": [
+        "examined",
+        "researched",
+        "investigated"
+      ],
+      "de": "untersuchen, erforschen"
+    },
+    "marked": {
+      "lemma": "mark",
+      "pos": "verb",
+      "definition": "to show a grammatical feature using a word or word part",
+      "synonyms": [
+        "indicated",
+        "signaled",
+        "showed"
+      ],
+      "de": "markieren, kennzeichnen"
+    },
+    "consistently": {
+      "lemma": "consistently",
+      "pos": "adverb",
+      "definition": "always in the same way; regularly",
+      "synonyms": [
+        "regularly",
+        "uniformly",
+        "reliably",
+        "systematically"
+      ],
+      "de": "einheitlich, durchgängig"
+    },
+    "contending": {
+      "lemma": "contend",
+      "pos": "verb",
+      "definition": "to state firmly that something is true",
+      "synonyms": [
+        "arguing",
+        "maintaining",
+        "asserting",
+        "claiming"
+      ],
+      "de": "behaupten, die Ansicht vertreten"
+    }
+  }
+}

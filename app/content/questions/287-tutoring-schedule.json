@@ -1,0 +1,885 @@
+{
+  "id": "q-tutoring-schedule",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "blocks": [
+    {
+      "text": "Small-group math tutoring programs held during the school day tend to produce larger gains than those held after school. The comparison is muddied, though: students skip optional after-school sessions far more often than sessions built into their timetable, so that, over a week, they sit through fewer of them, which has led some researchers to suspect that the in-school advantage simply reflects how much tutoring students actually receive. Education economist Delphine Arceneaux, who evaluated four district programs, disagrees: in her view, the schedule itself confers a benefit, perhaps because tutors who work during the school day can coordinate with classroom teachers."
+    }
+  ],
+  "table": {
+    "title": "Four tutoring programs evaluated by Arceneaux",
+    "columns": [
+      "Program",
+      "Schedule",
+      "Sessions offered per week",
+      "Sessions attended (%)",
+      "Gain (months of learning)"
+    ],
+    "rows": [
+      [
+        "P",
+        "In school",
+        "2",
+        "90",
+        "3.4"
+      ],
+      [
+        "Q",
+        "After school",
+        "4",
+        "45",
+        "1.9"
+      ],
+      [
+        "R",
+        "In school",
+        "3",
+        "80",
+        "3.9"
+      ],
+      [
+        "S",
+        "After school",
+        "2",
+        "80",
+        "1.7"
+      ]
+    ]
+  },
+  "question": "Which choice most effectively uses data from the table to support Arceneaux's argument?",
+  "choices": {
+    "A": "In-school Program R and after-school Program S had identical attendance rates of 80 percent, yet R's gain of 3.9 months was more than twice S's gain of 1.7.",
+    "B": "After-school Program Q offered four sessions a week, more than any other program, but its attendance rate of 45 percent was the lowest of the four.",
+    "C": "Students in in-school Program P attended 90 percent of two weekly sessions and gained 3.4 months, while those in after-school Program Q attended 45 percent of four and gained 1.9.",
+    "D": "In-school Program R produced the largest gain, 3.9 months, and its students, attending 80 percent of three weekly sessions, sat through more tutoring than those in any other program."
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "Two steps. The skeptics' point is not about attendance rates as such but about \"how much tutoring students actually receive\": the number of sessions they sit through each week. So support for Arceneaux needs an in-school and an after-school program whose students received the same amount of tutoring, which takes a small calculation. P's students attended 90 percent of 2 sessions (1.8 a week) and Q's attended 45 percent of 4 (also 1.8 a week), yet P gained 3.4 months to Q's 1.9. With the amount of tutoring equal, the in-school program still did far better, so the schedule itself appears to matter.",
+  "why": {
+    "A": "The strongest trap. The attendance rates match, which looks like a controlled comparison, but R offered three sessions a week and S only two, so R's students sat through 2.4 sessions a week to S's 1.6. R's larger gain could still be the extra tutoring the skeptics point to.",
+    "B": "True but unresponsive. It illustrates the skeptics' premise that after-school sessions are often skipped; it says nothing about gains, so it cannot show that the schedule helps.",
+    "D": "Accurate, but it supports the skeptics: the program whose students received the most tutoring also gained the most, which is just what the view that the advantage reflects the amount of tutoring predicts."
+  },
+  "glossary": {
+    "small-group": {
+      "lemma": "small-group",
+      "pos": "adjective",
+      "definition": "done with a few people at a time",
+      "synonyms": [
+        "small-class",
+        "few-student"
+      ],
+      "de": "in Kleingruppen"
+    },
+    "math": {
+      "lemma": "math",
+      "pos": "noun",
+      "definition": "mathematics; used here before a noun",
+      "synonyms": [
+        "mathematics",
+        "arithmetic"
+      ],
+      "de": "die Mathematik"
+    },
+    "tutoring": {
+      "lemma": "tutoring",
+      "pos": "noun",
+      "definition": "extra teaching given to one student or a small group",
+      "synonyms": [
+        "coaching",
+        "instruction",
+        "teaching"
+      ],
+      "de": "die Nachhilfe"
+    },
+    "programs": {
+      "lemma": "program",
+      "pos": "noun",
+      "definition": "a planned set of activities",
+      "synonyms": [
+        "schemes",
+        "courses",
+        "initiatives"
+      ],
+      "de": "die Programme"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to organize and run a meeting or event",
+      "synonyms": [
+        "run",
+        "conducted",
+        "scheduled"
+      ],
+      "de": "abhalten, durchführen"
+    },
+    "school": {
+      "lemma": "school",
+      "pos": "noun",
+      "definition": "a place where children are taught",
+      "synonyms": [
+        "schoolhouse",
+        "academy"
+      ],
+      "de": "die Schule"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "the hours of a day spent at work or school (\"school day\")",
+      "synonyms": [
+        "hours",
+        "daytime"
+      ],
+      "de": "der Tag"
+    },
+    "tend": {
+      "lemma": "tend",
+      "pos": "verb",
+      "definition": "to be likely to behave or be a certain way",
+      "synonyms": [
+        "be inclined",
+        "be apt",
+        "be likely"
+      ],
+      "de": "dazu neigen, tendieren"
+    },
+    "produce": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to make or create something",
+      "synonyms": [
+        "make",
+        "create",
+        "generate"
+      ],
+      "de": "erzeugen, hervorbringen"
+    },
+    "larger": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "big (larger = bigger)",
+      "synonyms": [
+        "bigger",
+        "greater"
+      ],
+      "de": "groß (größer)"
+    },
+    "gains": {
+      "lemma": "gain",
+      "pos": "noun",
+      "definition": "an increase or benefit",
+      "synonyms": [
+        "benefits",
+        "profits",
+        "advantages"
+      ],
+      "de": "der Gewinn, der Zuwachs"
+    },
+    "comparison": {
+      "lemma": "comparison",
+      "pos": "noun",
+      "definition": "the act of examining how two things are alike or different",
+      "synonyms": [
+        "contrast",
+        "juxtaposition",
+        "matching"
+      ],
+      "de": "der Vergleich"
+    },
+    "muddied": {
+      "lemma": "muddy",
+      "pos": "verb",
+      "definition": "to make less clear",
+      "synonyms": [
+        "clouded",
+        "confused",
+        "obscured"
+      ],
+      "de": "verunklaren, trüben"
+    },
+    "students": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying",
+      "synonyms": [
+        "pupils",
+        "learners"
+      ],
+      "de": "die Studierenden, die Schüler"
+    },
+    "skip": {
+      "lemma": "skip",
+      "pos": "verb",
+      "definition": "to miss on purpose",
+      "synonyms": [
+        "miss",
+        "cut",
+        "avoid"
+      ],
+      "de": "schwänzen, auslassen"
+    },
+    "optional": {
+      "lemma": "optional",
+      "pos": "adjective",
+      "definition": "that you may choose to do or not",
+      "synonyms": [
+        "voluntary",
+        "elective",
+        "noncompulsory"
+      ],
+      "de": "freiwillig"
+    },
+    "after-school": {
+      "lemma": "after-school",
+      "pos": "adjective",
+      "definition": "held after the end of the school day",
+      "synonyms": [
+        "afternoon",
+        "extracurricular"
+      ],
+      "de": "nachmittäglich, nach dem Unterricht"
+    },
+    "sessions": {
+      "lemma": "session",
+      "pos": "noun",
+      "definition": "a period of time spent on one activity",
+      "synonyms": [
+        "meetings",
+        "classes",
+        "periods"
+      ],
+      "de": "die Sitzung, die Stunde"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "a great deal"
+      ],
+      "de": "weit, viel"
+    },
+    "built": {
+      "lemma": "build",
+      "pos": "verb",
+      "definition": "\"built into\": made a fixed part of",
+      "synonyms": [
+        "fitted",
+        "incorporated",
+        "included"
+      ],
+      "de": "einbauen, fest einplanen"
+    },
+    "timetable": {
+      "lemma": "timetable",
+      "pos": "noun",
+      "definition": "a plan showing when classes take place",
+      "synonyms": [
+        "schedule",
+        "roster",
+        "calendar"
+      ],
+      "de": "der Stundenplan"
+    },
+    "week": {
+      "lemma": "week",
+      "pos": "noun",
+      "definition": "a period of seven days",
+      "synonyms": [
+        "seven days"
+      ],
+      "de": "die Woche"
+    },
+    "sit": {
+      "lemma": "sit",
+      "pos": "verb",
+      "definition": "\"sit through\": to attend from start to end",
+      "synonyms": [
+        "attend",
+        "stay through",
+        "sit out"
+      ],
+      "de": "durchsitzen, teilnehmen an"
+    },
+    "fewer": {
+      "lemma": "few",
+      "pos": "adjective",
+      "definition": "a smaller number of",
+      "synonyms": [
+        "less",
+        "not as many"
+      ],
+      "de": "weniger"
+    },
+    "led": {
+      "lemma": "lead",
+      "pos": "verb",
+      "definition": "to cause someone to do something",
+      "synonyms": [
+        "cause",
+        "prompt",
+        "drive"
+      ],
+      "de": "veranlassen, führen zu"
+    },
+    "researchers": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies something carefully to find out new facts",
+      "synonyms": [
+        "scientist",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Forscher, die Forscherin"
+    },
+    "suspect": {
+      "lemma": "suspect",
+      "pos": "verb",
+      "definition": "to think something is probably true without being sure",
+      "synonyms": [
+        "believe",
+        "suppose",
+        "surmise"
+      ],
+      "de": "vermuten"
+    },
+    "in-school": {
+      "lemma": "in-school",
+      "pos": "adjective",
+      "definition": "held during the school day",
+      "synonyms": [
+        "school-day",
+        "in-class"
+      ],
+      "de": "während des Unterrichts"
+    },
+    "advantage": {
+      "lemma": "advantage",
+      "pos": "noun",
+      "definition": "something that puts one in a better position than others",
+      "synonyms": [
+        "edge",
+        "benefit",
+        "superiority"
+      ],
+      "de": "der Vorteil"
+    },
+    "simply": {
+      "lemma": "simply",
+      "pos": "adverb",
+      "definition": "only; just",
+      "synonyms": [
+        "merely",
+        "only",
+        "just"
+      ],
+      "de": "einfach, bloß"
+    },
+    "reflects": {
+      "lemma": "reflect",
+      "pos": "verb",
+      "definition": "to be a result or sign of something",
+      "synonyms": [
+        "indicate",
+        "show",
+        "express"
+      ],
+      "de": "widerspiegeln"
+    },
+    "actually": {
+      "lemma": "actually",
+      "pos": "adverb",
+      "definition": "in fact; really",
+      "synonyms": [
+        "really",
+        "in fact",
+        "truly"
+      ],
+      "de": "tatsächlich, wirklich"
+    },
+    "receive": {
+      "lemma": "receive",
+      "pos": "verb",
+      "definition": "to be given something",
+      "synonyms": [
+        "get",
+        "be awarded",
+        "win"
+      ],
+      "de": "erhalten, bekommen"
+    },
+    "education": {
+      "lemma": "education",
+      "pos": "noun",
+      "definition": "the process of teaching and learning; its study",
+      "synonyms": [
+        "teaching",
+        "schooling",
+        "pedagogy"
+      ],
+      "de": "die Bildung, die Erziehungswissenschaft"
+    },
+    "economist": {
+      "lemma": "economist",
+      "pos": "noun",
+      "definition": "an expert who studies how money, trade and industry work",
+      "synonyms": [
+        "economic scholar",
+        "financial analyst"
+      ],
+      "de": "der Ökonom, die Ökonomin"
+    },
+    "delphine": {
+      "lemma": "Delphine",
+      "pos": "proper noun",
+      "definition": "first name of Delphine Arceneaux, an education economist in the text (an invented scholar)",
+      "synonyms": [],
+      "de": "Delphine"
+    },
+    "arceneaux": {
+      "lemma": "Arceneaux",
+      "pos": "proper noun",
+      "definition": "family name of Delphine Arceneaux, an education economist in the text (an invented scholar)",
+      "synonyms": [],
+      "de": "Arceneaux"
+    },
+    "evaluated": {
+      "lemma": "evaluate",
+      "pos": "verb",
+      "definition": "to judge how good or useful something is",
+      "synonyms": [
+        "assessed",
+        "judged",
+        "rated"
+      ],
+      "de": "bewertet"
+    },
+    "district": {
+      "lemma": "district",
+      "pos": "noun",
+      "definition": "an area whose public schools are run by one board",
+      "synonyms": [
+        "school district",
+        "area",
+        "region"
+      ],
+      "de": "der Schulbezirk"
+    },
+    "disagrees": {
+      "lemma": "disagree",
+      "pos": "verb",
+      "definition": "to have a different opinion",
+      "synonyms": [
+        "differs",
+        "dissents",
+        "objects"
+      ],
+      "de": "widersprechen, anderer Meinung sein"
+    },
+    "view": {
+      "lemma": "view",
+      "pos": "noun",
+      "definition": "an opinion or way of thinking about something",
+      "synonyms": [
+        "opinion",
+        "position",
+        "belief",
+        "perspective"
+      ],
+      "de": "die Ansicht, die Auffassung"
+    },
+    "schedule": {
+      "lemma": "schedule",
+      "pos": "noun",
+      "definition": "the time when something is planned to happen",
+      "synonyms": [
+        "timing",
+        "timetable",
+        "time slot"
+      ],
+      "de": "der Zeitplan"
+    },
+    "confers": {
+      "lemma": "confer",
+      "pos": "verb",
+      "definition": "to give or grant",
+      "synonyms": [
+        "grants",
+        "bestows",
+        "provides"
+      ],
+      "de": "verleihen, gewähren"
+    },
+    "benefit": {
+      "lemma": "benefit",
+      "pos": "noun",
+      "definition": "an advantage or helpful effect",
+      "synonyms": [
+        "advantage",
+        "gain",
+        "good"
+      ],
+      "de": "der Nutzen, der Vorteil"
+    },
+    "tutors": {
+      "lemma": "tutor",
+      "pos": "noun",
+      "definition": "a person who teaches one student or a small group",
+      "synonyms": [
+        "coaches",
+        "instructors",
+        "teachers"
+      ],
+      "de": "der Nachhilfelehrer"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "verb",
+      "definition": "to do a job",
+      "synonyms": [
+        "serve",
+        "labor",
+        "operate"
+      ],
+      "de": "arbeiten"
+    },
+    "coordinate": {
+      "lemma": "coordinate",
+      "pos": "verb",
+      "definition": "to work together in an organized way",
+      "synonyms": [
+        "cooperate",
+        "organize",
+        "collaborate"
+      ],
+      "de": "sich abstimmen, koordinieren"
+    },
+    "classroom": {
+      "lemma": "classroom",
+      "pos": "noun",
+      "definition": "a room where a class is taught; used here before a noun",
+      "synonyms": [
+        "schoolroom",
+        "class"
+      ],
+      "de": "das Klassenzimmer"
+    },
+    "teachers": {
+      "lemma": "teacher",
+      "pos": "noun",
+      "definition": "a person who teaches in a school",
+      "synonyms": [
+        "instructor",
+        "educator",
+        "tutor"
+      ],
+      "de": "der Lehrer, die Lehrerin"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "definition": "facts and numbers collected for study",
+      "synonyms": [
+        "information",
+        "figures",
+        "statistics"
+      ],
+      "de": "die Daten"
+    },
+    "table": {
+      "lemma": "table",
+      "pos": "noun",
+      "definition": "a set of facts or numbers arranged in rows and columns",
+      "synonyms": [
+        "chart",
+        "grid",
+        "tabulation"
+      ],
+      "de": "die Tabelle"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "verb",
+      "definition": "to agree with and argue in favor of something",
+      "synonyms": [
+        "back",
+        "endorse",
+        "agree with"
+      ],
+      "de": "unterstützen, befürworten"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "definition": "a claim and the reasons given for believing it",
+      "synonyms": [
+        "case",
+        "claim",
+        "reasoning",
+        "thesis"
+      ],
+      "de": "das Argument, die These"
+    },
+    "program": {
+      "lemma": "program",
+      "pos": "noun",
+      "definition": "a planned set of activities",
+      "synonyms": [
+        "scheme",
+        "course",
+        "initiative"
+      ],
+      "de": "das Programm"
+    },
+    "r": {
+      "lemma": "R",
+      "pos": "proper noun",
+      "definition": "a letter used as the name of a tutoring program in the table",
+      "synonyms": [],
+      "de": "R"
+    },
+    "s": {
+      "lemma": "S",
+      "pos": "proper noun",
+      "definition": "a letter used as the name of a tutoring program in the table",
+      "synonyms": [],
+      "de": "S"
+    },
+    "identical": {
+      "lemma": "identical",
+      "pos": "adjective",
+      "definition": "exactly the same in every way",
+      "synonyms": [
+        "the same",
+        "matching",
+        "equal"
+      ],
+      "de": "identisch, gleich"
+    },
+    "attendance": {
+      "lemma": "attendance",
+      "pos": "noun",
+      "definition": "how often people are present at something",
+      "synonyms": [
+        "presence",
+        "turnout"
+      ],
+      "de": "die Teilnahme, die Anwesenheit"
+    },
+    "rates": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "proportions measured against a total",
+      "synonyms": [
+        "proportions",
+        "percentages",
+        "ratios"
+      ],
+      "de": "die Raten"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "definition": "parts out of every hundred",
+      "synonyms": [
+        "per cent",
+        "percentage"
+      ],
+      "de": "das Prozent"
+    },
+    "gain": {
+      "lemma": "gain",
+      "pos": "noun",
+      "definition": "an increase or improvement",
+      "synonyms": [
+        "increase",
+        "improvement",
+        "advance"
+      ],
+      "de": "der Zuwachs"
+    },
+    "months": {
+      "lemma": "month",
+      "pos": "noun",
+      "definition": "one of the twelve periods into which a year is divided",
+      "synonyms": [
+        "four weeks",
+        "calendar month"
+      ],
+      "de": "der Monat"
+    },
+    "twice": {
+      "lemma": "twice",
+      "pos": "adverb",
+      "definition": "two times as much or as many",
+      "synonyms": [
+        "double",
+        "two times",
+        "doubly"
+      ],
+      "de": "doppelt, zweimal"
+    },
+    "q": {
+      "lemma": "Q",
+      "pos": "proper noun",
+      "definition": "a letter used as the name of a tutoring program in the table",
+      "synonyms": [],
+      "de": "Q"
+    },
+    "offered": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to provide",
+      "synonyms": [
+        "provided",
+        "gave",
+        "scheduled"
+      ],
+      "de": "anbieten"
+    },
+    "rate": {
+      "lemma": "rate",
+      "pos": "noun",
+      "definition": "a proportion measured against a total",
+      "synonyms": [
+        "proportion",
+        "percentage",
+        "ratio"
+      ],
+      "de": "die Quote, die Rate"
+    },
+    "lowest": {
+      "lemma": "low",
+      "pos": "adjective",
+      "definition": "small in amount (lowest = smallest)",
+      "synonyms": [
+        "smallest",
+        "least",
+        "minimum"
+      ],
+      "de": "niedrig (am niedrigsten)"
+    },
+    "p": {
+      "lemma": "P",
+      "pos": "proper noun",
+      "definition": "a letter used as the name of a tutoring program in the table",
+      "synonyms": [],
+      "de": "P"
+    },
+    "attended": {
+      "lemma": "attend",
+      "pos": "verb",
+      "definition": "to be present at",
+      "synonyms": [
+        "went to",
+        "were present at",
+        "joined"
+      ],
+      "de": "besuchen, teilnehmen"
+    },
+    "weekly": {
+      "lemma": "weekly",
+      "pos": "adjective",
+      "definition": "happening once each week",
+      "synonyms": [
+        "per week",
+        "each week"
+      ],
+      "de": "wöchentlich"
+    },
+    "gained": {
+      "lemma": "gain",
+      "pos": "verb",
+      "definition": "to get more of something gradually",
+      "synonyms": [
+        "put on",
+        "added",
+        "acquired"
+      ],
+      "de": "zunehmen, gewinnen"
+    },
+    "produced": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to cause or bring about",
+      "synonyms": [
+        "caused",
+        "created",
+        "generated"
+      ],
+      "de": "hervorrufen, erzeugen"
+    },
+    "largest": {
+      "lemma": "large",
+      "pos": "adjective",
+      "definition": "biggest of all",
+      "synonyms": [
+        "biggest",
+        "greatest",
+        "most extensive"
+      ],
+      "de": "größte"
+    },
+    "attending": {
+      "lemma": "attend",
+      "pos": "verb",
+      "definition": "to be present at",
+      "synonyms": [
+        "going to",
+        "being present at",
+        "joining"
+      ],
+      "de": "besuchen, teilnehmen"
+    },
+    "sat": {
+      "lemma": "sit",
+      "pos": "verb",
+      "definition": "\"sat through\": attended from start to end",
+      "synonyms": [
+        "attended",
+        "stayed through"
+      ],
+      "de": "durchsitzen, teilnehmen an"
+    }
+  }
+}

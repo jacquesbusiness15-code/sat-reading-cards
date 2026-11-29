@@ -1,0 +1,310 @@
+{
+  "id": "q-arata-sculptor",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "Trained as a structural engineer before turning to sculpture, ______ steel arcs that appear to defy gravity while resting on remarkably small bases."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "Kenji Arata's works feature",
+    "B": "the works of Kenji Arata feature",
+    "C": "Kenji Arata designs works featuring",
+    "D": "there are, in Kenji Arata's works,"
+  },
+  "answer": "C",
+  "explanation": "The opening phrase describes a person who was trained as an engineer. Whatever follows the comma must be that person. Only choice C puts \"Kenji Arata\" there as the subject.",
+  "why": {
+    "A": "Dangling modifier. The subject is \"works\", and works were not trained as an engineer. The possessive \"Arata's\" does not make him the subject.",
+    "B": "Dangling modifier. The subject is \"works\".",
+    "D": "Dangling modifier. \"There\" cannot have been trained as an engineer."
+  },
+  "glossary": {
+    "trained": {
+      "lemma": "train",
+      "pos": "verb",
+      "definition": "to be taught the skills of a profession",
+      "synonyms": [
+        "schooled",
+        "educated",
+        "qualified"
+      ],
+      "de": "ausbilden, ausgebildet werden"
+    },
+    "structural": {
+      "lemma": "structural",
+      "pos": "adjective",
+      "definition": "relating to the way buildings and other structures are built to stand up",
+      "synonyms": [
+        "construction",
+        "building",
+        "architectural"
+      ],
+      "de": "Bau-, statisch"
+    },
+    "engineer": {
+      "lemma": "engineer",
+      "pos": "noun",
+      "definition": "a person who designs and builds machines, structures or systems",
+      "synonyms": [
+        "designer",
+        "builder",
+        "technician"
+      ],
+      "de": "der Ingenieur, die Ingenieurin"
+    },
+    "turning": {
+      "lemma": "turn",
+      "pos": "verb",
+      "definition": "to begin to do something new (in \"turning to\")",
+      "synonyms": [
+        "switching",
+        "moving on",
+        "changing over"
+      ],
+      "de": "sich zuwenden, umsteigen auf"
+    },
+    "sculpture": {
+      "lemma": "sculpture",
+      "pos": "noun",
+      "definition": "the art of making three-dimensional figures or shapes",
+      "synonyms": [
+        "carving",
+        "modeling",
+        "statuary"
+      ],
+      "de": "die Bildhauerei"
+    },
+    "steel": {
+      "lemma": "steel",
+      "pos": "noun",
+      "definition": "a strong hard metal made of iron and carbon",
+      "synonyms": [
+        "iron alloy",
+        "metal"
+      ],
+      "de": "der Stahl"
+    },
+    "arcs": {
+      "lemma": "arc",
+      "pos": "noun",
+      "definition": "a curved line or shape, like part of a circle",
+      "synonyms": [
+        "curves",
+        "arches",
+        "bows"
+      ],
+      "de": "der Bogen"
+    },
+    "appear": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to seem",
+      "synonyms": [
+        "seem",
+        "look",
+        "give the impression"
+      ],
+      "de": "scheinen, wirken"
+    },
+    "defy": {
+      "lemma": "defy",
+      "pos": "verb",
+      "definition": "to seem to go against or resist something",
+      "synonyms": [
+        "resist",
+        "challenge",
+        "contradict"
+      ],
+      "de": "trotzen, sich widersetzen"
+    },
+    "gravity": {
+      "lemma": "gravity",
+      "pos": "noun",
+      "definition": "the force that pulls objects toward the earth",
+      "synonyms": [
+        "gravitation",
+        "weight",
+        "pull"
+      ],
+      "de": "die Schwerkraft"
+    },
+    "resting": {
+      "lemma": "rest",
+      "pos": "verb",
+      "definition": "to be supported by something",
+      "synonyms": [
+        "sitting",
+        "standing",
+        "lying"
+      ],
+      "de": "ruhen, aufliegen"
+    },
+    "remarkably": {
+      "lemma": "remarkably",
+      "pos": "adverb",
+      "definition": "to a surprising or unusual degree",
+      "synonyms": [
+        "surprisingly",
+        "strikingly",
+        "extraordinarily"
+      ],
+      "de": "bemerkenswert, erstaunlich"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "modest"
+      ],
+      "de": "klein"
+    },
+    "bases": {
+      "lemma": "base",
+      "pos": "noun",
+      "definition": "the bottom part that something stands on",
+      "synonyms": [
+        "foundations",
+        "supports",
+        "footings"
+      ],
+      "de": "der Sockel, die Basis"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahlmöglichkeit, die Antwortoption"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of written language",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "complies",
+        "agrees",
+        "fits"
+      ],
+      "de": "entsprechen, sich richten nach"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule of correct grammar, usage or punctuation",
+      "synonyms": [
+        "rules",
+        "norms",
+        "standards"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "generally accepted as correct and normal (as in \"Standard English\")",
+      "synonyms": [
+        "accepted",
+        "normal",
+        "established"
+      ],
+      "de": "Standard-, normgerecht"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch, die englische Sprache"
+    },
+    "kenji": {
+      "lemma": "Kenji",
+      "pos": "proper noun",
+      "definition": "first name of Kenji Arata, a sculptor",
+      "synonyms": [],
+      "de": "Vorname des Bildhauers Kenji Arata"
+    },
+    "arata": {
+      "lemma": "Arata",
+      "pos": "proper noun",
+      "definition": "Kenji Arata, a sculptor who trained as an engineer",
+      "synonyms": [],
+      "de": "fiktiver Bildhauer, ehemals Bauingenieur"
+    },
+    "works": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "a piece of art made by an artist",
+      "synonyms": [
+        "pieces",
+        "creations",
+        "artworks"
+      ],
+      "de": "das Werk, das Kunstwerk"
+    },
+    "feature": {
+      "lemma": "feature",
+      "pos": "verb",
+      "definition": "to include as an important part",
+      "synonyms": [
+        "include",
+        "contain",
+        "display"
+      ],
+      "de": "aufweisen, zeigen"
+    },
+    "designs": {
+      "lemma": "design",
+      "pos": "verb",
+      "definition": "to plan and create something",
+      "synonyms": [
+        "creates",
+        "devises",
+        "plans"
+      ],
+      "de": "entwerfen, gestalten"
+    },
+    "featuring": {
+      "lemma": "feature",
+      "pos": "verb",
+      "definition": "to include as an important part",
+      "synonyms": [
+        "including",
+        "containing",
+        "displaying"
+      ],
+      "de": "aufweisend, mit"
+    }
+  }
+}

@@ -1,0 +1,917 @@
+{
+  "id": "q-drought-priming",
+  "domain": "Information and Ideas",
+  "skill": "Central Ideas and Details",
+  "blocks": [
+    {
+      "text": "Plants that survive a mild drought often cope better with a later, severe one, a phenomenon known as drought priming. Many researchers attribute it to lasting chemical marks on a plant's DNA that keep stress-response genes ready to switch on. Plant biologist Kenji Morimoto does not dispute that such marks exist, but his experiments with thale cress suggest that they tell only part of the story. Primed plants in his study kept the marks for weeks, yet their advantage in a second drought faded within about ten days. Over those same ten days, primed plants gradually shed the extra root hairs they had grown during the first drought, and the decline in their advantage closely tracked this loss."
+    }
+  ],
+  "question": "Which choice best states the main idea of the text?",
+  "choices": {
+    "A": "Thanks to drought priming, plants that experience a mild drought remain better able to survive severe droughts for several weeks afterward.",
+    "B": "Chemical marks on DNA, Morimoto has shown, play no role in helping plants respond to a second period of drought.",
+    "C": "Thale cress plants grow additional root hairs during a mild drought and then retain them for as long as the DNA marks last.",
+    "D": "Morimoto's findings suggest that lasting DNA marks cannot fully account for drought priming, which may also depend on short-lived changes in roots."
+  },
+  "answer": "D",
+  "explanation": "The shift comes with \"tell only part of the story\". The advantage fades in ten days while the marks last for weeks, so the marks alone cannot explain it; the advantage instead tracks the loss of extra root hairs. D states this, keeping \"fully\" and \"may also\".",
+  "why": {
+    "A": "Contradicted. In Morimoto's study the advantage faded within about ten days, even though the DNA marks lasted for weeks.",
+    "B": "Overstates. Morimoto \"does not dispute\" the marks and says they are part of the story, not that they play no role.",
+    "C": "Contradicted. The root hairs were shed within about ten days, long before the marks disappeared."
+  },
+  "glossary": {
+    "plants": {
+      "lemma": "plant",
+      "pos": "noun",
+      "definition": "a living thing that grows in the ground, such as a flower or tree",
+      "synonyms": [
+        "flora",
+        "vegetation",
+        "herb"
+      ],
+      "de": "die Pflanze"
+    },
+    "survive": {
+      "lemma": "survive",
+      "pos": "verb",
+      "definition": "to continue to live, especially in difficult conditions",
+      "synonyms": [
+        "persist",
+        "endure",
+        "live on"
+      ],
+      "de": "überleben"
+    },
+    "mild": {
+      "lemma": "mild",
+      "pos": "adjective",
+      "definition": "not severe or serious",
+      "synonyms": [
+        "slight",
+        "moderate",
+        "light"
+      ],
+      "de": "leicht, mild"
+    },
+    "drought": {
+      "lemma": "drought",
+      "pos": "noun",
+      "definition": "a long period with little or no rain",
+      "synonyms": [
+        "dry spell",
+        "aridity",
+        "dryness"
+      ],
+      "de": "die Dürre, die Trockenheit"
+    },
+    "better": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "more successfully or suitably",
+      "synonyms": [
+        "more fully",
+        "more suitably"
+      ],
+      "de": "besser"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "definition": "at a time after the one just mentioned",
+      "synonyms": [
+        "afterward",
+        "subsequently",
+        "after that"
+      ],
+      "de": "später"
+    },
+    "severe": {
+      "lemma": "severe",
+      "pos": "adjective",
+      "definition": "very bad or serious",
+      "synonyms": [
+        "harsh",
+        "extreme",
+        "intense"
+      ],
+      "de": "streng, hart"
+    },
+    "phenomenon": {
+      "lemma": "phenomenon",
+      "pos": "noun",
+      "definition": "a fact or event that can be observed",
+      "synonyms": [
+        "occurrence",
+        "event",
+        "fact"
+      ],
+      "de": "das Phänomen, die Erscheinung"
+    },
+    "known": {
+      "lemma": "known",
+      "pos": "adjective",
+      "definition": "recognized or familiar",
+      "synonyms": [
+        "recognized",
+        "established",
+        "familiar"
+      ],
+      "de": "bekannt"
+    },
+    "researchers": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "definition": "a person who studies something carefully to find out new facts",
+      "synonyms": [
+        "scientist",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Forscher, die Forscherin"
+    },
+    "attribute": {
+      "lemma": "attribute",
+      "pos": "verb",
+      "definition": "to say that something is caused by something (\"attribute to\")",
+      "synonyms": [
+        "ascribe",
+        "credit",
+        "trace"
+      ],
+      "de": "zuschreiben, zurückführen (auf)"
+    },
+    "chemical": {
+      "lemma": "chemical",
+      "pos": "adjective",
+      "definition": "relating to the substances things are made of and how they react",
+      "synonyms": [
+        "molecular",
+        "compositional",
+        "analytical"
+      ],
+      "de": "chemisch"
+    },
+    "plant": {
+      "lemma": "plant",
+      "pos": "noun",
+      "definition": "a living thing that grows in the ground, such as a flower or tree",
+      "synonyms": [
+        "flora",
+        "vegetation",
+        "herb"
+      ],
+      "de": "die Pflanze"
+    },
+    "dna": {
+      "lemma": "DNA",
+      "pos": "proper noun",
+      "definition": "the material in cells that carries genetic information",
+      "synonyms": [],
+      "de": "die DNA (Erbsubstanz)"
+    },
+    "keep": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to hold back or retain",
+      "synonyms": [
+        "retain",
+        "hold",
+        "preserve"
+      ],
+      "de": "behalten, zurückhalten"
+    },
+    "ready": {
+      "lemma": "ready",
+      "pos": "adjective",
+      "definition": "prepared to act at once",
+      "synonyms": [
+        "prepared",
+        "primed",
+        "set"
+      ],
+      "de": "bereit"
+    },
+    "biologist": {
+      "lemma": "biologist",
+      "pos": "noun",
+      "definition": "a scientist who studies living things",
+      "synonyms": [
+        "life scientist",
+        "naturalist"
+      ],
+      "de": "der Biologe, die Biologin"
+    },
+    "kenji": {
+      "lemma": "Kenji",
+      "pos": "proper noun",
+      "definition": "first name of Kenji Morimoto, a plant biologist in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Pflanzenbiologen"
+    },
+    "dispute": {
+      "lemma": "dispute",
+      "pos": "verb",
+      "definition": "to argue that something is not true",
+      "synonyms": [
+        "deny",
+        "contest",
+        "challenge"
+      ],
+      "de": "bestreiten"
+    },
+    "exist": {
+      "lemma": "exist",
+      "pos": "verb",
+      "definition": "to be real; to be there",
+      "synonyms": [
+        "be",
+        "be real",
+        "occur"
+      ],
+      "de": "existieren, bestehen"
+    },
+    "experiments": {
+      "lemma": "experiment",
+      "pos": "noun",
+      "definition": "tests done to find out whether an idea is true",
+      "synonyms": [
+        "trials",
+        "tests",
+        "investigations"
+      ],
+      "de": "das Experiment"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show or point to something without proving it",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "hint"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "part": {
+      "lemma": "part",
+      "pos": "noun",
+      "definition": "a portion of something; 'in part' means partly",
+      "synonyms": [
+        "portion",
+        "share",
+        "degree"
+      ],
+      "de": "der Teil; zum Teil"
+    },
+    "story": {
+      "lemma": "story",
+      "pos": "noun",
+      "definition": "the full account of something (\"only part of the story\")",
+      "synonyms": [
+        "account",
+        "picture",
+        "explanation"
+      ],
+      "de": "die Geschichte"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a detailed piece of research on a subject",
+      "synonyms": [
+        "research",
+        "investigation",
+        "analysis"
+      ],
+      "de": "die Studie, die Untersuchung"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to make something stay in a certain state",
+      "synonyms": [
+        "hold",
+        "maintain",
+        "leave"
+      ],
+      "de": "halten"
+    },
+    "weeks": {
+      "lemma": "week",
+      "pos": "noun",
+      "definition": "a period of seven days",
+      "synonyms": [
+        "seven days"
+      ],
+      "de": "die Woche"
+    },
+    "advantage": {
+      "lemma": "advantage",
+      "pos": "noun",
+      "definition": "something that puts one in a better position than others",
+      "synonyms": [
+        "edge",
+        "benefit",
+        "superiority"
+      ],
+      "de": "der Vorteil"
+    },
+    "faded": {
+      "lemma": "fade",
+      "pos": "verb",
+      "definition": "to slowly become weaker and disappear",
+      "synonyms": [
+        "weakened",
+        "died away",
+        "dwindled"
+      ],
+      "de": "abklingen, verblassen"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "definition": "a period of twenty-four hours; here, the time Earth takes to turn once",
+      "synonyms": [
+        "twenty-four hours",
+        "daytime"
+      ],
+      "de": "der Tag"
+    },
+    "gradually": {
+      "lemma": "gradually",
+      "pos": "adverb",
+      "definition": "slowly, a little at a time",
+      "synonyms": [
+        "slowly",
+        "little by little",
+        "bit by bit"
+      ],
+      "de": "allmählich, nach und nach"
+    },
+    "grown": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to produce something by natural growth",
+      "synonyms": [
+        "produce",
+        "develop",
+        "sprout"
+      ],
+      "de": "wachsen lassen, bilden"
+    },
+    "decline": {
+      "lemma": "decline",
+      "pos": "noun",
+      "definition": "a decrease in amount or quality",
+      "synonyms": [
+        "decrease",
+        "drop",
+        "fall"
+      ],
+      "de": "der Rückgang"
+    },
+    "closely": {
+      "lemma": "closely",
+      "pos": "adverb",
+      "definition": "very nearly; in a way that matches well",
+      "synonyms": [
+        "nearly",
+        "tightly",
+        "faithfully"
+      ],
+      "de": "eng, genau"
+    },
+    "tracked": {
+      "lemma": "track",
+      "pos": "verb",
+      "definition": "to follow the same course as something else",
+      "synonyms": [
+        "follow",
+        "mirror",
+        "parallel"
+      ],
+      "de": "folgen, parallel verlaufen"
+    },
+    "loss": {
+      "lemma": "loss",
+      "pos": "noun",
+      "definition": "the state of no longer having something valuable",
+      "synonyms": [
+        "deprivation",
+        "damage",
+        "forfeiture"
+      ],
+      "de": "der Verlust"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "answer",
+        "alternative"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "states": {
+      "lemma": "state",
+      "pos": "verb",
+      "definition": "to express something clearly in words",
+      "synonyms": [
+        "express",
+        "declare",
+        "say"
+      ],
+      "de": "darlegen, angeben"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "definition": "most important",
+      "synonyms": [
+        "chief",
+        "central",
+        "principal"
+      ],
+      "de": "Haupt-, wichtigste"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "definition": "a thought or point being expressed",
+      "synonyms": [
+        "point",
+        "concept",
+        "message"
+      ],
+      "de": "die Idee, der Gedanke"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "experience": {
+      "lemma": "experience",
+      "pos": "verb",
+      "definition": "to go through something",
+      "synonyms": [
+        "undergo",
+        "go through",
+        "face"
+      ],
+      "de": "erleben, durchmachen"
+    },
+    "remain": {
+      "lemma": "remain",
+      "pos": "verb",
+      "definition": "to continue to be",
+      "synonyms": [
+        "stay",
+        "continue",
+        "keep"
+      ],
+      "de": "bleiben"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not a lot",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "shown": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove or make clear",
+      "synonyms": [
+        "demonstrate",
+        "prove",
+        "reveal"
+      ],
+      "de": "zeigen, nachweisen"
+    },
+    "play": {
+      "lemma": "play",
+      "pos": "verb",
+      "definition": "to have (\"play a role\" = have a part)",
+      "synonyms": [
+        "have",
+        "fill",
+        "perform"
+      ],
+      "de": "spielen (eine Rolle)"
+    },
+    "role": {
+      "lemma": "role",
+      "pos": "noun",
+      "definition": "the job that something does",
+      "synonyms": [
+        "function",
+        "job",
+        "purpose"
+      ],
+      "de": "die Rolle, die Aufgabe"
+    },
+    "respond": {
+      "lemma": "respond",
+      "pos": "verb",
+      "definition": "to react or reply to something",
+      "synonyms": [
+        "reply",
+        "react",
+        "answer"
+      ],
+      "de": "reagieren, antworten"
+    },
+    "period": {
+      "lemma": "period",
+      "pos": "noun",
+      "definition": "a particular length of time in history",
+      "synonyms": [
+        "era",
+        "age",
+        "time"
+      ],
+      "de": "die Epoche, der Zeitraum"
+    },
+    "grow": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to produce something by natural growth",
+      "synonyms": [
+        "produce",
+        "develop",
+        "sprout"
+      ],
+      "de": "wachsen lassen, bilden"
+    },
+    "additional": {
+      "lemma": "additional",
+      "pos": "adjective",
+      "definition": "added; extra",
+      "synonyms": [
+        "extra",
+        "further",
+        "more"
+      ],
+      "de": "zusätzlich"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a great amount of time",
+      "synonyms": [
+        "for ages",
+        "for years"
+      ],
+      "de": "lange"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "verb",
+      "definition": "to continue to exist",
+      "synonyms": [
+        "persist",
+        "endure",
+        "continue"
+      ],
+      "de": "andauern, bestehen bleiben"
+    },
+    "findings": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "result",
+        "discovery",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "fully": {
+      "lemma": "fully",
+      "pos": "adverb",
+      "definition": "completely",
+      "synonyms": [
+        "completely",
+        "entirely",
+        "totally"
+      ],
+      "de": "vollständig, völlig"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "verb",
+      "definition": "to explain (\"account for\")",
+      "synonyms": [
+        "explain",
+        "justify",
+        "answer for"
+      ],
+      "de": "erklären (\"account for\")"
+    },
+    "depend": {
+      "lemma": "depend",
+      "pos": "verb",
+      "definition": "to be caused or controlled by something (\"depend on\")",
+      "synonyms": [
+        "rely",
+        "rest",
+        "hinge"
+      ],
+      "de": "abhängen (von)"
+    },
+    "short-lived": {
+      "lemma": "short-lived",
+      "pos": "adjective",
+      "definition": "lasting only a short time",
+      "synonyms": [
+        "brief",
+        "fleeting",
+        "transient"
+      ],
+      "de": "kurzlebig"
+    },
+    "changes": {
+      "lemma": "change",
+      "pos": "noun",
+      "definition": "the act or result of becoming different",
+      "synonyms": [
+        "shift",
+        "alteration",
+        "variation"
+      ],
+      "de": "die Veränderung"
+    },
+    "roots": {
+      "lemma": "root",
+      "pos": "noun",
+      "definition": "the part of a plant that grows underground",
+      "synonyms": [
+        "rootlet",
+        "tuber",
+        "rhizome"
+      ],
+      "de": "die Wurzel"
+    },
+    "cope": {
+      "lemma": "cope",
+      "pos": "verb",
+      "definition": "to deal successfully with something difficult",
+      "synonyms": [
+        "manage",
+        "deal",
+        "get by"
+      ],
+      "de": "zurechtkommen, bewältigen"
+    },
+    "priming": {
+      "lemma": "priming",
+      "pos": "noun",
+      "definition": "preparing a living thing in advance so that it reacts better later",
+      "synonyms": [
+        "preparation",
+        "conditioning",
+        "readying"
+      ],
+      "de": "das Priming, die Vorbereitung"
+    },
+    "lasting": {
+      "lemma": "lasting",
+      "pos": "adjective",
+      "definition": "continuing for a long time",
+      "synonyms": [
+        "enduring",
+        "durable",
+        "long-term"
+      ],
+      "de": "dauerhaft"
+    },
+    "marks": {
+      "lemma": "mark",
+      "pos": "noun",
+      "definition": "a small chemical tag attached to something",
+      "synonyms": [
+        "tag",
+        "label",
+        "marker"
+      ],
+      "de": "die Markierung"
+    },
+    "stress-response": {
+      "lemma": "stress-response",
+      "pos": "adjective",
+      "definition": "involved in how a living thing reacts to harmful conditions",
+      "synonyms": [
+        "defense",
+        "protective"
+      ],
+      "de": "Stressreaktions-"
+    },
+    "genes": {
+      "lemma": "gene",
+      "pos": "noun",
+      "definition": "a part of DNA that controls a particular feature or process in a living thing",
+      "synonyms": [
+        "hereditary unit",
+        "DNA segment",
+        "allele"
+      ],
+      "de": "das Gen"
+    },
+    "switch": {
+      "lemma": "switch",
+      "pos": "verb",
+      "definition": "to start working (\"switch on\")",
+      "synonyms": [
+        "turn on",
+        "activate",
+        "start"
+      ],
+      "de": "einschalten (\"switch on\")"
+    },
+    "morimoto": {
+      "lemma": "Morimoto",
+      "pos": "proper noun",
+      "definition": "surname of Kenji Morimoto, a plant biologist in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Pflanzenbiologen"
+    },
+    "thale": {
+      "lemma": "thale",
+      "pos": "noun",
+      "definition": "part of \"thale cress\" (Arabidopsis), a small weed widely used in plant research",
+      "synonyms": [
+        "Arabidopsis",
+        "mouse-ear cress"
+      ],
+      "de": "Teil von \"thale cress\" (Ackerschmalwand)"
+    },
+    "cress": {
+      "lemma": "cress",
+      "pos": "noun",
+      "definition": "a small plant of the mustard family (\"thale cress\" is a lab plant)",
+      "synonyms": [
+        "mustard plant",
+        "watercress"
+      ],
+      "de": "die Kresse"
+    },
+    "tell": {
+      "lemma": "tell",
+      "pos": "verb",
+      "definition": "to give an account of (\"tell only part of the story\")",
+      "synonyms": [
+        "relate",
+        "explain",
+        "give"
+      ],
+      "de": "erzählen"
+    },
+    "primed": {
+      "lemma": "primed",
+      "pos": "adjective",
+      "definition": "prepared in advance for something, here by an earlier mild drought",
+      "synonyms": [
+        "prepared",
+        "readied",
+        "conditioned"
+      ],
+      "de": "vorbereitet, geprimt"
+    },
+    "shed": {
+      "lemma": "shed",
+      "pos": "verb",
+      "definition": "to lose or let fall something that has grown",
+      "synonyms": [
+        "lose",
+        "drop",
+        "cast off"
+      ],
+      "de": "verlieren, abwerfen"
+    },
+    "extra": {
+      "lemma": "extra",
+      "pos": "adjective",
+      "definition": "more than usual",
+      "synonyms": [
+        "additional",
+        "added",
+        "further"
+      ],
+      "de": "zusätzlich"
+    },
+    "root": {
+      "lemma": "root",
+      "pos": "noun",
+      "definition": "the part of a plant that grows underground; here used before another noun",
+      "synonyms": [
+        "radicle",
+        "rootlet"
+      ],
+      "de": "die Wurzel, Wurzel-"
+    },
+    "hairs": {
+      "lemma": "hair",
+      "pos": "noun",
+      "definition": "a very thin growth; here, a fine outgrowth of a root that takes up water",
+      "synonyms": [
+        "filament",
+        "fiber",
+        "strand"
+      ],
+      "de": "das Haar, das Wurzelhaar"
+    },
+    "thanks": {
+      "lemma": "thanks",
+      "pos": "noun",
+      "definition": "used in \"thanks to\" = because of",
+      "synonyms": [
+        "owing to",
+        "because of",
+        "due to"
+      ],
+      "de": "dank"
+    },
+    "able": {
+      "lemma": "able",
+      "pos": "adjective",
+      "definition": "having the power to do something",
+      "synonyms": [
+        "capable",
+        "fit",
+        "equipped"
+      ],
+      "de": "fähig, in der Lage"
+    },
+    "droughts": {
+      "lemma": "drought",
+      "pos": "noun",
+      "definition": "a long period with little or no rain",
+      "synonyms": [
+        "dry spell",
+        "dry period",
+        "aridity"
+      ],
+      "de": "die Dürre"
+    },
+    "afterward": {
+      "lemma": "afterward",
+      "pos": "adverb",
+      "definition": "at a later time",
+      "synonyms": [
+        "later",
+        "subsequently",
+        "then"
+      ],
+      "de": "danach, später"
+    },
+    "helping": {
+      "lemma": "help",
+      "pos": "verb",
+      "definition": "to make something easier",
+      "synonyms": [
+        "assist",
+        "aid",
+        "support"
+      ],
+      "de": "helfen"
+    },
+    "retain": {
+      "lemma": "retain",
+      "pos": "verb",
+      "definition": "to keep something",
+      "synonyms": [
+        "keep",
+        "hold on to",
+        "preserve"
+      ],
+      "de": "behalten"
+    }
+  }
+}

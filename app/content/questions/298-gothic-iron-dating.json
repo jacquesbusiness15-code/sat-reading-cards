@@ -1,0 +1,827 @@
+{
+  "id": "q-gothic-iron-dating",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Iron bars threaded through the masonry of French Gothic cathedrals were long dismissed by historians as later repairs, patches added once the vaults had begun to crack. Radiocarbon dating of the iron in two thirteenth-century cathedrals by archaeometallurgist Maxence Dillard's team shows that most of it was forged while the walls were going up, though a crack can open in a half-built church as easily as in a finished one, so early iron could still be repair work. The bars' placement is harder to explain away: the iron follows the masons' own geometry, not the pattern in which the stone has actually cracked. ______ it appears only at the springing of the vaults (the point where an arch begins to curve inward) and along the upper piers, places that carry the roof's outward thrust but that show almost none of the cracking found in the lower walls."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "In addition,",
+    "B": "Instead,",
+    "C": "Even so,",
+    "D": "Specifically,"
+  },
+  "answer": "D",
+  "hard": true,
+  "explanation": "The third sentence makes a general claim with two parts: the iron follows the masons' geometry, and it does not follow the cracks. The last sentence spells out both parts in detail: the bars sit only where the design puts the roof's thrust (springing, upper piers), and those places barely crack. A sentence that gives the exact details of a claim just made is introduced by \"Specifically.\"",
+  "why": {
+    "A": "\"In addition\" introduces a separate, new point. The cracking detail in the last sentence can look new, but it only fills in the third sentence's \"not the pattern in which the stone has actually cracked\"; the last sentence adds no claim of its own.",
+    "B": "The strongest trap. Right after \"not the pattern in which the stone has actually cracked,\" \"Instead\" seems to supply the alternative. But the third sentence has already given the alternative (\"follows the masons' own geometry\"); the last sentence does not replace that claim, it gives its details.",
+    "C": "\"Even so\" introduces a point that holds despite what came before. The second sentence's concession (early iron could still be repair work) is answered by the third sentence, and the last sentence supports the third rather than going against it."
+  },
+  "glossary": {
+    "iron": {
+      "lemma": "iron",
+      "pos": "noun",
+      "definition": "a strong gray metal; here used before a noun",
+      "synonyms": [
+        "metal",
+        "wrought iron",
+        "ferrous metal"
+      ],
+      "de": "das Eisen; Eisen-"
+    },
+    "bars": {
+      "lemma": "bar",
+      "pos": "noun",
+      "definition": "a long straight piece of metal",
+      "synonyms": [
+        "rods",
+        "rails",
+        "beams"
+      ],
+      "de": "die Stange"
+    },
+    "threaded": {
+      "lemma": "thread",
+      "pos": "verb",
+      "definition": "to pass something long through openings",
+      "synonyms": [
+        "passed",
+        "run",
+        "inserted"
+      ],
+      "de": "hindurchführen, einziehen"
+    },
+    "masonry": {
+      "lemma": "masonry",
+      "pos": "noun",
+      "definition": "walls and other structures built of stone or brick",
+      "synonyms": [
+        "stonework",
+        "brickwork",
+        "walls"
+      ],
+      "de": "das Mauerwerk"
+    },
+    "french": {
+      "lemma": "French",
+      "pos": "proper adjective",
+      "definition": "from France",
+      "synonyms": [
+        "of France",
+        "Gallic"
+      ],
+      "de": "französisch"
+    },
+    "gothic": {
+      "lemma": "Gothic",
+      "pos": "proper adjective",
+      "definition": "in the style of European building from about 1150 to 1500, with pointed arches and tall windows",
+      "synonyms": [
+        "pointed-arch",
+        "high medieval"
+      ],
+      "de": "gotisch"
+    },
+    "cathedrals": {
+      "lemma": "cathedral",
+      "pos": "noun",
+      "definition": "the main church of a district, usually very large",
+      "synonyms": [
+        "churches",
+        "minsters",
+        "basilicas"
+      ],
+      "de": "die Kathedrale, der Dom"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "for ages",
+        "for years",
+        "for a long time"
+      ],
+      "de": "lange, seit Langem"
+    },
+    "dismissed": {
+      "lemma": "dismiss",
+      "pos": "verb",
+      "definition": "to treat as not important or not worth thinking about",
+      "synonyms": [
+        "written off",
+        "rejected",
+        "discounted"
+      ],
+      "de": "abtun"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholars",
+        "chroniclers",
+        "researchers"
+      ],
+      "de": "die Historiker"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adjective",
+      "definition": "coming after; made at a later time",
+      "synonyms": [
+        "subsequent",
+        "afterward",
+        "following"
+      ],
+      "de": "später"
+    },
+    "repairs": {
+      "lemma": "repair",
+      "pos": "noun",
+      "definition": "a fix to something broken or damaged",
+      "synonyms": [
+        "fixes",
+        "mends",
+        "restorations"
+      ],
+      "de": "die Reparatur"
+    },
+    "patches": {
+      "lemma": "patch",
+      "pos": "noun",
+      "definition": "a quick fix that covers or mends a weak place",
+      "synonyms": [
+        "fixes",
+        "stopgaps",
+        "mends"
+      ],
+      "de": "der Flicken, die Notlösung"
+    },
+    "added": {
+      "lemma": "add",
+      "pos": "verb",
+      "definition": "to put in or on as an extra",
+      "synonyms": [
+        "attached",
+        "inserted",
+        "put in"
+      ],
+      "de": "hinzufügen"
+    },
+    "vaults": {
+      "lemma": "vault",
+      "pos": "noun",
+      "definition": "an arched stone ceiling or roof",
+      "synonyms": [
+        "arched ceilings",
+        "arches",
+        "domes"
+      ],
+      "de": "das Gewölbe"
+    },
+    "begun": {
+      "lemma": "begin",
+      "pos": "verb",
+      "definition": "to start",
+      "synonyms": [
+        "started",
+        "commenced",
+        "set out"
+      ],
+      "de": "beginnen"
+    },
+    "crack": {
+      "lemma": "crack",
+      "pos": "verb",
+      "definition": "to break so that thin lines appear",
+      "synonyms": [
+        "split",
+        "fracture",
+        "break"
+      ],
+      "de": "reißen, Risse bekommen"
+    },
+    "radiocarbon": {
+      "lemma": "radiocarbon",
+      "pos": "noun",
+      "definition": "\"radiocarbon dating\" = finding the age of a material by measuring a form of carbon in it",
+      "synonyms": [
+        "carbon-14",
+        "C-14"
+      ],
+      "de": "der Radiokohlenstoff (\"radiocarbon dating\" = die Radiokarbondatierung)"
+    },
+    "dating": {
+      "lemma": "dating",
+      "pos": "noun",
+      "definition": "finding out how old something is",
+      "synonyms": [
+        "age determination",
+        "aging",
+        "chronology"
+      ],
+      "de": "die Datierung"
+    },
+    "thirteenth-century": {
+      "lemma": "thirteenth-century",
+      "pos": "adjective",
+      "definition": "from the years 1201 to 1300",
+      "synonyms": [
+        "1200s",
+        "medieval"
+      ],
+      "de": "aus dem 13. Jahrhundert"
+    },
+    "team": {
+      "lemma": "team",
+      "pos": "noun",
+      "definition": "a group of people working together",
+      "synonyms": [
+        "group",
+        "crew",
+        "unit"
+      ],
+      "de": "das Team"
+    },
+    "archaeometallurgist": {
+      "lemma": "archaeometallurgist",
+      "pos": "noun",
+      "definition": "a scientist who studies ancient and historical metals and how they were made",
+      "synonyms": [
+        "metal historian",
+        "archaeological scientist"
+      ],
+      "de": "der Archäometallurge"
+    },
+    "maxence": {
+      "lemma": "Maxence",
+      "pos": "proper noun",
+      "definition": "first name of the scientist in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Wissenschaftlers"
+    },
+    "dillard": {
+      "lemma": "Dillard",
+      "pos": "proper noun",
+      "definition": "family name of the scientist in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Wissenschaftlers"
+    },
+    "forged": {
+      "lemma": "forge",
+      "pos": "verb",
+      "definition": "to make metal objects by heating and hammering",
+      "synonyms": [
+        "hammered",
+        "wrought",
+        "smithed"
+      ],
+      "de": "schmieden"
+    },
+    "walls": {
+      "lemma": "wall",
+      "pos": "noun",
+      "definition": "an upright structure of stone that forms the side of a building",
+      "synonyms": [
+        "sides",
+        "partitions",
+        "masonry"
+      ],
+      "de": "die Mauer, die Wand"
+    },
+    "going": {
+      "lemma": "go",
+      "pos": "verb",
+      "definition": "\"go up\" = to be built",
+      "synonyms": [
+        "rising",
+        "being built",
+        "climbing"
+      ],
+      "de": "entstehen (\"go up\" = gebaut werden)"
+    },
+    "masons": {
+      "lemma": "mason",
+      "pos": "noun",
+      "definition": "a builder who works with stone",
+      "synonyms": [
+        "stoneworkers",
+        "builders",
+        "stonecutters"
+      ],
+      "de": "der Steinmetz, der Maurer"
+    },
+    "geometry": {
+      "lemma": "geometry",
+      "pos": "noun",
+      "definition": "the shapes, angles and proportions of a design",
+      "synonyms": [
+        "shape",
+        "layout",
+        "proportions"
+      ],
+      "de": "die Geometrie"
+    },
+    "stone": {
+      "lemma": "stone",
+      "pos": "noun",
+      "definition": "hard rock used for building",
+      "synonyms": [
+        "rock",
+        "masonry",
+        "stonework"
+      ],
+      "de": "der Stein"
+    },
+    "springing": {
+      "lemma": "springing",
+      "pos": "noun",
+      "definition": "the point where an arch or vault begins to curve upward from its support",
+      "synonyms": [
+        "spring line",
+        "impost",
+        "base of the arch"
+      ],
+      "de": "der Kämpfer (Bogenansatz)"
+    },
+    "point": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "a particular place",
+      "synonyms": [
+        "spot",
+        "place",
+        "location"
+      ],
+      "de": "die Stelle, der Punkt"
+    },
+    "arch": {
+      "lemma": "arch",
+      "pos": "noun",
+      "definition": "a curved structure that spans an opening and holds weight",
+      "synonyms": [
+        "vault",
+        "curve",
+        "span"
+      ],
+      "de": "der Bogen"
+    },
+    "begins": {
+      "lemma": "begin",
+      "pos": "verb",
+      "definition": "to start",
+      "synonyms": [
+        "starts",
+        "commences",
+        "sets out"
+      ],
+      "de": "beginnen"
+    },
+    "curve": {
+      "lemma": "curve",
+      "pos": "verb",
+      "definition": "to bend in a smooth line",
+      "synonyms": [
+        "bend",
+        "arc",
+        "bow"
+      ],
+      "de": "sich krümmen, sich biegen"
+    },
+    "inward": {
+      "lemma": "inward",
+      "pos": "adverb",
+      "definition": "toward the inside or center",
+      "synonyms": [
+        "inwards",
+        "inside",
+        "toward the center"
+      ],
+      "de": "nach innen"
+    },
+    "upper": {
+      "lemma": "upper",
+      "pos": "adjective",
+      "definition": "higher up",
+      "synonyms": [
+        "higher",
+        "top",
+        "raised"
+      ],
+      "de": "obere"
+    },
+    "piers": {
+      "lemma": "pier",
+      "pos": "noun",
+      "definition": "a thick column that holds up an arch or roof",
+      "synonyms": [
+        "pillars",
+        "columns",
+        "supports"
+      ],
+      "de": "der Pfeiler"
+    },
+    "outward": {
+      "lemma": "outward",
+      "pos": "adjective",
+      "definition": "directed toward the outside",
+      "synonyms": [
+        "outer",
+        "external",
+        "sideways"
+      ],
+      "de": "nach außen gerichtet"
+    },
+    "thrust": {
+      "lemma": "thrust",
+      "pos": "noun",
+      "definition": "a strong push, here the sideways force an arch or roof puts on its supports",
+      "synonyms": [
+        "push",
+        "force",
+        "pressure"
+      ],
+      "de": "der Schub, der Seitenschub"
+    },
+    "roof": {
+      "lemma": "roof",
+      "pos": "noun",
+      "definition": "the top covering of a building",
+      "synonyms": [
+        "roofing",
+        "covering",
+        "vaulting"
+      ],
+      "de": "das Dach"
+    },
+    "addition": {
+      "lemma": "addition",
+      "pos": "noun",
+      "definition": "\"in addition\" = also; as a further point",
+      "synonyms": [
+        "besides",
+        "furthermore",
+        "also"
+      ],
+      "de": "die Ergänzung (\"in addition\" = außerdem)"
+    },
+    "specifically": {
+      "lemma": "specifically",
+      "pos": "adverb",
+      "definition": "in detail; to be exact",
+      "synonyms": [
+        "precisely",
+        "in particular",
+        "namely"
+      ],
+      "de": "genauer gesagt, im Einzelnen"
+    },
+    "shows": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove or make clear",
+      "synonyms": [
+        "proves",
+        "demonstrates",
+        "establishes"
+      ],
+      "de": "zeigen, nachweisen"
+    },
+    "open": {
+      "lemma": "open",
+      "pos": "verb",
+      "definition": "(of a crack) to appear and grow wider",
+      "synonyms": [
+        "form",
+        "appear",
+        "split"
+      ],
+      "de": "sich öffnen, entstehen"
+    },
+    "half-built": {
+      "lemma": "half-built",
+      "pos": "adjective",
+      "definition": "only partly built; not yet finished",
+      "synonyms": [
+        "unfinished",
+        "partly built",
+        "incomplete"
+      ],
+      "de": "halb fertig"
+    },
+    "church": {
+      "lemma": "church",
+      "pos": "noun",
+      "definition": "a building for Christian worship",
+      "synonyms": [
+        "cathedral",
+        "chapel",
+        "place of worship"
+      ],
+      "de": "die Kirche"
+    },
+    "easily": {
+      "lemma": "easily",
+      "pos": "adverb",
+      "definition": "without difficulty; just as likely",
+      "synonyms": [
+        "readily",
+        "just as well",
+        "without trouble"
+      ],
+      "de": "leicht, ebenso leicht"
+    },
+    "finished": {
+      "lemma": "finished",
+      "pos": "adjective",
+      "definition": "completely built",
+      "synonyms": [
+        "completed",
+        "complete",
+        "done"
+      ],
+      "de": "fertig, vollendet"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "made near the beginning of a period",
+      "synonyms": [
+        "first",
+        "initial",
+        "original"
+      ],
+      "de": "früh"
+    },
+    "repair": {
+      "lemma": "repair",
+      "pos": "noun",
+      "definition": "fixing something broken; here used before a noun",
+      "synonyms": [
+        "mending",
+        "fixing",
+        "restoration"
+      ],
+      "de": "die Reparatur; Reparatur-"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "something done or made",
+      "synonyms": [
+        "labor",
+        "job",
+        "effort"
+      ],
+      "de": "die Arbeit"
+    },
+    "placement": {
+      "lemma": "placement",
+      "pos": "noun",
+      "definition": "the position in which something is put",
+      "synonyms": [
+        "position",
+        "location",
+        "arrangement"
+      ],
+      "de": "die Platzierung, die Anordnung"
+    },
+    "harder": {
+      "lemma": "hard",
+      "pos": "adjective",
+      "definition": "difficult (harder = more difficult)",
+      "synonyms": [
+        "more difficult",
+        "tougher",
+        "trickier"
+      ],
+      "de": "schwer (schwerer)"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "\"explain away\" = to make a fact seem unimportant by giving an easy reason for it",
+      "synonyms": [
+        "dismiss",
+        "rationalize",
+        "account for"
+      ],
+      "de": "erklären (\"explain away\" = wegdiskutieren)"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "definition": "\"explain away\" = to make a fact seem unimportant by giving an easy reason for it",
+      "synonyms": [
+        "off",
+        "aside"
+      ],
+      "de": "weg (\"explain away\" = wegdiskutieren)"
+    },
+    "follows": {
+      "lemma": "follow",
+      "pos": "verb",
+      "definition": "to match the shape or pattern of",
+      "synonyms": [
+        "tracks",
+        "matches",
+        "traces"
+      ],
+      "de": "folgen, entsprechen"
+    },
+    "pattern": {
+      "lemma": "pattern",
+      "pos": "noun",
+      "definition": "the way in which something is arranged or happens",
+      "synonyms": [
+        "arrangement",
+        "layout",
+        "distribution"
+      ],
+      "de": "das Muster, die Verteilung"
+    },
+    "actually": {
+      "lemma": "actually",
+      "pos": "adverb",
+      "definition": "in fact; really",
+      "synonyms": [
+        "really",
+        "in fact",
+        "truly"
+      ],
+      "de": "tatsächlich"
+    },
+    "cracked": {
+      "lemma": "crack",
+      "pos": "verb",
+      "definition": "to break so that thin lines appear",
+      "synonyms": [
+        "split",
+        "fractured",
+        "broken"
+      ],
+      "de": "reißen, Risse bekommen"
+    },
+    "appears": {
+      "lemma": "appear",
+      "pos": "verb",
+      "definition": "to be found; to be present",
+      "synonyms": [
+        "occurs",
+        "is found",
+        "shows up"
+      ],
+      "de": "vorkommen, erscheinen"
+    },
+    "places": {
+      "lemma": "place",
+      "pos": "noun",
+      "definition": "a particular point or area",
+      "synonyms": [
+        "spots",
+        "points",
+        "locations"
+      ],
+      "de": "die Stelle"
+    },
+    "carry": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to bear a load or force",
+      "synonyms": [
+        "bear",
+        "support",
+        "take"
+      ],
+      "de": "tragen, aufnehmen"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to have visibly; to display",
+      "synonyms": [
+        "display",
+        "have",
+        "reveal"
+      ],
+      "de": "aufweisen, zeigen"
+    },
+    "none": {
+      "lemma": "none",
+      "pos": "pronoun",
+      "definition": "not any",
+      "synonyms": [
+        "no",
+        "nothing",
+        "not any"
+      ],
+      "de": "kein, nichts"
+    },
+    "cracking": {
+      "lemma": "cracking",
+      "pos": "noun",
+      "definition": "the forming of cracks",
+      "synonyms": [
+        "fracturing",
+        "splitting",
+        "fissuring"
+      ],
+      "de": "die Rissbildung"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to be present in a place (\"found in\" = seen in)",
+      "synonyms": [
+        "seen",
+        "present",
+        "located"
+      ],
+      "de": "finden, vorkommen"
+    },
+    "lower": {
+      "lemma": "lower",
+      "pos": "adjective",
+      "definition": "nearer the ground",
+      "synonyms": [
+        "bottom",
+        "ground-level",
+        "lesser"
+      ],
+      "de": "untere"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative; in place of that",
+      "synonyms": [
+        "rather",
+        "alternatively",
+        "in its place"
+      ],
+      "de": "stattdessen"
+    }
+  }
+}

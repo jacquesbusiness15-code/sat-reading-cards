@@ -1,0 +1,793 @@
+{
+  "id": "q-kelp-otters",
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "blocks": [
+    {
+      "text": "For decades, ecologists assumed that the dense kelp forests off the Aleutian Islands persisted chiefly because sea otters prey on the sea urchins that graze on kelp. [[Yet in several Aleutian bays where otter numbers collapsed late in the twentieth century, kelp cover declined far less than this model predicted.]] Marine ecologist Oriana Feld has since found that in those bays, strong winter storms periodically dislodge urchins from rocky seafloors, reducing their density independently of predation."
+    }
+  ],
+  "question": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+  "choices": {
+    "A": "It presents an observation that the prevailing explanation does not fully account for.",
+    "B": "It offers evidence that sea otters are less important to kelp ecosystems than ecologists once believed.",
+    "C": "It explains why the decline in kelp cover in certain bays was smaller than the decline in otter numbers.",
+    "D": "It describes the finding that led Feld to reject the role of predation in sustaining kelp forests."
+  },
+  "answer": "A",
+  "explanation": "The first sentence gives the accepted model (otters keep urchins down, so kelp survives). The underlined sentence reports something that model did not predict: kelp held up even after otters disappeared. Feld's storm finding then accounts for it. The sentence's job is to present an anomaly.",
+  "why": {
+    "B": "Overgeneralizes. The anomaly comes from \"several Aleutian bays\" and suggests another factor is at work. It does not show that otters matter less to kelp ecosystems in general.",
+    "C": "Describes the wrong sentence. The underlined sentence reports the smaller-than-expected decline; the last sentence (storms) explains it.",
+    "D": "Overstates. Feld found that storms also reduce urchins \"independently of predation\". Adding a factor is not rejecting predation."
+  },
+  "glossary": {
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "generation"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "ecologists": {
+      "lemma": "ecologist",
+      "pos": "noun",
+      "definition": "a scientist who studies how living things relate to each other and their environment",
+      "synonyms": [
+        "environmental scientist",
+        "biologist",
+        "naturalist"
+      ],
+      "de": "der Ökologe, die Ökologin"
+    },
+    "ecologist": {
+      "lemma": "ecologist",
+      "pos": "noun",
+      "definition": "a scientist who studies how living things relate to each other and their environment",
+      "synonyms": [
+        "environmental scientist",
+        "biologist",
+        "naturalist"
+      ],
+      "de": "der Ökologe, die Ökologin"
+    },
+    "assumed": {
+      "lemma": "assume",
+      "pos": "verb",
+      "definition": "to believe something is true without proof",
+      "synonyms": [
+        "suppose",
+        "presume",
+        "take for granted"
+      ],
+      "de": "annehmen, voraussetzen"
+    },
+    "dense": {
+      "lemma": "dense",
+      "pos": "adjective",
+      "definition": "thick, with parts very close together",
+      "synonyms": [
+        "thick",
+        "lush",
+        "crowded"
+      ],
+      "de": "dicht"
+    },
+    "kelp": {
+      "lemma": "kelp",
+      "pos": "noun",
+      "definition": "a large brown seaweed that grows in underwater forests",
+      "synonyms": [
+        "seaweed",
+        "algae"
+      ],
+      "de": "der Seetang, der Kelp"
+    },
+    "forests": {
+      "lemma": "forest",
+      "pos": "noun",
+      "definition": "a large area densely covered with trees or, under water, with kelp",
+      "synonyms": [
+        "woods",
+        "woodland",
+        "stand"
+      ],
+      "de": "der Wald"
+    },
+    "aleutian": {
+      "lemma": "Aleutian",
+      "pos": "proper noun",
+      "definition": "of the Aleutian Islands, a chain of islands off Alaska",
+      "synonyms": [],
+      "de": "aleutisch; Inselkette vor Alaska"
+    },
+    "islands": {
+      "lemma": "island",
+      "pos": "noun",
+      "definition": "a piece of land surrounded by water",
+      "synonyms": [
+        "isle",
+        "atoll"
+      ],
+      "de": "die Insel"
+    },
+    "persisted": {
+      "lemma": "persist",
+      "pos": "verb",
+      "definition": "to continue to exist",
+      "synonyms": [
+        "continue",
+        "endure",
+        "last"
+      ],
+      "de": "fortbestehen, andauern"
+    },
+    "chiefly": {
+      "lemma": "chiefly",
+      "pos": "adverb",
+      "definition": "mainly; mostly",
+      "synonyms": [
+        "mainly",
+        "primarily",
+        "principally"
+      ],
+      "de": "hauptsächlich, vor allem"
+    },
+    "sea": {
+      "lemma": "sea",
+      "pos": "noun",
+      "definition": "the salt water that covers most of the earth",
+      "synonyms": [
+        "ocean",
+        "the deep"
+      ],
+      "de": "das Meer, die See"
+    },
+    "otters": {
+      "lemma": "otter",
+      "pos": "noun",
+      "definition": "a playful furry mammal that lives in or near water; sea otters live in the ocean",
+      "synonyms": [
+        "sea otter"
+      ],
+      "de": "der Otter; der Seeotter"
+    },
+    "otter": {
+      "lemma": "otter",
+      "pos": "noun",
+      "definition": "a playful furry mammal that lives in or near water; sea otters live in the ocean",
+      "synonyms": [
+        "sea otter"
+      ],
+      "de": "der Otter; der Seeotter"
+    },
+    "prey": {
+      "lemma": "prey",
+      "pos": "verb",
+      "definition": "to hunt and eat another animal (prey on)",
+      "synonyms": [
+        "hunt",
+        "feed on",
+        "eat"
+      ],
+      "de": "jagen, erbeuten"
+    },
+    "urchins": {
+      "lemma": "urchin",
+      "pos": "noun",
+      "definition": "a small sea animal with a round spiny shell (sea urchin)",
+      "synonyms": [
+        "sea urchin",
+        "echinoid"
+      ],
+      "de": "der Seeigel"
+    },
+    "graze": {
+      "lemma": "graze",
+      "pos": "verb",
+      "definition": "to feed on plants growing in a place",
+      "synonyms": [
+        "feed",
+        "browse",
+        "eat"
+      ],
+      "de": "abweiden, fressen"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "bays": {
+      "lemma": "bay",
+      "pos": "noun",
+      "definition": "a part of the sea partly enclosed by land",
+      "synonyms": [
+        "inlet",
+        "cove",
+        "gulf"
+      ],
+      "de": "die Bucht"
+    },
+    "numbers": {
+      "lemma": "number",
+      "pos": "noun",
+      "definition": "the total count of animals in a group; population",
+      "synonyms": [
+        "population",
+        "count",
+        "total"
+      ],
+      "de": "die Anzahl, der Bestand"
+    },
+    "collapsed": {
+      "lemma": "collapse",
+      "pos": "verb",
+      "definition": "to fall suddenly and sharply",
+      "synonyms": [
+        "crash",
+        "plummet",
+        "decline sharply"
+      ],
+      "de": "zusammenbrechen, einbrechen"
+    },
+    "cover": {
+      "lemma": "cover",
+      "pos": "noun",
+      "definition": "the amount of an area covered by plants",
+      "synonyms": [
+        "coverage",
+        "extent",
+        "growth"
+      ],
+      "de": "die Bedeckung, der Bewuchs"
+    },
+    "declined": {
+      "lemma": "decline",
+      "pos": "verb",
+      "definition": "to become smaller or less",
+      "synonyms": [
+        "decrease",
+        "drop",
+        "fall"
+      ],
+      "de": "zurückgehen, abnehmen"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "a great deal"
+      ],
+      "de": "weit, viel"
+    },
+    "model": {
+      "lemma": "model",
+      "pos": "noun",
+      "definition": "a simplified explanation of how a system works",
+      "synonyms": [
+        "theory",
+        "framework",
+        "explanation"
+      ],
+      "de": "das Modell"
+    },
+    "predicted": {
+      "lemma": "predict",
+      "pos": "verb",
+      "definition": "to say that something will happen in the future",
+      "synonyms": [
+        "forecast",
+        "expect",
+        "foresee"
+      ],
+      "de": "vorhersagen"
+    },
+    "marine": {
+      "lemma": "marine",
+      "pos": "adjective",
+      "definition": "relating to the sea",
+      "synonyms": [
+        "sea",
+        "ocean",
+        "oceanic"
+      ],
+      "de": "Meeres-, marin"
+    },
+    "oriana": {
+      "lemma": "Oriana",
+      "pos": "proper noun",
+      "definition": "first name of Oriana Feld, a marine ecologist mentioned in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Meeresökologin"
+    },
+    "feld": {
+      "lemma": "Feld",
+      "pos": "proper noun",
+      "definition": "surname of Oriana Feld, a marine ecologist mentioned in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Meeresökologin"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "strong": {
+      "lemma": "strong",
+      "pos": "adjective",
+      "definition": "powerful and intense",
+      "synonyms": [
+        "powerful",
+        "violent",
+        "fierce"
+      ],
+      "de": "stark, heftig"
+    },
+    "winter": {
+      "lemma": "winter",
+      "pos": "noun",
+      "definition": "the coldest season of the year",
+      "synonyms": [
+        "wintertime",
+        "cold season"
+      ],
+      "de": "der Winter"
+    },
+    "storms": {
+      "lemma": "storm",
+      "pos": "noun",
+      "definition": "very bad weather with strong winds and rough seas",
+      "synonyms": [
+        "gale",
+        "tempest",
+        "squall"
+      ],
+      "de": "der Sturm"
+    },
+    "periodically": {
+      "lemma": "periodically",
+      "pos": "adverb",
+      "definition": "from time to time, at intervals",
+      "synonyms": [
+        "occasionally",
+        "regularly",
+        "at intervals"
+      ],
+      "de": "periodisch, regelmäßig"
+    },
+    "dislodge": {
+      "lemma": "dislodge",
+      "pos": "verb",
+      "definition": "to knock or force something out of its place",
+      "synonyms": [
+        "remove",
+        "detach",
+        "knock loose"
+      ],
+      "de": "losreißen, verdrängen"
+    },
+    "rocky": {
+      "lemma": "rocky",
+      "pos": "adjective",
+      "definition": "made of or covered with rocks",
+      "synonyms": [
+        "stony",
+        "rugged",
+        "craggy"
+      ],
+      "de": "felsig, steinig"
+    },
+    "seafloors": {
+      "lemma": "seafloor",
+      "pos": "noun",
+      "definition": "the ground at the bottom of the sea",
+      "synonyms": [
+        "seabed",
+        "ocean floor",
+        "sea bottom"
+      ],
+      "de": "der Meeresboden"
+    },
+    "reducing": {
+      "lemma": "reduce",
+      "pos": "verb",
+      "definition": "to make smaller or less",
+      "synonyms": [
+        "decrease",
+        "lower",
+        "cut"
+      ],
+      "de": "verringern, reduzieren"
+    },
+    "density": {
+      "lemma": "density",
+      "pos": "noun",
+      "definition": "how many individuals there are in a given area",
+      "synonyms": [
+        "concentration",
+        "abundance",
+        "crowdedness"
+      ],
+      "de": "die Dichte"
+    },
+    "independently": {
+      "lemma": "independently",
+      "pos": "adverb",
+      "definition": "without depending on or being caused by something else",
+      "synonyms": [
+        "separately",
+        "apart from",
+        "on its own"
+      ],
+      "de": "unabhängig"
+    },
+    "predation": {
+      "lemma": "predation",
+      "pos": "noun",
+      "definition": "the hunting and eating of animals by other animals",
+      "synonyms": [
+        "preying",
+        "hunting",
+        "killing"
+      ],
+      "de": "die Prädation, das Erbeuten durch Räuber"
+    },
+    "best": {
+      "lemma": "best",
+      "pos": "adverb",
+      "definition": "most well; in the most suitable way",
+      "synonyms": [
+        "most accurately",
+        "most fittingly",
+        "most closely"
+      ],
+      "de": "am besten"
+    },
+    "describes": {
+      "lemma": "describe",
+      "pos": "verb",
+      "definition": "to say what something is like",
+      "synonyms": [
+        "portray",
+        "depict",
+        "characterize"
+      ],
+      "de": "beschreiben"
+    },
+    "function": {
+      "lemma": "function",
+      "pos": "noun",
+      "definition": "the purpose or role something has",
+      "synonyms": [
+        "role",
+        "purpose",
+        "job"
+      ],
+      "de": "die Funktion"
+    },
+    "underlined": {
+      "lemma": "underlined",
+      "pos": "adjective",
+      "definition": "with a line drawn under it",
+      "synonyms": [
+        "underscored",
+        "marked",
+        "highlighted"
+      ],
+      "de": "unterstrichen"
+    },
+    "sentence": {
+      "lemma": "sentence",
+      "pos": "noun",
+      "definition": "a group of words that expresses a complete thought",
+      "synonyms": [
+        "statement",
+        "clause",
+        "line"
+      ],
+      "de": "der Satz"
+    },
+    "whole": {
+      "lemma": "whole",
+      "pos": "noun",
+      "definition": "the complete thing; 'as a whole' means considered all together",
+      "synonyms": [
+        "entirety",
+        "totality",
+        "entire thing"
+      ],
+      "de": "das Ganze"
+    },
+    "presents": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to show or offer something for others to consider",
+      "synonyms": [
+        "offer",
+        "put forward",
+        "introduce"
+      ],
+      "de": "präsentieren, vorstellen"
+    },
+    "observation": {
+      "lemma": "observation",
+      "pos": "noun",
+      "definition": "something that someone has noticed or seen",
+      "synonyms": [
+        "finding",
+        "remark",
+        "note"
+      ],
+      "de": "die Beobachtung"
+    },
+    "prevailing": {
+      "lemma": "prevailing",
+      "pos": "adjective",
+      "definition": "most common or widely accepted at a particular time",
+      "synonyms": [
+        "dominant",
+        "current",
+        "accepted"
+      ],
+      "de": "vorherrschend"
+    },
+    "explanation": {
+      "lemma": "explanation",
+      "pos": "noun",
+      "definition": "a reason or account that makes something clear",
+      "synonyms": [
+        "account",
+        "reason",
+        "interpretation"
+      ],
+      "de": "die Erklärung"
+    },
+    "fully": {
+      "lemma": "fully",
+      "pos": "adverb",
+      "definition": "completely",
+      "synonyms": [
+        "completely",
+        "entirely",
+        "totally"
+      ],
+      "de": "vollständig, völlig"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "verb",
+      "definition": "to explain or be the reason for something (account for)",
+      "synonyms": [
+        "explain",
+        "justify",
+        "clarify"
+      ],
+      "de": "erklären (account for)"
+    },
+    "offers": {
+      "lemma": "offer",
+      "pos": "verb",
+      "definition": "to give or provide something",
+      "synonyms": [
+        "provide",
+        "give",
+        "present"
+      ],
+      "de": "anbieten, liefern"
+    },
+    "evidence": {
+      "lemma": "evidence",
+      "pos": "noun",
+      "definition": "facts or signs that show whether something is true",
+      "synonyms": [
+        "proof",
+        "support",
+        "data"
+      ],
+      "de": "der Beweis, die Belege"
+    },
+    "important": {
+      "lemma": "important",
+      "pos": "adjective",
+      "definition": "having great value or effect",
+      "synonyms": [
+        "significant",
+        "essential",
+        "crucial"
+      ],
+      "de": "wichtig"
+    },
+    "ecosystems": {
+      "lemma": "ecosystem",
+      "pos": "noun",
+      "definition": "all the living things in an area and how they interact with their environment",
+      "synonyms": [
+        "environment",
+        "habitat",
+        "biome"
+      ],
+      "de": "das Ökosystem"
+    },
+    "believed": {
+      "lemma": "believe",
+      "pos": "verb",
+      "definition": "to think that something is true",
+      "synonyms": [
+        "think",
+        "suppose",
+        "hold"
+      ],
+      "de": "glauben"
+    },
+    "explains": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give a reason for something",
+      "synonyms": [
+        "clarify",
+        "account for",
+        "illustrate"
+      ],
+      "de": "erklären"
+    },
+    "decline": {
+      "lemma": "decline",
+      "pos": "noun",
+      "definition": "a decrease in amount or quality",
+      "synonyms": [
+        "decrease",
+        "drop",
+        "fall"
+      ],
+      "de": "der Rückgang"
+    },
+    "certain": {
+      "lemma": "certain",
+      "pos": "determiner",
+      "definition": "particular, specific (but not named)",
+      "synonyms": [
+        "particular",
+        "specific",
+        "some"
+      ],
+      "de": "bestimmte"
+    },
+    "smaller": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "less in size or amount",
+      "synonyms": [
+        "lesser",
+        "little",
+        "minor"
+      ],
+      "de": "klein (kleiner)"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "discovery",
+        "result",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "led": {
+      "lemma": "lead",
+      "pos": "verb",
+      "definition": "to cause someone to do something",
+      "synonyms": [
+        "cause",
+        "prompt",
+        "drive"
+      ],
+      "de": "veranlassen, führen zu"
+    },
+    "reject": {
+      "lemma": "reject",
+      "pos": "verb",
+      "definition": "to refuse to accept or believe",
+      "synonyms": [
+        "dismiss",
+        "deny",
+        "rule out"
+      ],
+      "de": "ablehnen, zurückweisen"
+    },
+    "role": {
+      "lemma": "role",
+      "pos": "noun",
+      "definition": "the function or part something plays",
+      "synonyms": [
+        "function",
+        "part",
+        "contribution"
+      ],
+      "de": "die Rolle"
+    },
+    "sustaining": {
+      "lemma": "sustain",
+      "pos": "verb",
+      "definition": "to keep something alive or in existence",
+      "synonyms": [
+        "maintain",
+        "support",
+        "preserve"
+      ],
+      "de": "erhalten, aufrechterhalten"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "late": {
+      "lemma": "late",
+      "pos": "adverb",
+      "definition": "near the end of a period of time",
+      "synonyms": [
+        "toward the end",
+        "near the close"
+      ],
+      "de": "spät, gegen Ende"
+    },
+    "twentieth": {
+      "lemma": "twentieth",
+      "pos": "adjective",
+      "definition": "coming as number 20 in a series; the twentieth century is 1901 to 2000",
+      "synonyms": [
+        "20th"
+      ],
+      "de": "zwanzigste(r, s)"
+    },
+    "century": {
+      "lemma": "century",
+      "pos": "noun",
+      "definition": "a period of one hundred years",
+      "synonyms": [
+        "hundred years",
+        "age",
+        "era"
+      ],
+      "de": "das Jahrhundert"
+    }
+  }
+}

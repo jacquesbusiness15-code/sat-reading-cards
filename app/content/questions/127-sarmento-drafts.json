@@ -1,0 +1,913 @@
+{
+  "id": "q-sarmento-drafts",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "Critics have long read the Portuguese poet Amélia Sarmento as above all a poet of solitude, pointing to the many poems in her 1889 collection Salt Hours that are spoken by a lone figure on a shore. Literary scholar Daniel Ferreira, examining her surviving drafts, found that in eleven of these poems the earliest versions were written in the first person plural (\"we walked,\" \"our boat\") and were changed to the first person singular only in a final round of revisions. Letters in the same archive show that this round was made in the months after her publisher urged her to give the book \"a more unified voice.\" Ferreira's research suggests that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "Sarmento's publisher may have rewritten the eleven poems himself, without her consent, in order to make the collection more marketable.",
+    "B": "Salt Hours was likely conceived by Sarmento as a series of poems about her own family's life on the coast.",
+    "C": "critics might be mistaken to find the theme of solitude anywhere in Sarmento's poetry, including her later work.",
+    "D": "the solitary speaker that critics treat as central to Sarmento's vision owes something to a revision made after her publisher's request."
+  },
+  "answer": "D",
+  "explanation": "The drafts show the lone speaker in eleven poems began as \"we\" and became \"I\" only in a final revision, and the letters date that revision to just after the publisher's request for \"a more unified voice.\" The feature critics prize may therefore partly reflect that late change. D claims only \"owes something\" and only timing (\"after\"), not that the publisher caused the change.",
+  "why": {
+    "A": "Wrong agent. The drafts are hers and the letters say the publisher urged her to revise, so nothing supports his rewriting the poems, let alone without consent.",
+    "B": "Unsupported link. \"We\" and \"our\" do not show that the poems were about her own family; the speakers could be anyone.",
+    "C": "Overgeneralizes. The evidence concerns eleven poems in one collection, not all of her poetry, and does not show solitude is absent even there."
+  },
+  "glossary": {
+    "critics": {
+      "lemma": "critic",
+      "pos": "noun",
+      "definition": "a person who judges and writes about art, buildings or books",
+      "synonyms": [
+        "reviewer",
+        "commentator",
+        "judge"
+      ],
+      "de": "der Kritiker, die Kritikerin"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "for ages",
+        "for a long time",
+        "for years"
+      ],
+      "de": "seit Langem, lange"
+    },
+    "read": {
+      "lemma": "read",
+      "pos": "verb",
+      "definition": "to interpret in a particular way",
+      "synonyms": [
+        "interpret",
+        "understand",
+        "see"
+      ],
+      "de": "deuten, lesen"
+    },
+    "portuguese": {
+      "lemma": "Portuguese",
+      "pos": "adjective",
+      "definition": "from or relating to Portugal",
+      "synonyms": [
+        "of Portugal",
+        "Lusitanian"
+      ],
+      "de": "portugiesisch"
+    },
+    "poet": {
+      "lemma": "poet",
+      "pos": "noun",
+      "definition": "a person who writes poems",
+      "synonyms": [
+        "versifier",
+        "bard",
+        "writer"
+      ],
+      "de": "der Dichter, die Dichterin"
+    },
+    "amélia": {
+      "lemma": "Amélia",
+      "pos": "proper noun",
+      "definition": "first name of Amélia Sarmento, the Portuguese poet discussed in the text",
+      "synonyms": [],
+      "de": "Amélia (Vorname)"
+    },
+    "sarmento": {
+      "lemma": "Sarmento",
+      "pos": "proper noun",
+      "definition": "surname of Amélia Sarmento, the Portuguese poet discussed in the text",
+      "synonyms": [],
+      "de": "Sarmento (Nachname)"
+    },
+    "solitude": {
+      "lemma": "solitude",
+      "pos": "noun",
+      "definition": "the state of being alone",
+      "synonyms": [
+        "loneliness",
+        "isolation",
+        "seclusion"
+      ],
+      "de": "die Einsamkeit"
+    },
+    "pointing": {
+      "lemma": "point",
+      "pos": "verb",
+      "definition": "to mention something as evidence (in \"pointing to\")",
+      "synonyms": [
+        "citing",
+        "referring",
+        "indicating"
+      ],
+      "de": "verweisen auf, hinweisen auf"
+    },
+    "poems": {
+      "lemma": "poem",
+      "pos": "noun",
+      "definition": "a piece of writing in verse",
+      "synonyms": [
+        "verse",
+        "poetry",
+        "ode"
+      ],
+      "de": "das Gedicht"
+    },
+    "collection": {
+      "lemma": "collection",
+      "pos": "noun",
+      "definition": "a group of things gathered and kept together",
+      "synonyms": [
+        "set",
+        "body",
+        "archive"
+      ],
+      "de": "die Sammlung"
+    },
+    "salt": {
+      "lemma": "salt",
+      "pos": "noun",
+      "definition": "a white mineral substance found in the ground and in seawater",
+      "synonyms": [
+        "sodium chloride",
+        "mineral"
+      ],
+      "de": "das Salz"
+    },
+    "hours": {
+      "lemma": "hour",
+      "pos": "noun",
+      "definition": "a period of sixty minutes; in the plural, a part of the day",
+      "synonyms": [
+        "period",
+        "time"
+      ],
+      "de": "die Stunde"
+    },
+    "spoken": {
+      "lemma": "speak",
+      "pos": "verb",
+      "definition": "to say aloud; (of a poem) to be voiced by a speaker",
+      "synonyms": [
+        "voice",
+        "say",
+        "utter"
+      ],
+      "de": "sprechen"
+    },
+    "lone": {
+      "lemma": "lone",
+      "pos": "adjective",
+      "definition": "alone; without others",
+      "synonyms": [
+        "solitary",
+        "single",
+        "sole"
+      ],
+      "de": "einsam, allein"
+    },
+    "figure": {
+      "lemma": "figure",
+      "pos": "noun",
+      "definition": "a person, especially one seen at a distance or shown in art",
+      "synonyms": [
+        "person",
+        "form",
+        "character"
+      ],
+      "de": "die Gestalt"
+    },
+    "shore": {
+      "lemma": "shore",
+      "pos": "noun",
+      "definition": "the land along the edge of the sea",
+      "synonyms": [
+        "coast",
+        "beach",
+        "seaside"
+      ],
+      "de": "das Ufer, die Küste"
+    },
+    "literary": {
+      "lemma": "literary",
+      "pos": "adjective",
+      "definition": "relating to literature",
+      "synonyms": [
+        "bookish",
+        "written",
+        "textual"
+      ],
+      "de": "literarisch, Literatur-"
+    },
+    "scholar": {
+      "lemma": "scholar",
+      "pos": "noun",
+      "definition": "a learned person who has studied a subject in depth",
+      "synonyms": [
+        "academic",
+        "learned man",
+        "intellectual"
+      ],
+      "de": "der Gelehrte"
+    },
+    "daniel": {
+      "lemma": "Daniel",
+      "pos": "proper noun",
+      "definition": "first name of Daniel Ferreira, the literary scholar in the text",
+      "synonyms": [],
+      "de": "Daniel (Vorname)"
+    },
+    "ferreira": {
+      "lemma": "Ferreira",
+      "pos": "proper noun",
+      "definition": "surname of Daniel Ferreira, the literary scholar in the text",
+      "synonyms": [],
+      "de": "Ferreira (Nachname)"
+    },
+    "examining": {
+      "lemma": "examine",
+      "pos": "verb",
+      "definition": "to look at something carefully in order to learn about it",
+      "synonyms": [
+        "studying",
+        "analyzing",
+        "inspecting",
+        "investigating"
+      ],
+      "de": "untersuchen, prüfen"
+    },
+    "surviving": {
+      "lemma": "surviving",
+      "pos": "adjective",
+      "definition": "still existing today",
+      "synonyms": [
+        "remaining",
+        "extant",
+        "existing"
+      ],
+      "de": "erhalten, überliefert"
+    },
+    "drafts": {
+      "lemma": "draft",
+      "pos": "noun",
+      "definition": "an early version of a piece of writing",
+      "synonyms": [
+        "version",
+        "sketch",
+        "outline"
+      ],
+      "de": "der Entwurf"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "eleven": {
+      "lemma": "eleven",
+      "pos": "numeral",
+      "definition": "the number 11",
+      "synonyms": [
+        "11"
+      ],
+      "de": "elf"
+    },
+    "earliest": {
+      "lemma": "early",
+      "pos": "adjective",
+      "definition": "first in time (earliest = the very first)",
+      "synonyms": [
+        "first",
+        "initial",
+        "original"
+      ],
+      "de": "früheste(r)"
+    },
+    "versions": {
+      "lemma": "version",
+      "pos": "noun",
+      "definition": "one form of a text at a particular stage of writing",
+      "synonyms": [
+        "draft",
+        "form",
+        "variant"
+      ],
+      "de": "die Fassung"
+    },
+    "written": {
+      "lemma": "write",
+      "pos": "verb",
+      "definition": "to create a text or poem",
+      "synonyms": [
+        "composed",
+        "authored",
+        "penned"
+      ],
+      "de": "schreiben, verfassen"
+    },
+    "person": {
+      "lemma": "person",
+      "pos": "noun",
+      "definition": "in grammar, the form showing who speaks (\"first person\" = I or we)",
+      "synonyms": [
+        "grammatical person",
+        "point of view"
+      ],
+      "de": "die Person (Grammatik)"
+    },
+    "plural": {
+      "lemma": "plural",
+      "pos": "adjective",
+      "definition": "in grammar, referring to more than one (\"first person plural\" = we)",
+      "synonyms": [
+        "multiple",
+        "collective"
+      ],
+      "de": "Plural-, Mehrzahl-"
+    },
+    "walked": {
+      "lemma": "walk",
+      "pos": "verb",
+      "definition": "to move on foot",
+      "synonyms": [
+        "strolled",
+        "went",
+        "stepped"
+      ],
+      "de": "gehen, laufen"
+    },
+    "boat": {
+      "lemma": "boat",
+      "pos": "noun",
+      "definition": "a small vessel for traveling on water",
+      "synonyms": [
+        "vessel",
+        "craft",
+        "skiff"
+      ],
+      "de": "das Boot"
+    },
+    "changed": {
+      "lemma": "change",
+      "pos": "verb",
+      "definition": "to become different",
+      "synonyms": [
+        "altered",
+        "grown different",
+        "transformed"
+      ],
+      "de": "sich verändern"
+    },
+    "singular": {
+      "lemma": "singular",
+      "pos": "adjective",
+      "definition": "in grammar, referring to one only (\"first person singular\" = I)",
+      "synonyms": [
+        "single",
+        "individual"
+      ],
+      "de": "Singular-, Einzahl-"
+    },
+    "final": {
+      "lemma": "final",
+      "pos": "adjective",
+      "definition": "coming at the end; last",
+      "synonyms": [
+        "last",
+        "closing",
+        "concluding"
+      ],
+      "de": "letzte, abschließend"
+    },
+    "round": {
+      "lemma": "round",
+      "pos": "noun",
+      "definition": "one of a series of stages of an activity",
+      "synonyms": [
+        "stage",
+        "session",
+        "phase"
+      ],
+      "de": "die Runde"
+    },
+    "revisions": {
+      "lemma": "revision",
+      "pos": "noun",
+      "definition": "a change made to improve a piece of writing",
+      "synonyms": [
+        "edit",
+        "alteration",
+        "correction"
+      ],
+      "de": "die Überarbeitung"
+    },
+    "letters": {
+      "lemma": "letter",
+      "pos": "noun",
+      "definition": "a written message sent to someone",
+      "synonyms": [
+        "correspondence",
+        "messages",
+        "epistles"
+      ],
+      "de": "der Brief"
+    },
+    "archive": {
+      "lemma": "archive",
+      "pos": "noun",
+      "definition": "a collection of historical documents, or the place where it is kept",
+      "synonyms": [
+        "records",
+        "repository",
+        "collection"
+      ],
+      "de": "das Archiv"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove or make clear",
+      "synonyms": [
+        "prove",
+        "demonstrate",
+        "reveal"
+      ],
+      "de": "zeigen, belegen"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to carry out (\"a revision was made\")",
+      "synonyms": [
+        "carry out",
+        "perform",
+        "do"
+      ],
+      "de": "vornehmen"
+    },
+    "months": {
+      "lemma": "month",
+      "pos": "noun",
+      "definition": "one of the twelve periods into which a year is divided",
+      "synonyms": [
+        "four weeks",
+        "calendar month"
+      ],
+      "de": "der Monat"
+    },
+    "publisher": {
+      "lemma": "publisher",
+      "pos": "noun",
+      "definition": "a company or person that prints and sells books",
+      "synonyms": [
+        "press",
+        "publishing house",
+        "printer"
+      ],
+      "de": "der Verlag, der Verleger"
+    },
+    "urged": {
+      "lemma": "urge",
+      "pos": "verb",
+      "definition": "to strongly recommend something to someone",
+      "synonyms": [
+        "pressed",
+        "recommended",
+        "pushed"
+      ],
+      "de": "drängen, nahelegen"
+    },
+    "give": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to provide something with a quality",
+      "synonyms": [
+        "provide",
+        "lend",
+        "impart"
+      ],
+      "de": "geben, verleihen"
+    },
+    "book": {
+      "lemma": "book",
+      "pos": "noun",
+      "definition": "a written work printed on pages bound together",
+      "synonyms": [
+        "volume",
+        "work",
+        "publication"
+      ],
+      "de": "das Buch"
+    },
+    "unified": {
+      "lemma": "unified",
+      "pos": "adjective",
+      "definition": "made into one consistent whole",
+      "synonyms": [
+        "consistent",
+        "coherent",
+        "single"
+      ],
+      "de": "einheitlich"
+    },
+    "voice": {
+      "lemma": "voice",
+      "pos": "noun",
+      "definition": "the distinctive speaker or point of view of a written work",
+      "synonyms": [
+        "persona",
+        "tone",
+        "style"
+      ],
+      "de": "die Stimme"
+    },
+    "research": {
+      "lemma": "research",
+      "pos": "noun",
+      "definition": "careful study to discover new facts",
+      "synonyms": [
+        "investigation",
+        "study",
+        "inquiry"
+      ],
+      "de": "die Forschung"
+    },
+    "suggests": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to indicate that something is probably true",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "a decision to pick one option; also one of the possible answers to a question",
+      "synonyms": [
+        "option",
+        "selection",
+        "alternative"
+      ],
+      "de": "die Wahl, die Antwortmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows reasonably from what came before",
+      "synonyms": [
+        "reasonably",
+        "rationally",
+        "coherently"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "rewritten": {
+      "lemma": "rewrite",
+      "pos": "verb",
+      "definition": "to write something again in a different way",
+      "synonyms": [
+        "revised",
+        "redone",
+        "recast"
+      ],
+      "de": "umschreiben"
+    },
+    "consent": {
+      "lemma": "consent",
+      "pos": "noun",
+      "definition": "permission to do something",
+      "synonyms": [
+        "permission",
+        "approval",
+        "agreement"
+      ],
+      "de": "die Zustimmung, die Einwilligung"
+    },
+    "order": {
+      "lemma": "order",
+      "pos": "noun",
+      "definition": "in order to = for the purpose of",
+      "synonyms": [
+        "purpose",
+        "aim"
+      ],
+      "de": "die Ordnung (in order to = um zu)"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to cause to be or become",
+      "synonyms": [
+        "render",
+        "cause",
+        "turn"
+      ],
+      "de": "machen"
+    },
+    "marketable": {
+      "lemma": "marketable",
+      "pos": "adjective",
+      "definition": "easy to sell",
+      "synonyms": [
+        "sellable",
+        "commercial",
+        "appealing"
+      ],
+      "de": "marktfähig, verkäuflich"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adverb",
+      "definition": "probably",
+      "synonyms": [
+        "probably",
+        "presumably",
+        "in all likelihood"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "conceived": {
+      "lemma": "conceive",
+      "pos": "verb",
+      "definition": "to form an idea or plan in the mind",
+      "synonyms": [
+        "devise",
+        "plan",
+        "envision"
+      ],
+      "de": "konzipieren, sich ausdenken"
+    },
+    "series": {
+      "lemma": "series",
+      "pos": "noun",
+      "definition": "a set of related works made by one artist",
+      "synonyms": [
+        "set",
+        "sequence",
+        "body of work"
+      ],
+      "de": "die Serie, die Reihe"
+    },
+    "family": {
+      "lemma": "family",
+      "pos": "noun",
+      "definition": "a group of people related by birth or marriage",
+      "synonyms": [
+        "kin",
+        "clan",
+        "household"
+      ],
+      "de": "die Familie"
+    },
+    "life": {
+      "lemma": "life",
+      "pos": "noun",
+      "definition": "the period between a person's birth and death",
+      "synonyms": [
+        "lifetime",
+        "existence",
+        "lifespan"
+      ],
+      "de": "das Leben"
+    },
+    "coast": {
+      "lemma": "coast",
+      "pos": "noun",
+      "definition": "the land next to the sea",
+      "synonyms": [
+        "shore",
+        "seaside",
+        "seaboard"
+      ],
+      "de": "die Küste"
+    },
+    "mistaken": {
+      "lemma": "mistaken",
+      "pos": "adjective",
+      "definition": "wrong",
+      "synonyms": [
+        "wrong",
+        "incorrect",
+        "erroneous"
+      ],
+      "de": "falsch, irrig"
+    },
+    "find": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover by searching",
+      "synonyms": [
+        "locate",
+        "discover",
+        "identify"
+      ],
+      "de": "finden"
+    },
+    "theme": {
+      "lemma": "theme",
+      "pos": "noun",
+      "definition": "a main subject or idea in a work of art",
+      "synonyms": [
+        "subject",
+        "motif",
+        "topic"
+      ],
+      "de": "das Thema, das Motiv"
+    },
+    "anywhere": {
+      "lemma": "anywhere",
+      "pos": "adverb",
+      "definition": "in any place at all",
+      "synonyms": [
+        "in any place",
+        "at all"
+      ],
+      "de": "irgendwo"
+    },
+    "poetry": {
+      "lemma": "poetry",
+      "pos": "noun",
+      "definition": "poems as a whole",
+      "synonyms": [
+        "verse",
+        "poems",
+        "rhyme"
+      ],
+      "de": "die Dichtung, die Lyrik"
+    },
+    "including": {
+      "lemma": "include",
+      "pos": "verb",
+      "definition": "to contain as a part (\"including\": as well as)",
+      "synonyms": [
+        "comprising",
+        "counting",
+        "involving"
+      ],
+      "de": "einschließlich"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adjective",
+      "definition": "coming at a time after something else",
+      "synonyms": [
+        "subsequent",
+        "following",
+        "more recent"
+      ],
+      "de": "später"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "definition": "writing or art that someone has produced",
+      "synonyms": [
+        "writing",
+        "output",
+        "pieces"
+      ],
+      "de": "das Werk, die Arbeiten"
+    },
+    "solitary": {
+      "lemma": "solitary",
+      "pos": "adjective",
+      "definition": "single; acting alone",
+      "synonyms": [
+        "single",
+        "lone",
+        "sole"
+      ],
+      "de": "einzeln, alleinig"
+    },
+    "speaker": {
+      "lemma": "speaker",
+      "pos": "noun",
+      "definition": "the imagined person whose voice is heard in a poem",
+      "synonyms": [
+        "narrator",
+        "voice",
+        "persona"
+      ],
+      "de": "das lyrische Ich, der Sprecher"
+    },
+    "treat": {
+      "lemma": "treat",
+      "pos": "verb",
+      "definition": "to regard or consider in a certain way",
+      "synonyms": [
+        "regard",
+        "consider",
+        "handle"
+      ],
+      "de": "behandeln, betrachten"
+    },
+    "central": {
+      "lemma": "central",
+      "pos": "adjective",
+      "definition": "most important; main",
+      "synonyms": [
+        "main",
+        "chief",
+        "key"
+      ],
+      "de": "zentral, Haupt-"
+    },
+    "vision": {
+      "lemma": "vision",
+      "pos": "noun",
+      "definition": "an artist's way of seeing and presenting the world",
+      "synonyms": [
+        "outlook",
+        "conception",
+        "perspective"
+      ],
+      "de": "die Vision, die Weltsicht"
+    },
+    "owes": {
+      "lemma": "owe",
+      "pos": "verb",
+      "definition": "to have something because of someone or something",
+      "synonyms": [
+        "has thanks to",
+        "credits",
+        "is indebted for"
+      ],
+      "de": "verdanken"
+    },
+    "something": {
+      "lemma": "something",
+      "pos": "pronoun",
+      "definition": "a thing that is not named",
+      "synonyms": [
+        "a thing",
+        "a factor",
+        "anything"
+      ],
+      "de": "etwas"
+    },
+    "revision": {
+      "lemma": "revision",
+      "pos": "noun",
+      "definition": "the act of changing writing to improve it",
+      "synonyms": [
+        "reworking",
+        "editing",
+        "amendment"
+      ],
+      "de": "die Überarbeitung"
+    },
+    "request": {
+      "lemma": "request",
+      "pos": "noun",
+      "definition": "an act of asking for something",
+      "synonyms": [
+        "appeal",
+        "demand",
+        "plea"
+      ],
+      "de": "die Bitte, die Aufforderung"
+    }
+  }
+}

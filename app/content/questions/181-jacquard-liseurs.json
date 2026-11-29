@@ -1,0 +1,607 @@
+{
+  "id": "q-jacquard-liseurs",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Because the Jacquard loom, patented in 1804, read its pattern from a chain of punched cards, it is often credited with abolishing the drawboy, the assistant who once lifted bundles of warp threads by hand at the weaver's call. Historian Paul Ferrand concedes that within three decades the cards had removed that task from most silk workshops in Lyon. ______ he points out that the cards created a craft of their own: the liseurs, who translated a painted design onto the cards thread by thread, were among the best-paid workers in the city's silk trade, a fact that complicates any simple story of skill being eliminated."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Indeed,",
+    "B": "Accordingly,",
+    "C": "Instead,",
+    "D": "Still,"
+  },
+  "answer": "D",
+  "explanation": "Ferrand first concedes part of the usual story (the cards did remove the drawboy's task). The next sentence keeps his own position despite that concession: the cards also created a new, well-paid skill. \"Still\" is the transition that follows a concession and returns to the writer's point.",
+  "why": {
+    "A": "\"Indeed\" would strengthen what was just conceded, as if the next sentence gave more proof that the cards removed work. It does the opposite: it shows the cards created skilled work.",
+    "B": "\"Accordingly\" presents a result of the previous sentence. That the cards removed the drawboy's task does not cause or imply that card cutting became a well-paid craft.",
+    "C": "The strongest trap, because the liseurs do take the place of the drawboys. But \"instead\" means \"rather than what was just said\", so it would cancel the fact that Ferrand concedes (\"he concedes... Instead, he points out\"). He accepts that fact and adds a point that limits it."
+  },
+  "glossary": {
+    "jacquard": {
+      "lemma": "Jacquard",
+      "pos": "proper noun",
+      "definition": "name of Joseph-Marie Jacquard, the French inventor of a loom controlled by punched cards",
+      "synonyms": [],
+      "de": "Jacquard"
+    },
+    "loom": {
+      "lemma": "loom",
+      "pos": "noun",
+      "definition": "a machine for weaving thread into cloth",
+      "synonyms": [
+        "weaving machine",
+        "weaving frame"
+      ],
+      "de": "der Webstuhl"
+    },
+    "patented": {
+      "lemma": "patent",
+      "pos": "verb",
+      "definition": "to get an official right that only you may make or sell an invention",
+      "synonyms": [
+        "registered",
+        "licensed",
+        "protected"
+      ],
+      "de": "patentieren"
+    },
+    "read": {
+      "lemma": "read",
+      "pos": "verb",
+      "definition": "to look at and understand written words",
+      "synonyms": [
+        "peruse",
+        "study",
+        "look at"
+      ],
+      "de": "lesen"
+    },
+    "pattern": {
+      "lemma": "pattern",
+      "pos": "noun",
+      "definition": "a regular way in which something happens or appears",
+      "synonyms": [
+        "trend",
+        "regularity",
+        "tendency"
+      ],
+      "de": "das Muster"
+    },
+    "chain": {
+      "lemma": "chain",
+      "pos": "noun",
+      "definition": "a series of things joined together",
+      "synonyms": [
+        "string",
+        "series",
+        "sequence"
+      ],
+      "de": "die Kette"
+    },
+    "punched": {
+      "lemma": "punch",
+      "pos": "verb",
+      "definition": "to make a hole in something with a tool",
+      "synonyms": [
+        "perforated",
+        "pierced",
+        "holed"
+      ],
+      "de": "lochen, stanzen"
+    },
+    "cards": {
+      "lemma": "card",
+      "pos": "noun",
+      "definition": "a piece of stiff paper; here, one with holes that tells a loom which threads to lift",
+      "synonyms": [
+        "cardboard pieces",
+        "punch cards",
+        "slips"
+      ],
+      "de": "die Karte, die Lochkarte"
+    },
+    "credited": {
+      "lemma": "credit",
+      "pos": "verb",
+      "definition": "to say that someone is responsible for something",
+      "synonyms": [
+        "attribute",
+        "ascribe",
+        "assign"
+      ],
+      "de": "zuschreiben"
+    },
+    "abolishing": {
+      "lemma": "abolish",
+      "pos": "verb",
+      "definition": "to end something completely",
+      "synonyms": [
+        "ending",
+        "eliminating",
+        "doing away with"
+      ],
+      "de": "abschaffen"
+    },
+    "drawboy": {
+      "lemma": "drawboy",
+      "pos": "noun",
+      "definition": "a weaver's helper who pulled up groups of threads by hand to make a pattern",
+      "synonyms": [
+        "loom assistant",
+        "weaver's helper"
+      ],
+      "de": "der Ziehjunge (Gehilfe am Zugwebstuhl)"
+    },
+    "assistant": {
+      "lemma": "assistant",
+      "pos": "noun",
+      "definition": "a person who helps someone in their work",
+      "synonyms": [
+        "helper",
+        "aide",
+        "auxiliary"
+      ],
+      "de": "der Gehilfe, der Assistent"
+    },
+    "lifted": {
+      "lemma": "lift",
+      "pos": "verb",
+      "definition": "to raise something up and move it",
+      "synonyms": [
+        "hoisted",
+        "raised",
+        "moved"
+      ],
+      "de": "gehoben"
+    },
+    "bundles": {
+      "lemma": "bundle",
+      "pos": "noun",
+      "definition": "a number of things held or tied together",
+      "synonyms": [
+        "bunches",
+        "groups",
+        "sheaves"
+      ],
+      "de": "das Bündel"
+    },
+    "warp": {
+      "lemma": "warp",
+      "pos": "noun",
+      "definition": "the threads that run lengthwise on a loom, across which other threads are woven",
+      "synonyms": [
+        "lengthwise threads",
+        "chain"
+      ],
+      "de": "die Kette (beim Weben)"
+    },
+    "threads": {
+      "lemma": "thread",
+      "pos": "noun",
+      "definition": "a long, thin strand of cotton, silk or other fiber",
+      "synonyms": [
+        "strands",
+        "fibers",
+        "yarns"
+      ],
+      "de": "der Faden"
+    },
+    "hand": {
+      "lemma": "hand",
+      "pos": "noun",
+      "definition": "the end part of the arm (\"by hand\" = without a machine)",
+      "synonyms": [
+        "palm",
+        "fist"
+      ],
+      "de": "die Hand"
+    },
+    "weaver": {
+      "lemma": "weaver",
+      "pos": "noun",
+      "definition": "a person who makes cloth by crossing threads on a loom",
+      "synonyms": [
+        "cloth maker",
+        "textile worker"
+      ],
+      "de": "der Weber"
+    },
+    "call": {
+      "lemma": "call",
+      "pos": "noun",
+      "definition": "a spoken order or signal",
+      "synonyms": [
+        "command",
+        "signal",
+        "cry"
+      ],
+      "de": "der Ruf, das Kommando"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "paul": {
+      "lemma": "Paul",
+      "pos": "proper noun",
+      "definition": "first name of Paul Ferrand, a historian mentioned in the text",
+      "synonyms": [],
+      "de": "Paul"
+    },
+    "ferrand": {
+      "lemma": "Ferrand",
+      "pos": "proper noun",
+      "definition": "family name of the historian Paul Ferrand",
+      "synonyms": [],
+      "de": "Ferrand"
+    },
+    "concedes": {
+      "lemma": "concede",
+      "pos": "verb",
+      "definition": "to admit that something is true",
+      "synonyms": [
+        "admit",
+        "grant",
+        "acknowledge"
+      ],
+      "de": "zugeben, einräumen"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten years",
+        "generation"
+      ],
+      "de": "das Jahrzehnt"
+    },
+    "removed": {
+      "lemma": "remove",
+      "pos": "verb",
+      "definition": "to take something away",
+      "synonyms": [
+        "took away",
+        "eliminated",
+        "stripped"
+      ],
+      "de": "entfernen"
+    },
+    "task": {
+      "lemma": "task",
+      "pos": "noun",
+      "definition": "a piece of work to be done",
+      "synonyms": [
+        "job",
+        "assignment",
+        "challenge"
+      ],
+      "de": "die Aufgabe"
+    },
+    "silk": {
+      "lemma": "silk",
+      "pos": "noun",
+      "definition": "a fine, smooth cloth made from the threads of silkworms",
+      "synonyms": [
+        "silk cloth",
+        "silken fabric"
+      ],
+      "de": "die Seide"
+    },
+    "workshops": {
+      "lemma": "workshop",
+      "pos": "noun",
+      "definition": "a room or building where things are made by hand",
+      "synonyms": [
+        "studio",
+        "atelier",
+        "workroom"
+      ],
+      "de": "die Werkstatt"
+    },
+    "lyon": {
+      "lemma": "Lyon",
+      "pos": "proper noun",
+      "definition": "a city in southeastern France, long a center of silk weaving",
+      "synonyms": [],
+      "de": "Lyon"
+    },
+    "points": {
+      "lemma": "point",
+      "pos": "verb",
+      "definition": "to direct attention to something (point out = mention)",
+      "synonyms": [
+        "notes",
+        "indicates",
+        "shows"
+      ],
+      "de": "hinweisen (point out)"
+    },
+    "created": {
+      "lemma": "create",
+      "pos": "verb",
+      "definition": "to bring into existence",
+      "synonyms": [
+        "produce",
+        "generate",
+        "establish"
+      ],
+      "de": "schaffen, erzeugen"
+    },
+    "craft": {
+      "lemma": "craft",
+      "pos": "noun",
+      "definition": "a job or activity that needs special skill, especially with the hands",
+      "synonyms": [
+        "trade",
+        "skill",
+        "art"
+      ],
+      "de": "das Handwerk"
+    },
+    "liseurs": {
+      "lemma": "liseur",
+      "pos": "noun",
+      "definition": "(French, \"reader\") a worker who transferred a painted silk design onto punched cards",
+      "synonyms": [
+        "card readers",
+        "pattern readers"
+      ],
+      "de": "der Liseur, der Musterleser"
+    },
+    "translated": {
+      "lemma": "translate",
+      "pos": "verb",
+      "definition": "to change something into another form",
+      "synonyms": [
+        "converted",
+        "transferred",
+        "rendered"
+      ],
+      "de": "übertragen, umsetzen"
+    },
+    "painted": {
+      "lemma": "paint",
+      "pos": "verb",
+      "definition": "to put a picture or design on a surface with paint",
+      "synonyms": [
+        "decorate",
+        "color",
+        "mark"
+      ],
+      "de": "bemalen"
+    },
+    "design": {
+      "lemma": "design",
+      "pos": "noun",
+      "definition": "a pattern or drawing; also the way something is planned and made",
+      "synonyms": [
+        "pattern",
+        "plan",
+        "layout"
+      ],
+      "de": "das Muster, die Gestaltung"
+    },
+    "thread": {
+      "lemma": "thread",
+      "pos": "noun",
+      "definition": "a long, thin strand of fiber (\"thread by thread\" = one thread at a time)",
+      "synonyms": [
+        "strand",
+        "fiber",
+        "yarn"
+      ],
+      "de": "der Faden"
+    },
+    "best-paid": {
+      "lemma": "best-paid",
+      "pos": "adjective",
+      "definition": "receiving the highest wages",
+      "synonyms": [
+        "highest-paid",
+        "top-earning",
+        "most lucrative"
+      ],
+      "de": "bestbezahlt"
+    },
+    "workers": {
+      "lemma": "worker",
+      "pos": "noun",
+      "definition": "a person who works for an employer",
+      "synonyms": [
+        "employee",
+        "staff member",
+        "laborer"
+      ],
+      "de": "der Arbeitnehmer, die Arbeiterin"
+    },
+    "city": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large town",
+      "synonyms": [
+        "town",
+        "metropolis",
+        "municipality"
+      ],
+      "de": "die Stadt"
+    },
+    "trade": {
+      "lemma": "trade",
+      "pos": "noun",
+      "definition": "the buying and selling of goods",
+      "synonyms": [
+        "commerce",
+        "business",
+        "exchange"
+      ],
+      "de": "der Handel"
+    },
+    "fact": {
+      "lemma": "fact",
+      "pos": "noun",
+      "definition": "something that is true; \"in fact\" means actually",
+      "synonyms": [
+        "truth",
+        "reality",
+        "actuality"
+      ],
+      "de": "die Tatsache; tatsächlich (in fact)"
+    },
+    "complicates": {
+      "lemma": "complicate",
+      "pos": "verb",
+      "definition": "to make something less simple or clear",
+      "synonyms": [
+        "muddy",
+        "confuse",
+        "challenge"
+      ],
+      "de": "verkomplizieren, erschweren"
+    },
+    "simple": {
+      "lemma": "simple",
+      "pos": "adjective",
+      "definition": "easy to understand or use",
+      "synonyms": [
+        "easy",
+        "uncomplicated",
+        "basic"
+      ],
+      "de": "einfach"
+    },
+    "story": {
+      "lemma": "story",
+      "pos": "noun",
+      "definition": "an account or explanation of how something happened",
+      "synonyms": [
+        "account",
+        "narrative",
+        "version"
+      ],
+      "de": "die Geschichte, die Darstellung"
+    },
+    "skill": {
+      "lemma": "skill",
+      "pos": "noun",
+      "definition": "the ability to do something well, gained by training",
+      "synonyms": [
+        "expertise",
+        "craft",
+        "ability"
+      ],
+      "de": "die Fertigkeit, das Können"
+    },
+    "eliminated": {
+      "lemma": "eliminate",
+      "pos": "verb",
+      "definition": "to remove completely",
+      "synonyms": [
+        "removed",
+        "wiped out",
+        "abolished"
+      ],
+      "de": "beseitigen, abschaffen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "indeed": {
+      "lemma": "indeed",
+      "pos": "adverb",
+      "definition": "used to confirm and strengthen what was just said (\"in fact\")",
+      "synonyms": [
+        "in fact",
+        "certainly",
+        "truly"
+      ],
+      "de": "in der Tat, tatsächlich"
+    },
+    "accordingly": {
+      "lemma": "accordingly",
+      "pos": "adverb",
+      "definition": "as a result; in a way that fits what came before",
+      "synonyms": [
+        "consequently",
+        "therefore",
+        "so"
+      ],
+      "de": "dementsprechend"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "definition": "as an alternative; in place of that",
+      "synonyms": [
+        "rather",
+        "alternatively",
+        "in its place"
+      ],
+      "de": "stattdessen"
+    }
+  }
+}

@@ -1,0 +1,794 @@
+{
+  "id": "q-tupac-amaru-quotas",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "blocks": [
+    {
+      "text": "In 1780 José Gabriel Condorcanqui, who took the name Túpac Amaru II, led a rebellion in the southern Andes that spread across much of colonial Peru. Historians have linked the uprising both to the repartimiento, a system under which local Spanish officials forced Indigenous communities to buy goods at inflated prices, and to increases in the alcabala, a sales tax, in the years just before the revolt. Historian Inés Valcárcel contends that the repartimiento was the decisive grievance and that the tax increases mattered far less."
+    }
+  ],
+  "question": "Which finding, if true, would most directly weaken Valcárcel's claim?",
+  "choices": {
+    "A": "Proclamations issued by the rebels repeatedly denounced individual officials for the goods those officials had forced on communities.",
+    "B": "Creole merchants in several Andean cities protested the alcabala increases but did not join the rebellion.",
+    "C": "Repartimiento quotas were fixed by the colonial government decades before the revolt and varied widely from one province to another.",
+    "D": "Provinces that had been assigned the heaviest repartimiento quotas were no more likely to join the rebellion than provinces with the lightest quotas."
+  },
+  "answer": "D",
+  "explanation": "If the repartimiento were the decisive grievance, provinces burdened most heavily by it should have been the likeliest to rebel. D says they were not, which undercuts the claim directly.",
+  "why": {
+    "A": "Supports rather than weakens. Rebels attacking officials over forced sales fits the view that the repartimiento was the central grievance.",
+    "B": "Wrong group and wrong direction. Merchants who resented the tax yet stayed out of the revolt suggest the tax was not decisive, which is consistent with Valcárcel.",
+    "C": "Background only. That quotas varied makes a test possible, but it says nothing about whether heavier quotas went with more rebellion."
+  },
+  "glossary": {
+    "josé": {
+      "lemma": "José",
+      "pos": "proper noun",
+      "definition": "a Spanish first name",
+      "synonyms": [],
+      "de": "spanischer Vorname"
+    },
+    "gabriel": {
+      "lemma": "Gabriel",
+      "pos": "proper noun",
+      "definition": "second first name of José Gabriel Condorcanqui",
+      "synonyms": [],
+      "de": "Vorname"
+    },
+    "condorcanqui": {
+      "lemma": "Condorcanqui",
+      "pos": "proper noun",
+      "definition": "family name of the leader of the 1780 rebellion in Peru",
+      "synonyms": [],
+      "de": "Nachname des Anführers des Aufstands von 1780"
+    },
+    "took": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to adopt or begin to use (a name)",
+      "synonyms": [
+        "adopted",
+        "assumed",
+        "chose"
+      ],
+      "de": "annehmen"
+    },
+    "name": {
+      "lemma": "name",
+      "pos": "noun",
+      "definition": "the word by which a person is known",
+      "synonyms": [
+        "title",
+        "label",
+        "designation"
+      ],
+      "de": "der Name"
+    },
+    "túpac": {
+      "lemma": "Túpac",
+      "pos": "proper noun",
+      "definition": "part of the name Túpac Amaru, after an Inca ruler",
+      "synonyms": [],
+      "de": "Teil des Namens Túpac Amaru"
+    },
+    "amaru": {
+      "lemma": "Amaru",
+      "pos": "proper noun",
+      "definition": "part of the name Túpac Amaru, after an Inca ruler",
+      "synonyms": [],
+      "de": "Teil des Namens Túpac Amaru"
+    },
+    "ii": {
+      "lemma": "II",
+      "pos": "numeral",
+      "definition": "the Roman numeral two, after a name",
+      "synonyms": [
+        "second",
+        "2nd"
+      ],
+      "de": "der Zweite"
+    },
+    "led": {
+      "lemma": "lead",
+      "pos": "verb",
+      "definition": "to be in charge of; to direct",
+      "synonyms": [
+        "headed",
+        "directed",
+        "commanded"
+      ],
+      "de": "anführen"
+    },
+    "rebellion": {
+      "lemma": "rebellion",
+      "pos": "noun",
+      "definition": "an armed fight against a government",
+      "synonyms": [
+        "revolt",
+        "uprising",
+        "insurrection"
+      ],
+      "de": "der Aufstand"
+    },
+    "southern": {
+      "lemma": "southern",
+      "pos": "adjective",
+      "definition": "in or from the south of a region",
+      "synonyms": [
+        "south",
+        "meridional"
+      ],
+      "de": "südlich, Süd-"
+    },
+    "andes": {
+      "lemma": "Andes",
+      "pos": "proper noun",
+      "definition": "the mountain range along the west of South America",
+      "synonyms": [],
+      "de": "die Anden"
+    },
+    "spread": {
+      "lemma": "spread",
+      "pos": "verb",
+      "definition": "to extend over a larger area",
+      "synonyms": [
+        "extended",
+        "expanded",
+        "swept"
+      ],
+      "de": "sich ausbreiten"
+    },
+    "colonial": {
+      "lemma": "colonial",
+      "pos": "adjective",
+      "definition": "relating to a colony, here a Spanish colony in America",
+      "synonyms": [
+        "imperial",
+        "settler"
+      ],
+      "de": "kolonial"
+    },
+    "peru": {
+      "lemma": "Peru",
+      "pos": "proper noun",
+      "definition": "a country on the west coast of South America",
+      "synonyms": [],
+      "de": "Peru"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "linked": {
+      "lemma": "link",
+      "pos": "verb",
+      "definition": "to connect one thing with another",
+      "synonyms": [
+        "connect",
+        "associate",
+        "tie"
+      ],
+      "de": "in Verbindung bringen, verknüpfen"
+    },
+    "uprising": {
+      "lemma": "uprising",
+      "pos": "noun",
+      "definition": "a revolt against those in power",
+      "synonyms": [
+        "rebellion",
+        "revolt",
+        "insurrection"
+      ],
+      "de": "der Aufstand"
+    },
+    "repartimiento": {
+      "lemma": "repartimiento",
+      "pos": "noun",
+      "definition": "a colonial Spanish system of forcing Indigenous people to buy goods",
+      "synonyms": [
+        "forced sale",
+        "compulsory purchase"
+      ],
+      "de": "das Repartimiento (Zwangsverkauf)"
+    },
+    "system": {
+      "lemma": "system",
+      "pos": "noun",
+      "definition": "an organized set of rules or methods",
+      "synonyms": [
+        "method",
+        "scheme",
+        "framework"
+      ],
+      "de": "das System"
+    },
+    "local": {
+      "lemma": "local",
+      "pos": "adjective",
+      "definition": "belonging to a particular place",
+      "synonyms": [
+        "regional",
+        "native",
+        "indigenous"
+      ],
+      "de": "örtlich, einheimisch"
+    },
+    "spanish": {
+      "lemma": "Spanish",
+      "pos": "proper noun",
+      "definition": "belonging to Spain",
+      "synonyms": [
+        "of Spain"
+      ],
+      "de": "spanisch"
+    },
+    "officials": {
+      "lemma": "official",
+      "pos": "noun",
+      "definition": "a person who holds a position of authority in a government",
+      "synonyms": [
+        "administrators",
+        "functionaries",
+        "officers"
+      ],
+      "de": "der Beamte, der Amtsträger"
+    },
+    "forced": {
+      "lemma": "force",
+      "pos": "verb",
+      "definition": "to make someone do something against their will",
+      "synonyms": [
+        "compelled",
+        "made",
+        "obliged"
+      ],
+      "de": "zwingen"
+    },
+    "indigenous": {
+      "lemma": "Indigenous",
+      "pos": "adjective",
+      "definition": "belonging to the first peoples of a region",
+      "synonyms": [
+        "native",
+        "aboriginal",
+        "original"
+      ],
+      "de": "indigen, einheimisch"
+    },
+    "communities": {
+      "lemma": "community",
+      "pos": "noun",
+      "definition": "a group of people who share something, such as a language or place",
+      "synonyms": [
+        "groups",
+        "populations",
+        "societies"
+      ],
+      "de": "die Gemeinschaft"
+    },
+    "buy": {
+      "lemma": "buy",
+      "pos": "verb",
+      "definition": "to get something by paying money for it",
+      "synonyms": [
+        "purchase",
+        "acquire",
+        "pay for"
+      ],
+      "de": "kaufen"
+    },
+    "goods": {
+      "lemma": "goods",
+      "pos": "noun",
+      "definition": "things made to be sold",
+      "synonyms": [
+        "wares",
+        "merchandise",
+        "products"
+      ],
+      "de": "die Waren"
+    },
+    "inflated": {
+      "lemma": "inflated",
+      "pos": "adjective",
+      "definition": "made higher than is fair",
+      "synonyms": [
+        "excessive",
+        "raised",
+        "exaggerated"
+      ],
+      "de": "überhöht"
+    },
+    "prices": {
+      "lemma": "price",
+      "pos": "noun",
+      "definition": "the amount of money for which something is sold",
+      "synonyms": [
+        "cost",
+        "charge",
+        "rate"
+      ],
+      "de": "der Preis"
+    },
+    "increases": {
+      "lemma": "increase",
+      "pos": "noun",
+      "definition": "a rise in amount",
+      "synonyms": [
+        "rises",
+        "hikes",
+        "raises"
+      ],
+      "de": "die Erhöhungen"
+    },
+    "alcabala": {
+      "lemma": "alcabala",
+      "pos": "noun",
+      "definition": "a tax on sales in the Spanish empire",
+      "synonyms": [
+        "sales tax",
+        "excise"
+      ],
+      "de": "die Alcabala (Verkaufssteuer)"
+    },
+    "sales": {
+      "lemma": "sale",
+      "pos": "noun",
+      "definition": "the selling of goods; here used before a noun",
+      "synonyms": [
+        "selling",
+        "trade",
+        "purchases"
+      ],
+      "de": "Umsatz- (Verkauf)"
+    },
+    "tax": {
+      "lemma": "tax",
+      "pos": "noun",
+      "definition": "money that people must pay to a government",
+      "synonyms": [
+        "levy",
+        "duty",
+        "tariff"
+      ],
+      "de": "die Steuer"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "revolt": {
+      "lemma": "revolt",
+      "pos": "noun",
+      "definition": "a rebellion against a government",
+      "synonyms": [
+        "rebellion",
+        "uprising",
+        "revolution"
+      ],
+      "de": "der Aufstand"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "inés": {
+      "lemma": "Inés",
+      "pos": "proper noun",
+      "definition": "first name of the historian in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Historikerin"
+    },
+    "valcárcel": {
+      "lemma": "Valcárcel",
+      "pos": "proper noun",
+      "definition": "family name of the historian in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Historikerin"
+    },
+    "contends": {
+      "lemma": "contend",
+      "pos": "verb",
+      "definition": "to argue that something is true",
+      "synonyms": [
+        "argue",
+        "maintain",
+        "claim"
+      ],
+      "de": "behaupten, die Ansicht vertreten"
+    },
+    "decisive": {
+      "lemma": "decisive",
+      "pos": "adjective",
+      "definition": "settling the result; most important",
+      "synonyms": [
+        "deciding",
+        "crucial",
+        "key"
+      ],
+      "de": "entscheidend"
+    },
+    "grievance": {
+      "lemma": "grievance",
+      "pos": "noun",
+      "definition": "a feeling of having been treated unfairly",
+      "synonyms": [
+        "complaint",
+        "resentment",
+        "grudge"
+      ],
+      "de": "der Groll, die Beschwerde"
+    },
+    "mattered": {
+      "lemma": "matter",
+      "pos": "verb",
+      "definition": "to be important; to make a difference",
+      "synonyms": [
+        "counted",
+        "was significant",
+        "made a difference"
+      ],
+      "de": "zählte, war wichtig"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "a great deal"
+      ],
+      "de": "weit, viel"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "discovery",
+        "result",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "definition": "in accordance with fact; correct",
+      "synonyms": [
+        "accurate",
+        "correct",
+        "factual"
+      ],
+      "de": "wahr, zutreffend"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "in a clear, immediate way, without anything in between",
+      "synonyms": [
+        "straightforwardly",
+        "immediately",
+        "plainly"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "weaken": {
+      "lemma": "weaken",
+      "pos": "verb",
+      "definition": "to make an argument less convincing",
+      "synonyms": [
+        "undermine",
+        "undercut",
+        "challenge"
+      ],
+      "de": "schwächen"
+    },
+    "claim": {
+      "lemma": "claim",
+      "pos": "noun",
+      "definition": "a statement that something is true",
+      "synonyms": [
+        "assertion",
+        "contention",
+        "argument"
+      ],
+      "de": "die Behauptung"
+    },
+    "proclamations": {
+      "lemma": "proclamation",
+      "pos": "noun",
+      "definition": "a public official announcement",
+      "synonyms": [
+        "declarations",
+        "announcements",
+        "edicts"
+      ],
+      "de": "die Proklamationen"
+    },
+    "issued": {
+      "lemma": "issue",
+      "pos": "verb",
+      "definition": "to publish or put out officially",
+      "synonyms": [
+        "published",
+        "released",
+        "put out"
+      ],
+      "de": "herausgeben, erlassen"
+    },
+    "rebels": {
+      "lemma": "rebel",
+      "pos": "noun",
+      "definition": "a person who fights against a government",
+      "synonyms": [
+        "insurgents",
+        "revolutionaries",
+        "rioters"
+      ],
+      "de": "die Aufständischen"
+    },
+    "repeatedly": {
+      "lemma": "repeatedly",
+      "pos": "adverb",
+      "definition": "many times",
+      "synonyms": [
+        "again and again",
+        "often",
+        "frequently"
+      ],
+      "de": "wiederholt, immer wieder"
+    },
+    "denounced": {
+      "lemma": "denounce",
+      "pos": "verb",
+      "definition": "to publicly condemn",
+      "synonyms": [
+        "condemned",
+        "attacked",
+        "criticized"
+      ],
+      "de": "anprangern"
+    },
+    "individual": {
+      "lemma": "individual",
+      "pos": "adjective",
+      "definition": "single; separate",
+      "synonyms": [
+        "single",
+        "separate",
+        "particular"
+      ],
+      "de": "einzeln"
+    },
+    "creole": {
+      "lemma": "creole",
+      "pos": "adjective",
+      "definition": "born in the Spanish colonies but of European descent",
+      "synonyms": [
+        "American-born",
+        "colonial-born",
+        "criollo"
+      ],
+      "de": "kreolisch"
+    },
+    "merchants": {
+      "lemma": "merchant",
+      "pos": "noun",
+      "definition": "a person who buys and sells goods as a business",
+      "synonyms": [
+        "trader",
+        "dealer",
+        "businessman"
+      ],
+      "de": "der Kaufmann, der Händler"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "andean": {
+      "lemma": "Andean",
+      "pos": "adjective",
+      "definition": "of the Andes mountains",
+      "synonyms": [
+        "highland",
+        "mountain"
+      ],
+      "de": "andin"
+    },
+    "cities": {
+      "lemma": "city",
+      "pos": "noun",
+      "definition": "a large and important town",
+      "synonyms": [
+        "town",
+        "metropolis",
+        "municipality"
+      ],
+      "de": "die Stadt"
+    },
+    "protested": {
+      "lemma": "protest",
+      "pos": "verb",
+      "definition": "to object strongly in public",
+      "synonyms": [
+        "objected to",
+        "opposed",
+        "complained about"
+      ],
+      "de": "protestieren gegen"
+    },
+    "join": {
+      "lemma": "join",
+      "pos": "verb",
+      "definition": "to take part in",
+      "synonyms": [
+        "enter",
+        "take part in",
+        "participate in"
+      ],
+      "de": "sich anschließen"
+    },
+    "quotas": {
+      "lemma": "quota",
+      "pos": "noun",
+      "definition": "a fixed amount that must be bought or supplied",
+      "synonyms": [
+        "allotments",
+        "shares",
+        "allocations"
+      ],
+      "de": "die Quoten"
+    },
+    "fixed": {
+      "lemma": "fix",
+      "pos": "verb",
+      "definition": "to decide on an amount officially",
+      "synonyms": [
+        "set",
+        "established",
+        "determined"
+      ],
+      "de": "festlegen"
+    },
+    "government": {
+      "lemma": "government",
+      "pos": "noun",
+      "definition": "the group of people who rule a country",
+      "synonyms": [
+        "administration",
+        "state",
+        "regime"
+      ],
+      "de": "die Regierung"
+    },
+    "decades": {
+      "lemma": "decade",
+      "pos": "noun",
+      "definition": "a period of ten years",
+      "synonyms": [
+        "ten-year periods",
+        "generations"
+      ],
+      "de": "die Jahrzehnte"
+    },
+    "varied": {
+      "lemma": "vary",
+      "pos": "verb",
+      "definition": "to change or be different",
+      "synonyms": [
+        "fluctuated",
+        "changed",
+        "shifted"
+      ],
+      "de": "schwanken"
+    },
+    "widely": {
+      "lemma": "widely",
+      "pos": "adverb",
+      "definition": "to a great degree",
+      "synonyms": [
+        "greatly",
+        "considerably",
+        "substantially"
+      ],
+      "de": "stark"
+    },
+    "province": {
+      "lemma": "province",
+      "pos": "noun",
+      "definition": "a region of a country with its own administration",
+      "synonyms": [
+        "region",
+        "district",
+        "territory"
+      ],
+      "de": "die Provinz"
+    },
+    "provinces": {
+      "lemma": "province",
+      "pos": "noun",
+      "definition": "a region of a country or empire with its own administration",
+      "synonyms": [
+        "regions",
+        "districts",
+        "territories"
+      ],
+      "de": "die Provinz"
+    },
+    "assigned": {
+      "lemma": "assign",
+      "pos": "verb",
+      "definition": "to give something to someone officially",
+      "synonyms": [
+        "allot",
+        "allocate",
+        "distribute"
+      ],
+      "de": "zuteilen, zuweisen"
+    },
+    "heaviest": {
+      "lemma": "heavy",
+      "pos": "adjective",
+      "definition": "large and hard to bear (heaviest = largest)",
+      "synonyms": [
+        "largest",
+        "biggest",
+        "most burdensome"
+      ],
+      "de": "höchste, schwerste"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adjective",
+      "definition": "probable; expected ('more likely to' = with a greater chance of)",
+      "synonyms": [
+        "apt",
+        "inclined",
+        "prone"
+      ],
+      "de": "wahrscheinlich"
+    },
+    "lightest": {
+      "lemma": "light",
+      "pos": "adjective",
+      "definition": "small in amount (lightest = smallest)",
+      "synonyms": [
+        "smallest",
+        "least",
+        "mildest"
+      ],
+      "de": "niedrigste, leichteste"
+    }
+  }
+}

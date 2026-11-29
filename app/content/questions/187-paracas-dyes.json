@@ -1,0 +1,877 @@
+{
+  "id": "q-paracas-dyes",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "Paracas textiles were made on the southern coast of Peru between about 800 BCE and 100 CE."
+    },
+    {
+      "kind": "note",
+      "text": "They include elaborately embroidered mantles, some with more than 150 colors."
+    },
+    {
+      "kind": "note",
+      "text": "Textile historian Inés Vargas wanted to know whether the mantles' dyes were made locally or obtained through trade with highland communities."
+    },
+    {
+      "kind": "note",
+      "text": "She took microscopic thread samples from 42 mantles held in museum collections."
+    },
+    {
+      "kind": "note",
+      "text": "She used liquid chromatography, a technique that separates a substance into its chemical components, to identify the dye compounds in each sample."
+    },
+    {
+      "kind": "note",
+      "text": "She found that the red dyes came from a coastal plant, while some yellows matched a shrub that grows only in the highlands."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to present Vargas's study's aim and methodology. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Using liquid chromatography to identify the dye compounds in thread samples from 42 Paracas mantles, Vargas showed that some of the mantles' yellows came from the highlands.",
+    "B": "Seeking to learn whether the dyes in Paracas mantles were made locally or traded, Vargas found that the reds came from a coastal plant but some yellows from a highland shrub.",
+    "C": "To determine whether the dyes in Paracas mantles were made locally or obtained through trade, Vargas used liquid chromatography to identify the dye compounds in thread samples from 42 mantles.",
+    "D": "Vargas used liquid chromatography, a technique that separates a substance into its chemical components, to identify the dye compounds in microscopic thread samples from 42 Paracas mantles."
+  },
+  "answer": "C",
+  "explanation": "The goal has two parts: the aim (were the dyes local or traded?) and the method (liquid chromatography on thread samples from 42 mantles). Only C states both; the other choices each replace one part with a finding or leave it out.",
+  "why": {
+    "A": "Gives the full method, but in place of the aim it gives a result (some yellows came from the highlands). A finding is not the question the study set out to answer.",
+    "B": "States the aim exactly, but follows it with the findings instead of the method, so the reader never learns how Vargas identified the dyes.",
+    "D": "The strongest trap: the most complete account of the method, even defining the technique, but it never says why Vargas analyzed the dyes (local or traded), so the aim is missing."
+  },
+  "glossary": {
+    "paracas": {
+      "lemma": "Paracas",
+      "pos": "proper noun",
+      "definition": "an ancient culture of the southern coast of Peru, named after a peninsula there",
+      "synonyms": [],
+      "de": "Paracas"
+    },
+    "textiles": {
+      "lemma": "textile",
+      "pos": "noun",
+      "definition": "cloth made by weaving or knitting",
+      "synonyms": [
+        "fabrics",
+        "cloths",
+        "materials"
+      ],
+      "de": "das Textil, der Stoff"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or create something from a material",
+      "synonyms": [
+        "produce",
+        "create",
+        "fashion"
+      ],
+      "de": "herstellen, machen"
+    },
+    "southern": {
+      "lemma": "southern",
+      "pos": "adjective",
+      "definition": "in or from the south of a region",
+      "synonyms": [
+        "south",
+        "meridional"
+      ],
+      "de": "südlich, Süd-"
+    },
+    "coast": {
+      "lemma": "coast",
+      "pos": "noun",
+      "definition": "land beside the sea",
+      "synonyms": [
+        "shore",
+        "seaboard",
+        "coastline"
+      ],
+      "de": "die Küste"
+    },
+    "peru": {
+      "lemma": "Peru",
+      "pos": "proper noun",
+      "definition": "a country on the west coast of South America",
+      "synonyms": [],
+      "de": "Peru"
+    },
+    "bce": {
+      "lemma": "BCE",
+      "pos": "abbreviation",
+      "definition": "before the Common Era; used for years before year 1",
+      "synonyms": [
+        "BC",
+        "before Christ"
+      ],
+      "de": "v. u. Z. (vor unserer Zeitrechnung)"
+    },
+    "ce": {
+      "lemma": "CE",
+      "pos": "abbreviation",
+      "definition": "of the Common Era; used for years counted from year 1",
+      "synonyms": [
+        "AD",
+        "anno Domini"
+      ],
+      "de": "n. Chr., u. Z. (unserer Zeitrechnung)"
+    },
+    "include": {
+      "lemma": "include",
+      "pos": "verb",
+      "definition": "to contain something as a part",
+      "synonyms": [
+        "contain",
+        "comprise",
+        "incorporate"
+      ],
+      "de": "enthalten, umfassen"
+    },
+    "elaborately": {
+      "lemma": "elaborately",
+      "pos": "adverb",
+      "definition": "with many careful details",
+      "synonyms": [
+        "intricately",
+        "ornately",
+        "richly"
+      ],
+      "de": "aufwendig, kunstvoll"
+    },
+    "embroidered": {
+      "lemma": "embroider",
+      "pos": "verb",
+      "definition": "to decorate cloth by sewing patterns on it with thread",
+      "synonyms": [
+        "stitched",
+        "decorated",
+        "sewn"
+      ],
+      "de": "besticken"
+    },
+    "mantles": {
+      "lemma": "mantle",
+      "pos": "noun",
+      "definition": "a loose cloak or large cloth worn over the shoulders",
+      "synonyms": [
+        "cloaks",
+        "capes",
+        "shawls"
+      ],
+      "de": "der Mantel, der Umhang"
+    },
+    "colors": {
+      "lemma": "color",
+      "pos": "noun",
+      "definition": "the appearance of something such as red, blue or green",
+      "synonyms": [
+        "hues",
+        "shades",
+        "tints"
+      ],
+      "de": "die Farbe"
+    },
+    "textile": {
+      "lemma": "textile",
+      "pos": "noun",
+      "definition": "cloth (\"textile historian\" = a historian of cloth)",
+      "synonyms": [
+        "fabric",
+        "cloth"
+      ],
+      "de": "das Textil"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "a person who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "inés": {
+      "lemma": "Inés",
+      "pos": "proper noun",
+      "definition": "first name of Inés Vargas, a textile historian mentioned in the text",
+      "synonyms": [],
+      "de": "Inés"
+    },
+    "vargas": {
+      "lemma": "Vargas",
+      "pos": "proper noun",
+      "definition": "family name of the textile historian Inés Vargas",
+      "synonyms": [],
+      "de": "Vargas"
+    },
+    "wanted": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to have something",
+      "synonyms": [
+        "desire",
+        "wish for",
+        "seek"
+      ],
+      "de": "wollen"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "definition": "to have information about something (\"wanted to know\" = wanted to find out)",
+      "synonyms": [
+        "find out",
+        "learn",
+        "understand"
+      ],
+      "de": "wissen"
+    },
+    "dyes": {
+      "lemma": "dye",
+      "pos": "noun",
+      "definition": "a substance used to color cloth",
+      "synonyms": [
+        "colorants",
+        "pigments",
+        "stains"
+      ],
+      "de": "der Farbstoff"
+    },
+    "locally": {
+      "lemma": "locally",
+      "pos": "adverb",
+      "definition": "by or in the local area",
+      "synonyms": [
+        "in the area",
+        "regionally",
+        "by the community"
+      ],
+      "de": "vor Ort, lokal"
+    },
+    "obtained": {
+      "lemma": "obtain",
+      "pos": "verb",
+      "definition": "to get something, often with effort",
+      "synonyms": [
+        "acquired",
+        "got",
+        "secured"
+      ],
+      "de": "beschaffen, erhalten"
+    },
+    "trade": {
+      "lemma": "trade",
+      "pos": "noun",
+      "definition": "the buying and selling of goods",
+      "synonyms": [
+        "commerce",
+        "business",
+        "exchange"
+      ],
+      "de": "der Handel"
+    },
+    "highland": {
+      "lemma": "highland",
+      "pos": "adjective",
+      "definition": "in an area of high, hilly land",
+      "synonyms": [
+        "upland",
+        "mountain",
+        "hill"
+      ],
+      "de": "Hochland-"
+    },
+    "communities": {
+      "lemma": "community",
+      "pos": "noun",
+      "definition": "a group of people who share something, such as a language or place",
+      "synonyms": [
+        "groups",
+        "populations",
+        "societies"
+      ],
+      "de": "die Gemeinschaft"
+    },
+    "took": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to remove a part for study",
+      "synonyms": [
+        "removed",
+        "collected",
+        "extracted"
+      ],
+      "de": "entnehmen"
+    },
+    "microscopic": {
+      "lemma": "microscopic",
+      "pos": "adjective",
+      "definition": "so small it can be seen only with a microscope",
+      "synonyms": [
+        "tiny",
+        "minute",
+        "infinitesimal"
+      ],
+      "de": "mikroskopisch klein"
+    },
+    "thread": {
+      "lemma": "thread",
+      "pos": "noun",
+      "definition": "a long, thin strand of fiber (\"thread by thread\" = one thread at a time)",
+      "synonyms": [
+        "strand",
+        "fiber",
+        "yarn"
+      ],
+      "de": "der Faden"
+    },
+    "samples": {
+      "lemma": "sample",
+      "pos": "noun",
+      "definition": "a small part or example taken for study",
+      "synonyms": [
+        "specimen",
+        "example",
+        "piece"
+      ],
+      "de": "die Probe, das Muster"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "definition": "to keep or own",
+      "synonyms": [
+        "kept",
+        "stored",
+        "owned"
+      ],
+      "de": "aufbewahren"
+    },
+    "museum": {
+      "lemma": "museum",
+      "pos": "noun",
+      "definition": "a building where art or historical objects are shown to the public",
+      "synonyms": [
+        "gallery",
+        "exhibition hall"
+      ],
+      "de": "das Museum"
+    },
+    "collections": {
+      "lemma": "collection",
+      "pos": "noun",
+      "definition": "a group of objects kept by a museum",
+      "synonyms": [
+        "holdings",
+        "archives",
+        "assemblages"
+      ],
+      "de": "die Sammlung"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employed",
+        "utilized",
+        "applied"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "liquid": {
+      "lemma": "liquid",
+      "pos": "adjective",
+      "definition": "flowing freely like water",
+      "synonyms": [
+        "fluid",
+        "molten",
+        "runny"
+      ],
+      "de": "flüssig"
+    },
+    "chromatography": {
+      "lemma": "chromatography",
+      "pos": "noun",
+      "definition": "a lab method that separates a mixture into its parts",
+      "synonyms": [
+        "separation analysis"
+      ],
+      "de": "die Chromatographie"
+    },
+    "technique": {
+      "lemma": "technique",
+      "pos": "noun",
+      "definition": "a particular way of doing something skillfully",
+      "synonyms": [
+        "method",
+        "approach",
+        "procedure"
+      ],
+      "de": "die Technik"
+    },
+    "separates": {
+      "lemma": "separate",
+      "pos": "verb",
+      "definition": "to tell apart or keep apart",
+      "synonyms": [
+        "distinguishes",
+        "isolates",
+        "divides"
+      ],
+      "de": "trennen"
+    },
+    "substance": {
+      "lemma": "substance",
+      "pos": "noun",
+      "definition": "a particular kind of matter",
+      "synonyms": [
+        "material",
+        "chemical",
+        "compound"
+      ],
+      "de": "die Substanz, der Stoff"
+    },
+    "chemical": {
+      "lemma": "chemical",
+      "pos": "adjective",
+      "definition": "relating to the substances things are made of and how they react",
+      "synonyms": [
+        "molecular",
+        "compositional",
+        "analytical"
+      ],
+      "de": "chemisch"
+    },
+    "components": {
+      "lemma": "component",
+      "pos": "noun",
+      "definition": "a part of a whole",
+      "synonyms": [
+        "parts",
+        "elements",
+        "constituents"
+      ],
+      "de": "der Bestandteil"
+    },
+    "identify": {
+      "lemma": "identify",
+      "pos": "verb",
+      "definition": "to establish who or what something is",
+      "synonyms": [
+        "pinpoint",
+        "determine",
+        "recognize"
+      ],
+      "de": "identifizieren, bestimmen"
+    },
+    "dye": {
+      "lemma": "dye",
+      "pos": "noun",
+      "definition": "a substance used to color cloth",
+      "synonyms": [
+        "colorant",
+        "pigment",
+        "stain"
+      ],
+      "de": "der Farbstoff"
+    },
+    "compounds": {
+      "lemma": "compound",
+      "pos": "noun",
+      "definition": "a chemical substance made of two or more elements",
+      "synonyms": [
+        "chemical",
+        "substance",
+        "molecule"
+      ],
+      "de": "die Verbindung (chemisch)"
+    },
+    "sample": {
+      "lemma": "sample",
+      "pos": "noun",
+      "definition": "a small part or example taken for study",
+      "synonyms": [
+        "specimen",
+        "piece",
+        "swatch"
+      ],
+      "de": "die Probe"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "red": {
+      "lemma": "red",
+      "pos": "adjective",
+      "definition": "having the color of blood",
+      "synonyms": [
+        "crimson",
+        "scarlet"
+      ],
+      "de": "rot"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to have its origin in a particular place",
+      "synonyms": [
+        "originate",
+        "derive",
+        "stem"
+      ],
+      "de": "stammen, herkommen"
+    },
+    "coastal": {
+      "lemma": "coastal",
+      "pos": "adjective",
+      "definition": "on or near the coast",
+      "synonyms": [
+        "seaside",
+        "shoreline",
+        "littoral"
+      ],
+      "de": "Küsten-, an der Küste"
+    },
+    "plant": {
+      "lemma": "plant",
+      "pos": "noun",
+      "definition": "a living thing that grows in the ground, such as a flower or tree",
+      "synonyms": [
+        "flora",
+        "vegetation",
+        "herb"
+      ],
+      "de": "die Pflanze"
+    },
+    "yellows": {
+      "lemma": "yellow",
+      "pos": "noun",
+      "definition": "a yellow color or dye",
+      "synonyms": [
+        "yellow dyes",
+        "golds"
+      ],
+      "de": "das Gelb, der gelbe Farbstoff"
+    },
+    "matched": {
+      "lemma": "match",
+      "pos": "verb",
+      "definition": "to be the same as something else",
+      "synonyms": [
+        "correspond",
+        "agree",
+        "coincide"
+      ],
+      "de": "übereinstimmen"
+    },
+    "shrub": {
+      "lemma": "shrub",
+      "pos": "noun",
+      "definition": "a bush, smaller than a tree",
+      "synonyms": [
+        "bush",
+        "plant"
+      ],
+      "de": "der Strauch"
+    },
+    "grows": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "(of a plant) to live and develop",
+      "synonyms": [
+        "thrives",
+        "lives",
+        "flourishes"
+      ],
+      "de": "wachsen"
+    },
+    "highlands": {
+      "lemma": "highland",
+      "pos": "noun",
+      "definition": "an area of high, hilly or mountainous land",
+      "synonyms": [
+        "uplands",
+        "hill country",
+        "plateau"
+      ],
+      "de": "das Hochland"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "written down",
+        "made",
+        "jotted down"
+      ],
+      "de": "(Notizen) machen, anfertigen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short piece of writing that helps you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "present": {
+      "lemma": "present",
+      "pos": "verb",
+      "definition": "to introduce or show something to others",
+      "synonyms": [
+        "introduce",
+        "show",
+        "describe"
+      ],
+      "de": "vorstellen, präsentieren"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "definition": "a detailed piece of research on a subject",
+      "synonyms": [
+        "research",
+        "investigation",
+        "analysis"
+      ],
+      "de": "die Studie, die Untersuchung"
+    },
+    "aim": {
+      "lemma": "aim",
+      "pos": "noun",
+      "definition": "the purpose of something",
+      "synonyms": [
+        "goal",
+        "purpose",
+        "objective"
+      ],
+      "de": "das Ziel"
+    },
+    "methodology": {
+      "lemma": "methodology",
+      "pos": "noun",
+      "definition": "the methods used in a study",
+      "synonyms": [
+        "methods",
+        "procedure",
+        "approach"
+      ],
+      "de": "die Methodik"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "using": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "applying",
+        "employing",
+        "drawing on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "showed": {
+      "lemma": "show",
+      "pos": "verb",
+      "definition": "to prove or make clear by evidence",
+      "synonyms": [
+        "demonstrated",
+        "proved",
+        "revealed"
+      ],
+      "de": "zeigen, nachweisen"
+    },
+    "seeking": {
+      "lemma": "seek",
+      "pos": "verb",
+      "definition": "to try to do or find",
+      "synonyms": [
+        "trying",
+        "aiming",
+        "attempting"
+      ],
+      "de": "suchen, anstreben"
+    },
+    "learn": {
+      "lemma": "learn",
+      "pos": "verb",
+      "definition": "to gain knowledge or skill by study or experience",
+      "synonyms": [
+        "pick up",
+        "acquire",
+        "master"
+      ],
+      "de": "lernen"
+    },
+    "traded": {
+      "lemma": "traded",
+      "pos": "adjective",
+      "definition": "bought or exchanged from others",
+      "synonyms": [
+        "imported",
+        "exchanged",
+        "acquired"
+      ],
+      "de": "gehandelt, eingetauscht"
+    },
+    "reds": {
+      "lemma": "red",
+      "pos": "noun",
+      "definition": "a red color or dye",
+      "synonyms": [
+        "red dyes",
+        "crimsons"
+      ],
+      "de": "das Rot, der rote Farbstoff"
+    },
+    "determine": {
+      "lemma": "determine",
+      "pos": "verb",
+      "definition": "to find out exactly",
+      "synonyms": [
+        "establish",
+        "find out",
+        "ascertain"
+      ],
+      "de": "feststellen, ermitteln"
+    }
+  }
+}

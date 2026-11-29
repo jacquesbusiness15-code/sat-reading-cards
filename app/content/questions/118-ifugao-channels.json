@@ -1,0 +1,370 @@
+{
+  "id": "q-ifugao-channels",
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "blocks": [
+    {
+      "text": "Carved into steep mountainsides over many generations, ______ down the slopes of the northern Philippines, each flooded paddy fed by water channeled from the forests above."
+    }
+  ],
+  "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+    "A": "Ifugao farmers have built rice terraces that descend like giant steps",
+    "B": "the rice terraces of the Ifugao people descend like giant steps",
+    "C": "visitors see the rice terraces of the Ifugao people descending like giant steps",
+    "D": "there are rice terraces built by the Ifugao people that descend like giant steps"
+  },
+  "answer": "B",
+  "explanation": "The opening phrase \"Carved into steep mountainsides over many generations\" must describe the subject that follows the comma. Only the terraces were carved into the mountainsides, so the subject must be \"the rice terraces.\"",
+  "why": {
+    "A": "Dangling modifier. The subject is \"Ifugao farmers,\" so the sentence says the farmers were carved into the mountainsides. The active voice makes it sound natural, which is the trap.",
+    "C": "Dangling modifier. The terraces appear, but the subject is \"visitors,\" so the sentence says the visitors were carved into the mountainsides.",
+    "D": "Dangling modifier. \"There are\" leaves the opening phrase with no subject to describe; the terraces are pushed into the predicate."
+  },
+  "glossary": {
+    "carved": {
+      "lemma": "carve",
+      "pos": "verb",
+      "definition": "to cut shapes into rock or earth",
+      "synonyms": [
+        "cut",
+        "hewn",
+        "sculpted"
+      ],
+      "de": "gehauen, eingeschnitten"
+    },
+    "steep": {
+      "lemma": "steep",
+      "pos": "adjective",
+      "definition": "rising or falling sharply",
+      "synonyms": [
+        "sheer",
+        "precipitous",
+        "abrupt"
+      ],
+      "de": "steil"
+    },
+    "mountainsides": {
+      "lemma": "mountainside",
+      "pos": "noun",
+      "definition": "the sloping side of a mountain",
+      "synonyms": [
+        "slopes",
+        "hillsides",
+        "flanks"
+      ],
+      "de": "der Berghang"
+    },
+    "generations": {
+      "lemma": "generation",
+      "pos": "noun",
+      "definition": "all the people born at about the same time; the time between parents and children",
+      "synonyms": [
+        "lifetimes",
+        "ages"
+      ],
+      "de": "die Generation"
+    },
+    "slopes": {
+      "lemma": "slope",
+      "pos": "noun",
+      "definition": "the side of a hill or mountain",
+      "synonyms": [
+        "hillsides",
+        "inclines",
+        "mountainsides"
+      ],
+      "de": "der Hang"
+    },
+    "northern": {
+      "lemma": "northern",
+      "pos": "adjective",
+      "definition": "in or from the north",
+      "synonyms": [
+        "north",
+        "northerly"
+      ],
+      "de": "nördlich"
+    },
+    "philippines": {
+      "lemma": "Philippines",
+      "pos": "proper noun",
+      "definition": "a country made up of many islands in Southeast Asia",
+      "synonyms": [],
+      "de": "die Philippinen"
+    },
+    "flooded": {
+      "lemma": "flooded",
+      "pos": "adjective",
+      "definition": "covered with water",
+      "synonyms": [
+        "submerged",
+        "waterlogged",
+        "inundated"
+      ],
+      "de": "überflutet"
+    },
+    "paddy": {
+      "lemma": "paddy",
+      "pos": "noun",
+      "definition": "a flooded field where rice is grown",
+      "synonyms": [
+        "rice field",
+        "paddy field"
+      ],
+      "de": "das Reisfeld"
+    },
+    "fed": {
+      "lemma": "feed",
+      "pos": "verb",
+      "definition": "to supply with water",
+      "synonyms": [
+        "supplied",
+        "watered",
+        "filled"
+      ],
+      "de": "gespeist"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid that falls as rain and fills rivers",
+      "synonyms": [
+        "H2O",
+        "fluid"
+      ],
+      "de": "das Wasser"
+    },
+    "channeled": {
+      "lemma": "channel",
+      "pos": "verb",
+      "definition": "to send water along a particular route",
+      "synonyms": [
+        "directed",
+        "conveyed",
+        "piped"
+      ],
+      "de": "geleitet"
+    },
+    "forests": {
+      "lemma": "forest",
+      "pos": "noun",
+      "definition": "a large area covered with trees",
+      "synonyms": [
+        "woods",
+        "woodlands"
+      ],
+      "de": "der Wald"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigt, ergänzt"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "conforms": {
+      "lemma": "conform",
+      "pos": "verb",
+      "definition": "to follow a rule or standard",
+      "synonyms": [
+        "complies",
+        "agrees",
+        "follows"
+      ],
+      "de": "entspricht"
+    },
+    "conventions": {
+      "lemma": "convention",
+      "pos": "noun",
+      "definition": "an accepted rule about how something is done, here in writing",
+      "synonyms": [
+        "rules",
+        "norms",
+        "standards"
+      ],
+      "de": "die Konvention, die Regel"
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "adjective",
+      "definition": "accepted as correct and usual (Standard English)",
+      "synonyms": [
+        "accepted",
+        "formal",
+        "correct"
+      ],
+      "de": "Standard-, normgerecht"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "the English language",
+      "synonyms": [],
+      "de": "Englisch"
+    },
+    "ifugao": {
+      "lemma": "Ifugao",
+      "pos": "proper noun",
+      "definition": "an Indigenous people of the mountains of the northern Philippines",
+      "synonyms": [],
+      "de": "die Ifugao (Volk auf den Philippinen)"
+    },
+    "farmers": {
+      "lemma": "farmer",
+      "pos": "noun",
+      "definition": "a person who grows crops or raises animals",
+      "synonyms": [
+        "growers",
+        "cultivators",
+        "agriculturalists"
+      ],
+      "de": "der Bauer, die Bäuerin"
+    },
+    "built": {
+      "lemma": "build",
+      "pos": "verb",
+      "definition": "to make by putting parts together",
+      "synonyms": [
+        "constructed",
+        "made",
+        "created"
+      ],
+      "de": "gebaut"
+    },
+    "rice": {
+      "lemma": "rice",
+      "pos": "noun",
+      "definition": "a grain grown in flooded fields; used before a noun",
+      "synonyms": [
+        "paddy",
+        "grain"
+      ],
+      "de": "der Reis, Reis-"
+    },
+    "terraces": {
+      "lemma": "terrace",
+      "pos": "noun",
+      "definition": "a flat strip of land cut into a hillside for farming",
+      "synonyms": [
+        "steps",
+        "benches",
+        "tiers"
+      ],
+      "de": "die Terrasse"
+    },
+    "descend": {
+      "lemma": "descend",
+      "pos": "verb",
+      "definition": "to go down",
+      "synonyms": [
+        "go down",
+        "drop",
+        "step down"
+      ],
+      "de": "hinabsteigen, abfallen"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "definition": "similar to",
+      "synonyms": [
+        "similar to",
+        "resembling"
+      ],
+      "de": "wie"
+    },
+    "giant": {
+      "lemma": "giant",
+      "pos": "adjective",
+      "definition": "very large",
+      "synonyms": [
+        "huge",
+        "enormous",
+        "gigantic"
+      ],
+      "de": "riesig"
+    },
+    "steps": {
+      "lemma": "step",
+      "pos": "noun",
+      "definition": "one level in a series, like a stair",
+      "synonyms": [
+        "stairs",
+        "tiers",
+        "levels"
+      ],
+      "de": "die Stufe"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "definition": "an ethnic group or nation",
+      "synonyms": [
+        "nation",
+        "community",
+        "ethnic group"
+      ],
+      "de": "das Volk"
+    },
+    "visitors": {
+      "lemma": "visitor",
+      "pos": "noun",
+      "definition": "a person who comes to see a place",
+      "synonyms": [
+        "tourists",
+        "sightseers",
+        "travelers"
+      ],
+      "de": "der Besucher"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "definition": "to look at something with your eyes",
+      "synonyms": [
+        "view",
+        "observe",
+        "behold"
+      ],
+      "de": "sehen"
+    },
+    "descending": {
+      "lemma": "descend",
+      "pos": "verb",
+      "definition": "to go down",
+      "synonyms": [
+        "going down",
+        "dropping",
+        "stepping down"
+      ],
+      "de": "hinabsteigend"
+    }
+  }
+}

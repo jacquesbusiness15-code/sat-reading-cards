@@ -1,0 +1,667 @@
+{
+  "id": "q-tanum-ship-strokes",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Rock carvings at Tanum, in western Sweden, depict hundreds of Bronze Age ships, and archaeologists have long read the short vertical strokes above each hull as crew members, using the counts to estimate the size of seafaring war bands. Archaeologist Maren Solvik doubts this reading. Some carved ships, she notes, bear more strokes than a hull of the depicted length could have seated, though carvers' known habit of enlarging prestigious subjects could explain that discrepancy. ______ no such habit accounts for the many ships that bear no strokes at all, nearly a third of those Solvik surveyed, which a crew-count reading must treat as empty vessels."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Moreover,",
+    "B": "Granted,",
+    "C": "Even so,",
+    "D": "For this reason,"
+  },
+  "answer": "C",
+  "hard": true,
+  "explanation": "The decisive words are buried in the \"though\" clause before the blank: carvers' habit of exaggeration \"could explain\" the overcrowded ships, a point in favor of the old crew-count reading. The next sentence answers that concession: whatever exaggeration explains, it cannot explain ships with no strokes at all. A sentence that presses the argument forward despite a point just conceded calls for \"Even so.\"",
+  "why": {
+    "A": "The strongest trap. On a quick read the sentence looks like one more piece of evidence for Solvik, so an additive word seems right. But the clause right before the blank concedes that exaggeration could explain the first discrepancy, and the new sentence pushes back against that concession instead of adding to it.",
+    "B": "Same family, wrong direction. \"Granted\" would introduce a concession to the other side, but this sentence is not a concession: it strengthens Solvik's case against the crew-count reading.",
+    "D": "Signals cause. The possibility that carvers exaggerated is not the reason exaggeration fails to explain the strokeless ships."
+  },
+  "glossary": {
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "verb",
+      "definition": "to mention or point out",
+      "synonyms": [
+        "observes",
+        "remarks",
+        "points out"
+      ],
+      "de": "bemerken, feststellen"
+    },
+    "rock": {
+      "lemma": "rock",
+      "pos": "noun",
+      "definition": "the hard stone that forms part of the earth's surface",
+      "synonyms": [
+        "stone",
+        "boulder",
+        "crag"
+      ],
+      "de": "der Fels"
+    },
+    "carvings": {
+      "lemma": "carving",
+      "pos": "noun",
+      "definition": "a picture or design cut into a hard surface",
+      "synonyms": [
+        "engravings",
+        "inscriptions",
+        "reliefs"
+      ],
+      "de": "die Ritzzeichnung, die Felsritzung"
+    },
+    "tanum": {
+      "lemma": "Tanum",
+      "pos": "proper noun",
+      "definition": "a district in western Sweden famous for its prehistoric rock carvings",
+      "synonyms": [],
+      "de": "Tanum"
+    },
+    "western": {
+      "lemma": "western",
+      "pos": "adjective",
+      "definition": "in or toward the west",
+      "synonyms": [
+        "west",
+        "westerly",
+        "occidental"
+      ],
+      "de": "westlich, West-"
+    },
+    "sweden": {
+      "lemma": "Sweden",
+      "pos": "proper noun",
+      "definition": "a country in northern Europe",
+      "synonyms": [],
+      "de": "Schweden"
+    },
+    "depict": {
+      "lemma": "depict",
+      "pos": "verb",
+      "definition": "to show something in a picture",
+      "synonyms": [
+        "portray",
+        "show",
+        "represent"
+      ],
+      "de": "darstellen, abbilden"
+    },
+    "hundreds": {
+      "lemma": "hundred",
+      "pos": "noun",
+      "definition": "(in the plural) a large number, many hundreds",
+      "synonyms": [
+        "scores",
+        "large numbers",
+        "multitudes"
+      ],
+      "de": "Hunderte"
+    },
+    "bronze": {
+      "lemma": "bronze",
+      "pos": "noun",
+      "definition": "a metal made of copper and tin; here part of \"Bronze Age\"",
+      "synonyms": [
+        "copper alloy",
+        "brass"
+      ],
+      "de": "die Bronze"
+    },
+    "age": {
+      "lemma": "age",
+      "pos": "noun",
+      "definition": "a long period of history (\"Bronze Age\" = the period when tools were made of bronze)",
+      "synonyms": [
+        "era",
+        "period",
+        "epoch"
+      ],
+      "de": "das Zeitalter (die Bronzezeit)"
+    },
+    "ships": {
+      "lemma": "ship",
+      "pos": "noun",
+      "definition": "a large boat that travels on the sea",
+      "synonyms": [
+        "vessels",
+        "boats",
+        "craft"
+      ],
+      "de": "das Schiff"
+    },
+    "archaeologists": {
+      "lemma": "archaeologist",
+      "pos": "noun",
+      "definition": "a person who studies the past by digging up and examining old objects",
+      "synonyms": [
+        "excavators",
+        "prehistorians"
+      ],
+      "de": "der Archäologe, die Archäologin"
+    },
+    "archaeologist": {
+      "lemma": "archaeologist",
+      "pos": "noun",
+      "definition": "a person who studies the past by digging up and examining old objects",
+      "synonyms": [
+        "excavator",
+        "prehistorian"
+      ],
+      "de": "der Archäologe, die Archäologin"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "for ages",
+        "for years",
+        "traditionally"
+      ],
+      "de": "lange, seit Langem"
+    },
+    "read": {
+      "lemma": "read",
+      "pos": "verb",
+      "definition": "to interpret or understand something in a particular way",
+      "synonyms": [
+        "interpreted",
+        "understood",
+        "taken"
+      ],
+      "de": "deuten, auslegen"
+    },
+    "short": {
+      "lemma": "short",
+      "pos": "adjective",
+      "definition": "small in length",
+      "synonyms": [
+        "brief",
+        "little",
+        "stubby"
+      ],
+      "de": "kurz"
+    },
+    "vertical": {
+      "lemma": "vertical",
+      "pos": "adjective",
+      "definition": "going straight up and down",
+      "synonyms": [
+        "upright",
+        "perpendicular",
+        "erect"
+      ],
+      "de": "senkrecht, vertikal"
+    },
+    "strokes": {
+      "lemma": "stroke",
+      "pos": "noun",
+      "definition": "a single line made with a pen, brush or tool",
+      "synonyms": [
+        "marks",
+        "lines",
+        "dashes"
+      ],
+      "de": "der Strich"
+    },
+    "hull": {
+      "lemma": "hull",
+      "pos": "noun",
+      "definition": "the main body of a ship",
+      "synonyms": [
+        "body",
+        "shell",
+        "frame"
+      ],
+      "de": "der Rumpf, der Schiffsrumpf"
+    },
+    "crew": {
+      "lemma": "crew",
+      "pos": "noun",
+      "definition": "the people who work on a ship",
+      "synonyms": [
+        "sailors",
+        "hands",
+        "oarsmen"
+      ],
+      "de": "die Besatzung, die Mannschaft"
+    },
+    "members": {
+      "lemma": "member",
+      "pos": "noun",
+      "definition": "one person belonging to a group",
+      "synonyms": [
+        "individuals",
+        "participants",
+        "persons"
+      ],
+      "de": "das Mitglied"
+    },
+    "using": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employing",
+        "applying",
+        "drawing on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "counts": {
+      "lemma": "count",
+      "pos": "noun",
+      "definition": "a total found by counting",
+      "synonyms": [
+        "tallies",
+        "totals",
+        "numbers"
+      ],
+      "de": "die Zählung, die Anzahl"
+    },
+    "estimate": {
+      "lemma": "estimate",
+      "pos": "verb",
+      "definition": "to judge the approximate size or amount of something",
+      "synonyms": [
+        "gauge",
+        "calculate",
+        "approximate"
+      ],
+      "de": "schätzen"
+    },
+    "size": {
+      "lemma": "size",
+      "pos": "noun",
+      "definition": "how big something is",
+      "synonyms": [
+        "scale",
+        "extent",
+        "magnitude"
+      ],
+      "de": "die Größe"
+    },
+    "seafaring": {
+      "lemma": "seafaring",
+      "pos": "adjective",
+      "definition": "traveling by sea",
+      "synonyms": [
+        "sea-going",
+        "maritime",
+        "nautical"
+      ],
+      "de": "seefahrend"
+    },
+    "war": {
+      "lemma": "war",
+      "pos": "noun",
+      "definition": "armed fighting between groups (\"war band\" = a group of armed fighters)",
+      "synonyms": [
+        "warfare",
+        "combat",
+        "battle"
+      ],
+      "de": "der Krieg (die Kriegerschar)"
+    },
+    "bands": {
+      "lemma": "band",
+      "pos": "noun",
+      "definition": "a group of people acting together",
+      "synonyms": [
+        "groups",
+        "troops",
+        "companies"
+      ],
+      "de": "die Schar, die Gruppe"
+    },
+    "maren": {
+      "lemma": "Maren",
+      "pos": "proper noun",
+      "definition": "a first name (Maren Solvik, an invented archaeologist)",
+      "synonyms": [],
+      "de": "Maren"
+    },
+    "solvik": {
+      "lemma": "Solvik",
+      "pos": "proper noun",
+      "definition": "a family name (Maren Solvik, an invented archaeologist)",
+      "synonyms": [],
+      "de": "Solvik"
+    },
+    "doubts": {
+      "lemma": "doubt",
+      "pos": "verb",
+      "definition": "to think something is probably not true",
+      "synonyms": [
+        "questions",
+        "distrusts",
+        "is skeptical of"
+      ],
+      "de": "bezweifeln, anzweifeln"
+    },
+    "reading": {
+      "lemma": "reading",
+      "pos": "noun",
+      "definition": "a way of interpreting something",
+      "synonyms": [
+        "interpretation",
+        "understanding",
+        "explanation"
+      ],
+      "de": "die Deutung, die Lesart"
+    },
+    "carved": {
+      "lemma": "carve",
+      "pos": "verb",
+      "definition": "to cut a picture or shape into a hard material",
+      "synonyms": [
+        "engraved",
+        "incised",
+        "chiseled"
+      ],
+      "de": "geritzt, gemeißelt"
+    },
+    "bear": {
+      "lemma": "bear",
+      "pos": "verb",
+      "definition": "to carry or show a mark or feature",
+      "synonyms": [
+        "carry",
+        "display",
+        "have"
+      ],
+      "de": "tragen, aufweisen"
+    },
+    "depicted": {
+      "lemma": "depict",
+      "pos": "verb",
+      "definition": "to show something in a picture",
+      "synonyms": [
+        "portrayed",
+        "shown",
+        "represented"
+      ],
+      "de": "dargestellt, abgebildet"
+    },
+    "length": {
+      "lemma": "length",
+      "pos": "noun",
+      "definition": "how long something is from end to end",
+      "synonyms": [
+        "extent",
+        "span",
+        "size"
+      ],
+      "de": "die Länge"
+    },
+    "seated": {
+      "lemma": "seat",
+      "pos": "verb",
+      "definition": "to have enough room for a number of people to sit",
+      "synonyms": [
+        "held",
+        "accommodated",
+        "fitted"
+      ],
+      "de": "Sitzplatz bieten, fassen"
+    },
+    "carvers": {
+      "lemma": "carver",
+      "pos": "noun",
+      "definition": "a person who carves pictures or shapes into hard material",
+      "synonyms": [
+        "engravers",
+        "sculptors",
+        "artisans"
+      ],
+      "de": "der Steinritzer, der Schnitzer"
+    },
+    "known": {
+      "lemma": "known",
+      "pos": "adjective",
+      "definition": "recognized by many people as a fact",
+      "synonyms": [
+        "recognized",
+        "familiar",
+        "established"
+      ],
+      "de": "bekannt"
+    },
+    "habit": {
+      "lemma": "habit",
+      "pos": "noun",
+      "definition": "something a person usually or regularly does",
+      "synonyms": [
+        "practice",
+        "custom",
+        "tendency"
+      ],
+      "de": "die Gewohnheit"
+    },
+    "enlarging": {
+      "lemma": "enlarge",
+      "pos": "verb",
+      "definition": "to make something bigger",
+      "synonyms": [
+        "magnifying",
+        "exaggerating",
+        "expanding"
+      ],
+      "de": "vergrößern"
+    },
+    "prestigious": {
+      "lemma": "prestigious",
+      "pos": "adjective",
+      "definition": "admired and respected as important",
+      "synonyms": [
+        "esteemed",
+        "illustrious",
+        "high-status"
+      ],
+      "de": "angesehen, prestigeträchtig"
+    },
+    "subjects": {
+      "lemma": "subject",
+      "pos": "noun",
+      "definition": "a person or thing shown in a work of art",
+      "synonyms": [
+        "themes",
+        "motifs",
+        "figures"
+      ],
+      "de": "das Motiv, der Gegenstand"
+    },
+    "explain": {
+      "lemma": "explain",
+      "pos": "verb",
+      "definition": "to give the reason for something",
+      "synonyms": [
+        "account for",
+        "justify",
+        "clarify"
+      ],
+      "de": "erklären"
+    },
+    "discrepancy": {
+      "lemma": "discrepancy",
+      "pos": "noun",
+      "definition": "a difference between things that should match",
+      "synonyms": [
+        "mismatch",
+        "inconsistency",
+        "disparity"
+      ],
+      "de": "die Diskrepanz, die Unstimmigkeit"
+    },
+    "accounts": {
+      "lemma": "account",
+      "pos": "verb",
+      "definition": "to give an explanation (\"account for\" = explain)",
+      "synonyms": [
+        "explains",
+        "justifies",
+        "covers"
+      ],
+      "de": "erklären (\"account for\")"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost, not quite",
+      "synonyms": [
+        "almost",
+        "close to",
+        "approximately"
+      ],
+      "de": "fast, beinahe"
+    },
+    "surveyed": {
+      "lemma": "survey",
+      "pos": "verb",
+      "definition": "to examine and record a group of things",
+      "synonyms": [
+        "examined",
+        "studied",
+        "catalogued"
+      ],
+      "de": "untersuchen, erfassen"
+    },
+    "crew-count": {
+      "lemma": "crew-count",
+      "pos": "adjective",
+      "definition": "based on counting the crew",
+      "synonyms": [
+        "crew-tally",
+        "headcount"
+      ],
+      "de": "auf Besatzungszählung beruhend"
+    },
+    "treat": {
+      "lemma": "treat",
+      "pos": "verb",
+      "definition": "to regard or deal with something in a certain way",
+      "synonyms": [
+        "regard",
+        "consider",
+        "handle"
+      ],
+      "de": "behandeln, betrachten"
+    },
+    "empty": {
+      "lemma": "empty",
+      "pos": "adjective",
+      "definition": "containing nobody or nothing",
+      "synonyms": [
+        "vacant",
+        "unoccupied",
+        "unmanned"
+      ],
+      "de": "leer"
+    },
+    "vessels": {
+      "lemma": "vessel",
+      "pos": "noun",
+      "definition": "a ship or large boat",
+      "synonyms": [
+        "ships",
+        "boats",
+        "craft"
+      ],
+      "de": "das Schiff, das Wasserfahrzeug"
+    },
+    "moreover": {
+      "lemma": "moreover",
+      "pos": "adverb",
+      "definition": "in addition to what has been said",
+      "synonyms": [
+        "furthermore",
+        "besides",
+        "in addition"
+      ],
+      "de": "außerdem, darüber hinaus"
+    },
+    "granted": {
+      "lemma": "granted",
+      "pos": "adverb",
+      "definition": "admittedly; used to accept a point before arguing against it",
+      "synonyms": [
+        "admittedly",
+        "to be sure",
+        "true"
+      ],
+      "de": "zugegeben"
+    },
+    "reason": {
+      "lemma": "reason",
+      "pos": "noun",
+      "definition": "a cause or explanation (\"for this reason\" = because of this)",
+      "synonyms": [
+        "cause",
+        "grounds",
+        "basis"
+      ],
+      "de": "der Grund (\"aus diesem Grund\")"
+    }
+  }
+}

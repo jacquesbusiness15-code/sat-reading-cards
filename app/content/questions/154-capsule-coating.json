@@ -1,0 +1,705 @@
+{
+  "id": "q-capsule-coating",
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Textual)",
+  "blocks": [
+    {
+      "text": "A new protective coating for steel bridges combines two features: a polymer matrix that stays more flexible in freezing weather than conventional coatings do, and tiny embedded capsules of liquid healing agent that burst when a crack forms and seal it. In cold-climate field trials, the new coating developed far fewer cracks than conventional coatings did. Materials scientist Oskar Lindqvist attributes this result mainly to the capsules rather than to the flexible matrix."
+    }
+  ],
+  "question": "Which finding, if true, would most directly weaken Lindqvist's claim?",
+  "choices": {
+    "A": "Some cracks in the new coating were too wide for the released healing agent to seal completely, even when several capsules burst.",
+    "B": "In field trials conducted in warm climates, the new coating also developed fewer cracks than conventional coatings did.",
+    "C": "A version of the coating made with the same flexible matrix but with empty capsules resisted cracking about as well as the full version did.",
+    "D": "Microscopic examination of cracks in the new coating revealed hardened healing agent inside most of them."
+  },
+  "answer": "C",
+  "explanation": "Lindqvist credits the capsules, not the matrix. C removes the healing agent while keeping the matrix, and the coating performs just as well, so the matrix, not the capsules, must explain the result.",
+  "why": {
+    "A": "A limitation, not a rival cause. Capsules can fail to seal some cracks and still be the main reason the coating cracked less.",
+    "B": "Irrelevant to the comparison. Better performance in warm weather fits either feature and does not tell the capsules apart from the matrix.",
+    "D": "Supports rather than weakens. Healing agent in the cracks shows the capsules were at work, which fits Lindqvist's claim."
+  },
+  "glossary": {
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "recently made; not existing before",
+      "synonyms": [
+        "novel",
+        "recent",
+        "fresh"
+      ],
+      "de": "neu"
+    },
+    "protective": {
+      "lemma": "protective",
+      "pos": "adjective",
+      "definition": "keeping something safe from harm",
+      "synonyms": [
+        "shielding",
+        "defensive",
+        "guarding"
+      ],
+      "de": "schützend, Schutz-"
+    },
+    "coating": {
+      "lemma": "coating",
+      "pos": "noun",
+      "definition": "a thin layer covering a surface",
+      "synonyms": [
+        "layer",
+        "covering",
+        "film"
+      ],
+      "de": "die Beschichtung"
+    },
+    "steel": {
+      "lemma": "steel",
+      "pos": "noun",
+      "definition": "a strong hard metal made of iron and carbon",
+      "synonyms": [
+        "iron alloy",
+        "metal"
+      ],
+      "de": "der Stahl"
+    },
+    "bridges": {
+      "lemma": "bridge",
+      "pos": "noun",
+      "definition": "a structure that carries a path or road over a river or valley",
+      "synonyms": [
+        "spans",
+        "crossings",
+        "viaducts"
+      ],
+      "de": "die Brücke"
+    },
+    "combines": {
+      "lemma": "combine",
+      "pos": "verb",
+      "definition": "to bring together",
+      "synonyms": [
+        "joins",
+        "merges",
+        "unites"
+      ],
+      "de": "kombinieren"
+    },
+    "features": {
+      "lemma": "feature",
+      "pos": "noun",
+      "definition": "a typical part or characteristic",
+      "synonyms": [
+        "characteristics",
+        "traits",
+        "elements"
+      ],
+      "de": "das Merkmal, die Eigenschaft"
+    },
+    "polymer": {
+      "lemma": "polymer",
+      "pos": "noun",
+      "definition": "a substance made of long chains of molecules, such as plastic",
+      "synonyms": [
+        "plastic",
+        "resin",
+        "macromolecule"
+      ],
+      "de": "das Polymer"
+    },
+    "matrix": {
+      "lemma": "matrix",
+      "pos": "noun",
+      "definition": "the main material in which other things are embedded",
+      "synonyms": [
+        "base",
+        "binder",
+        "medium"
+      ],
+      "de": "die Matrix"
+    },
+    "stays": {
+      "lemma": "stay",
+      "pos": "verb",
+      "definition": "to remain in a certain state",
+      "synonyms": [
+        "remains",
+        "keeps",
+        "continues"
+      ],
+      "de": "bleiben"
+    },
+    "flexible": {
+      "lemma": "flexible",
+      "pos": "adjective",
+      "definition": "able to bend without breaking",
+      "synonyms": [
+        "bendable",
+        "pliable",
+        "elastic"
+      ],
+      "de": "biegsam, flexibel"
+    },
+    "freezing": {
+      "lemma": "freezing",
+      "pos": "adjective",
+      "definition": "very cold, below the temperature at which water turns to ice",
+      "synonyms": [
+        "icy",
+        "frigid",
+        "frosty"
+      ],
+      "de": "eisig, Frost-"
+    },
+    "weather": {
+      "lemma": "weather",
+      "pos": "noun",
+      "definition": "conditions of the air such as heat, wind and rain",
+      "synonyms": [
+        "climate",
+        "conditions",
+        "elements"
+      ],
+      "de": "das Wetter"
+    },
+    "conventional": {
+      "lemma": "conventional",
+      "pos": "adjective",
+      "definition": "usual and generally accepted",
+      "synonyms": [
+        "usual",
+        "ordinary",
+        "traditional"
+      ],
+      "de": "herkömmlich, üblich"
+    },
+    "coatings": {
+      "lemma": "coating",
+      "pos": "noun",
+      "definition": "a thin layer covering a surface",
+      "synonyms": [
+        "layers",
+        "coverings",
+        "films"
+      ],
+      "de": "die Beschichtungen"
+    },
+    "tiny": {
+      "lemma": "tiny",
+      "pos": "adjective",
+      "definition": "very small",
+      "synonyms": [
+        "minute",
+        "minuscule",
+        "miniature"
+      ],
+      "de": "winzig"
+    },
+    "embedded": {
+      "lemma": "embed",
+      "pos": "verb",
+      "definition": "to fix firmly inside a material",
+      "synonyms": [
+        "set",
+        "lodged",
+        "enclosed"
+      ],
+      "de": "eingebettet"
+    },
+    "capsules": {
+      "lemma": "capsule",
+      "pos": "noun",
+      "definition": "a tiny container",
+      "synonyms": [
+        "shells",
+        "pods",
+        "containers"
+      ],
+      "de": "die Kapseln"
+    },
+    "liquid": {
+      "lemma": "liquid",
+      "pos": "adjective",
+      "definition": "flowing freely like water",
+      "synonyms": [
+        "fluid",
+        "runny",
+        "flowing"
+      ],
+      "de": "flüssig"
+    },
+    "healing": {
+      "lemma": "healing",
+      "pos": "adjective",
+      "definition": "able to repair damage",
+      "synonyms": [
+        "repairing",
+        "mending",
+        "restoring"
+      ],
+      "de": "heilend, Selbstheilungs-"
+    },
+    "agent": {
+      "lemma": "agent",
+      "pos": "noun",
+      "definition": "a substance that causes an effect",
+      "synonyms": [
+        "substance",
+        "compound",
+        "chemical"
+      ],
+      "de": "das Mittel"
+    },
+    "burst": {
+      "lemma": "burst",
+      "pos": "verb",
+      "definition": "to break open suddenly",
+      "synonyms": [
+        "break",
+        "rupture",
+        "split"
+      ],
+      "de": "platzen"
+    },
+    "crack": {
+      "lemma": "crack",
+      "pos": "noun",
+      "definition": "a narrow break in a surface",
+      "synonyms": [
+        "fracture",
+        "split",
+        "fissure"
+      ],
+      "de": "der Riss"
+    },
+    "forms": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come into being",
+      "synonyms": [
+        "appears",
+        "develops",
+        "arises"
+      ],
+      "de": "entstehen"
+    },
+    "seal": {
+      "lemma": "seal",
+      "pos": "verb",
+      "definition": "to close up a gap",
+      "synonyms": [
+        "close",
+        "plug",
+        "fill"
+      ],
+      "de": "versiegeln, verschließen"
+    },
+    "cold-climate": {
+      "lemma": "cold-climate",
+      "pos": "adjective",
+      "definition": "taking place where the climate is cold",
+      "synonyms": [
+        "cold-weather",
+        "wintry",
+        "northern"
+      ],
+      "de": "in kaltem Klima"
+    },
+    "field": {
+      "lemma": "field",
+      "pos": "adjective",
+      "definition": "done in real conditions outside a laboratory",
+      "synonyms": [
+        "on-site",
+        "real-world",
+        "outdoor"
+      ],
+      "de": "Feld-"
+    },
+    "trials": {
+      "lemma": "trial",
+      "pos": "noun",
+      "definition": "a test or experiment",
+      "synonyms": [
+        "tests",
+        "experiments"
+      ],
+      "de": "der Versuch, der Test"
+    },
+    "developed": {
+      "lemma": "develop",
+      "pos": "verb",
+      "definition": "to begin to have",
+      "synonyms": [
+        "formed",
+        "acquired",
+        "got"
+      ],
+      "de": "bekommen, entwickeln"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "a great deal"
+      ],
+      "de": "weit, viel"
+    },
+    "fewer": {
+      "lemma": "few",
+      "pos": "adjective",
+      "definition": "a smaller number of",
+      "synonyms": [
+        "less",
+        "not as many"
+      ],
+      "de": "weniger"
+    },
+    "cracks": {
+      "lemma": "crack",
+      "pos": "noun",
+      "definition": "a narrow break in a surface",
+      "synonyms": [
+        "fractures",
+        "splits",
+        "fissures"
+      ],
+      "de": "die Risse"
+    },
+    "materials": {
+      "lemma": "material",
+      "pos": "noun",
+      "definition": "a substance things are made of; here used before a noun",
+      "synonyms": [
+        "substances",
+        "matter"
+      ],
+      "de": "Material- (Werkstoff-)"
+    },
+    "scientist": {
+      "lemma": "scientist",
+      "pos": "noun",
+      "definition": "a person who studies the natural world in a systematic way",
+      "synonyms": [
+        "researcher",
+        "investigator",
+        "scholar"
+      ],
+      "de": "der Wissenschaftler, die Wissenschaftlerin"
+    },
+    "oskar": {
+      "lemma": "Oskar",
+      "pos": "proper noun",
+      "definition": "first name of the materials scientist in the text",
+      "synonyms": [],
+      "de": "Vorname eines fiktiven Materialwissenschaftlers"
+    },
+    "lindqvist": {
+      "lemma": "Lindqvist",
+      "pos": "proper noun",
+      "definition": "family name of the materials scientist in the text",
+      "synonyms": [],
+      "de": "Nachname eines fiktiven Materialwissenschaftlers"
+    },
+    "attributes": {
+      "lemma": "attribute",
+      "pos": "verb",
+      "definition": "to say that something is caused by a particular thing",
+      "synonyms": [
+        "credits",
+        "ascribes",
+        "assigns"
+      ],
+      "de": "zuschreiben"
+    },
+    "result": {
+      "lemma": "result",
+      "pos": "noun",
+      "definition": "an outcome",
+      "synonyms": [
+        "outcome",
+        "finding",
+        "effect"
+      ],
+      "de": "das Ergebnis"
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "adverb",
+      "definition": "mostly; more than anything else",
+      "synonyms": [
+        "mostly",
+        "chiefly",
+        "primarily"
+      ],
+      "de": "hauptsächlich"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "something discovered as the result of research",
+      "synonyms": [
+        "discovery",
+        "result",
+        "conclusion"
+      ],
+      "de": "der Befund, das Ergebnis"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "definition": "in accordance with fact; correct",
+      "synonyms": [
+        "accurate",
+        "correct",
+        "factual"
+      ],
+      "de": "wahr, zutreffend"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "in a clear, immediate way, without anything in between",
+      "synonyms": [
+        "straightforwardly",
+        "immediately",
+        "plainly"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "weaken": {
+      "lemma": "weaken",
+      "pos": "verb",
+      "definition": "to make an argument less convincing",
+      "synonyms": [
+        "undermine",
+        "undercut",
+        "challenge"
+      ],
+      "de": "schwächen"
+    },
+    "claim": {
+      "lemma": "claim",
+      "pos": "noun",
+      "definition": "a statement that something is true",
+      "synonyms": [
+        "assertion",
+        "contention",
+        "argument"
+      ],
+      "de": "die Behauptung"
+    },
+    "wide": {
+      "lemma": "wide",
+      "pos": "adjective",
+      "definition": "large from one side to the other",
+      "synonyms": [
+        "broad",
+        "large",
+        "gaping"
+      ],
+      "de": "breit"
+    },
+    "released": {
+      "lemma": "release",
+      "pos": "verb",
+      "definition": "to let a substance escape",
+      "synonyms": [
+        "freed",
+        "let out",
+        "discharged"
+      ],
+      "de": "freisetzen"
+    },
+    "completely": {
+      "lemma": "completely",
+      "pos": "adverb",
+      "definition": "fully; totally",
+      "synonyms": [
+        "fully",
+        "entirely",
+        "wholly"
+      ],
+      "de": "vollständig"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a few",
+        "some",
+        "various"
+      ],
+      "de": "mehrere, einige"
+    },
+    "conducted": {
+      "lemma": "conduct",
+      "pos": "verb",
+      "definition": "to carry out an activity such as research",
+      "synonyms": [
+        "carry out",
+        "perform",
+        "undertake"
+      ],
+      "de": "durchführen"
+    },
+    "warm": {
+      "lemma": "warm",
+      "pos": "adjective",
+      "definition": "fairly hot",
+      "synonyms": [
+        "hot",
+        "heated",
+        "tepid"
+      ],
+      "de": "warm"
+    },
+    "climates": {
+      "lemma": "climate",
+      "pos": "noun",
+      "definition": "the usual weather of a region",
+      "synonyms": [
+        "regions",
+        "zones",
+        "conditions"
+      ],
+      "de": "die Klimazonen"
+    },
+    "version": {
+      "lemma": "version",
+      "pos": "noun",
+      "definition": "a particular form of something",
+      "synonyms": [
+        "form",
+        "variant",
+        "edition"
+      ],
+      "de": "die Version, die Fassung"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or build",
+      "synonyms": [
+        "produced",
+        "built",
+        "created"
+      ],
+      "de": "herstellen"
+    },
+    "empty": {
+      "lemma": "empty",
+      "pos": "adjective",
+      "definition": "containing nothing",
+      "synonyms": [
+        "hollow",
+        "vacant",
+        "unfilled"
+      ],
+      "de": "leer"
+    },
+    "resisted": {
+      "lemma": "resist",
+      "pos": "verb",
+      "definition": "to withstand damage",
+      "synonyms": [
+        "withstood",
+        "held up against",
+        "repelled"
+      ],
+      "de": "widerstehen"
+    },
+    "cracking": {
+      "lemma": "cracking",
+      "pos": "noun",
+      "definition": "the forming of cracks",
+      "synonyms": [
+        "fracturing",
+        "splitting",
+        "breaking"
+      ],
+      "de": "die Rissbildung"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "definition": "'as well as' = to the same degree as",
+      "synonyms": [
+        "equally",
+        "similarly"
+      ],
+      "de": "genauso gut"
+    },
+    "full": {
+      "lemma": "full",
+      "pos": "adjective",
+      "definition": "complete; whole",
+      "synonyms": [
+        "complete",
+        "entire",
+        "whole"
+      ],
+      "de": "ganz, voll"
+    },
+    "microscopic": {
+      "lemma": "microscopic",
+      "pos": "adjective",
+      "definition": "so small it can be seen only with a microscope",
+      "synonyms": [
+        "tiny",
+        "minute",
+        "infinitesimal"
+      ],
+      "de": "mikroskopisch klein"
+    },
+    "examination": {
+      "lemma": "examination",
+      "pos": "noun",
+      "definition": "a careful inspection",
+      "synonyms": [
+        "inspection",
+        "study",
+        "analysis"
+      ],
+      "de": "die Untersuchung"
+    },
+    "revealed": {
+      "lemma": "reveal",
+      "pos": "verb",
+      "definition": "to show something hidden",
+      "synonyms": [
+        "showed",
+        "uncovered",
+        "exposed"
+      ],
+      "de": "zeigen, offenbaren"
+    },
+    "hardened": {
+      "lemma": "hardened",
+      "pos": "adjective",
+      "definition": "having become solid",
+      "synonyms": [
+        "solidified",
+        "set",
+        "cured"
+      ],
+      "de": "ausgehärtet"
+    },
+    "inside": {
+      "lemma": "inside",
+      "pos": "preposition",
+      "definition": "in the interior of",
+      "synonyms": [
+        "within",
+        "in"
+      ],
+      "de": "in, innerhalb"
+    }
+  }
+}

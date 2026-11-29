@@ -1,0 +1,857 @@
+{
+  "id": "q-sugar-abstention",
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "blocks": [
+    {
+      "text": "In 1791 and 1792, British abolitionists urged households to stop buying sugar grown by enslaved people in the West Indies, and many families publicly pledged to abstain. Some historians have treated the number of these pledges as a gauge of the economic pressure the campaign placed on West Indian planters. Historian Ruth Akande examined the account books of fourteen grocers in three English towns for those years. She found that the grocers' sales of West Indian sugar fell substantially but that their total sugar sales changed little, because sales of sugar advertised as coming from the East Indies, where sellers claimed it was produced by free laborers, rose by a nearly equal amount. Akande's findings thus suggest that ______"
+    }
+  ],
+  "question": "Which choice most logically completes the text?",
+  "choices": {
+    "A": "the pledges to abstain from West Indian sugar attracted far less public support than some historians have claimed.",
+    "B": "the sugar sold in these towns as East Indian was in fact produced without the labor of enslaved people.",
+    "C": "in these towns, the campaign may have changed where households' sugar came from more than it reduced how much sugar they bought.",
+    "D": "the campaign inflicted heavy financial losses on West Indian planters even though British households kept consuming sugar."
+  },
+  "answer": "C",
+  "explanation": "The last sentence is the pivot: West Indian sales fell, but total sales hardly moved because \"East Indian\" sales rose by a nearly equal amount. In these fourteen grocers' books, then, the boycott shifted the source of sugar more than it cut consumption. C keeps the cautious \"may\" and the limit \"in these towns\".",
+  "why": {
+    "A": "Contradicts the evidence. West Indian sugar sales \"fell substantially,\" which fits real support for the pledges.",
+    "B": "Not established. The text says only that sellers \"claimed\" East Indian sugar was free-grown; the account books cannot confirm how it was produced.",
+    "D": "Overreaches. Fourteen grocers in three towns cannot show heavy losses for planters, and the text gives no evidence about planters' finances."
+  },
+  "glossary": {
+    "british": {
+      "lemma": "British",
+      "pos": "proper noun",
+      "definition": "from Britain",
+      "synonyms": [
+        "of Britain",
+        "English"
+      ],
+      "de": "britisch"
+    },
+    "abolitionists": {
+      "lemma": "abolitionist",
+      "pos": "noun",
+      "definition": "people who campaigned to end slavery or the slave trade",
+      "synonyms": [
+        "antislavery activists",
+        "emancipationists"
+      ],
+      "de": "der Abolitionist, der Gegner der Sklaverei"
+    },
+    "urged": {
+      "lemma": "urge",
+      "pos": "verb",
+      "definition": "to strongly encourage someone to do something",
+      "synonyms": [
+        "pressed",
+        "exhorted",
+        "called on"
+      ],
+      "de": "forderten auf"
+    },
+    "households": {
+      "lemma": "household",
+      "pos": "noun",
+      "definition": "families or groups living together in one home",
+      "synonyms": [
+        "families",
+        "homes",
+        "domestic units"
+      ],
+      "de": "der Haushalt"
+    },
+    "stop": {
+      "lemma": "stop",
+      "pos": "verb",
+      "definition": "to cease doing something",
+      "synonyms": [
+        "cease",
+        "quit",
+        "give up"
+      ],
+      "de": "aufhören"
+    },
+    "buying": {
+      "lemma": "buy",
+      "pos": "verb",
+      "definition": "to get something by paying money",
+      "synonyms": [
+        "purchasing",
+        "acquiring"
+      ],
+      "de": "kaufen"
+    },
+    "sugar": {
+      "lemma": "sugar",
+      "pos": "noun",
+      "definition": "a sweet substance made from sugarcane",
+      "synonyms": [
+        "cane sugar",
+        "sweetener"
+      ],
+      "de": "der Zucker"
+    },
+    "grown": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to cultivate crops",
+      "synonyms": [
+        "cultivated",
+        "raised",
+        "produced"
+      ],
+      "de": "angebaut"
+    },
+    "enslaved": {
+      "lemma": "enslaved",
+      "pos": "adjective",
+      "definition": "held as a slave and forced to work",
+      "synonyms": [
+        "in bondage",
+        "unfree",
+        "subjugated"
+      ],
+      "de": "versklavt"
+    },
+    "people": {
+      "lemma": "person",
+      "pos": "noun",
+      "definition": "human beings",
+      "synonyms": [
+        "persons",
+        "individuals",
+        "men and women"
+      ],
+      "de": "die Menschen"
+    },
+    "west": {
+      "lemma": "West",
+      "pos": "proper noun",
+      "definition": "part of the name West Indies, the islands of the Caribbean",
+      "synonyms": [],
+      "de": "West-"
+    },
+    "indies": {
+      "lemma": "Indies",
+      "pos": "proper noun",
+      "definition": "part of the names West Indies (the Caribbean) and East Indies (South and Southeast Asia)",
+      "synonyms": [],
+      "de": "Indien (in West-/Ostindien)"
+    },
+    "families": {
+      "lemma": "family",
+      "pos": "noun",
+      "definition": "groups of parents and children",
+      "synonyms": [
+        "households",
+        "kin groups"
+      ],
+      "de": "die Familie"
+    },
+    "publicly": {
+      "lemma": "publicly",
+      "pos": "adverb",
+      "definition": "openly, where others can see",
+      "synonyms": [
+        "openly",
+        "in public",
+        "overtly"
+      ],
+      "de": "öffentlich"
+    },
+    "pledged": {
+      "lemma": "pledge",
+      "pos": "verb",
+      "definition": "to promise solemnly",
+      "synonyms": [
+        "promised",
+        "vowed",
+        "swore"
+      ],
+      "de": "gelobten, verpflichteten sich"
+    },
+    "abstain": {
+      "lemma": "abstain",
+      "pos": "verb",
+      "definition": "to choose not to consume or do something",
+      "synonyms": [
+        "refrain",
+        "forgo",
+        "do without"
+      ],
+      "de": "verzichten"
+    },
+    "historians": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "experts who study and write about the past",
+      "synonyms": [
+        "scholars of history",
+        "chroniclers",
+        "researchers"
+      ],
+      "de": "die Historiker"
+    },
+    "treated": {
+      "lemma": "treat",
+      "pos": "verb",
+      "definition": "to regard in a certain way",
+      "synonyms": [
+        "regarded",
+        "considered",
+        "used"
+      ],
+      "de": "behandelten, betrachteten"
+    },
+    "number": {
+      "lemma": "number",
+      "pos": "noun",
+      "definition": "a quantity or count",
+      "synonyms": [
+        "count",
+        "total",
+        "quantity"
+      ],
+      "de": "die Anzahl"
+    },
+    "pledges": {
+      "lemma": "pledge",
+      "pos": "noun",
+      "definition": "solemn promises",
+      "synonyms": [
+        "promises",
+        "vows",
+        "commitments"
+      ],
+      "de": "das Gelöbnis, die Verpflichtung"
+    },
+    "gauge": {
+      "lemma": "gauge",
+      "pos": "noun",
+      "definition": "a measure or indicator of something",
+      "synonyms": [
+        "measure",
+        "indicator",
+        "yardstick"
+      ],
+      "de": "der Maßstab"
+    },
+    "economic": {
+      "lemma": "economic",
+      "pos": "adjective",
+      "definition": "relating to money and trade",
+      "synonyms": [
+        "financial",
+        "commercial",
+        "monetary"
+      ],
+      "de": "wirtschaftlich"
+    },
+    "pressure": {
+      "lemma": "pressure",
+      "pos": "noun",
+      "definition": "influence used to force a change",
+      "synonyms": [
+        "force",
+        "strain",
+        "coercion"
+      ],
+      "de": "der Druck"
+    },
+    "campaign": {
+      "lemma": "campaign",
+      "pos": "noun",
+      "definition": "organized actions to achieve a political or social aim",
+      "synonyms": [
+        "movement",
+        "drive",
+        "crusade"
+      ],
+      "de": "die Kampagne"
+    },
+    "placed": {
+      "lemma": "place",
+      "pos": "verb",
+      "definition": "to put or apply",
+      "synonyms": [
+        "put",
+        "applied",
+        "exerted"
+      ],
+      "de": "ausübte"
+    },
+    "indian": {
+      "lemma": "Indian",
+      "pos": "proper noun",
+      "definition": "part of the names West Indian (Caribbean) and East Indian (South and Southeast Asian)",
+      "synonyms": [],
+      "de": "-indisch"
+    },
+    "planters": {
+      "lemma": "planter",
+      "pos": "noun",
+      "definition": "owners of plantations",
+      "synonyms": [
+        "plantation owners",
+        "estate owners",
+        "growers"
+      ],
+      "de": "der Pflanzer, der Plantagenbesitzer"
+    },
+    "historian": {
+      "lemma": "historian",
+      "pos": "noun",
+      "definition": "an expert who studies and writes about the past",
+      "synonyms": [
+        "scholar of history",
+        "chronicler",
+        "researcher"
+      ],
+      "de": "der Historiker, die Historikerin"
+    },
+    "ruth": {
+      "lemma": "Ruth",
+      "pos": "proper noun",
+      "definition": "first name of the historian in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Historikerin"
+    },
+    "akande": {
+      "lemma": "Akande",
+      "pos": "proper noun",
+      "definition": "family name of the historian in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Historikerin"
+    },
+    "examined": {
+      "lemma": "examine",
+      "pos": "verb",
+      "definition": "to look at closely",
+      "synonyms": [
+        "inspected",
+        "studied",
+        "scrutinized"
+      ],
+      "de": "untersuchte"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "noun",
+      "definition": "a record of money received and spent; used like an adjective here",
+      "synonyms": [
+        "ledger",
+        "financial record"
+      ],
+      "de": "die Abrechnung, Konto-"
+    },
+    "books": {
+      "lemma": "book",
+      "pos": "noun",
+      "definition": "bound volumes of records",
+      "synonyms": [
+        "ledgers",
+        "volumes",
+        "registers"
+      ],
+      "de": "das Buch"
+    },
+    "fourteen": {
+      "lemma": "fourteen",
+      "pos": "numeral",
+      "definition": "the number 14",
+      "synonyms": [
+        "14"
+      ],
+      "de": "vierzehn"
+    },
+    "grocers": {
+      "lemma": "grocer",
+      "pos": "noun",
+      "definition": "shopkeepers who sell food and household goods",
+      "synonyms": [
+        "shopkeepers",
+        "merchants",
+        "storekeepers"
+      ],
+      "de": "der Krämer, der Lebensmittelhändler"
+    },
+    "english": {
+      "lemma": "English",
+      "pos": "proper noun",
+      "definition": "in or from England",
+      "synonyms": [
+        "of England"
+      ],
+      "de": "englisch"
+    },
+    "towns": {
+      "lemma": "town",
+      "pos": "noun",
+      "definition": "settlements larger than villages",
+      "synonyms": [
+        "municipalities",
+        "boroughs"
+      ],
+      "de": "die Stadt"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "periods of twelve months",
+      "synonyms": [
+        "twelvemonths",
+        "annums"
+      ],
+      "de": "die Jahre"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover by studying",
+      "synonyms": [
+        "discovered",
+        "determined",
+        "learned"
+      ],
+      "de": "stellte fest"
+    },
+    "sales": {
+      "lemma": "sale",
+      "pos": "noun",
+      "definition": "the amount of goods sold",
+      "synonyms": [
+        "turnover",
+        "purchases",
+        "trade"
+      ],
+      "de": "der Absatz, der Verkauf"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become lower in amount",
+      "synonyms": [
+        "dropped",
+        "declined",
+        "decreased"
+      ],
+      "de": "fielen, sanken"
+    },
+    "substantially": {
+      "lemma": "substantially",
+      "pos": "adverb",
+      "definition": "by a large amount",
+      "synonyms": [
+        "considerably",
+        "greatly",
+        "significantly"
+      ],
+      "de": "erheblich"
+    },
+    "total": {
+      "lemma": "total",
+      "pos": "adjective",
+      "definition": "whole; counting everything",
+      "synonyms": [
+        "overall",
+        "combined",
+        "entire"
+      ],
+      "de": "gesamt"
+    },
+    "changed": {
+      "lemma": "change",
+      "pos": "verb",
+      "definition": "to become different",
+      "synonyms": [
+        "altered",
+        "varied",
+        "shifted"
+      ],
+      "de": "veränderten sich"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adverb",
+      "definition": "only slightly",
+      "synonyms": [
+        "slightly",
+        "barely",
+        "hardly"
+      ],
+      "de": "wenig"
+    },
+    "advertised": {
+      "lemma": "advertise",
+      "pos": "verb",
+      "definition": "to describe publicly in order to sell",
+      "synonyms": [
+        "promoted",
+        "marketed",
+        "announced"
+      ],
+      "de": "beworben, angepriesen"
+    },
+    "coming": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to originate from a place",
+      "synonyms": [
+        "originating",
+        "deriving",
+        "arriving"
+      ],
+      "de": "stammend, kommend"
+    },
+    "east": {
+      "lemma": "East",
+      "pos": "proper noun",
+      "definition": "part of the name East Indies, South and Southeast Asia",
+      "synonyms": [],
+      "de": "Ost-"
+    },
+    "sellers": {
+      "lemma": "seller",
+      "pos": "noun",
+      "definition": "people who sell something",
+      "synonyms": [
+        "vendors",
+        "merchants",
+        "dealers"
+      ],
+      "de": "der Verkäufer"
+    },
+    "claimed": {
+      "lemma": "claim",
+      "pos": "verb",
+      "definition": "to say something is true without proof",
+      "synonyms": [
+        "asserted",
+        "alleged",
+        "maintained"
+      ],
+      "de": "behaupteten"
+    },
+    "produced": {
+      "lemma": "produce",
+      "pos": "verb",
+      "definition": "to make or grow",
+      "synonyms": [
+        "made",
+        "grown",
+        "manufactured"
+      ],
+      "de": "hergestellt"
+    },
+    "free": {
+      "lemma": "free",
+      "pos": "adjective",
+      "definition": "not enslaved",
+      "synonyms": [
+        "unenslaved",
+        "paid",
+        "emancipated"
+      ],
+      "de": "frei"
+    },
+    "laborers": {
+      "lemma": "laborer",
+      "pos": "noun",
+      "definition": "workers doing physical work",
+      "synonyms": [
+        "workers",
+        "hands",
+        "workmen"
+      ],
+      "de": "der Arbeiter"
+    },
+    "rose": {
+      "lemma": "rise",
+      "pos": "verb",
+      "definition": "to increase",
+      "synonyms": [
+        "increased",
+        "grew",
+        "climbed"
+      ],
+      "de": "stiegen"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "definition": "almost",
+      "synonyms": [
+        "almost",
+        "close to",
+        "practically"
+      ],
+      "de": "fast, nahezu"
+    },
+    "equal": {
+      "lemma": "equal",
+      "pos": "adjective",
+      "definition": "the same in size or amount",
+      "synonyms": [
+        "identical",
+        "matching",
+        "equivalent"
+      ],
+      "de": "gleich"
+    },
+    "amount": {
+      "lemma": "amount",
+      "pos": "noun",
+      "definition": "a quantity",
+      "synonyms": [
+        "quantity",
+        "sum",
+        "volume"
+      ],
+      "de": "die Menge"
+    },
+    "findings": {
+      "lemma": "finding",
+      "pos": "noun",
+      "definition": "results of research",
+      "synonyms": [
+        "results",
+        "conclusions",
+        "discoveries"
+      ],
+      "de": "das Ergebnis"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to indicate without proving",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "legen nahe"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers offered",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Wahl, die Antwortmöglichkeit"
+    },
+    "logically": {
+      "lemma": "logically",
+      "pos": "adverb",
+      "definition": "in a way that follows by reason",
+      "synonyms": [
+        "reasonably",
+        "sensibly",
+        "coherently"
+      ],
+      "de": "logisch"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so the text is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigt"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a written passage",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "attracted": {
+      "lemma": "attract",
+      "pos": "verb",
+      "definition": "to draw in or win",
+      "synonyms": [
+        "drew",
+        "won",
+        "gained"
+      ],
+      "de": "gewannen, zogen an"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a great amount",
+      "synonyms": [
+        "much",
+        "a great deal",
+        "considerably"
+      ],
+      "de": "weit, viel"
+    },
+    "public": {
+      "lemma": "public",
+      "pos": "adjective",
+      "definition": "from people in general",
+      "synonyms": [
+        "popular",
+        "general",
+        "community"
+      ],
+      "de": "öffentlich"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "noun",
+      "definition": "approval and backing",
+      "synonyms": [
+        "backing",
+        "approval",
+        "endorsement"
+      ],
+      "de": "die Unterstützung"
+    },
+    "sold": {
+      "lemma": "sell",
+      "pos": "verb",
+      "definition": "to give in exchange for money",
+      "synonyms": [
+        "marketed",
+        "traded",
+        "retailed"
+      ],
+      "de": "verkauft"
+    },
+    "fact": {
+      "lemma": "fact",
+      "pos": "noun",
+      "definition": "reality; what is true",
+      "synonyms": [
+        "reality",
+        "truth",
+        "actuality"
+      ],
+      "de": "die Tatsache"
+    },
+    "labor": {
+      "lemma": "labor",
+      "pos": "noun",
+      "definition": "work, especially physical work",
+      "synonyms": [
+        "work",
+        "toil",
+        "exertion"
+      ],
+      "de": "die Arbeit"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "definition": "to originate from a source",
+      "synonyms": [
+        "originated",
+        "derived"
+      ],
+      "de": "kam, stammte"
+    },
+    "reduced": {
+      "lemma": "reduce",
+      "pos": "verb",
+      "definition": "to make smaller in amount",
+      "synonyms": [
+        "lowered",
+        "cut",
+        "decreased"
+      ],
+      "de": "verringerte"
+    },
+    "bought": {
+      "lemma": "buy",
+      "pos": "verb",
+      "definition": "to get something by paying money",
+      "synonyms": [
+        "purchased",
+        "acquired"
+      ],
+      "de": "kauften"
+    },
+    "inflicted": {
+      "lemma": "inflict",
+      "pos": "verb",
+      "definition": "to cause something unpleasant to someone",
+      "synonyms": [
+        "imposed",
+        "caused",
+        "dealt"
+      ],
+      "de": "fügte zu"
+    },
+    "heavy": {
+      "lemma": "heavy",
+      "pos": "adjective",
+      "definition": "large in amount; serious",
+      "synonyms": [
+        "severe",
+        "serious",
+        "large"
+      ],
+      "de": "schwer, hoch"
+    },
+    "financial": {
+      "lemma": "financial",
+      "pos": "adjective",
+      "definition": "relating to money",
+      "synonyms": [
+        "monetary",
+        "economic",
+        "fiscal"
+      ],
+      "de": "finanziell"
+    },
+    "losses": {
+      "lemma": "loss",
+      "pos": "noun",
+      "definition": "money lost",
+      "synonyms": [
+        "deficits",
+        "costs",
+        "damages"
+      ],
+      "de": "der Verlust"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "definition": "to continue doing something",
+      "synonyms": [
+        "continued",
+        "went on",
+        "persisted"
+      ],
+      "de": "weiterhin taten"
+    },
+    "consuming": {
+      "lemma": "consume",
+      "pos": "verb",
+      "definition": "to eat or use up",
+      "synonyms": [
+        "eating",
+        "using",
+        "buying"
+      ],
+      "de": "verbrauchen, konsumieren"
+    }
+  }
+}

@@ -1,0 +1,603 @@
+{
+  "id": "q-drip-rebound",
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "blocks": [
+    {
+      "text": "Drip irrigation, in which water is delivered slowly through tubes directly to plants' roots, is widely promoted as a way to conserve water. Agricultural economist Teodora Vlasic contends, however, that the savings it promises can prove ______: in several river basins she studied, farmers who switched to drip systems used the water no longer lost to evaporation and runoff to irrigate additional fields, so total withdrawals from the rivers did not fall and in some cases rose."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+    "A": "illusory",
+    "B": "uneven",
+    "C": "deferred",
+    "D": "incidental"
+  },
+  "answer": "A",
+  "explanation": "The colon introduces the evidence: the water \"saved\" on each field was used to irrigate more fields, so total withdrawals \"did not fall and in some cases rose.\" Savings that never show up in the rivers are only apparent, which is what \"illusory\" (seeming real but not real) means.",
+  "why": {
+    "B": "Near miss. \"Uneven\" means the savings existed but varied from place to place. The text says total withdrawals did not fall at all, so there were no savings to be unevenly spread.",
+    "C": "Near miss. \"Deferred\" means the savings would come later. Nothing in the text suggests that the savings eventually appear; withdrawals stayed level or rose.",
+    "D": "Wrong sense. \"Incidental\" means minor or secondary. Water savings are the main thing drip irrigation is promoted for, and the text's point is that they fail to appear, not that they are a side issue."
+  },
+  "glossary": {
+    "drip": {
+      "lemma": "drip",
+      "pos": "noun",
+      "definition": "falling in small drops; drip irrigation waters plants a little at a time through tubes",
+      "synonyms": [
+        "trickle",
+        "dribble"
+      ],
+      "de": "die Tröpfchen- (Tropfbewässerung)"
+    },
+    "irrigation": {
+      "lemma": "irrigation",
+      "pos": "noun",
+      "definition": "supplying water to land or crops through pipes or channels",
+      "synonyms": [
+        "watering",
+        "water supply"
+      ],
+      "de": "die Bewässerung"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid that falls as rain and fills rivers",
+      "synonyms": [
+        "H2O",
+        "fluid"
+      ],
+      "de": "das Wasser"
+    },
+    "delivered": {
+      "lemma": "deliver",
+      "pos": "verb",
+      "definition": "to bring or carry something to a place",
+      "synonyms": [
+        "supplied",
+        "conveyed",
+        "brought"
+      ],
+      "de": "geliefert, zugeführt"
+    },
+    "slowly": {
+      "lemma": "slowly",
+      "pos": "adverb",
+      "definition": "at a low speed; little by little",
+      "synonyms": [
+        "gradually",
+        "gently",
+        "unhurriedly"
+      ],
+      "de": "langsam"
+    },
+    "tubes": {
+      "lemma": "tube",
+      "pos": "noun",
+      "definition": "a long, thin hollow pipe that carries liquid",
+      "synonyms": [
+        "pipes",
+        "hoses",
+        "conduits"
+      ],
+      "de": "der Schlauch, das Rohr"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "straight to a place, without anything in between",
+      "synonyms": [
+        "straight",
+        "immediately",
+        "right"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "plants": {
+      "lemma": "plant",
+      "pos": "noun",
+      "definition": "a living thing that grows in soil, such as a crop",
+      "synonyms": [
+        "crops",
+        "vegetation",
+        "flora"
+      ],
+      "de": "die Pflanze"
+    },
+    "roots": {
+      "lemma": "root",
+      "pos": "noun",
+      "definition": "the part of a plant that grows underground and takes in water",
+      "synonyms": [
+        "rootstock",
+        "radicles"
+      ],
+      "de": "die Wurzel"
+    },
+    "widely": {
+      "lemma": "widely",
+      "pos": "adverb",
+      "definition": "by many people; in many places",
+      "synonyms": [
+        "broadly",
+        "extensively",
+        "commonly"
+      ],
+      "de": "weithin, vielfach"
+    },
+    "promoted": {
+      "lemma": "promote",
+      "pos": "verb",
+      "definition": "to recommend something and encourage people to use it",
+      "synonyms": [
+        "advocated",
+        "championed",
+        "encouraged"
+      ],
+      "de": "beworben, propagiert"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "definition": "a method of doing something",
+      "synonyms": [
+        "method",
+        "means",
+        "approach"
+      ],
+      "de": "der Weg, die Methode"
+    },
+    "conserve": {
+      "lemma": "conserve",
+      "pos": "verb",
+      "definition": "to use something carefully so that it is not wasted",
+      "synonyms": [
+        "save",
+        "preserve",
+        "husband"
+      ],
+      "de": "sparen, schonen"
+    },
+    "agricultural": {
+      "lemma": "agricultural",
+      "pos": "adjective",
+      "definition": "relating to farming",
+      "synonyms": [
+        "farming",
+        "agrarian",
+        "rural"
+      ],
+      "de": "landwirtschaftlich, Agrar-"
+    },
+    "economist": {
+      "lemma": "economist",
+      "pos": "noun",
+      "definition": "an expert who studies how money, resources and trade work",
+      "synonyms": [
+        "economic scholar",
+        "financial analyst"
+      ],
+      "de": "der Ökonom, die Ökonomin"
+    },
+    "teodora": {
+      "lemma": "Teodora",
+      "pos": "proper noun",
+      "definition": "first name of Teodora Vlasic, an economist in the text",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Ökonomin"
+    },
+    "vlasic": {
+      "lemma": "Vlasic",
+      "pos": "proper noun",
+      "definition": "surname of Teodora Vlasic, an economist in the text",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Ökonomin"
+    },
+    "contends": {
+      "lemma": "contend",
+      "pos": "verb",
+      "definition": "to argue that something is true",
+      "synonyms": [
+        "argues",
+        "maintains",
+        "asserts"
+      ],
+      "de": "behauptet, vertritt die Ansicht"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "definition": "used to introduce a statement that contrasts with what came before",
+      "synonyms": [
+        "nevertheless",
+        "yet",
+        "on the other hand"
+      ],
+      "de": "jedoch, allerdings"
+    },
+    "savings": {
+      "lemma": "saving",
+      "pos": "noun",
+      "definition": "an amount of something (here water) that is not used or wasted",
+      "synonyms": [
+        "economies",
+        "reductions",
+        "conservation"
+      ],
+      "de": "die Einsparung"
+    },
+    "promises": {
+      "lemma": "promise",
+      "pos": "verb",
+      "definition": "to give reason to expect something",
+      "synonyms": [
+        "offers",
+        "holds out",
+        "pledges"
+      ],
+      "de": "verspricht"
+    },
+    "prove": {
+      "lemma": "prove",
+      "pos": "verb",
+      "definition": "to turn out to be (prove illusory = turn out to be not real)",
+      "synonyms": [
+        "turn out",
+        "end up",
+        "be found"
+      ],
+      "de": "sich erweisen (als)"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "definition": "more than two but not many",
+      "synonyms": [
+        "a number of",
+        "various",
+        "some"
+      ],
+      "de": "mehrere"
+    },
+    "river": {
+      "lemma": "river",
+      "pos": "noun",
+      "definition": "a large natural stream of water flowing to the sea",
+      "synonyms": [
+        "stream",
+        "waterway",
+        "watercourse"
+      ],
+      "de": "der Fluss"
+    },
+    "basins": {
+      "lemma": "basin",
+      "pos": "noun",
+      "definition": "the whole area of land drained by a river and its branches",
+      "synonyms": [
+        "catchments",
+        "watersheds",
+        "drainage areas"
+      ],
+      "de": "das Einzugsgebiet, das Flussbecken"
+    },
+    "studied": {
+      "lemma": "study",
+      "pos": "verb",
+      "definition": "to examine something carefully in research",
+      "synonyms": [
+        "examined",
+        "investigated",
+        "researched"
+      ],
+      "de": "untersucht"
+    },
+    "farmers": {
+      "lemma": "farmer",
+      "pos": "noun",
+      "definition": "a person who grows crops or raises animals",
+      "synonyms": [
+        "grower",
+        "cultivator",
+        "agriculturalist"
+      ],
+      "de": "der Landwirt, die Landwirtin"
+    },
+    "switched": {
+      "lemma": "switch",
+      "pos": "verb",
+      "definition": "to change from one thing to another",
+      "synonyms": [
+        "changed",
+        "moved",
+        "converted"
+      ],
+      "de": "umgestiegen, gewechselt"
+    },
+    "systems": {
+      "lemma": "system",
+      "pos": "noun",
+      "definition": "a set of equipment that works together for one job",
+      "synonyms": [
+        "setups",
+        "installations",
+        "networks"
+      ],
+      "de": "das System, die Anlage"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employed",
+        "applied",
+        "put to use"
+      ],
+      "de": "verwendet"
+    },
+    "longer": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for more time (no longer = not any more)",
+      "synonyms": [
+        "anymore",
+        "any more"
+      ],
+      "de": "länger (nicht mehr)"
+    },
+    "lost": {
+      "lemma": "lose",
+      "pos": "verb",
+      "definition": "to stop having something; to waste it",
+      "synonyms": [
+        "wasted",
+        "squandered",
+        "gone"
+      ],
+      "de": "verloren"
+    },
+    "evaporation": {
+      "lemma": "evaporation",
+      "pos": "noun",
+      "definition": "the process of water turning into vapor and rising into the air",
+      "synonyms": [
+        "vaporization",
+        "drying"
+      ],
+      "de": "die Verdunstung"
+    },
+    "runoff": {
+      "lemma": "runoff",
+      "pos": "noun",
+      "definition": "water that flows off the surface of land instead of soaking in",
+      "synonyms": [
+        "drainage",
+        "overflow",
+        "outflow"
+      ],
+      "de": "der Oberflächenabfluss"
+    },
+    "irrigate": {
+      "lemma": "irrigate",
+      "pos": "verb",
+      "definition": "to supply land or crops with water through pipes or channels",
+      "synonyms": [
+        "water",
+        "flood",
+        "moisten"
+      ],
+      "de": "bewässern"
+    },
+    "additional": {
+      "lemma": "additional",
+      "pos": "adjective",
+      "definition": "extra; more than already exists",
+      "synonyms": [
+        "extra",
+        "further",
+        "more"
+      ],
+      "de": "zusätzlich"
+    },
+    "fields": {
+      "lemma": "field",
+      "pos": "noun",
+      "definition": "an area of land used for growing crops",
+      "synonyms": [
+        "plots",
+        "farmland",
+        "acreage"
+      ],
+      "de": "das Feld"
+    },
+    "total": {
+      "lemma": "total",
+      "pos": "adjective",
+      "definition": "including everything; complete",
+      "synonyms": [
+        "overall",
+        "entire",
+        "combined"
+      ],
+      "de": "gesamt, Gesamt-"
+    },
+    "withdrawals": {
+      "lemma": "withdrawal",
+      "pos": "noun",
+      "definition": "the taking of water out of a river or other source",
+      "synonyms": [
+        "extractions",
+        "removals",
+        "abstractions"
+      ],
+      "de": "die Entnahme"
+    },
+    "rivers": {
+      "lemma": "river",
+      "pos": "noun",
+      "definition": "a large natural stream of water flowing to the sea",
+      "synonyms": [
+        "streams",
+        "waterways",
+        "watercourses"
+      ],
+      "de": "der Fluss"
+    },
+    "fall": {
+      "lemma": "fall",
+      "pos": "verb",
+      "definition": "to become less in amount",
+      "synonyms": [
+        "decrease",
+        "decline",
+        "drop"
+      ],
+      "de": "sinken, zurückgehen"
+    },
+    "cases": {
+      "lemma": "case",
+      "pos": "noun",
+      "definition": "an example or instance of something",
+      "synonyms": [
+        "instances",
+        "examples",
+        "situations"
+      ],
+      "de": "der Fall"
+    },
+    "rose": {
+      "lemma": "rise",
+      "pos": "verb",
+      "definition": "to increase in amount",
+      "synonyms": [
+        "increased",
+        "grew",
+        "climbed"
+      ],
+      "de": "stieg"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to fill in the missing part so something is whole",
+      "synonyms": [
+        "finishes",
+        "fills in",
+        "rounds off"
+      ],
+      "de": "vervollständigt, ergänzt"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense because it follows clearly from what came before",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch"
+    },
+    "precise": {
+      "lemma": "precise",
+      "pos": "adjective",
+      "definition": "exact and accurate",
+      "synonyms": [
+        "exact",
+        "accurate",
+        "specific"
+      ],
+      "de": "genau, präzise"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "definition": "a single unit of language",
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "de": "das Wort"
+    },
+    "phrase": {
+      "lemma": "phrase",
+      "pos": "noun",
+      "definition": "a small group of words used together",
+      "synonyms": [
+        "expression",
+        "wording"
+      ],
+      "de": "die Wendung, der Ausdruck"
+    },
+    "illusory": {
+      "lemma": "illusory",
+      "pos": "adjective",
+      "definition": "seeming real but not actually real",
+      "synonyms": [
+        "deceptive",
+        "imaginary",
+        "apparent"
+      ],
+      "de": "illusorisch, trügerisch"
+    },
+    "uneven": {
+      "lemma": "uneven",
+      "pos": "adjective",
+      "definition": "not the same in all places; varying",
+      "synonyms": [
+        "irregular",
+        "inconsistent",
+        "patchy"
+      ],
+      "de": "ungleichmäßig"
+    },
+    "deferred": {
+      "lemma": "deferred",
+      "pos": "adjective",
+      "definition": "delayed until a later time",
+      "synonyms": [
+        "postponed",
+        "delayed",
+        "put off"
+      ],
+      "de": "aufgeschoben"
+    },
+    "incidental": {
+      "lemma": "incidental",
+      "pos": "adjective",
+      "definition": "happening as a minor side effect of something more important",
+      "synonyms": [
+        "secondary",
+        "minor",
+        "peripheral"
+      ],
+      "de": "nebensächlich, beiläufig"
+    }
+  }
+}

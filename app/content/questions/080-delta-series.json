@@ -1,0 +1,634 @@
+{
+  "id": "q-delta-series",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "Photographer Teodora Lisk has made two series of photographs of the Danube Delta in Romania."
+    },
+    {
+      "kind": "note",
+      "text": "She made Low Water in 2009, during a severe drought, and Flood Year in 2019, during a year of unusually high water."
+    },
+    {
+      "kind": "note",
+      "text": "Low Water was shot in black and white with a large-format camera on a tripod."
+    },
+    {
+      "kind": "note",
+      "text": "Flood Year was shot in color with a handheld digital camera."
+    },
+    {
+      "kind": "note",
+      "text": "For both series, Lisk photographed from the same twelve vantage points along the delta's channels."
+    },
+    {
+      "kind": "note",
+      "text": "Both series were first exhibited at the same gallery in Bucharest."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to emphasize a similarity in the method Lisk used to make the two series. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Lisk's Low Water and Flood Year both depict the Danube Delta in Romania, the first in drought and the second in unusually high water.",
+    "B": "Though she switched cameras between the two series, Lisk returned for Flood Year to the twelve vantage points from which she had shot Low Water.",
+    "C": "Both of Lisk's delta series, Low Water and Flood Year, were first exhibited at the same gallery in Bucharest.",
+    "D": "For both Low Water and Flood Year, Lisk photographed the delta's channels with a camera mounted on a tripod."
+  },
+  "answer": "B",
+  "explanation": "The goal is a similarity in method. B says Lisk shot Flood Year from the same twelve vantage points she had used for Low Water, a shared way of making the two series. The clause about switching cameras sets that similarity off against a difference, which adds emphasis.",
+  "why": {
+    "A": "States a similarity, but in subject (both show the delta), not in how the series were made; the rest of the sentence draws a contrast.",
+    "C": "States a similarity, but in where the series were shown, not in how Lisk made them.",
+    "D": "The strongest trap. It states a similarity in method, but an inaccurate one: the notes say only Low Water was shot on a tripod; Flood Year used a handheld camera."
+  },
+  "glossary": {
+    "photographer": {
+      "lemma": "photographer",
+      "pos": "noun",
+      "definition": "a person who takes photographs, especially as an artist",
+      "synonyms": [
+        "photo artist",
+        "camera artist"
+      ],
+      "de": "der Fotograf, die Fotografin"
+    },
+    "teodora": {
+      "lemma": "Teodora",
+      "pos": "proper noun",
+      "definition": "first name of Teodora Lisk, a photographer mentioned in the notes",
+      "synonyms": [],
+      "de": "Vorname einer fiktiven Fotografin"
+    },
+    "lisk": {
+      "lemma": "Lisk",
+      "pos": "proper noun",
+      "definition": "surname of Teodora Lisk, a photographer mentioned in the notes",
+      "synonyms": [],
+      "de": "Nachname einer fiktiven Fotografin"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or create something from a material",
+      "synonyms": [
+        "produce",
+        "create",
+        "fashion"
+      ],
+      "de": "herstellen, machen"
+    },
+    "series": {
+      "lemma": "series",
+      "pos": "noun",
+      "definition": "a set of related works made by one artist",
+      "synonyms": [
+        "set",
+        "sequence",
+        "body of work"
+      ],
+      "de": "die Serie, die Reihe"
+    },
+    "photographs": {
+      "lemma": "photograph",
+      "pos": "noun",
+      "definition": "a picture made with a camera",
+      "synonyms": [
+        "photo",
+        "picture",
+        "image"
+      ],
+      "de": "die Fotografie, das Foto"
+    },
+    "danube": {
+      "lemma": "Danube",
+      "pos": "proper noun",
+      "definition": "a large river that flows through central and eastern Europe into the Black Sea",
+      "synonyms": [],
+      "de": "die Donau (Fluss in Mittel- und Osteuropa)"
+    },
+    "delta": {
+      "lemma": "delta",
+      "pos": "noun",
+      "definition": "a flat area where a river splits into channels before reaching the sea",
+      "synonyms": [
+        "estuary",
+        "river mouth",
+        "wetland"
+      ],
+      "de": "das Delta"
+    },
+    "romania": {
+      "lemma": "Romania",
+      "pos": "proper noun",
+      "definition": "a country in southeastern Europe",
+      "synonyms": [],
+      "de": "Rumänien"
+    },
+    "low": {
+      "lemma": "Low",
+      "pos": "proper noun",
+      "definition": "part of the title Low Water, a photo series",
+      "synonyms": [],
+      "de": "Teil des Titels Low Water"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid in rivers and seas; also part of the title Low Water",
+      "synonyms": [
+        "river",
+        "flood"
+      ],
+      "de": "das Wasser"
+    },
+    "severe": {
+      "lemma": "severe",
+      "pos": "adjective",
+      "definition": "very bad or serious",
+      "synonyms": [
+        "extreme",
+        "harsh",
+        "intense"
+      ],
+      "de": "schwer, heftig"
+    },
+    "drought": {
+      "lemma": "drought",
+      "pos": "noun",
+      "definition": "a long period with little or no rain",
+      "synonyms": [
+        "dry spell",
+        "aridity"
+      ],
+      "de": "die Dürre"
+    },
+    "flood": {
+      "lemma": "Flood",
+      "pos": "proper noun",
+      "definition": "part of the title Flood Year, a photo series",
+      "synonyms": [],
+      "de": "Teil des Titels Flood Year"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "unusually": {
+      "lemma": "unusually",
+      "pos": "adverb",
+      "definition": "more than is normal",
+      "synonyms": [
+        "exceptionally",
+        "remarkably",
+        "abnormally"
+      ],
+      "de": "ungewöhnlich"
+    },
+    "high": {
+      "lemma": "high",
+      "pos": "adjective",
+      "definition": "greater than normal in level",
+      "synonyms": [
+        "elevated",
+        "raised",
+        "abundant"
+      ],
+      "de": "hoch"
+    },
+    "shot": {
+      "lemma": "shoot",
+      "pos": "verb",
+      "definition": "to take photographs or film",
+      "synonyms": [
+        "photograph",
+        "capture",
+        "film"
+      ],
+      "de": "fotografieren, aufnehmen"
+    },
+    "black": {
+      "lemma": "black",
+      "pos": "adjective",
+      "definition": "of the darkest color ('black and white' = without color, in shades of gray)",
+      "synonyms": [
+        "dark",
+        "monochrome",
+        "ebony"
+      ],
+      "de": "schwarz"
+    },
+    "white": {
+      "lemma": "white",
+      "pos": "noun",
+      "definition": "a white paint or pigment",
+      "synonyms": [
+        "white paint",
+        "whiteness"
+      ],
+      "de": "das Weiß"
+    },
+    "large-format": {
+      "lemma": "large-format",
+      "pos": "adjective",
+      "definition": "using big sheets of film for very detailed pictures",
+      "synonyms": [
+        "view-camera",
+        "big-negative"
+      ],
+      "de": "Großformat-"
+    },
+    "camera": {
+      "lemma": "camera",
+      "pos": "noun",
+      "definition": "a device for taking photographs or making films",
+      "synonyms": [
+        "apparatus",
+        "lens"
+      ],
+      "de": "die Kamera"
+    },
+    "tripod": {
+      "lemma": "tripod",
+      "pos": "noun",
+      "definition": "a stand with three legs for holding a camera steady",
+      "synonyms": [
+        "stand",
+        "support",
+        "mount"
+      ],
+      "de": "das Stativ"
+    },
+    "color": {
+      "lemma": "color",
+      "pos": "noun",
+      "definition": "the quality of looking red, blue, green and so on",
+      "synonyms": [
+        "hue",
+        "tint",
+        "shade"
+      ],
+      "de": "die Farbe"
+    },
+    "handheld": {
+      "lemma": "handheld",
+      "pos": "adjective",
+      "definition": "held in the hand while being used",
+      "synonyms": [
+        "portable",
+        "hand-operated"
+      ],
+      "de": "handgehalten, Hand-"
+    },
+    "digital": {
+      "lemma": "digital",
+      "pos": "adjective",
+      "definition": "recording images as electronic data rather than on film",
+      "synonyms": [
+        "electronic",
+        "computerized"
+      ],
+      "de": "digital"
+    },
+    "photographed": {
+      "lemma": "photograph",
+      "pos": "verb",
+      "definition": "to take a photograph of something",
+      "synonyms": [
+        "shoot",
+        "capture",
+        "take pictures of"
+      ],
+      "de": "fotografieren"
+    },
+    "twelve": {
+      "lemma": "twelve",
+      "pos": "number",
+      "definition": "the number 12",
+      "synonyms": [
+        "a dozen",
+        "dozen"
+      ],
+      "de": "zwölf"
+    },
+    "vantage": {
+      "lemma": "vantage",
+      "pos": "noun",
+      "definition": "a position that gives a good view ('vantage point')",
+      "synonyms": [
+        "viewpoint",
+        "lookout",
+        "position"
+      ],
+      "de": "der Aussichtspunkt ('vantage point')"
+    },
+    "points": {
+      "lemma": "point",
+      "pos": "noun",
+      "definition": "a particular place ('vantage point' = a place you look or photograph from)",
+      "synonyms": [
+        "spot",
+        "place",
+        "location"
+      ],
+      "de": "der Punkt, die Stelle"
+    },
+    "channels": {
+      "lemma": "channel",
+      "pos": "noun",
+      "definition": "a narrow stretch of water in a river or delta",
+      "synonyms": [
+        "waterway",
+        "stream",
+        "passage"
+      ],
+      "de": "der Kanal, der Flussarm"
+    },
+    "exhibited": {
+      "lemma": "exhibit",
+      "pos": "verb",
+      "definition": "to show art publicly",
+      "synonyms": [
+        "display",
+        "show",
+        "present"
+      ],
+      "de": "ausstellen"
+    },
+    "gallery": {
+      "lemma": "gallery",
+      "pos": "noun",
+      "definition": "a room or building where art is shown",
+      "synonyms": [
+        "exhibition room",
+        "hall",
+        "salon"
+      ],
+      "de": "die Galerie, der Saal"
+    },
+    "bucharest": {
+      "lemma": "Bucharest",
+      "pos": "proper noun",
+      "definition": "the capital city of Romania",
+      "synonyms": [],
+      "de": "Bukarest"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down ('take notes')",
+      "synonyms": [
+        "write down",
+        "make",
+        "jot down"
+      ],
+      "de": "machen (Notizen machen)"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "a short written record of facts, made to help you remember",
+      "synonyms": [
+        "jotting",
+        "record",
+        "memo"
+      ],
+      "de": "die Notiz"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "emphasize": {
+      "lemma": "emphasize",
+      "pos": "verb",
+      "definition": "to give special importance to something",
+      "synonyms": [
+        "stress",
+        "highlight",
+        "underline"
+      ],
+      "de": "betonen, hervorheben"
+    },
+    "similarity": {
+      "lemma": "similarity",
+      "pos": "noun",
+      "definition": "a way in which things are alike",
+      "synonyms": [
+        "likeness",
+        "resemblance",
+        "parallel"
+      ],
+      "de": "die Ähnlichkeit, die Gemeinsamkeit"
+    },
+    "method": {
+      "lemma": "method",
+      "pos": "noun",
+      "definition": "a way of doing something",
+      "synonyms": [
+        "technique",
+        "approach",
+        "procedure"
+      ],
+      "de": "die Methode, das Vorgehen"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to employ something for a purpose",
+      "synonyms": [
+        "employed",
+        "utilized",
+        "applied"
+      ],
+      "de": "benutzen, verwenden"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "definition": "to produce or create something",
+      "synonyms": [
+        "create",
+        "produce",
+        "complete"
+      ],
+      "de": "machen, schaffen"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "depict": {
+      "lemma": "depict",
+      "pos": "verb",
+      "definition": "to show something in a picture",
+      "synonyms": [
+        "portray",
+        "represent",
+        "show"
+      ],
+      "de": "darstellen, abbilden"
+    },
+    "switched": {
+      "lemma": "switch",
+      "pos": "verb",
+      "definition": "to change from one thing to another",
+      "synonyms": [
+        "changed",
+        "moved",
+        "converted"
+      ],
+      "de": "umgestiegen, gewechselt"
+    },
+    "cameras": {
+      "lemma": "camera",
+      "pos": "noun",
+      "definition": "a device for taking photographs or making films",
+      "synonyms": [
+        "apparatus",
+        "movie camera"
+      ],
+      "de": "die Kamera"
+    },
+    "returned": {
+      "lemma": "return",
+      "pos": "verb",
+      "definition": "to come or go back to a place or state",
+      "synonyms": [
+        "came back",
+        "went back",
+        "reverted"
+      ],
+      "de": "zurückkehren"
+    },
+    "mounted": {
+      "lemma": "mount",
+      "pos": "verb",
+      "definition": "to fix something onto a support",
+      "synonyms": [
+        "fix",
+        "attach",
+        "set"
+      ],
+      "de": "montieren, befestigen"
+    }
+  }
+}

@@ -1,0 +1,973 @@
+{
+  "id": "q-pumice-rafts",
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "blocks": [
+    {
+      "kind": "note",
+      "text": "Pumice is a volcanic rock so full of gas bubbles that it can float on water."
+    },
+    {
+      "kind": "note",
+      "text": "Underwater eruptions sometimes release enough pumice to form floating rafts that cover many square kilometers of sea."
+    },
+    {
+      "kind": "note",
+      "text": "In 2019, a raft from an eruption near Tonga drifted more than 2,000 kilometers west over about a year, reaching the coast of Australia."
+    },
+    {
+      "kind": "note",
+      "text": "Marine biologist Tamsin Oduya found corals (small reef-building sea animals), barnacles and algae growing on pumice from the raft that washed ashore."
+    },
+    {
+      "kind": "note",
+      "text": "Oduya suggests that such rafts could carry young corals to reefs damaged by warming seas, helping those reefs recover."
+    },
+    {
+      "kind": "note",
+      "text": "She also warns that rafts could carry invasive species to new coasts."
+    }
+  ],
+  "question": "While researching a topic, a student has taken the notes above. The student wants to emphasize a possible benefit of pumice rafts, to an audience unfamiliar with them. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+    "A": "Masses of floating, bubble-filled rock released by underwater eruptions, pumice rafts might, Oduya suggests, ferry young corals to reefs that warming seas have damaged and so aid their recovery.",
+    "B": "Though pumice rafts, floating masses of bubble-filled volcanic rock, might help reefs damaged by warming seas recover, Oduya warns that they could also carry invasive species to new coasts.",
+    "C": "Oduya suggests that pumice rafts could carry young corals, the small sea animals that build reefs, to reefs damaged by warming seas, helping those reefs recover over time.",
+    "D": "Pumice rafts, floating masses of volcanic rock, can travel far: one drifted more than 2,000 kilometers from Tonga to Australia, carrying corals, barnacles and algae, Oduya found."
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "The goal has two parts: emphasize a benefit, and make it clear to readers who do not know pumice rafts. A explains what the rafts are (floating masses of bubble-filled rock from underwater eruptions, notes 1 and 2) and puts its main clause on the benefit Oduya proposes, helping damaged reefs recover (note 5).",
+  "why": {
+    "B": "It explains the rafts and mentions the benefit, but the benefit sits in the \"Though\" clause and the main clause stresses the risk of invasive species, so the emphasis is on the wrong point.",
+    "C": "The strongest trap: it states the benefit and even explains a term, but the wrong one: it defines corals, which note 4 already glosses, while never saying what a pumice raft is, the thing this audience does not know.",
+    "D": "It explains the rafts and describes how far one traveled with living things on it, but it states no benefit; the reader is left to infer why the organisms matter."
+  },
+  "glossary": {
+    "pumice": {
+      "lemma": "pumice",
+      "pos": "noun",
+      "definition": "a light volcanic rock full of gas bubbles",
+      "synonyms": [
+        "pumice stone",
+        "volcanic foam"
+      ],
+      "de": "der Bimsstein"
+    },
+    "volcanic": {
+      "lemma": "volcanic",
+      "pos": "adjective",
+      "definition": "produced by a volcano",
+      "synonyms": [
+        "igneous",
+        "eruptive"
+      ],
+      "de": "vulkanisch"
+    },
+    "rock": {
+      "lemma": "rock",
+      "pos": "noun",
+      "definition": "the hard solid material that forms the Earth's crust",
+      "synonyms": [
+        "stone",
+        "bedrock",
+        "mineral"
+      ],
+      "de": "das Gestein, der Fels"
+    },
+    "full": {
+      "lemma": "full",
+      "pos": "adjective",
+      "definition": "complete; whole",
+      "synonyms": [
+        "complete",
+        "entire",
+        "whole"
+      ],
+      "de": "ganz, voll"
+    },
+    "gas": {
+      "lemma": "gas",
+      "pos": "noun",
+      "definition": "a substance like air that is neither solid nor liquid",
+      "synonyms": [
+        "vapor",
+        "air"
+      ],
+      "de": "das Gas"
+    },
+    "bubbles": {
+      "lemma": "bubble",
+      "pos": "noun",
+      "definition": "small balls of gas inside a solid or liquid",
+      "synonyms": [
+        "pockets",
+        "cavities",
+        "globules"
+      ],
+      "de": "die Blase"
+    },
+    "float": {
+      "lemma": "float",
+      "pos": "verb",
+      "definition": "to rest on the surface of water without sinking",
+      "synonyms": [
+        "stay afloat",
+        "drift",
+        "bob"
+      ],
+      "de": "schwimmen, treiben"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "definition": "the clear liquid in seas, rivers and living bodies",
+      "synonyms": [
+        "H2O",
+        "liquid",
+        "fluid"
+      ],
+      "de": "das Wasser"
+    },
+    "underwater": {
+      "lemma": "underwater",
+      "pos": "adjective",
+      "definition": "below the surface of the sea",
+      "synonyms": [
+        "submarine",
+        "undersea",
+        "submerged"
+      ],
+      "de": "unterseeisch, Unterwasser-"
+    },
+    "eruptions": {
+      "lemma": "eruption",
+      "pos": "noun",
+      "definition": "an event in which a volcano throws out lava, ash and gas",
+      "synonyms": [
+        "outburst",
+        "explosion",
+        "blast"
+      ],
+      "de": "der Ausbruch"
+    },
+    "sometimes": {
+      "lemma": "sometimes",
+      "pos": "adverb",
+      "definition": "on some occasions but not always",
+      "synonyms": [
+        "occasionally",
+        "at times",
+        "now and then"
+      ],
+      "de": "manchmal"
+    },
+    "release": {
+      "lemma": "release",
+      "pos": "verb",
+      "definition": "to let something escape or come out",
+      "synonyms": [
+        "emit",
+        "discharge",
+        "give off"
+      ],
+      "de": "freisetzen"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "determiner",
+      "definition": "as much as is needed",
+      "synonyms": [
+        "sufficient",
+        "ample",
+        "adequate"
+      ],
+      "de": "genug, genügend"
+    },
+    "form": {
+      "lemma": "form",
+      "pos": "verb",
+      "definition": "to come together into a shape or thing",
+      "synonyms": [
+        "make",
+        "create",
+        "build"
+      ],
+      "de": "bilden"
+    },
+    "floating": {
+      "lemma": "floating",
+      "pos": "adjective",
+      "definition": "resting on the surface of water",
+      "synonyms": [
+        "afloat",
+        "drifting",
+        "buoyant"
+      ],
+      "de": "schwimmend, treibend"
+    },
+    "rafts": {
+      "lemma": "raft",
+      "pos": "noun",
+      "definition": "flat floating masses on the water",
+      "synonyms": [
+        "mats",
+        "floats",
+        "islands"
+      ],
+      "de": "das Floß, der Teppich (treibende Masse)"
+    },
+    "cover": {
+      "lemma": "cover",
+      "pos": "verb",
+      "definition": "to spread over an area",
+      "synonyms": [
+        "span",
+        "blanket",
+        "extend over"
+      ],
+      "de": "bedecken"
+    },
+    "square": {
+      "lemma": "square",
+      "pos": "adjective",
+      "definition": "used with a unit of length to measure area ('square meter')",
+      "synonyms": [
+        "squared",
+        "quadratic"
+      ],
+      "de": "Quadrat-"
+    },
+    "kilometers": {
+      "lemma": "kilometer",
+      "pos": "noun",
+      "definition": "a unit of distance equal to 1,000 meters",
+      "synonyms": [
+        "km"
+      ],
+      "de": "der Kilometer"
+    },
+    "sea": {
+      "lemma": "sea",
+      "pos": "noun",
+      "definition": "the salt water that covers most of the earth",
+      "synonyms": [
+        "ocean",
+        "the deep"
+      ],
+      "de": "das Meer, die See"
+    },
+    "raft": {
+      "lemma": "raft",
+      "pos": "noun",
+      "definition": "a flat floating mass on the water",
+      "synonyms": [
+        "mat",
+        "float",
+        "floating island"
+      ],
+      "de": "das Floß, der Teppich (treibende Masse)"
+    },
+    "eruption": {
+      "lemma": "eruption",
+      "pos": "noun",
+      "definition": "an event in which a volcano throws out lava, ash and gas",
+      "synonyms": [
+        "outburst",
+        "explosion",
+        "blast"
+      ],
+      "de": "der Ausbruch"
+    },
+    "tonga": {
+      "lemma": "Tonga",
+      "pos": "proper noun",
+      "definition": "a group of islands in the South Pacific, south of Samoa",
+      "synonyms": [],
+      "de": "Tonga"
+    },
+    "drifted": {
+      "lemma": "drift",
+      "pos": "verb",
+      "definition": "to be carried slowly along by water or wind",
+      "synonyms": [
+        "floated",
+        "wandered",
+        "was carried"
+      ],
+      "de": "treiben"
+    },
+    "west": {
+      "lemma": "west",
+      "pos": "adverb",
+      "definition": "toward the west",
+      "synonyms": [
+        "westward",
+        "westwards"
+      ],
+      "de": "nach Westen"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "definition": "a period of twelve months",
+      "synonyms": [
+        "twelve months",
+        "annum"
+      ],
+      "de": "das Jahr"
+    },
+    "reaching": {
+      "lemma": "reach",
+      "pos": "verb",
+      "definition": "to arrive at a place",
+      "synonyms": [
+        "getting to",
+        "arriving at",
+        "attaining"
+      ],
+      "de": "erreichen"
+    },
+    "coast": {
+      "lemma": "coast",
+      "pos": "noun",
+      "definition": "the land next to the sea",
+      "synonyms": [
+        "shore",
+        "seaside",
+        "seaboard"
+      ],
+      "de": "die Küste"
+    },
+    "australia": {
+      "lemma": "Australia",
+      "pos": "proper noun",
+      "definition": "a country and continent in the Southern Hemisphere",
+      "synonyms": [],
+      "de": "Australien"
+    },
+    "marine": {
+      "lemma": "marine",
+      "pos": "adjective",
+      "definition": "relating to the sea",
+      "synonyms": [
+        "sea",
+        "ocean",
+        "oceanic"
+      ],
+      "de": "Meeres-, marin"
+    },
+    "biologist": {
+      "lemma": "biologist",
+      "pos": "noun",
+      "definition": "a scientist who studies living things",
+      "synonyms": [
+        "life scientist",
+        "naturalist"
+      ],
+      "de": "der Biologe, die Biologin"
+    },
+    "tamsin": {
+      "lemma": "Tamsin Oduya",
+      "pos": "proper noun",
+      "definition": "first name of Tamsin Oduya, a marine biologist in the notes (an invented scholar)",
+      "synonyms": [],
+      "de": "Tamsin (Vorname)"
+    },
+    "oduya": {
+      "lemma": "Oduya",
+      "pos": "proper noun",
+      "definition": "family name of Tamsin Oduya, a marine biologist in the notes",
+      "synonyms": [],
+      "de": "Oduya (Nachname)"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "definition": "to discover something through research",
+      "synonyms": [
+        "discover",
+        "determine",
+        "establish"
+      ],
+      "de": "herausfinden, feststellen"
+    },
+    "corals": {
+      "lemma": "coral",
+      "pos": "noun",
+      "definition": "a small sea animal that lives in colonies and builds hard skeletons that form reefs",
+      "synonyms": [
+        "polyps",
+        "coral colonies"
+      ],
+      "de": "die Koralle"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "definition": "little in size",
+      "synonyms": [
+        "little",
+        "tiny",
+        "modest"
+      ],
+      "de": "klein"
+    },
+    "reef-building": {
+      "lemma": "reef-building",
+      "pos": "adjective",
+      "definition": "forming the hard structures that make up coral reefs",
+      "synonyms": [
+        "reef-forming",
+        "hermatypic"
+      ],
+      "de": "riffbildend"
+    },
+    "animals": {
+      "lemma": "animal",
+      "pos": "noun",
+      "definition": "a living creature that is not a plant or person",
+      "synonyms": [
+        "creatures",
+        "beasts",
+        "fauna"
+      ],
+      "de": "das Tier"
+    },
+    "barnacles": {
+      "lemma": "barnacle",
+      "pos": "noun",
+      "definition": "small sea animals with shells that attach to rocks and ships",
+      "synonyms": [
+        "shellfish",
+        "crustaceans"
+      ],
+      "de": "die Seepocke"
+    },
+    "algae": {
+      "lemma": "alga",
+      "pos": "noun",
+      "definition": "simple plantlike organisms that live in water and make food from sunlight",
+      "synonyms": [
+        "seaweed",
+        "phytoplankton"
+      ],
+      "de": "die Alge"
+    },
+    "growing": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to become larger",
+      "synonyms": [
+        "expand",
+        "increase",
+        "spread"
+      ],
+      "de": "wachsen"
+    },
+    "washed": {
+      "lemma": "wash",
+      "pos": "verb",
+      "definition": "(\"wash ashore\") to be carried onto land by the sea",
+      "synonyms": [
+        "drifted",
+        "was carried",
+        "was swept"
+      ],
+      "de": "angespült werden"
+    },
+    "ashore": {
+      "lemma": "ashore",
+      "pos": "adverb",
+      "definition": "onto the land from the sea",
+      "synonyms": [
+        "onshore",
+        "to land",
+        "aground"
+      ],
+      "de": "an Land, ans Ufer"
+    },
+    "suggests": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to put forward an idea or explanation",
+      "synonyms": [
+        "proposes",
+        "argues",
+        "posits"
+      ],
+      "de": "vermuten, vorschlagen"
+    },
+    "carry": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to take something from one place to another",
+      "synonyms": [
+        "transport",
+        "bring",
+        "convey"
+      ],
+      "de": "tragen, befördern"
+    },
+    "young": {
+      "lemma": "young",
+      "pos": "adjective",
+      "definition": "having lived for only a short time",
+      "synonyms": [
+        "little",
+        "juvenile",
+        "youthful"
+      ],
+      "de": "jung, klein"
+    },
+    "reefs": {
+      "lemma": "reef",
+      "pos": "noun",
+      "definition": "a ridge of coral or rock just below the surface of the sea",
+      "synonyms": [
+        "coral reef",
+        "bank",
+        "shoal"
+      ],
+      "de": "das Riff"
+    },
+    "damaged": {
+      "lemma": "damaged",
+      "pos": "adjective",
+      "definition": "harmed or broken in some way",
+      "synonyms": [
+        "harmed",
+        "broken",
+        "impaired"
+      ],
+      "de": "beschädigt"
+    },
+    "warming": {
+      "lemma": "warming",
+      "pos": "adjective",
+      "definition": "becoming warmer",
+      "synonyms": [
+        "heating",
+        "rising in temperature"
+      ],
+      "de": "sich erwärmend"
+    },
+    "seas": {
+      "lemma": "sea",
+      "pos": "noun",
+      "definition": "a large body of salt water",
+      "synonyms": [
+        "ocean",
+        "waters",
+        "main"
+      ],
+      "de": "das Meer"
+    },
+    "helping": {
+      "lemma": "help",
+      "pos": "verb",
+      "definition": "to make something easier",
+      "synonyms": [
+        "assist",
+        "aid",
+        "support"
+      ],
+      "de": "helfen"
+    },
+    "recover": {
+      "lemma": "recover",
+      "pos": "verb",
+      "definition": "to return to a healthy state",
+      "synonyms": [
+        "heal",
+        "revive",
+        "bounce back"
+      ],
+      "de": "sich erholen"
+    },
+    "warns": {
+      "lemma": "warn",
+      "pos": "verb",
+      "definition": "to tell someone about a possible danger",
+      "synonyms": [
+        "cautions",
+        "alerts",
+        "advises"
+      ],
+      "de": "warnen"
+    },
+    "invasive": {
+      "lemma": "invasive",
+      "pos": "adjective",
+      "definition": "(of a species) spreading into a new place and harming the life there",
+      "synonyms": [
+        "intrusive",
+        "non-native",
+        "alien"
+      ],
+      "de": "invasiv"
+    },
+    "species": {
+      "lemma": "species",
+      "pos": "noun",
+      "definition": "a group of plants or animals of the same kind",
+      "synonyms": [
+        "kind",
+        "type",
+        "variety"
+      ],
+      "de": "die Art, die Spezies"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "definition": "having only just started (\"new customers\": those who have just signed up)",
+      "synonyms": [
+        "recent",
+        "fresh",
+        "first-time"
+      ],
+      "de": "neu"
+    },
+    "coasts": {
+      "lemma": "coast",
+      "pos": "noun",
+      "definition": "the land beside the sea",
+      "synonyms": [
+        "shore",
+        "coastline",
+        "seaboard"
+      ],
+      "de": "die Küste"
+    },
+    "researching": {
+      "lemma": "research",
+      "pos": "verb",
+      "definition": "to study a subject carefully to find out facts",
+      "synonyms": [
+        "investigating",
+        "studying",
+        "looking into"
+      ],
+      "de": "recherchieren, erforschen"
+    },
+    "topic": {
+      "lemma": "topic",
+      "pos": "noun",
+      "definition": "a subject that you write or talk about",
+      "synonyms": [
+        "subject",
+        "theme",
+        "matter"
+      ],
+      "de": "das Thema"
+    },
+    "student": {
+      "lemma": "student",
+      "pos": "noun",
+      "definition": "a person who is studying at a school or university",
+      "synonyms": [
+        "pupil",
+        "learner"
+      ],
+      "de": "der Schüler, der Student"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "definition": "to write down (in \"take notes\")",
+      "synonyms": [
+        "written down",
+        "made",
+        "jotted down"
+      ],
+      "de": "(Notizen) machen, anfertigen"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "definition": "short pieces of writing that help you remember information",
+      "synonyms": [
+        "jottings",
+        "records",
+        "memos"
+      ],
+      "de": "die Notiz, die Aufzeichnung"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "definition": "to wish to do or have something",
+      "synonyms": [
+        "wishes",
+        "aims",
+        "intends"
+      ],
+      "de": "wollen, möchten"
+    },
+    "emphasize": {
+      "lemma": "emphasize",
+      "pos": "verb",
+      "definition": "to give special importance to something",
+      "synonyms": [
+        "stress",
+        "highlight",
+        "underline"
+      ],
+      "de": "betonen, hervorheben"
+    },
+    "possible": {
+      "lemma": "possible",
+      "pos": "adjective",
+      "definition": "that might be true",
+      "synonyms": [
+        "potential",
+        "plausible",
+        "conceivable"
+      ],
+      "de": "möglich"
+    },
+    "benefit": {
+      "lemma": "benefit",
+      "pos": "noun",
+      "definition": "an advantage or helpful effect",
+      "synonyms": [
+        "advantage",
+        "gain",
+        "good"
+      ],
+      "de": "der Nutzen, der Vorteil"
+    },
+    "audience": {
+      "lemma": "audience",
+      "pos": "noun",
+      "definition": "the people who read or listen to something",
+      "synonyms": [
+        "readers",
+        "listeners",
+        "public"
+      ],
+      "de": "das Publikum, die Leserschaft"
+    },
+    "unfamiliar": {
+      "lemma": "unfamiliar",
+      "pos": "adjective",
+      "definition": "not knowing about something",
+      "synonyms": [
+        "unacquainted",
+        "new to",
+        "unaware of"
+      ],
+      "de": "nicht vertraut, unbekannt"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "effectively": {
+      "lemma": "effectively",
+      "pos": "adverb",
+      "definition": "in a way that produces the intended result well",
+      "synonyms": [
+        "successfully",
+        "convincingly",
+        "persuasively"
+      ],
+      "de": "wirkungsvoll, effektiv"
+    },
+    "uses": {
+      "lemma": "use",
+      "pos": "verb",
+      "definition": "to take and employ something for a purpose",
+      "synonyms": [
+        "employ",
+        "apply",
+        "draw on"
+      ],
+      "de": "verwenden, benutzen"
+    },
+    "relevant": {
+      "lemma": "relevant",
+      "pos": "adjective",
+      "definition": "closely connected to the subject or purpose",
+      "synonyms": [
+        "pertinent",
+        "applicable",
+        "related"
+      ],
+      "de": "relevant, sachdienlich"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "definition": "facts about something",
+      "synonyms": [
+        "facts",
+        "data",
+        "details"
+      ],
+      "de": "die Information, die Angaben"
+    },
+    "accomplish": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "definition": "to succeed in doing something",
+      "synonyms": [
+        "achieve",
+        "fulfill",
+        "attain"
+      ],
+      "de": "erreichen, erfüllen"
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "noun",
+      "definition": "something you want to achieve",
+      "synonyms": [
+        "aim",
+        "objective",
+        "purpose"
+      ],
+      "de": "das Ziel"
+    },
+    "masses": {
+      "lemma": "mass",
+      "pos": "noun",
+      "definition": "large amounts of material in one body",
+      "synonyms": [
+        "bodies",
+        "heaps",
+        "clumps"
+      ],
+      "de": "die Masse"
+    },
+    "bubble-filled": {
+      "lemma": "bubble-filled",
+      "pos": "adjective",
+      "definition": "full of gas bubbles",
+      "synonyms": [
+        "porous",
+        "foamy",
+        "frothy"
+      ],
+      "de": "voller Blasen, blasig"
+    },
+    "released": {
+      "lemma": "release",
+      "pos": "verb",
+      "definition": "to let a substance escape into the air or surroundings",
+      "synonyms": [
+        "emit",
+        "give off",
+        "discharge"
+      ],
+      "de": "freisetzen, abgeben"
+    },
+    "ferry": {
+      "lemma": "ferry",
+      "pos": "verb",
+      "definition": "to carry from one place to another, especially across water",
+      "synonyms": [
+        "carry",
+        "transport",
+        "convey"
+      ],
+      "de": "befördern, übersetzen"
+    },
+    "aid": {
+      "lemma": "aid",
+      "pos": "verb",
+      "definition": "to help",
+      "synonyms": [
+        "assist",
+        "support",
+        "further"
+      ],
+      "de": "unterstützen, fördern"
+    },
+    "recovery": {
+      "lemma": "recovery",
+      "pos": "noun",
+      "definition": "a return to a normal or healthy state after a loss",
+      "synonyms": [
+        "comeback",
+        "rebound",
+        "revival"
+      ],
+      "de": "die Erholung"
+    },
+    "help": {
+      "lemma": "help",
+      "pos": "verb",
+      "definition": "to make something easier or better",
+      "synonyms": [
+        "aid",
+        "assist",
+        "benefit"
+      ],
+      "de": "helfen"
+    },
+    "build": {
+      "lemma": "build",
+      "pos": "verb",
+      "definition": "to make by putting materials together",
+      "synonyms": [
+        "construct",
+        "form",
+        "assemble"
+      ],
+      "de": "bauen"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "definition": "(\"over time\") gradually, as time passes",
+      "synonyms": [
+        "gradually",
+        "eventually",
+        "in due course"
+      ],
+      "de": "mit der Zeit"
+    },
+    "travel": {
+      "lemma": "travel",
+      "pos": "verb",
+      "definition": "to move from one place to another",
+      "synonyms": [
+        "journey",
+        "move",
+        "go"
+      ],
+      "de": "reisen, sich fortbewegen"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "by a large amount; much",
+      "synonyms": [
+        "much",
+        "considerably",
+        "a great deal"
+      ],
+      "de": "weit, viel"
+    },
+    "carrying": {
+      "lemma": "carry",
+      "pos": "verb",
+      "definition": "to move something from one place to another",
+      "synonyms": [
+        "conveying",
+        "transporting",
+        "bearing"
+      ],
+      "de": "tragend, führend"
+    }
+  }
+}

@@ -1,0 +1,565 @@
+{
+  "id": "q-periwinkle-fungus",
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "blocks": [
+    {
+      "text": "Ecologists long classed the marsh periwinkle, a snail of Atlantic salt marshes, as a grazer that feeds directly on living cordgrass. Field experiments by Dana Whitcombe suggest that this classification leaves out a crucial intermediate step. ______ the snails' rasping mouthparts cut wounds in the cordgrass that fungi soon colonize, and the snails return to eat the fungus rather than the grass itself; snails confined to fungicide-treated grass grew far more slowly than those given untreated grass."
+    }
+  ],
+  "question": "Which choice completes the text with the most logical transition?",
+  "choices": {
+    "A": "Specifically,",
+    "B": "For example,",
+    "C": "In contrast,",
+    "D": "Even so,"
+  },
+  "answer": "A",
+  "hard": true,
+  "explanation": "The sentence before the blank makes a general claim: the old classification leaves out \"a crucial intermediate step\" (one step, not yet named). The sentence after the blank names exactly that step: the snails wound the grass, fungi grow in the wounds, and the snails eat the fungus. A sentence that spells out precisely what a general statement referred to calls for \"Specifically.\"",
+  "why": {
+    "B": "Same relation type, subtly off. \"For example\" offers one instance from a larger set, but the text speaks of a single step, and the sentence describes that step itself rather than one example among several.",
+    "C": "The strongest trap. The fungus-eating snail does contrast with the first sentence's grass-eating grazer, but the blank follows Whitcombe's claim, and the new sentence explains that claim rather than opposing it.",
+    "D": "Signals a point made despite a concession. Nothing before the blank is conceded; the new sentence supports and details Whitcombe's claim."
+  },
+  "glossary": {
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "definition": "one of the possible answers you can pick",
+      "synonyms": [
+        "option",
+        "alternative",
+        "answer"
+      ],
+      "de": "die Auswahl, die Antwortmöglichkeit"
+    },
+    "completes": {
+      "lemma": "complete",
+      "pos": "verb",
+      "definition": "to add the missing part so that something is whole",
+      "synonyms": [
+        "finish",
+        "fill in",
+        "round off"
+      ],
+      "de": "vervollständigen, ergänzen"
+    },
+    "text": {
+      "lemma": "text",
+      "pos": "noun",
+      "definition": "a piece of writing that you read",
+      "synonyms": [
+        "passage",
+        "writing",
+        "excerpt"
+      ],
+      "de": "der Text"
+    },
+    "logical": {
+      "lemma": "logical",
+      "pos": "adjective",
+      "definition": "making sense according to reason",
+      "synonyms": [
+        "reasonable",
+        "sensible",
+        "coherent"
+      ],
+      "de": "logisch, folgerichtig"
+    },
+    "transition": {
+      "lemma": "transition",
+      "pos": "noun",
+      "definition": "a word or phrase that connects one idea to the next",
+      "synonyms": [
+        "link",
+        "connector",
+        "bridge"
+      ],
+      "de": "die Überleitung, der Übergang"
+    },
+    "ecologists": {
+      "lemma": "ecologist",
+      "pos": "noun",
+      "definition": "a scientist who studies how living things relate to each other and their environment",
+      "synonyms": [
+        "environmental biologists",
+        "naturalists"
+      ],
+      "de": "der Ökologe, die Ökologin"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "definition": "for a long time",
+      "synonyms": [
+        "for ages",
+        "for years",
+        "traditionally"
+      ],
+      "de": "lange, seit Langem"
+    },
+    "classed": {
+      "lemma": "class",
+      "pos": "verb",
+      "definition": "to put something in a particular group or category",
+      "synonyms": [
+        "classified",
+        "categorized",
+        "grouped"
+      ],
+      "de": "einordnen, einstufen"
+    },
+    "marsh": {
+      "lemma": "marsh",
+      "pos": "noun",
+      "definition": "an area of soft, wet, low land (here used before a noun: \"marsh periwinkle\")",
+      "synonyms": [
+        "wetland",
+        "swamp",
+        "bog"
+      ],
+      "de": "der Sumpf, die Marsch"
+    },
+    "periwinkle": {
+      "lemma": "periwinkle",
+      "pos": "noun",
+      "definition": "a small sea snail",
+      "synonyms": [
+        "sea snail",
+        "winkle"
+      ],
+      "de": "die Strandschnecke"
+    },
+    "snail": {
+      "lemma": "snail",
+      "pos": "noun",
+      "definition": "a small, slow animal with a soft body and a spiral shell",
+      "synonyms": [
+        "gastropod",
+        "mollusk"
+      ],
+      "de": "die Schnecke"
+    },
+    "atlantic": {
+      "lemma": "Atlantic",
+      "pos": "proper noun",
+      "definition": "the ocean between the Americas and Europe and Africa",
+      "synonyms": [],
+      "de": "der Atlantik, atlantisch"
+    },
+    "salt": {
+      "lemma": "salt",
+      "pos": "noun",
+      "definition": "the white substance in seawater (\"salt marsh\" = a marsh flooded by seawater)",
+      "synonyms": [
+        "sodium chloride",
+        "brine"
+      ],
+      "de": "das Salz (die Salzwiese)"
+    },
+    "marshes": {
+      "lemma": "marsh",
+      "pos": "noun",
+      "definition": "an area of soft, wet, low land",
+      "synonyms": [
+        "wetlands",
+        "swamps",
+        "fens"
+      ],
+      "de": "der Sumpf, die Marsch"
+    },
+    "grazer": {
+      "lemma": "grazer",
+      "pos": "noun",
+      "definition": "an animal that feeds on growing plants",
+      "synonyms": [
+        "herbivore",
+        "plant-eater",
+        "browser"
+      ],
+      "de": "der Weidegänger, der Pflanzenfresser"
+    },
+    "feeds": {
+      "lemma": "feed",
+      "pos": "verb",
+      "definition": "to eat (said of animals)",
+      "synonyms": [
+        "eats",
+        "dines",
+        "grazes"
+      ],
+      "de": "sich ernähren, fressen"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "definition": "without anything in between",
+      "synonyms": [
+        "straight",
+        "immediately",
+        "firsthand"
+      ],
+      "de": "direkt, unmittelbar"
+    },
+    "living": {
+      "lemma": "living",
+      "pos": "adjective",
+      "definition": "alive",
+      "synonyms": [
+        "live",
+        "growing",
+        "alive"
+      ],
+      "de": "lebend"
+    },
+    "cordgrass": {
+      "lemma": "cordgrass",
+      "pos": "noun",
+      "definition": "a tall grass that grows in salt marshes",
+      "synonyms": [
+        "spartina",
+        "marsh grass"
+      ],
+      "de": "das Schlickgras"
+    },
+    "field": {
+      "lemma": "field",
+      "pos": "noun",
+      "definition": "(before a noun) done outdoors in natural conditions rather than in a laboratory",
+      "synonyms": [
+        "outdoor",
+        "on-site",
+        "in situ"
+      ],
+      "de": "Feld-, Freiland-"
+    },
+    "experiments": {
+      "lemma": "experiment",
+      "pos": "noun",
+      "definition": "a scientific test done to find something out",
+      "synonyms": [
+        "tests",
+        "trials",
+        "studies"
+      ],
+      "de": "das Experiment, der Versuch"
+    },
+    "dana": {
+      "lemma": "Dana",
+      "pos": "proper noun",
+      "definition": "a first name (Dana Whitcombe, an invented ecologist)",
+      "synonyms": [],
+      "de": "Dana"
+    },
+    "whitcombe": {
+      "lemma": "Whitcombe",
+      "pos": "proper noun",
+      "definition": "a family name (Dana Whitcombe, an invented ecologist)",
+      "synonyms": [],
+      "de": "Whitcombe"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "definition": "to show that something is probably true",
+      "synonyms": [
+        "indicate",
+        "imply",
+        "point to"
+      ],
+      "de": "nahelegen, darauf hindeuten"
+    },
+    "classification": {
+      "lemma": "classification",
+      "pos": "noun",
+      "definition": "the group or category something has been put in",
+      "synonyms": [
+        "categorization",
+        "grouping",
+        "label"
+      ],
+      "de": "die Einordnung, die Klassifizierung"
+    },
+    "leaves": {
+      "lemma": "leave",
+      "pos": "verb",
+      "definition": "to fail to include (\"leave out\" = omit)",
+      "synonyms": [
+        "omits",
+        "skips",
+        "drops"
+      ],
+      "de": "auslassen (\"leave out\")"
+    },
+    "crucial": {
+      "lemma": "crucial",
+      "pos": "adjective",
+      "definition": "extremely important",
+      "synonyms": [
+        "vital",
+        "essential",
+        "decisive"
+      ],
+      "de": "entscheidend"
+    },
+    "intermediate": {
+      "lemma": "intermediate",
+      "pos": "adjective",
+      "definition": "coming between two other things",
+      "synonyms": [
+        "middle",
+        "in-between",
+        "transitional"
+      ],
+      "de": "dazwischenliegend, Zwischen-"
+    },
+    "step": {
+      "lemma": "step",
+      "pos": "noun",
+      "definition": "one stage in a process",
+      "synonyms": [
+        "stage",
+        "phase",
+        "link"
+      ],
+      "de": "der Schritt"
+    },
+    "snails": {
+      "lemma": "snail",
+      "pos": "noun",
+      "definition": "a small, slow animal with a soft body and a spiral shell",
+      "synonyms": [
+        "gastropods",
+        "mollusks"
+      ],
+      "de": "die Schnecke"
+    },
+    "rasping": {
+      "lemma": "rasp",
+      "pos": "verb",
+      "definition": "to scrape with a rough surface",
+      "synonyms": [
+        "scraping",
+        "grating",
+        "filing"
+      ],
+      "de": "raspelnd, schabend"
+    },
+    "mouthparts": {
+      "lemma": "mouthpart",
+      "pos": "noun",
+      "definition": "an organ around the mouth of a small animal used for feeding",
+      "synonyms": [
+        "jaws",
+        "feeding organs"
+      ],
+      "de": "die Mundwerkzeuge"
+    },
+    "cut": {
+      "lemma": "cut",
+      "pos": "verb",
+      "definition": "to open or wound with a sharp edge",
+      "synonyms": [
+        "slice",
+        "gash",
+        "slit"
+      ],
+      "de": "schneiden"
+    },
+    "wounds": {
+      "lemma": "wound",
+      "pos": "noun",
+      "definition": "an injury where the surface is cut or torn",
+      "synonyms": [
+        "cuts",
+        "gashes",
+        "injuries"
+      ],
+      "de": "die Wunde"
+    },
+    "fungi": {
+      "lemma": "fungus",
+      "pos": "noun",
+      "definition": "an organism such as a mold or mushroom that feeds on living or dead matter",
+      "synonyms": [
+        "molds",
+        "mildews"
+      ],
+      "de": "der Pilz"
+    },
+    "soon": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "definition": "after a short time",
+      "synonyms": [
+        "shortly",
+        "quickly",
+        "before long"
+      ],
+      "de": "bald"
+    },
+    "colonize": {
+      "lemma": "colonize",
+      "pos": "verb",
+      "definition": "to move into and grow in a place",
+      "synonyms": [
+        "invade",
+        "settle",
+        "occupy"
+      ],
+      "de": "besiedeln"
+    },
+    "return": {
+      "lemma": "return",
+      "pos": "verb",
+      "definition": "to come back",
+      "synonyms": [
+        "come back",
+        "go back",
+        "revisit"
+      ],
+      "de": "zurückkehren"
+    },
+    "eat": {
+      "lemma": "eat",
+      "pos": "verb",
+      "definition": "to take in food",
+      "synonyms": [
+        "consume",
+        "feed on",
+        "devour"
+      ],
+      "de": "fressen, essen"
+    },
+    "fungus": {
+      "lemma": "fungus",
+      "pos": "noun",
+      "definition": "an organism such as a mold or mushroom that feeds on living or dead matter",
+      "synonyms": [
+        "mold",
+        "mildew"
+      ],
+      "de": "der Pilz"
+    },
+    "grass": {
+      "lemma": "grass",
+      "pos": "noun",
+      "definition": "a common green plant with narrow leaves",
+      "synonyms": [
+        "turf",
+        "herbage"
+      ],
+      "de": "das Gras"
+    },
+    "confined": {
+      "lemma": "confine",
+      "pos": "verb",
+      "definition": "to keep within a limited space",
+      "synonyms": [
+        "restricted",
+        "enclosed",
+        "kept"
+      ],
+      "de": "eingesperrt, beschränkt"
+    },
+    "fungicide-treated": {
+      "lemma": "fungicide-treated",
+      "pos": "adjective",
+      "definition": "sprayed with a chemical that kills fungi",
+      "synonyms": [
+        "fungus-free",
+        "sprayed"
+      ],
+      "de": "mit Fungizid behandelt"
+    },
+    "grew": {
+      "lemma": "grow",
+      "pos": "verb",
+      "definition": "to get bigger",
+      "synonyms": [
+        "developed",
+        "increased",
+        "expanded"
+      ],
+      "de": "wachsen"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "definition": "much, by a great amount",
+      "synonyms": [
+        "much",
+        "considerably",
+        "greatly"
+      ],
+      "de": "weit, viel"
+    },
+    "slowly": {
+      "lemma": "slowly",
+      "pos": "adverb",
+      "definition": "at a low speed",
+      "synonyms": [
+        "gradually",
+        "sluggishly",
+        "unhurriedly"
+      ],
+      "de": "langsam"
+    },
+    "given": {
+      "lemma": "give",
+      "pos": "verb",
+      "definition": "to provide something to someone",
+      "synonyms": [
+        "provided",
+        "supplied",
+        "offered"
+      ],
+      "de": "gegeben, versorgt"
+    },
+    "untreated": {
+      "lemma": "untreated",
+      "pos": "adjective",
+      "definition": "not treated with a chemical",
+      "synonyms": [
+        "unsprayed",
+        "natural",
+        "plain"
+      ],
+      "de": "unbehandelt"
+    },
+    "specifically": {
+      "lemma": "specifically",
+      "pos": "adverb",
+      "definition": "used to give the exact details of something said in general terms",
+      "synonyms": [
+        "precisely",
+        "namely",
+        "to be exact"
+      ],
+      "de": "genauer gesagt, konkret"
+    },
+    "example": {
+      "lemma": "example",
+      "pos": "noun",
+      "definition": "one case that shows what a group is like (\"for example\" = as one case)",
+      "synonyms": [
+        "instance",
+        "case",
+        "illustration"
+      ],
+      "de": "das Beispiel (\"zum Beispiel\")"
+    },
+    "contrast": {
+      "lemma": "contrast",
+      "pos": "noun",
+      "definition": "a clear difference (\"in contrast\" = showing a difference)",
+      "synonyms": [
+        "difference",
+        "opposition",
+        "comparison"
+      ],
+      "de": "der Gegensatz (\"im Gegensatz dazu\")"
+    }
+  }
+}
